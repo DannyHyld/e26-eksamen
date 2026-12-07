@@ -1,0 +1,83 @@
+# Kører ved hver push og pull request. Et rødt trin stopper merge til main,
+# når branch protection er slået til på GitHub.
+name: CI
+
+on:
+  push:
+  pull_request:
+    branches: [main]
+
+# Workflowet læser kun koden. Det skriver ikke til repoet.
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+
+  test:
+    runs-on: ubuntu-latest
+    # Adgangskoderne til test-databasen kommer fra GitHub Secrets, aldrig fra denne fil.
+    env:
+      MYSQL_HOST: 127.0.0.1
+      MYSQL_PORT: "3306"
+      MYSQL_DATABASE: eksamen
+      MYSQL_USER: app
+      MYSQL_PASSWORD: ${{ secrets.CI_MYSQL_PASSWORD }}
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_DATABASE: eksamen
+          MYSQL_USER: app
+          MYSQL_PASSWORD: ${{ secrets.CI_MYSQL_PASSWORD }}
+          MYSQL_ROOT_PASSWORD: ${{ secrets.CI_MYSQL_ROOT_PASSWORD }}
+        ports:
+          - 3306:3306
+        # Testene starter først, når MySQL svarer.
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 --silent"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -v
+
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      # Bandit leder efter usikker kode, fx hårdkodede adgangskoder og SQL bygget med strenge.
+      - run: bandit -r api application domain infrastructure
+      # pip-audit slår de faste versioner op i databaser over kendte sårbarheder.
+      - run: pip-audit -r requirements.txt
+
+  build:
+    # Bygger kun imaget, når koden har bestået. Push til et registry kommer senere.
+    needs: [lint, test, security]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t e26-eksamen:${{ github.sha }} .
