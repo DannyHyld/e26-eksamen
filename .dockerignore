@@ -1,0 +1,12 @@
+# Holder hemmeligheder, git-historik og lokale filer ude af imaget.
+.env
+.git/
+.github/
+.venv/
+.claude/
+.omp/
+tests/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
