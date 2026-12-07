@@ -1,0 +1,40 @@
+# Udviklingsmiljøet: app og MySQL. Værdierne kommer fra .env, som compose læser selv.
+# ":?" stopper compose med en fejl, hvis en værdi mangler, i stedet for at starte med en tom adgangskode.
+
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE:?mangler i .env}
+      MYSQL_USER: ${MYSQL_USER:?mangler i .env}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?mangler i .env}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?mangler i .env}
+    # Kun 127.0.0.1, så andre på netværket ikke kan nå databasen. Porten er der for testene.
+    ports:
+      - "127.0.0.1:3306:3306"
+    volumes:
+      - db-data:/var/lib/mysql
+    # 127.0.0.1 svarer først, når MySQL er færdig med at starte op første gang.
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u $$MYSQL_USER -p$$MYSQL_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  app:
+    build: .
+    # Appen får kun sin egen bruger, ikke root-adgangskoden.
+    environment:
+      MYSQL_HOST: db
+      MYSQL_PORT: "3306"
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  db-data:
