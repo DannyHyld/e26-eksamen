@@ -1,0 +1,7 @@
+# Kun til udvikling og CI. Kommer ikke med i Docker-imaget.
+-r requirements.txt
+pytest==9.2.0
+python-dotenv==1.2.4
+ruff==0.17.6
+bandit==1.9.4
+pip-audit==2.10.1
