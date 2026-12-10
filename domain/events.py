@@ -13,6 +13,24 @@ from domain.katalog.value_objects import ProfilStatus
 
 
 @dataclass(frozen=True)
+class CVIndlaest:
+    """Udsendes, når CV-Indtag har oprettet en profil ud fra et nyt CV.
+
+    Hashen kommer med, så det kan spores, hvilket kildedokument profilen bygger på (I2).
+    """
+
+    konsulent_id: UUID
+    cv_hash: str
+    tidspunkt: datetime
+
+
+@dataclass(frozen=True)
+class KonsulentProfilAktiveret:
+    konsulent_id: UUID
+    tidspunkt: datetime
+
+
+@dataclass(frozen=True)
 class KonsulentProfilDeaktiveret:
     """Udsendes, når en profil bliver inaktiv eller frameldt.
 
@@ -27,6 +45,16 @@ class KonsulentProfilDeaktiveret:
 @dataclass(frozen=True)
 class KonsulentProfilSlettet:
     konsulent_id: UUID
+    tidspunkt: datetime
+
+
+@dataclass(frozen=True)
+class MatchRangeringUdfoert:
+    """Udsendes efter hver rangering, så Power BI kan følge, hvilken modelversion der blev brugt."""
+
+    opgave_id: UUID
+    antal_kandidater: int
+    model_version: str
     tidspunkt: datetime
 
 
@@ -61,8 +89,11 @@ class ShortlistGodkendt:
 
 # Én type for alle hændelser, så aggregaterne kan samle dem i én liste.
 DomaeneHaendelse = (
-    KonsulentProfilDeaktiveret
+    CVIndlaest
+    | KonsulentProfilAktiveret
+    | KonsulentProfilDeaktiveret
     | KonsulentProfilSlettet
+    | MatchRangeringUdfoert
     | ShortlistOprettet
     | KandidatMarkeretInaktiv
     | KandidatAfvist

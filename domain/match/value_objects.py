@@ -10,6 +10,17 @@ from enum import Enum
 from domain.katalog.value_objects import AnonymiseretProfil
 
 
+class ShortlistStatus(Enum):
+    AABEN = "aaben"
+    GODKENDT = "godkendt"
+
+
+class KandidatBeslutning(Enum):
+    FORESLAAET = "foreslaaet"
+    AFVIST = "afvist"
+    GODKENDT = "godkendt"
+
+
 class SkalKravType(Enum):
     TEKNOLOGI = "teknologi"
     SPROG = "sprog"
@@ -73,3 +84,15 @@ class MatchScore:
             raise ValueError("MatchScore skal ligge mellem 0 og 100")
         if not self.model_version.strip():
             raise ValueError("MatchScore skal have en modelversion")
+
+
+@dataclass(frozen=True)
+class MatchResultat:
+    """Det, MatchRankerService returnerer: profilen og dens score.
+
+    Servicen returnerer et value object og ikke en ShortlistKandidat, så kun Shortlist selv
+    kan oprette kandidater og dermed altid tjekke I3 og I4 (rapportens afsnit 4.3).
+    """
+
+    profil: AnonymiseretProfil
+    match_score: MatchScore

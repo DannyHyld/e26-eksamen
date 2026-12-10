@@ -1,12 +1,13 @@
 """Unit-tests af value objects. Ingen database og ingen HTTP. Alle data er syntetiske."""
 
+import hashlib
 from dataclasses import FrozenInstanceError
 from pathlib import Path
 from uuid import uuid4
 
 import pytest
 
-from domain.katalog.value_objects import AnonymiseretProfil, KompetenceErfaring
+from domain.katalog.value_objects import AnonymiseretProfil, CVHash, KompetenceErfaring
 from domain.match.value_objects import MatchScore, OpgaveKravprofil, SkalKrav, SkalKravType
 
 
@@ -121,6 +122,35 @@ def test_kravprofil_opfyldes_kun_naar_alle_skal_krav_er_opfyldt():
 def test_kravprofil_uden_rolle_afvises():
     with pytest.raises(ValueError):
         OpgaveKravprofil(oensket_rolle="", branche="Bank")
+
+
+# CVHash (I2)
+
+SYNTETISK_HASH = hashlib.sha256(b"syntetisk cv til test").hexdigest()
+
+
+def test_cvhash_med_64_smaa_hex_tegn_accepteres():
+    assert CVHash(SYNTETISK_HASH).vaerdi == SYNTETISK_HASH
+
+
+def test_samme_cv_giver_samme_cvhash():
+    assert CVHash(SYNTETISK_HASH) == CVHash(hashlib.sha256(b"syntetisk cv til test").hexdigest())
+
+
+@pytest.mark.parametrize(
+    "vaerdi",
+    [
+        "",
+        SYNTETISK_HASH[:63],
+        SYNTETISK_HASH + "0",
+        SYNTETISK_HASH.upper(),
+        "g" * 64,
+    ],
+    ids=["tom", "63 tegn", "65 tegn", "store bogstaver", "ikke hex"],
+)
+def test_cvhash_der_ikke_er_sha256_afvises(vaerdi):
+    with pytest.raises(ValueError):
+        CVHash(vaerdi)
 
 
 # Arkitekturregel fra CLAUDE.md

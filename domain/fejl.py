@@ -43,3 +43,20 @@ class ManglendeAfvisningsAarsagFejl(DomaeneFejl):
 
 class ProfilFrameldtFejl(DomaeneFejl):
     """I7: en frameldt profil kan ikke genaktiveres. Den venter på at blive slettet."""
+
+
+class KonfliktVedOpdatering(DomaeneFejl):
+    """Versionen i databasen er ændret, siden aggregatet blev hentet.
+
+    Repositoriet kaster fejlen ved optimistisk låsning, så to samtidige requests ikke kan
+    overskrive hinanden og fx sammen omgå loftet på fem kandidater (I3) eller godkende
+    to gange (I5).
+    """
+
+
+class KandidatIkkePaaShortlistFejl(DomaeneFejl):
+    """I6: man kan kun afvise en kandidat, der står på shortlisten."""
+
+
+class OpbevaringsfristIkkeUdloebetFejl(DomaeneFejl):
+    """I7: en profil må først slettes, når den er frameldt, og opbevaringsfristen er udløbet."""
