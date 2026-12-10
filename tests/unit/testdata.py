@@ -8,6 +8,7 @@ from uuid import UUID, uuid4
 
 from domain.katalog.konsulent_profil import KonsulentProfil
 from domain.katalog.value_objects import AnonymiseretProfil, KompetenceErfaring, ProfilStatus
+from domain.match.opgave import Opgave
 from domain.match.value_objects import MatchScore, OpgaveKravprofil, SkalKrav, SkalKravType
 
 I_DAG = date(2026, 12, 10)
@@ -55,6 +56,25 @@ def lav_kravprofil(*skal_teknologier: str) -> OpgaveKravprofil:
         oensket_rolle="Udvikler",
         branche="Bank",
         skal_krav=frozenset(SkalKrav(SkalKravType.TEKNOLOGI, t) for t in skal_teknologier),
+    )
+
+
+def lav_opgave() -> Opgave:
+    return Opgave(
+        id=uuid4(),
+        titel="Mainframe-migrering i bank",
+        oprettet=TIDSPUNKT,
+        kravprofil=OpgaveKravprofil(
+            oensket_rolle="Udvikler",
+            branche="Bank",
+            skal_krav=frozenset(
+                {
+                    SkalKrav(SkalKravType.TEKNOLOGI, "COBOL"),
+                    SkalKrav(SkalKravType.SIKKERHEDSGODKENDELSE),
+                }
+            ),
+            boer_krav=frozenset({"z/OS", "DB2"}),
+        ),
     )
 
 
