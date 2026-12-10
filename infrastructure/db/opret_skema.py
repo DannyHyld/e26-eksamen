@@ -29,6 +29,14 @@ def opret_skema(connection: Connection) -> None:
 
 
 if __name__ == "__main__":
+    # Lokalt ligger adgangskoderne i .env. I Docker og Azure er de sat som miljøvariabler,
+    # og python-dotenv er kun en udviklingspakke. Derfor bruges den kun, hvis den findes.
+    try:
+        from dotenv import load_dotenv
+    except ImportError:
+        pass
+    else:
+        load_dotenv()
     forbindelse = connect()
     try:
         opret_skema(forbindelse)
