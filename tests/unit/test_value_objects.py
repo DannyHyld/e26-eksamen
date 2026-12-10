@@ -153,7 +153,7 @@ def test_cvhash_der_ikke_er_sha256_afvises(vaerdi):
         CVHash(vaerdi)
 
 
-# Arkitekturregel fra CLAUDE.md
+# Arkitekturregel: domænet må ikke kende Flask eller databasen
 
 
 def test_domaenet_kender_ikke_flask_eller_databasen():
