@@ -1,3 +1,5 @@
+from datetime import UTC, datetime
+
 from flask import Flask
 
 from api.audit import registrer_audit
@@ -15,6 +17,8 @@ def create_app(match_scorer: MatchScorerPort | None = None) -> Flask:
     app = Flask(__name__)
     # Indlæser og validerer ML-artefaktet én gang ved opstart (fail-fast og uden per-request I/O).
     app.extensions["match_scorer"] = MLMatchScorer() if match_scorer is None else match_scorer
+    # Uret kommer udefra, så "siden 2019" i et CV giver det samme antal år i testene hvert år.
+    app.config["UR"] = lambda: datetime.now(UTC)
     registrer_fejlhaandtering(app)
     registrer_db(app)
     registrer_audit(app)

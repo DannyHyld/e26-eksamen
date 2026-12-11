@@ -8,6 +8,7 @@ SharePoint KQL-søgning i CV-teksten og den eksisterende NoegleordsScorer.
 from __future__ import annotations
 
 import json
+from datetime import date
 from pathlib import Path
 from typing import Any
 from uuid import UUID
@@ -20,10 +21,15 @@ from sklearn.preprocessing import StandardScaler
 from domain.katalog.value_objects import AnonymiseretProfil, KompetenceErfaring
 from domain.match.value_objects import OpgaveKravprofil, SkalKrav, SkalKravType
 from infrastructure.acl.cv_acl import ensret_teknologi
+from infrastructure.acl.cv_udtraek import udtraek_cv
+from infrastructure.acl.rensning import rens_personoplysninger
 from infrastructure.ml.features import FEATURE_NAVN, feature_vektor
 from infrastructure.ml.noegleords_scorer import NoegleordsScorer
 
-MODEL_VERSION = "logreg-v1"
+# v2: profilerne bygges ud fra CV-teksten gennem rensning og udtræk, som i CV-Indtag.
+MODEL_VERSION = "logreg-v2"
+# Fast dato for udtrækket, så "siden 2019" giver det samme antal år ved hver træning.
+UDTRAEK_DATO = date(2026, 12, 11)
 SEED = 42
 TOP_K = 5
 FREMHAEVEDE_OPGAVER = ("OPG-25", "OPG-26", "OPG-27")
@@ -32,6 +38,17 @@ REPO_ROD = Path(__file__).resolve().parent.parent
 STANDARD_DATA_MAPPE = REPO_ROD / "data" / "synthetic"
 STANDARD_ARTEFAKT_STI = REPO_ROD / "infrastructure" / "ml" / "model_artifact.json"
 STANDARD_EVALUERINGS_STI = REPO_ROD / "data" / "synthetic" / "ml_evaluering.json"
+
+
+def _profil_fra_cv(raadata: dict[str, Any], cv_tekst: str) -> AnonymiseretProfil:
+    """Profilen, som systemet selv ville se den: CV-teksten renset og trukket ud af ACL'en."""
+    udtraek = udtraek_cv(rens_personoplysninger(cv_tekst).tekst, UDTRAEK_DATO)
+    return AnonymiseretProfil(
+        konsulent_id=UUID(str(raadata["id"])),
+        erfaringer=udtraek.erfaringer,
+        sikkerhedsgodkendt=udtraek.sikkerhedsgodkendt,
+        sprog=udtraek.sprog,
+    )
 
 
 def _til_anonymiseret_profil(raadata: dict[str, Any]) -> AnonymiseretProfil:
@@ -104,8 +121,14 @@ def traen_og_evaluer(
     data_mappe: Path | str = STANDARD_DATA_MAPPE,
     artefakt_sti: Path | str = STANDARD_ARTEFAKT_STI,
     evaluerings_sti: Path | str = STANDARD_EVALUERINGS_STI,
+    cv_mappe: Path | str | None = None,
 ) -> dict[str, object]:
-    """Træner logistisk regression på train-opgaver og evaluerer på test-opgaver."""
+    """Træner logistisk regression på train-opgaver og evaluerer på test-opgaver.
+
+    Findes der en CV-fil for en konsulent i cv_mappe (standard: data_mappe/cv_filer), bygges
+    profilen ud fra den, og SharePoint-baselinen søger i den samme tekst. Facit kommer stadig
+    fra generatoren og spiller historiske godkendelser.
+    """
     data_dir = Path(data_mappe)
     artefakt_fil = Path(artefakt_sti)
     evaluering_fil = Path(evaluerings_sti)
@@ -117,13 +140,20 @@ def traen_og_evaluer(
         (data_dir / "opgaver.json").read_text(encoding="utf-8")
     )
 
+    cv_dir = data_dir / "cv_filer" if cv_mappe is None else Path(cv_mappe)
+    profilkilde = "cv_filer" if cv_dir.is_dir() else "konsulenter.json"
+
+    def kandidat(k: dict[str, Any]) -> tuple[str, dict[str, Any], AnonymiseretProfil]:
+        kode = str(k["konsulent_kode"])
+        cv_fil = cv_dir / f"{kode}.txt"
+        if profilkilde == "cv_filer" and cv_fil.is_file():
+            tekst = cv_fil.read_text(encoding="utf-8")
+            return kode, {**k, "cv_tekst": tekst}, _profil_fra_cv(k, tekst)
+        return kode, k, _til_anonymiseret_profil(k)
+
     # Kun aktive konsulenter indgår, sorteret deterministisk på konsulent_kode.
     aktive_kandidater: list[tuple[str, dict[str, Any], AnonymiseretProfil]] = sorted(
-        (
-            (str(k["konsulent_kode"]), k, _til_anonymiseret_profil(k))
-            for k in konsulenter_raa
-            if k.get("status") == "aktiv"
-        ),
+        (kandidat(k) for k in konsulenter_raa if k.get("status") == "aktiv"),
         key=lambda post: post[0],
     )
 
@@ -311,9 +341,7 @@ def traen_og_evaluer(
     snit_ml_p5 = sum(ml_p5_liste) / len(ml_p5_liste)
     snit_ml_r5 = sum(ml_r5_liste) / len(ml_r5_liste)
 
-    roc_auc = (
-        float(roc_auc_score(y_test_alle, y_prob_alle)) if len(set(y_test_alle)) >= 2 else 0.0
-    )
+    roc_auc = float(roc_auc_score(y_test_alle, y_prob_alle)) if len(set(y_test_alle)) >= 2 else 0.0
     brier_score = float(brier_score_loss(y_test_alle, y_prob_alle)) if y_test_alle else 0.0
     roc_auc_kandidatfelt = (
         float(roc_auc_score(y_test_kandidatfelt, y_prob_kandidatfelt))
@@ -362,11 +390,11 @@ def traen_og_evaluer(
 
     evaluering: dict[str, object] = {
         "model_version": MODEL_VERSION,
+        "profilkilde": profilkilde,
         "seed": SEED,
         "feature_names": list(FEATURE_NAVN),
         "koefficienter": {
-            navn: round(koeff, 6)
-            for navn, koeff in zip(FEATURE_NAVN, coefficients, strict=True)
+            navn: round(koeff, 6) for navn, koeff in zip(FEATURE_NAVN, coefficients, strict=True)
         },
         "intercept": round(intercept, 6),
         "datasplit": {
@@ -468,6 +496,4 @@ if __name__ == "__main__":
         f"ROC-AUC={rapport['roc_auc_kandidatfelt']:.3f}, "
         f"Brier={rapport['brier_score_kandidatfelt']:.4f}"
     )
-    print(
-        f"Delta P@5 vs SharePoint: {float(rapport['delta_precision_at_5_vs_sharepoint']):+.3f}"
-    )
+    print(f"Delta P@5 vs SharePoint: {float(rapport['delta_precision_at_5_vs_sharepoint']):+.3f}")

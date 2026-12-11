@@ -61,8 +61,8 @@ def test_ml_modellen_slaar_sharepoint_baselinen_paa_precision_at_5_og_gemmer_eva
         assert noegle in gemt_eval
 
     scorer = MLMatchScorer(artefakt_sti)
-    assert resultat["model_version"] == "logreg-v1"
-    assert scorer.model_version == "logreg-v1"
+    assert resultat["model_version"] == "logreg-v2"
+    assert scorer.model_version == "logreg-v2"
 
     ml_p5 = float(resultat["ml"]["precision_at_5"])
     sp_p5 = float(resultat["sharepoint_kql"]["precision_at_5"])
