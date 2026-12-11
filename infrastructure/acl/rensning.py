@@ -44,6 +44,8 @@ _NAVNELINJE = re.compile(r"^\s*(?:navn|name|personlige oplysninger)\s*:", re.IGN
 # Felterne i en kort linje i toppen eller i en navnelinje. Lange linjer deles ikke, fordi
 # kommalister som "AWS, Azure, SAP Basis" ellers giver felter, der ligner navne.
 _FELTSKILLE = re.compile(r"\s*[|–—•·,]\s*|\s+-\s+")
+# Markdown omkring navnet, fx "**Navn**" eller "# Curriculum Vitae".
+_MARKDOWN = re.compile(r"[*_#>`]+")
 _ETIKET = re.compile(r"^[^\W\d_][\w ]{0,24}:\s*")
 _NAVNEORD = re.compile(r"[A-ZÆØÅ][\w'-]*\.?|\d+")
 _OVERSKRIFT = re.compile(
@@ -97,7 +99,8 @@ def _fjern(ord_: str, tekst: str, store_og_smaa: bool) -> tuple[str, int]:
 
 
 def _find_navn(tekst: str) -> str | None:
-    linjer = [linje.strip() for linje in tekst.splitlines() if linje.strip()]
+    linjer = [_MARKDOWN.sub(" ", linje).strip() for linje in tekst.splitlines()]
+    linjer = [linje for linje in linjer if linje]
     for linje in linjer[:_LINJER_I_TOPPEN]:
         if len(linje) <= _KORT_LINJE or "|" in linje:
             navn = _navn_i(_FELTSKILLE.split(linje))

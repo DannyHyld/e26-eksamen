@@ -111,3 +111,11 @@ def test_rensningen_aendrer_ikke_cv_teksterne_i_konsulenter_json():
     aendrede = [p["konsulent_kode"] for p in profiler if renset(p["cv_tekst"]) != p["cv_tekst"]]
 
     assert aendrede == []
+
+
+def test_navnet_findes_ogsaa_i_markdown():
+    tekst = renset(
+        "# Curriculum Vitae\n\n**Testkonsulent 001**\n\n**Testkonsulent 001** skrev COBOL."
+    )
+
+    assert "Testkonsulent" not in tekst
