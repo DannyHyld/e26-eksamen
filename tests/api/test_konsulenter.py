@@ -30,13 +30,6 @@ def cv(tekst: str = "Syntetisk CV. Udvikler med COBOL i bank.", **ekstra) -> dic
     return data
 
 
-@pytest.fixture
-def api(app, forbindelse):
-    # Her er databasen klar, så audit-loggen slås til igen.
-    app.config["AUDIT_AKTIV"] = True
-    return app.test_client()
-
-
 def audit(forbindelse) -> list[tuple]:
     with forbindelse.cursor() as cursor:
         cursor.execute("SELECT aktoer_id, handling, statuskode FROM audit_log ORDER BY id")

@@ -5,6 +5,7 @@ from api.db import registrer_db
 from api.fejl import registrer_fejlhaandtering
 from api.health import health_bp
 from api.konsulenter import konsulenter_bp
+from api.match import match_bp
 
 
 def create_app() -> Flask:
@@ -15,4 +16,5 @@ def create_app() -> Flask:
     registrer_audit(app)
     app.register_blueprint(health_bp)
     app.register_blueprint(konsulenter_bp)
+    app.register_blueprint(match_bp)
     return app
