@@ -16,6 +16,10 @@ class MatchRankerService:
         # Modellen kommer ind udefra, så testene kan bruge en simpel stub i stedet for ML.
         self._scorer = scorer
 
+    @property
+    def model_version(self) -> str:
+        return self._scorer.model_version
+
     def ranger(
         self, kravprofil: OpgaveKravprofil, profiler: Iterable[AnonymiseretProfil]
     ) -> list[MatchResultat]:

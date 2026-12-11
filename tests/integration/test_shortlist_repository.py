@@ -124,3 +124,17 @@ def test_databasen_afviser_samme_kandidat_to_gange_paa_en_shortlist(forbindelse)
             (str(shortlist.id), str(profil.konsulent_id)),
         )
     forbindelse.rollback()
+
+
+def test_aaben_shortlist_kan_findes_for_opgaven_men_ikke_en_godkendt(forbindelse):
+    repo = MySQLShortlistRepository(forbindelse)
+    profil = lav_profil()
+    shortlist = ny_shortlist(forbindelse, profil)
+    repo.gem(shortlist)
+
+    assert repo.hent_aaben_for_opgave(shortlist.opgave_id).id == shortlist.id
+
+    shortlist.godkend("searcher-1", {profil.konsulent_id}, TIDSPUNKT)
+    repo.gem(shortlist)
+
+    assert repo.hent_aaben_for_opgave(shortlist.opgave_id) is None

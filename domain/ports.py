@@ -33,6 +33,18 @@ class KonsulentProfilRepository(Protocol):
         ...
 
 
+class AktiveProfilerPort(Protocol):
+    """KandidatMatchs eneste adgang til konsulenterne.
+
+    KandidatMatch ser kun aktive profiler og kun det anonymiserede udsnit (I1), og kender
+    ikke KonsulentKatalogs tabeller (rapportens afsnit 4.1, løs kobling).
+    """
+
+    def aktive_profiler(self) -> list[AnonymiseretProfil]: ...
+
+    def aktive_ids(self, konsulent_ids: set[UUID]) -> set[UUID]: ...
+
+
 class OpgaveRepository(Protocol):
     def hent(self, opgave_id: UUID) -> Opgave | None: ...
 
@@ -41,6 +53,10 @@ class OpgaveRepository(Protocol):
 
 class ShortlistRepository(Protocol):
     def hent(self, shortlist_id: UUID) -> Shortlist | None: ...
+
+    def hent_aaben_for_opgave(self, opgave_id: UUID) -> Shortlist | None:
+        """Den åbne shortlist til opgaven, hvis der er en. Gør matchkaldet idempotent."""
+        ...
 
     def hent_aabne_med_kandidat(self, konsulent_id: UUID) -> list[Shortlist]:
         """Bruges af hændelseslæseren til at finde de shortlister, en profil står på."""
@@ -55,4 +71,7 @@ class ShortlistRepository(Protocol):
 
 
 class MatchScorerPort(Protocol):
+    # Gemmes på hver score og i MatchRangeringUdfoert, så et forslag kan spores til modellen.
+    model_version: str
+
     def score(self, kravprofil: OpgaveKravprofil, profil: AnonymiseretProfil) -> MatchScore: ...

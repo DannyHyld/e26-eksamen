@@ -9,6 +9,8 @@ from tests.unit.testdata import lav_kravprofil, lav_profil
 class StubScorer:
     """Giver en fast score pr. konsulent og husker, hvem der blev scoret."""
 
+    model_version = "stub-v1"
+
     def __init__(self, scores: dict) -> None:
         self.scores = scores
         self.scorede: list = []
@@ -52,3 +54,7 @@ def test_ingen_profiler_giver_en_tom_liste():
     resultater = MatchRankerService(StubScorer({})).ranger(lav_kravprofil("COBOL"), [])
 
     assert resultater == []
+
+
+def test_servicen_oplyser_modellens_version():
+    assert MatchRankerService(StubScorer({})).model_version == "stub-v1"
