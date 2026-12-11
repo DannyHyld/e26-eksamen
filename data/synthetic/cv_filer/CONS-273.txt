@@ -1,0 +1,25 @@
+Testkonsulent 273
+Mail: konsulent273@example.com | Telefon: +45 00 00 02 73 | Testvej 273, 0000 Testby
+
+Om konsulenten
+Testkonsulent 273 er cloudingeniør med seks års erfaring fra banksektoren fra 2020 til 2026. Konsulenten bygger, koder og driver stabile platforms- og afviklingsmiljøer i tæt samarbejde med udviklingshold og driftsorganisation.
+
+Teknisk profil
+- Kubernetes: 6 års praktisk kodning og drift (2020 til 2026)
+- Azure: 5 års udvikling og vedligeholdelse (2021 til 2026)
+- AWS: 4 års opsætning, kodning og fejlretning (2022 til 2026)
+- Docker: 2 års arbejde med opbygning og vedligeholdelse (2020 til 2022)
+
+Erfaring i banksektoren
+
+Cloudingeniør, nordisk bank (2022 til 2026)
+* Skrev og vedligeholdt platformskonfiguration og automatisering til bankens driftskritiske miljøer på Kubernetes.
+* Udviklede, fejlrettede og optimerede opsætninger på tværs af både Azure og AWS i et flerplatforms-setup.
+* Samarbejdede dagligt med forretningsnære produkthold i Scrum og SAFe.
+
+Cloudingeniør, dansk pengeinstitut (2020 til 2022)
+* Programmerede og vedligeholdt pakning og afvikling af interne tjenester med Docker (to år) og Kubernetes.
+* Indførte fra 2021 løbende nye driftsmiljøer i Azure og stod for fejlfinding ved idriftsættelser.
+
+Uddannelse, sprog og sikkerhed
+Testkonsulent 273 er uddannet diplomingeniør i softwareteknologi (2020) og har kurser i ITIL og Scrum. Arbejder ubesværet på dansk og engelsk. Ingen sikkerhedsgodkendelse.

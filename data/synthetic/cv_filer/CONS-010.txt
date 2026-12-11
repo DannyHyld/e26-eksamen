@@ -1,0 +1,21 @@
+Testkonsulent 010
+konsulent010@example.com | +45 00 00 00 10 | Testvej 10, 0000 Testby
+
+Kompetenceoversigt
+* Rolle: Cloudingeniør i detailbranchen, 16 år (2010 til 2026)
+* Azure: 16 år
+* AWS: 13 år
+* Kubernetes: 13 år
+* Arbejdsform: Scrum, agil leverance og ITIL
+* Sprog: Dansk og engelsk
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
+
+Sammenhængende erfaring fra detailhandlen
+Testkonsulent 010 har gennem seksten år arbejdet praktisk med drift, udvikling og automatisering af skyplatforme for store aktører i detailsektoren. Helt fra 2010 til 2026 udviklede, programmerede og vedligeholdt konsulenten driftsmiljøer og skalerbare tjenester i Azure til både e-handel, lagerstyring og kasseintegrationer.
+
+Fra 2013 til 2026, altså i tretten år, skrev og fejlrettede Testkonsulent 010 produktionsløsninger i AWS for at understøtte høj belastning under kampagner og sæsonudsving. I samme trettenårige periode udviklede og vedligeholdt konsulenten driftsklare klynger og udrulningsrutiner i Kubernetes, hvor stabilitet under spidsbelastning og hurtig fejlretning var afgørende for forretningen.
+
+Arbejdet har hele vejen igennem fundet sted i tværfaglige leveranceteams sammen med produktledere, testere og forretningsansvarlige. Ud over den praktiske udvikling har konsulenten bidraget til oplæring af nye kolleger og løbende forbedring af overvågning og hændelseshåndtering efter ITIL.
+
+Uddannelse
+B.Sc. i softwareingeniørvidenskab samt løbende kurser i Scrum og driftsstabilitet.

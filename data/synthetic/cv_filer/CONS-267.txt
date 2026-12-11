@@ -1,0 +1,14 @@
+Testkonsulent 267
+Mail: konsulent267@example.com | Tlf.: +45 00 00 02 67 | Adresse: Testvej 267, 0000 Testby
+
+Kort om konsulenten
+Testkonsulent 267 er en erfaren IT-projektleder med 14 års samlet ledelse af tekniske programmer: 13 år i den offentlige sektor og et år i medicinalbranchen (pharma). Konsulentens styrke ligger i sikker styring af tidsplaner, budgetter, risici og interessenter uden selv at kode eller tegne tekniske løsninger.
+
+Projektledelse i den offentlige sektor (2013 til 2026)
+Gennem tretten år hos statslige og kommunale myndigheder har Testkonsulent 267 ledet en lang række sikkerheds- og moderniseringsinitiativer. I fem år havde konsulenten projekt- og budgetansvaret for etablering og indfasning af SIEM-løsninger på tværs af flere styrelser. Derudover styrede vedkommende i fire år et tværgående program omkring Zero Trust samt i fire år arbejdet med at organisere og lede efterlevelsen af NIS2. Endelig koordinerede og ledte konsulenten i to år en udrulning af IAM med fokus på leverandørstyring, forretningsforankring og overdragelse til drift.
+
+Tidligere ledelsesopgave i pharma (2012 til 2013)
+Før skiftet til det offentlige fungerede konsulenten i et år som projektleder i pharma-branchen. Her styrede vedkommende et etårigt leveranceprojekt omkring Kubernetes med ansvar for milepæle, koordinering mellem forretning og eksterne leverandører samt afrapportering til styregruppen.
+
+Metoder og formelle oplysninger
+Certificeret i PRINCE2 og SAFe samt efteruddannet i forandringsledelse og offentlige udbud. Uddannet cand.merc.it. Taler og skriver både dansk og engelsk på højt niveau. Konsulenten er sikkerhedsgodkendt.

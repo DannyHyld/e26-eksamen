@@ -1,0 +1,19 @@
+Testkonsulent 169
+konsulent169@example.com | +45 00 00 01 69 | Testvej 169, 0000 Testby
+
+Resumé
+Testkonsulent 169 har i femten år fra 2011 til 2026 arbejdet som IT-projektleder i pharmabranchen. Fokus i de seneste år har været ledelse af sikkerheds- og complianceprogrammer, hvor tekniske teams, ledelse og eksterne revisorer skal spille sammen under faste tidsrammer og budgetter.
+
+Udvalgte projektledelsesopgaver
+
+1. Efterlevelses- og certificeringsprogram i international lægemiddelvirksomhed (2024 til 2026)
+Ledte gennem to år arbejdet med at forberede organisationen på kravene i ISO 27001. Havde ansvaret for projektplan, risikostyring, ledelsesrapportering og koordinering af dokumentation på tværs af drift og kvalitetssikring.
+
+2. Regulatorisk sikkerhedsprogram og overvågningsløft (2023 til 2026)
+Styrede i tre år virksomhedens indsats omkring NIS2 samt et parallelt leveranceforløb for etablering og driftsoverdragelse af SIEM. Testkonsulent 169 koordinerede eksterne leverandører, budgetopfølgning og samarbejde med koncernens sikkerhedsudvalg, så rapporteringskrav og beredskabsplaner blev klar til tiden.
+
+3. Langsigtet modernisering af adgangs- og sikkerhedsmodel (2021 til 2026)
+Var i fem år program- og projektleder for indførelsen af Zero Trust på tværs af forsknings- og produktionsenheder. Ansvaret dækkede milepælsstyring, interessenthåndtering og forandringsledelse. I perioden 2011 til 2021 styrede konsulenten desuden en række interne IT-projekter inden for produktionsstøtte og forretningsprocesser i pharmabranchen.
+
+Rammer og formalia
+Certificeret i PRINCE2, ITIL og SAFe. Arbejder dagligt på dansk og engelsk. Sikkerhedsgodkendt.

@@ -1,0 +1,21 @@
+Testkonsulent 230
+Adresse: Testvej 230, 0000 Testby
+Telefon: +45 00 00 02 30
+Mail: konsulent230@example.com
+
+OVERBLIK
+Rolle: Sikkerheds- og IT-arkitekt i ti år (2016 til 2026)
+Sektor: Medicinalindustri (pharma)
+Kompetencer med årsangivelse: NIS2 (9 år), IAM (9 år), ISO 27001 (6 år), Zero Trust (6 år)
+Sprog: Dansk i skrift og tale
+Godkendelse: Sikkerhedsgodkendt
+
+ARKITEKTERFARING I PHARMA
+Testkonsulent 230 har i et årti tegnet sikkerhedsarkitektur for danske medicinalvirksomheder, hvor høje krav til informationssikkerhed, dokumentation og produktionsstabilitet er afgørende.
+
+Fra 2020 til 2026 var konsulenten ledende arkitekt for virksomhedens informationssikkerhedsmodel. Testkonsulent 230 designede kontrolrammer og ledelsesprocesser efter ISO 27001 gennem seks år og fastlagde samtidig en samlet Zero Trust-arkitektur for segmentering og adgangskontrol over de samme seks år. Sideløbende har vedkommende siden 2017, i alt ni år, designet identitets- og rettighedsstrukturer inden for IAM samt udarbejdet arkitekturkrav og modenhedsplaner rettet mod NIS2 (ni år, fra forberedende EU-sikkerhedskrav til fuld efterlevelse).
+
+Fra 2016 til 2020 bestod arbejdet i at tegne overordnede sikkerhedsprincipper for forsknings- og produktionsmiljøer, gennemføre arkitekturreviews og sparre med compliance, intern revision og driftsorganisationen.
+
+METODE OG UDDANNELSE
+Uddannet civilingeniør i IT og certificeret i TOGAF samt ITIL. Har stor erfaring med risikovurderinger, arkitekturboards og tæt samarbejde med topledelse og fagspecialister.

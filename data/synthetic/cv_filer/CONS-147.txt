@@ -1,0 +1,21 @@
+Testkonsulent 147
+Mail: konsulent147@example.com | Tlf: +45 00 00 01 47 | Adresse: Testvej 147, 0000 Testby
+
+PROFIL
+Testkonsulent 147 er sikkerhedsspecialist med tolv års erfaring i pharma og et års tidligere erfaring i banksektoren. Fokus er at designe sikkerhedsløsninger, tekniske principper og styringsrammer, som holder til revision og praktisk drift.
+
+KOMPETENCEOVERBLIK
+* SIEM: tolv år i pharma (2014 til 2026)
+* Zero Trust: elleve år i pharma (2015 til 2026)
+* NIS2: ti år i pharma (2016 til 2026)
+* ISO 27001: otte år i pharma (2018 til 2026)
+* JCL: et år i bank (2013 til 2014)
+
+ERFARING I PHARMA (2014 TIL 2026)
+Som sikkerhedsspecialist gennem tolv år i medicinalvirksomheder har Testkonsulent 147 tegnet løsninger for sikkerhedsovervågning og hændelseshåndtering omkring SIEM helt fra 2014. Siden 2015 designede konsulenten virksomhedens arkitektur for Zero Trust med tydelig opdeling mellem kontormiljøer og produktionsnetværk. Fra 2016 fastlagde konsulenten krav og tekniske kontroller rettet mod beredskab og leverandørsikkerhed inden for NIS2 rammen, og fra 2018 til 2026 var konsulenten arkitekt for sammenhængen mellem tekniske kontroller og ledelsessystemet under ISO 27001. Samarbejdet foregik løbende med driftsorganisationen, kvalitetssikring og interne revisorer.
+
+ERFARING I BANK (2013 TIL 2014)
+I et enkelt år før skiftet til pharma arbejdede konsulenten som sikkerhedsspecialist i en større bank. Her designede og fastlagde konsulenten sikkerhedskontroller og adgangsprincipper omkring batchkørsler baseret på JCL i samarbejde med bankens driftsgruppe.
+
+UDDANNELSE OG FORMELLE FORHOLD
+Certificeret i TOGAF og ITIL. Sprog: dansk og engelsk. Konsulenten er sikkerhedsgodkendt.

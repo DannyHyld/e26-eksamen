@@ -1,0 +1,10 @@
+Testkonsulent 184
+Testvej 184, 0000 Testby | +45 00 00 01 84 | konsulent184@example.com
+
+Gennem atten år i branchen har Testkonsulent 184 opbygget en tung teknisk profil som softwareudvikler, primært i banksektoren og tidligere i detailhandlen. Konsulenten er vant til komplekse forretningsmiljøer og har ofte haft en synlig stemme over for forretningen, herunder ved at deltage i styregruppemøder, hvor tidsplaner, risici og tekniske afhængigheder blev gennemgået med ledelsen. Selve hverdagen har dog altid været forankret i koden.
+
+Fra 2011 til 2026 har Testkonsulent 184 arbejdet femten år som udvikler i banksektoren hos to større danske pengeinstitutter. I de første par år blev fundamentet lagt på kernebankens afviklingsmiljø, og fra 2013 til 2026, altså tretten år, har konsulenten programmeret, vedligeholdt og fejlrettet kritiske kørsler under z/OS. Siden 2015 og frem til 2026 har arbejdet desuden omfattet elleve års intensiv kodning i COBOL samt elleve års udvikling og optimering op mod DB2, især på betalingsafvikling, udlån og lovpligtig indberetning. Fra 2022 til 2026, gennem fire år, har opgaven også indbefattet udvikling af nye integrationstjenester i Azure, hvor gamle bankfunktioner blev koblet op mod moderne kundekanaler. Under disse større moderniseringer deltog konsulenten jævnligt i styregruppemøder for at forklare tekniske flaskehalse, mens den daglige opgave forblev at skrive, teste og rette kode i COBOL, DB2, z/OS og Azure efter Scrum og ITIL-retningslinjer.
+
+Inden bankkarrieren arbejdede konsulenten tre år som udvikler i detailbranchen fra 2008 til 2011. Her udviklede vedkommende lager- og kassefunktioner for en dansk butikskæde og brugte to år fra 2009 til 2011 på at skrive og vedligeholde databaseløsninger i MySQL.
+
+Uddannet datamatiker med løbende efteruddannelse i agil leverance og kvalitetssikring. Arbejder på dansk og engelsk. Ingen sikkerhedsgodkendelse.

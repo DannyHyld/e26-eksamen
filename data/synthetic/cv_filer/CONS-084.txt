@@ -1,0 +1,18 @@
+Testkonsulent 084
+konsulent084@example.com
++45 00 00 00 84
+Testvej 84, 0000 Testby
+
+ERFARINGSBESKRIVELSE
+Testkonsulent 084 har arbejdet som dataingeniør i den offentlige sektor i syv år, fra 2019 til 2026. Rollen har kombineret tæt daglig dialog med forretningen med dyb praktisk udvikling af dataplatforme og ledelsesrapportering. Undervejs har konsulenten løbende deltaget i styregruppemøder, præsenteret fremdrift for kontorchefer og sparret med projektledere om prioritering i Scrum-sprints.
+
+Offentlig styrelse (2023 til 2026)
+Som erfaren dataingeniør skrev Testkonsulent 084 datatransformationer og tests i dbt (samlet fire års praktisk kodning fra 2022 til 2026) og programmerede dataudtræk samt automatiserede indlæsningsscripts i Python gennem tre år (2023 til 2026). Sideløbende vedligeholdt og fejlrettede konsulenten komplekse datamodeller i SQL samt udviklede interaktive rapporter og beregningslag i Power BI til budgetopfølgning og sagsstatistik. På trods af fast deltagelse i styregruppemøder lå hovedopgaven hver dag i selv at kode, fejlrette og optimere løsningerne.
+
+Kommunalt datafællesskab (2019 til 2023)
+Udviklede og vedligeholdt tabeller, visninger og indlæsningsrutiner i SQL (i alt seks års udviklingserfaring fra 2020 til 2026). Fra 2021 til 2026, svarende til fem år, byggede og vedligeholdt konsulenten ligeledes rapporteringsløsninger i Power BI til fagchefer og analytikere. Fra 2022 påbegyndte vedkommende arbejdet med at kode modulære transformationer i dbt og dokumentere datakvalitet for forretningen.
+
+UDDANNELSE OG FORMELLE FORHOLD
+Bachelor i softwareudvikling og kurser i agil leverance samt datakvalitet i offentlig forvaltning.
+Sprog: Dansk (modersmål) og engelsk (flydende).
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

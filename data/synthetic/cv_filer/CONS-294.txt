@@ -1,0 +1,25 @@
+Testkonsulent 294
+Mail: konsulent294@example.com
+Telefon: +45 00 00 02 94
+Adresse: Testvej 294, 0000 Testby
+
+Profil
+Testkonsulent 294 er en rutineret IT-projektleder med ni års erfaring i den offentlige sektor fra 2017 til 2026. Konsulenten styrer komplekse drifts- og moderniseringsforløb med fast hånd om budget, tidsplan, udbudsopfølgning og styregrupperapportering.
+
+Tidslinje over projekter i det offentlige
+2021 til 2026: Projektleder for stabilitets- og driftsprogram i statslig styrelse
+Ledte gennem fem år koordineringen af leverancer, ændringshåndtering og testforløb for kritiske transaktionsløsninger i CICS. Havde samlet budgetansvar og styrede dialogen mellem interne fagkontorer og eksterne leverandører.
+
+2019 til 2023: Leveranceleder for automatisering af batchkørsler
+Styrede i fire år planlægning, risikostyring og produktionssætning i et omfattende projekt omkring omlægning af køreplaner i JCL.
+
+2018 til 2021: Projektleder for datakvalitet og arkivoprydning
+Koordinerede over tre år samarbejdet mellem forretningsansvarlige og driftsfolk i et offentligt projekt med fokus på oprydning og opgradering omkring DB2.
+
+2017 til 2019: Projektleder for lovtilpasning i kommunalt fagsystem
+Var i to år ansvarlig for tidsplan, interessentinddragelse og godkendelsesforløb ved lovændringer i eksisterende systemer baseret på COBOL.
+
+Metoder og formalia
+Testkonsulent 294 er certificeret i PRINCE2, ITIL og SAFe.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

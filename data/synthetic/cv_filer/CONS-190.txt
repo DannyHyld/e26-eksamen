@@ -1,0 +1,28 @@
+Testkonsulent 190
+Mail: konsulent190@example.com
+Telefon: +45 00 00 01 90
+Adresse: Testvej 190, 0000 Testby
+
+PROFIL
+Sikkerhedsgodkendt it-sikkerhedsspecialist med ti års samlet erfaring fordelt på ni år i banksektoren (2017 til 2026) og ét år i den offentlige sektor (2016 til 2017). Testkonsulent 190 arbejder udelukkende med at designe, fastlægge og gennemføre modstandsdygtige sikkerhedsløsninger på tværs af forretning og teknik.
+
+ERFARING (NYESTE FØRST)
+
+2017 til 2026: It-sikkerhedsspecialist, nordisk bankkoncern (bank)
+  * Fastlagde fra 2017 bankens overordnede arkitektur for Zero Trust (ni års erfaring) med fokus på identitetskontrol, netværkssegmentering og mindste rettighedsprincip.
+  * Designede fra 2019 styrings- og kontrolrammer til efterlevelse af NIS2 (syv års erfaring), herunder risikovurderinger og krav til kritiske leverandører.
+  * Var fra 2021 arkitekt for indretning og videreudvikling af bankens SIEM-opsætning (fem års erfaring), hvor logkilder, alarmkriterier og eskalering blev tegnet i samarbejde med sikkerhedsdriften.
+  * Sparrede løbende med direktion, compliance og revision i agile leveranceforløb.
+
+2016 til 2017: Sikkerhedsspecialist, statslig myndighed (offentlig)
+  * Testkonsulent 190 designede i ét år roller, adgangsmodeller og sikkerhedskontroller til et offentligt økonomisystem på SAP S/4HANA.
+  * Udarbejdede dokumentation til intern revision og koordinerede sikkerhedsgodkendelser med projektets interessenter.
+
+OVERSIGT OVER TEKNOLOGIER OG ÅR
+* Zero Trust: 9 år (bank)
+* NIS2: 7 år (bank)
+* SIEM: 5 år (bank)
+* SAP S/4HANA: 1 år (offentlig)
+
+UDDANNELSE, SPROG OG SIKKERHEDSGODKENDELSE
+Uddannet cand.merc.(it) med kurser i ITIL og risikostyring. Arbejder flydende på dansk og engelsk. Har aktiv sikkerhedsgodkendelse.

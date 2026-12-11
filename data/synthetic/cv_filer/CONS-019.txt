@@ -1,0 +1,13 @@
+Testkonsulent 019
+Adresse: Testvej 19, 0000 Testby | Mail: konsulent019@example.com | Tlf.: +45 00 00 00 19
+
+Testkonsulent 019 har i to år, fra 2024 til 2026, arbejdet som it-projektleder i den offentlige sektor. Gennem de to år har konsulenten ledet og koordineret agile udviklingsforløb for offentlige webtjenester og fagsystemer, hvor den tekniske leverance har omfattet komponenter i MySQL, Java, Flask og Python. Rollen har hele tiden været ren projektledelse med ansvar for planlægning, økonomi og interessenter, mens udviklingsteamet stod for selve implementeringen.
+
+Centrale ansvarsområder gennem de to år
+* Ledte daglig koordinering og sprintleverancer i projekter baseret på Flask og Python (begge med to års projektledererfaring).
+* Var ansvarlig for milepæle, risikostyring og budgetansvar i leverancer, hvor kernen bestod af Java og databaser i MySQL (begge med to års projektledererfaring).
+* Styrede dialogen mellem offentlige produktejere, jurister, testere og eksterne leverandører frem mod godkendt idriftsættelse.
+* Udarbejdede beslutningsoplæg til styregrupper og sikrede dokumentation til driftsorganisationen.
+
+Uddannelse, kurser og formalia
+Kandidat i digital forretningsudvikling. Gennemført kurser i Scrum, PRINCE2 og offentlig udbudsstyring. Testkonsulent 019 taler og skriver både dansk og engelsk. Ikke sikkerhedsgodkendt.

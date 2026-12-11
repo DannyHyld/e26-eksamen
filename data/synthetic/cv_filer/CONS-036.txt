@@ -1,0 +1,18 @@
+Testkonsulent 036
+Mail: konsulent036@example.com
+Telefon: +45 00 00 00 36
+Adresse: Testvej 36, 0000 Testby
+
+SAMMENFATNING
+Løsningsarkitekt med to års målrettet erfaring i detailhandlen fra 2024 til 2026. Testkonsulent 036 omsætter forretningsbehov fra indkøb, logistik og økonomi til gennemarbejdede systemdesigns og klare arkitekturbeslutninger.
+
+ARKITEKTUROPGAVER I DETAILHANDLEN (2024 TIL 2026)
+Hos en større dansk detailvirksomhed har Testkonsulent 036 i to år været arkitekt for moderniseringen af virksomhedens forretningssystemer omkring SAP S/4HANA. Arbejdet har omfattet at tegne løsningen for sammenhængende vareflow og økonomiprocesser i SAP S/4HANA, fastlægge designprincipper for brugervenlige arbejdsgange i Fiori gennem hele den toårige periode samt designe specifikationer og udvidelsesmodeller for tilpasninger i ABAP i to år.
+
+I hverdagen har opgaven bestået i at afholde workshops med forretningsansvarlige, dokumentere integrations- og løsningsdesigns og gennemgå tekniske løsningsforslag med eksterne leverandører, så standardfunktionalitet prioriteres over unødige tilretninger.
+
+UDDANNELSE OG KURSER
+Cand.merc.(it) samt gennemførte kurser i TOGAF, Scrum og agil leverance.
+
+SPROG OG GODKENDELSER
+Arbejdssprog er dansk i skrift og tale. Ikke sikkerhedsgodkendt.

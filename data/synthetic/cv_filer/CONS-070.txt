@@ -1,0 +1,20 @@
+Testkonsulent 070
+Mail: konsulent070@example.com | Tlf.: +45 00 00 00 70 | Adresse: Testvej 70, 0000 Testby
+
+ROLLEPROFIL
+Cloud-ingeniør med to års praktisk erfaring fra banksektoren i perioden 2024 til 2026. Testkonsulent 070 arbejder struktureret med at kode, opbygge og vedligeholde sikre driftsmiljøer i tæt samarbejde med bankens øvrige it-teams.
+
+TEKNISK VÆRKTØJSKASSE (2 ÅRS ERFARING HVER)
+* AWS: Opsætning, vedligeholdelse og fejlretning af cloud-tjenester (2024 til 2026).
+* Terraform: Skrivning og opdatering af moduler til automatiseret klargøring af miljøer (2024 til 2026).
+* Kubernetes: Konfiguration, fejlfinding og løbende vedligeholdelse af containerklynger (2024 til 2026).
+* Azure: Implementering og vedligeholdelse af bankens kerneplatforme og testmiljøer (2024 til 2026).
+
+PROJEKTER I BANKVERDENEN
+* Platformskonsolidering (2025 til 2026): Kodede infrastrukturdefinitioner i Terraform, vedligeholdt driftsmiljøer i både AWS og Azure samt fejlrettede udrulninger i Kubernetes for et internt bankteam.
+* Etablering af test- og udviklingsmiljøer (2024 til 2025): Udviklede automatiserede klargøringsforløb på tværs af Azure og AWS med Terraform og Kubernetes efter faste Scrum-ritualer.
+
+KURSER, SPROG OG SIKKERHED
+Har gennemført kurser i Scrum, ITIL og agil arbejdsform.
+Sprog: Dansk.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

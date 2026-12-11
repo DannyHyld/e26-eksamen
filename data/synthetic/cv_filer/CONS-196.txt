@@ -1,0 +1,20 @@
+Testkonsulent 196
+Adresse: Testvej 196, 0000 Testby
+Telefon: +45 00 00 01 96
+E-mail: konsulent196@example.com
+
+FOKUSOMRÅDE
+Løsningsarkitekt med to års erfaring fra banksektoren i perioden 2024 til 2026. Testkonsulent 196 hjælper bankens forretningsområder og udviklingsteams med at tegne overskuelige applikations- og dataarkitekturer, der lever op til interne krav om stabilitet, sporbarhed og vedligeholdelse.
+
+ARKITEKTUROPGAVER I BANKSEKTOREN
+* 2024 til 2026 (to år): Fastlagde løsningsarkitektur for analyse- og sagsunderstøttende systemer baseret på Python samt tilhørende databasestrukturer i MySQL. Udarbejdede principper for datadeling, snitfladedokumentation og levetidsstyring.
+* 2025 til 2026 (ét år): Var arkitekt for nye webtjenester i Flask og tegnede samtidig integrationsarkitektur for kernetjenester bygget på .NET. Sikrede ensartede mønstre for fejlhåndtering, logning og overdragelse til drift, uden selv at indgå som fuldtidsudvikler.
+
+ARBEJDSFORM OG SAMARBEJDE
+Testkonsulent 196 arbejder tæt sammen med forretningsanalytikere, risikokoordinatorer og tekniske teamleads. Arbejdet følger arkitekturprincipper inspireret af TOGAF og understøtter agile Scrum-teams med afklarede beslutningsoplæg før opstart af nye leverancer.
+
+UDDANNELSE, SPROG OG GODKENDELSER
+* Kandidatgrad i datalogi og økonomi
+* Introduktionskursus i TOGAF og Scrum
+* Sprog: Dansk og engelsk i skrift og tale
+* Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse

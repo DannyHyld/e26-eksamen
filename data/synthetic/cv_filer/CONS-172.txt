@@ -1,0 +1,13 @@
+Testkonsulent 172
+Mail: konsulent172@example.com | Telefon: +45 00 00 01 72 | Testvej 172, 0000 Testby
+
+Testkonsulent 172 har arbejdet som projektleder i den offentlige sektor i syv år, fra 2019 til 2026. Fokus ligger på sikkerhedsdrevne forandringsprojekter, hvor ledelse, borgervendte kontorer og tekniske leverandører skal koordineres med klare leverancer og realistiske tidsplaner.
+
+Udvalgte ansvarsområder og leverancer:
+* Styrer siden 2021, i alt fem år, udrulning og forankring af IAM hos offentlige myndigheder, med ansvar for projektplan, leverandørkontrakter, uddannelse af administratorer og godkendelse i styregruppen.
+* Har gennem fem år fra 2021 til 2026 ledet tværgående initiativer omkring Zero Trust, hvor konsulenten koordinerede afhængigheder mellem driftskontorer, netværkshold og forretningsenheder samt holdt styr på budget og milepæle.
+* Har siden 2022, svarende til fire års praktisk styring, haft projektlederansvaret for kortlægning, handlingsplaner og myndighedsklarhed under NIS2 på tværs af flere offentlige institutioner.
+* Ledte fra 2019 til 2021 mindre moderniserings- og procesprojekter i kommunalt og statsligt regi med vægt på forandringsledelse og brugerinvolvering.
+* Anvender PRINCE2, Scrum og ITIL som faste styringsværktøjer, suppleret med kurser i offentlig udbudsstyring og risikohåndtering.
+
+Testkonsulent 172 kommunikerer sikkert på dansk og engelsk i både skrift og tale. Ingen sikkerhedsgodkendelse.

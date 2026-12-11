@@ -1,0 +1,19 @@
+Testkonsulent 156
+Mail: konsulent156@example.com
+Telefon: +45 00 00 01 56
+Adresse: Testvej 156, 0000 Testby
+
+PROFIL
+Testkonsulent 156 har fem års erfaring som udvikler i detailbranchen, fra 2021 til 2026. Fokus ligger på stabil udvikling, fejlretning og vedligeholdelse af forretningsnære funktioner, der hjælper butikker, indkøb og lager med hurtige arbejdsgange.
+
+UDVALGTE LEVERANCER I DETAILHANDLEN
+* SAP S/4HANA (fem år, 2021 til 2026): Udviklede og vedligeholdt forretningslogik og tilpasninger til varestyring, prissætning og ordreflow på tværs af detailkædens butikker. Deltog aktivt i fejlretning ved sæsonspidser og kampagner.
+* ABAP (to år, 2024 til 2026): Programmerede udvidelser, rapporter og datakontroller i ABAP samt rettede fejl i eksisterende kode efter opgraderinger og ændringer fra forretningen.
+* Fiori (et år, 2025 til 2026): Skrev og tilpassede brugergrænseflader i Fiori til lagerpersonale og butikschefer, så varemodtagelse og optælling kunne håndteres direkte på mobile enheder.
+
+METODER OG EFTERUDDANNELSE
+Testkonsulent 156 er vant til at arbejde i faste Scrum teams med sprintplanlægning, kodegennemgang og tæt dialog med produktejere. Har gennemført kurser i agil leverance og kvalitetssikring af kode.
+
+PRAKTISKE OPLYSNINGER
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

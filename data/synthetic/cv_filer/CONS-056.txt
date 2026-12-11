@@ -1,0 +1,15 @@
+Testkonsulent 056
+Mail: konsulent056@example.com
+Telefon: +45 00 00 00 56
+Adresse: Testvej 56, 0000 Testby
+
+Introduktion
+Testkonsulent 056 har siden 2019 arbejdet syv år som systemarkitekt i den offentlige sektor. Opgaven er at skabe overblik, fastlægge bæredygtige arkitekturbeslutninger og rådgive offentlige myndigheder om videreudvikling af forretningskritiske kernesystemer.
+
+Tre centrale ansvarsområder
+1. Transaktionsarkitektur i CICS: Seks års erfaring (2020 til 2026) med at designe stabile transaktionsforløb i CICS, fastlægge snitflader mellem myndigheders systemer og gennemgå tekniske løsningsforslag fra eksterne leverandører.
+2. Kørsels- og afviklingsdesign i JCL: Fem års erfaring (2021 til 2026) med at tegne sammenhængende strukturer og afhængighedsplaner for natlige og periodiske kørsler i JCL, så driftsafviklingen overholder faste tidsfrister.
+3. Løsningsdesign omkring COBOL: Fire års erfaring (2019 til 2023) som arkitekt for modernisering og opdeling af eksisterende offentlige fagsystemer bygget på COBOL, herunder dokumentation af forretningsregler og overdragelse til udviklingsteams.
+
+Formelle forhold
+Testkonsulent 056 arbejder struktureret efter TOGAF og ITIL og er vant til tæt samarbejde med styregrupper, forretningseksperter og driftsansvarlige. Har gennemført kurser i løsningsarkitektur og offentlig it-styring. Sprog: Dansk i skrift og tale. Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

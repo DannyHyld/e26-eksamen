@@ -1,0 +1,22 @@
+Testkonsulent 047
+Mail: konsulent047@example.com
+Telefon: +45 00 00 00 47
+Adresse: Testvej 47, 0000 Testby
+
+Teknisk profil
+Systemudvikler med lang og solid erfaring fra den offentlige sektor. Testkonsulent 047 trives med at skrive ren, vedligeholdelsesvenlig kode, fejlrette komplekse produktionssager og samarbejde direkte med sagsbehandlere og produktejere i agile teams.
+
+Samlet teknisk erfaring (kodning og vedligeholdelse)
+* MySQL: 10 år (2016 til 2026)
+* .NET: 9 år (2017 til 2026)
+* Python: 7 år (2019 til 2026)
+* Java: 7 år (2019 til 2026)
+* ABAP: 1 år (2015 til 2016)
+
+Opgavehistorik i den offentlige sektor
+Fra 2016 til 2026 har Testkonsulent 047 i ti år arbejdet som udvikler på flere store offentlige forvaltningssystemer. Opgaverne har spændt fra udvikling af nye borgervendte funktioner i .NET og Java til automatiseringsscripts og databehandling skrevet i Python. Samtidig har vedkommende gennem alle ti år vedligeholdt og optimeret databaseløsninger i MySQL samt stået for løbende fejlretning og teknisk dokumentation.
+
+Forud for dette arbejdede vedkommende i tre år som udvikler i den offentlige sektor fra 2013 til 2016. Her indgik et års praktisk kodning i ABAP i forbindelse med vedligeholdelse og tilpasning af et offentligt økonomisystem.
+
+Kurser, sprog og godkendelse
+Gennemførte kurser i Scrum, Kanban og testdrevet udvikling. Taler og skriver både dansk og engelsk. Ingen sikkerhedsgodkendelse.

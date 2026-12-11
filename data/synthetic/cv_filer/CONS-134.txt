@@ -1,0 +1,16 @@
+Testkonsulent 134
+Mail: konsulent134@example.com | Telefon: +45 00 00 01 34
+Adresse: Testvej 134, 0000 Testby
+
+KARRIEREFORLØB (KRONOLOGISK)
+
+2015 til 2018: Systemudvikler i den offentlige sektor
+Testkonsulent 134 startede i en offentlig it-organisation, hvor vedkommende i tre år udviklede, skrev og fejlrettede applikationskomponenter i tæt samarbejde med drifts- og forretningsteams. I det sidste år fra 2017 til 2018 programmerede og implementerede konsulenten konkrete sikkerhedsmekanismer og adgangskontroller efter principperne i Zero Trust, hvilket gav et års praktisk udviklererfaring med Zero Trust.
+
+2018 til 2026: Løsningsarkitekt i den offentlige sektor
+Fra 2018 skiftede Testkonsulent 134 til rollen som IT-arkitekt i den offentlige sektor, hvor konsulenten i otte år har tegnet løsninger, fastlagt tekniske standarder og designet skalerbare platforme. Siden 2018 har arbejdet omfattet otte års arkitekterfaring med Docker. Fra 2020 udvidede konsulenten ansvaret med seks års design og arkitektur for orkestrering i Kubernetes. I de seneste fem år fra 2021 til 2026 har Testkonsulent 134 været arkitekt for offentlige skyløsninger i AWS, og i fire år siden 2022 har vedkommende fastlagt arkitekturprincipper og modulstrukturer for infrastrukturstyring i Terraform.
+
+METODER, SPROG OG SIKKERHEDSGODKENDELSE
+Kurser i TOGAF, ITIL og agil leverance. Vant til at formidle arkitekturvalg til både styregrupper og udviklingsteams.
+Sprog: Dansk flydende i skrift og tale.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

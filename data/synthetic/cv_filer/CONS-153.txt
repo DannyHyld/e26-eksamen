@@ -1,0 +1,22 @@
+Testkonsulent 153
+Mail: konsulent153@example.com
+Telefon: +45 00 00 01 53
+Adresse: Testvej 153, 0000 Testby
+
+OM KONSULENTEN
+Testkonsulent 153 er softwareudvikler med to års erhvervserfaring i medicinalbranchen (2024 til 2026). Konsulenten har primært arbejdet i faste Scrum teams med at skrive, teste og vedligeholde interne applikationer til produktion og kvalitetssikring.
+
+PROJEKTER I PHARMA
+Udvikler, internt produktions- og prøvesystem (2024 til 2026)
+I to år programmerede Testkonsulent 153 nye funktioner og fejlrettede eksisterende moduler i både Java og .NET. Systemet understøttede daglig registrering fra produktionslinjer og lagrede alle data i MySQL, hvor konsulenten gennem begge år skrev databasestrukturer, vedligeholdt tabeller og rettede fejl i udtræk. Fra slutningen af 2025 til 2026 udviklede konsulenten desuden i et år mindre interne støtteværktøjer i Flask til hurtig opslag og validering i laboratoriet. Opgaverne omfattede kodegennemgang, teknisk dokumentation og løbende dialog med forretningsbrugere.
+
+VÆRKTØJSKASSE OG KURSER
+* Java: to år
+* .NET: to år
+* MySQL: to år
+* Flask: et år
+Kurser i Scrum, agil leverance og kvalitetssikring til regulerede miljøer.
+
+SPROG OG SIKKERHED
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

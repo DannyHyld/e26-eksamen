@@ -1,0 +1,21 @@
+Testkonsulent 023
+Mail: konsulent023@example.com
+Telefon: +45 00 00 00 23
+Adresse: Testvej 23, 0000 Testby
+
+OVERBLIK OVER KOMPETENCER
+- IT-arkitekt i 14 år inden for pharma, med ansvar for at designe og fastlægge dataplatforme og analysearkitektur.
+- Python: 11 års arkitekturerfaring i pharmabranchen.
+- Spark: 11 års erfaring med at tegne løsninger til storskala databehandling.
+- dbt: 11 års erfaring med at designe strukturerede datatransformationer og dokumentation.
+- Systemudvikler i 3 år i den offentlige sektor, herunder 2 års praktisk kodning i Java.
+
+KARRIEREFORLØB (KRONOLOGISK)
+Offentlig myndighed, 2009 til 2012 (Systemudvikler)
+Begyndte karrieren i den offentlige sektor gennem tre år. I to af årene programmerede og vedligeholdt konsulenten sagsbehandlingssystemer i Java, fejlrettede eksisterende moduler og arbejdede i et Scrum-team med faste udgivelser.
+
+Pharmavirksomhed, 2012 til 2026 (IT-arkitekt)
+I 14 år var Testkonsulent 023 arkitekt for virksomhedens centrale datamiljøer til forskning, produktion og myndighedsrapportering. Over 11 år designede og fastlagde Testkonsulent 023 den samlede arkitektur omkring Python, Spark og dbt, så forskningsdata kunne valideres ensartet og sporbarheden overholdt branchens strenge kvalitetskrav. Tegnede løsninger på tværs af flere forretningsområder og faciliterede arkitekturråd med udgangspunkt i TOGAF og SAFe.
+
+UDDANNELSE, SPROG OG SIKKERHED
+Kandidatgrad i datalogi samt kurser i TOGAF og kvalitetsstyring i regulerede miljøer. Arbejdssprog er udelukkende dansk. Ikke sikkerhedsgodkendt.

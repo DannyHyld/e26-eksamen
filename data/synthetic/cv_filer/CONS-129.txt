@@ -1,0 +1,12 @@
+Testkonsulent 129
+Testvej 129, 0000 Testby | +45 00 00 01 29 | konsulent129@example.com
+
+Testkonsulent 129 har arbejdet som systemudvikler i den offentlige sektor i elleve år, fra 2015 til 2026. Arbejdsformen har hele vejen igennem været hænderne nede i koden, hvor opgaverne spænder fra nyudvikling og ændringsopgaver til dybdegående fejlretning og løbende vedligeholdelse af store offentlige kernesystemer.
+
+Siden 2016 har Testkonsulent 129 haft ti års daglig kodnings- og vedligeholdelseserfaring med både DB2 og z/OS. Konsulenten har skrevet og optimeret databasekald og programlogik op mod DB2 samt programmeret og fejlrettet driftskritiske kørsler på z/OS for statslige og kommunale institutioner. Fra 2019 og frem til i dag er der desuden opbygget syv års praktisk erfaring med JCL, hvor vedkommende har skrevet, tilrettet og vedligeholdt omfattende batchjob og natlige kørselskæder med høje krav til præcision og rettidig leverance. I det første år fra 2015 til 2016 deltog konsulenten i vedligeholdelse og test i offentlige fagsystemer, inden ansvaret hurtigt blev udvidet til kerneplatformen.
+
+Samarbejdet med sagsbehandlere, testspecialister og driftsfolk er en naturlig del af hverdagen, ofte organiseret efter Scrum og ITIL.
+
+* Kurser: Agil leverance, Scrum og teknisk kvalitetssikring
+* Sprog: Dansk og engelsk på højt niveau
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt

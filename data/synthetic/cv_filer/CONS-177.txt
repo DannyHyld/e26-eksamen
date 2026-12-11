@@ -1,0 +1,17 @@
+Testkonsulent 177
+konsulent177@example.com | +45 00 00 01 77 | Testvej 177, 0000 Testby
+
+Kort profil
+Testkonsulent 177 er projektleder med otte års praktisk erfaring fra detailbranchen. Konsulenten specialiserer sig i at lede forretningsnære data- og rapporteringsprojekter, hvor ledelsesinformation, indkøbsdata og butikstal skal omsættes til brugbare beslutningsgrundlag inden for aftalt tid og økonomi.
+
+Erfaring og nøgletal
+* Projektledelse i detailhandlen: otte års erfaring med styring af tværgående projekter, budgetansvar og tæt interessenthåndtering.
+* Power BI: tre års erfaring med at lede udrulning af ledelsesrapportering, forretningsforankring og brugeradoption på tværs af butikschefer og hovedkontor.
+* dbt: tre års projektledelse af leverancer, hvor datateams strukturerede og kvalitetssikrede datamodeller i dbt til salg og lager.
+* SQL: to års koordinering af dataudtræk, kravspecifikationer og testforløb omkring eksisterende datakilder baseret på SQL.
+
+Udvalgte leverancer
+Hos en landsdækkende detailvirksomhed styrede Testkonsulent 177 et samlet rapporteringsprogram, der forenede salgs- og lagerdata på tværs af kædens afdelinger. Rollen omfattede planlægning af iterationer efter Scrum, prioritering sammen med produktejere og opfølgning på leverancer fra de tekniske specialister omkring Power BI, dbt og SQL. Tidligere ledede konsulenten projekter inden for sortimentsstyring, kampagneplanlægning og butiksprocesser med brug af PRINCE2 og agil leverance.
+
+Sprog og sikkerhed
+Dansk og engelsk på forhandlingsniveau. Ikke sikkerhedsgodkendt.

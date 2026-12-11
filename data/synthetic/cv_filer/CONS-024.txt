@@ -1,0 +1,15 @@
+Testkonsulent 024
+Adresse: Testvej 24, 0000 Testby | Telefon: +45 00 00 00 24 | Mail: konsulent024@example.com
+
+PRÆSENTATION
+Testkonsulent 024 har 14 års erfaring som systemudvikler i den offentlige sektor. Gennem karrieren har arbejdet kombineret dyb teknisk vedligeholdelse med tæt dialog med forretning, sagsbehandlere og ledelse. Konsulenten har ofte fungeret som teknisk sparringspartner i forløb med mange interessenter og deltog i styregruppemøder for at afklare tekniske afhængigheder og tidsplaner, mens hovedopgaven i dagligdagen altid har været selve udviklingsarbejdet.
+
+UDVALGTE OPGAVER I DEN OFFENTLIGE SEKTOR
+Nationalt register og udbetalingssystem, otte år
+I et stort offentligt moderniserings- og driftsteam skrev, vedligeholdt og fejlrettede Testkonsulent 024 forretningskritisk kode i COBOL gennem hele perioden, som en del af sine samlede 14 års praktiske kodning i COBOL. På samme opgave programmerede konsulenten online-transaktioner i CICS og vedligeholdt databaselogik i DB2. Deltog løbende i styregruppemøder og koordinerede testforløb sammen med forretningsejere efter faste ITIL-processer.
+
+Offentlig styrelse, seks år
+Udviklede nye beregningsmoduler og fejlrettede eksisterende batchprogrammer i COBOL gennem seks år. Arbejdede fire år med at programmere og optimere brugervendte transaktioner i CICS, hvilket samlet giver 12 års kodning med CICS, samt to år med at skrive og tilpasse dataadgang mod DB2, som sammen med den senere opgave giver 10 års praktisk udviklingserfaring med DB2.
+
+KURSER OG PRAKTISKE OPLYSNINGER
+Kurser i agil leverance, Scrum og offentlig sagsbehandling. Behersker både dansk og engelsk i skrift og tale. Konsulenten er sikkerhedsgodkendt.

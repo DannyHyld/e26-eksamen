@@ -1,0 +1,10 @@
+Testkonsulent 255
+Mail: konsulent255@example.com
+Telefon: +45 00 00 02 55
+Adresse: Testvej 255, 0000 Testby
+
+Testkonsulent 255 har fire års erfaring som systemudvikler i den offentlige sektor fra 2022 til 2026. I det daglige samarbejde med forretningen har konsulenten flere gange deltaget i styregruppemøder for at besvare tekniske spørgsmål og udarbejdet korte statusnotater til projektledelsen, mens selve hovedopgaven gennem hele ansættelsen har været praktisk programmering, fejlretning og løbende vedligeholdelse af offentlige fagsystemer.
+
+Fra 2023 til 2026, svarende til tre år, har Testkonsulent 255 udviklet, vedligeholdt og fejlrettet programmoduler på z/OS, hvor driftsstabilitet og præcis overholdelse af offentlige tidsfrister er helt afgørende. Gennem to år fra 2024 til 2026 skrev og tilpassede konsulenten desuden batchkørsler og jobstyring i JCL, så daglige og månedlige opdateringer af borgerdata afvikles uden fejl. I det seneste et år fra 2025 til 2026 har konsulenten programmeret og fejlrettet dataudtræk samt programopslag mod DB2 i tæt dialog med holdets øvrige udviklere og testere.
+
+Arbejdet foregår i et agilt team organiseret efter Scrum med faste ændringsgange efter ITIL. Testkonsulent 255 har gennemført kurser i agil leverance og struktureret fejlfinding, taler og skriver dansk og engelsk flydende og er sikkerhedsgodkendt.

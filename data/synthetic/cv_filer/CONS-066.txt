@@ -1,0 +1,21 @@
+Testkonsulent 066
+Mail: konsulent066@example.com | Telefon: +45 00 00 00 66 | Adresse: Testvej 66, 0000 Testby
+
+KORT OM MIG
+Data- og løsningsarkitekt med to års målrettet erfaring fra banksektoren i perioden 2024 til 2026. Testkonsulent 066 trives i krydsfeltet mellem forretningens rapporteringsbehov og holdbare tekniske designs, hvor gennemsigtighed, datakvalitet og klar ansvarsfordeling er i centrum.
+
+ARKITEKTUROPGAVER I BANKSEKTOREN (2024 TIL 2026)
+Hos et større pengeinstitut har rollen gennem to år omfattet arkitekturarbejde på tværs af data- og analyseområdet:
+* Designede datamodeller og semantiske lag til ledelsesrapportering i Power BI (to års erfaring).
+* Fastlagde databasestrukturer, adgangsmønstre og forespørgselsstandarder baseret på SQL (to års erfaring).
+* Tegnede lagdelte transformationsarkitekturer og navngivningskonventioner i dbt (to års erfaring).
+* Var arkitekt for modulære analyse- og beregningsflows bygget omkring Python (to års erfaring).
+
+Arbejdet har indebåret tætte workshops med risikostyring, økonomi og it-drift for at sikre, at arkitekturbeslutninger kunne omsættes direkte af udviklingsteams i faste Scrum-forløb.
+
+UDDANNELSE OG METODER
+Videregående it-uddannelse suppleret med kurser i TOGAF, agil leverance og datagovernance i finansielle virksomheder.
+
+ØVRIGE OPLYSNINGER
+Sprog: Flydende på dansk og engelsk.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

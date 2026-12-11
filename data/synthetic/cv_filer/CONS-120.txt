@@ -1,0 +1,18 @@
+Testkonsulent 120
+konsulent120@example.com | +45 00 00 01 20 | Testvej 120, 0000 Testby
+
+OM PROFILEN
+Softwareudvikler med ni års ubrudt erfaring i pharmabranchen fra 2017 til 2026. Testkonsulent 120 bygger og vedligeholder forretningskritiske applikationer til forskning, kvalitetskontrol og produktionsstøtte, hvor dokumentation og fejlfri drift vægtes lige så højt som høj udviklingshastighed.
+
+UDVIKLINGSOPGAVER I PHARMA (9 ÅR)
+Gennem alle ni år, fra 2017 til 2026, har vedkommende udviklet, skrevet og vedligeholdt interne webtjenester og værktøjer i Flask til laboratorie- og kvalitetsafdelinger. Arbejdet omfatter både nyudvikling, automatiserede tests og hurtig fejlretning ved ændrede myndighedskrav.
+Fra 2018 til 2026 har Testkonsulent 120 i otte år programmeret og fejlrettet større backend-moduler og integrationskomponenter i Java til pharmavirksomhedens produktions- og batchregistreringssystemer.
+Siden 2020 til 2026 har opgaverne desuden omfattet seks år med MySQL, hvor vedkommende har skrevet databaselag, optimeret forespørgsler og vedligeholdt skemamigreringer med fuld sporbarhed.
+
+ARBEJDSFORM OG METODE
+Vant til at indgå i tværfaglige Scrum-teams med fokus på agil leverance, peer reviews og tæt dialog med kvalitetssikring og forretningsbrugere. Har gennemført kurser i god dokumentationspraksis og ITIL Foundation.
+
+FORMELLE OPLYSNINGER
+Bachelor i softwareteknologi.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

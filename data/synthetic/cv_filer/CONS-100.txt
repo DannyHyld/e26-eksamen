@@ -1,0 +1,22 @@
+Testkonsulent 100
+E-mail: konsulent100@example.com
+Telefon: +45 00 00 01 00
+Adresse: Testvej 100, 0000 Testby
+
+SAMMENDRAG
+Senior løsningsarkitekt med elleve års erfaring i den offentlige sektor (2015 til 2026) samt to års tidligere erfaring som systemudvikler i energisektoren (2013 til 2015). Testkonsulent 100 kombinerer bred forretningsforståelse med skarp struktur i arkitekturarbejdet og erfaring fra både klassisk og agil projektgennemførelse.
+
+ARKITEKTURERFARING I DEN OFFENTLIGE SEKTOR (2015 TIL 2026)
+Gennem elleve år som arkitekt for offentlige styrelser og økonomisystemer har Testkonsulent 100 designet langsigtede løsningsarkitekturer og fastlagt tekniske standarder:
+* SAP Basis (elleve år, 2015 til 2026): Tegnede systemlandskaber, driftsarkitektur og opgraderingsstrategier efter ITIL.
+* ABAP (elleve år, 2015 til 2026): Fastlagde arkitekturprincipper og udvidelsesmodeller for tilpasninger og integrationer.
+* SAP S/4HANA (ti år, 2016 til 2026): Var arkitekt for overgangen til ny kerneplatform, datamodeller og forretningsprocesser.
+* Fiori (ti år, 2016 til 2026): Designede brugerfladearkitektur og rollemodeller til offentlige sagsbehandlere.
+
+UDVIKLINGSERFARING I ENERGISEKTOREN (2013 TIL 2015)
+I to år arbejdede konsulenten som udvikler i et energiselskab, hvor opgaven bestod i at udvikle, skrive, vedligeholde og fejlrette interne kontrol-, risikostyrings- og rapporteringsværktøjer til efterlevelse af ISO 27001 (to års praktisk kodning).
+
+UDDANNELSE, SPROG OG SIKKERHED
+Cand.merc.(it.), certificeret i TOGAF og SAFe.
+Sprog: Dansk og engelsk flydende.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

@@ -1,0 +1,19 @@
+Testkonsulent 098
+Mail: konsulent098@example.com
+Telefon: +45 00 00 00 98
+Adresse: Testvej 98, 0000 Testby
+
+ROLLE OG PROFIL
+* IT-projektleder med syv års erfaring fra banksektoren (2019 til 2026).
+* Testkonsulent 098 styrer komplekse leverancer, leverandørkontrakter, budgetter og styregrupper i tæt samspil med bankens forretning og compliance.
+
+LEVERANCER I BANKSEKTOREN
+* 2023 til 2026 (tre år): Ledte et centralt transformationsprogram på SAP S/4HANA i større dansk bank. Havde samlet budgetansvar, styrede tidsplaner og koordinerede forretningsaccepttests samt driftsoverdragelse efter ITIL.
+* 2021 til 2026 (fem år): Var ansvarlig for flere parallelle opgraderings- og vedligeholdelsesprojekter omkring SAP Basis og ABAP. Styrede bemanding, risikolog og leverandørleverancer uden selv at udføre kodning.
+* 2022 til 2026 (fire år): Koordinerede udrulning af nye rådgiver- og kundeværktøjer bygget på Fiori på tværs af bankens filialer og erhvervscentre, herunder interessenthåndtering og undervisningsplaner.
+* 2019 til 2021: Projektleder for forberedende foranalyser, udbud og proceskortlægning i bankens økonomi- og afregningsområde.
+
+METODER, SPROG OG SIKKERHED
+* Testkonsulent 098 er cand.merc. og certificeret i PRINCE2, Scrum og SAFe.
+* Sprog: Dansk og engelsk flydende i skrift og tale.
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

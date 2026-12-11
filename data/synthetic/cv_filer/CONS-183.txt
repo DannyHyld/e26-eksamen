@@ -1,0 +1,25 @@
+Testkonsulent 183
+Mail: konsulent183@example.com
+Telefon: +45 00 00 01 83
+Adresse: Testvej 183, 0000 Testby
+
+SAMMENFATNING
+Erfaren systemudvikler med femten års sammenhængende praksis i energibranchen. Testkonsulent 183 har gennem hele karrieren arbejdet håndfast med udvikling, tilretning og fejlretning i store forretningskritiske platforme hos nordiske el- og forsyningsselskaber. Konsulenten er sikkerhedsgodkendt og arbejder ubesværet på både dansk og engelsk.
+
+TEKNISK ERFARING (OPGJORT I ÅR)
+* SAP Basis: femten års praktisk kodning, opsætning og teknisk vedligeholdelse.
+* ABAP: tretten års udvikling af forretningslogik, rapporter og udvidelser.
+* SAP S/4HANA: tolv års implementering, tilpasning og fejlretning.
+* Fiori: tolv års udvikling af brugerflader og forretningsapplikationer.
+
+UDVALGTE OPGAVER I ENERGIBRANCHEN
+* Modernisering af afregnings- og netstyringsplatform (seks år): Udviklede nye forretningsmoduler i ABAP til SAP S/4HANA og byggede sagsbehandlerløsninger i Fiori. Vedligeholdt samtidig tekniske kørsler og transportforløb i SAP Basis i tæt dialog med driftsteamet.
+* Konsolidering af kundeservice og vedligeholdelsesstyring (fem år): Testkonsulent 183 programmerede udvidelser i ABAP og Fiori på SAP S/4HANA, fejlrettede komplekse batchkørsler og vedligeholdt systemkomponenter i SAP Basis. Arbejdede i et SAFe-program med faste planlægningsintervaller og tæt sparring med forretningens procesejere.
+* Løbende drift og udbygning af energiselskabs kerneplatform (fire år): Skrev værktøjer og tilretninger i SAP Basis fra dag ét, og udbyggede efter de første to år opgaven med løbende kodning i ABAP samt efterfølgende overgang til SAP S/4HANA og Fiori.
+
+KURSER OG METODER
+Certificeret i agil leverance under SAFe, kursus i ITIL-driftshåndtering og videregående uddannelse inden for datalogi.
+
+FORMALIA
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

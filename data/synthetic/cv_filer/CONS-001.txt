@@ -1,0 +1,27 @@
+Testkonsulent 001
+Mail: konsulent001@example.com | Telefon: +45 00 00 00 01 | Adresse: Testvej 1, 0000 Testby
+
+Profil
+Testkonsulent 001 er en erfaren cloudingeniør med tolv års praktisk arbejde i den offentlige sektor samt et års tidligere erfaring fra medicinalbranchen. Fokus ligger på stabil drift, automatisering af miljøer og tæt samarbejde med både udviklingsteams og forretningsansvarlige i agile leverancer.
+
+Kernekompetencer
+* Azure: 12 års erfaring
+* Kubernetes: 12 års erfaring
+* AWS: 11 års erfaring
+* Terraform: 11 års erfaring
+* SAP Basis: 1 års erfaring
+* Metoder: Scrum, ITIL og agil leverance
+
+Udvalgte projekter
+Offentlig myndighed, cloudingeniør (2014 til 2026)
+I tolv år udviklede, vedligeholdt og fejlrettede Testkonsulent 001 skymiljøer på Azure og Kubernetes til kritiske borgerrettede platforme. Fra 2015 til 2026, altså i elleve år, skrev og programmerede konsulenten infrastrukturkode i Terraform og opbyggede parallelle driftsmiljøer i AWS. Arbejdet omfattede daglig fejlretning, løbende opgraderinger og koordinering med interne driftsteams efter ITIL og Scrum.
+
+Medicinalvirksomhed i pharmasektoren, cloudingeniør (2013 til 2014)
+Gennem et år vedligeholdt og fejlrettede konsulenten driftsnære komponenter i SAP Basis. Opgaverne bestod i overvågning af systemydelse, fejlretning i testmiljøer og dokumentation til kvalitetsafdelingen.
+
+Uddannelse og kurser
+Cand.scient. i datalogi. Gennemførte løbende kurser i ITIL Foundation, Scrum og driftsdokumentation i regulerede miljøer.
+
+Sprog og sikkerhedsgodkendelse
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

@@ -1,0 +1,20 @@
+Testkonsulent 119
+Mail: konsulent119@example.com | Telefon: +45 00 00 01 19 | Adresse: Testvej 119, 0000 Testby
+
+TEKNOLOGIER OG ERFARING I ANTAL ÅR
+COBOL: 8 års udvikling, vedligeholdelse og fejlretning.
+DB2: 8 års arbejde med databasestrukturer, tabeller og programadgang.
+JCL: 7 års programmering og optimering af batchjobs.
+z/OS: 5 års systemnær tilpasning og fejlfinding.
+
+SAMLET ERFARING I OFFENTLIG SEKTOR (8 ÅR, 2018 TIL 2026)
+Testkonsulent 119 har gennem otte år arbejdet som systemudvikler på centrale fagsystemer i den offentlige sektor, herunder udbetaling, registrering og borgerrettede kerneberegninger. Fra 2018 til 2026 har vedkommende dagligt skrevet og vedligeholdt forretningslogik i COBOL og koblet programmerne mod store datamængder i DB2.
+
+Siden 2019, altså gennem syv år, har arbejdet desuden omfattet at skrive, tilpasse og fejlrette natlige og månedlige kørselsstrømme i JCL, så offentlige afregninger og skatteindberetninger gennemføres til tiden. I de seneste fem år, fra 2021 til 2026, har Testkonsulent 119 også vedligeholdt og fejlrettet systemnære kørselsopsætninger på z/OS i forbindelse med løbende opgraderinger.
+
+Samarbejdet foregår i faste leveranceteams efter agil leverance og ITIL med tæt kontakt til sagsbehandlere, forretningsejere og drift.
+
+UDDANNELSE OG FORMALIA
+Datamatiker samt kurser i offentlig forvaltning og testmetodik.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

@@ -1,0 +1,21 @@
+Testkonsulent 050
+Mail: konsulent050@example.com
+Telefon: +45 00 00 00 50
+Adresse: Testvej 50, 0000 Testby
+
+Fakta og nøgletal
+* Rolle: IT-projektleder med fire års erfaring (2022 til 2026)
+* Branche: Banksektoren
+* Status: P.t. inaktiv i forhold til nye opgaver
+* Sprog: Dansk og engelsk
+* Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+
+Erfaringsgennemgang
+Testkonsulent 050 har gennem fire år fra 2022 til 2026 ledet tekniske infrastruktur- og moderniseringsprojekter i banksektoren. Rollen har udelukkende omfattet projektledelse, budgetstyring, risikohåndtering og koordinering mellem forretning, compliance og tekniske leveranceteams.
+
+I alle fire år har Testkonsulent 050 styret projekter, hvor bankens systemer blev flyttet til og driftet på AWS, samt ledet leveranceforløb med containerorkestrering i Kubernetes. Her bestod ansvaret i at planlægge tidsplaner, følge op på milepæle, koordinere leverandører og rapportere fremdrift til styregruppen.
+
+Gennem tre år, fra 2023 til 2026, havde vedkommende desuden projektansvar for standardiseringsinitiativer omkring Docker i bankens udviklingsafdelinger, hvor fokus var på tværgående koordinering, forankring i driftsorganisationen og godkendelsesprocesser.
+
+Metoder og baggrund
+Certificeret i PRINCE2 og Scrum samt kurser i finansiel projektstyring og ITIL. Vant til at lede internationale projektdeltagere på både dansk og engelsk.

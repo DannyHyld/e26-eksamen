@@ -1,0 +1,15 @@
+Testkonsulent 179
+Testvej 179, 0000 Testby
+konsulent179@example.com
++45 00 00 01 79
+
+Faglig profil
+IT-sikkerhedsspecialist med syv års erfaring i pharmabranchen fra 2019 til 2026. Testkonsulent 179 designer tekniske sikkerhedsløsninger og kontrolrammer, der balancerer strenge krav til produktionssikkerhed og myndighedskrav med en smidig hverdag for forskere og medarbejdere.
+
+Erfaring fra pharmabranchen
+Fra 2019 til 2021 arbejdede konsulenten som sikkerhedsspecialist med risikovurderinger, sikkerhedskrav til nye systemer og fastlæggelse af interne retningslinjer på tværs af produktions- og kontormiljøer. Fra 2021 og fem år frem til 2026 har ansvaret ligget på to centrale områder: dels at designe og videreudvikle arkitekturen for overvågning og hændelsesdetektion i SIEM, dels at tegne løsninger og adgangsmodeller inden for IAM til både interne medarbejdere og eksterne samarbejdspartnere.
+
+Fra 2022 til 2026, svarende til fire års målrettet arbejde, har Testkonsulent 179 desuden fastlagt tekniske krav, beredskabsstrukturer og ledelsesrapportering for at bringe virksomhedens kritiske systemer i overensstemmelse med NIS2. Arbejdet er gennemført i tæt dialog med kvalitetssikring, driftsledelse og eksterne revisorer under faste ITIL- og SAFe-processer.
+
+Kurser, sprog og sikkerhedsgodkendelse
+Løbende kurser i ITIL, risikostyring og sikkerhedsarkitektur. Arbejder rutineret på både dansk og engelsk i skrift og tale. Har gyldig sikkerhedsgodkendelse.

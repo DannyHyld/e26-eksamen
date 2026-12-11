@@ -1,0 +1,21 @@
+Testkonsulent 025
+konsulent025@example.com | +45 00 00 00 25 | Testvej 25, 0000 Testby
+
+FAKTA
+Rolle: Løsningsarkitekt (otte års erfaring, 2018 til 2026)
+Branche: Detailhandel
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+
+ARKITEKTUR I DETAILHANDLEN
+Testkonsulent 025 har gennem otte år i detailbranchen været arkitekt for datadrevne løsninger til varestyring, prissætning og salgsopfølgning. Samarbejdet har spændt fra indkøbsafdelinger og butikschefer til udviklingsteams, hvor opgaven har været at fastlægge en sammenhængende teknisk retning og sikre skalerbare leverancer.
+
+UDVALGTE OPGAVER
+Nordisk detailkæde, 2020 til 2026
+Tegnede løsningen for koncernens fælles analyseplatform baseret på Spark, Python og Power BI. Fastlagde datamodeller, arkitekturprincipper og integrationsmønstre på tværs af butikker og onlinehandel. Herigennem opnåede Testkonsulent 025 seks års arkitekturerfaring med Spark samt fortsat fordybelse i Python og Power BI.
+
+Dansk dagligvarekoncern, 2018 til 2020
+Designede de første fælles rapporterings- og prognoseløsninger med Python og Power BI, som samlet giver otte års erfaring med begge teknologier frem til 2026. Var arkitekt for overgangen fra manuelle opgørelser til ensartede forretningsrapporter til ledelsen.
+
+METODER OG EFTERUDDANNELSE
+Certificeret i TOGAF og SAFe samt træning i Scrum og agil produktudvikling. Vant til at dokumentere arkitekturvalg klart for både forretning og teknikere.

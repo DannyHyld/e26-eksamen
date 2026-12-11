@@ -1,0 +1,21 @@
+Testkonsulent 093
+Mail: konsulent093@example.com
+Telefon: +45 00 00 00 93
+Adresse: Testvej 93, 0000 Testby
+
+OM KONSULENTEN
+Testkonsulent 093 har otte års erfaring som systemudvikler i banksektoren, hvor arbejdet fra 2018 til 2026 har handlet om at udvikle, vedligeholde og fejlrette centrale bank- og økonomiløsninger under skrappe krav til revision og driftssikkerhed.
+
+UDVALGTE BANKOPGAVER
+
+Kernerapportering og kundeløsninger (2021 til 2026)
+Udviklede og vedligeholdt forretningskritiske moduler på SAP S/4HANA (fem års praktisk kodning). Samtidig programmerede konsulenten nye brugerflader i Fiori, skrev tilpasninger og udvidelser i ABAP og bistod med fejlretning samt opdateringer i SAP Basis. Leverancerne blev planlagt i faste Scrum-sprints sammen med forretningens produktejere.
+
+Digitalisering af sagsgange i erhvervsbank (2019 til 2021)
+Skrev og fejlrettede forretningslogik i ABAP (samlet syv års erfaring fra 2019 til 2026), udviklede rollestyrede applikationer i Fiori og udførte løbende teknisk vedligeholdelse i SAP Basis (samlet seks års erfaring fra 2020 til 2026). Testkonsulent 093 stod desuden for kodegennemgang og teknisk dokumentation før produktionssætning.
+
+Modernisering af interne brugerflader (2018 til 2019)
+Startede i bankens udviklingsteam med at udvikle og vedligeholde skærmbilleder og arbejdsgange i Fiori (samlet otte års erfaring fra 2018 til 2026) i samarbejde med testere og driftsansvarlige efter ITIL.
+
+OPSUMMERING
+Uddannet professionsbachelor i softwareudvikling. Taler og skriver dansk og engelsk flydende. Ikke sikkerhedsgodkendt.

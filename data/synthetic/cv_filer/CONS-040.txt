@@ -1,0 +1,17 @@
+Testkonsulent 040
+Mail: konsulent040@example.com | Telefon: +45 00 00 00 40 | Adresse: Testvej 40, 0000 Testby
+
+BAGGRUND OG TEKNISK PROFIL
+Testkonsulent 040 er systemudvikler med ni års samlet erfaring fra banksektoren i perioden 2017 til 2026. Gennem hele karrieren har hovedvægten ligget på pålidelig kode, grundig fejlretning og høj ydeevne i forretningskritiske transaktionssystemer.
+
+Konsulenten arbejder struktureret i tværfaglige teams sammen med forretningsanalytikere, testere og driftsansvarlige. Arbejdsformen bygger på Scrum og ITIL, så ændringer leveres forudsigeligt og med fuld dokumentation.
+
+ERFARINGSFORLØB I BANKSEKTOREN
+Større dansk bank, 2021 til 2026 (fem år)
+Udviklede, vedligeholdt og fejlrettede centrale betalings- og kontofunktioner i COBOL og CICS. Skrev og optimerede samtidig databasemoduler i DB2 for at forkorte svartider under spidsbelastning. Denne periode udgør fem års praktisk udviklingserfaring med både COBOL og DB2 samt en fortsættelse af arbejdet i CICS.
+
+Finansielt pengeinstitut, 2017 til 2021 (fire år)
+Programmerede og vedligeholdt online-transaktioner i CICS til rådgivning og kundebetjening, fejlrettede produktionshændelser og deltog i løbende performanceforbedringer. Sammen med den efterfølgende ansættelse giver det ni års samlet kodningserfaring i CICS.
+
+KURSER, SPROG OG GODKENDELSE
+Kurser i agil leverance, testdrevet udvikling og bankregulering. Testkonsulent 040 arbejder udelukkende på dansk. Er sikkerhedsgodkendt.

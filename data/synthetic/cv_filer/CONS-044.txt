@@ -1,0 +1,17 @@
+Testkonsulent 044
+Mail: konsulent044@example.com
+Telefon: +45 00 00 00 44
+Adresse: Testvej 44, 0000 Testby
+
+Erfaringsforløb som systemudvikler i banksektoren
+
+Testkonsulent 044 har arbejdet to år som udvikler i banksektoren i perioden 2024 til 2026. Rollen har kombineret daglig programmering i produktionsteams med tæt kontakt til forretningen, hvor vedkommende blandt andet deltog i styregruppemøder, leverede fremdriftsopdateringer til projektledelsen og bidrog i planlægningssessioner efter Scrum.
+
+I hele den toårige periode fra 2024 til 2026 har arbejdet omfattet udvikling og vedligeholdelse af databaser i MySQL til bankens interne sagsbehandlings- og kundesystemer. Her skrev Testkonsulent 044 udtræk, fejlrettede datainkonsistenser og optimerede tabeller for at sikre hurtige svartider for rådgiverne.
+
+I det første år, fra 2024 til 2025, programmerede vedkommende forretningslogik i Java til et modul for kreditvurdering, hvor opgaverne bestod i at kode nye regler, skrive automatiserede tests og fejlrette hændelser fra produktion. I samme projekt deltog vedkommende i ugentlige styregruppemøder for at forklare tekniske afhængigheder til forretningsledelsen.
+
+I det seneste år, fra 2025 til 2026, skiftede opgaverne til nyudvikling og vedligeholdelse i .NET samt mindre interne serviceløsninger skrevet i Flask. Her kodede vedkommende grænseflader mellem bankens rådgiverværktøjer og de underliggende MySQL-databaser og udbedrede fejl rapporteret fra driften.
+
+Uddannelse, sprog og rammer
+Datamatikeruddannelse samt kursus i Scrum og agil leverance. Arbejdssproget er dansk i skrift og tale. Testkonsulent 044 er ikke sikkerhedsgodkendt.

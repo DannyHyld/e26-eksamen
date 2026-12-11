@@ -1,0 +1,28 @@
+Testkonsulent 249
+Mail: konsulent249@example.com
+Telefon: +45 00 00 02 49
+Adresse: Testvej 249, 0000 Testby
+
+Overblik
+Testkonsulent 249 er enterprise- og løsningsarkitekt med femten års erfaring i pharmabranchen fra 2011 til 2026. Konsulenten har specialiseret sig i at designe skalerbare og revisionsklare platforme i stærkt regulerede medicinalvirksomheder, hvor dokumentationskrav, sporbarhed og driftsstabilitet vejer tungt.
+
+Teknisk profil
+* AWS: 14 års erfaring (2012 til 2026)
+* Kubernetes: 13 års erfaring (2013 til 2026)
+* Azure: 13 års erfaring (2013 til 2026)
+* Terraform: 11 års erfaring (2015 til 2026)
+
+Opgavehistorik (nyeste øverst)
+
+Ledende løsningsarkitekt, International pharmavirksomhed (2018 til 2026)
+Var arkitekt for koncernens globale driftsplatform på tværs af AWS og Azure. Testkonsulent 249 fastlagde referencearkitekturer for orkestrering i Kubernetes og designede standardiserede skabeloner og styringsprincipper baseret på Terraform. Arbejdet skete i tæt samarbejde med kvalitetssikring, produktionsområder og globale udviklingsteams inden for rammerne af SAFe.
+
+Systemarkitekt, Medicinalproducent i pharmasektoren (2011 til 2018)
+Tegnede løsningen for nye forsknings- og produktionsnære platforme. Fra 2012 designede konsulenten koncernens første strukturerede miljøer i AWS, og fra 2013 fastlagde konsulenten arkitekturen for parallel brug af Azure samt klyngeopsætninger i Kubernetes. Fra 2015 blev infrastrukturdesignet systematiseret gennem arkitekturprincipper i Terraform.
+
+Kurser og rammeværk
+Certificeret i TOGAF og ITIL samt trænet i SAFe og agil leverance.
+
+Formelle forhold
+Sprog: Dansk og engelsk på forhandlingsniveau i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

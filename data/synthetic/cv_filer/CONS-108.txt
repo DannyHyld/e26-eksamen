@@ -1,0 +1,20 @@
+Testkonsulent 108
+konsulent108@example.com | +45 00 00 01 08 | Testvej 108, 0000 Testby
+
+PROFIL
+Cloud-ingeniør med fem års praktisk erfaring i detailhandlen. Testkonsulent 108 fokuserer på at udvikle, automatisere og vedligeholde skalerbare driftsplatforme til webshops, kassesystemer og lagerstyring, hvor oppetid under kampagner er afgørende.
+
+UDVALGTE LEVERANCER I DETAILHANDLEN
+Containerplatform til e-handel og butiksdrift (fem års forløb)
+Udviklede og vedligeholdt klyngeopsætninger, udrulningsskabeloner og overvågning i Kubernetes gennem samtlige fem år som cloud-ingeniør. Arbejdet indebar løbende fejlretning ved spidsbelastning og tæt samarbejde med forretningens produktteams i Scrum.
+
+Skyplatform til butiksanalyse og kundedata (tre års arbejde)
+Skrev og vedligeholdt skymiljøer, netværkspolitikker og driftsautomatisering i Azure gennem tre år. Fejlrettede rettighedsopsætninger og forbedrede leverancetiden for nye forretningstjenester i detailkæden.
+
+Pakning af applikationer og multi-cloud-udvidelse (to års arbejde)
+Programmerede og vedligeholdt byggefiler og containerbilleder i Docker over to år. I en tilsvarende toårig periode udviklede og fejlrettede Testkonsulent 108 desuden driftskomponenter og lagertjenester i AWS i forbindelse med detailkædens ekspansion på tværs af markeder.
+
+METODE OG BAGGRUND
+Professionsbachelor i IT-teknologi med efterfølgende kurser i ITIL og agil leverance.
+Sprog: Dansk og engelsk i både tale og skrift.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

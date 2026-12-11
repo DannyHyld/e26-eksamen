@@ -1,0 +1,20 @@
+Testkonsulent 028
+Mail: konsulent028@example.com
+Telefon: +45 00 00 00 28
+Adresse: Testvej 28, 0000 Testby
+
+LEDELSESRESUMÉ
+Testkonsulent 028 har 12 års erfaring som it-projektleder i banksektoren fra 2014 til 2026. Rollen har omfattet både klassisk programstyring og agil leveranceledelse, hvor hovedansvaret har været at styre tidsplaner, økonomiske rammer, risici og leverandørsamarbejde sikkert i mål.
+
+UDVALGTE PROJEKTER I BANKSEKTOREN
+Modernisering af kernebank (fem år)
+Ledte flere sammenhængende projekter omkring bankens COBOL-baserede betalingssystemer. Testkonsulent 028 havde budgetansvar, koordinerede udviklings- og testteams og rapporterede fremdrift til direktion og styregruppe. Arbejdet omfattede udelukkende projektledelse, bemanding og risikostyring.
+
+Drifts- og platformsløft (fire år)
+Var ansvarlig for planlægning og gennemførelse af opgraderingsforløb på bankens z/OS-platform. Styrede milepæle, overgangsplaner og nødprocedurer i tæt samarbejde med interne driftsafdelinger og eksterne leverandører.
+
+Transaktionsprojekt i erhvervsbank (to år)
+Koordinerede et forretningskritisk leveranceforløb omkring bankens CICS-miljø, hvor fokus var på leverancesikkerhed, interessenthåndtering og godkendelse hos forretningen før idriftsættelse.
+
+METODER, SPROG OG SIKKERHEDSGODKENDELSE
+Certificeret i PRINCE2 og SAFe samt solid erfaring med Scrum og ITIL. Arbejdssprog er dansk. Konsulenten er sikkerhedsgodkendt.

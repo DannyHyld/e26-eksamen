@@ -1,0 +1,23 @@
+Testkonsulent 211
+Mail: konsulent211@example.com
+Telefon: +45 00 00 02 11
+Adresse: Testvej 211, 0000 Testby
+
+Resumé
+IT-projektleder med seks års erfaring fra den offentlige sektor i perioden 2020 til 2026. Testkonsulent 211 har specialiseret sig i at styre komplekse dataprojekter med mange faglige interessenter, stramme politiske tidsfrister og faste krav til økonomistyring og leverancekvalitet.
+
+Ledelseserfaring
+
+Program for fællesoffentlig dataudveksling (2023 til 2026)
+Ledte et tværgående projektteam med ansvar for tidsplan, budgetansvar og rapportering til styregruppen. Gennem tre år fra 2023 til 2026 styrede konsulenten leverancer baseret på dbt, hvor fokus var på klar arbejdsdeling mellem forretning og teknikere. Sideløbende koordinerede vedkommende i to år fra 2024 til 2026 udvidelser og leverancer omkring SQL til ledelsesinformation, samt fortsatte styringen af store datakørsler på Spark.
+
+Etablering af analyseplatform i statslig myndighed (2020 til 2023)
+Var ansvarlig for opstart, udbudsopfølgning og leverandørstyring på en ny offentlig dataplatform. Fra 2021 ledte Testkonsulent 211 de tekniske leverancer på Spark, hvilket i alt giver fem års projektledelse omkring Spark frem til 2026. Rollen omfattede risikolog, ressourcestyring, interessentmøder og godkendelse af delleverancer uden selv at skrive kode.
+
+Metoder og certificeringer
+* PRINCE2 Practitioner
+* Certificeret i Scrum og agil leverance
+* Erfaring med offentlige projektmodeller og styregruppebetjening
+
+Generelle oplysninger
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale). Ingen sikkerhedsgodkendelse.

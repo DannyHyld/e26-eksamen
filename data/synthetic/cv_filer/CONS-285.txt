@@ -1,0 +1,22 @@
+Testkonsulent 285
+konsulent285@example.com
++45 00 00 02 85
+Testvej 285, 0000 Testby
+
+Projekterfaring fra detailbranchen
+
+Lager- og salgsanalyse for detailkæde (2024 til 2026)
+Som dataingeniør udviklede og vedligeholdt Testkonsulent 285 datamodeller i SQL til opgørelse af dagsomsætning og varebeholdning. Konsulenten byggede og fejlrettede desuden salgsrapporter i Power BI over de to år, så indkøbere og butikschefer fik et samlet overblik. Sideløbende med dette arbejde programmerede konsulenten gennem et år (2025 til 2026) hjælpescripts og datavalideringer i Python til kontrol af indkommende varedata.
+
+Databehandling af transaktionsstrømme i detailhandlen (2023 til 2026)
+Programmerede og optimerede daglige datakørsler i Spark over tre år. Arbejdet bestod i at kode datarensning, håndtere ændringer i kildesystemer og rette fejl i produktionskørsler i et agilt team med tæt opfølgning med forretningen.
+
+Introduktionsstilling som dataingeniør i handelsvirksomhed (2022 til 2023)
+Startede karrieren i detailsektoren med dataforberedelse, kvalitetstjek, test og dokumentation af leverancer til analyseafdelingen i samarbejde med mere erfarne udviklere.
+
+Faglig profil og uddannelse
+Testkonsulent 285 har i alt fire års erfaring som dataingeniør fra 2022 til 2026, udelukkende i detailbranchen. Uddannet professionsbachelor i dataanalyse i 2022 og har gennemført kurser i agil leverance og Scrum.
+
+Formelle oplysninger
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

@@ -1,0 +1,15 @@
+Testkonsulent 054
+Mail: konsulent054@example.com
+Telefon: +45 00 00 00 54
+Adresse: Testvej 54, 0000 Testby
+
+Kort profil
+Testkonsulent 054 har fem års erfaring som løsningsarkitekt i den offentlige sektor fra 2021 til 2026. Specialet er brobygning mellem eksisterende offentlige kernesystemer og moderne driftsmiljøer, hvor arkitekturen skal holde både teknisk og organisatorisk.
+
+Opgaveoversigt i den offentlige sektor
+* Moderniseringsarkitektur (2022 til 2026): Tegnede i fire år målarkitekturer i Azure for offentlige forvaltningsløsninger og fastlagde integrationsmønstre til myndighedens eksisterende systemlandskab.
+* Kerneforretning og transaktionsdesign (2021 til 2026): Var gennem alle fem år arkitekt for videreudvikling og dokumentation af løsninger baseret på COBOL. I tre af disse år (2021 til 2024) fastlagde vedkommende samtidig arkitektur for transaktionsafvikling i CICS.
+* Platformsafklaring på stormaskine (2021 til 2022): I det første år designede og kortlagde Testkonsulent 054 afhængigheder på z/OS samt planlagde strukturen for eksisterende kørsler i JCL som grundlag for den efterfølgende moderniseringsplan.
+
+Certificeringer og rammevilkår
+Kurser i TOGAF, agil leverance og offentlig forvaltningspraksis. Samarbejder løbende med produktledere, jurister og driftsleverandører. Arbejdssproget er dansk i både skrift og tale. Ikke sikkerhedsgodkendt.

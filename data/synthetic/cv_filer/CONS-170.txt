@@ -1,0 +1,12 @@
+Testkonsulent 170
+E-mail: konsulent170@example.com
+Telefon: +45 00 00 01 70
+Adresse: Testvej 170, 0000 Testby
+
+Sikkerheds- og løsningsarkitekt med fire års erfaring i banksektoren siden 2022. Testkonsulent 170 arbejder i krydsfeltet mellem regulatoriske krav og konkret teknisk arkitektur, hvor klare principper og sporbar dokumentation gør det muligt for udviklings- og driftsteams at træffe sikre valg i hverdagen.
+
+Gennem alle fire år fra 2022 til 2026 har konsulenten designet og fastlagt sikkerhedsarkitektur forankret i både NIS2 og ISO 27001. Opgaverne har omfattet opbygning af kontrolrammer, segmenteringsprincipper og arkitekturbeslutninger, der kan modstå intern revision og tilsyn i finanssektoren. Fra 2023 til 2026, svarende til tre års praktisk erfaring, har Testkonsulent 170 desuden været arkitekt for bankens log- og overvågningsopsætning omkring SIEM, herunder fastlæggelse af logkilder, korrelationsprincipper og sammenhæng til hændelseshåndtering.
+
+I det seneste år, fra 2025 til 2026, har ansvarsområdet udvidet sig til også at omfatte et års arkitekturarbejde med IAM. Her tegnede konsulenten målbilledet for rettighedsstyring, livscyklus for brugerkonti og adskillelse af funktioner på tværs af centrale bankapplikationer. Samarbejdet foregår løbende i arkitekturråd sammen med risikochefer, forretningsejere og driftsteams efter TOGAF og agil leverance.
+
+Har gennemført kurser i TOGAF og risikostyring i finansielle virksomheder. Behersker dansk og engelsk på forretningsniveau. Indehaver af gyldig sikkerhedsgodkendelse.

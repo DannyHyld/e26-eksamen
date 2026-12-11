@@ -1,0 +1,15 @@
+Testkonsulent 055
+Mail: konsulent055@example.com
+Telefon: +45 00 00 00 55
+Adresse: Testvej 55, 0000 Testby
+
+Ledelseserfaring i banksektoren
+Testkonsulent 055 har ni års erfaring som projektleder i banksektoren i perioden 2017 til 2026. Rollen har hele vejen igennem været ren projekt- og leveranceledelse med ansvar for budget, bemanding, tidsplaner, risikostyring og afrapportering til styregrupper, uden hands-on kodning eller teknisk arkitekturdesign.
+
+Udvalgte programmer og leverancer
+* Kernebank-opgradering omkring CICS og DB2 (2023 til 2026, tre år): Ledte et stort forretningskritisk program, hvor flere leverandører opdaterede bankens systemer bygget på CICS og DB2. Testkonsulent 055 styrede tidsplan, økonomi og godkendelsesprocesser for CICS-leverancerne og koordinerede testvinduer og driftsafhængigheder for DB2-teamet.
+* Leverancestyring på COBOL-portefølje (2021 til 2023, to år): Havde budget- og fremdriftsansvar for et toårigt vedligeholdelses- og oprydningsprojekt på bankens COBOL-systemer. Vedkommende planlagde ressourcerne i COBOL-leverancerne, håndterede eskaleringer over for forretningen og sikrede, at COBOL-milepælene blev overholdt til aftalt tid og pris.
+* Øvrige bankprojekter (2017 til 2021): Styrede regulatoriske tilpasninger og leverandørskift i bankens kerneforretning, hvor fokus lå på interessenthåndtering, kontraktstyring og samarbejde med forretningsområderne.
+
+Certificeringer, sprog og sikkerhed
+PRINCE2 Practitioner, SAFe og ITIL Foundation. Kommunikerer flydende på dansk og engelsk. Testkonsulent 055 er sikkerhedsgodkendt.

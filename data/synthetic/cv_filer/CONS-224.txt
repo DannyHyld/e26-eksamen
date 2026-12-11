@@ -1,0 +1,16 @@
+Testkonsulent 224
+Testvej 224, 0000 Testby | +45 00 00 02 24 | konsulent224@example.com
+
+LEDELSESPROFIL
+Testkonsulent 224 er en erfaren IT-projektleder med seksten års samlet ledelseserfaring fordelt på tretten år i den offentlige sektor (2010 til 2023) og tre år i medicinalbranchen (2023 til 2026). Rollen har i hele karrieren været ren projektstyring, leverandørstyring, budgetansvar og koordinering mellem forretning og tekniske specialister.
+
+GENNEMFØRTE PROGRAMMER
+
+Medicinalvirksomhed (pharma), projektleder (2023 til 2026)
+Ledte i tre år tværfaglige IT-projekter med fokus på tidsplaner, risikostyring og godkendelsesprocesser. Fra 2025 til 2026, i alt et år, var Testkonsulent 224 projektleder for udrulningen af nye arbejdsgange i Fiori. Konsulenten styrede leverandørerne, koordinerede brugertests omkring Fiori og rapporterede økonomi og fremdrift for Fiori-leverancen til styregruppen, uden selv at udføre teknisk udvikling.
+
+Offentlige myndigheder, projektleder (2010 til 2023)
+Var i tretten år ansvarlig for komplekse drifts- og moderniseringsprojekter i staten. Styrede i fire år (2019 til 2023) et større opgraderingsprogram omkring z/OS, hvor hovedopgaven var budgetansvar, interessenthåndtering og koordinering af eksterne z/OS-leverandører. I tre år (2018 til 2021) ledte vedkommende leverancer med mange afhængigheder til CICS, herunder planlægning af driftsvinduer og risikomitigering for CICS-miljøerne. Derudover koordinerede konsulenten i to år (2017 til 2019) et udfasnings- og oprydningsprojekt med fokus på COBOL, hvor ansvaret alene omfattede bemanding, kontraktstyring og statusopfølgning på COBOL-opgaverne.
+
+RAMMER OG GODKENDELSE
+Certificeret i PRINCE2 Practitioner og IPMA niveau B. Behersker dansk på modersmålsniveau i skrift og tale. Sikkerhedsgodkendt: Ja, har gyldig sikkerhedsgodkendelse.

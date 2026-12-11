@@ -1,0 +1,19 @@
+Testkonsulent 254
+konsulent254@example.com | +45 00 00 02 54 | Testvej 254, 0000 Testby
+
+Erfaring
+* Ni års erfaring som softwareudvikler i banksektoren fra 2017 til 2026.
+* Python: 8 års udviklingserfaring (2018 til 2026).
+* Java: 7 års udviklingserfaring (2019 til 2026).
+* .NET: 7 års udviklingserfaring (2019 til 2026).
+
+Projekter i banksektoren
+* Betalings- og afregningsløsninger (2019 til 2026): Testkonsulent 254 udviklede, vedligeholdt og fejlrettede forretningskritiske komponenter i Java og .NET for en større bank. Arbejdet indebar tæt samarbejde med produktejere, kodegennemgang og løbende fejlretning i produktionsnære miljøer.
+* Risiko- og beregningsværktøjer (2018 til 2026): Programmerede gennem otte år automatiserede beregningsmoduler, valideringsscripts og interne værktøjer i Python, som understøtter bankens risikorapportering og daglige kontroller.
+* Kundevendte bankfunktioner (2017 til 2019): Indledte karrieren i bankbranchen med vedligeholdelse, fejlretning og udvikling af interne bankmoduler i tæt samspil med forretningens fagspecialister.
+
+Kurser og praktisk info
+* Metoder: Scrum, agil leverance og systematisk kvalitetssikring.
+* Efteruddannelse: Kurser i testdrevet udvikling og effektiv teamwork-praksis.
+* Sprog: Dansk og engelsk flydende i skrift og tale.
+* Sikkerhed: Testkonsulent 254 er sikkerhedsgodkendt.

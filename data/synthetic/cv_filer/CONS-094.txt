@@ -1,0 +1,21 @@
+Testkonsulent 094
+konsulent094@example.com | +45 00 00 00 94 | Testvej 94, 0000 Testby
+
+OVERSIGT
+Erfaren softwareudvikler i detailbranchen med elleve års solid erfaring på virksomhedskritiske forretningssystemer (2015 til 2026) kombineret med tre års erfaring som udvikler i et særskilt cloud-spor i detailhandlen (2023 til 2026). Testkonsulent 094 arbejder struktureret med kodekvalitet, test og driftssikkerhed tæt på lager, logistik og butikskæder.
+
+TEKNISK ERFARING I ÅR
+* Fiori: ti års udvikling og vedligeholdelse (2016 til 2026)
+* SAP Basis: ti års teknisk vedligeholdelse og fejlretning (2016 til 2026)
+* ABAP: syv års programmering og tilpasning (2019 til 2026)
+* AWS: to års praktisk udvikling og fejlretning (2024 til 2026)
+
+ERHVERVSFORLØB I DETAILHANDLEN
+2015 til 2026: Seniorudvikler på detailkædes hovedplatform (elleve år). Testkonsulent 094 udviklede brugerflader til butikspersonale i Fiori, programmerede vare- og afregningslogik i ABAP og vedligeholdt systemlandskabet i SAP Basis, herunder fejlretning i spidsbelastningsperioder og løbende opgraderinger efter ITIL og Kanban.
+
+2023 til 2026: Udvikler i særskilt digitalt kundespor i detailbranchen (tre år). Deltog i et dedikeret udviklingsteam med fokus på kundevendte tjenester, hvor konsulenten i to år (2024 til 2026) skrev, vedligeholdt og fejlrettede driftskomponenter på AWS i tæt samarbejde med produktejere og forretningsanalytikere.
+
+CERTIFICERINGER OG BASISOPLYSNINGER
+Datamatiker samt kurser i agil leverance og Scrum.
+Sprog: Dansk og engelsk på højt niveau.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

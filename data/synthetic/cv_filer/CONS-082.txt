@@ -1,0 +1,8 @@
+Testkonsulent 082
+konsulent082@example.com | +45 00 00 00 82 | Testvej 82, 0000 Testby
+
+Testkonsulent 082 har ti års erfaring som IT-projektleder i energisektoren, hvor rollen har spændt fra 2016 til 2026 over både klassiske leveranceprojekter og større omstillingsprogrammer for forsynings- og energiselskaber. Gennem alle ti år har fokus været på tidsplaner, risikostyring, budgetansvar og tæt styring af tværfaglige teams og eksterne leverandører under PRINCE2 og SAFe.
+
+Fra 2021 til 2026, svarende til fem år, ledte Testkonsulent 082 flere infrastrukturprogrammer med brug af Terraform, hvor ansvaret lå på prioritering, leveranceplaner, milepæle og koordinering mellem drift og projektdeltagere. Sideløbende fra 2022 til 2026 styrede vedkommende fire års projekter på AWS, herunder migreringer af energiselskabers handels- og afregningsmiljøer, med fuldt budgetansvar og fast rapportering til styregrupper. I de seneste tre år siden 2023 har projektporteføljen desuden omfattet Kubernetes, hvor rollen var at koordinere udrulning på tværs af flere forretningsenheder, sikre bemanding og styre overdragelsen til den daglige drift efter ITIL.
+
+Tidligere i perioden 2016 til 2021 ledte konsulenten forretningskritiske udbuds- og implementeringsprojekter i energibranchen med fokus på leverandørstyring, kontraktopfølgning og forankring i organisationen. Testkonsulent 082 er uddannet diplomingeniør og har gennemført certificeringer i PRINCE2 Practitioner, Scrum og agil programledelse. Arbejdssprogene er dansk og engelsk, begge på forhandlingsniveau i både skrift og tale. Konsulenten er sikkerhedsgodkendt.

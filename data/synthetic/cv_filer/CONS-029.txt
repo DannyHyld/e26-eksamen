@@ -1,0 +1,26 @@
+Testkonsulent 029
+konsulent029@example.com | +45 00 00 00 29 | Testvej 29, 0000 Testby
+
+TEKNISK ERFARING (BANKSEKTOREN, 2017 TIL 2026)
+Rolle: Systemudvikler i ni år
+- JCL: ni år (2017 til 2026)
+- COBOL: syv år (2019 til 2026)
+- CICS: syv år (2019 til 2026)
+- DB2: fem år (2021 til 2026)
+- Azure: to år (2024 til 2026)
+
+KORT OM PROFILEN
+Testkonsulent 029 har arbejdet ni år som udvikler i bankverdenen med fokus på stabil batchafvikling, hurtige transaktioner og løbende vedligeholdelse af kerneapplikationer. Konsulenten trives i tværfaglige leveranceteams, hvor tæt dialog med forretningsanalytikere sikrer færre fejl i produktion.
+
+PROJEKTKLIP
+Kredit- og betalingsløsninger, 2024 til 2026
+Udviklede og fejlrettede nye integrationskomponenter på Azure som supplement til bankens centrale kerne. Samtidig vedligeholdt Testkonsulent 029 eksisterende programmer i COBOL, CICS, DB2 og JCL.
+
+Afregningsmotor i større bank, 2021 til 2024
+Programmerede og tilpassede forespørgsler og datamoduler i DB2 samt udbyggede brugertransaktioner i CICS og batchjob i JCL og COBOL. Arbejdede efter Scrum med faste to-ugers sprint.
+
+Driftsnær batchudvikling, 2017 til 2021
+Skrev, testede og fejlrettede natlige afviklingskæder i JCL fra starten af perioden og byggede fra 2019 videre med programmering i COBOL og CICS.
+
+UDDANNELSE, SPROG OG GODKENDELSE
+Datamatiker samt kurser i Scrum og ITIL. Arbejdssprog er dansk. Ingen sikkerhedsgodkendelse.

@@ -1,0 +1,15 @@
+Testkonsulent 242
+konsulent242@example.com | +45 00 00 02 42 | Testvej 242, 0000 Testby
+
+Testkonsulent 242 arbejder som systemarkitekt i banksektoren og har samlet to års erfaring i rollen. Fokus ligger på at tegne stabile og sporbare overgangsarkitekturer mellem nyere platforme og etablerede bankkøresystemer, så forretningen kan gennemføre ændringer uden afbrydelser i den daglige drift.
+
+Udvalgte opgaveforløb i bankbranchen:
+* Platformarkitektur i Azure: Testkonsulent 242 har i to år været arkitekt for bankens løsningsdesign i Azure. Konsulenten designede zoneopdeling, miljøstrategi og retningslinjer for integrationer i tæt samarbejde med forretningsanalytikere og risikofunktioner.
+* Transaktionsarkitektur og kernebank: I det seneste et år har konsulenten fastlagt målarkitekturen for afviklingslag baseret på CICS samt tegnet snitflader mod eksisterende logik skrevet i COBOL. Opgaven indebar løbende workshops med produktejere om driftssikkerhed og svartider.
+* Datadesign i DB2: Over et år designede konsulenten datamodeller og adgangsmønstre mod DB2, så nye komponenter kunne hente kontodata uden at belaste nattens kørsler. Konsulenten udarbejdede arkitekturbeslutninger og dokumenterede sammenhænge til godkendelse i bankens tekniske udvalg.
+
+Metoder og efteruddannelse:
+Gennemført kursus i TOGAF samt træning i agil leverance og Scrum. Vant til at formidle tekniske valg til både forretningsledelse og implementeringsteams.
+
+Sprog: Dansk og engelsk på forhandlingsniveau.
+Sikkerhed: Testkonsulent 242 er sikkerhedsgodkendt.

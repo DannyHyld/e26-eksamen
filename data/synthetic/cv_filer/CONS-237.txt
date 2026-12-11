@@ -1,0 +1,15 @@
+Testkonsulent 237
+Testvej 237, 0000 Testby | +45 00 00 02 37 | konsulent237@example.com
+
+BAGGRUND
+Testkonsulent 237 er sikkerhedsarkitekt med ni års erfaring i detailhandlen siden 2017 (2017 til 2026). Fokus er at gøre informationssikkerhed praktisk anvendelig i forretninger med mange butikker, høje transaktionsmængder og stramme driftskrav.
+
+HOVEDOPGAVER I DETAILHANDLEN
+Gennem samtlige ni år fra 2017 til 2026 har Testkonsulent 237 designet og vedligeholdt sikkerhedsarkitektur for større detailkæder. Konsulenten har været arkitekt for ledelsessystemer og tekniske kontroller baseret på ISO 27001 i ni år, så både hovedkontor og butiksdrift kan dokumenteres og revideres effektivt. I samme niårige periode har vedkommende tegnet netværks- og adgangsarkitektur efter principperne i Zero Trust samt fastlagt tekniske og organisatoriske sikkerhedskrav rettet mod NIS2 på tværs af kritiske forsynings- og salgssystemer.
+
+METODER OG SAMARBEJDE
+Arbejdet foregår i tæt samspil med ledelse, forretningsenheder, leverandører og driftsteams. Konsulenten har gennemført kurser i TOGAF, ITIL 4 og agil sikkerhedsstyring og har en kandidatgrad i IT-sikkerhed og ledelse.
+
+BASISDATA
+* Sprog: Dansk og engelsk i både skrift og tale.
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

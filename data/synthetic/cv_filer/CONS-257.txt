@@ -1,0 +1,18 @@
+Testkonsulent 257
+E-mail: konsulent257@example.com
+Telefon: +45 00 00 02 57
+Adresse: Testvej 257, 0000 Testby
+
+Rolle og retning
+Med seksten års erfaring som IT-arkitekt i detailbranchen fra 2010 til 2026 bistår Testkonsulent 257 detailvirksomheder med at opbygge skalerbare og sammenhængende systemlandskaber. Konsulenten fokuserer på tydelige grænseflader mellem lager, indkøb, økonomi og kundevendte kanaler samt realistiske transitionsplaner.
+
+Udvalgte arkitekturforløb
+* Service- og applikationsarkitektur i Flask: Gennem femten år fra 2011 til 2026 har Testkonsulent 257 været arkitekt for modulopbyggede tjenester i Flask, fastlagt snitfladestandarder og sikret ensartede principper på tværs af flere udviklingsteams i detailhandlen.
+* Kerneplatforme i Java og Python: I tolv år siden 2014 har konsulenten designet målarkitekturer for forretningskritiske komponenter baseret på Java og Python, herunder fordeling af ansvar mellem systemer og principper for fejltolerance og høj tilgængelighed.
+* Dataarkitektur i MySQL: Gennem tolv år fra 2014 til 2026 har konsulenten tegnet løsningen for datamodeller, skaleringsstrategier og arkiveringsprincipper i MySQL til understøttelse af store varekartoteker og salgsdata.
+
+Fagligt fundament og kurser
+Certificeret i TOGAF og SAFe med løbende efteruddannelse i agil leverance og interessenthåndtering. Testkonsulent 257 arbejder vant i både arkitekturråd og tværfaglige workshops.
+
+Sprog og sikkerhedsgodkendelse
+Behersker dansk og engelsk i skrift og tale. Sikkerhedsgodkendt.

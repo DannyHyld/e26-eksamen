@@ -1,0 +1,19 @@
+Testkonsulent 227
+Testvej 227, 0000 Testby
+Telefon: +45 00 00 02 27
+E-mail: konsulent227@example.com
+
+KARRIEREFORLØB I BANKSEKTOREN (2015 TIL 2026)
+Testkonsulent 227 har elleve års sammenhængende erfaring som projektleder i bankverdenen. Arbejdet har spændt fra mindre forretningsprojekter til flerårige programleverancer med budgetansvar, leverandørkoordinering og tæt kontakt til ledelse og compliance.
+
+2015 til 2019: Projektleder for interne kundesystemer
+Var ansvarlig for tidsplaner, økonomi og interessentstyring i en række leverancer til filialnet og rådgivning. I perioden 2016 til 2019 ledte vedkommende blandt andet en udskiftning af komponenter baseret på Java (tre år i denne periode) og koordinerede testforløb sammen med forretningen.
+
+2019 til 2022: Projektleder for betalings- og kreditløsninger
+Styrede udviklingsteams og eksterne samarbejdspartnere på tværs af flere projekter. Havde budget- og leveranceansvar for initiativer baseret på .NET (tre år her) samt yderligere to år med Java, og koordinerede datamigreringer og leverancer omkring MySQL i tre år fra 2019 til 2022.
+
+2022 til 2026: Seniorprojektleder for digitale banktjenester
+Ledte i fire år (2022 til 2026) produkt- og projektleverancer på Flask med fokus på tidsplan, risikostyring og godkendelser. Styrede desuden opgraderinger af platforme på .NET (to år, samlet fem års ledelseserfaring) samt MySQL (to år, samlet fem års ledelseserfaring). Samlet set dækker porteføljen fem år med Java, fem år med .NET, fem år med MySQL og fire år med Flask.
+
+CERTIFICERINGER OG STAMDATA
+Testkonsulent 227 er certificeret i PRINCE2 og Scrum Master. Sprog: Dansk i skrift og tale. Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

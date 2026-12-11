@@ -1,0 +1,16 @@
+Testkonsulent 034
+Mail: konsulent034@example.com | Tlf.: +45 00 00 00 34 | Testvej 34, 0000 Testby
+
+Testkonsulent 034 er systemudvikler med tre års erfaring i energisektoren, fra 2023 til 2026. Fokus ligger på stabil drift, grundig fejlretning og løbende videreudvikling af centrale afregnings- og forsyningssystemer i samarbejde med forretningsspecialister og erfarne kolleger.
+
+KONKRETE OPGAVER I ENERGISEKTOREN
+- JCL (tre år): Skrev, testede og vedligeholdt daglige og månedlige batchkørsler til indlæsning af forbrugsdata og kundeberegninger.
+- CICS (to år): Programmerede mindre udvidelser og fejlrettede eksisterende transaktioner brugt af kundeservice og afregningsmedarbejdere.
+- z/OS (to år): Udviklede og fejlrettede driftsnære komponenter på z/OS samt bidrog til oprydning i forældede jobkæder.
+- DB2 (et år): Skrev og tilpassede databaseforespørgsler og vedligeholdt tabelstrukturer i forbindelse med nye rapporteringskrav.
+
+ARBEJDSFORM OG KURSER
+Testkonsulent 034 arbejder i et fast Scrum-team og kender til ITIL-processer for ændringshåndtering og fejlsporing. Har taget interne kurser i kvalitetssikring, testmetodik og energimarkedets forretningsprocesser.
+
+SPROG OG GODKENDELSE
+Begår sig professionelt på både dansk og engelsk. Har ingen sikkerhedsgodkendelse.

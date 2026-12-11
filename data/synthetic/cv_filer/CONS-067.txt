@@ -1,0 +1,24 @@
+Testkonsulent 067
+Adresse: Testvej 67, 0000 Testby | Telefon: +45 00 00 00 67 | Mail: konsulent067@example.com
+
+KERNEKOMPETENCER
+* SAP Basis: 10 års udviklings- og tilpasningserfaring i offentlig sektor (2016 til 2026)
+* ABAP: 10 års programmering, udvidelser og fejlretning i offentlig sektor (2016 til 2026)
+* Fiori: 7 års udvikling af brugerflader og forretningsapps i offentlig sektor (2019 til 2026)
+* Azure: 2 års udvikling og integrationserfaring i detailbranchen (2014 til 2016)
+
+PROFIL
+Testkonsulent 067 er en erfaren udvikler med ti år i det offentlige og to år i detailhandlen. Styrken ligger i at omsætte komplekse forretningskrav til stabil, veldokumenteret kode og samarbejde tæt med både fagspecialister, testansvarlige og driftsfolk.
+
+ANSÆTTELSER OG OPGAVER
+
+Seniorudvikler, offentlig sektor (2016 til 2026)
+Gennem ti år har Testkonsulent 067 kodet, vedligeholdt og fejlrettet store offentlige økonomi- og forvaltningssystemer. Opgaverne har spændt fra tekniske opgraderinger og fejlretning i SAP Basis over nyudvikling af rapporter og snitflader i ABAP til opbygning af brugervenlige selvbetjeningsløsninger i Fiori fra 2019 til 2026. Leverancerne blev gennemført efter Scrum og ITIL med løbende afstemning i tværfaglige teams.
+
+Udvikler, detailbranchen (2014 til 2016)
+I to år udviklede og vedligeholdt konsulenten mindre integrationsløsninger og digitale kundeværktøjer i Azure for en landsdækkende detailkæde.
+
+EFTERUDDANNELSE, SPROG OG SIKKERHED
+Kurser i Scrum, agil test og ITIL.
+Sprog: Dansk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

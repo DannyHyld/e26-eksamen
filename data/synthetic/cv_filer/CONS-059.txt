@@ -1,0 +1,20 @@
+Testkonsulent 059
+Mail: konsulent059@example.com
+Telefon: +45 00 00 00 59
+Adresse: Testvej 59, 0000 Testby
+
+Specialiseret udvikler i medicinalbranchen
+Testkonsulent 059 har tolv års erfaring som udvikler i pharma-sektoren fra 2014 til 2026. Vedkommende har stor praktisk rutine i at skrive, teste og vedligeholde forretningskritisk kode i validerede produktions- og forsyningsmiljøer.
+
+Teknisk erfaring
+* ABAP: 10 års udviklingserfaring (2016 til 2026)
+* SAP Basis: 10 års praktisk erfaring (2016 til 2026)
+* SAP S/4HANA: 9 års udviklingserfaring (2017 til 2026)
+
+Udvalgte pharma-opgaver
+Fra 2017 til 2026 har Testkonsulent 059 udviklet og fejlrettet løsninger på SAP S/4HANA i forbindelse med produktionsplanlægning, sporbarhed og kvalitetskontrol i medicinalvirksomheder. Arbejdet omfattede løbende programmering af tilpasninger i ABAP samt teknisk vedligeholdelse, opsætning og fejlsøgning inden for SAP Basis, så systemerne levede op til strenge krav til dokumentation og stabilitet.
+
+I perioden 2014 til 2017 indgik vedkommende som udvikler i en dansk medicinalvirksomheds interne IT-afdeling med fokus på fejlretning og vedligeholdelse af produktionsnære systemer, hvor det daglige arbejde fra 2016 omfattede både ABAP og SAP Basis.
+
+Kurser, sprog og sikkerhedsgodkendelse
+Kurser i ITIL, agil leverance, Scrum og kvalitetssikring i regulerede miljøer. Arbejder ubesværet på dansk og engelsk i internationale projekter. Testkonsulent 059 er sikkerhedsgodkendt.

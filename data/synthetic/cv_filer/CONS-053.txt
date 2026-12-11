@@ -1,0 +1,18 @@
+Testkonsulent 053
+Mail: konsulent053@example.com
+Telefon: +45 00 00 00 53
+Adresse: Testvej 53, 0000 Testby
+
+Kompetenceprofil som IT-arkitekt
+Testkonsulent 053 har elleve års erfaring som IT-arkitekt i den offentlige sektor. Fokus ligger på at tegne sammenhængende data- og analysearkitekturer, der gør det muligt for myndigheder at træffe oplyste beslutninger på et dokumenteret datagrundlag. Vedkommende arbejder typisk i krydsfeltet mellem direktion, forretningsenheder og udviklingsteams og fastlægger løsningsdesign, standarder og styring.
+
+Erfaringsområder opgjort i år
+Inden for ledelsesinformation har Testkonsulent 053 ti års erfaring med at designe rapporterings- og datamodeller i Power BI til offentlige styrelser og kommuner. Hertil kommer ni års arkitekturerfaring med Python, hvor opgaven har været at specificere opbygningen af analyse- og datapipelines samt fastlægge krav til kvalitet og sporbarhed.
+
+På data- og beregningslaget har vedkommende otte års erfaring som arkitekt for løsninger bygget omkring SQL og syv års erfaring med at tegne storskala databehandlingsarkitektur i Spark. I alle opgaver har ansvaret ligget på målarkitektur, tekniske valg og samarbejde med leverandører.
+
+Uddannelse, metoder og formelle forhold
+* Certificeret i TOGAF og kursus i SAFe samt offentlig projektstyring.
+* Erfaren facilitator af forretningsworkshops og arkitekturgennemgange.
+* Sprog: Flydende dansk og engelsk.
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt til arbejde i fortrolige offentlige miljøer.

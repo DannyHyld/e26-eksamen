@@ -1,0 +1,20 @@
+Testkonsulent 180
+E-mail: konsulent180@example.com
+Telefon: +45 00 00 01 80
+Adresse: Testvej 180, 0000 Testby
+
+Kort om profilen
+Softwareudvikler med tre års praktisk erfaring i banksektoren fra 2023 til 2026. Testkonsulent 180 arbejder direkte med både skybaserede komponenter og klassiske kernesystemer og trives i tværfaglige teams med tæt kontakt til forretningen.
+
+Praktisk udviklingserfaring i banksektoren
+Siden 2023 har konsulenten programmeret og vedligeholdt integrationer og kundevendte tjenester i Azure som led i en banks løbende digitalisering, i alt tre års erfaring. Fra 2024 til 2026 har opgaverne også omfattet to års udvikling på bankens centrale kerneapplikationer, hvor Testkonsulent 180 har skrevet og fejlrettet forretningslogik i COBOL, vedligeholdt datastrukturer og udtræk i DB2 samt kodet og tilpasset natlige batchkørsler i JCL. I det seneste år, fra 2025 til 2026, har vedkommende desuden programmeret og fejlrettet transaktionsmoduler i CICS til kontohåndtering og betalinger.
+
+Faglig værktøjskasse
+* Azure: tre års erfaring (2023 til 2026)
+* COBOL: to års erfaring (2024 til 2026)
+* DB2: to års erfaring (2024 til 2026)
+* JCL: to års erfaring (2024 til 2026)
+* CICS: et års erfaring (2025 til 2026)
+
+Sprog, kurser og sikkerhed
+Kurser i Scrum, agil leverance og grundlæggende ITIL. Arbejdssprog er dansk i både skrift og tale. Sikkerhedsgodkendt.

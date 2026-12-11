@@ -1,0 +1,17 @@
+Testkonsulent 252
+Mail: konsulent252@example.com
+Telefon: +45 00 00 02 52
+Adresse: Testvej 252, 0000 Testby
+
+Baggrund
+Testkonsulent 252 er IT-projektleder med otte års sammenhængende erfaring i pharmabranchen fra 2018 til 2026. Konsulenten styrer sikkerheds- og complianceprojekter fra opstart til overdragelse i drift med fast greb om tidsplan, økonomi, risikolog og ledelsesrapportering.
+
+Ledelseserfaring i pharma
+Gennem de seneste tre år fra 2023 til 2026 har Testkonsulent 252 ledet koncernens opbygning og vedligeholdelse af ledelsessystemet efter ISO 27001, herunder koordinering af interne audits, opfølgning på handleplaner og dialog med forretningsledelsen.
+
+Fra 2024 til 2026, i alt to år, har konsulenten samtidig været ansvarlig for tre centrale sikkerhedsinitiativer i pharmasektoren: et projekt om etablering af overvågning omkring SIEM, et tværgående projekt for indførelse af adgangsstyring gennem IAM samt et forandringsprogram med fokus på Zero Trust på tværs af forsknings- og produktionsenheder. I alle tre spor styrede Testkonsulent 252 leverandører, havde budgetansvar og koordinerede testforløb og kommunikation med berørte afdelinger.
+
+Tidligere i perioden fra 2018 til 2023 ledte konsulenten generelle IT-leveranceprojekter i samme branche med fokus på procesoptimering, dokumentationskrav og overdragelse til drift.
+
+Metoder og rammevilkår
+Certificeret i PRINCE2, IPMA og SAFe. Stærkt vant til interessenthåndtering i regulerede miljøer. Behersker dansk og engelsk flydende i skrift og tale. Testkonsulent 252 er sikkerhedsgodkendt.

@@ -1,0 +1,19 @@
+Testkonsulent 045
+konsulent045@example.com
++45 00 00 00 45
+Testvej 45, 0000 Testby
+
+Ledelsesprofil
+Erfaren IT-projektleder med samlet otte års erfaring fra komplekse programmer i energisektoren og medicinalbranchen. Testkonsulent 045 styrer tidsplaner, økonomi, risici og leverandørsamarbejde med klar rapportering til styregrupper og topledelse.
+
+Projektledelse i energisektoren (2021 til 2026, fem år)
+* Ledte et femårigt transformationsprogram centreret omkring SAP S/4HANA og driftsplatformen SAP Basis, med fuldt budgetansvar og koordinering på tværs af forretningsenheder og eksterne konsulenthuse.
+* Var i tre år (2023 til 2026) ansvarlig for udrulningsprojekter omkring nye brugerflader i Fiori, herunder interessenthåndtering, forandringsledelse og testkoordinering med slutbrugere.
+* Koordinerede i to år (2021 til 2023) tilpasningsforløb og leveranceplaner for udviklingsteams omkring ABAP, hvor fokus var på leverancestyring, godkendelseskriterier og fremdriftsopfølgning.
+
+Projektledelse i pharma (2018 til 2021, tre år)
+* Styrede gennem tre år regulatoriske IT-projekter i en medicinalvirksomhed med høje krav til dokumentation og validering.
+* Havde i et år (2020 til 2021) det overordnede projektansvar for et migreringsforløb, der omfattede planlægning og driftskoordinering omkring eksisterende kørsler i JCL.
+
+Certificeringer og rammer
+PRINCE2 Practitioner, ITIL Foundation og kurser i programledelse og interessentstyring. Testkonsulent 045 kommunikerer ubesværet på både dansk og engelsk og er sikkerhedsgodkendt.

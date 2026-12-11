@@ -1,0 +1,27 @@
+Testkonsulent 121
+Mail: konsulent121@example.com | Telefon: +45 00 00 01 21
+Adresse: Testvej 121, 0000 Testby
+
+PROFIL
+Testkonsulent 121 er en erfaren IT-arkitekt med ni års erfaring fra den offentlige sektor i perioden 2017 til 2026. Arbejdet har gennem hele forløbet haft fokus på at designe stabile løsninger, fastlægge snitflader og tegne målarkitektur til komplekse forretningskritiske systemer.
+
+KERNEKOMPETENCER
+* DB2: 9 års erfaring som arkitekt (2017 til 2026)
+* JCL: 8 års erfaring med arkitektur og jobstruktur (siden 2018)
+* CICS: 7 års erfaring med løsningsdesign (siden 2019)
+* COBOL: 7 års erfaring med systemarkitektur (siden 2019)
+* Docker: 5 års erfaring med design af containerbaserede miljøer (siden 2021)
+
+UDVALGTE PROJEKTER
+Offentlig styrelse, løsningsarkitekt (2021 til 2026)
+Var arkitekt for en gradvis modernisering af eksisterende sagsbehandlingssystemer. Testkonsulent 121 tegnede løsningen, så komponenter omkring CICS, DB2, JCL og COBOL spillede sikkert sammen med nye tjenester afviklet i Docker. Fastlagde principper for driftsstabilitet i tæt dialog med forretning og leverandører.
+
+Kommunalt it-fællesskab, systemarkitekt (2017 til 2021)
+Designede datastruktur og overordnet systemarkitektur for centrale registre baseret på DB2 fra 2017, suppleret med arkitektur for batchafvikling i JCL fra 2018 samt transaktionslag i CICS og forretningsmoduler i COBOL fra 2019.
+
+KURSER OG METODER
+Certificeret i TOGAF og ITIL. Vant til agil leverance og samarbejde med tværfaglige teams.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

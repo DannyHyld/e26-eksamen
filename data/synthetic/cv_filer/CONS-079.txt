@@ -1,0 +1,19 @@
+Testkonsulent 079
+Mail: konsulent079@example.com | Telefon: +45 00 00 00 79 | Adresse: Testvej 79, 0000 Testby
+
+PROFIL
+Dataingeniør med fire års erfaring fra pharmabranchen i perioden 2022 til 2026. Testkonsulent 079 bygger, vedligeholder og fejlretter datapipelines og rapporteringsgrundlag i tæt samarbejde med kvalitetsafdelinger, forretningsanalytikere og produktionsplanlæggere.
+
+UDVALGTE LEVERANCER I PHARMA (2022 TIL 2026)
+I et reguleret pharmamiljø har arbejdet spændt over klargøring af data, fejlretning af daglige indlæsninger og udvikling af nye analyseflows:
+* SQL (2 år, 2024 til 2026): Skrev, optimerede og vedligeholdt forespørgsler, tabeller og datavalideringer til produktions- og kvalitetsoverblik.
+* Power BI (1 år, 2025 til 2026): Udviklede og fejlrettede rapporter og datamodeller til løbende opfølgning i forretningen.
+* Python (1 år, 2025 til 2026): Programmerede scripts til indsamling, rensning og kontrol af rådata fra laboratorie- og produktionssystemer.
+* Spark (1 år, 2024 til 2025): Kodede og vedligeholdt datatransformationer til behandling af større datamængder.
+
+Derudover indgik konsulenten i de første to år af perioden (2022 til 2024) i forberedelse af datakvalitet, test og dokumentation sammen med et agilt data-team.
+
+KURSER, SPROG OG SIKKERHED
+Kurser i Scrum, datakvalitet og agil leverance.
+Sprog: Dansk og engelsk på højt niveau.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

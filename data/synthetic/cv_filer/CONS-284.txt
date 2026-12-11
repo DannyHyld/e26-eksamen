@@ -1,0 +1,22 @@
+Testkonsulent 284
+Mail: konsulent284@example.com
+Tlf.: +45 00 00 02 84
+Adresse: Testvej 284, 0000 Testby
+
+Kort profil
+Testkonsulent 284 har arbejdet som dataingeniør i banksektoren gennem 16 år fra 2010 til 2026. I dagligdagen arbejder konsulenten tæt på kreditafdelinger, risikofolk og rapporteringsteams. Ud over det daglige udviklingsarbejde deltog konsulenten jævnligt i styregruppemøder for at give teknisk status og afklare afhængigheder med ledelsen.
+
+Projektforløb i banksektoren
+Dataplatform til risikorapportering (2018 til 2026)
+Som erfaren dataudvikler skrev og vedligeholdt Testkonsulent 284 komplekse udtræk og datamodeller i SQL samt transformationslag i dbt. Konsulenten programmerede ligeledes tunge batchkørsler i Spark til daglig opgørelse af eksponeringer og fejlrettede løbende i forretningsrapporter bygget i Power BI. I projektet koordinerede konsulenten løbende leverancevinduer med forretningen og deltog i månedlige styregruppemøder.
+
+Modernisering af bankens datavarehus (2013 til 2018)
+Udviklede og testede nye dataflows i dbt og Spark, så datakvaliteten til myndighedsrapportering blev mere ensartet. Fra 2014 byggede og vedligeholdt konsulenten datamodeller og beregningsmål i Power BI, samtidig med at eksisterende SQL-forespørgsler blev omskrevet og optimeret.
+
+Driftsnær dataudvikling i privatkundebank (2010 til 2013)
+Startede som dataingeniør med fokus på datakvalitet, fejlretning og vedligeholdelse af interne udtræk. Fra 2012 kodede og vedligeholdt konsulenten faste udtræk og datatabeller i SQL i samarbejde med bankens økonomiteam.
+
+Uddannelse og formalia
+Kandidatgrad i matematik og økonomi, 2010. Kurser i Scrum og ITIL.
+Arbejdssprog: Dansk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

@@ -1,0 +1,23 @@
+Testkonsulent 288
+Mail: konsulent288@example.com
+Telefon: +45 00 00 02 88
+Adresse: Testvej 288, 0000 Testby
+
+Faktaboks
+Rolle: Løsningsarkitekt (2 års erfaring, 2024 til 2026)
+Branche: Energi
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+
+Baggrund og arkitektfokus
+Testkonsulent 288 er en struktureret IT-arkitekt med fokus på forretningssystemer i energisektoren. Siden 2024 har konsulenten arbejdet tæt sammen med forretningsansvarlige, driftsleverandører og udviklingsteams om at tegne sammenhængende løsninger, der understøtter drift og økonomi i forsynings- og energivirksomheder.
+
+Gennemførte arkitektopgaver
+Modernisering af ERP-landskab hos energiselskab (2024 til 2026)
+I to år var Testkonsulent 288 med til at designe målarkitektur og integrationsprincipper omkring SAP S/4HANA. Opgaven omfattede afklaring af forretningskrav, valg af standardprocesser og udarbejdelse af beslutningsoplæg til arkitekturrådet.
+
+Teknisk fundament og brugerfladedesign (2025 til 2026)
+Over det seneste år fastlagde konsulenten arkitekturkrav for drift, opgraderinger og miljøstruktur inden for SAP Basis. I samme periode designede konsulenten brugerrejsen og fladeopbygningen i Fiori for teknikere og planlæggere i energiselskabet, så arbejdsgangene blev mere ensartede.
+
+Uddannelse og metode
+Cand.it. i forretningsorienteret IT (2024) samt kursus i TOGAF og ITIL. Vant til at arbejde efter agile principper i tæt samspil med forretningsinteressenter.

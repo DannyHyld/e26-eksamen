@@ -1,0 +1,18 @@
+Testkonsulent 016
+Testvej 16, 0000 Testby | +45 00 00 00 16 | konsulent016@example.com
+
+Resume
+Projektleder med femten års erfaring fra energisektoren (2011 til 2026). Testkonsulent 016 har gennem en lang række dataprojekter og forretningsinitiativer stået for sikker styring af tid, økonomi, risici og interessenter.
+
+Udvalgte projekter som projektleder i energisektoren
+* Ledelsesrapportering og forretningsindsigt (2022 til 2026): I fire år ledte og koordinerede Testkonsulent 016 et hold af specialister, der leverede nye styringsrapporter på Power BI. Konsulenten havde det fulde budgetansvar, styrede milepæle og sikrede forankring hos forretningens chefer.
+* Konsolidering af forbrugsdata (2021 til 2025): Gennem fire år var konsulenten ansvarlig for fremdrift, leverandørstyring og kravprioritering i et dataprojekt baseret på SQL. Fokus lå på styregrupperapportering, testkoordinering og rettidig overdragelse til drift.
+* Automatisering af prognosemodeller (2020 til 2023): I tre år styrede konsulenten et tværfagligt projekt, hvor udviklingsteamet byggede beregningsværktøjer i Python. Rollen omfattede planlægning, risikostyring og daglig koordinering mellem analytikere og forretning.
+* Tidligere projektledelse (2011 til 2020): Ledte en række it- og forretningsprojekter inden for kundeservice og drift i energibranchen.
+
+Certificeringer og kurser
+Cand.merc. i organisation. Certificeret i PRINCE2, SAFe og ITIL.
+
+Øvrige oplysninger
+Sprog: Dansk i skrift og tale.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

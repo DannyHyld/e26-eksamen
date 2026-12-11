@@ -1,0 +1,23 @@
+Testkonsulent 146
+Mail: konsulent146@example.com
+Telefon: +45 00 00 01 46
+Adresse: Testvej 146, 0000 Testby
+
+Overblik:
+Rolle: Dataingeniør (femten år i den offentlige sektor, 2011 til 2026)
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+
+Karriereforløb (kronologisk):
+
+2011 til 2015: Dataingeniør i offentlig styrelse
+Testkonsulent 146 begyndte karrieren i den offentlige sektor med at opbygge datagrundlag til lovpligtige indberetninger og ledelsesstatistik. Fra 2012 programmerede konsulenten datakørsler i Python og skrev transformationsmodeller i dbt, der rensede og samlede data fra flere fagsystemer. Opgaverne indbefattede også vedligeholdelse og fejlretning af daglige udtræk.
+
+2015 til 2020: Erfaren dataudvikler i kommunalt samarbejde
+Fra 2015 kom SQL ind som fast del af hverdagen ved siden af Python og dbt. Her udviklede konsulenten nye datamodeller i SQL, skrev genbrugelige moduler i dbt og programmerede valideringsskripts i Python, som fangede uoverensstemmelser i borgerdata og økonomital, før tallene blev sendt videre til analysegrupper.
+
+2020 til 2026: Senior dataingeniør i statslig dataplatform
+Testkonsulent 146 har de seneste seks år videreudviklet og vedligeholdt fællesoffentlige datastrømme. Samlet giver forløbet fjorten års praktisk kodning i Python, fjorten år i dbt og elleve år i SQL. Arbejdet omfatter fejlretning ved natlige kørsler, dokumentation af datakvalitet og tæt sparring med forretningsanalytikere i Scrum teams.
+
+Kurser og metoder:
+Scrum, agil leverance, offentlig datastyring og løbende interne workshops om kvalitetssikring.

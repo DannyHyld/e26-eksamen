@@ -1,0 +1,15 @@
+Testkonsulent 033
+konsulent033@example.com | +45 00 00 00 33 | Testvej 33, 0000 Testby
+
+ERFARINGSFORLØB I ENERGISEKTOREN (NYESTE FØRST)
+Energiselskab, 2016 til 2026 (Systemudvikler)
+Udviklede og vedligeholdt afregnings- og målerdataapplikationer i COBOL gennem alle ti år i denne ansættelse. Samtidig programmerede og fejlrettede Testkonsulent 033 transaktionsbilleder i CICS, skrev komplekse batchkørsler i JCL og arbejdede dagligt med udvikling og stabilisering på z/OS. Deltog i agile planlægningsmøder med forretningsejere for at sikre hurtig tilpasning til nye tariffer og markedsregler.
+
+Forsyningsvirksomhed, 2012 til 2016 (Systemudvikler)
+Begyndte i 2012 som udvikler på z/OS, hvilket samlet giver 14 års erfaring som udvikler og 14 år med z/OS frem til 2026. Skrev og vedligeholdt jobflows i JCL gennem tre år her (samlet 13 år med JCL) og arbejdede i et år med at programmere og fejlrette moduler i CICS (samlet 11 år med CICS).
+
+PROFILOPSUMMERING
+Med 14 år som udvikler i energibranchen kender Testkonsulent 033 både den tekniske motor og de forretningsmæssige krav omkring forsyningssikkerhed og kundeafregning. Arbejder metodisk efter Scrum og ITIL.
+
+UDDANNELSE, SPROG OG SIKKERHED
+Professionsbachelor i softwareudvikling samt kurser i agil leverance. Behersker dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.

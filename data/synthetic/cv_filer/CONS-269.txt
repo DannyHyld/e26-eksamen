@@ -1,0 +1,23 @@
+Testkonsulent 269
+Persondata
+Adresse: Testvej 269, 0000 Testby
+Telefon: +45 00 00 02 69
+E-mail: konsulent269@example.com
+
+Resumé
+Testkonsulent 269 har elleve års erfaring som systemudvikler i den offentlige sektor fra 2015 til 2026. Gennem hele forløbet har arbejdet været centreret om praktisk programmering, fejlretning og løbende vedligeholdelse af tunge forretningssystemer med høje krav til stabilitet og oppetid.
+
+Erhvervserfaring
+Systemudvikler, offentlig styrelse (2018 til 2026)
+I otte år har konsulenten udviklet, vedligeholdt og fejlrettet centrale registre og udbetalingssystemer. Opgaverne omfattede dagligt arbejde med kodning op mod DB2 (otte års erfaring) samt opbygning, tilretning og fejlfinding af natkørsler med JCL (otte års erfaring). Siden 2019, i alt syv år, har Testkonsulent 269 desuden programmeret og vedligeholdt driftskritiske moduler direkte på z/OS. Leverancerne blev planlagt i tæt dialog med sagsbehandlere, testere og driftsteam.
+
+Udvikler, offentlig forvaltning (2015 til 2018)
+I de første tre år som udvikler i det offentlige deltog konsulenten i vedligeholdelse, test af forretningsregler og dokumentation af eksisterende sagsbehandlingssystemer i et tværfagligt leveranceteam.
+
+Teknisk erfaringsgrundlag
+DB2 (8 år), JCL (8 år), z/OS (7 år).
+
+Kurser og formelle forhold
+Datamatiker (2015). Kurser i ITIL, Scrum og kvalitetssikring.
+Sprog: Dansk (skrift og tale).
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

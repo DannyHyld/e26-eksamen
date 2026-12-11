@@ -1,0 +1,18 @@
+Testkonsulent 032
+Adresse: Testvej 32, 0000 Testby
+Mail: konsulent032@example.com
+Telefon: +45 00 00 00 32
+
+KORT PROFIL
+Projektleder med otte års erfaring i detailbranchen siden 2018. Testkonsulent 032 har styret forretningsnære digitaliserings- og infrastrukturprojekter fra foranalyse til idriftsættelse, altid med skarpt blik for økonomi, risici og samarbejde mellem forretning og teknik.
+
+PROJEKTLEDELSE I DETAILBRANCHEN
+- Platformsovergang i detailkæde (fire år): Ledte et flerstrenget program for flytning af forretningsapplikationer til Azure. Havde budgetansvar, styrede eksterne konsulenter og koordinerede frigivelsesplaner med butiksdriften.
+- Leveranceforbedring og standardisering (tre år): Var ansvarlig for tidsplan, interessenthåndtering og milepæle i et projekt omkring udrulning af Docker på tværs af flere udviklingsteams.
+- Udvidelse af e-handelskapacitet (to år): Koordinerede leverancer og leverandøraftaler i forbindelse med drift og skalering på AWS frem mod højsæsoner i detailhandlen.
+
+CERTIFICERINGER OG ARBEJDSMETODER
+Testkonsulent 032 er certificeret i PRINCE2 og Scrum og anvender agil leverance kombineret med klassisk styregrupperapportering efter behov. Har desuden kursus i forandringsledelse og leverandørstyring.
+
+ØVRIGE OPLYSNINGER
+Taler og skriver flydende dansk og engelsk. Ikke sikkerhedsgodkendt.

@@ -1,0 +1,29 @@
+Testkonsulent 251
+E-mail: konsulent251@example.com | Telefon: +45 00 00 02 51 | Adresse: Testvej 251, 0000 Testby
+
+Branche: Detail
+Rolle: Udvikler (11 år, 2015 til 2026)
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+
+Teknologisk erfaringsoversigt
+z/OS: 10 år (2016 til 2026)
+DB2: 10 år (2016 til 2026)
+COBOL: 10 år (2016 til 2026)
+JCL: 8 år (2018 til 2026)
+
+Opgaver i detailhandlen
+
+Udvikler på logistik- og indkøbsplatform, Detailkæde (2018 til 2026)
+Testkonsulent 251 har som fast udvikler kodet nye funktioner til varegenbestilling og leverandørafregning. Opgaverne omfattede:
+* Programmering og fejlretning af forretningsregler i COBOL.
+* Skrivning og vedligeholdelse af natlige kørselsforløb i JCL gennem otte år.
+* Udvikling og løbende fejlfinding i dataadgang mod DB2 samt vedligeholdelse af kørselsmiljøer på z/OS.
+* Deltagelse i daglige tavlemøder efter kanban og tæt dialog med forretningsbrugere.
+
+Junior- og systemudvikler, Dansk detailvirksomhed (2015 til 2018)
+* Startede i 2015 med vedligeholdelse og mindre ændringer i detailkædens varehåndtering.
+* Fra 2016 programmerede Testkonsulent 251 i COBOL, vedligeholdt tabeller og forespørgsler i DB2 og fejlrettede applikationer på z/OS.
+
+Kurser og metode
+Gennemført kurser i Scrum, ITIL og kanban. Vant til at dokumentere kodeændringer og samarbejde med testere på både dansk og engelsk. Ingen sikkerhedsgodkendelse.

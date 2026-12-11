@@ -1,0 +1,16 @@
+Testkonsulent 148
+Testvej 148, 0000 Testby
+konsulent148@example.com
++45 00 00 01 48
+
+Testkonsulent 148 er en rolig og struktureret projektleder med ni års erfaring fra den offentlige sektor og to års tidligere erfaring fra energisektoren. I begge brancher har rollen handlet om at lede teams, holde styr på økonomi og tidsplaner samt skabe overblik for styregrupper og fagchefer.
+
+Udvalgte opdrag:
+* Offentlig infrastrukturplatform (2021 til 2026): Ledte i fem år to sammenhængende spor, hvor eksterne og interne specialister arbejdede med Kubernetes og Terraform. Konsulenten var ansvarlig for tidsplan, risikostyring og løbende afklaring med driftsledelsen.
+* Offentligt skyprogram (2022 til 2026): Styrede gennem fire år flytningen af centrale fagsystemer til Azure, herunder leverandørkoordinering, budgetopfølgning og overdragelse til drift efter ITIL.
+* Containerisering i statslig myndighed (2024 til 2026): Koordinerede et toårigt forløb omkring indførelse af Docker i udviklingsafdelingen med fokus på forandringsledelse, bemanding og milepæle.
+* Tværgående offentlige digitaliseringsprojekter (2017 til 2021): Havde projektledelsesansvar for udbud, kravspecifikation og implementering i tæt dialog med sagsbehandlere og ledelse.
+* Kundesystem i energiselskab (2015 til 2017): Før skiftet til det offentlige styrede Testkonsulent 148 i to år et leveranceprojekt i energisektoren baseret på .NET, hvor ansvaret omfattede økonomi, fremdrift og godkendelse af leverancer.
+
+Metoder, sprog og sikkerhed:
+Uddannet i PRINCE2 og SAFe. Arbejdssprog er udelukkende dansk. Ikke sikkerhedsgodkendt.

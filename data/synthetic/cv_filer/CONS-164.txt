@@ -1,0 +1,17 @@
+Testkonsulent 164
+konsulent164@example.com
++45 00 00 01 64
+Testvej 164, 0000 Testby
+
+Profil og arbejdsområde
+IT-projektleder og leveranceleder med fjorten års sammenhængende erfaring fra banksektoren fra 2012 til 2026. Testkonsulent 164 er specialiseret i at styre teknisk tunge moderniseringsprogrammer, hvor mange leverandører, compliancekrav og stramme tidsplaner skal forenes.
+
+Projektforløb i banksektoren
+I perioden 2024 til 2026 styrede konsulenten et toårigt transitionsprogram, hvor en nordisk bank flyttede udvalgte kernetjenester til Azure. Opgaven omfattede fuldt budgetansvar, risikostyring og ugentlig fremdriftsopfølgning over for styregruppen. Undervejs koordinerede vedkommende tre leveranceteams, der arbejdede med Azure, Kubernetes og Terraform, og sikrede, at tidsplaner for miljøetablering i Azure og afprøvning på Kubernetes blev overholdt.
+
+Fra 2023 til 2026, i alt tre år, ledte Testkonsulent 164 et parallelt platformsprogram med fokus på containerisering og automatiseret infrastruktur. Her var konsulenten projektleder for udrulningen af Kubernetes og Terraform på tværs af bankens udviklingsafdelinger. Ansvaret bestod udelukkende i prioritering, leverandørstyring, bemanding og eskalering af blokeringer omkring Kubernetes-miljøer og Terraform-leverancer, mens de tekniske hold stod for design og opsætning.
+
+Allerede fra 2021 til 2026 har konsulenten gennem fem år koordineret indførelsen af Docker i bankens leveranceorganisation. Arbejdet indebar planlægning af pilotforløb, interessenthåndtering og opfølgning på driftsklarhed omkring Docker-baserede applikationer. Fra 2012 til 2021 styrede konsulenten desuden flere regulatoriske bankprojekter efter PRINCE2, SAFe og ITIL.
+
+Formelle forhold
+Certificeret i PRINCE2 og Scrum. Taler og skriver dansk og engelsk flydende. Konsulenten er sikkerhedsgodkendt.

@@ -1,0 +1,19 @@
+Testkonsulent 272
+Adresse: Testvej 272, 0000 Testby
+Telefon: +45 00 00 02 72
+Mail: konsulent272@example.com
+
+Konsulentdossier: Sikkerhedsspecialist i detailhandlen
+
+Sammendrag
+Testkonsulent 272 har ni års samlet erfaring som sikkerhedsspecialist i detailbranchen. Arbejdet har gennem hele perioden haft tyngdepunkt i sikkerhedsarkitektur, løsningsdesign og fastlæggelse af tekniske og organisatoriske kontroller for større butikskæder og logistikfunktioner.
+
+Erfaringsområder i detailbranchen
+Gennem alle ni år som sikkerhedsspecialist har konsulenten designet sikkerhedsmodeller og fastlagt arkitekturprincipper efter Zero Trust på tværs af butiksnetværk, hovedkontor og leverandøradgange. I samme niårige forløb har Testkonsulent 272 været arkitekt for og udformet ledelsessystemer, risikostyringsmodeller og kontrolrammer i overensstemmelse med ISO 27001.
+
+I syv af årene har konsulenten tegnet løsninger og fastlagt strukturer til efterlevelse af NIS2, herunder hændelseshåndtering, leverandørkrav og teknisk segmentering. Derudover har vedkommende i fem år designet løsninger til identitets- og rettighedsstyring baseret på IAM for både butikspersonale og centrale medarbejdere.
+
+Metoder, uddannelse og formelle forhold
+Uddannet cand.merc.it med efteruddannelse i TOGAF, ITIL og risikostyring. Vant til at formidle komplekse sikkerhedsvalg til både ledelse og tekniske teams i agile organisationer.
+Sprog: Flydende på dansk og engelsk i både skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

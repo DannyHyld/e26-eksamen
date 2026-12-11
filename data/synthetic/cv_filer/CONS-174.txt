@@ -1,0 +1,21 @@
+Testkonsulent 174
+konsulent174@example.com | +45 00 00 01 74 | Testvej 174, 0000 Testby
+
+Kort profil
+Enterprise- og løsningsarkitekt med femten års erfaring i den offentlige sektor fra 2011 til 2026. Testkonsulent 174 har gennem hele perioden tegnet skalerbare platforme, fastlagt tekniske standarder og rådgivet offentlige styrelser om langsigtet arkitekturstyring.
+
+Udvalgte projekter (nyeste først)
+
+Fællesoffentlig containerplatform, statslig styrelse (2020 til 2026)
+Var hovedarkitekt for målarkitekturen bag en ny driftsplatform til borgerrettede tjenester. Fastlagde sikkerhedszoner, udrulningsmønstre og krav til reproducerbar infrastruktur i samarbejde med arkitekturråd og leverandører.
+Anvendt i arkitekturen: Kubernetes, Terraform, AWS og Docker.
+
+Konsolidering af fagsystemer i kommunalt fællesskab (2014 til 2020)
+Designede en samlet platform for over tyve kommunale applikationer og tegnede overgangen til automatiseret infrastruktur og containerbaseret drift. Fra 2014 introducerede Testkonsulent 174 standarder for infrastrukturbeskrivelse med Terraform, som supplerede den eksisterende arkitektur på AWS, Docker og Kubernetes.
+Anvendt i arkitekturen: Kubernetes, Terraform, AWS og Docker.
+
+Tidlig platformsmodernisering, offentlig myndighed (2011 til 2014)
+Fastlagde fra 2011 de første containerorienterede arkitekturprincipper omkring Kubernetes for myndighedens nye selvbetjeningsløsninger. Fra 2013 udvidede konsulenten løsningsdesignet med skydrift på AWS og ensartet pakning med Docker. Samlet giver forløbet femten års arkitekturerfaring med Kubernetes, tretten år med AWS, tretten år med Docker og tolv år med Terraform.
+
+Certificeringer, sprog og sikkerhed
+TOGAF-certificeret samt kurser i SAFe og agil leverance. Behersker dansk og engelsk. Sikkerhedsgodkendt.

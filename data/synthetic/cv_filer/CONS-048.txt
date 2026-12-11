@@ -1,0 +1,17 @@
+Testkonsulent 048
+Mail: konsulent048@example.com
+Telefon: +45 00 00 00 48
+Adresse: Testvej 48, 0000 Testby
+
+Sikkerhedsarkitektur i den offentlige sektor
+Testkonsulent 048 er en erfaren IT-arkitekt med otte års specialiseret praksis i den offentlige sektor siden 2018. Fokus har gennem hele perioden været at fastlægge sikkerhedsarkitektur, omsætte lovkrav til konkrete arkitekturprincipper og sikre ensartet styring på tværs af myndigheder og driftsleverandører.
+
+Udvalgte arkitekturopgaver
+Gennem alle otte år, fra 2018 til 2026, har Testkonsulent 048 designet strukturer og målarkitekturer med afsæt i NIS2, så offentlige institutioner kan dokumentere modstandskraft, hændelsesberedskab og forsyningskædesikkerhed. Vedkommende har udarbejdet rammeværk, risikovurderinger og arkitekturbeslutninger i samarbejde med ledelser og jurister.
+
+I syv år (2019 til 2026) har rollen omfattet at tegne arkitekturen for central logindsamling og overvågning baseret på SIEM. Opgaven bestod i at specificere datakilder, alarmprincipper og ansvarsfordeling mellem driftsorganisationer uden selv at sidde med daglig kodning.
+
+I seks år (2020 til 2026) har vedkommende desuden været arkitekt for gradvis indførelse af Zero Trust i komplekse offentlige netværks- og brugermiljøer, hvor segmentering og løbende verificering blev fastlagt i fælles referencearkitekturer.
+
+Metoder, sprog og sikkerhedsgodkendelse
+Certificeret i TOGAF og fortrolig med ITIL og offentlige udbudsprocesser. Behersker dansk og engelsk i skrift og tale. Testkonsulent 048 er sikkerhedsgodkendt.

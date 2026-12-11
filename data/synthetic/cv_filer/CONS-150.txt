@@ -1,0 +1,16 @@
+Testkonsulent 150
+konsulent150@example.com
++45 00 00 01 50
+Testvej 150, 0000 Testby
+
+ERFARING SOM ARKITEKT I BANK (2020 TIL 2026)
+Testkonsulent 150 har seks års erfaring som løsningsarkitekt i banksektoren. Arbejdet har samlet sig om at binde bankens kerneplatforme sammen med moderne driftsmiljøer, så forretningsregler og stabilitet bevares under forandring.
+* Fra 2021 til 2026 (fem år): Fastlagde arkitektur og kørselsmønstre omkring JCL i bankens nattelige afvikling og tegnede løsningen for bedre fejlisolering mellem batchjobs.
+* Fra 2022 til 2026 (fire år): Var arkitekt for samspillet mellem centrale funktioner på z/OS og nye forretningsløsninger i Azure, herunder integrationsprincipper, overvågning og overdragelse til drift.
+* Fra 2024 til 2026 (to år): Designede modulopdelinger og afgrænsninger i eksisterende COBOL løsninger, så udvalgte dele af kernebanken kunne opdateres uafhængigt af resten.
+
+TIDLIGERE ERFARING SOM UDVIKLER I DEN OFFENTLIGE SEKTOR (2019 TIL 2020)
+Inden skiftet til bankverdenen arbejdede Testkonsulent 150 i et år som udvikler på et offentligt fagsystem. Her kodede og vedligeholdt konsulenten databaselogik og tabeller i MySQL samt fejlrettede udtræk til sagsbehandlere i tæt dialog med et mindre Scrum team.
+
+METODER, SPROG OG SIKKERHEDSGODKENDELSE
+Kurser i TOGAF, Scrum og arkitekturdokumentation. Taler og skriver både dansk og engelsk. Testkonsulent 150 er sikkerhedsgodkendt.

@@ -1,0 +1,14 @@
+KONSULENTPROFIL: Testkonsulent 188
+Kontakt: konsulent188@example.com, +45 00 00 01 88
+Adresse: Testvej 188, 0000 Testby
+
+HVAD TESTKONSULENT 188 BIDRAGER MED
+Tolv års samlet indsats i den offentlige sektor fordelt på ti år som løsningsarkitekt (2016 til 2026) og to tidligere år som systemudvikler (2014 til 2016). Styrken ligger i at omsætte lovkrav, økonomi- og borgerprocesser til klare tekniske designs, som eksterne leverandører og interne teams kan bygge efter uden misforståelser.
+
+OPGAVEHISTORIK I DEN OFFENTLIGE SEKTOR
+* 2020 til 2026, Løsningsarkitekt i statslig styrelse: Fastlagde løsningsdesign for en samlet økonomistyring og sagsunderstøttelse på SAP S/4HANA. Testkonsulent 188 designede brugergrænsefladekoncepter i Fiori (seks år, 2020 til 2026) og var arkitekt for udvidelsesprincipper i ABAP, så standardfunktionalitet og kundespecifikke tilpasninger forblev adskilt.
+* 2016 til 2020, Løsningsarkitekt i offentligt moderniseringsprogram: Tegnede fra 2017 overgangsarkitekturen mod SAP S/4HANA (i alt ni år frem til 2026) og definerede fra 2018 arkitekturretningslinjer for integrationer og udvidelser i ABAP (i alt otte år frem til 2026). Indledte rollen i 2016 med overordnet systemdesign og kravafklaring i tæt samspil med forretningsenheder.
+* 2014 til 2016, Udvikler i offentlig it-enhed: Skrev, vedligeholdt og fejlrettede infrastrukturkode i Terraform gennem to år for at automatisere test- og driftsmiljøer.
+
+KURSER OG VILKÅR
+Cand.merc.dat., kursus i TOGAF, PRINCE2 Foundation samt erfaring med Scrum og offentlige udbudsforløb. Arbejdssprog er udelukkende dansk i både mundtlig og skriftlig kommunikation. Ikke sikkerhedsgodkendt.

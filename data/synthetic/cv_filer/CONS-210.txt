@@ -1,0 +1,16 @@
+Testkonsulent 210
+Testvej 210, 0000 Testby
+Mail: konsulent210@example.com | Telefon: +45 00 00 02 10
+
+Projektportefølje og ledelsesprofil
+Testkonsulent 210 er IT-projektleder med to års fokuseret erfaring fra detailhandlen i perioden 2024 til 2026. Fokus ligger på sikkerhedsprogrammer, hvor tidsplan, budget, interessenthåndtering og stram leverancestyring afgør, om forretningen kommer sikkert i mål uden afbrydelser i butiksdriften.
+
+Sikkerhedsprogram i landsdækkende detailkoncern (2024 til 2026)
+Som projektleder var Testkonsulent 210 ansvarlig for planlægning, risikostyring og fremdrift på et samlet toårigt sikkerhedsprogram med fuldt budgetansvar over for koncernens styregruppe. Opgaverne omfattede:
+* Ledte indførelsen af Zero Trust på tværs af hovedkontor, lagre og butiksnetværk gennem to år i tæt koordinering med eksterne leverandører.
+* Styrede arbejdet med certificeringsparathed efter ISO 27001 i to år, herunder milepælsplaner, ledelsesrapportering og koordinering af interne audits.
+* Koordinerede modernisering af IAM i to år, så roller og rettigheder for både faste og sæsonansatte medarbejdere blev styret efter faste forretningsgange.
+* Var ansvarlig for implementeringsplanen til NIS2 i to år, hvor krav fra ledelse, jura og drift blev samlet i en fælles leveranceplan.
+
+Arbejdsmetoder og baggrund
+Certificeret i PRINCE2 og trænet i agil leverance samt Scrum. Uddannet cand.merc. i projektledelse og forretningsudvikling. Arbejder professionelt på både dansk og engelsk og er sikkerhedsgodkendt.

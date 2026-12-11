@@ -1,0 +1,16 @@
+Testkonsulent 012
+Testvej 12, 0000 Testby | +45 00 00 00 12 | konsulent012@example.com
+
+Tidlige år som it-arkitekt
+Testkonsulent 012 har arbejdet som it-arkitekt i den offentlige sektor i femten år fra 2011 til 2026. De første to år gik med at fastlægge overordnede principper for systemlandskaber, datadeling og governance i samarbejde med offentlige styrelser og eksterne leverandører med TOGAF som fælles ramme.
+
+Konsolidering og større løsninger
+Fra 2013 til 2026, gennem tretten år, var Testkonsulent 012 arkitekt for store offentlige løsninger, hvor konsulenten designede både teknisk platform og applikationslag. I hele denne trettenårige periode tegnede konsulenten løsningen for driftsarkitektur og opgraderingsveje i SAP Basis, fastlagde brugerfladearkitektur og designprincipper i Fiori og designede tilpasningsstrategier og udvidelsesmodeller for ABAP.
+
+Seneste år og styringssamarbejde
+I de seneste år har fokus især været på forenkling af komplekse offentlige landskaber, arkitekturgennemgange før udbud og tæt sparring med både forretningsledelse og udviklingsteams under SAFe og PRINCE2. Konsulenten har løbende opdateret sin viden gennem kurser i TOGAF, offentlig it-styring og arkitekturdokumentation.
+
+Fakta
+Uddannelse: Cand.polyt. i it og ledelse.
+Sprog: Dansk, flydende i skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

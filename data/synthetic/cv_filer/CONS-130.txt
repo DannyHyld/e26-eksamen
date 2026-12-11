@@ -1,0 +1,23 @@
+Testkonsulent 130
+Mail: konsulent130@example.com
+Telefon: +45 00 00 01 30
+Adresse: Testvej 130, 0000 Testby
+
+PROFIL
+Dataingeniør med fem års erfaring fra den offentlige sektor i perioden 2021 til 2026. Testkonsulent 130 bygger, skriver og vedligeholder robuste dataløsninger, der giver offentlige myndigheder pålidelige tal til styring og opfølgning.
+
+PROJEKTER I DEN OFFENTLIGE SEKTOR
+
+Statslig styrelse, dataingeniør (2025 til 2026)
+I det seneste år udviklede og fejlrettede Testkonsulent 130 nye datapipelines med fokus på store datamængder. Konsulenten skrev behandlingskode i Python og Spark for at sikre hurtig indlæsning og validering, samtidig med at eksisterende datatransformationer i dbt og udtræk i SQL blev vedligeholdt og optimeret.
+
+Offentlig forvaltning, dataingeniør (2024 til 2025)
+Programmerede og vedligeholdt strukturerede datamodeller i dbt samt komplekse forespørgsler og visninger i SQL. Samarbejdede tæt med forretningsanalytikere om datakvalitet og dokumenterede ændringer løbende i et agilt team efter Scrum.
+
+Kommunalt datasamarbejde, dataingeniør (2021 til 2024)
+Skrev, testede og vedligeholdt udtræk, sammenstillinger og datakvalitetstjek i SQL i tre år, hvilket lagde fundamentet for konsulentens samlede fem års praktiske erfaring med SQL. Deltagelse i faste sprintplanlægninger og tværfaglig sparring med fagkontorer.
+
+KURSER OG FORMALIA
+Kurser i Scrum, agil leverance og offentlig forvaltningspraksis.
+Sprog: Dansk i skrift og tale.
+Sikkerhedsgodkendelse: Testkonsulent 130 er sikkerhedsgodkendt.

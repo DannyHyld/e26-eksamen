@@ -1,0 +1,15 @@
+Testkonsulent 270
+Mail: konsulent270@example.com | Telefon: +45 00 00 02 70 | Adresse: Testvej 270, 0000 Testby
+
+Hvem er Testkonsulent 270?
+En løsnings- og systemarkitekt med otte års sammenhængende erfaring fra energisektoren fra 2018 til 2026. Konsulenten specialiserer sig i at tegne skalerbare og driftssikre platforme til energihandel, målerdata og produktionsstyring, hvor tekniske beslutninger altid kobles til forretningens mål og driftsøkonomi.
+
+Arkitekturarbejde i energisektoren
+Gennem de seneste seks år, fra 2020 til 2026, har konsulenten været arkitekt for virksomhedens centrale afviklingsplatform og fastlagt arkitekturen omkring Kubernetes. I fem år, fra 2019 til 2024, designede vedkommende standarder og pakkerammer for løsninger baseret på Docker, så flere produktteams kunne levere efter samme arkitekturprincipper. Siden 2022, i alt fire år, har Testkonsulent 270 desuden tegnet løsninger og fastlagt driftsmodeller i AWS i forbindelse med udflytning af datatunge energisystemer. I de indledende år fra 2018 til 2019 udarbejdede konsulenten overordnede målbilleder og forretningsnære systemdesigns for energiselskabets eksisterende platforme.
+
+Samarbejde og metoder
+Arbejdet har foregået i tæt dialog med produktledere, udviklingsteams og leverandører efter SAFe, TOGAF og agil leverance. Konsulenten har en civilingeniørgrad i informationsteknologi samt certificering i TOGAF.
+
+Praktiske oplysninger
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

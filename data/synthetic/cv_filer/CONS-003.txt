@@ -1,0 +1,16 @@
+Testkonsulent 003
+Testvej 3, 0000 Testby | +45 00 00 00 03 | konsulent003@example.com
+
+Kort profil
+Løsningsarkitekt med fem års erfaring fra den offentlige sektor. Testkonsulent 003 arbejder i krydsfeltet mellem forretningens behov og tekniske leverancehold og anvender TOGAF og SAFe i dagligdagen.
+
+Udvalgte arkitekturopgaver i den offentlige sektor
+* Fælles serviceplatform til offentlig sagsbehandling: I fem år var Testkonsulent 003 arkitekt for og designede centrale webtjenester baseret på Flask. Konsulenten tegnede løsningen for grænseflader mellem fagsystemer og fastlagde principper for driftbarhed og testbarhed i samarbejde med udviklingsteamet.
+* Modernisering af eksisterende registerløsning: Gennem to år designede konsulenten integrationsmønstre og komponentstruktur for applikationer bygget på Java. Opgaven indebar løbende afklaring med produktledere og arkitekturgennemgange i tværgående fora.
+* Borgerportal og interne fagsystemer: I to år fastlagde konsulenten den overordnede applikationsarkitektur omkring .NET, hvor fokus lå på klar ansvarsdeling mellem moduler, dokumenterede snitflader og smidig overdragelse til drift.
+
+Kurser og arbejdsform
+Certificeret i TOGAF og fortrolig med SAFe og Scrum i større offentlige programmer. Har deltaget i kurser i kravspecificering og teknisk dokumentation.
+
+Sprog og sikkerhed
+Behersker dansk og engelsk flydende i tale og skrift. Sikkerhedsgodkendt.

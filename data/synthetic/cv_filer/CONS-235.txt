@@ -1,0 +1,14 @@
+Testkonsulent 235
+Testvej 235, 0000 Testby
+Telefon: +45 00 00 02 35
+Mail: konsulent235@example.com
+
+Testkonsulent 235 er softwareudvikler med tre års praktisk erfaring fordelt på to år i energisektoren (2024 til 2026) og et år i den offentlige sektor (2023 til 2024). Vedkommende trives tæt på forretningen og har i flere projekter deltaget i styregruppemøder og sprintplanlægning for at afklare tekniske krav, mens hovedopgaven i dagligdagen altid har været konkret programmering, vedligeholdelse og fejlretning.
+
+Energiselskab, udvikler (2024 til 2026)
+I to år skrev og vedligeholdt Testkonsulent 235 forretningslogik, rapporter og tilpasninger i ABAP til selskabets afregnings- og kundesystemer. I det seneste år fra 2025 til 2026 udviklede og fejlrettede konsulenten brugergrænseflader i Fiori samt nye moduler på SAP S/4HANA. Samtidig vedligeholdt og fejlrettede vedkommende gennem et år (2025 til 2026) tekniske konfigurationer og transportopgaver i SAP Basis. Under forløbet deltog udvikleren løbende i styregruppemøder for at give teknisk status på leverancerne sammen med teamet, som arbejdede efter Scrum.
+
+Offentlig myndighed, udvikler (2023 til 2024)
+I et år programmerede, vedligeholdt og fejlrettede konsulenten tekniske lognings- og kontrolfunktioner til understøttelse af myndighedens krav inden for ISO 27001. Opgaverne blev løst i tæt samspil med sagsbehandlere og sikkerhedsansvarlige efter ITIL-retningslinjer.
+
+Uddannet professionsbachelor i softwareudvikling med kursus i agil leverance. Taler og skriver både dansk og engelsk. Sikkerhedsgodkendt: Ja.

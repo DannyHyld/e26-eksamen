@@ -1,0 +1,21 @@
+Testkonsulent 077
+Mail: konsulent077@example.com | Tlf.: +45 00 00 00 77 | Testvej 77, 0000 Testby
+
+ERFARINGSOVERSIGT
+* Detailbranchen (7 år, 2019 til 2026): Cloud-ingeniør med fokus på kodning, automatisering og stabil drift.
+* Offentlig sektor (3 år, 2016 til 2019): Cloud-ingeniør med fokus på platformsimplementering og løbende fejlretning.
+
+TEKNISK PRAKSIS
+I detailhandlen har Testkonsulent 077 gennem syv år bygget og vedligeholdt moderne driftsmiljøer til e-handel og forsyningskæde. I de seneste tre år fra 2023 til 2026 har konsulenten direkte kodet og fejlrettet infrastruktur og applikationsdrift på tværs af tre centrale områder:
+* AWS: Tre års praktisk kodning, netværksopsætning og driftsautomatisering (2023 til 2026).
+* Terraform: Tre års udvikling og vedligeholdelse af modulær infrastrukturkode (2023 til 2026).
+* Kubernetes: Tre års opsætning, fejlretning og opdatering af klyngeplatforme (2023 til 2026).
+
+Tidligere, i tre år som cloud-ingeniør i den offentlige sektor fra 2016 til 2019, arbejdede konsulenten med drift og teknisk vedligeholdelse af offentlige platforme, herunder to år (2017 til 2019) med kodning, opgraderinger og fejlretning inden for SAP Basis.
+
+METODER OG SAMARBEJDE
+Arbejder hjemmevant i Scrum- og Kanban-teams med løbende sparring med forretningsejere og driftskoordinatorer. Kurser i ITIL og agil driftsstyring.
+
+PRAKTISK INFO
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

@@ -1,0 +1,23 @@
+Testkonsulent 185
+Adresse: Testvej 185, 0000 Testby
+Telefon: +45 00 00 01 85
+E-mail: konsulent185@example.com
+
+KORT PRÆSENTATION
+Testkonsulent 185 er løsningsarkitekt med tre års målrettet erfaring fra energisektoren i perioden 2023 til 2026. Rollen har samlet set handlet om at fastlægge teknisk arkitektur, tegne skalerbare løsningsbilleder og skabe tydelig retning for udviklingsteams omkring dataindsamling, prognoser og intern drift i energivirksomheder.
+
+ERFARINGSFORLØB (KRONOLOGISK)
+
+2023 til 2024: Løsningsarkitekt, målerdata og analyseplatform (energi)
+Startede som arkitekt for en ny analyseplatform til el- og varmeproduktion. Testkonsulent 185 designede den overordnede komponentstruktur baseret på Python og fastlagde integrationsmønstre mellem indsamlingstjenester og forretningsapplikationer. Samarbejdede med forretningsarkitekter og produktansvarlige om principper for datakvalitet og udarbejdede beslutningsoplæg i henhold til TOGAF.
+
+2024 til 2025: Løsningsarkitekt, kundedata og produktionshistorik (energi)
+Videreførte arkitekturansvaret med fortsat fokus på Python, nu udvidet med design af databasestrukturer i MySQL. Tegnede løsningen for historisk lagring og opslag af produktionstal, udarbejdede datamodelleringsstandarder og sikrede sammenhæng med virksomhedens øvrige forretningssystemer gennem faste arkitekturgennemgange.
+
+2025 til 2026: Løsningsarkitekt, tværgående integrationsplatform (energi)
+Har i det seneste år designet en samlet integrationsarkitektur, hvor eksisterende løsninger i Python og MySQL kobles sammen med en ny tjenesteplatform baseret på Java. Dermed dækker profilen tre års arkitektarbejde med Python, to år med MySQL og ét år med Java, alt sammen i energibranchen.
+
+FORMELLE FORHOLD
+* Uddannelse: Cand.scient. i it-arkitektur, kursus i TOGAF samt grundlæggende Scrum.
+* Sprog: Dansk og engelsk i både skrift og tale.
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

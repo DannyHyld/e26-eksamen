@@ -1,0 +1,18 @@
+Testkonsulent 289
+E-mail: konsulent289@example.com
+Telefon: +45 00 00 02 89
+Adresse: Testvej 289, 0000 Testby
+
+Introduktion
+Testkonsulent 289 har seks års samlet brancheerfaring fra banksektoren, fordelt på fire år som IT-arkitekt og to år som udvikler. Baggrunden fra både kode og arkitektur gør det let at bygge bro mellem forretningens ønsker og de tekniske rammer i finansielle virksomheder.
+
+IT-arkitekt i banksektoren (2022 til 2026)
+I de seneste fire år har Testkonsulent 289 designet dataplatforme og analytiske løsninger til risikostyring og kundebetjening. Gennem hele perioden på fire år har konsulenten været arkitekt for databehandling i Spark og fastlagt principper for skalerbarhed og datakvalitet. Over tre år (2023 til 2026) designede konsulenten datamodeller i SQL samt strukturerede transformationslag i dbt. I det seneste år (2025 til 2026) har arkitektrollen desuden omfattet løsningsdesign af beregnings- og analysekomponenter i Python.
+
+Softwareudvikler i banksektoren (2020 til 2022)
+Forud for arkitektrollen arbejdede Testkonsulent 289 i to år som udvikler med fokus på brugergrænseflader til interne bankrådgivere. Konsulenten kodede, testede og vedligeholdt applikationer i Fiori og deltog i fejlretning samt løbende forbedringer i samarbejde med et agilt produktteam.
+
+Uddannelse, sprog og sikkerhed
+B.Sc. i softwareteknologi samt kurser i TOGAF og Scrum.
+Sprog: Dansk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

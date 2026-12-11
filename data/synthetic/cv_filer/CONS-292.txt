@@ -1,0 +1,21 @@
+Testkonsulent 292
+Mail: konsulent292@example.com
+Telefon: +45 00 00 02 92
+Adresse: Testvej 292, 0000 Testby
+
+Kort om konsulenten
+Testkonsulent 292 er softwareudvikler med to års praktisk erfaring i den offentlige sektor fra 2024 til 2026. Fokus ligger på driftssikker kodning, grundig fejlretning og stabil vedligeholdelse af samfundskritiske registre og sagsbehandlingssystemer.
+
+Teknisk arbejde siden 2024
+I de to år hos en offentlig myndighed har Testkonsulent 292 indgået i et fast udviklingsteam omkring borger- og ydelsessystemer:
+- Programmerede og vedligeholdt forretningslogik i COBOL gennem to år, herunder tilpasninger ved nye lovændringer.
+- Skrev og fejlrettede transaktionsprogrammer i CICS i to år, så svartider og stabilitet blev overholdt under høj daglig belastning.
+- Udviklede og tilrettede dataadgang og tabelændringer mod DB2 gennem to år i tæt samarbejde med driftsansvarlige.
+- Arbejdede over to år med kodning, fejlfinding og batchafvikling i miljøer på z/OS.
+
+Arbejdsgange og uddannelse
+Professionsbachelor i softwareudvikling fra 2024 samt intern oplæring i agil leverance og Scrum. Vant til parprogrammering, kodegennemgang og tæt dialog med forretningsanalytikere.
+
+Formelle oplysninger
+Sprog: Dansk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

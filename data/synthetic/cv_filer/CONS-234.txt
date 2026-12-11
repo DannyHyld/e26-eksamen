@@ -1,0 +1,17 @@
+Testkonsulent 234
+konsulent234@example.com | +45 00 00 02 34 | Testvej 234, 0000 Testby
+
+PROFIL
+Testkonsulent 234 er løsnings- og dataarkitekt med fire års erfaring i den offentlige sektor fra 2022 til 2026. Fokus ligger på at tegne overskuelige data- og rapporteringsløsninger, som understøtter ledelsesinformation og sagsbehandling på tværs af myndigheder.
+
+ARKITEKTURLEVERANCER I DEN OFFENTLIGE SEKTOR (2022 TIL 2026)
+* Power BI (3 år, 2023 til 2026): Designede virksomhedsdækkende rapporteringsarkitektur, navngivningsstandarder og adgangsmodeller for ledelsesrapportering i Power BI.
+* Spark (2 år, 2024 til 2026): Var arkitekt for skalerbar databehandling i Spark til sammenstilling af store offentlige registerdata.
+* SQL (2 år, 2024 til 2026): Fastlagde datamodelleringsprincipper og retningslinjer for struktureret dataudveksling baseret på SQL.
+* dbt (1 år, 2025 til 2026): Tegnede løsningen for lagdelt transformation, dokumentation og datakvalitet med dbt i det seneste år.
+
+SAMARBEJDE OG METODER
+Testkonsulent 234 arbejder tæt sammen med forretningsanalytikere, dataansvarlige og udviklingsteams i agile forløb efter Scrum og Kanban. Er vant til at præsentere arkitekturbeslutninger for styregrupper og tekniske fora. Har en kandidatgrad i IT og forretningsudvikling samt kursus i TOGAF og offentlig dataforvaltning.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Behersker dansk og engelsk i både skrift og tale. Har gyldig sikkerhedsgodkendelse.

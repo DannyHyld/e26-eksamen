@@ -1,0 +1,20 @@
+Testkonsulent 125
+Adresse: Testvej 125, 0000 Testby
+Telefon: +45 00 00 01 25
+Mail: konsulent125@example.com
+
+NI ÅRS ARKITEKTURARBEJDE I ENERGISEKTOREN
+Testkonsulent 125 har i ni år arbejdet som IT-arkitekt i energibranchen. Rollen har bestået i at tegne sammenhængende sikkerheds- og systemarkitekturer, der beskytter kritisk forsyningsdrift og samtidig understøtter effektiv forretningsudvikling. Gennem årene har konsulenten fungeret som fast sparringspartner for ledelse, driftsorganisation og eksterne leverandører.
+
+ARKITEKTURMÆSSIGE ANSVARSOMRÅDER
+* Zero Trust: Otte års erfaring med at fastlægge segmenteringsprincipper, tillidsgrænser og overordnet målarkitektur for energiselskabers netværk og applikationer.
+* IAM: Fem års erfaring med at designe identitets- og adgangsarkitektur for interne medarbejdere, driftspartnere og eksterne teknikere.
+* SIEM: Fem års erfaring med at være arkitekt for central sikkerhedsovervågning, hændelseskorrelation og logarkitektur på tværs af forsyningsmiljøer.
+
+UDVALGT PROJEKTERFARING
+Hos en større dansk energivirksomhed designede Testkonsulent 125 en samlet arkitekturramme, hvor principper fra Zero Trust blev koblet direkte til den nye identitetsmodel i IAM og en fælles overvågningsstruktur i SIEM. Løsningen gav forretningen et klart beslutningsgrundlag for etapevis udrulning gennem fem år uden afbrydelser i den daglige energiforsyning. Tidligere i karrieren fastlagde konsulenten arkitekturretningslinjer for tekniske integrationspunkter i energisektoren.
+
+METODER, SPROG OG GODKENDELSE
+Gennemførte kurser i TOGAF og ITIL samt rutineret i agil leverance.
+Sprog: Dansk flydende i skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

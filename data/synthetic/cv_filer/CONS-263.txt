@@ -1,0 +1,20 @@
+Testkonsulent 263
+Adresse: Testvej 263, 0000 Testby
+Telefon: +45 00 00 02 63
+Mail: konsulent263@example.com
+
+Sammenfatning
+Erfaren leverance- og projektleder med otte års sammenhængende erfaring fra banksektoren. Testkonsulent 263 har primært stået i spidsen for regulatoriske forløb og sikkerhedsprojekter, hvor opgaven har været at styre tidsplaner, ressourcer, budgetter og fremdrift på tværs af forretning, intern revision og tekniske teams. Konsulenten arbejder udelukkende med ledelse og styring og tager sig ikke af kodning eller løsningsdesign.
+
+Ledelseserfaring fra bankbranchen
+* Fem års projektledelse af større indsatser inden for SIEM, med ansvar for leverandørkoordinering, indkøbsproces, budgetopfølgning og ibrugtagning i driften.
+* Fem års ansvar for at lede og koordinere tværorganisatoriske programmer målrettet NIS2, herunder risikostyring, milepælsplaner og løbende rapportering til direktionen.
+* Fire års styring af udrulningsprojekter for IAM, hvor fokus var på samarbejde med afdelingsledere, fremdriftsstyring og organisatorisk forankring i bankens enheder.
+* To års projektansvar for forberedelse og gennemførelse af ISO 27001-arbejdet i banken, herunder planlægning af interne audits og opfølgning på handlingsplaner.
+
+Metoder og baggrund
+Testkonsulent 263 arbejder struktureret efter PRINCE2, IPMA og agil projektstyring og har gennemført kurser i forandringsledelse, konflikthåndtering og ITIL. Uddannet cand.merc. i projekt- og forretningsudvikling med særligt fokus på styring i den finansielle sektor.
+
+Sprog og godkendelse
+Arbejdssprog: Dansk i skrift og tale.
+Sikkerhedsgodkendelse: Aktivt sikkerhedsgodkendt.

@@ -1,0 +1,18 @@
+Testkonsulent 018
+Mail: konsulent018@example.com | Telefon: +45 00 00 00 18 | Adresse: Testvej 18, 0000 Testby
+
+Profil
+Testkonsulent 018 er en erfaren teknisk projektleder med sytten års samlet erfaring fordelt på fjorten år i medicinalbranchen og tre år i banksektoren. Styrken ligger i stram leverancestyring, budgetkontrol og tydelig kommunikation mellem forretning og it.
+
+Erfaring fra medicinalbranchen (14 år, 2012 til 2026)
+Gennem fjorten år i pharmasektoren ledte Testkonsulent 018 både enkeltprojekter og større programmer med fuldt budgetansvar og styregrupperapportering.
+* I tre år styrede konsulenten et dataplatformsinitiativ omkring Spark, hvor leverandører og interne specialister blev koordineret mod faste milepæle.
+* Gennem tre år var konsulenten ansvarlig for fremdrift, risici og kvalitetssikring i dataprojekter baseret på SQL.
+* I tre år ledte og koordinerede vedkommende leveranceforløb, hvor analyseteams udviklede løsninger i Python til produktionsopfølgning.
+* De øvrige år i medicinalbranchen dækkede projektledelse af forretningsnære it-projekter, udbud og forandringsledelse.
+
+Erfaring fra banksektoren (3 år, 2009 til 2012)
+I tre år ledte konsulenten drifts- og vedligeholdelsesprojekter i en dansk bank. Herunder var vedkommende i et år ansvarlig for planlægning og koordinering af opgraderingsleverancer omkring JCL.
+
+Metode, sprog og sikkerhedsgodkendelse
+Uddannet civiløkonom. Certificeret i PRINCE2, SAFe og ITIL. Arbejder på dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.

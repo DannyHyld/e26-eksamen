@@ -1,0 +1,25 @@
+Testkonsulent 063
+Mail: konsulent063@example.com
+Telefon: +45 00 00 00 63
+Adresse: Testvej 63, 0000 Testby
+
+KORT RESUMÉ
+Erfaren systemudvikler med femten års praktisk kodning i den offentlige sektor. Testkonsulent 063 har bygget, vedligeholdt og fejlrettet centrale sagsbehandlingssystemer og registre, hvor høj driftssikkerhed og præcis lovgivningsmæssig efterlevelse er afgørende.
+
+KOMPETENCER OG ERFARINGSLÆNGDE
+* z/OS: Femten års erfaring med udvikling, fejlfinding og vedligeholdelse af driftskritiske miljøer.
+* DB2: Femten års erfaring med programmering af dataadgang, ydeevnetuning og fejlretning i store offentlige databaser.
+* COBOL: Fjorten års erfaring med at skrive ny forretningslogik, tilpasse eksisterende programmer og gennemføre lovændringer.
+* JCL: Fjorten års erfaring med opbygning og vedligeholdelse af natlige kørsler og batchafvikling.
+
+UDVALGTE OPGAVER I OFFENTLIG SEKTOR
+Videreudvikling af offentligt udbetalingssystem
+Programmerede komplekse beregningsrutiner i COBOL, skrev nye kørselsstrømme i JCL og vedligeholdt databaselaget i DB2 på z/OS. Deltog i et agilt team med tæt sparring med jurister og sagsbehandlere.
+
+Stabilisering og lovopdatering af borgerregister
+Fejlrettede kritiske kørsler under z/OS, optimerede tunge opslag mod DB2 og udbyggede eksisterende programmer i COBOL samt afviklingsjobs i JCL. Samarbejdede tæt med testkoordinatorer under ITIL-baserede ændringsprocesser.
+
+KURSER, SPROG OG SIKKERHED
+Har gennemført kurser i ITIL, Scrum og agil kravhåndtering.
+Sprog: Dansk og engelsk på højt niveau.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

@@ -1,0 +1,12 @@
+Testkonsulent 167
+Mail: konsulent167@example.com
+Telefon: +45 00 00 01 67
+Adresse: Testvej 167, 0000 Testby
+
+Testkonsulent 167 har arbejdet som IT-projektleder i den offentlige sektor i tre år fra 2023 til 2026. Fokus har ligget på styring af driftskritiske forvaltningssystemer, hvor stram opfølgning på tidsplaner, økonomi og interessenter er afgørende for borgerbetjeningen.
+
+I perioden 2023 til 2026 har vedkommende været ansvarlig for et løbende moderniserings- og stabiliseringsforløb hos en offentlig styrelse. Her styrede konsulenten tværfaglige teams og eksterne leverandører, som arbejdede med kernekomponenter på z/OS, databasemiljøer i DB2 og transaktionsafvikling i CICS. Opgaven indebar budgetopfølgning, risikolog, ugentlig rapportering til direktionen og koordinering af testvinduer med forretningskontorerne. Gennem alle tre år har arbejdet været forankret i PRINCE2 og ITIL med klare beslutningspunkter og formel overdragelse til drift.
+
+Fra 2024 til 2026, altså gennem to år, ledte Testkonsulent 167 desuden et delprojekt omkring vedligeholdelse og dokumentation af forretningsregler i COBOL på samme platform. Rollen bestod i at afstemme prioriteringer mellem jurister, produktejere og tekniske specialister, planlægge udgivelser og håndtere afhængigheder til både z/OS, DB2 og CICS uden selv at udføre teknisk udvikling.
+
+Konsulenten har gennemført kurser i PRINCE2 Foundation, offentlig projektmodel og agil leverance. Begår sig sikkert på både dansk og engelsk i skrift og tale. Har en gyldig sikkerhedsgodkendelse.

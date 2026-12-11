@@ -1,0 +1,28 @@
+Testkonsulent 101
+Mail: konsulent101@example.com | Telefon: +45 00 00 01 01 | Adresse: Testvej 101, 0000 Testby
+
+PROFIL
+Erfaren IT-projektleder med 15 års sammenhængende erfaring fra 2011 til 2026 i pharmabranchen. Testkonsulent 101 har specialiseret sig i at lede forretningskritiske leverancer i regulerede miljøer med tæt koordinering mellem kvalitetssikring, produktion og interne udviklingsteams. Fokus ligger på stram tidsplansstyring, budgetansvar og tydelig afrapportering til styregrupper.
+
+KERNEOMRÅDER
+Projektledelse og programstyring i pharma (15 år).
+Leveranceledelse for applikationer bygget på Flask (4 år), .NET (5 år) og Java (5 år).
+Interessenthåndtering, risikostyring, kravkoordinering og leverandøropfølgning.
+
+UDVALGTE PROJEKTER
+Projektleder, intern laboratorieportal i pharmavirksomhed (2022 til 2026)
+Var ansvarlig for planlægning, budgetansvar og leverancestyring i et fireårigt projekt baseret på Flask. Koordinerede tre tværfaglige teams og styrede overdragelse til drift efter gældende godkendelseskrav.
+
+Projektleder, modernisering af produktionsplanlægning i pharma (2017 til 2022)
+Ledte et femårigt program omkring forretningssystemer på .NET. Testkonsulent 101 styrede eksterne leverandører, faciliterede ugentlige statusmøder og sikrede, at milepæle blev nået inden for aftalt økonomi.
+
+Projektleder, kvalitetssystem og dokumentstyring i pharma (2011 til 2016)
+Styrede implementering og udbygning af centrale pharma-applikationer baseret på Java over fem år. Koordinerede testforløb, forretningsaccept og udrulning på tværs af flere lokationer.
+
+UDDANNELSE OG CERTIFICERINGER
+Cand.merc. i projektledelse og organisation.
+PRINCE2 Practitioner, ITIL Foundation og kurser i agil leverance.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Sprog: Dansk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

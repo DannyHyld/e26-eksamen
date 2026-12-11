@@ -1,0 +1,12 @@
+Testkonsulent 244
+E-mail: konsulent244@example.com
+Tlf.: +45 00 00 02 44
+Adresse: Testvej 244, 0000 Testby
+
+Testkonsulent 244 har i ti år fra 2016 til 2026 fungeret som IT-arkitekt i den offentlige sektor. Arbejdet foregår i krydsfeltet mellem lovgivningskrav, forretningsprocesser og langtidsholdbare systemlandskaber, hvor konsulenten løbende har deltaget i sparringsmøder med projektledelsen, bidraget med beslutningsoplæg til styregrupper og afholdt afklaringsworkshops med sagsbehandlere.
+
+Gennem alle ti år siden 2016 har Testkonsulent 244 været arkitekt for centrale offentlige registre og afviklingsmiljøer bygget på z/OS samt fastlagt datastruktur, kapacitetsprincipper og adgangsdesign for løsninger baseret på DB2. Opgaven har bestået i at tegne løsningen på tværs af flere myndighedsområder, vurdere konsekvenser af ny lovgivning og sikre sammenhængende dokumentation til tekniske råd.
+
+Fra 2018 til 2026, svarende til otte års erfaring, designede Testkonsulent 244 derudover modulopdelingen og integrationsmønstrene for de centrale forretningsregler i COBOL, så udviklingsteams fik klare rammer for videreudvikling uden unødig kobling mellem fagsystemer. I de seneste to år fra 2024 til 2026 har konsulenten desuden tegnet løsningen for udvalgte offentlige selvbetjeningskomponenter i Azure og fastlagt samspillet mellem Azure og de etablerede systemer på z/OS og DB2.
+
+Testkonsulent 244 er certificeret i TOGAF og ITIL og har gennemført efteruddannelse i PRINCE2 for at understøtte et gnidningsfrit samarbejde med projektorganisationer. Arbejdssproget er dansk i både skrift og tale. Konsulenten er sikkerhedsgodkendt.

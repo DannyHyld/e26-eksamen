@@ -1,0 +1,12 @@
+Testkonsulent 243
+Mail: konsulent243@example.com
+Telefon: +45 00 00 02 43
+Adresse: Testvej 243, 0000 Testby
+
+Testkonsulent 243 er en erfaren softwareudvikler med tolv års sammenhængende praksis i energisektoren fra 2014 til 2026 samt et tidligere år som udvikler i den offentlige sektor fra 2013 til 2014. Arbejdsformen er udpræget håndværksbaseret med fokus på stabil kode, systematisk fejlfinding og tæt samarbejde med domæneeksperter i tværfaglige teams.
+
+Fra 2014 til 2026 har Testkonsulent 243 arbejdet som backendudvikler hos flere aktører i energibranchen. Gennem alle tolv år har konsulenten udviklet, programmeret og vedligeholdt forretningskritiske beregningsmoduler og dataindhentning i Python, kombineret med tolv års kodning af letvægtsservices og interne webkomponenter i Flask. Siden 2015, svarende til elleve år, har konsulenten samtidig skrevet, udvidet og fejlrettet afregningssystemer og integrationskomponenter i .NET. Opgaverne har omfattet løbende kodegennemgang, optimering af kørselstider samt fejlretning under skarpe leverancefrister i et miljø præget af Scrum, kanban og agil leverance.
+
+Inden skiftet til energisektoren arbejdede Testkonsulent 243 i et år fra 2013 til 2014 som systemudvikler i en offentlig styrelse, hvor konsulenten vedligeholdt og fejlrettede rutiner på z/OS i samarbejde med driften.
+
+Konsulenten har deltaget i kurser inden for agil udvikling, Scrum og struktureret testarbejde. Sprogkundskaberne omfatter dansk og engelsk i både skrift og tale. Testkonsulent 243 har aktiv sikkerhedsgodkendelse.

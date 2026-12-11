@@ -1,0 +1,25 @@
+Testkonsulent 246
+Mail: konsulent246@example.com
+Telefon: +45 00 00 02 46
+Adresse: Testvej 246, 0000 Testby
+
+Kort profil
+Systemudvikler med ni års praktisk erfaring i den offentlige sektor fra 2017 til 2026. Testkonsulent 246 fokuserer på stabil backendudvikling, løbende vedligeholdelse og fejlretning i tværfaglige Scrum-teams.
+
+Erfaringsforløb (kronologisk)
+
+2017 til 2020: Udvikler, offentlig forvaltning
+* Startede i 2017 i et offentligt udviklingsteam med fokus på dataindsamling og sagsbehandling.
+* Fra 2018 begyndte konsulenten at kode interne tjenester og webgrænseflader i Flask, et spor der har løbet uafbrudt i otte år frem til 2026.
+* Vedligeholdt eksisterende funktionalitet, skrev automatiske test og fejlrettede driftsfejl i tæt dialog med fagspecialister.
+
+2020 til 2026: Systemudvikler, statslig styrelse
+* Siden 2020 har Testkonsulent 246 i seks år programmeret, udbygget og fejlrettet centrale sagsbehandlingssystemer i .NET.
+* Fra 2021 til 2026, i alt fem år, har konsulenten desuden skrevet datapipelines, integrationsscripts og baggrundsjob i Python.
+* Fortsatte gennem hele perioden med at udvikle og vedligeholde fagspecifikke tjenester i Flask som en del af den samlede offentlige løsning.
+
+Kurser og arbejdsmetoder
+Kurser i Scrum, agil leverance og systematisk kvalitetssikring. Vant til at arbejde med produktbacklogs, sprintplanlægning og løbende overdragelse til drift.
+
+Sprog og sikkerhedsgodkendelse
+Behersker dansk og engelsk i skrift og tale. Testkonsulent 246 er sikkerhedsgodkendt.

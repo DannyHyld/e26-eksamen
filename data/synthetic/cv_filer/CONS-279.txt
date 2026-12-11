@@ -1,0 +1,12 @@
+Testkonsulent 279
+konsulent279@example.com, +45 00 00 02 79, Testvej 279, 0000 Testby
+
+Gennem ti år, fra 2016 til 2026, har Testkonsulent 279 arbejdet som projektleder og leveranceleder i den offentlige sektor. Opgaverne har primært handlet om at lede datadrevne initiativer og ledelsesinformation fra første foranalyse til stabil drift i tæt samarbejde med styrelser, kommunale forvaltninger og eksterne leverandører. Konsulenten fokuserer fuldt ud på planlægning, økonomi, interessenthåndtering og fremdriftsstyring, mens de tekniske teams tager sig af selve udviklingen.
+
+I de seneste fem år, fra 2021 til 2026, har konsulenten ledet en række større rapporteringsprojekter baseret på Power BI. Her omfattede ansvaret koordinering af forretningskrav, styring af tidsplaner, budgetansvar og forankring hos brugerne i forvaltningen. Overlappende og forud for dette, fra 2019 til 2023, styrede Testkonsulent 279 et fireårigt moderniseringsforløb af centrale datastrømme, hvor løsningerne byggede på Spark.
+
+Tidligere i forløbet, fra 2017 til 2020, havde konsulenten i tre år projektledelsen for udviklingsforløb omkring dataværktøjer i Python, hvor opgaven var at koordinere mellem analytikere, udviklere og styregruppe. Det første år i det offentlige (2016 til 2017) gik med projektkoordinering og gevinstrealisering på tværgående digitaliseringsindsatser. Arbejdet er gennemført efter PRINCE2, SAFe og agil leverance.
+
+Uddannelse: Cand.polit. med efteruddannelse i PRINCE2 Practitioner og offentlig projektstyring.
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

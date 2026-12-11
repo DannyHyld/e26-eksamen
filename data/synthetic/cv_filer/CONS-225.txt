@@ -1,0 +1,22 @@
+Testkonsulent 225
+E-mail: konsulent225@example.com
+Mobil: +45 00 00 02 25
+Bopæl: Testvej 225, 0000 Testby
+
+NØGLETAL
+* Rolle: Systemudvikler (10 år, 2016 til 2026)
+* Branche: Offentlig sektor
+* Sprog: Dansk
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt
+
+FAGLIG BAGGRUND
+Testkonsulent 225 har i ti år programmeret, vedligeholdt og fejlrettet kritiske kernesystemer hos offentlige myndigheder. Arbejdet kræver stor præcision, struktureret dokumentation og tæt samarbejde med driftsansvarlige og forretningskonsulenter.
+
+TEKNISK ERFARING I OPGAVER
+* JCL (9 år, 2017 til 2026): Skrev og vedligeholdt batchjobs, opdaterede afhængigheder i natkørsler og fejlrettede afbrudte produktionskørsler.
+* CICS (9 år, 2017 til 2026): Udviklede og vedligeholdt transaktionsprogrammer til højvolumen sagsbehandling samt fejlrettede svartider ved spidsbelastning.
+* z/OS (8 år, 2018 til 2026): Arbejdede direkte i z/OS-miljøet med fejlfinding, driftsnær kodning, overvågning af jobs og vedligeholdelse af driftsrutiner i forbindelse med større systemopdateringer.
+* DB2 (7 år, 2019 til 2026): Programmerede databasekald, vedligeholdt tabeller og indeks i DB2 og fejlrettede låseproblemer i samarbejde med testteamet.
+
+ARBEJDSFORM OG KURSER
+Testkonsulent 225 har arbejdet efter både klassiske vandfaldsmodeller og Scrum afhængigt af myndighedens organisering. Har gennemført kurser i ITIL Foundation, testdrevet kvalitetssikring og offentlig forvaltningspraksis. Har en bachelorgrad i datalogi.

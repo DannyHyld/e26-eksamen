@@ -1,0 +1,18 @@
+Testkonsulent 052
+Mail: konsulent052@example.com
+Telefon: +45 00 00 00 52
+Adresse: Testvej 52, 0000 Testby
+
+Oversigt
+Senior cloud-ingeniør med 16 års sammenhængende erfaring fra energisektoren (2010 til 2026). Testkonsulent 052 bygger, koder og vedligeholder skalerbare driftsplatforme til forsynings- og energiselskaber med strenge krav til oppetid og stabilitet.
+
+Tidslinje i energisektoren
+* 2019 til 2026: Udviklede, vedligeholdt og fejlrettede produktionsplatforme i AWS baseret på Kubernetes og Docker, kombineret med fuldt automatiseret infrastruktur skrevet i Terraform. Samarbejdede tæt med drift og forretning i SAFe- og Scrum-opsætninger.
+* 2013 til 2019: Programmerede fra 2013 nye infrastrukturmoduler i Terraform og opsatte driftsmiljøer i AWS, samtidig med at eksisterende containerklynger i Kubernetes og Docker blev udbygget og løbende fejlrettet.
+* 2010 til 2013: Startede i 2010 som cloud-ingeniør i energibranchen med udvikling og vedligeholdelse af containerløsninger i Docker, og fra 2011 kom driftskodning og automatisering i Kubernetes til.
+
+Opsummering af teknisk praksis
+Samlet set har Testkonsulent 052 16 års kodeerfaring med Docker, 15 års erfaring med Kubernetes, 13 års erfaring med Terraform og 13 års erfaring med AWS.
+
+Kurser, sprog og sikkerhed
+Kurser i ITIL, SAFe og agil leverance. Taler og skriver flydende dansk og engelsk. Er sikkerhedsgodkendt.

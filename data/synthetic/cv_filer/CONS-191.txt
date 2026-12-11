@@ -1,0 +1,13 @@
+Testkonsulent 191 | konsulent191@example.com | +45 00 00 01 91 | Testvej 191, 0000 Testby
+
+Testkonsulent 191 har gennem ni år, fra 2017 til 2026, arbejdet som dataingeniør i banksektoren. Hverdagen har hele vejen igennem været præget af praktisk kodning, datapipelines og fejlretning i store finansielle datamiljøer, hvor nøjagtighed og tidsfrister til myndighedsrapportering ikke kan diskuteres.
+
+I begyndelsen af bankkarrieren bestod opgaverne i datakvalitet, klargøring af kildefiler og løbende vedligeholdelse af indlæsningsjob. Fra 2019 tog arbejdet for alvor fart med syv års fokuseret udvikling i SQL, hvor konsulenten skrev komplekse forespørgsler, udbyggede datamodeller og rettede flaskehalse i eksisterende datavarehuse. Siden 2020 har Testkonsulent 191 dertil opbygget seks års praktisk kodning i Spark til behandling af store transaktionsmængder samt seks års udvikling og vedligeholdelse af rapporter og semantiske modeller i Power BI til bankens kredit- og økonomiafdelinger.
+
+Typiske opgaver i hverdagen:
+* Programmering og fejlretning af skalerbare dataflows i Spark (seks år).
+* Skrivning, test og optimering af transformationer og datastrukturer i SQL (syv år).
+* Opbygning, tilretning og driftssikring af forretningsrapporter i Power BI (seks år).
+* Deltagelse i Scrum-teams sammen med dataanalytikere, forretningsejere og controllere.
+
+Baggrunden omfatter en bachelor i erhvervsøkonomi og datalogi samt kurser i datamodellering og agil leverance. Kommunikation og dokumentation foregår på dansk. Konsulenten har ingen sikkerhedsgodkendelse.

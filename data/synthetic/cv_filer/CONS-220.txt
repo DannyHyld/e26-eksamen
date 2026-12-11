@@ -1,0 +1,26 @@
+Testkonsulent 220
+Adresse: Testvej 220, 0000 Testby
+Telefon: +45 00 00 02 20
+Mail: konsulent220@example.com
+
+Senior stormaskineudvikler med seksten års erfaring i den offentlige sektor (2010 til 2026). Testkonsulent 220 arbejder med udvikling, vedligeholdelse og fejlretning af store borger- og skatterelaterede kernesystemer, hvor høj oppetid og nøjagtige beregninger er ufravigelige krav.
+
+Udvalgte projekter (nyeste øverst)
+
+Videreudvikling af statsligt udbetalingssystem (2018 til 2026)
+* Programmerede ny beregningslogik og lovændringer i COBOL (seksten års samlet erfaring siden 2010).
+* Udviklede og vedligeholdt online transaktioner i CICS samt databasefunktioner i DB2 (tolv års erfaring med begge teknologier siden 2014).
+* Fejlrettede og optimerede afvikling og systemkørsler på z/OS (fjorten års erfaring siden 2012).
+* Deltog i agile leverancer og faste driftsoverdragelser med forretning og testteam.
+
+Modernisering af offentligt register (2014 til 2018)
+* Skrev og vedligeholdt moduler i COBOL på z/OS til behandling af store datamængder.
+* Indtrådte i 2014 i kodning og tilpasning af skærmtransaktioner i CICS samt tabeller og forespørgsler i DB2.
+* Bidrog til dokumentation, regressionstest og fejlretning i produktionsdrift efter ITIL.
+
+Forvaltning af kommunalt økonomisystem (2010 til 2014)
+* Testkonsulent 220 udviklede og vedligeholdt fra 2010 kerneprogrammer i COBOL til bogføring og årsafslutning.
+* Fra 2012 omfattede arbejdet også løbende fejlretning og tilpasning i driftsmiljøet på z/OS.
+
+Uddannelse, sprog og sikkerhed
+Datamatiker med kurser i ITIL og agil leverance. Flydende i dansk og engelsk i skrift og tale. Ikke sikkerhedsgodkendt.

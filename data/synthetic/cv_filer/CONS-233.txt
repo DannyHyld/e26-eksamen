@@ -1,0 +1,20 @@
+Testkonsulent 233
+Mail: konsulent233@example.com
+Mobil: +45 00 00 02 33
+Adresse: Testvej 233, 0000 Testby
+
+SEKTORERFARING
+Testkonsulent 233 har seksten års erfaring som IT-projektleder: fjorten år i banksektoren (2010 til 2024) efterfulgt af to år i energisektoren (2024 til 2026). Styrken ligger i at skabe ro, overblik og fremdrift i teknisk tunge programmer med mange afhængigheder.
+
+UDVALGTE PROJEKTER
+
+Energiselskab, projektleder (2024 til 2026)
+Ledte i to år et platforms- og automatiseringsprojekt i energisektoren baseret på Terraform. Havde budgetansvar, styrede eksterne leverandører, koordinerede samarbejdet mellem drift og udvikling og sikrede en kontrolleret overdragelse efter aftalte milepæle.
+
+Nordisk bank, program- og projektleder (2010 til 2024)
+Var gennem fjorten år ansvarlig for en række større drifts-, compliance- og moderniseringsprojekter. I perioden 2019 til 2024 (fem år) styrede Testkonsulent 233 opgraderings- og stabilitetsprojekter omkring z/OS med fokus på tidsplaner, risikostyring og driftsvinduer. Fra 2018 til 2022 (fire år) ledte konsulenten leverancer knyttet til DB2, og mellem 2016 og 2020 (fire år) koordinerede vedkommende større omlægninger og optimeringsprojekter omkring batchafvikling i JCL.
+
+METODER, SPROG OG SIKKERHEDSGODKENDELSE
+Certificeret i PRINCE2 Practitioner, IPMA niveau C og ITIL. Uddannet HD i organisation og ledelse.
+Sprog: Dansk og engelsk flydende i skrift og tale.
+Sikkerhedsgodkendelse: Er sikkerhedsgodkendt.

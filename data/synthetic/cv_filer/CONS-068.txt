@@ -1,0 +1,20 @@
+Testkonsulent 068
+Mail: konsulent068@example.com | Telefon: +45 00 00 00 68 | Testvej 68, 0000 Testby
+
+PRÆSENTATION
+Testkonsulent 068 er en driftssikker cloud-ingeniør med tretten års erfaring fra energisektoren samt to års tidligere erfaring fra det offentlige. Fokus ligger på praktisk implementering, automatisering og fejlretning af moderne infrastruktur, hvor tæt samarbejde med udviklingsteams og driftsledelse sikrer stabile udgivelser.
+
+ERFARING FRA ENERGISEKTOREN (2013 TIL 2026)
+I tretten år som cloud-ingeniør for energiselskaber har opgaverne været stærkt kodende og praktiske:
+* Fra 2014 til 2026 (tolv år) programmerede, opsatte og vedligeholdt konsulenten cloud-miljøer og driftsautomatisering på AWS.
+* Fra 2014 til 2026 (tolv år) skrev og fejlrettede vedkommende genbrugelige infrastrukturmoduler i Terraform.
+* Fra 2015 til 2026 (elleve år) byggede og vedligeholdt konsulenten containeropsætninger i Docker til kritiske energidata-tjenester.
+* Fra 2017 til 2026 (ni år) kodede og driftsoptimerede vedkommende klyngekonfigurationer og udrulninger i Kubernetes.
+
+ERFARING FRA OFFENTLIG SEKTOR (2011 TIL 2013)
+Testkonsulent 068 arbejdede i to år som cloud-ingeniør hos en offentlig myndighed med opbygning og drift af delte platforme. I et af disse år (2012 til 2013) vedligeholdt, fejlrettede og optimerede konsulenten løsninger knyttet til MySQL.
+
+METODER, SPROG OG SIKKERHEDSGODKENDELSE
+Erfaren med Scrum, Kanban og ITIL i større leveranceorganisationer.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

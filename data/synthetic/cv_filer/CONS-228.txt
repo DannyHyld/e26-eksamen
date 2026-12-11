@@ -1,0 +1,16 @@
+Testkonsulent 228
+Mail: konsulent228@example.com
+Tlf.: +45 00 00 02 28
+Adresse: Testvej 228, 0000 Testby
+
+ARKITEKTPROFIL
+Testkonsulent 228 er data- og løsningsarkitekt med otte års erfaring i medicinalbranchen (pharma) fra 2018 til 2026. Opgaven er at omsætte forretningsbehov fra forskning, kliniske studier og produktion til gennemtænkte og skalerbare dataplatforme.
+
+DATAARKITEKTUR OG TEKNISK RETNING
+Gennem alle otte år (2018 til 2026) har Testkonsulent 228 designet dataplatforme og distributionsmønstre baseret på Spark, med fokus på sporbarhed, ydeevne og kontrolleret adgang til store forskningsdatasæt. Siden 2021, altså i fem år, har konsulenten fastlagt arkitekturprincipper og komponentstrukturer for analytiske tjenester i Python. I de seneste fire år (2022 til 2026) har vedkommende desuden været arkitekt for datamodellering, lagdeling og dokumentationsstandarder bygget på dbt.
+
+GOVERNANCE, METODE OG SAMARBEJDE
+Konsulenten har tegnet løsninger i tæt samspil med produktansvarlige, kvalitetsafdelinger og udviklingsteams under GxP-krav. Arbejdet omfatter udarbejdelse af beslutningsoplæg til arkitekturråd, review af løsningsforslag og vejledning af teams i agil leverance.
+
+UDDANNELSE, SPROG OG GODKENDELSE
+Kandidat i softwareteknologi samt certificering i TOGAF og kurser i SAFe og GxP-validering. Taler og skriver både dansk og engelsk på professionelt niveau. Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

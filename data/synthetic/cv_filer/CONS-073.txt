@@ -1,0 +1,21 @@
+Testkonsulent 073
+Mail: konsulent073@example.com | Telefon: +45 00 00 00 73 | Adresse: Testvej 73, 0000 Testby
+
+NØGLETAL
+Rolle: Løsningsarkitekt, 8 år (2018 til 2026) | Branche: Offentlig sektor | Sikkerhedsgodkendt: Ja | Sprog: Dansk og engelsk
+
+UDVALGTE ARKITEKTURLEVERANCER
+Digital selvbetjening og sagsbehandling i offentlig styrelse (2021 til 2026)
+Testkonsulent 073 var arkitekt for en ny offentlig løsningsplatform og tegnede den overordnede opdeling mellem borgervendte tjenester og kernefagsystemer. Fastlagde servicestrukturer omkring Flask og Java, udarbejdede datadesign op mod MySQL og fastsatte arkitekturretningslinjer for komponenter bygget i Python. Indgik i tæt dialog med forretningsejere og sikkerhedsansvarlige under agil leverance.
+
+Arkitektur til datadeling på tværs af myndigheder (2018 til 2021)
+Designede en modulær integrationsarkitektur i det offentlige med Flask og Java fra 2018 samt arkitekturprincipper for MySQL og Python fra 2019. Udarbejdede løsningsbeskrivelser og gennemførte arkitekturreviews for udviklingsteams.
+
+KOMPETENCER (ARKITEKTUR OG DESIGN)
+* Flask: 8 år (siden 2018)
+* Java: 8 år (siden 2018)
+* MySQL: 7 år (siden 2019)
+* Python: 7 år (siden 2019)
+
+UDDANNELSE OG CERTIFICERINGER
+Kandidatgrad inden for informationsteknologi, certificeret i TOGAF samt kurser i Scrum og offentlig digitaliseringsstyring. Sikkerhedsgodkendt til arbejde i følsomme offentlige miljøer. Sprog: Dansk og engelsk.

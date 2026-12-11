@@ -1,0 +1,26 @@
+Testkonsulent 005
+Adresse: Testvej 5, 0000 Testby
+Mail: konsulent005@example.com
+Telefon: +45 00 00 00 05
+
+Erfaringsoversigt
+Syv års sammenhængende erfaring som systemudvikler i den offentlige sektor (2019 til 2026). Fokus på stabil videreudvikling, brugerflader og teknisk vedligeholdelse i store forretningskritiske løsninger.
+* SAP Basis: 6 år
+* Fiori: 6 år
+* ABAP: 3 år
+
+Udvalgte opgaver
+Offentlig styrelse, systemudvikler (2020 til 2026)
+I seks år udviklede, vedligeholdt og fejlrettede Testkonsulent 005 applikationer i Fiori samt driftsnære konfigurationer og opgraderinger i SAP Basis. Konsulenten arbejdede i et Scrum-team tæt på sagsbehandlerne for at sikre hurtig rettelse af fejl og korte frigivelsescyklusser.
+
+Offentlig økonomiplattform, systemudvikler (2023 til 2026)
+Som en del af den samme offentlige portefølje skrev og programmerede konsulenten i tre år tilretninger, rapporter og integrationsmoduler i ABAP. Opgaverne inkluderede testunderstøttelse, performancefejlretning og løbende oprydning i ældre kode.
+
+Offentlig driftsenhed, systemudvikler (2019 til 2020)
+Det første år som udvikler i den offentlige sektor omfattede fejlretning, teknisk analyse og dokumentation af eksisterende sagsgangsløsninger i samarbejde med interne produktejere.
+
+Metoder og uddannelse
+Professionsbachelor i softwareudvikling. Kurser i Scrum, ITIL og testdrevet udvikling.
+
+Praktiske oplysninger
+Testkonsulent 005 taler og skriver flydende dansk og engelsk. Har gældende sikkerhedsgodkendelse.

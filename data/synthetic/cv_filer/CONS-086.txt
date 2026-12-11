@@ -1,0 +1,23 @@
+Testkonsulent 086
+konsulent086@example.com | +45 00 00 00 86 | Testvej 86, 0000 Testby
+
+SAMMENFATNING
+Senior løsningsarkitekt med elleve års erfaring fra energisektoren (2015 til 2026), bygget oven på en tidligere baggrund på to år som softwareudvikler i samme branche (2013 til 2015). Testkonsulent 086 kombinerer dyb forretningsforståelse fra forsynings- og energivirksomheder med disciplineret arkitekturstyring efter TOGAF og agil leverance.
+
+KARRIERETIDSLINJE
+
+2015 til 2026: IT-arkitekt i energisektoren (elleve år)
+* Var arkitekt for container- og platformsarkitektur baseret på Kubernetes gennem alle elleve år fra 2015 til 2026.
+* Designede multi-region løsninger og sikker netværkssegmentering i AWS gennem ni år (2017 til 2026).
+* Tegnede målarkitektur og driftsmodeller i Azure gennem syv år (2019 til 2026).
+* Fastlagde standarder for containerpakning og miljøadskillelse med Docker i syv år (2019 til 2026).
+* Sparrede løbende med direktion, arkitekturråd og driftsorganisationer om skalerbarhed, omkostningsstyring og driftssikkerhed efter ITIL.
+
+2013 til 2015: Systemudvikler i energisektoren (to år)
+* Udviklede, programmerede og vedligeholdt interne dataindsamlings- og beregningskomponenter i Python gennem to år.
+* Fejlrettede eksisterende scripts, skrev teknisk dokumentation og samarbejdede med forretningsanalytikere i Scrum-teams.
+
+UDDANNELSE OG FORMELLE DATA
+Testkonsulent 086 er civilingeniør i softwareteknologi og certificeret i TOGAF samt SAFe.
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

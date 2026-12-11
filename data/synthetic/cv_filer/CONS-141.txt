@@ -1,0 +1,27 @@
+Testkonsulent 141
+Mail: konsulent141@example.com
+Telefon: +45 00 00 01 41
+Adresse: Testvej 141, 0000 Testby
+
+PROFIL
+Testkonsulent 141 har arbejdet som løsningsarkitekt i pharma i tolv år, fra 2014 til 2026. Rollen har samlet set handlet om at tegne holdbare arkitekturer til regulerede produktionsmiljøer og laboratorieplatforme, hvor sporbarhed og stabil drift vægter højt.
+
+KERNEKOMPETENCER
+* Arkitekturdesign i .NET: tolv års praktisk erfaring (2014 til 2026)
+* Design af grænseflader og tjenester på Flask: elleve år (2015 til 2026)
+* Datamodellering og arkitektur omkring MySQL: ti år (2016 til 2026)
+* Metoder: TOGAF, ITIL og agil leverance i tværfaglige teams
+
+UDVALGTE OPGAVER
+Løsningsarkitekt, klinisk dokumentationsplatform i pharma (2020 til 2026)
+Testkonsulent 141 var arkitekt for en samlet modernisering af virksomhedens kliniske platform. Opgaven omfattede at fastlægge snitflader mellem eksisterende .NET komponenter og letvægtstjenester bygget på Flask, samtidig med at datastrukturen i MySQL blev tegnet om for at støtte hurtigere validering og revision. Arbejdet foregik i tæt dialog med kvalitetssikring, driftsansvarlige og eksterne leverandører.
+
+Arkitekt, batchopfølgning og kvalitetsdata i pharma (2014 til 2019)
+Designede den overordnede applikationsarkitektur i .NET fra bunden og fastlagde fra 2015 principper for udstilling af data via Flask. Fra 2016 tegnede konsulenten løsningen for den centrale MySQL database, der samlede målinger fra produktionslinjer og gjorde dem tilgængelige for interne forretningsenheder.
+
+KURSER OG CERTIFICERINGER
+TOGAF certificering, ITIL Foundation samt løbende interne kurser i kvalitetssikring og interessenthåndtering.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

@@ -1,0 +1,19 @@
+Testkonsulent 286
+Mail: konsulent286@example.com
+Telefon: +45 00 00 02 86
+Adresse: Testvej 286, 0000 Testby
+
+Rolleoversigt
+- IT-arkitekt i den offentlige sektor: 15 år (2011 til 2026)
+- Udvikler i den offentlige sektor: 1 år (2025 til 2026)
+
+Arkitekturarbejde i det offentlige (2011 til 2026)
+Gennem 15 år har Testkonsulent 286 fungeret som løsningsarkitekt for styrelser og offentlige myndigheder. Hovedvægten har ligget på at fastlægge arkitektur for dataplatforme og ledelsesinformation på tværs af komplekse fagsystemer. Konsulenten har i alle 15 år tegnet datastrømme og løsningsmønstre med Python som centralt element. Siden 2012 (14 år) har arkitekturarbejdet omfattet design af transformationslag og datastruktur i dbt, og fra 2013 (13 år) har konsulenten været arkitekt for rapporteringsmodeller og styringsprincipper i Power BI. Derudover har Testkonsulent 286 gennem 11 år fra 2015 til 2026 designet skalerbare løsninger til behandling af store offentlige datasæt baseret på Spark.
+
+Udviklingsopgave med efterlevelse (2025 til 2026)
+Som supplement til arkitektrollen arbejdede konsulenten i et år som udvikler i et offentligt sikkerhedsinitiativ. Her kodede, testede og vedligeholdt konsulenten tekniske kontrolrutiner og sporbarhedsfunktioner rettet mod dokumentation og efterlevelse af ISO 27001.
+
+Metoder, uddannelse og grunddata
+Cand.polyt. i informatik samt certificeret i TOGAF og SAFe. Vant til tæt dialog med både fagkontorer og driftsleverandører.
+Sprog: Dansk.
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse.

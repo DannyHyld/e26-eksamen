@@ -1,0 +1,23 @@
+Testkonsulent 212
+Testvej 212, 0000 Testby | +45 00 00 02 12 | konsulent212@example.com
+
+Arkitekturprofil
+Løsningsarkitekt med tolv års erfaring i detailhandlen fra 2014 til 2026. Testkonsulent 212 tegner skalerbare platforms- og skyarkitekturer til detailkæder med store sæsonudsving, høj belastning omkring udsalgsperioder og behov for hurtige udrulninger til både netbutikker og fysiske forretninger.
+
+Erfaringsoverblik
+* Rolle: IT-arkitekt i detailhandlen (tolv år, 2014 til 2026)
+* Docker: tolv år (2014 til 2026)
+* AWS: ti år (2016 til 2026)
+* Terraform: otte år (2018 til 2026)
+* Azure: otte år (2018 til 2026)
+
+Udvalgte arkitekturbeslutninger
+
+Flerleverandør-skyplatform til nordisk detailkoncern (2018 til 2026)
+Var arkitekt for en samlet arkitektur på tværs af AWS og Azure, så koncernen kunne fordele forretningskritiske handels- og lagersystemer hensigtsmæssigt mellem de to platforme. Fastlagde fra 2018 fælles mønstre for infrastruktur som kode i Terraform, hvilket sikrede ensartet opsætning på tværs af udviklings-, test- og produktionsmiljøer gennem otte år. Tegnede desuden standardiserede kørselsmønstre for Docker på tværs af alle leveranceteams.
+
+Overgang til sky og containere hos dagligvarekæde (2014 til 2018)
+Designede fra 2014 en containerbaseret applikationsarkitektur i Docker til butiksnære tjenester og lagerstyring. Fra 2016 var Testkonsulent 212 arkitekt for udflytningen af udvalgte handelsplatforme til AWS med fokus på oppetid, omkostningskontrol og sammenhæng med eksisterende driftsprocesser under ITIL og SAFe.
+
+Baggrund
+Cand.scient. i datalogi, certificeret i TOGAF. Taler og skriver dansk og engelsk. Ikke sikkerhedsgodkendt.

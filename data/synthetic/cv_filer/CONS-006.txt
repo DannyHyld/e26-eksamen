@@ -1,0 +1,23 @@
+Testkonsulent 006
+konsulent006@example.com | +45 00 00 00 06 | Testvej 6, 0000 Testby
+
+Hovedprofil
+Testkonsulent 006 er en grundig softwareudvikler med ni års samlet erfaring fra banksektoren. Arbejdet har strakt sig fra klassiske transaktionssystemer til moderne skymiljøer, altid med fokus på stabil kode, ordentlig fejlretning og godt samarbejde med forretning og drift.
+
+Bankprojekter
+I ni år, fra 2017 til 2026, udviklede og vedligeholdt konsulenten kernefunktioner i bankens transaktionsmiljø på z/OS og CICS. Arbejdet indebar daglig overvågning af kørsler, rettelse af produktionsfejl og optimering af svartider i tæt samarbejde med forretningsanalytikere.
+
+Fra 2019 til 2026, gennem syv år, programmerede og skrev Testkonsulent 006 forretningslogik i COBOL til konto- og betalingssystemer, hvor krav til sporbarhed og høj oppetid var afgørende.
+
+Siden 2021, i alt fem år, har konsulenten desuden udviklet, skrevet og fejlrettet nye snitflader og driftstjenester i Azure som led i bankens gradvise modernisering. Opgaverne blev gennemført i agile teams efter Scrum og SAFe.
+
+Teknisk værktøjskasse
+* CICS (9 år)
+* z/OS (9 år)
+* COBOL (7 år)
+* Azure (5 år)
+
+Formalia
+Uddannet datamatiker med efteruddannelse i agil leverance og ITIL.
+Sprog: Dansk, flydende i skrift og tale.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

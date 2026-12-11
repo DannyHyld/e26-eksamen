@@ -1,0 +1,21 @@
+Testkonsulent 138
+Mail: konsulent138@example.com
+Telefon: +45 00 00 01 38
+Adresse: Testvej 138, 0000 Testby
+
+SAMMENDRAG
+Testkonsulent 138 er IT-projektleder med otte års erfaring i den offentlige sektor fra 2018 til 2026. Konsulenten har speciale i at lede tekniske moderniseringsprojekter, styre tidsplaner og budgetter samt skabe overblik for styregrupper og offentlige forretningsområder.
+
+LEVERANCEERFARING
+Offentlig digitaliseringsenhed, projektleder (2021 til 2026)
+Ledte gennem fem år overgangen til en fælles containerplatform, hvor Testkonsulent 138 koordinerede leverancer, risici og leverandørindsatser omkring både Docker og Kubernetes. Fra 2023 til 2026 havde konsulenten desuden det overordnede styrings- og budgetansvar for et treårigt program, der flyttede udvalgte offentlige fagsystemer til AWS og indførte ensartet miljøstyring med Terraform. I hele forløbet var rollen fokuseret på projektledelse, ressourcestyring og tæt dialog med både teknikere og direktion.
+
+Kommunal it-organisation, projektleder (2018 til 2021)
+Var ansvarlig for planlægning, interessenthåndtering og fremdriftsrapportering på flere interne it-projekter i den offentlige forvaltning. Koordinerede udbud, testfaser og organisatorisk ibrugtagning på tværs af fagforvaltninger.
+
+METODER OG KURSER
+Certificeret i PRINCE2, Scrum og ITIL. Rutineret i offentlige projektmodeller og agil leverance.
+
+ØVRIGE OPLYSNINGER
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

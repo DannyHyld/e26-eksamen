@@ -1,0 +1,19 @@
+Testkonsulent 074
+Mail: konsulent074@example.com | Telefon: +45 00 00 00 74 | Adresse: Testvej 74, 0000 Testby
+
+PROJEKTLEDERPROFIL
+Testkonsulent 074 har ni års erfaring som it-projektleder i banksektoren. Styrken ligger i sikker fremdriftsstyring, budgetansvar, interessenthåndtering og klar kommunikation mellem forretningsledelse, risikofunktioner og tekniske leveranceteams. Rollen er entydigt projekt- og programledelse, ikke teknisk udvikling.
+
+UDVALGTE BANKPROJEKTER
+Dataplatform til risikorapportering
+Ledte et tværfagligt projektteam bestående af specialister og forretningsrepræsentanter i en større bank. Var ansvarlig for tidsplan, økonomi, risikostyring og leverancekoordinering for initiativer, der omfattede fem års projektledelseserfaring på tværs af Spark-leverancer og fire års styring af løsninger baseret på SQL.
+
+Modernisering af rapporteringsgrundlag
+Styrede implementering, interessentafstemning og gevinstrealisering på dataprojekter i banksektoren, herunder tre års projektledelseserfaring med leverancer baseret på dbt samt koordinering mod eksisterende Spark- og SQL-spor. Testkonsulent 074 sikrede faste styregrupperapporteringer, afklaring af afhængigheder og godkendte overdragelser til drift.
+
+METODER OG CERTIFICERINGER
+Certificeret i PRINCE2 og SAFe samt kurser i forandringsledelse og leverandørstyring.
+
+SPROG OG GODKENDELSER
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

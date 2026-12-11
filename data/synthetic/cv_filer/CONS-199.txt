@@ -1,0 +1,20 @@
+Testkonsulent 199
+Mail: konsulent199@example.com | Telefon: +45 00 00 01 99 | Adresse: Testvej 199, 0000 Testby
+
+TEKNISK PROFIL
+Cloudingeniør med femten års sammenhængende erfaring fra energibranchen. Testkonsulent 199 arbejder helt nede i den tekniske implementering, hvor automatiseret infrastruktur, stabil drift og hurtig fejlretning danner grundlag for forretningens digitale tjenester til elhandel, målerdata og netdrift.
+
+PLATFORMSERFARING I ENERGIBRANCHEN
+Gennem femten år som cloudingeniør i energisektoren har konsulenten opbygget tung praktisk rutine inden for følgende teknologier:
+* AWS: Tolv års praktisk arbejde med at opsætte, kode, vedligeholde og fejlrette platformstjenester, netværk og driftsmiljøer til forsynings- og energiselskaber.
+* Terraform: Tolv års udvikling og vedligeholdelse af infrastruktur som kode, herunder genanvendelige moduler, miljøopbygning og løbende fejlretning ved ændringer.
+* Kubernetes: Elleve års praktisk implementering, driftstilpasning og fejlfinding af containerorkestrering til forretningskritiske applikationer i energisektoren.
+
+I de første tre år i branchen fokuserede Testkonsulent 199 på driftstjenester, overvågning og gradvis overgang til cloudbaserede miljøer, inden arbejdet samlede sig fuldt om AWS, Terraform og Kubernetes.
+
+DRIFTSSAMARBEJDE OG KURSER
+Arbejder i agile produktteams efter Scrum og Kanban med fast fokus på ITIL-baseret hændelses- og ændringshåndtering. Uddannet diplomingeniør i it med løbende kurser i driftsarkitektur og sikker infrastrukturstyring.
+
+SPROG OG SIKKERHED
+Arbejdssprog: Dansk og engelsk i både skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

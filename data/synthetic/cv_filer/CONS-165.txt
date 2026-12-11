@@ -1,0 +1,21 @@
+Testkonsulent 165
+Adresse: Testvej 165, 0000 Testby
+Telefon: +45 00 00 01 65
+E-mail: konsulent165@example.com
+
+Hovedpunkter
+* Fjorten års erfaring som løsnings- og IT-arkitekt i pharmabranchen.
+* Tretten års arkitekturarbejde med Docker til skalerbare og reproducerbare miljøer.
+* Elleve års erfaring med at tegne platforme i Azure og elleve års erfaring med arkitektur i AWS.
+* Sikkerhedsgodkendt og vant til streng dokumentation og kvalitetssikring.
+
+Arkitekturopgaver i pharmabranchen
+Testkonsulent 165 har gennem fjorten år været arkitekt for forretningskritiske platforme hos lægemiddelvirksomheder med høje krav til sporbarhed, oppetid og myndighedsrevision. Rollen har konsekvent handlet om at fastlægge målarkitektur, vurdere tekniske risici og tegne samspillet mellem globale forskningsenheder og produktionsmiljøer.
+
+Over de seneste tretten år har konsulenten designet containerbaserede driftsmodeller omkring Docker, så applikationer kan valideres ensartet på tværs af test og produktion. I elleve år har Testkonsulent 165 desuden været hovedarkitekt på større skymigreringer i både Azure og AWS. Her fastlagde vedkommende referencearkitekturer, netværksopdeling, adgangsmodeller og krav til leverandører, så både Azure og AWS understøttede internationale produktions- og laboratorieprocesser uden brud på interne retningslinjer.
+
+Metoder og formelle rammer
+Arbejder struktureret med TOGAF, arkitekturråd, agil leverance og samarbejde med kvalitetssikringsafdelinger. Har løbende taget kurser i enterprisearkitektur og teknisk risikovurdering.
+
+Sprog og godkendelse
+Arbejder ubesværet på dansk og engelsk i både skrift og tale. Har aktiv sikkerhedsgodkendelse.

@@ -1,0 +1,24 @@
+Testkonsulent 107
+Testvej 107, 0000 Testby | +45 00 00 01 07 | konsulent107@example.com
+
+TEKNISK ERFARINGSOVERSIGT
+Samlet rolle: Systemudvikler i banksektoren i 16 år (2010 til 2026).
+JCL: 14 års praktisk udvikling og vedligeholdelse.
+CICS: 13 års programmering og fejlretning.
+DB2: 13 års arbejde med tabeller, forespørgsler og datamoduler.
+z/OS: 13 års driftstilpasning og systemnær udvikling.
+
+PROFIL
+Testkonsulent 107 er en rutineret mainframe-udvikler, der gennem seksten år har bygget og vedligeholdt forretningskritiske løsninger i bankverdenen. Arbejdet kombinerer høj driftsstabilitet med grundig test og løbende dialog med forretningsejere og driftsorganisationer.
+
+ANSÆTTELSER OG OPGAVER
+Seniorudvikler, betalingssystemer i bank (2013 til 2026)
+I tretten år udviklede, skrev og fejlrettede Testkonsulent 107 online-tjenester i CICS og tilhørende databaselogik i DB2 på z/OS. Samtidig vedligeholdt og udbyggede vedkommende daglige og månedlige batchkørsler i JCL. Opgaverne foregik i et stabilt Scrum-team med faste leverancekadencer, kodegennemgang og tæt samarbejde med testledere om lovpligtige ændringer.
+
+Systemudvikler, ind- og udlånssystemer i bank (2010 til 2013)
+Begyndte karrieren i en dansk bank med tre års udvikling af kernefunktioner til renteberegning og kontoadministration. Skrev og vedligeholdt JCL-jobs fra 2012 og deltog i fejlsøgning ved produktionssætninger samt opdatering af teknisk dokumentation.
+
+UDDANNELSE, KURSER OG FORMALIA
+Datamatiker samt kurser i ITIL og agil leverance.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

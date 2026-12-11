@@ -1,0 +1,10 @@
+Testkonsulent 182
+konsulent182@example.com | +45 00 00 01 82 | Testvej 182, 0000 Testby
+
+Testkonsulent 182 har arbejdet som it-sikkerhedsspecialist i den offentlige sektor i femten år, fra 2011 til 2026. Gennem hele perioden har hovedopgaven været at designe sammenhængende sikkerhedsløsninger for styrelser, kommuner og tværoffentlige myndigheder, hvor krav til driftssikkerhed, sporbarhed og lovgivning fylder i hverdagen. Konsulenten er sikkerhedsgodkendt og vant til opgaver med fortroligt materiale og klare adgangsgrænser.
+
+Allerede siden 2011 har Testkonsulent 182 været arkitekt for overvågningsopsætninger baseret på SIEM. Opgaven har omfattet hele femten års erfaring med at tegne logarkitektur, fastlægge regler for hændelseshåndtering og tilpasse overvågningen til offentlige driftsmiljøer. Parallelt hermed har konsulenten i femten år, ligeledes fra 2011 til 2026, designet ledelsessystemer for informationssikkerhed efter ISO 27001. Arbejdet har bestået i at udarbejde politikker, risikostyringsmodeller og kontrolrammer, som både ledelse og teknikere kan arbejde efter i praksis.
+
+Fra 2014 til 2026, svarende til tolv års specialiseret erfaring, har fokus også omfattet NIS2. Her har konsulenten fastlagt kravbilleder, tegnet governance-modeller og forberedt offentlige organisationer på tilsyn, hændelsesrapportering og leverandørstyring. Arbejdsformen har konsekvent været rådgivende og designorienteret i tæt samspil med informationssikkerhedschefer, jurister og it-drift, uden selv at sidde med daglig programmering.
+
+Fagligheden understøttes af kurser i ITIL, PRINCE2 og risikostyring i offentlige programmer samt en kandidatgrad i samfundsvidenskab og it-styring. Testkonsulent 182 taler og skriver dansk som arbejdssprog ved alle opdrag og indgår typisk i tværfaglige arbejdsgrupper, hvor tekniske sikkerhedskrav skal omsættes til beslutningsgrundlag for direktion og udvalg. Aktiv sikkerhedsgodkendelse foreligger.

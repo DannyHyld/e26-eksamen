@@ -1,0 +1,20 @@
+Testkonsulent 187
+E-mail: konsulent187@example.com | Telefon: +45 00 00 01 87 | Adresse: Testvej 187, 0000 Testby
+
+OVERBLIK
+Med femten års samlet erfaring fra energisektoren kombinerer Testkonsulent 187 tolv år som it-arkitekt (2014 til 2026) med tre indledende år som softwareudvikler (2011 til 2014). Profilen samler dyb teknisk forståelse for store datamængder med evnen til at tegne holdbare løsningsarkitekturer for produktion, handel og netdrift.
+
+CASE 1: DATAPLATFORM TIL ELNET OG FORBRUGSMÅLING (2019 til 2026)
+Som arkitekt fastlagde Testkonsulent 187 målbilledet for en fælles dataplatform hos en større energiaktør. Tegnede arkitekturen for databehandling med Spark og Python samt datamodeller og forespørgselslag baseret på SQL. Var arkitekt for snitflader mellem målerindsamling og forretningsrapportering og afholdt faste designgennemgange med udviklingsteams og produktejere.
+
+CASE 2: ANALYSEARKITEKTUR TIL ENERGIHANDEL (2014 til 2019)
+Designede fra 2014 datastrukturer og forespørgselsarkitektur i SQL til prissætning og afregning. Fra 2015 udvidede konsulenten løsningen ved at tegne nye skalerbare behandlingsflows i Spark og Python. Samlet set giver det tolv års arkitekterfaring med SQL (2014 til 2026) og elleve år med både Python og Spark (2015 til 2026).
+
+TIDLIGERE UDVIKLERROLLE (2011 til 2014)
+Inden skiftet til arkitektur arbejdede Testkonsulent 187 tre år som udvikler i energibranchen. Skrev og vedligeholdt interne driftsapplikationer, herunder to års konkret udvikling og fejlretning i MySQL fra 2012 til 2014.
+
+METODE OG CERTIFICERINGER
+Civilingeniør i informationsteknologi. Certificeret i TOGAF og bekendt med SAFe samt agil leverance.
+
+PRAKTISKE OPLYSNINGER
+Behersker dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.

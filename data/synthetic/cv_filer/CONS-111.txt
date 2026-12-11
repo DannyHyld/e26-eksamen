@@ -1,0 +1,19 @@
+Testkonsulent 111
+Adresse: Testvej 111, 0000 Testby | Telefon: +45 00 00 01 11 | Mail: konsulent111@example.com
+
+OVERORDNET PROFIL
+Struktureret projektleder med ti års samlet ledererfaring fordelt på to regulerede brancher: otte år i energisektoren og to år i pharmabranchen. Testkonsulent 111 tager ejerskab for fremdrift, økonomi og interessenthåndtering, så både forretning og udviklingsteams arbejder efter de samme mål.
+
+PHARMABRANCHEN: 2 ÅR SOM PROJEKTLEDER (2024 TIL 2026)
+Projektleder for sikkerhed og regulatoriske leverancer i dansk pharmavirksomhed. Har i et år, fra 2025 til 2026, ledet og koordineret arbejdet omkring NIS2, herunder kortlægning af kritiske leverandører, tidsplaner og rapportering til ledelsen. Det første år i branchen fokuserede på generel projektstyring af interne driftsforbedringer og valideringsprocesser.
+
+ENERGISEKTOREN: 8 ÅR SOM PROJEKTLEDER (2016 TIL 2024)
+Ledte gennem otte år en række digitale udviklingsprojekter hos en større energi- og forsyningskoncern med fuldt budgetansvar og leverandørstyring:
+MySQL (4 år, 2018 til 2022): Styrede et fireårigt projekt for modernisering af måler- og afregningsdatabaser, hvor Testkonsulent 111 koordinerede datamigrering og forretningstest.
+Java (2 år, 2022 til 2024): Var ansvarlig for et toårigt udviklingsforløb omkring kundeselvbetjening bygget på Java.
+.NET (2 år, 2016 til 2018): Ledte i to år implementering og udrulning af interne forvaltningsapplikationer baseret på .NET.
+
+CERTIFICERINGER, SPROG OG SIKKERHED
+PRINCE2 Practitioner, Scrum Master og ITIL Foundation.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

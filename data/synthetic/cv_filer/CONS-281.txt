@@ -1,0 +1,30 @@
+Testkonsulent 281
+Mail: konsulent281@example.com
+Telefon: +45 00 00 02 81
+Adresse: Testvej 281, 0000 Testby
+
+Profil
+Erfaren softwareudvikler med 14 års samlet erfaring fra energisektoren i perioden 2012 til 2026. Testkonsulent 281 arbejder tæt sammen med forretning og driftsfolk om stabile løsninger til måledata, afregning og planlægning. Fokus ligger på ren, vedligeholdelsesvenlig kode, grundig fejlretning og løbende forbedring af eksisterende systemer i agile teams.
+
+Kernekompetencer
+- Python: 11 års praktisk erfaring (2015 til 2026)
+- .NET: 11 års praktisk erfaring (2015 til 2026)
+- Java: 10 års praktisk erfaring (2016 til 2026)
+- Metoder: Scrum, agil leverance og kodegennemgang i tværfaglige teams
+
+Udvalgte projekter
+Forbrugsplatform hos energiselskab (2020 til 2026)
+Som udvikler skrev og vedligeholdt Testkonsulent 281 centrale tjenester i .NET og Python til behandling af timeaflæsninger. Samtidig videreudviklede og fejlrettede konsulenten eksisterende integrationsmoduler i Java, så afregningen forløb uden driftsstop ved spidsbelastning.
+
+Afregnings- og tariferingsløsning i energibranchen (2015 til 2020)
+Programmerede beregningsmotorer i Python samt bagvedliggende forretningslogik i .NET. Fra 2016 deltog konsulenten desuden i kodning og løbende fejlretning på selskabets kundevendte komponenter i Java.
+
+Vedligeholdelse af ældre fagsystemer i energisektoren (2012 til 2015)
+Indgik som nyere udvikler i et internt team, hvor opgaven bestod i at skrive mindre funktioner, rette fejl og udarbejde teknisk dokumentation for driftskritiske moduler.
+
+Uddannelse og kurser
+Cand.scient. i datalogi, 2012. Certificeret i Scrum Master (2019) samt løbende interne kurser i testdrevet udvikling og sikker kodning.
+
+Sprog og sikkerhedsgodkendelse
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

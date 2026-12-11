@@ -1,0 +1,16 @@
+Testkonsulent 265
+Testvej 265, 0000 Testby | +45 00 00 02 65 | konsulent265@example.com
+
+Karriereforløb som IT-arkitekt i detailbranchen
+
+2011 til 2015: Systemarkitekt i større dansk detailvirksomhed
+Testkonsulent 265 indledte sin 15-årige karriere som arkitekt i detailhandlen med at tegne løsninger for vareflow, prisberegning og lagerstyring. Her fastlagde konsulenten den overordnede arkitektur for virksomhedens centrale tjenester bygget på Python og udarbejdede integrationsprincipper mellem butikssystemer og hovedkontor. Samarbejdet med forretningen foregik i tværfaglige teams efter agil leverance.
+
+2015 til 2020: Løsningsarkitekt i nordisk detailkoncern
+I 2015 udvidede konsulenten sit ansvarsområde og var arkitekt for et nyt platformsskifte i detailbranchen. Ud over at videreføre arkitekturarbejdet omkring Python designede konsulenten løsninger i både Java og .NET til henholdsvis ordrehåndtering og kundevendte forretningsprocesser. Arbejdet omfattede valg af arkitekturmønstre, teknisk kvalitetssikring og sparring med eksterne leverandører.
+
+2020 til 2026: Enterprise- og løsningsarkitekt i detailsektoren
+Gennem de seneste seks år har Testkonsulent 265 haft det overordnede arkitekturansvar for en samlet modernisering i detailhandlen. Konsulenten har fortsat fastlagt arkitekturen på tværs af Python, Java og .NET, hvilket i dag giver femten års samlet arkitekturerfaring med Python samt elleve års arkitekturerfaring med både Java og .NET siden 2015.
+
+Uddannelse, kurser og praktiske forhold
+Civilingeniør i softwareteknologi. Certificeret i TOGAF samt kurser i ITIL og forretningsarkitektur. Arbejder på dansk i skrift og tale. Ingen sikkerhedsgodkendelse.

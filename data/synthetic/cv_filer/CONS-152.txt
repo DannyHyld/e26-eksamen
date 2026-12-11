@@ -1,0 +1,12 @@
+Testkonsulent 152
+Adresse: Testvej 152, 0000 Testby
+Telefon: +45 00 00 01 52
+Mail: konsulent152@example.com
+
+BAGGRUND OG OPGAVER
+Testkonsulent 152 har gennem de seneste seks år, fra 2020 til 2026, arbejdet som IT-arkitekt i pharmabranchen. Gennem hele den seksårige periode har konsulenten været arkitekt for løsninger i Azure, hvor krav til dokumentation, sporbarhed og adskilte miljøer er høje. Fra 2021 kom AWS til som sekundær platform, hvilket har givet fem års erfaring med at tegne løsninger, der fungerer på tværs af begge miljøer og følger fælles principper for drift og omkostningsstyring. De sidste tre år, fra 2023 til 2026, fastlagde Testkonsulent 152 desuden virksomhedens overordnede arkitektur for infrastruktur som kode med Terraform og opstillede fælles retningslinjer for pakning og drift af applikationer med Docker. Arbejdet er udført i tæt samarbejde med udviklingsteams, kvalitetssikring og interne produktejere efter TOGAF og SAFe.
+
+Før skiftet til pharma arbejdede konsulenten tre år som udvikler i banksektoren, fra 2017 til 2020. Her bestod hverdagen af programmering, test og fejlretning i bankens interne kundesystemer. I det sidste år af ansættelsen, fra 2019 til 2020, udviklede og vedligeholdt konsulenten funktioner omkring adgangsroller og brugerstyring i bankens IAM løsning.
+
+ØVRIGE OPLYSNINGER
+Kurser i TOGAF, ITIL og agil leverance. Sprog: Dansk i skrift og tale. Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

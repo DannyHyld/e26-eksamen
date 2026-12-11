@@ -1,0 +1,26 @@
+Testkonsulent 296
+Mail: konsulent296@example.com
+Telefon: +45 00 00 02 96
+Adresse: Testvej 296, 0000 Testby
+
+Kompetenceoversigt
+Rolle: Cloud-ingeniør med fire års erfaring i den offentlige sektor (2022 til 2026)
+- Kubernetes: 3 års praktisk erfaring (2023 til 2026)
+- AWS: 3 års praktisk erfaring (2023 til 2026)
+- Azure: 2 års praktisk erfaring (2024 til 2026)
+- Docker: 1 års praktisk erfaring (2025 til 2026)
+
+Udvalgte opgaver i det offentlige
+Platformsteam hos offentlig styrelse (2023 til 2026)
+- Kodede og vedligeholdt opsætninger til drift og skalering af containerklynger i Kubernetes.
+- Udviklede og fejlrettede automatiserede udrulnings- og driftskonfigurationer i AWS over tre år.
+- Skrev og vedligeholdt fra 2024 tilsvarende driftskode og netværksopsætning i Azure i forbindelse med styrelsens to-leverandør-strategi.
+- Programmerede og tilrettede det seneste år containerbilleder og byggefiler i Docker til interne fagsystemer.
+
+Drift og udvikling i kommunalt IT-fællesskab (2022 til 2023)
+- Indgik som junior cloud-ingeniør i et agilt team, hvor Testkonsulent 296 skrev hjælpescripts til overvågning, rettede fejl i testmiljøer og dokumenterede arbejdsgange efter ITIL.
+
+Uddannelse og formalia
+Testkonsulent 296 er uddannet diplomingeniør i IT (2022) og har deltaget i kurser i Scrum.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

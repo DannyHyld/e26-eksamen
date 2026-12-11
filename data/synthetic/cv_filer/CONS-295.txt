@@ -1,0 +1,12 @@
+Testkonsulent 295
+konsulent295@example.com
++45 00 00 02 95
+Testvej 295, 0000 Testby
+
+Testkonsulent 295 har gennem 16 år fra 2010 til 2026 arbejdet som dataingeniør i medicinalbranchen (pharma). Konsulenten har stor rutine i at bygge og vedligeholde datagrundlag til kliniske studier, produktionsopfølgning og kvalitetsrapportering i en stærkt reguleret branche. I mange af forløbene deltog Testkonsulent 295 i styregruppemøder og månedlige prioriteringsmøder med forretningen for at afklare krav, men den daglige opgave har altid været konkret udvikling, kodning og fejlretning.
+
+I det nuværende flerårige forløb hos en større medicinalvirksomhed (2018 til 2026) programmerede og vedligeholdt konsulenten datatransformationer og testsuiter i dbt samt avancerede udtræk og datamodeller i SQL. Samtidig byggede, opdaterede og fejlrettede konsulenten ledelses- og kvalitetsrapporter i Power BI, så både kvalitetssikring og produktionsledelse havde opdaterede nøgletal.
+
+I en tidligere ansættelse i medicinalindustrien (2010 til 2018) startede Testkonsulent 295 fra første år med at skrive og vedligeholde datamodeller i dbt, hvilket giver 16 års samlet praktisk erfaring. Fra 2011 kodede og optimerede konsulenten løbende tabeller og forespørgsler i SQL (i alt 15 år), og fra 2013 udviklede og vedligeholdt konsulenten rapporteringsløsninger i Power BI (i alt 13 år).
+
+Uddannet cand.scient. i datalogi, 2010, og trænet i agil leverance samt kvalitetsdokumentation i medicinalindustrien. Arbejdssprog er dansk og engelsk. Ikke sikkerhedsgodkendt.

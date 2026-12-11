@@ -1,0 +1,21 @@
+Testkonsulent 037
+konsulent037@example.com | +45 00 00 00 37 | Testvej 37, 0000 Testby
+
+ARKITEKTURPROFIL
+Testkonsulent 037 er løsnings- og enterprisearkitekt med 11 års erfaring i energisektoren fra 2015 til 2026. Gennem hele karrieren har fokus været at tegne langtidsholdbare og overskuelige arkitekturer til handel, produktionsplanlægning og dataindsamling i energivirksomheder.
+
+TEKNISK FUNDAMENT (ARKITEKTUR OG DESIGN)
+- Python: 11 års erfaring (2015 til 2026) med at designe analyse- og integrationsløsninger.
+- .NET: 10 års erfaring (2016 til 2026) med at fastlægge arkitektur for kerneapplikationer og kundevendte platforme.
+- Flask: otte års erfaring (2018 til 2026) med at tegne letvægtige tjenestelag og interne snitflader.
+- MySQL: otte års erfaring (2018 til 2026) med at designe datamodeller og strukturer til høj belastning.
+
+UDVALGTE DESIGNOPGAVER
+Energihandelsselskab, 2018 til 2026
+Var arkitekt for en samlet platform til prognoser og markedsopfølgning. Designede samspillet mellem komponenter baseret på .NET, Python, Flask og MySQL og fastlagde retningslinjer for skalerbarhed, dokumentation og overdragelse til driftsteams. Arbejdede efter TOGAF og SAFe på tværs af flere leveranceteams.
+
+Forsyningsselskab, 2015 til 2018
+Tegnede løsningen for indsamling og kvalitetssikring af målerdata med Python samt fastlagde fra 2016 arkitekturen for nye kundeportaler bygget på .NET.
+
+FORMELLE OPLYSNINGER
+Testkonsulent 037 er certificeret i TOGAF og ITIL. Arbejdssprog er dansk. Er sikkerhedsgodkendt.

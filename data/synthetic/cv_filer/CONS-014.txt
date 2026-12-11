@@ -1,0 +1,19 @@
+Testkonsulent 014
+konsulent014@example.com | +45 00 00 00 14 | Testvej 14, 0000 Testby
+
+Introduktion
+Testkonsulent 014 er dataingeniør med fire års erfaring fra medicinalbranchen. Fokus er kodebaseret databehandling, reproducerbare datastrømme og tæt samarbejde med kvalitetssikring og forretningsenheder i en reguleret sektor.
+
+Udvalgte leverancer i medicinalbranchen
+* Dataplatform til produktionsovervågning: Gennem tre år udviklede, skrev og fejlrettede Testkonsulent 014 forespørgsler, tabeller og datakvalitetstjek i SQL til opfølgning på produktionspartier.
+* Transformation og dokumentation af analysedata: I to år programmerede og vedligeholdt konsulenten modulære datamodeller og test i dbt, så analytikere fik ensartede og dokumenterede datasæt.
+* Storskala databehandling af kliniske og logistiske data: Over to år udviklede og fejlrettede konsulenten distribuerede kørsler i Spark samt gennem et år skrev og vedligeholdt hjælpescripts og datavalidering i Python.
+
+Samlet erfaring
+Fire år som dataingeniør i pharmasektoren med konkret erfaring i SQL (3 år), dbt (2 år), Spark (2 år) og Python (1 år).
+
+Uddannelse og metode
+Kandidatgrad i matematisk modellering. Arbejder dagligt efter Scrum og har gennemført kurser i datagovernance og kvalitetssikring i medicinalindustrien.
+
+Sprog og sikkerhedsgodkendelse
+Behersker dansk og engelsk flydende. Har gældende sikkerhedsgodkendelse.

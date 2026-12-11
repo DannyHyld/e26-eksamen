@@ -1,0 +1,24 @@
+Testkonsulent 256
+Mail: konsulent256@example.com
+Telefon: +45 00 00 02 56
+Adresse: Testvej 256, 0000 Testby
+
+Resumé
+Testkonsulent 256 er en rutineret IT-projektleder med fjorten års erfaring i detailbranchen fra 2012 til 2026. Konsulenten har solid praksis i at lede forretningsdrevne IT-programmer, styre eksterne leverandører, håndtere budgetansvar og skabe fremdrift mellem butiksdrift, e-handel og IT-afdeling.
+
+Udvalgte ledede projekter i detailhandlen
+
+Program for ny ordre- og butiksplatform (2021 til 2026)
+Ledte gennem fem år leverancen af nye ordre- og lagerløsninger baseret på .NET og Java. Testkonsulent 256 styrede tidsplaner, milepæle, risici og styregrupperapportering for tre sideløbende leveranceteams.
+
+Data- og prisanalyseinitiativer (2022 til 2026)
+Var i fire år ansvarlig for projektledelse og interessentkoordinering for detailkædens indsats omkring kampagne- og prismodeller udviklet i Python. Siden 2023 har konsulenten i tre år desuden styret datamigrerings- og oprydningsprojekter rettet mod MySQL med fokus på datakvalitet og overdragelse til drift.
+
+Tidligere projektledelse i detailsektoren (2012 til 2021)
+Ledte en række forretningsnære udrulnings- og procesprojekter i detailkæder, herunder butikssystemer, planlægningsværktøjer og organisatorisk forankring.
+
+Projektstyring og metode
+Certificeret i PRINCE2 Practitioner, SAFe og Scrum Master. Erfaring med både agil leverance og klassisk faseopdelt styring.
+
+Sprog og sikkerhed
+Dansk og engelsk flydende i skrift og tale. Testkonsulent 256 er sikkerhedsgodkendt.

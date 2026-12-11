@@ -1,0 +1,9 @@
+Testkonsulent 122 | konsulent122@example.com | +45 00 00 01 22 | Testvej 122, 0000 Testby
+
+Testkonsulent 122 har siden 2022 arbejdet som softwareudvikler i medicinalbranchen og har dermed fire års sammenhængende praktisk erfaring inden for pharma. Gennem alle fire år har arbejdet været koncentreret om praktisk udvikling, hvor konsulenten selv har skrevet kode, vedligeholdt eksisterende moduler og fejlrettet kritiske funktioner i tæt samarbejde med produktion, kvalitetssikring og interne it-teams.
+
+I det daglige udviklingsarbejde fra 2022 til 2026 har Testkonsulent 122 programmeret tilpasninger og udvidelser i ABAP på tværs af virksomhedens kerneprocesser i SAP S/4HANA. Samtidig har vedkommende udviklet brugerflader i Fiori, så medarbejdere på tværs af laboratorier og forsyningskæde fik en mere ensartet arbejdsgang. En væsentlig del af opgaverne har desuden omfattet teknisk opsætning, vedligeholdelse og fejlfinding i SAP Basis, som konsulenten ligeledes har haft fire års aktiv erfaring med i pharma-miljøet.
+
+Arbejdet foregår i faste leverancerytmer efter Scrum med tydelig dokumentation, sporbarhed og løbende test før idriftsættelse. Testkonsulent 122 har gennemført kurser i agil leverance samt kvalitetssikring i regulerede produktionsmiljøer og samarbejder hjemmevant med både danske og internationale kolleger.
+
+Konsulenten taler og skriver dansk og engelsk på forhandlingsniveau. Der foreligger en gyldig sikkerhedsgodkendelse, da Testkonsulent 122 er sikkerhedsgodkendt.

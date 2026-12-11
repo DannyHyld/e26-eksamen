@@ -1,0 +1,21 @@
+Testkonsulent 132
+Mail: konsulent132@example.com
+Telefon: +45 00 00 01 32
+Adresse: Testvej 132, 0000 Testby
+
+ERFARING I OVERBLIK
+* Rolle: IT-projektleder i den offentlige sektor i seks år (2020 til 2026)
+* Styring af CICS-forløb: Fem års erfaring (2021 til 2026)
+* Styring af z/OS-projekter: Fire års erfaring (2022 til 2026)
+* Styring af COBOL-leverancer: Fire års erfaring (2022 til 2026)
+* Styring af JCL-opgaver: To års erfaring (2024 til 2026)
+
+LEVERANCE- OG PROJEKTLEDELSE
+Testkonsulent 132 har siden 2020 ledt og koordineret offentlige it-projekter med høje krav til stabilitet, overholdelse af tidsplaner og klar rapportering til styregrupper. I fem år fra 2021 til 2026 har konsulenten været ansvarlig for projektstyring, leverandørkoordinering og budgetopfølgning på vedligeholdelses- og moderniseringsinitiativer omkring CICS.
+
+Fra 2022 til 2026 styrede Testkonsulent 132 i fire år tværgående projektspor med fokus på driftsomlægninger på z/OS og planlægning af større ændringspakker i COBOL. I de seneste to år fra 2024 til 2026 har porteføljen desuden omfattet projektledelse og risikostyring for tilpasninger af kørselsplaner i JCL. Rollen har gennem hele perioden været fokuseret på ledelse, prioritering og koordinering mellem offentlige sagsbehandlere, testansvarlige og tekniske hold.
+
+KURSER OG FORMALIA
+PRINCE2 Practitioner samt kurser i ITIL og agil projektledelse.
+Sprog: Dansk i skrift og tale.
+Sikkerhedsgodkendelse: Testkonsulent 132 er sikkerhedsgodkendt.

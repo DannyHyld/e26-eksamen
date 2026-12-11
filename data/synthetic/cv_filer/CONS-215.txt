@@ -1,0 +1,10 @@
+Testkonsulent 215
+Mail: konsulent215@example.com | Telefon: +45 00 00 02 15 | Adresse: Testvej 215, 0000 Testby
+
+Testkonsulent 215 er en engageret og praktisk orienteret softwareudvikler med to års erhvervserfaring i detailhandlen fra 2024 til 2026. Efter en datalogisk uddannelse trådte vedkommende direkte ind i et mindre internt udviklingsteam hos en dansk detailkæde, hvor vejen fra idé til driftsat kode er kort.
+
+I hele den toårige periode fra 2024 til 2026 har arbejdet handlet om at opbygge og vedligeholde interne webtjenester til kampagnestyring, vareopslag og butikssupport. Her programmerede, udviklede og fejlrettede Testkonsulent 215 løbende moduler i Flask, så butikschefer og lagerpersonale fik et hurtigt redskab til daglige varebestillinger. Fordi teamet er lille, deltog vedkommende også fast i styregruppemøder med indkøbsdirektøren og produktledelsen for at præsentere tekniske løsningsforslag og status på leverancerne.
+
+Det seneste år, fra 2025 til 2026, blev ansvarsområdet udvidet med konkret kodning i Python til baggrundsjobs og lageropdateringer samt praktisk udvikling og vedligeholdelse af datastrukturer og forespørgsler i MySQL. Vedkommende skrev nye importscripts i Python, fejlrettede flaskehalse i MySQL under travle salgsperioder og gennemførte test i tæt samarbejde med forretningens superbrugere efter Scrum.
+
+Testkonsulent 215 arbejder struktureret med dokumentation, kodereviews og agil leverance. Arbejdssproget er dansk, og konsulenten er sikkerhedsgodkendt.

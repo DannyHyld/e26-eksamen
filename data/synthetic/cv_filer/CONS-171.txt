@@ -1,0 +1,19 @@
+Testkonsulent 171
+Adresse: Testvej 171, 0000 Testby
+Telefon: +45 00 00 01 71
+E-mail: konsulent171@example.com
+
+Baggrund
+IT-projektleder med tretten års sammenhængende erfaring fra den offentlige sektor i perioden 2013 til 2026. Testkonsulent 171 har bred praksis i at lede forvaltningsnære IT-projekter, hvor mange myndighedsinteresser, udbudsregler og stramme tidsplaner skal holdes på sporet.
+
+Styring og projekterfaring
+Fra 2024 til 2026 har konsulenten gennem to år ledet et sammenhængende vedligeholdelses- og driftsstabiliseringsprojekt for en stor offentlig forvaltningsløsning. Opgaven indebar fuldt ansvar for planlægning, økonomi, leverandøropfølgning og risikostyring for teams, der arbejdede med databaser i DB2, batchafvikling i JCL og online transaktioner i CICS. Testkonsulent 171 fungerede som bindeled mellem styregruppe, driftsorganisation og tekniske specialister, koordinerede testforløb og sikrede dokumenteret overdragelse efter gældende godkendelseskrav.
+
+I perioden 2013 til 2024 styrede konsulenten en lang række offentlige digitaliserings- og driftsprojekter, herunder udskiftning af sagsbehandlingssystemer, sammenlægning af myndighedsopgaver og optimering af interne arbejdsgange. Rollen omfattede altid budgetansvar, interessenthåndtering, bemanding og løbende afrapportering til ledelsen.
+
+Uddannelse og kurser
+Certificeret i PRINCE2 Practitioner og ITIL. Har desuden fulgt kurser i den fællesstatslige projektmodel, forhandlingsledelse og agil leverance i offentlige organisationer.
+
+Sprog og sikkerhedsgodkendelse
+Arbejdssprog: Dansk i skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

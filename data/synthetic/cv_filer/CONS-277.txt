@@ -1,0 +1,18 @@
+Testkonsulent 277
+Mail: konsulent277@example.com
+Telefon: +45 00 00 02 77
+Adresse: Testvej 277, 0000 Testby
+
+Testkonsulent 277 er cloudingeniør med fem års erfaring fra den offentlige sektor. Fokus ligger på praktisk kodning, stabil drift og systematisk fejlretning i digitale platforme, der understøtter borgervendte tjenester og myndighedsopgaver. Konsulenten indgår typisk direkte i tværfaglige leveranceteams sammen med produktansvarlige, testere og driftsfolk.
+
+Erfaring og teknisk arbejde i det offentlige
+- Fem års samlet virke som cloudingeniør i offentlige styrelser med ansvar for opbygning og løbende vedligeholdelse af produktions- og testmiljøer.
+- Fire års praktisk erfaring med Kubernetes, hvor konsulenten har skrevet konfigurationer, vedligeholdt klynger og fejlrettet afviklingsmiljøer for centrale offentlige løsninger.
+- To års arbejde med Terraform, hvor Testkonsulent 277 har kodet og vedligeholdt infrastrukturmoduler til ensartet udrulning på tværs af miljøer.
+- To års praktisk udvikling og opsætning i AWS med fokus på netværksopsætning, driftsovervågning og fejlretning af skymiljøer.
+- Erfaring med arbejdsgange efter Scrum, Kanban og ITIL-baseret hændelseshåndtering.
+
+Uddannelse og øvrige oplysninger
+Professionsbachelor i IT-sikkerhed og netværk samt kurser i agil leverance og strukturering af teknisk dokumentation.
+Sprog: Dansk (modersmål) og engelsk på godt skriftligt og mundtligt niveau.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

@@ -1,0 +1,21 @@
+Testkonsulent 232
+Testvej 232, 0000 Testby
+Telefon: +45 00 00 02 32
+E-mail: konsulent232@example.com
+
+RESUMÉ
+Løsningsarkitekt med ni års erfaring fra 2017 til 2026 i pharmasektoren. Testkonsulent 232 designer langtidsholdbare applikations- og integrationslandskaber, der forener stramme regulatoriske krav med effektive udviklingsteams.
+
+ERFARING I MEDICINALBRANCHEN
+Senior løsningsarkitekt, pharmavirksomhed (2021 til 2026)
+Var arkitekt for en samlet modernisering af applikationer til klinisk dokumentation og kvalitetssikring. Designede de overordnede snitflader og komponentstrukturer for løsninger i .NET (fem år) og Java (fem år), samtidig med at konsulenten fastlagde arkitekturen for analyse- og automatiseringstjenester i Python. Deltager fast i virksomhedens arkitekturråd og sparrer tæt med produktejere og valideringsansvarlige.
+
+IT-arkitekt, pharmavirksomhed (2017 til 2021)
+Tegnede løsningsforslag og tekniske principper for interne forsknings- og laboratorieapplikationer. Siden 2019 har Testkonsulent 232 designet datanære tjenester i Python, hvilket bringer den samlede arkitekterfaring med Python op på syv år (2019 til 2026). Fokus i perioden var enkel vedligeholdelse, sporbarhed og ensartet dokumentation på tværs af teams.
+
+ARKITEKTURMETODER OG UDDANNELSE
+Cand.scient. i datalogi. Certificeret i TOGAF og SAFe for Architects samt kursus i GxP-systemvalidering.
+
+PRAKTISKE FORHOLD
+* Sprog: Dansk og engelsk på forhandlingsniveau i skrift og tale.
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

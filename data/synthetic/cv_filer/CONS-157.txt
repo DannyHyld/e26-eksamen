@@ -1,0 +1,22 @@
+Testkonsulent 157
+Adresse: Testvej 157, 0000 Testby
+Mail: konsulent157@example.com
+Telefon: +45 00 00 01 57
+
+SAMMENDRAG
+Erfaren cloud-ingeniør med seksten års sammenhængende erfaring i pharmabranchen, fra 2010 til 2026. Testkonsulent 157 arbejder hands-on med kodning, automatisering, driftssikring og fejlretning af skymiljøer i tæt samarbejde med produktudvikling og kvalitetssikring.
+
+TIDSLINJE OG TEKNISK ARBEJDE I PHARMA
+2010 til 2026 (seksten år): Cloud-ingeniør i medicinalvirksomheder
+Gennem hele perioden har arbejdet bestået i at bygge, vedligeholde og fejlrette infrastruktur og afviklingsplatforme til forskning og produktion.
+
+* Siden 2011 (femten år) med Azure: Udviklede og vedligeholdt skymiljøer, netværksopsætninger og automatiserede driftsrutiner i Azure på tværs af test- og produktionsmiljøer.
+* Siden 2012 (fjorten år) med Kubernetes og Terraform: Skrev genbrugelige moduler i Terraform til oprettelse af miljøer og programmerede samt vedligeholdt kørselskonfigurationer i Kubernetes til virksomhedens interne applikationer.
+* Siden 2014 (tolv år) med AWS: Programmerede infrastrukturkode, fejlrettede hændelser og vedligeholdt driftssetup i AWS til globale forskningsenheder med strenge krav til oppetid.
+
+SAMARBEJDE OG METODER
+Testkonsulent 157 har arbejdet efter SAFe, Scrum og ITIL i internationale teams og har gennemført løbende kurser i sikker driftspraksis og agil leverance.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

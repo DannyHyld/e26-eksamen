@@ -1,0 +1,17 @@
+Testkonsulent 088
+konsulent088@example.com
++45 00 00 00 88
+Testvej 88, 0000 Testby
+
+HVAD TESTKONSULENT 088 BYGGER
+Testkonsulent 088 er en pragmatisk applikationsudvikler med fire års erfaring fra energibranchen siden 2022. Hverdagen går med at skrive ren kode, rette fejl og levere stabile funktioner i tæt samarbejde med produktejere og driftspersonale i Scrum-teams.
+
+ERFARING FRA ENERGISEKTOREN
+Gennem alle fire år (2022 til 2026) har Testkonsulent 088 udviklet, vedligeholdt og tilpasset forretningsløsninger på SAP S/4HANA til afregning og kundehåndtering hos energiselskaber. Fra 2023 til 2026, svarende til tre år, har konsulenten programmeret udvidelser, batchkørsler og rapporter i ABAP samt fejlrettet eksisterende kode ved kvartalsvise opdateringer.
+
+I to af årene (2024 til 2026) har arbejdet desuden indebåret praktisk teknisk vedligeholdelse, fejlfinding og konfiguration i SAP Basis for at sikre stabil drift af udviklings- og testmiljøer. Det seneste år fra 2025 til 2026 har konsulenten udviklet brugervenlige selvbetjenings- og sagsbehandlingsvisninger i Fiori i tæt dialog med energiselskabets kundeservice.
+
+BAGGRUND OG PRAKTISK INFO
+Uddannet professionsbachelor i web- og softwareudvikling med efterfølgende kurser i agil leverance og kvalitetssikring.
+Sprog: Dansk og engelsk ubesværet i både skrift og tale.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

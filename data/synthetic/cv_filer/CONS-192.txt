@@ -1,0 +1,22 @@
+Testkonsulent 192
+E-mail: konsulent192@example.com
+Telefon: +45 00 00 01 92
+Adresse: Testvej 192, 0000 Testby
+
+LEDELSESPROFIL
+Sikkerhedsgodkendt it-projektleder med to års fokuseret ledelseserfaring i detailbranchen fra 2024 til 2026. Testkonsulent 192 styrer datadrevne leveranceprojekter fra opstart til ibrugtagning med stram opfølgning på budget, milepæle, risici og forretningsgevinster. Rollen har udelukkende omfattet ledelse og koordinering af udviklings- og analyseteams, ikke egen programmering.
+
+GENNEMFØRTE LEVERANCER I DETAILHANDLEN
+2024 til 2026: Projektleder, kommerciel data- og rapporteringsplatform
+* Ledte et tværfagligt program for en dansk detailkæde med ansvar for tidsplan, økonomi og interessenthåndtering på tværs af indkøb, salg og it.
+* Var ansvarlig for to års samlet leverance af nye salgs- og lageroversigter i Power BI, hvor forretningskrav og prioriteringer blev afstemt med kædens ledelse.
+* Styrede arbejdet med datatransformation i dbt gennem to år og koordinerede afhængigheder mellem dataansvarlige og forretningens controllere.
+* Koordinerede sideløbende et toårigt udviklingsspor omkring prognosemodeller i Python, hvor Testkonsulent 192 havde budgetansvar, håndterede risici og sikrede rettidige godkendelser ved hver faseovergang.
+
+STYRINGSMETODER OG KURSER
+* Certificeret i PRINCE2 Practitioner
+* Kursus i agil projektledelse og Scrum Master-metodik
+* Kandidatgrad i projektledelse og organisationsudvikling
+
+SPROG OG SIKKERHED
+Taler og skriver både dansk og engelsk på forretningsniveau. Sikkerhedsgodkendt.

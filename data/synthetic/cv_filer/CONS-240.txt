@@ -1,0 +1,16 @@
+Testkonsulent 240
+konsulent240@example.com | +45 00 00 02 40 | Testvej 240, 0000 Testby
+
+KORT OM PROFILEN
+Testkonsulent 240 er dataingeniør med syv års sammenhængende erfaring fra banksektoren i perioden 2019 til 2026. Dagligdagen handler om at kode pålidelige datapipelines, vedligeholde datamodeller og rette fejl i forretningskritiske dataflows til risikostyring og rapportering.
+
+SYV ÅR MED DATAPLATFORME I BANKSEKTOREN
+Fra 2019 til 2026 har Testkonsulent 240 programmeret og optimeret databehandling i Spark gennem alle syv år, så store daglige transaktionsmængder behandles inden for stramme tidsfrister. Siden 2020, i alt seks år, har konsulenten udviklet, testet og vedligeholdt transformationslag og datakvalitetstjek i dbt. De seneste fire år fra 2022 til 2026 har vedkommende desuden skrevet og fejlrettet integrations- og automatiseringskode i Python til indlæsning og validering af bankdata.
+
+ARBEJDSMETODE OG SAMARBEJDE
+* Arbejder i agile produktteams efter Scrum og Kanban
+* Tæt løbende afstemning med forretningsanalytikere, risikostyring og driftsansvarlige
+* Fokus på sporbarhed, testdækning og enkel overdragelse til drift
+
+FORMELLE OPLYSNINGER
+Kandidat i anvendt matematik og datalogi samt kurser i agil leverance og finansiel datastyring. Taler og skriver dansk og engelsk. Ingen sikkerhedsgodkendelse.

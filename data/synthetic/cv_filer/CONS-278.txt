@@ -1,0 +1,21 @@
+Testkonsulent 278
+Adresse: Testvej 278, 0000 Testby | Tlf.: +45 00 00 02 78 | E-mail: konsulent278@example.com
+
+Overblik
+Testkonsulent 278 har tretten års erfaring som IT-projektleder i medicinalbranchen (pharma) fra 2013 til 2026. Konsulenten leder projekter fra foranalyse til idriftsættelse med stram styring af budget, tidsplan, kvalitetssikring og dokumentationskrav. Arbejdet omfatter udelukkende projekt- og leveranceledelse uden praktisk udvikling eller arkitektarbejde.
+
+Udvalgte ledelsesforløb i pharma
+
+Dataplatform til kvalitetsdata (2021 til 2026)
+I fem år ledte og styrede konsulenten et større program omkring modernisering af datagrundlag bygget på MySQL. Ansvaret dækkede ressourceplanlægning, budgetopfølgning, risikostyring og løbende koordinering med produktions- og kvalitetsafdelinger.
+
+Interne produktions- og laboratorieværktøjer (2018 til 2023)
+Gennem fem år havde Testkonsulent 278 det overordnede projekt- og budgetansvar for en række leverancer baseret på .NET. Opgaven bestod i at koordinere eksterne leverandører, styre godkendelsesprocesser og sikre rettidig overdragelse til drift.
+
+Integrationsprojekt i forsyningskæden (2015 til 2017)
+Ledte gennem to år et projektteam, der leverede nye forretningsløsninger på Java, med fokus på interessenthåndtering, milepæle og styregrupperapportering. I de første to år i branchen (2013 til 2015) styrede konsulenten foranalyser og procesimplementeringer i kvalitetssikringen.
+
+Formelle kvalifikationer
+Cand.merc. i projektledelse. Certificeret i PRINCE2 og IPMA samt kurser i agil projektstyring og forandringsledelse.
+Sprog: Dansk i skrift og tale.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

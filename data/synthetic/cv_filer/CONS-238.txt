@@ -1,0 +1,20 @@
+Testkonsulent 238
+Mail: konsulent238@example.com
+Telefon: +45 00 00 02 38
+Adresse: Testvej 238, 0000 Testby
+
+PROFIL
+Testkonsulent 238 er en teknisk stærk cloud-ingeniør med tretten års erfaring fra medicinalindustrien (pharma). Arbejdet koncentrerer sig om automatiseret infrastruktur, stabil drift og kodebaseret opsætning af platforme under skrappe kvalitetskrav.
+
+ERFARING I TAL
+* Cloud-ingeniør i pharmasektoren: tretten år
+* Azure: tolv års praktisk kodning og drift
+* Terraform: elleve års praktisk kodning og vedligeholdelse
+* Docker: ti års praktisk udvikling og fejlretning
+* AWS: ni års praktisk kodning og drift
+
+KONKRETE LEVERANCER I MEDICINALINDUSTRIEN
+Gennem de seneste mange år har Testkonsulent 238 skrevet og vedligeholdt infrastrukturkode i Terraform til opbygning af reproducerbare udviklings-, test- og produktionsmiljøer. Vedkommende har kodet og vedligeholdt platformskomponenter på både Azure og AWS, fejlrettet netværks- og rettighedskonfigurationer samt skrevet og optimeret opsætninger i Docker til forsknings- og produktionsapplikationer. Opgaverne løses i tværfaglige teams med tæt samarbejde til kvalitetssikring og udviklere, hvor leverancerne styres med Scrum, Kanban og ITIL-processer.
+
+METODER OG STAMDATA
+Uddannet diplomingeniør i IT og har kurser i ITIL 4, Scrum og GxP-dokumentation. Taler og skriver dansk og engelsk flydende. Testkonsulent 238 er sikkerhedsgodkendt.

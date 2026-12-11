@@ -1,0 +1,17 @@
+Testkonsulent 236
+E-mail: konsulent236@example.com
+Telefon: +45 00 00 02 36
+Adresse: Testvej 236, 0000 Testby
+
+ROLLER OG FOKUSOMRÅDER
+* Enterprise- og løsningsarkitekt i pharmasektoren i 12 år (2014 til 2026)
+* Design af skalerbare og validerbare applikationslandskaber
+* Teknisk rådgivning over for produktledelse, kvalitetssikring og udviklingsteams
+
+TOLV ÅRS ARKITEKTARBEJDE I PHARMA
+Testkonsulent 236 har siden 2014 designet komplekse IT-løsninger i medicinalindustrien, hvor sporbarhed, stabilitet og tæt kobling til kliniske og produktionsmæssige processer er afgørende. Gennem ti år (2016 til 2026) har konsulenten været arkitekt for kerneapplikationer og integrationsmønstre baseret på Java, og ligeledes i ti år (2016 til 2026) fastlagt arkitekturstandarder og modulstrukturer for platforme i .NET. Fra 2018 til 2026, svarende til otte års erfaring, har Testkonsulent 236 desuden tegnet løsninger til dataanalyse og laboratorieautomatisering i Python.
+
+I alle roller har hovedopgaven været at omsætte forretningskrav til klare målbilleder, gennemføre arkitekturreviews og sikre sammenhæng mellem nye initiativer og eksisterende systemer. Arbejdet er gennemført i internationale teams under SAFe og GxP-krav.
+
+UDDANNELSE, SPROG OG GODKENDELSE
+Kandidatgrad i datalogi samt certificeringer i TOGAF 9 og SAFe. Behersker både dansk og engelsk på højt niveau i skrift og tale. Testkonsulent 236 er sikkerhedsgodkendt.

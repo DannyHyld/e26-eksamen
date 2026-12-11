@@ -1,0 +1,19 @@
+Testkonsulent 085
+E-mail: konsulent085@example.com
+Telefon: +45 00 00 00 85
+Adresse: Testvej 85, 0000 Testby
+
+OVERBLIK
+Erfaren projektleder med tretten års samlet erfaring fra energibranchen. Testkonsulent 085 har gennem hele karrieren haft fokus på leverancestyring, økonomi, tidsplaner og forankring i forretningen. Konsulenten arbejder struktureret efter PRINCE2, Scrum og SAFe og sikrer klar kommunikation mellem teknikere, leverandører og ledelse.
+
+PROJEKTERFARING I ENERGISEKTOREN
+* Ledte et større opgraderings- og udviklingsprogram på .NET over fire år. Havde budgetansvar, styrede tre leverandørteams, håndterede risici og koordinerede test og idriftsættelse med energiselskabets driftsorganisation.
+* Var ansvarlig for et toårigt projekt for et nyt internt planlægningsværktøj bygget med Python og Flask. Testkonsulent 085 styrede scope, sprintleverancer, interessenter og godkendelser i styregruppen, så løsningen blev afleveret til tiden uden at konsulenten selv deltog i programmeringen.
+* Koordinerede gennem de øvrige syv år af sin projektlederkarriere en række bredere it- og digitaliseringsprojekter i energibranchen, herunder udbud, leverandørskifte, driftsoverdragelse efter ITIL og forretningsændringer på tværs af kundeservice og netdrift.
+
+KURSER OG UDDANNELSE
+Cand.oecon. med supplerende certificeringer i PRINCE2, SAFe og projektøkonomi.
+
+PRAKTISKE OPLYSNINGER
+Sprog: Dansk og engelsk på højt fagligt niveau.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

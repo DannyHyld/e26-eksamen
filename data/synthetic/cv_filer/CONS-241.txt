@@ -1,0 +1,27 @@
+Testkonsulent 241
+Mail: konsulent241@example.com
+Telefon: +45 00 00 02 41
+Adresse: Testvej 241, 0000 Testby
+
+Profil
+Testkonsulent 241 er en erfaren løsningsarkitekt med seks års erfaring i detailbranchen fra 2020 til 2026. Arbejdet fokuserer på at omsætte komplekse forretningsbehov inden for indkøb, lager og butiksdrift til sammenhængende arkitekturtegninger og klare tekniske beslutninger i tæt dialog med forretningsansvarlige og leveranceteams.
+
+Kernekompetencer
+* SAP S/4HANA: 5 års erfaring som arkitekt (2021 til 2026)
+* Fiori: 5 års erfaring med design af brugerfladearkitektur (2021 til 2026)
+* SAP Basis: 4 års erfaring med arkitektur og driftsdesign (2022 til 2026)
+* ABAP: 3 års erfaring med arkitekturrammer for tilpasninger (2023 til 2026)
+
+Udvalgte projekter
+
+Løsningsarkitekt, Nordisk detailkæde (2023 til 2026)
+Var arkitekt for koncernens forretningsplatform i detailsektoren. Testkonsulent 241 tegnede løsningen for udvidelser baseret på ABAP og fastlagde standarder for snitflader mellem kernesystemet i SAP S/4HANA og butiksnære arbejdsgange i Fiori. Deltog løbende i arkitekturråd og koordinerede afhængigheder på tværs af flere agile teams.
+
+Teknisk arkitekt, Dansk detailvirksomhed (2020 til 2023)
+Startede i 2020 som arkitekt på en større omlægning i detailhandlen. Fra 2021 designede konsulenten målarkitekturen på SAP S/4HANA samt rollebaserede skærmbilleder i Fiori. Fra 2022 fastlagde konsulenten desuden driftsmodellen og opgraderingsprincipperne omkring SAP Basis i samarbejde med driftsleverandøren.
+
+Uddannelse og kurser
+Certificeret i TOGAF og ITIL Foundation. Gennemførte i 2022 kursus i Scrum og agil leverance i større organisationer.
+
+Sprog og sikkerhedsgodkendelse
+Dansk og engelsk flydende i skrift og tale. Testkonsulent 241 er sikkerhedsgodkendt.

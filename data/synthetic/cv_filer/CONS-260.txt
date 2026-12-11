@@ -1,0 +1,25 @@
+Testkonsulent 260
+Mail: konsulent260@example.com
+Telefon: +45 00 00 02 60
+Adresse: Testvej 260, 0000 Testby
+
+Kort præsentation
+Testkonsulent 260 er løsnings- og enterprisearkitekt med fjorten års erfaring i den offentlige sektor fra 2012 til 2026. Konsulenten har gennem hele forløbet hjulpet styrelser og kommunale fællesskaber med at fastlægge langtidsholdbare arkitekturer, der understøtter ny lovgivning og stabil drift.
+
+Teknisk spændvidde
+Som arkitekt har Testkonsulent 260 tolv års erfaring med at designe løsninger på .NET (2014 til 2026) og tolv års erfaring med løsningsdesign baseret på Python (2014 til 2026). Derudover har konsulenten elleve års erfaring med at fastlægge dataarkitektur i MySQL (2015 til 2026) samt ti års erfaring med at tegne forretningskritiske systemer baseret på Java (2016 til 2026).
+
+Opgaveoversigt fra den offentlige sektor
+
+Enterprisearkitekt, tværoffentlig digitalisering (2018 til 2026)
+Tegnede løsningen for fælles offentlige registre og datadeling på tværs af flere myndigheder.
+* Fastlagde overordnede integrationsprincipper mellem komponenter i .NET, Java og Python.
+* Designede datamodeller og skaleringsprincipper for MySQL til høj belastning.
+
+Systemarkitekt, offentlig styrelse (2012 til 2018)
+Var arkitekt for moderniseringen af ældre sagsbehandlingssystemer i samarbejde med produktledelse og leverandører.
+* Introducerede struktureret arkitekturdokumentation for .NET og Python fra 2014 samt MySQL fra 2015.
+* Fastlagde fra 2016 fælles designprincipper for nye fagmoduler i Java.
+
+Praktiske oplysninger og efteruddannelse
+Certificeret i TOGAF, SAFe og ITIL med flere kurser i Scrum og offentlig udbudsstyring. Dansk og engelsk flydende i skrift og tale. Ikke sikkerhedsgodkendt.

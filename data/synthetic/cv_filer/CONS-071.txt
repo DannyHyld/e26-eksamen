@@ -1,0 +1,18 @@
+Testkonsulent 071
+Mail: konsulent071@example.com | Telefon: +45 00 00 00 71 | Testvej 71, 0000 Testby
+
+Testkonsulent 071 er en alsidig softwareudvikler med tretten års samlet erfaring fordelt på først tre år i banksektoren og derefter ti år i pharmabranchen. Nedenfor vises forløbet i kronologisk rækkefølge fra de tidligste til de nyeste opgaver.
+
+BANKSEKTOREN: UDVIKLER (2013 TIL 2016)
+Gennem tre år arbejdede konsulenten som udvikler i et finansielt it-miljø med fokus på rapportering, dataflows og intern forretningslogik. I det sidste år af perioden (2015 til 2016) kodede, testede og fejlrettede konsulenten datatransformationer i dbt i tæt samarbejde med forretningens analytikere.
+
+PHARMABRANCHEN: SENIORUDVIKLER (2016 TIL 2026)
+Siden 2016 har Testkonsulent 071 været tilknyttet pharmasektoren i ti år som udvikler på både produktionsnære og administrative løsninger:
+* .NET: Otte års praktisk udvikling (2018 til 2026), hvor konsulenten programmerede og vedligeholdt forretningsapplikationer og integrationer.
+* Python: Syv års erfaring (2019 til 2026) med at skrive, fejlrette og udvide beregnings- og automatiseringsløsninger.
+* Java: Syv års erfaring (2019 til 2026) med kodning og løbende vedligeholdelse af kernetjenester i regulerede miljøer.
+
+UDDANNELSE, METODER OG PRAKTISK INFO
+Datamatiker med efterfølgende kurser i Scrum, Kanban og kvalitetsprocesser til reguleret udvikling.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

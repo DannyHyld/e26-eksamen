@@ -1,0 +1,10 @@
+Testkonsulent 293
+E-mail: konsulent293@example.com | Telefon: +45 00 00 02 93 | Adresse: Testvej 293, 0000 Testby
+
+Erfaring som projektleder i banksektoren
+Siden 2023 har Testkonsulent 293 arbejdet tre år som IT-projektleder i banksektoren med ansvar for planlægning, interessenthåndtering og leverancesikkerhed i datadrevne projekter. Rollen har gennem hele perioden været ren ledelse og koordination uden egen programmering, hvor fokus har været at skabe tydelige rammer for både forretning og tekniske specialister.
+
+Fra 2023 til 2026 ledte konsulenten flere sammenhængende dataprojekter i en større bank, hvor leverancerne omfattede dataløsninger bygget omkring SQL, Spark og dbt. Testkonsulent 293 havde ansvaret for tidsplaner, risikolog, budgetopfølgning og ugentlig rapportering til styregruppen, så datateams og forretningsenheder ramte de aftalte milepæle til myndigheds- og ledelsesrapportering. I to af årene (2024 til 2026) styrede konsulenten desuden et delprojekt for udrulning af nye ledelsesrapporter i Power BI, hvor opgaven bestod i at koordinere brugertest, godkendelser og overlevering til bankens analyseafdeling.
+
+Baggrund og rammer
+Uddannet cand.merc. i projektledelse og forretningsudvikling (2023) med efterfølgende certificering i PRINCE2 og Scrum. Konsulenten taler og skriver flydende dansk og engelsk. Der er ingen sikkerhedsgodkendelse.

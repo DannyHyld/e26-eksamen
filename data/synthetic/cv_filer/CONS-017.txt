@@ -1,0 +1,15 @@
+Testkonsulent 017
+konsulent017@example.com | +45 00 00 00 17 | Testvej 17, 0000 Testby
+
+Kort introduktion
+Testkonsulent 017 er it-projektleder med fire års erfaring i den offentlige sektor siden 2022. Konsulenten arbejder struktureret med tidsplaner, risikolog, budgetopfølgning og tæt dialog med både styregrupper og leveranceteams.
+
+Projektoversigt i den offentlige sektor
+* 2022 til 2026 (4 år), Offentligt analyseprogram: Ledte leveranceforløb og havde budgetansvar for projekter, hvor udviklere byggede datakomponenter i Python. Testkonsulent 017 styrede sprintplanlægning, interessenthåndtering og leverandøraftaler.
+* 2023 til 2026 (3 år), Styringsinformation til ledelsen: Var ansvarlig for planlægning, kravafklaring og udrulning af ledelsesrapportering i Power BI på tværs af flere offentlige enheder. Koordinerede test og undervisning med forretningsbrugere.
+* 2024 til 2026 (2 år), Datamodelleringsinitiativ: Styrede og koordinerede et delprojekt om etablering af fælles datatransformationer i dbt, med særligt fokus på dokumentation, governance og overdragelse til den faste driftsorganisation.
+
+Metode, sprog og sikkerhed
+Uddannet cand.scient.adm. og certificeret i PRINCE2 Foundation samt Scrum. Er vant til at kombinere klassisk offentlig projektstyring med agil leverance i tværgående teams.
+Arbejdssprog: Dansk (flydende i skrift og tale).
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

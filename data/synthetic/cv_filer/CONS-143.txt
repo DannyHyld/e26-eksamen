@@ -1,0 +1,19 @@
+Testkonsulent 143
+E-mail: konsulent143@example.com
+Tlf.: +45 00 00 01 43
+Bopæl: Testvej 143, 0000 Testby
+
+Testkonsulent 143 er softwareudvikler med fem års samlet erhvervserfaring i pharmabranchen. Gennem hele perioden har arbejdet bestået af konkret programmering, vedligeholdelse og fejlretning i tæt samarbejde med produktejere og testspecialister i agile leveranceteams.
+
+Erfaring og leverancer i pharma:
+* Fem års erfaring med Python som hovedsprog: udviklede beregningsmoduler, automatiserede datakontroller og fejlrettede produktionsfejl i interne analyseværktøjer til forskningsafdelinger.
+* Fire års praktisk erfaring med .NET: programmerede forretningslogik og vedligeholdt eksisterende applikationer til håndtering af prøvedata, ordreflow og brugerrettigheder i laboratoriemiljøet.
+* To års erfaring med Flask: skrev mindre interne webtjenester og indtastningsflader, som bandt laboratorieudstyr sammen med virksomhedens øvrige sagsbehandling, og rettede løbende fejl efter brugertest.
+* Fast deltager i sprintplanlægning, kodegennemgang og daglige standups efter Scrum, hvor Testkonsulent 143 hjalp med at nedbryde forretningskrav til konkrete udviklingsopgaver.
+
+Uddannelse og kurser:
+Kurser i agil leverance, testdrevet arbejdsform og dokumentationskrav i medicinalindustrien.
+
+Sprog og sikkerhed:
+Behersker dansk og engelsk på professionelt niveau.
+Ingen sikkerhedsgodkendelse.

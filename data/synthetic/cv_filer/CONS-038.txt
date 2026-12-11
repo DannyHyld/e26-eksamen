@@ -1,0 +1,13 @@
+Testkonsulent 038
+Adresse: Testvej 38, 0000 Testby | Telefon: +45 00 00 00 38 | Mail: konsulent038@example.com
+
+NØGLETAL OG ROLLE
+It-projektleder i 16 år (2010 til 2026) med solid forankring i banksektoren. Testkonsulent 038 har erfaring med alt fra forretningskritiske regelforandringer til tekniske moderniseringsprogrammer, hvor styring af økonomi, leverandører og risici er kernen i leverancen.
+
+TIDSLINJE I BANKSEKTOREN
+2021 til 2026 (fem år): Ledte et strategisk program til fornyelse af bankens kernefunktioner og datastrukturer omkring COBOL og DB2. Havde det fulde budgetansvar, koordinerede interne og eksterne teams og sikrede løbende forankring i direktionen.
+2019 til 2021 (to år): Var ansvarlig for styring og gennemførelse af et stabilitetsprojekt centreret om bankens transaktionsmiljø i CICS. Koordinerede testperioder, nødplaner og godkendelser med forretningsenhederne før hver ændring gik i drift.
+2010 til 2019 (ni år): Styrede en række bredere bankprojekter inden for rådgivningsværktøjer, myndighedsrapportering og procesoptimering med fokus på stram tidsplans- og interessentstyring.
+
+METODER, SPROG OG SIKKERHED
+Testkonsulent 038 er certificeret i PRINCE2 og SAFe og har lang praktisk erfaring med Scrum og ITIL. Arbejder flydende på både dansk og engelsk. Er sikkerhedsgodkendt.
