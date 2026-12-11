@@ -7,3 +7,6 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .ruff_cache/
+
+# Genererede CSV-filer til Power BI. Lav dem med python -m bi.eksporter
+bi/eksport/

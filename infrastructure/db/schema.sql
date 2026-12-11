@@ -107,3 +107,28 @@ CREATE TABLE IF NOT EXISTS audit_log (
     statuskode INT NOT NULL,
     tidspunkt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4;
+
+-- Analyse (Power BI). Stjerneskema som views, så Power BI læser de samme tal som API'et.
+-- Ingen navne eller CV-tekst, kun pseudonyme konsulent-ID'er.
+
+CREATE OR REPLACE VIEW bi_fakta_kandidat AS
+SELECT k.shortlist_id, s.opgave_id, k.konsulent_id, k.match_score, k.model_version,
+       k.beslutning, k.afvisnings_aarsag, k.markeret_inaktiv, DATE(s.oprettet) AS dato
+FROM shortlist_kandidater k
+JOIN shortlister s ON s.id = k.shortlist_id;
+
+CREATE OR REPLACE VIEW bi_fakta_shortlist AS
+SELECT s.id AS shortlist_id, s.opgave_id, s.status, s.oprettet, s.godkendt_tidspunkt,
+       TIMESTAMPDIFF(MINUTE, o.oprettet, s.godkendt_tidspunkt) AS minutter_til_godkendt
+FROM shortlister s
+JOIN opgaver o ON o.id = s.opgave_id;
+
+CREATE OR REPLACE VIEW bi_dim_opgave AS
+SELECT id AS opgave_id, titel, oensket_rolle, branche, DATE(oprettet) AS dato
+FROM opgaver;
+
+CREATE OR REPLACE VIEW bi_dim_kompetence AS
+SELECT e.konsulent_id, e.rolle, e.teknologi, e.branche, e.arbejdsform, e.rolle_aar,
+       e.teknologi_aar, p.status
+FROM kompetenceerfaringer e
+JOIN konsulentprofiler p ON p.id = e.konsulent_id;
