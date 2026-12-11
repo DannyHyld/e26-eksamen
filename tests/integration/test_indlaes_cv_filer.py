@@ -4,10 +4,14 @@ CV'erne er syntetiske, og personoplysningerne er tydeligt falske. Testene viser,
 dem når databasen.
 """
 
+from uuid import UUID
+
 import pytest
 
 from infrastructure.acl.mappe_cv_kilde import MappeCVKilde
+from infrastructure.db.opret_skema import opret_skema
 from infrastructure.jobs.indlaes_cv_filer import indlaes_cv_filer
+from infrastructure.repositories.cv_tekst_repository import MySQLCVTekster
 from tests.unit.testdata import TIDSPUNKT
 
 pytestmark = pytest.mark.integration
@@ -99,3 +103,27 @@ def test_anden_koersel_opretter_ingen_nye_profiler(forbindelse, tmp_path):
 def test_manglende_mappe_giver_fejl(forbindelse, tmp_path):
     with pytest.raises(FileNotFoundError):
         indlaes_cv_filer(forbindelse, MappeCVKilde(tmp_path / "findes_ikke"), TIDSPUNKT)
+
+
+def test_den_rensede_tekst_gemmes_og_kan_hentes_til_trin_2(forbindelse, tmp_path):
+    indlaes_cv_filer(forbindelse, skriv(tmp_path, **{"CONS-101": UDVIKLER}), TIDSPUNKT)
+    [(konsulent_id,)] = raekker(forbindelse, "SELECT konsulent_id FROM cv_kilder")
+
+    tekster = MySQLCVTekster(forbindelse).hent([UUID(konsulent_id)])
+
+    [tekst] = tekster.values()
+    assert "skrev COBOL i otte år" in tekst and "Testkonsulent" not in tekst
+
+
+def test_skemaet_tilfoejer_kolonnen_til_en_gammel_tabel(forbindelse):
+    with forbindelse.cursor() as cursor:
+        cursor.execute("ALTER TABLE cv_kilder DROP COLUMN renset_tekst")
+    forbindelse.commit()
+
+    opret_skema(forbindelse)
+
+    sql = (
+        "SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = DATABASE()"
+        " AND TABLE_NAME = 'cv_kilder' AND COLUMN_NAME = 'renset_tekst'"
+    )
+    assert raekker(forbindelse, sql) == [(1,)]

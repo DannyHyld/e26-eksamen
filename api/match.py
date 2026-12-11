@@ -11,7 +11,9 @@ from application.match import shortlister as use_cases
 from domain.match.match_ranker_service import MatchRankerService
 from domain.match.shortlist import Shortlist
 from domain.match.value_objects import OpgaveKravprofil, SkalKrav, SkalKravType
+from infrastructure.llm.kandidat_vurdering import LLMKandidatVurdering
 from infrastructure.repositories.aktive_profiler import MySQLAktiveProfiler
+from infrastructure.repositories.cv_tekst_repository import MySQLCVTekster
 from infrastructure.repositories.opgave_repository import MySQLOpgaveRepository
 from infrastructure.repositories.shortlist_repository import MySQLShortlistRepository
 
@@ -40,6 +42,7 @@ def koer_match(opgave_id: UUID):
         MatchRankerService(current_app.extensions["match_scorer"]),
         opgave_id,
         _nu(),
+        vurdering=_vurdering(),
     )
     return jsonify(_som_json(shortlist)), 201 if ny else 200
 
@@ -82,6 +85,11 @@ def afvis(shortlist_id: UUID):
         _nu(),
     )
     return jsonify(_som_json(shortlist))
+
+
+def _vurdering() -> LLMKandidatVurdering | None:
+    klient = current_app.extensions["llm_klient"]
+    return None if klient is None else LLMKandidatVurdering(klient, MySQLCVTekster(db()))
 
 
 def _nu() -> datetime:

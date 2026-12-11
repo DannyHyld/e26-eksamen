@@ -21,10 +21,25 @@ def _saetninger(sql: str) -> list[str]:
     return [s.strip() for s in uden_kommentarer.split(";") if s.strip()]
 
 
+# Kolonner, der er kommet til efter første version. CREATE TABLE IF NOT EXISTS ændrer ikke en
+# tabel, der allerede findes, så de tilføjes her, hvis de mangler.
+_NYE_KOLONNER = (
+    ("cv_kilder", "renset_tekst", "ALTER TABLE cv_kilder ADD COLUMN renset_tekst MEDIUMTEXT NULL"),
+)
+
+
 def opret_skema(connection: Connection) -> None:
     with connection.cursor() as cursor:
         for saetning in _saetninger(SKEMA.read_text(encoding="utf-8")):
             cursor.execute(saetning)
+        for tabel, kolonne, tilfoej in _NYE_KOLONNER:
+            cursor.execute(
+                "SELECT COUNT(*) FROM information_schema.COLUMNS"
+                " WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = %s AND COLUMN_NAME = %s",
+                (tabel, kolonne),
+            )
+            if cursor.fetchone()[0] == 0:
+                cursor.execute(tilfoej)
     connection.commit()
 
 

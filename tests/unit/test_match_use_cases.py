@@ -9,7 +9,13 @@ from application.match import shortlister as use_cases
 from domain.events import MatchRangeringUdfoert, ShortlistOprettet
 from domain.fejl import InaktivKandidatFejl
 from domain.match.match_ranker_service import MatchRankerService
-from domain.match.value_objects import KandidatBeslutning, MatchScore, ShortlistStatus
+from domain.match.value_objects import (
+    KandidatBeslutning,
+    MatchScore,
+    ShortlistStatus,
+    VurderetKandidat,
+)
+from domain.ports import VurderingFejl
 from tests.unit.testdata import TIDSPUNKT, lav_kravprofil, lav_opgave, lav_profil
 
 
@@ -190,3 +196,101 @@ def test_match_uden_egnede_kandidater_giver_fejl_og_gemmer_ingen_shortlist():
         match(opgave, Profiler([uden]), {uden.konsulent_id: 99}, shortlister)
 
     assert shortlister.antal_gem == 0
+
+
+# Trin 2
+
+
+class FastVurdering:
+    """Stub af trin 2: vælger de ID'er, testen beder om, eller fejler."""
+
+    model_version = "falsk-llm"
+
+    def __init__(self, valg=(), fejler=False) -> None:
+        self.valg = list(valg)
+        self.fejler = fejler
+        self.modtaget = []
+
+    def vurder(self, kravprofil, kandidater, antal):
+        self.modtaget = list(kandidater)
+        if self.fejler:
+            raise VurderingFejl("LLM'en svarede ikke")
+        return [VurderetKandidat(kid, f"Begrundelse {nr}") for nr, kid in enumerate(self.valg)]
+
+
+def match_med_trin_2(antal_profiler: int, vurdering):
+    profiler = [lav_profil(sikkerhedsgodkendt=True) for _ in range(antal_profiler)]
+    scores = {p.konsulent_id: 90 - nr for nr, p in enumerate(profiler)}
+    opgave = lav_opgave()
+    shortlist, _ = use_cases.koer_match(
+        Opgaver(opgave),
+        Profiler(profiler),
+        Shortlister(),
+        MatchRankerService(FastScorer(scores)),
+        opgave.id,
+        TIDSPUNKT,
+        vurdering=vurdering,
+    )
+    return [p.konsulent_id for p in profiler], shortlist
+
+
+def test_trin_2_faar_ml_modellens_top_30():
+    vurdering = FastVurdering()
+
+    ids, _ = match_med_trin_2(40, vurdering)
+
+    assert [r.profil.konsulent_id for r in vurdering.modtaget] == ids[:30]
+
+
+def test_trin_2_s_valg_og_begrundelse_kommer_paa_shortlisten():
+    profiler = [lav_profil(sikkerhedsgodkendt=True) for _ in range(10)]
+    vurdering = FastVurdering(valg=[profiler[7].konsulent_id, profiler[2].konsulent_id])
+    opgave = lav_opgave()
+
+    shortlist, _ = use_cases.koer_match(
+        Opgaver(opgave),
+        Profiler(profiler),
+        Shortlister(),
+        MatchRankerService(FastScorer({p.konsulent_id: 50 for p in profiler})),
+        opgave.id,
+        TIDSPUNKT,
+        vurdering=vurdering,
+    )
+
+    assert [k.konsulent_id for k in shortlist.kandidater] == [
+        profiler[7].konsulent_id,
+        profiler[2].konsulent_id,
+    ]
+    foerste = shortlist.kandidater[0].match_score
+    assert foerste.aarsager[0] == "Begrundelse 0"
+    assert foerste.model_version == "fast-v1+falsk-llm"
+
+
+def test_trin_2_kan_ikke_vaelge_en_kandidat_uden_for_forudvalget():
+    profiler = [lav_profil(sikkerhedsgodkendt=True) for _ in range(40)]
+    scores = {p.konsulent_id: 90 - nr for nr, p in enumerate(profiler)}
+    # Nummer 35 er uden for top 30, og det tilfældige ID findes slet ikke.
+    vurdering = FastVurdering(valg=[uuid4(), profiler[35].konsulent_id, profiler[1].konsulent_id])
+    opgave = lav_opgave()
+
+    shortlist, _ = use_cases.koer_match(
+        Opgaver(opgave),
+        Profiler(profiler),
+        Shortlister(),
+        MatchRankerService(FastScorer(scores)),
+        opgave.id,
+        TIDSPUNKT,
+        vurdering=vurdering,
+    )
+
+    assert [k.konsulent_id for k in shortlist.kandidater] == [profiler[1].konsulent_id]
+
+
+@pytest.mark.parametrize(
+    "vurdering", [FastVurdering(fejler=True), FastVurdering(valg=[])], ids=["fejl", "tomt valg"]
+)
+def test_uden_brugbart_svar_fra_trin_2_bruges_ml_raekkefoelgen(vurdering):
+    ids, shortlist = match_med_trin_2(8, vurdering)
+
+    assert [k.konsulent_id for k in shortlist.kandidater] == ids[:5]
+    assert shortlist.kandidater[0].match_score.model_version == "fast-v1"

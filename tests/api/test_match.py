@@ -1,5 +1,8 @@
 """API-tests af opgaver, match og shortlister mod en rigtig MySQL. Syntetiske data."""
 
+import json
+import re
+
 import pytest
 
 from api.app import create_app
@@ -334,3 +337,25 @@ def test_match_bruger_den_scorer_appen_er_lavet_med(monkeypatch, forbindelse):
 
     assert kandidat["model_version"] == "stub-v1"
     assert kandidat["aarsager"] == ["Fast testscore"]
+
+
+class FalskLLM:
+    """Falsk LLM til trin 2: vælger den første kandidat i beskeden med en fast begrundelse."""
+
+    model_version = "falsk-llm"
+
+    def svar(self, system, besked):
+        etiket = re.search(r'<kandidat id="(K\d+)">', besked).group(1)
+        valgt = {"kandidat": etiket, "begrundelse": "Har selv kodet COBOL."}
+        return json.dumps({"valgte": [valgt]})
+
+
+def test_match_med_trin_2_bruger_llm_ens_valg_og_begrundelse(monkeypatch, forbindelse):
+    monkeypatch.setenv("API_NOEGLE_SEARCHER", SEARCHER_NOEGLE)
+    klient = create_app(llm_klient=FalskLLM()).test_client()
+    indlaes(klient, "cv-cobol", "COBOL")
+
+    [kandidat] = match(klient, opret_opgave(klient)).get_json()["kandidater"]
+
+    assert kandidat["aarsager"][0] == "Har selv kodet COBOL."
+    assert kandidat["model_version"] == "logreg-v2+falsk-llm"

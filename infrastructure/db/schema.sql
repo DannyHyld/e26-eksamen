@@ -38,6 +38,8 @@ CREATE TABLE IF NOT EXISTS cv_kilder (
     cv_hash CHAR(64) NOT NULL,
     konsulent_id CHAR(36) NOT NULL,
     kilde_reference VARCHAR(255) NOT NULL,
+    -- CV-teksten efter rensning. LLM-trinnet læser den. Den slettes sammen med profilen (I7).
+    renset_tekst MEDIUMTEXT NULL,
     oprettet DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT uq_cv_hash UNIQUE (cv_hash)
 ) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4;
