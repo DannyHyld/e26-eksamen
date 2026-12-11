@@ -7,7 +7,7 @@ Opgave, ikke her. Et aggregat gemmes i én transaktion (rapportens afsnit 4.3).
 from datetime import datetime
 from uuid import UUID, uuid4
 
-from application.fejl import IkkeFundetFejl
+from application.fejl import IkkeFundetFejl, IngenEgnedeKandidaterFejl
 from domain.match.match_ranker_service import MatchRankerService
 from domain.match.opgave import Opgave
 from domain.match.shortlist import MAKS_KANDIDATER, Shortlist
@@ -46,6 +46,10 @@ def koer_match(
     # Kun aktive profiler når frem til rangeringen (I1), og servicen frasorterer dem uden
     # skal-krav, før modellen kaldes (I4).
     resultater = ranker.ranger(opgave.kravprofil, profiler.aktive_profiler())[:MAKS_KANDIDATER]
+    if not resultater:
+        raise IngenEgnedeKandidaterFejl(
+            f"Ingen aktive profiler opfylder skal-kravene i opgave {opgave_id}"
+        )
     shortlist = Shortlist.opret(opgave_id=opgave.id, tidspunkt=tidspunkt)
     for resultat in resultater:
         # Aggregatet tjekker selv loftet på fem og skal-kravene igen (I3 og I4).

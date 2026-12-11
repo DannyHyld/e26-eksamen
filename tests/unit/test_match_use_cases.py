@@ -4,7 +4,7 @@ from uuid import uuid4
 
 import pytest
 
-from application.fejl import IkkeFundetFejl
+from application.fejl import IkkeFundetFejl, IngenEgnedeKandidaterFejl
 from application.match import shortlister as use_cases
 from domain.events import MatchRangeringUdfoert, ShortlistOprettet
 from domain.fejl import InaktivKandidatFejl
@@ -179,3 +179,14 @@ def test_afvisning_gemmes_med_aarsag():
 def test_ukendt_shortlist_giver_ikke_fundet():
     with pytest.raises(IkkeFundetFejl):
         use_cases.afvis_kandidat(Shortlister(), uuid4(), uuid4(), "Forkert rolle", TIDSPUNKT)
+
+
+def test_match_uden_egnede_kandidater_giver_fejl_og_gemmer_ingen_shortlist():
+    opgave = lav_opgave()  # Kræver COBOL og sikkerhedsgodkendelse.
+    uden = lav_profil(teknologier=("Java",), sikkerhedsgodkendt=True)
+    shortlister = Shortlister()
+
+    with pytest.raises(IngenEgnedeKandidaterFejl):
+        match(opgave, Profiler([uden]), {uden.konsulent_id: 99}, shortlister)
+
+    assert shortlister.antal_gem == 0

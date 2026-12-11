@@ -24,7 +24,7 @@ match_bp = Blueprint("match", __name__)
 def opret_opgave():
     data = _json()
     opgave = use_cases.opret_opgave(
-        MySQLOpgaveRepository(db()), _tekst(data, "titel"), _kravprofil(data), _nu()
+        MySQLOpgaveRepository(db()), _tekst(data, "titel", maks=120), _kravprofil(data), _nu()
     )
     g.ressource = ("Opgave", opgave.id)
     return jsonify(opgave_id=str(opgave.id)), 201
@@ -71,12 +71,16 @@ def godkend(shortlist_id: UUID):
 def afvis(shortlist_id: UUID):
     g.ressource = ("Shortlist", shortlist_id)
     data = _json()
+    aarsag = data.get("aarsag") if isinstance(data.get("aarsag"), str) else ""
+    # Grænsen svarer til kolonnen afvisnings_aarsag. Ellers ville MySQL give en 500-fejl.
+    if len(aarsag.strip()) > 255:
+        raise ValueError("aarsag må højst være 255 tegn")
     shortlist = use_cases.afvis_kandidat(
         MySQLShortlistRepository(db()),
         shortlist_id,
         _uuid(data, "konsulent_id"),
-        # Tom årsag sendes videre, så domænet afviser den (I6) i stedet for API'et.
-        data.get("aarsag") if isinstance(data.get("aarsag"), str) else "",
+        # En tom årsag sendes videre, så domænet afviser den (I6) i stedet for API'et.
+        aarsag,
         _nu(),
     )
     return jsonify(_som_json(shortlist))
@@ -93,10 +97,14 @@ def _json() -> dict:
     return data
 
 
-def _tekst(data: dict, felt: str) -> str:
+def _tekst(data: dict, felt: str, maks: int) -> str:
     vaerdi = data.get(felt)
     if not isinstance(vaerdi, str) or not vaerdi.strip():
         raise ValueError(f"{felt} skal være en tekst, der ikke er tom")
+    # Grænserne svarer til kolonnebredderne i schema.sql, så for lang tekst giver 400 og
+    # ikke en 500-fejl fra MySQL.
+    if len(vaerdi.strip()) > maks:
+        raise ValueError(f"{felt} må højst være {maks} tegn")
     return vaerdi.strip()
 
 
@@ -115,8 +123,8 @@ def _kravprofil(data: dict) -> OpgaveKravprofil:
     if not isinstance(boer_krav, list) or not all(isinstance(b, str) for b in boer_krav):
         raise ValueError("boer_krav skal være en liste af tekster")
     return OpgaveKravprofil(
-        oensket_rolle=_tekst(data, "oensket_rolle"),
-        branche=_tekst(data, "branche"),
+        oensket_rolle=_tekst(data, "oensket_rolle", maks=60),
+        branche=_tekst(data, "branche", maks=60),
         # SkalKravType og SkalKrav kaster ValueError ved en ukendt type eller en tom værdi.
         skal_krav=frozenset(
             SkalKrav(SkalKravType(k.get("type")), str(k.get("vaerdi", ""))) for k in skal_krav

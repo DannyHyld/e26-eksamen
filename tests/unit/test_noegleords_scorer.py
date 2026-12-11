@@ -52,3 +52,22 @@ def test_samme_opgave_giver_samme_aarsager_i_samme_raekkefoelge():
     assert scorer.score(kravprofil("COBOL", "DB2"), profil) == scorer.score(
         kravprofil("DB2", "COBOL"), profil
     )
+
+
+def test_profil_uden_et_eneste_fundet_ord_faar_0_og_ingen_aarsager():
+    profil = lav_profil(teknologier=("Java",))
+    krav = OpgaveKravprofil(oensket_rolle="Arkitekt", branche="Energi")
+
+    score = NoegleordsScorer().score(krav, profil)
+
+    assert score.score == 0
+    assert score.aarsager == ()
+
+
+def test_boer_krav_med_kun_blanke_tegn_taeller_ikke_som_soegeord():
+    # Søgeord: Bank, COBOL, Udvikler. Den blanke streng må ikke trække andelen ned.
+    score = NoegleordsScorer().score(
+        kravprofil("COBOL", boer=["  "]), lav_profil(teknologier=("COBOL",))
+    )
+
+    assert score.score == 100
