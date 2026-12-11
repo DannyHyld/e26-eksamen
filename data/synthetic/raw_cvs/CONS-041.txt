@@ -1,0 +1,1 @@
+Selvstændig DevOps-specialist (11 år) med tyngde i finanssektoren med infrastruktur som kode og cloud. Arbejder primært hands-on med udvikling, test og fejlretning i Docker, Azure, Terraform. Arbejdsform understøttet af GitOps. Sprog: dansk og engelsk. Ingen aktiv sikkerhedsgodkendelse.

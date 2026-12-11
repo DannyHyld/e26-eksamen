@@ -1,0 +1,1 @@
+Erfaren softwareudvikler med 2 års praksis i det offentlige på mainframe-platforme. Fokuserer på konkret kodning, automatisering og optimering i DB2, CICS, COBOL, z/OS. Bruger til daglig CI/CD. Arbejdssprog: dansk. Har gyldig sikkerhedsgodkendelse til fortrolige opgaver.

@@ -1,0 +1,1 @@
+Gennem 2 år som data engineer i energi og forsyning har fokus ligget i moderne dataplatforme. Har dagligt udviklingsansvar for nye moduler og integrationer i Python, Spark, Power BI, SQL. Leverer struktureret med DataOps og Scrum. Sprogfærdigheder: dansk og engelsk. Har gyldig sikkerhedsgodkendelse til fortrolige opgaver.

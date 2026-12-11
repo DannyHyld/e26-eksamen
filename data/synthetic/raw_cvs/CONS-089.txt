@@ -1,0 +1,1 @@
+Har arbejdet 4 år som systemudvikler på forretningskritiske stormaskinemiljøer hos kunder i banksektoren. Har dagligt udviklingsansvar for nye moduler og integrationer i CICS, z/OS, JCL, DB2, Azure. Vant til Scrum og automatiseret test. Taler dansk. Ikke sikkerhedsgodkendt på nuværende tidspunkt.

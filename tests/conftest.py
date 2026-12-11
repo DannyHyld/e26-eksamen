@@ -5,6 +5,10 @@ workflowets service. Hver test, der bruger dem, starter med det aktuelle skema o
 tabeller, så testene ikke påvirker hinanden.
 """
 
+import os
+import re
+
+import pymysql
 import pytest
 from dotenv import load_dotenv
 
@@ -14,6 +18,14 @@ from infrastructure.db.opret_skema import opret_skema
 # Lokalt ligger adgangskoderne i .env. I CI sætter workflowet dem som miljøvariabler,
 # og load_dotenv overskriver ikke variabler, der allerede er sat.
 load_dotenv()
+
+# I CI er databasen en tom service-container, der smides væk bagefter. Lokalt kører testene
+# mod en separat testdatabase, så de ikke tømmer de data, man selv har indlæst.
+_I_CI = os.environ.get("CI") == "true"
+if not _I_CI:
+    os.environ["MYSQL_DATABASE"] = os.environ.get(
+        "MYSQL_TEST_DATABASE", f"{os.environ.get('MYSQL_DATABASE', 'eksamen')}_test"
+    )
 
 # Rækkefølgen er ligegyldig, fordi fremmednøglerne er slået fra, mens tabellerne tømmes.
 _TOEM_TABELLER = (
@@ -30,8 +42,37 @@ _TOEM_TABELLER = (
 )
 
 
+@pytest.fixture(scope="session", autouse=True)
+def _testdatabase():
+    """Opretter testdatabasen lokalt første gang og giver app-brugeren adgang til den."""
+    navn = os.environ["MYSQL_DATABASE"]
+    if _I_CI or not re.fullmatch(r"\w+_test", navn):
+        return
+    try:
+        root = pymysql.connect(
+            host=os.environ.get("MYSQL_HOST", "127.0.0.1"),
+            port=int(os.environ.get("MYSQL_PORT", "3306")),
+            user="root",
+            password=os.environ["MYSQL_ROOT_PASSWORD"],
+            connect_timeout=5,
+        )
+    except KeyError, pymysql.err.OperationalError:
+        # Ingen MySQL eller ingen root-adgang. Tests uden database kan stadig køre.
+        return
+    with root.cursor() as cursor:
+        cursor.execute(f"CREATE DATABASE IF NOT EXISTS `{navn}`")
+        cursor.execute(
+            f"GRANT ALL PRIVILEGES ON `{navn}`.* TO %s@'%%'", (os.environ["MYSQL_USER"],)
+        )
+    root.close()
+
+
 @pytest.fixture
 def forbindelse():
+    navn = os.environ["MYSQL_DATABASE"]
+    if not (_I_CI or navn.endswith("_test")):
+        # Værn: fixturen tømmer alle tabeller og må aldrig ramme en database med rigtige data.
+        pytest.exit(f"Testene tømmer tabellerne og må kun køre mod en testdatabase, ikke {navn}.")
     connection = connect()
     opret_skema(connection)
     with connection.cursor() as cursor:

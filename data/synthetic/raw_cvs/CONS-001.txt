@@ -1,0 +1,1 @@
+Erfaren cloud-ingeniør med 12 års praksis i den offentlige sektor på moderne platformsløsninger i skyen. Har bygget og vedligeholdt produktionskode med AWS, Azure, Terraform, Kubernetes, SAP Basis. Bruger til daglig DevOps og GitOps. Supplerende opgaveerfaring fra medicinalindustrien. Arbejdssprog: dansk og engelsk. Ikke sikkerhedsgodkendt på nuværende tidspunkt.

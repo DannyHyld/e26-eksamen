@@ -2,6 +2,8 @@
 
 import pytest
 
+from api.app import create_app
+from domain.match.value_objects import MatchScore
 from tests.api.conftest import BI_NOEGLE, SEARCHER_NOEGLE, bearer
 
 pytestmark = pytest.mark.integration
@@ -139,8 +141,8 @@ def test_match_giver_kun_kandidater_med_skal_krav_og_gemmer_haendelserne(api, fo
     assert svar.status_code == 201
     [kandidat] = svar.get_json()["kandidater"]
     assert kandidat["konsulent_id"] == cobol
-    assert kandidat["model_version"] == "noegleord-v1"
-    assert "Fandt 'COBOL'" in kandidat["aarsager"]
+    assert kandidat["model_version"] == "logreg-v1"
+    assert kandidat["aarsager"] and any("cobol" in a.lower() for a in kandidat["aarsager"])
     assert haendelsestyper(forbindelse)[-2:] == ["ShortlistOprettet", "MatchRangeringUdfoert"]
 
 
@@ -310,3 +312,25 @@ def test_match_og_godkendelse_skrives_i_audit_loggen(api, forbindelse):
 
     assert ("searcher", "POST /opgaver/<uuid:opgave_id>/match", 201) in log
     assert ("searcher", "POST /shortlister/<uuid:shortlist_id>/godkend", 200) in log
+
+
+class FastScorer:
+    """Stub af MatchScorerPort, så testen ikke afhænger af den trænede model."""
+
+    model_version = "stub-v1"
+
+    def score(self, kravprofil, profil):
+        return MatchScore(
+            score=42.0, model_version=self.model_version, aarsager=("Fast testscore",)
+        )
+
+
+def test_match_bruger_den_scorer_appen_er_lavet_med(monkeypatch, forbindelse):
+    monkeypatch.setenv("API_NOEGLE_SEARCHER", SEARCHER_NOEGLE)
+    klient = create_app(match_scorer=FastScorer()).test_client()
+    indlaes(klient, "cv-cobol", "COBOL")
+
+    [kandidat] = match(klient, opret_opgave(klient)).get_json()["kandidater"]
+
+    assert kandidat["model_version"] == "stub-v1"
+    assert kandidat["aarsager"] == ["Fast testscore"]

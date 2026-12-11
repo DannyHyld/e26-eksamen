@@ -1,0 +1,1 @@
+Har arbejdet 2 år som arkitekt i cloud- og containerplatforme hos kunder i banksektoren. Har stået for teknisk design, kvalitetssikring og roadmaps på Kubernetes, Azure, AWS, Docker. Vant til DDD. Taler dansk og engelsk. Ikke sikkerhedsgodkendt på nuværende tidspunkt.
