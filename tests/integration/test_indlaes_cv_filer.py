@@ -31,7 +31,13 @@ Arbejdssprog: dansk. Ikke sikkerhedsgodkendt.
 UDEN_TEKNOLOGI = "Testkonsulent 103\n\nGlad og samarbejdsvillig."
 
 FALSKE_SPOR = ("Testkonsulent", "example.com", "+45 00", "Testvej", "Testby")
-TABELLER = ("konsulentprofiler", "kompetenceerfaringer", "cv_kilder", "domaenehaendelser")
+TABELLER = (
+    "konsulentprofiler",
+    "kompetenceerfaringer",
+    "cv_kilder",
+    "domaenehaendelser",
+    "audit_log",
+)
 
 
 def skriv(mappe, **filer) -> MappeCVKilde:

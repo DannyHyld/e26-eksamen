@@ -121,3 +121,45 @@ def test_acl_renser_og_udtraekker_et_cv_der_kun_er_tekst():
     assert [(e.rolle, e.teknologi, e.arbejdsform) for e in cv.erfaringer] == [
         ("udvikler", "COBOL", "kodede")
     ]
+
+
+def test_flere_roller_i_samme_cv_holdes_adskilt():
+    tekst = (
+        "Udvikler i banken fra 2010 til 2016.\nSkrev COBOL i seks år.\n\n"
+        "IT-projektleder i banken fra 2016 til 2026.\nStyrede migreringen af DB2 i ti år."
+    )
+
+    fundne = {
+        (e.rolle, e.teknologi, e.arbejdsform, e.rolle_aar)
+        for e in udtraek_cv(tekst, I_DAG).erfaringer
+    }
+
+    assert fundne == {("udvikler", "COBOL", "kodede", 6), ("projektleder", "DB2", "ledte", 10)}
+
+
+def test_teknologi_i_flere_afsnit_faar_det_hoejeste_antal_aar():
+    tekst = "Udvikler i banken. Skrev Java i to år.\n\nUdvikler i banken. Skrev Java i fem år."
+
+    assert erfaring(tekst, "Java").teknologi_aar == 5
+
+
+def test_cv_uden_rolle_og_branche_faar_ukendt():
+    fundet = erfaring("Skrev Python i to år.", "Python")
+
+    assert (fundet.rolle, fundet.branche, fundet.arbejdsform) == ("ukendt", "ukendt", "kodede")
+
+
+def test_ukendt_antal_aar_bliver_0_saa_det_ikke_opfylder_et_krav():
+    fundet = erfaring("Udvikler. Skrev Python.", "Python")
+
+    assert (fundet.rolle_aar, fundet.teknologi_aar) == (0, 0)
+
+
+def test_aar_i_fremtiden_giver_0():
+    assert erfaring("Udvikler. Har skrevet Java siden 2030.", "Java").teknologi_aar == 0
+
+
+def test_ord_der_ligner_roller_taeller_ikke_som_roller():
+    tekst = "Projektleder. Samarbejdede med udviklere om arkitekturen i Azure i tre år."
+
+    assert erfaring(tekst, "Azure").rolle == "projektleder"

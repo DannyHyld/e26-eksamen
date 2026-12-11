@@ -40,7 +40,7 @@ _ARBEJDSFORMER = {
 }
 
 # Rollens typiske arbejdsform, når teksten ikke siger det med et verbum.
-_STANDARDFORM = {
+STANDARDFORM = {
     "udvikler": "kodede",
     "data_engineer": "kodede",
     "cloud_engineer": "kodede",
@@ -142,7 +142,7 @@ def udtraek_cv(tekst: str, i_dag: date) -> UdtrukketCV:
         afsnit_rolle = _hyppigste(_ROLLE_RE, afsnit) or cv_rolle
         afsnit_branche = _hyppigste(_BRANCHE_RE, afsnit) or cv_branche
         afsnit_form = _hyppigste(_FORM_RE, afsnit)
-        afsnit_aar = next(iter(_aar_i(afsnit, i_dag)), (0, 0))[1]
+        afsnit_aar = _foerste_aar(afsnit, i_dag)
         for saetning in _saetninger(afsnit):
             aar = _aar_i(saetning, i_dag)
             saetning_rolle = _hyppigste(_ROLLE_RE, saetning)
@@ -150,7 +150,7 @@ def udtraek_cv(tekst: str, i_dag: date) -> UdtrukketCV:
                 rolle_aar[saetning_rolle] = max(rolle_aar.get(saetning_rolle, 0), aar[0][1])
             rolle = saetning_rolle or afsnit_rolle or "ukendt"
             form = (
-                _hyppigste(_FORM_RE, saetning) or afsnit_form or _STANDARDFORM.get(rolle, "ukendt")
+                _hyppigste(_FORM_RE, saetning) or afsnit_form or STANDARDFORM.get(rolle, "ukendt")
             )
             branche = _hyppigste(_BRANCHE_RE, saetning) or afsnit_branche
             for teknologi, position in _teknologier_i(saetning):
@@ -171,9 +171,11 @@ def udtraek_cv(tekst: str, i_dag: date) -> UdtrukketCV:
         erfaringer.append(
             KompetenceErfaring(
                 rolle=rolle,
-                rolle_aar=max(aar_i_rollen, 1),
+                # Står der ingen år i teksten, bliver det 0, så et ukendt antal år aldrig
+                # opfylder et krav.
+                rolle_aar=aar_i_rollen,
                 teknologi=teknologi,
-                teknologi_aar=max(post["aar"] or aar_i_rollen, 1),
+                teknologi_aar=post["aar"] or aar_i_rollen,
                 branche=post["branche"].most_common(1)[0][0],
                 arbejdsform=post["form"].most_common(1)[0][0],
             )
@@ -183,6 +185,10 @@ def udtraek_cv(tekst: str, i_dag: date) -> UdtrukketCV:
         sprog=frozenset(kode for kode, m in _SPROG_RE.items() if m.search(tekst)),
         sikkerhedsgodkendt=bool(_GODKENDT.search(tekst)) and not _IKKE_GODKENDT.search(tekst),
     )
+
+
+def naevner_teknologi(tekst: str) -> bool:
+    return any(moenster.search(tekst) for moenster in _TEKNOLOGI_RE.values())
 
 
 def _hyppigste(moenstre: dict[str, re.Pattern], tekst: str) -> str | None:
@@ -224,6 +230,11 @@ def _aar_i(tekst: str, i_dag: date) -> list[tuple[int, int]]:
     for match in _AAR_SIDEN.finditer(tekst):
         fundne.append((match.start(), max(i_dag.year - int(match.group(1)), 0)))
     return sorted(fundne)
+
+
+def _foerste_aar(tekst: str, i_dag: date) -> int:
+    fundne = _aar_i(tekst, i_dag)
+    return fundne[0][1] if fundne else 0
 
 
 def _naermeste(aar: list[tuple[int, int]], position: int) -> int:

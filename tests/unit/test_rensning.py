@@ -1,8 +1,13 @@
 """Unit-tests af rensningen af personoplysninger. Alle oplysninger er tydeligt falske."""
 
+import json
+from pathlib import Path
+
 import pytest
 
 from infrastructure.acl.rensning import rens_personoplysninger
+
+KONSULENTER = Path(__file__).resolve().parents[2] / "data" / "synthetic" / "konsulenter.json"
 
 CV = """Testkonsulent 017
 Testvej 17, 0000 Testby | Mail: konsulent017@example.com | Tlf.: +45 00 00 00 17
@@ -12,8 +17,12 @@ Testkonsulent 017 er udvikler med seks års erfaring fra 2019 til 2025.
 """
 
 
+def renset(tekst: str) -> str:
+    return rens_personoplysninger(tekst).tekst
+
+
 def test_falske_personoplysninger_fjernes_overalt_i_teksten():
-    renset = rens_personoplysninger(CV).tekst
+    tekst = renset(CV)
 
     for spor in (
         "Testkonsulent",
@@ -22,13 +31,11 @@ def test_falske_personoplysninger_fjernes_overalt_i_teksten():
         "Testvej",
         "Testby",
     ):
-        assert spor not in renset
+        assert spor not in tekst
 
 
 def test_resten_af_teksten_og_aarstallene_bevares():
-    renset = rens_personoplysninger(CV).tekst
-
-    assert "udvikler med seks års erfaring fra 2019 til 2025" in renset
+    assert "udvikler med seks års erfaring fra 2019 til 2025" in renset(CV)
 
 
 def test_hver_fjernet_oplysning_taelles():
@@ -36,16 +43,42 @@ def test_hver_fjernet_oplysning_taelles():
     assert rens_personoplysninger(CV).antal_fjernet == 5
 
 
-def test_en_lang_foerste_linje_er_ikke_et_navn_og_bevares():
-    tekst = "Erfaren udvikler med 12 års praksis i banken."
+@pytest.mark.parametrize(
+    "tekst",
+    [
+        "Erfaren udvikler med 12 års praksis i banken.",
+        "Senior Udvikler\nSkrev Java i banken.",
+        "Kort profil\nSkrev Java i banken.",
+        "Projekt fra 2019 2025 i banken.",
+        "Projektet løb 2022-2026.",
+        "Budget på 10000000 kr.",
+        "Brugte Python 3.11.4 og Java 21.",
+    ],
+    ids=["lang linje", "titel", "overskrift", "to årstal", "periode", "beløb", "versioner"],
+)
+def test_tekst_uden_personoplysninger_aendres_ikke(tekst):
+    assert renset(tekst) == tekst
 
-    assert rens_personoplysninger(tekst).tekst == tekst
 
-
-def test_almindelige_telefonnumre_og_mails_fjernes():
-    renset = rens_personoplysninger("Ring på 12 34 56 78 eller 87654321. Skriv til a.b@firma.dk.")
-
-    assert renset.tekst == "Ring på [telefon] eller [telefon]. Skriv til [mail]."
+@pytest.mark.parametrize(
+    ("tekst", "forventet"),
+    [
+        ("Ring +4512345678.", "Ring [telefon]."),
+        ("Ring 12-34-56-78.", "Ring [telefon]."),
+        ("Ring (+45) 12 34 56 78.", "Ring [telefon]."),
+        ("Tlf. 4512 3456.", "Tlf. [telefon]."),
+        ("Bor på Testvej 17A.", "Bor på [adresse]."),
+        ("Bor på Testvej 17, 2. th., 0000 Testby.", "Bor på [adresse]."),
+        ("Bor på H.C. Andersens Boulevard 27.", "Bor på [adresse]."),
+        ("Bor på Østre Alle 5.", "Bor på [adresse]."),
+        ("CPR 010190-1234.", "CPR [cpr]."),
+        ("Se linkedin.com/in/eksempel-test", "Se [link]"),
+        ("Født 01.01.1900 i Testby.", "[fødselsdato] i Testby."),
+        ("Skriv til a.b@firma.dk.", "Skriv til [mail]."),
+    ],
+)
+def test_kontaktoplysninger_i_mange_formater_fjernes(tekst, forventet):
+    assert renset(tekst) == forventet
 
 
 @pytest.mark.parametrize(
@@ -54,11 +87,27 @@ def test_almindelige_telefonnumre_og_mails_fjernes():
         "Testkonsulent 017 | konsulent017@example.com | +45 00 00 00 17",
         "CV: Testkonsulent 017",
         "KONSULENTPROFIL: Testkonsulent 017",
+        "CV – Testkonsulent 017",
+        "CURRICULUM VITAE\nTestkonsulent 017",
     ],
 )
-def test_navnet_findes_ogsaa_naar_overskriften_har_flere_felter_eller_en_etiket(overskrift):
-    tekst = f"{overskrift}\n\nTestkonsulent 017 skrev COBOL i seks år."
+def test_navnet_findes_i_forskellige_overskrifter(overskrift):
+    tekst = renset(f"{overskrift}\n\nTestkonsulent 017 skrev COBOL i seks år.")
 
-    renset = rens_personoplysninger(tekst).tekst
+    assert "Testkonsulent" not in tekst and "example.com" not in tekst
 
-    assert "Testkonsulent" not in renset and "example.com" not in renset
+
+def test_fornavn_og_efternavn_fjernes_ogsaa_hver_for_sig():
+    tekst = renset("Anders P. Jensen\n\nJensen skrev SQL, og Anders testede.")
+
+    assert "Anders" not in tekst and "Jensen" not in tekst
+
+
+def test_rensningen_aendrer_ikke_cv_teksterne_i_konsulenter_json():
+    # Teksterne har ingen personoplysninger. Ændrede rensningen dem, ville hashen ændre sig, og
+    # en ny kørsel af indlæsningen gav dubletter af de profiler, der allerede findes (I2).
+    profiler = json.loads(KONSULENTER.read_text(encoding="utf-8"))
+
+    aendrede = [p["konsulent_kode"] for p in profiler if renset(p["cv_tekst"]) != p["cv_tekst"]]
+
+    assert aendrede == []
