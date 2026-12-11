@@ -9,6 +9,7 @@ from api.fejl import registrer_fejlhaandtering
 from api.health import health_bp
 from api.konsulenter import konsulenter_bp
 from api.match import match_bp
+from api.rate_limit import registrer_rate_limit
 from domain.ports import MatchScorerPort
 from infrastructure.llm.kandidat_vurdering import LLMKlient
 from infrastructure.llm.klient import klient_fra_miljoe
@@ -30,6 +31,7 @@ def create_app(
     registrer_db(app)
     registrer_audit(app)
     registrer_cors(app)
+    registrer_rate_limit(app)
     app.register_blueprint(health_bp)
     app.register_blueprint(konsulenter_bp)
     app.register_blueprint(match_bp)
