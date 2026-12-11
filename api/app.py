@@ -3,6 +3,7 @@ from datetime import UTC, datetime
 from flask import Flask
 
 from api.audit import registrer_audit
+from api.cors import registrer_cors
 from api.db import registrer_db
 from api.fejl import registrer_fejlhaandtering
 from api.health import health_bp
@@ -22,6 +23,7 @@ def create_app(match_scorer: MatchScorerPort | None = None) -> Flask:
     registrer_fejlhaandtering(app)
     registrer_db(app)
     registrer_audit(app)
+    registrer_cors(app)
     app.register_blueprint(health_bp)
     app.register_blueprint(konsulenter_bp)
     app.register_blueprint(match_bp)
