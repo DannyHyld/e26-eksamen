@@ -130,3 +130,25 @@ def test_ukendt_status_giver_400(api, forbindelse):
     )
 
     assert svar.status_code == 400
+
+
+def test_cv_med_kun_tekst_faar_erfaringerne_trukket_ud(api, forbindelse):
+    data = {
+        "cv_tekst": "Testkonsulent 017\n\nCOBOL-programmør i banksektoren. Skrev COBOL i seks år.",
+        "kilde_reference": "mappe/CONS-017.txt",
+    }
+
+    svar = api.post("/konsulenter", json=data, headers=SEARCHER)
+
+    assert svar.status_code == 201
+    with forbindelse.cursor() as cursor:
+        cursor.execute("SELECT rolle, teknologi, arbejdsform FROM kompetenceerfaringer")
+        erfaringer = list(cursor.fetchall())
+    forbindelse.commit()
+    assert erfaringer == [("udvikler", "COBOL", "kodede")]
+
+
+def test_cv_med_kun_tekst_uden_teknologier_giver_400(api, forbindelse):
+    data = {"cv_tekst": "Glad og samarbejdsvillig.", "kilde_reference": "mappe/CONS-018.txt"}
+
+    assert api.post("/konsulenter", json=data, headers=SEARCHER).status_code == 400

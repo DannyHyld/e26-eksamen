@@ -6,7 +6,7 @@ aldrig blive til to profiler.
 """
 
 import hashlib
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from typing import Protocol
@@ -31,6 +31,20 @@ class IndkommendeCV:
 class IndlaesResultat:
     konsulent_id: UUID
     ny: bool
+
+
+@dataclass(frozen=True)
+class CVDokument:
+    """Et CV, som det ligger i kilden, før ACL'en har renset det."""
+
+    kilde_reference: str
+    tekst: str
+
+
+class CVDokumentKildePort(Protocol):
+    """Henter CV-dokumenter. I MVP'en fra en mappe, i drift fra SharePoint via Microsoft Graph."""
+
+    def hent(self) -> Iterable[CVDokument]: ...
 
 
 class CVFindesAllerede(Exception):

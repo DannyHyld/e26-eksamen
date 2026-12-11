@@ -4,10 +4,18 @@ CV'er kommer udefra i en form, domænet ikke styrer. ACL'en læser kun de felter
 se. Alt andet, også navn, mail, telefon, alder og køn, bliver ignoreret og når aldrig domænet
 eller databasen (rapportens afsnit 3.4). Teknologinavne skrives ens, så "cobol", "Cobol"
 og "COBOL" bliver det samme fagbegreb.
+
+Et CV kan komme ind på to måder: med færdige erfaringer eller kun som tekst. Kommer det kun som
+tekst, trækker ACL'en selv erfaringerne ud. Teksten renses for personoplysninger i begge
+tilfælde, før den bruges til noget, også til hashen.
 """
+
+from datetime import UTC, date, datetime
 
 from application.indtag.cv_indtag_service import IndkommendeCV
 from domain.katalog.value_objects import KompetenceErfaring
+from infrastructure.acl.cv_udtraek import udtraek_cv
+from infrastructure.acl.rensning import rens_personoplysninger
 
 # Små bogstaver -> den skrivemåde, domænet bruger. Ukendte navne beholdes som de er.
 TEKNOLOGINAVNE = {
@@ -44,10 +52,19 @@ def ensret_teknologi(navn: str) -> str:
     return TEKNOLOGINAVNE.get(renset.lower(), renset)
 
 
-def oversaet_cv(data: dict) -> IndkommendeCV:
+def oversaet_cv(data: dict, i_dag: date | None = None) -> IndkommendeCV:
     """Kaster ValueError ved manglende eller forkerte felter. API'et svarer så 400."""
-    cv_tekst = _tekst(data, "cv_tekst", maks=100_000)
+    cv_tekst = rens_personoplysninger(_tekst(data, "cv_tekst", maks=100_000)).tekst
     kilde_reference = _tekst(data, "kilde_reference", maks=255)
+    if "erfaringer" not in data:
+        udtraek = udtraek_cv(cv_tekst, i_dag or datetime.now(UTC).date())
+        return IndkommendeCV(
+            cv_tekst=cv_tekst,
+            kilde_reference=kilde_reference,
+            erfaringer=udtraek.erfaringer,
+            sikkerhedsgodkendt=udtraek.sikkerhedsgodkendt,
+            sprog=udtraek.sprog,
+        )
     erfaringer = data.get("erfaringer")
     if not isinstance(erfaringer, list) or not erfaringer:
         raise ValueError("erfaringer skal være en liste med mindst én erfaring")
