@@ -1,6 +1,9 @@
 # slim er Debian uden compilere og dokumentation, så imaget er lille og har færre sårbarheder.
 FROM python:3.14-slim
 
+# Kobler pakken i GHCR til repoet, så den vises under repoets Packages.
+LABEL org.opencontainers.image.source="https://github.com/DannyHyld/e26-eksamen"
+
 # Ingen .pyc-filer i imaget, og logs kommer ud med det samme.
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1
