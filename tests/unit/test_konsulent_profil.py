@@ -1,17 +1,20 @@
 """Unit-tests af aggregatet KonsulentProfil (I1 og I7). Ingen database."""
 
+import hashlib
 from datetime import timedelta
 
 import pytest
 
 from domain.events import (
+    CVIndlaest,
     KonsulentProfilAktiveret,
     KonsulentProfilDeaktiveret,
     KonsulentProfilSlettet,
 )
 from domain.fejl import InaktivProfilFejl, OpbevaringsfristIkkeUdloebetFejl, ProfilFrameldtFejl
-from domain.katalog.value_objects import ProfilStatus
-from tests.unit.testdata import I_DAG, TIDSPUNKT, lav_konsulent_profil
+from domain.katalog.konsulent_profil import KonsulentProfil
+from domain.katalog.value_objects import CVHash, ProfilStatus
+from tests.unit.testdata import I_DAG, TIDSPUNKT, lav_erfaring, lav_konsulent_profil
 
 # I1: kun aktive profiler må matches
 
@@ -150,3 +153,35 @@ def test_fristen_kan_saettes_kortere_end_30_dage():
     profil.slet_efter_frist(I_DAG, TIDSPUNKT, frist_dage=7)
 
     assert len(profil.haendelser) == 1
+
+
+# Oprettelse fra et indlæst CV
+
+
+def test_ny_profil_fra_cv_er_aktiv_og_udsender_cv_indlaest():
+    cv_hash = CVHash(hashlib.sha256(b"syntetisk cv").hexdigest())
+
+    profil = KonsulentProfil.opret(
+        erfaringer=(lav_erfaring("COBOL"),),
+        sikkerhedsgodkendt=False,
+        sprog=frozenset({"dansk"}),
+        cv_hash=cv_hash,
+        i_dag=I_DAG,
+        tidspunkt=TIDSPUNKT,
+    )
+
+    assert profil.status is ProfilStatus.AKTIV
+    assert profil.sidst_opdateret == I_DAG
+    assert profil.haendelser == [CVIndlaest(profil.id, cv_hash.vaerdi, TIDSPUNKT)]
+
+
+def test_profil_uden_erfaringer_kan_ikke_oprettes():
+    with pytest.raises(ValueError):
+        KonsulentProfil.opret(
+            erfaringer=(),
+            sikkerhedsgodkendt=False,
+            sprog=frozenset({"dansk"}),
+            cv_hash=CVHash(hashlib.sha256(b"syntetisk cv").hexdigest()),
+            i_dag=I_DAG,
+            tidspunkt=TIDSPUNKT,
+        )
