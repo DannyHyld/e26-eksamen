@@ -7,6 +7,7 @@ svarer ens, og ingen route selv skal huske tabel 4.3 i rapporten.
 from flask import Flask, jsonify
 from werkzeug.exceptions import HTTPException
 
+from application.fejl import IkkeFundetFejl
 from domain import fejl
 
 # 409: handlingen strider mod listens nuværende tilstand. 404: det, man peger på, findes ikke.
@@ -37,6 +38,10 @@ def registrer_fejlhaandtering(app: Flask) -> None:
     @app.errorhandler(fejl.DomaeneFejl)
     def domaenefejl(e: fejl.DomaeneFejl):
         return _svar(STATUSKODER.get(type(e), 422), type(e).__name__, str(e))
+
+    @app.errorhandler(IkkeFundetFejl)
+    def ikke_fundet(e: IkkeFundetFejl):
+        return _svar(404, "IkkeFundet", str(e))
 
     @app.errorhandler(ValueError)
     def ugyldig_vaerdi(e: ValueError):

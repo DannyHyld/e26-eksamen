@@ -1,0 +1,139 @@
+"""API-tests af konsulent-endpoints mod en rigtig MySQL. Syntetiske data."""
+
+import pytest
+
+from tests.api.conftest import BI_NOEGLE, SEARCHER_NOEGLE, bearer
+
+pytestmark = pytest.mark.integration
+
+SEARCHER = bearer(SEARCHER_NOEGLE)
+
+
+def cv(tekst: str = "Syntetisk CV. Udvikler med COBOL i bank.", **ekstra) -> dict:
+    data = {
+        "cv_tekst": tekst,
+        "kilde_reference": "syntetisk/cv/CONS-001.txt",
+        "erfaringer": [
+            {
+                "rolle": "Udvikler",
+                "rolle_aar": 6,
+                "teknologi": "cobol",
+                "teknologi_aar": 4,
+                "branche": "Bank",
+                "arbejdsform": "kodede",
+            }
+        ],
+        "sprog": ["dansk"],
+        "sikkerhedsgodkendt": False,
+    }
+    data.update(ekstra)
+    return data
+
+
+@pytest.fixture
+def api(app, forbindelse):
+    # Her er databasen klar, så audit-loggen slås til igen.
+    app.config["AUDIT_AKTIV"] = True
+    return app.test_client()
+
+
+def audit(forbindelse) -> list[tuple]:
+    with forbindelse.cursor() as cursor:
+        cursor.execute("SELECT aktoer_id, handling, statuskode FROM audit_log ORDER BY id")
+        raekker = list(cursor.fetchall())
+    forbindelse.commit()
+    return raekker
+
+
+def test_nyt_cv_giver_201_og_en_aktiv_profil(api, forbindelse):
+    svar = api.post("/konsulenter", json=cv(), headers=SEARCHER)
+
+    assert svar.status_code == 201
+    konsulent_id = svar.get_json()["konsulent_id"]
+    [profil] = api.get("/konsulenter", headers=SEARCHER).get_json()["konsulenter"]
+    assert profil["konsulent_id"] == konsulent_id
+    assert profil["erfaringer"][0]["teknologi"] == "COBOL"
+
+
+def test_samme_cv_igen_giver_200_og_samme_profil(api, forbindelse):
+    foerste = api.post("/konsulenter", json=cv(), headers=SEARCHER).get_json()
+
+    anden = api.post(
+        "/konsulenter", json=cv("  syntetisk CV.  Udvikler med COBOL i bank. "), headers=SEARCHER
+    )
+
+    assert anden.status_code == 200
+    assert anden.get_json() == foerste
+    assert len(api.get("/konsulenter", headers=SEARCHER).get_json()["konsulenter"]) == 1
+
+
+def test_persondata_i_cv_gemmes_ikke_og_vises_ikke(api, forbindelse):
+    api.post(
+        "/konsulenter", json=cv(navn="Syntetisk Navn", email="x@eksempel.dk"), headers=SEARCHER
+    )
+
+    svar = api.get("/konsulenter", headers=SEARCHER).get_data(as_text=True)
+
+    assert "Syntetisk Navn" not in svar
+    assert "x@eksempel.dk" not in svar
+
+
+def test_ugyldigt_cv_giver_400(api, forbindelse):
+    svar = api.post("/konsulenter", json=cv(erfaringer=[]), headers=SEARCHER)
+
+    assert svar.status_code == 400
+
+
+def test_kald_uden_noegle_afvises_og_logges(api, forbindelse):
+    svar = api.post("/konsulenter", json=cv())
+
+    assert svar.status_code == 401
+    assert audit(forbindelse) == [("ukendt", "POST /konsulenter", 401)]
+
+
+def test_bi_laeser_maa_ikke_indlaese_cv(api, forbindelse):
+    assert api.post("/konsulenter", json=cv(), headers=bearer(BI_NOEGLE)).status_code == 403
+
+
+def test_inaktiv_profil_forsvinder_fra_listen_og_kaldet_logges(api, forbindelse):
+    konsulent_id = api.post("/konsulenter", json=cv(), headers=SEARCHER).get_json()["konsulent_id"]
+
+    svar = api.patch(
+        f"/konsulenter/{konsulent_id}/status", json={"status": "inaktiv"}, headers=SEARCHER
+    )
+
+    assert svar.status_code == 200
+    assert svar.get_json()["status"] == "inaktiv"
+    assert api.get("/konsulenter", headers=SEARCHER).get_json()["konsulenter"] == []
+    assert ("searcher", "PATCH /konsulenter/<uuid:konsulent_id>/status", 200) in audit(forbindelse)
+
+
+def test_frameldt_profil_kan_ikke_genaktiveres_via_api(api, forbindelse):
+    konsulent_id = api.post("/konsulenter", json=cv(), headers=SEARCHER).get_json()["konsulent_id"]
+    adresse = f"/konsulenter/{konsulent_id}/status"
+    api.patch(adresse, json={"status": "frameldt"}, headers=SEARCHER)
+
+    svar = api.patch(adresse, json={"status": "aktiv"}, headers=SEARCHER)
+
+    assert svar.status_code == 422
+    assert svar.get_json()["fejl"] == "ProfilFrameldtFejl"
+
+
+def test_ukendt_profil_giver_404(api, forbindelse):
+    svar = api.patch(
+        "/konsulenter/00000000-0000-4000-8000-000000000000/status",
+        json={"status": "inaktiv"},
+        headers=SEARCHER,
+    )
+
+    assert svar.status_code == 404
+
+
+def test_ukendt_status_giver_400(api, forbindelse):
+    konsulent_id = api.post("/konsulenter", json=cv(), headers=SEARCHER).get_json()["konsulent_id"]
+
+    svar = api.patch(
+        f"/konsulenter/{konsulent_id}/status", json={"status": "pause"}, headers=SEARCHER
+    )
+
+    assert svar.status_code == 400

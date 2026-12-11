@@ -27,6 +27,9 @@ def app(monkeypatch):
     monkeypatch.setenv("API_NOEGLE_SEARCHER", SEARCHER_NOEGLE)
     monkeypatch.setenv("API_NOEGLE_BI_LAESER", BI_NOEGLE)
     app = create_app()
+    # Testene af nøgler og fejl har ingen database, så audit-loggen er slået fra her.
+    # Testene af endpoints slår den til igen og tjekker rækkerne i audit_log.
+    app.config["AUDIT_AKTIV"] = False
     app.register_blueprint(_test_bp)
     return app
 

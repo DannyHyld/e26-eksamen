@@ -39,6 +39,8 @@ def kraev_rolle(*tilladte_roller: str) -> Callable:
     def dekorator(rute: Callable) -> Callable:
         @wraps(rute)
         def beskyttet(*args, **kwargs):
+            # Markerer requesten, så audit-loggen også skriver afviste forsøg.
+            g.beskyttet = True
             header = request.headers.get("Authorization", "")
             if not header.startswith("Bearer "):
                 return _afvis(401, "Mangler API-nøgle")
