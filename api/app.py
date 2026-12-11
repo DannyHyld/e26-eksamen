@@ -2,6 +2,7 @@ from datetime import UTC, datetime
 
 from flask import Flask
 
+from api.analyse import analyse_bp
 from api.audit import registrer_audit
 from api.cors import registrer_cors
 from api.db import registrer_db
@@ -35,4 +36,5 @@ def create_app(
     app.register_blueprint(health_bp)
     app.register_blueprint(konsulenter_bp)
     app.register_blueprint(match_bp)
+    app.register_blueprint(analyse_bp)
     return app
