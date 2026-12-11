@@ -6,6 +6,8 @@ from uuid import uuid4
 
 import pytest
 
+import infrastructure.jobs.behandl_haendelser as laeser_modul
+import infrastructure.jobs.slet_frameldte as slette_modul
 from domain.katalog.value_objects import ProfilStatus
 from domain.match.shortlist import Shortlist
 from infrastructure.database import connect
@@ -28,9 +30,24 @@ pytestmark = pytest.mark.integration
 
 @pytest.fixture
 def tredje_forbindelse(forbindelse):
+    """Spiller en anden proces, der arbejder på samme tid som jobbet."""
     connection = connect()
     yield connection
     connection.close()
+
+
+def raekker(forbindelse, sql: str, *parametre) -> list[tuple]:
+    with forbindelse.cursor() as cursor:
+        cursor.execute(sql, parametre or None)
+        resultat = list(cursor.fetchall())
+    forbindelse.commit()
+    return resultat
+
+
+def ny_profil(forbindelse):
+    profil = lav_konsulent_profil()
+    MySQLKonsulentProfilRepository(forbindelse).gem(profil)
+    return profil
 
 
 def shortlist_med(forbindelse, profil, godkendt=False) -> Shortlist:
@@ -44,47 +61,50 @@ def shortlist_med(forbindelse, profil, godkendt=False) -> Shortlist:
     return shortlist
 
 
-def raekker(forbindelse, sql: str) -> list[tuple]:
-    with forbindelse.cursor() as cursor:
-        cursor.execute(sql)
-        resultat = list(cursor.fetchall())
-    forbindelse.commit()
-    return resultat
-
-
-def deaktiveret_profil_paa_to_shortlister(forbindelse):
-    profiler = MySQLKonsulentProfilRepository(forbindelse)
-    profil = lav_konsulent_profil()
-    profiler.gem(profil)
-    aaben = shortlist_med(forbindelse, profil)
-    godkendt = shortlist_med(forbindelse, profil, godkendt=True)
+def deaktiver(forbindelse, profil) -> None:
     profil.deaktiver(TIDSPUNKT)
-    profiler.gem(profil)
-    return aaben, godkendt
+    MySQLKonsulentProfilRepository(forbindelse).gem(profil)
+
+
+def markeret(forbindelse, shortlist) -> bool:
+    return MySQLShortlistRepository(forbindelse).hent(shortlist.id).kandidater[0].markeret_inaktiv
+
+
+def ubehandlede(forbindelse) -> int:
+    sql = (
+        "SELECT COUNT(*) FROM domaenehaendelser WHERE behandlet IS NULL"
+        " AND haendelsestype = 'KonsulentProfilDeaktiveret'"
+    )
+    return raekker(forbindelse, sql)[0][0]
 
 
 # Hændelseslæseren
 
 
-def test_inaktiv_profil_markeres_paa_aaben_shortlist_men_ikke_paa_godkendt(
+def test_inaktiv_profil_markeres_paa_alle_aabne_shortlister_men_ikke_paa_godkendt(
     forbindelse, anden_forbindelse
 ):
-    aaben, godkendt = deaktiveret_profil_paa_to_shortlister(forbindelse)
+    profil = ny_profil(forbindelse)
+    aabne = [shortlist_med(forbindelse, profil), shortlist_med(forbindelse, profil)]
+    godkendt = shortlist_med(forbindelse, profil, godkendt=True)
+    deaktiver(forbindelse, profil)
 
     antal = behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT)
 
-    shortlister = MySQLShortlistRepository(forbindelse)
     assert antal == 1
-    assert shortlister.hent(aaben.id).kandidater[0].markeret_inaktiv
-    assert not shortlister.hent(godkendt.id).kandidater[0].markeret_inaktiv
-    sql = "SELECT COUNT(*) FROM domaenehaendelser WHERE behandlet IS NOT NULL"
-    assert raekker(forbindelse, sql) == [(1,)]
+    assert all(markeret(forbindelse, s) for s in aabne)
+    assert not markeret(forbindelse, godkendt)
+    sql = "SELECT COUNT(*) FROM domaenehaendelser WHERE haendelsestype = 'KandidatMarkeretInaktiv'"
+    assert raekker(forbindelse, sql) == [(2,)]
+    assert ubehandlede(forbindelse) == 0
 
 
 def test_anden_koersel_behandler_intet_og_giver_ingen_dobbelte_haendelser(
     forbindelse, anden_forbindelse
 ):
-    deaktiveret_profil_paa_to_shortlister(forbindelse)
+    profil = ny_profil(forbindelse)
+    shortlist_med(forbindelse, profil)
+    deaktiver(forbindelse, profil)
     behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT)
 
     antal = behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT)
@@ -94,22 +114,106 @@ def test_anden_koersel_behandler_intet_og_giver_ingen_dobbelte_haendelser(
     assert raekker(forbindelse, sql) == [(1,)]
 
 
-def test_haendelse_laast_af_en_anden_koersel_springes_over(
+def test_mange_haendelser_behandles_i_portioner(forbindelse, anden_forbindelse):
+    for _ in range(3):
+        deaktiver(forbindelse, ny_profil(forbindelse))
+
+    assert behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT, antal=2) == 2
+    assert behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT, antal=2) == 1
+
+
+def test_laast_haendelse_springes_over_men_de_andre_behandles(
     forbindelse, anden_forbindelse, tredje_forbindelse
 ):
-    deaktiveret_profil_paa_to_shortlister(forbindelse)
-    # En anden kørsel har låst hændelsen og er ikke færdig endnu.
-    with tredje_forbindelse.cursor() as cursor:
-        cursor.execute("SELECT id FROM domaenehaendelser WHERE behandlet IS NULL FOR UPDATE")
+    deaktiver(forbindelse, ny_profil(forbindelse))
+    deaktiver(forbindelse, ny_profil(forbindelse))
+    [(foerste_id,)] = raekker(forbindelse, "SELECT MIN(id) FROM domaenehaendelser")
+    try:
+        # En anden kørsel har låst den første hændelse og er ikke færdig endnu.
+        with tredje_forbindelse.cursor() as cursor:
+            cursor.execute(
+                "SELECT id FROM domaenehaendelser WHERE id = %s FOR UPDATE", (foerste_id,)
+            )
+
+        antal = behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT)
+    finally:
+        tredje_forbindelse.rollback()
+
+    assert antal == 1
+    sql = "SELECT behandlet FROM domaenehaendelser WHERE id = %s"
+    assert raekker(forbindelse, sql, foerste_id) == [(None,)]
+
+
+def test_andre_haendelsestyper_behandles_ikke(forbindelse, anden_forbindelse):
+    profil = lav_konsulent_profil(ProfilStatus.INAKTIV)
+    profil.aktiver(I_DAG, TIDSPUNKT)
+    MySQLKonsulentProfilRepository(forbindelse).gem(profil)
 
     antal = behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT)
 
-    tredje_forbindelse.rollback()
     assert antal == 0
+    sql = (
+        "SELECT behandlet FROM domaenehaendelser WHERE haendelsestype = 'KonsulentProfilAktiveret'"
+    )
+    assert raekker(forbindelse, sql) == [(None,)]
 
 
-def test_ingen_haendelser_giver_nul(forbindelse, anden_forbindelse):
+def test_profil_der_er_aktiv_igen_markeres_ikke(forbindelse, anden_forbindelse):
+    profil = ny_profil(forbindelse)
+    aaben = shortlist_med(forbindelse, profil)
+    deaktiver(forbindelse, profil)
+    profil.aktiver(I_DAG, TIDSPUNKT)
+    MySQLKonsulentProfilRepository(forbindelse).gem(profil)
+
+    antal = behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT)
+
+    assert antal == 1
+    assert not markeret(forbindelse, aaben)
+
+
+def test_oedelagt_haendelse_springes_over_uden_at_stoppe_de_andre(forbindelse, anden_forbindelse):
+    with forbindelse.cursor() as cursor:
+        cursor.execute(
+            "INSERT INTO domaenehaendelser (haendelsestype, aggregat_type, aggregat_id,"
+            " payload_json, tidspunkt) VALUES ('KonsulentProfilDeaktiveret', 'KonsulentProfil',"
+            " %s, '{}', %s)",
+            (str(uuid4()), TIDSPUNKT.replace(tzinfo=None)),
+        )
+    forbindelse.commit()
+    deaktiver(forbindelse, ny_profil(forbindelse))
+
+    antal = behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT)
+
+    assert antal == 1
+    assert ubehandlede(forbindelse) == 1
+
+
+def test_konflikt_ved_samtidig_gemning_lader_haendelsen_staa_til_naeste_gang(
+    forbindelse, anden_forbindelse, tredje_forbindelse, monkeypatch
+):
+    profil = ny_profil(forbindelse)
+    aaben = shortlist_med(forbindelse, profil)
+    deaktiver(forbindelse, profil)
+
+    class SamtidigSearcher(MySQLShortlistRepository):
+        """En searcher gemmer shortlisten, lige efter læseren har hentet den."""
+
+        def hent_aabne_med_kandidat(self, konsulent_id):
+            fundne = super().hent_aabne_med_kandidat(konsulent_id)
+            with tredje_forbindelse.cursor() as cursor:
+                cursor.execute(
+                    "UPDATE shortlister SET version = version + 1 WHERE id = %s", (str(aaben.id),)
+                )
+            tredje_forbindelse.commit()
+            return fundne
+
+    monkeypatch.setattr(laeser_modul, "MySQLShortlistRepository", SamtidigSearcher)
     assert behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT) == 0
+    assert ubehandlede(forbindelse) == 1
+
+    monkeypatch.undo()
+    assert behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT) == 1
+    assert markeret(forbindelse, aaben)
 
 
 # Slettejobbet
@@ -133,20 +237,31 @@ def frameldt_for(forbindelse, dage: int):
     return profil
 
 
-def test_kun_profiler_frameldt_i_mindst_30_dage_slettes_med_cv_kilde(forbindelse):
-    gammel = frameldt_for(forbindelse, 31)
-    ny = frameldt_for(forbindelse, 10)
-    aktiv = lav_konsulent_profil()
-    MySQLKonsulentProfilRepository(forbindelse).gem(aktiv)
+@pytest.mark.parametrize(("dage", "slettes"), [(29, False), (30, True), (31, True)])
+def test_profil_slettes_fra_praecis_30_dage_med_erfaringer_og_cv_kilde(forbindelse, dage, slettes):
+    profil = frameldt_for(forbindelse, dage)
 
     antal = slet_frameldte(forbindelse, I_DAG, TIDSPUNKT)
 
-    repo = MySQLKonsulentProfilRepository(forbindelse)
-    assert antal == 1
-    assert repo.hent(gammel.id) is None
-    assert repo.hent(ny.id) is not None
-    assert repo.hent(aktiv.id) is not None
-    assert raekker(forbindelse, "SELECT konsulent_id FROM cv_kilder") == [(str(ny.id),)]
+    findes = MySQLKonsulentProfilRepository(forbindelse).hent(profil.id) is not None
+    erfaringer = raekker(
+        forbindelse,
+        "SELECT COUNT(*) FROM kompetenceerfaringer WHERE konsulent_id = %s",
+        str(profil.id),
+    )[0][0]
+    kilder = raekker(
+        forbindelse, "SELECT COUNT(*) FROM cv_kilder WHERE konsulent_id = %s", str(profil.id)
+    )[0][0]
+    assert antal == (1 if slettes else 0)
+    assert findes is not slettes
+    assert (erfaringer == 0, kilder == 0) == (slettes, slettes)
+
+
+def test_aktive_profiler_slettes_aldrig(forbindelse):
+    aktiv = ny_profil(forbindelse)
+
+    assert slet_frameldte(forbindelse, I_DAG, TIDSPUNKT) == 0
+    assert MySQLKonsulentProfilRepository(forbindelse).hent(aktiv.id) is not None
 
 
 def test_slettejobbet_kan_koeres_igen_uden_at_slette_mere(forbindelse):
@@ -156,19 +271,47 @@ def test_slettejobbet_kan_koeres_igen_uden_at_slette_mere(forbindelse):
     assert slet_frameldte(forbindelse, I_DAG, TIDSPUNKT) == 0
 
 
-def test_slettet_profil_markeres_paa_aabne_shortlister_af_haendelseslaeseren(
-    forbindelse, anden_forbindelse
+def test_konflikt_i_slettejobbet_lader_profilen_staa_til_naeste_gang(
+    forbindelse, tredje_forbindelse, monkeypatch
 ):
     profil = frameldt_for(forbindelse, 31)
-    # Profilen var aktiv, da den kom på shortlisten, og blev frameldt bagefter.
-    with forbindelse.cursor() as cursor:
-        cursor.execute("DELETE FROM domaenehaendelser")
-    forbindelse.commit()
-    aktiv_kopi = lav_konsulent_profil()
-    aktiv_kopi.id = profil.id
-    aaben = shortlist_med(forbindelse, aktiv_kopi)
-    slet_frameldte(forbindelse, I_DAG, TIDSPUNKT)
 
+    class SamtidigAendring(MySQLKonsulentProfilRepository):
+        """Profilen bliver gemt af en anden, lige efter jobbet har hentet den."""
+
+        def hent(self, konsulent_id):
+            hentet = super().hent(konsulent_id)
+            with tredje_forbindelse.cursor() as cursor:
+                cursor.execute(
+                    "UPDATE konsulentprofiler SET version = version + 1 WHERE id = %s",
+                    (str(konsulent_id),),
+                )
+            tredje_forbindelse.commit()
+            return hentet
+
+    monkeypatch.setattr(slette_modul, "MySQLKonsulentProfilRepository", SamtidigAendring)
+    assert slet_frameldte(forbindelse, I_DAG, TIDSPUNKT) == 0
+    assert MySQLKonsulentProfilRepository(forbindelse).hent(profil.id) is not None
+
+    monkeypatch.undo()
+    assert slet_frameldte(forbindelse, I_DAG, TIDSPUNKT) == 1
+
+
+def test_frameldt_profil_markeres_paa_aabne_shortlister_og_slettes_efter_fristen(
+    forbindelse, anden_forbindelse
+):
+    profil = ny_profil(forbindelse)
+    aaben = shortlist_med(forbindelse, profil)
+    profil.frameld(I_DAG - timedelta(days=31), TIDSPUNKT)
+    MySQLKonsulentProfilRepository(forbindelse).gem(profil)
+
+    slet_frameldte(forbindelse, I_DAG, TIDSPUNKT)
     behandl_haendelser(forbindelse, anden_forbindelse, TIDSPUNKT)
 
-    assert MySQLShortlistRepository(forbindelse).hent(aaben.id).kandidater[0].markeret_inaktiv
+    assert markeret(forbindelse, aaben)
+    assert MySQLKonsulentProfilRepository(forbindelse).hent(profil.id) is None
+    sql = (
+        "SELECT COUNT(*) FROM domaenehaendelser WHERE behandlet IS NULL"
+        " AND haendelsestype IN ('KonsulentProfilDeaktiveret', 'KonsulentProfilSlettet')"
+    )
+    assert raekker(forbindelse, sql) == [(0,)]

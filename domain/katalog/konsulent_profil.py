@@ -19,6 +19,9 @@ from domain.katalog.value_objects import (
     ProfilStatus,
 )
 
+# Opbevaringsfristen efter framelding (I7). Står ét sted, så slettejobbet og domænet er enige.
+OPBEVARINGSFRIST_DAGE = 30
+
 
 @dataclass(kw_only=True)
 class KonsulentProfil:
@@ -125,7 +128,9 @@ class KonsulentProfil:
             )
         )
 
-    def slet_efter_frist(self, i_dag: date, tidspunkt: datetime, frist_dage: int = 30) -> None:
+    def slet_efter_frist(
+        self, i_dag: date, tidspunkt: datetime, frist_dage: int = OPBEVARINGSFRIST_DAGE
+    ) -> None:
         """I7: udsender KonsulentProfilSlettet, når fristen er udløbet.
 
         Selve sletningen af rækkerne, også i cv_kilder, sker i repositoriet. Domænet afgør kun,

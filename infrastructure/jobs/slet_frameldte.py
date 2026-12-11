@@ -12,16 +12,18 @@ from uuid import UUID
 
 from pymysql.connections import Connection
 
-from domain.fejl import KonfliktVedOpdatering
+from domain.fejl import KonfliktVedOpdatering, OpbevaringsfristIkkeUdloebetFejl
+from domain.katalog.konsulent_profil import OPBEVARINGSFRIST_DAGE
 from infrastructure.database import connect
 from infrastructure.repositories.konsulent_profil_repository import MySQLKonsulentProfilRepository
 from infrastructure.repositories.mysql_hjaelp import transaktion
 
-FRIST_DAGE = 30
-
 
 def slet_frameldte(
-    connection: Connection, i_dag: date, tidspunkt: datetime, frist_dage: int = FRIST_DAGE
+    connection: Connection,
+    i_dag: date,
+    tidspunkt: datetime,
+    frist_dage: int = OPBEVARINGSFRIST_DAGE,
 ) -> int:
     """Returnerer antallet af slettede profiler."""
     with transaktion(connection) as cursor:
@@ -37,9 +39,12 @@ def slet_frameldte(
         profil = repo.hent(konsulent_id)
         if profil is None:
             continue
-        profil.slet_efter_frist(i_dag, tidspunkt, frist_dage)
         try:
+            profil.slet_efter_frist(i_dag, tidspunkt, frist_dage)
             repo.gem(profil)
+        except OpbevaringsfristIkkeUdloebetFejl:
+            # Domænet har sidste ord. Er det uenigt med SQL'en, springes profilen over.
+            continue
         except KonfliktVedOpdatering:
             # Profilen blev ændret imens. Den tages med næste gang, hvis den stadig er frameldt.
             continue
