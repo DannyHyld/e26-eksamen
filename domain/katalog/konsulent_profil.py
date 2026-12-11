@@ -2,16 +2,22 @@
 
 from dataclasses import dataclass, field
 from datetime import date, datetime
-from uuid import UUID
+from uuid import UUID, uuid4
 
 from domain.events import (
+    CVIndlaest,
     DomaeneHaendelse,
     KonsulentProfilAktiveret,
     KonsulentProfilDeaktiveret,
     KonsulentProfilSlettet,
 )
 from domain.fejl import InaktivProfilFejl, OpbevaringsfristIkkeUdloebetFejl, ProfilFrameldtFejl
-from domain.katalog.value_objects import AnonymiseretProfil, KompetenceErfaring, ProfilStatus
+from domain.katalog.value_objects import (
+    AnonymiseretProfil,
+    CVHash,
+    KompetenceErfaring,
+    ProfilStatus,
+)
 
 
 @dataclass(kw_only=True)
@@ -33,6 +39,38 @@ class KonsulentProfil:
     frameldt_dato: date | None = None
     version: int = 1
     haendelser: list[DomaeneHaendelse] = field(default_factory=list)
+
+    @classmethod
+    def opret(
+        cls,
+        *,
+        erfaringer: tuple[KompetenceErfaring, ...],
+        sikkerhedsgodkendt: bool,
+        sprog: frozenset[str],
+        cv_hash: CVHash,
+        i_dag: date,
+        tidspunkt: datetime,
+    ) -> "KonsulentProfil":
+        """Ny, aktiv profil fra et indlæst CV.
+
+        Konstruktøren udsender ingen hændelse, fordi repositoriet også bruger den, når en gemt
+        profil hentes. Derfor oprettes nye profiler her.
+        """
+        # Uden erfaringer kan profilen aldrig matches, så CV'et er ikke indlæst rigtigt.
+        if not erfaringer:
+            raise ValueError("En profil skal have mindst én erfaring")
+        profil = cls(
+            id=uuid4(),
+            status=ProfilStatus.AKTIV,
+            erfaringer=tuple(erfaringer),
+            sikkerhedsgodkendt=sikkerhedsgodkendt,
+            sprog=frozenset(sprog),
+            sidst_opdateret=i_dag,
+        )
+        profil.haendelser.append(
+            CVIndlaest(konsulent_id=profil.id, cv_hash=cv_hash.vaerdi, tidspunkt=tidspunkt)
+        )
+        return profil
 
     def kan_matches(self) -> bool:
         """I1: kun aktive profiler må indgå i et match."""
