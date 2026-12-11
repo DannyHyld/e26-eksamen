@@ -75,28 +75,7 @@ class MySQLKonsulentProfilRepository:
             self._slet(profil)
             return
         with transaktion(self._connection) as cursor:
-            ny_version = _opdater_eller_opret(cursor, profil)
-            # Erfaringer er value objects uden egen identitet, så de skrives forfra.
-            cursor.execute(
-                "DELETE FROM kompetenceerfaringer WHERE konsulent_id = %s", (str(profil.id),)
-            )
-            cursor.executemany(
-                "INSERT INTO kompetenceerfaringer (konsulent_id, rolle, rolle_aar, teknologi,"
-                " teknologi_aar, branche, arbejdsform) VALUES (%s, %s, %s, %s, %s, %s, %s)",
-                [
-                    (
-                        str(profil.id),
-                        e.rolle,
-                        e.rolle_aar,
-                        e.teknologi,
-                        e.teknologi_aar,
-                        e.branche,
-                        e.arbejdsform,
-                    )
-                    for e in profil.erfaringer
-                ],
-            )
-            gem_haendelser(cursor, "KonsulentProfil", profil.id, profil.haendelser)
+            ny_version = skriv_profil(cursor, profil)
         profil.version = ny_version
         profil.haendelser.clear()
 
@@ -115,6 +94,35 @@ class MySQLKonsulentProfilRepository:
             cursor.execute("DELETE FROM cv_kilder WHERE konsulent_id = %s", (str(profil.id),))
             gem_haendelser(cursor, "KonsulentProfil", profil.id, profil.haendelser)
         profil.haendelser.clear()
+
+
+def skriv_profil(cursor: DictCursor, profil: KonsulentProfil) -> int:
+    """Skriver profil, erfaringer og hændelser i den transaktion, cursoren hører til.
+
+    Står for sig selv, så CV-indtaget kan skrive profilen og rækken i cv_kilder i samme
+    transaktion. Returnerer den nye version.
+    """
+    ny_version = _opdater_eller_opret(cursor, profil)
+    # Erfaringer er value objects uden egen identitet, så de skrives forfra.
+    cursor.execute("DELETE FROM kompetenceerfaringer WHERE konsulent_id = %s", (str(profil.id),))
+    cursor.executemany(
+        "INSERT INTO kompetenceerfaringer (konsulent_id, rolle, rolle_aar, teknologi,"
+        " teknologi_aar, branche, arbejdsform) VALUES (%s, %s, %s, %s, %s, %s, %s)",
+        [
+            (
+                str(profil.id),
+                e.rolle,
+                e.rolle_aar,
+                e.teknologi,
+                e.teknologi_aar,
+                e.branche,
+                e.arbejdsform,
+            )
+            for e in profil.erfaringer
+        ],
+    )
+    gem_haendelser(cursor, "KonsulentProfil", profil.id, profil.haendelser)
+    return ny_version
 
 
 def _opdater_eller_opret(cursor: DictCursor, profil: KonsulentProfil) -> int:

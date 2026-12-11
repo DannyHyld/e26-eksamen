@@ -1,1 +1,1 @@
-# Use cases, der binder API og domæne sammen. Tom indtil casen er valgt.
+# Use cases, der binder API og domæne sammen.
