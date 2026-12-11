@@ -1,0 +1,18 @@
+Testkonsulent 271
+konsulent271@example.com | +45 00 00 02 71 | Testvej 271, 0000 Testby
+
+Profil
+Testkonsulent 271 er dataingeniør med tre års praktisk erfaring siden 2023. Arbejdet har omfattet praktisk udvikling og vedligeholdelse af datapipelines, datamodeller og adgangsintegrationer i både energisektoren og medicinalbranchen (pharma).
+
+Udvalgte opgaver
+
+Opgave 1: Dataingeniør, energiselskab (2023 til 2026, tre år)
+Gennem alle tre år udviklede, skrev og vedligeholdt Testkonsulent 271 datatransformationer og indlæsningsflows med Python (tre års erfaring) og dbt (tre års erfaring) til behandling af forbrugs- og netdata. I det seneste år, fra 2025 til 2026, kodede og fejlrettede konsulenten desuden forespørgsler og datamodeller i SQL (ét års erfaring) samt byggede og vedligeholdt rapporter og datagrundlag i Power BI (ét års erfaring) i tæt samarbejde med forretningsanalytikere.
+
+Opgave 2: Dataingeniør, medicinalvirksomhed i pharma (etårig opgave inden for perioden 2023 til 2026)
+Som dataingeniør på en tværgående dataplatform i pharma-branchen deltog konsulenten gennem et år i arbejdet med at kode, konfigurere og fejlrette rollebaserede dataadgange og integrationer op mod IAM (ét års erfaring), så analyseholdene fik sikker og sporbar adgang til produktionsdata. Samlet udgør begge spor tre års erfaring som dataingeniør.
+
+Uddannelse, sprog og sikkerhed
+Cand.scient. i datalogi (2023). Kurser i Scrum og agil leverance.
+Sprog: Behersker dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

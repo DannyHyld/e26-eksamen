@@ -1,0 +1,23 @@
+Testkonsulent 080
+Mail: konsulent080@example.com | Telefon: +45 00 00 00 80 | Adresse: Testvej 80, 0000 Testby
+
+OPGAVEKATALOG I DETAILBRANCHEN
+Testkonsulent 080 har arbejdet fjorten år som udvikler i detailbranchen fra 2012 til 2026 med vægt på forretningskritisk kodning, vedligeholdelse og fejlretning i store handels- og logistikmiljøer.
+
+1. Videreudvikling af vareflow og butiksopfyldning (2022 til 2026)
+Programmerede komplekse udvidelser i ABAP, udviklede brugergrænseflader i Fiori og tilpassede centrale moduler i SAP S/4HANA. Samarbejdede tæt med driftsgruppen om fejlretning og opgraderinger i SAP Basis i et agilt Scrum-setup.
+
+2. Konvertering og stabilisering af økonomisystemer (2018 til 2022)
+Kodede tilpasninger og datamigreringsprogrammer i ABAP, byggede nye medarbejderapps i Fiori og vedligeholdt driftskritiske funktioner i SAP S/4HANA og SAP Basis for en større detailkoncern.
+
+3. Modernisering af indkøb og lagerstyring (2014 til 2018)
+Skrev ny funktionalitet i ABAP og indgik fra 2014 i udviklingen på SAP S/4HANA. Fra 2016 omfattede den daglige kodning og fejlretning desuden både Fiori og SAP Basis.
+
+4. Grundlæggende forretningstilpasninger (2012 til 2014)
+Testkonsulent 080 udviklede, testede og fejlrettede rapporter og stamdatarutiner i ABAP i tæt dialog med detailkædens indkøbere.
+
+SAMLET ERFARINGSOVERBLIK
+ABAP: 14 år (2012 til 2026). SAP S/4HANA: 12 år (2014 til 2026). Fiori: 10 år (2016 til 2026). SAP Basis: 10 år (2016 til 2026).
+
+KURSER, SPROG OG SIKKERHEDSGODKENDELSE
+Kurser i Scrum, ITIL og agil test. Sprog: Dansk og engelsk. Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

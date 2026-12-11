@@ -1,0 +1,19 @@
+Testkonsulent 245
+Mail: konsulent245@example.com
+Telefon: +45 00 00 02 45
+Adresse: Testvej 245, 0000 Testby
+
+Nøgledata
+Rolle: IT-projektleder og programleder
+Brancher: Energi (7 år) og bank (2 år)
+Sprog: Dansk og engelsk
+Sikkerhed: Sikkerhedsgodkendt
+
+Sikkerhedsprojekter i energisektoren (2019 til 2026)
+Testkonsulent 245 har i syv år ledet komplekse IT-leverancer og complianceinitiativer i energibranchen med fuldt ansvar for tidsplaner, risikostyring, leverandørkoordinering og økonomi. Fra 2021 til 2026, i alt fem år, styrede konsulenten udrulning og driftsmodning af organisationens SIEM-initiativer på tværs af flere forretningsenheder. Siden 2023 har konsulenten i tre år haft budgetansvar og projektledelse for implementering af krav under NIS2 samt styret et treårigt moderniseringsprojekt inden for IAM med fokus på roller, godkendelsesgange og interessenthåndtering. I de seneste to år fra 2024 til 2026 ledte Testkonsulent 245 desuden certificeringsforløbet omkring ISO 27001, herunder styring af afvigelser, ledelsesrapportering og koordinering af eksterne revisioner.
+
+Tidligere leverancer i banksektoren (2017 til 2019)
+Forud for energisektoren arbejdede konsulenten i to år som projektleder i bankbranchen. Her koordinerede konsulenten flere infrastrukturforløb og var i et år fra 2018 til 2019 ansvarlig for projektstyring, milepæle og interessentkommunikation i forbindelse med indførelsen af en ny driftsplatform baseret på Kubernetes.
+
+Metoder og certificeringer
+Certificeret i PRINCE2 Practitioner, IPMA niveau C og SAFe. Erfaring med både klassisk vandfaldsstyring og agil leverance i regulerede organisationer. Testkonsulent 245 taler og skriver dansk og engelsk flydende og er sikkerhedsgodkendt.

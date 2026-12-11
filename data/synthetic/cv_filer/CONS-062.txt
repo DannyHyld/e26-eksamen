@@ -1,0 +1,10 @@
+Testkonsulent 062
+konsulent062@example.com
++45 00 00 00 62
+Testvej 62, 0000 Testby
+
+Testkonsulent 062 har arbejdet som softwareudvikler i banksektoren i tolv år fra 2014 til 2026. Fokus har fra starten ligget på stabil backendudvikling, datakvalitet og vedligeholdelse af forretningskritiske systemer i tæt samarbejde med både produktchefer og driftspersonale. Gennem alle tolv år siden 2014 har Python været det gennemgående værktøj, hvor konsulenten har skrevet, fejlrettet og vedligeholdt løsninger til rapportering, kontrolkørsler og automatiseret sagsbehandling. Fra 2017 til 2026, svarende til ni år, har arbejdet desuden omfattet udvikling og optimering op mod MySQL i flere større pengeinstitutter.
+
+Siden 2018 har Testkonsulent 062 udvidet sin daglige udviklingspraksis med både Java og .NET, hvilket i dag giver otte års praktisk erfaring med begge platforme frem til 2026. I bankernes udviklingsteams programmerede vedkommende nye beregningsmoduler i .NET, udviklede kernetjenester i Java og fejlrettede integrationer, der udveksler data med MySQL og understøtter daglige forretningsgange i Python. Arbejdet har foregået i tværfaglige Scrum-teams med faste sprintleverancer, kodegennemgang og løbende dialog med forretningsanalytikere om krav og testcases.
+
+På uddannelses- og kursussiden har konsulenten gennemført kurser i Scrum, agil leverance og struktureret testmetodik, som jævnligt bringes i spil ved overdragelse af nye udgivelser til bankernes driftsorganisation. Testkonsulent 062 begår sig sikkert på både dansk og engelsk i skrift og tale, da flere opgaver har involveret internationale udviklingscentre. Konsulenten har ingen sikkerhedsgodkendelse.

@@ -1,0 +1,19 @@
+Testkonsulent 166
+Testvej 166, 0000 Testby | +45 00 00 01 66 | konsulent166@example.com
+
+Sammenfatning
+Systemarkitekt med seks års erfaring i banksektoren fra 2020 til 2026. Testkonsulent 166 bygger bro mellem klassiske bankplatforme og nyere skyløsninger ved at tegne robuste og overskuelige integrations- og driftsarkitekturer.
+
+Tidslinje for arkitekturarbejde
+
+2020 til 2022: Platformsarkitektur i dansk storbank
+Startede som IT-arkitekt på bankens kerneplatform med ansvar for at fastlægge arkitekturprincipper omkring z/OS. Fra 2021 tegnede konsulenten løsninger til gradvis opdeling af ældre forretningsmoduler i COBOL, så nye digitale kanaler kunne tilgå kernefunktioner sikkert og stabilt.
+
+2022 til 2024: Hybrid arkitektur for udlån og betalinger
+Designede fra 2022 en samlet hybrid målarkitektur, der forbandt eksisterende forretningslogik på z/OS og COBOL med nye komponenter i Azure. Fastlagde snitfladekrav, datastrømme og fejlhåndtering på tværs af hovedplatformen og Azure i tæt dialog med forretningsarkitekter og bankens arkitekturudvalg.
+
+2024 til 2026: Videreudvikling af batch- og skyarkitektur
+I de seneste to år har Testkonsulent 166 udvidet arkitekturen med nye mønstre for planlægning og afvikling i JCL på z/OS, samtidig med at løsninger i COBOL og Azure er blevet konsolideret. Samlet erfaring udgør seks år med z/OS, fem år med COBOL, fire år med Azure og to år med JCL.
+
+Kurser, sprog og sikkerhed
+Kurser i TOGAF, SAFe og ITIL. Kommunikerer flydende på dansk og engelsk. Sikkerhedsgodkendt til opgaver med skærpede adgangskrav.

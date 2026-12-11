@@ -1,0 +1,14 @@
+Testkonsulent 175
+E-mail: konsulent175@example.com
+Telefon: +45 00 00 01 75
+Adresse: Testvej 175, 0000 Testby
+
+Testkonsulent 175 er IT-projektleder med tolv års erfaring fra detailbranchen i perioden 2014 til 2026. Rollen har altid været ren ledelse af leverancer, økonomi, tidsplaner og samarbejde mellem butiksorganisation, indkøb og tekniske teams.
+
+Fra 2022 til 2026, i fire år, ledte konsulenten et stort omnichannel-program for en dansk detailkæde. Her havde vedkommende budgetansvar, risikostyring og overordnet koordinering for fire udviklingshold, der leverede nye tjenester i Java, .NET og Flask. I hverdagen styrede Testkonsulent 175 afhængigheder mellem Java-holdet, .NET-leverandørerne og det interne team omkring Flask, planlagde udgivelsesvinduer op mod højsæsoner og forhandlede omfang med styregruppen, når forretningens krav ændrede sig.
+
+Allerede fra 2021 til 2026 har konsulenten desuden gennem fem år styret datakonsolidering og driftsprojekter omkring kundens ordredatabaser i MySQL. Opgaven indebar leverandørstyring, koordinering af vedligeholdelsesvinduer og afstemning af driftskrav til MySQL i samarbejde med økonomi- og logistikchefer, mens de tekniske specialister tog sig af selve implementeringen i MySQL, Java, .NET og Flask.
+
+Tidligere, fra 2014 til 2021, fungerede konsulenten som projektleder på kasseudrulninger, lagerprojekter og leverandørskift i detailhandlen med brug af PRINCE2, Scrum og agil leverance. Har gennemført kurser i forandringsledelse og programstyring.
+
+Arbejder ubesværet på både dansk og engelsk i skrift og tale. Ikke sikkerhedsgodkendt.

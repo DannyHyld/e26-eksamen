@@ -1,0 +1,19 @@
+CV - Eksempel Projektleder 198
+Personlige oplysninger: Eksempel Projektleder 198, født 01.01.1900.
+Adresse: Eksempelvej 198, 0000 Eksempelby.
+Tlf. (+45) 00 00 01 98. Mail: eksempel198@example.org.
+
+Projektleder med tolv års erfaring i energisektoren. Jeg leder dataprojekter om pipelines og rapportering, og jeg fungerer som teknisk sparringspartner for styregrupper. Jeg er vant til Scrum og leverandørstyring. Jeg taler dansk og engelsk. Jeg har sikkerhedsgodkendelse til offentlige miljøer.
+
+Projekter
+2014 - 2018, energiselskab: Datalager og rapporter. Ansvar for plan, økonomi og leverandører. Cirka tre år med SQL.
+2018 - 2022, energiselskab: Flytning af transformationslogikken til dbt. Projektleder for teamet, fem år med dbt i alt.
+2022 - 2026, energikoncern: Nye dashboards i Power BI, som mit team leverede til ledelsen (to år).
+
+Uddannelse: Cand.merc., Scrum Master.
+
+Sådan arbejder jeg
+Jeg sørger for, at styregruppen får et ærligt billede af status og risici, og jeg holder tæt kontakt til både leverandører og interne teams. Jeg forklarer tekniske valg på almindeligt dansk, så beslutningerne kan tages i tide. Leverandørstyring og klare aftaler er noget, jeg lægger stor vægt på.
+
+Kompetencer
+Projektledelse, leverandørstyring, Scrum, SQL, Power BI, dbt

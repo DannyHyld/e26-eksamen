@@ -1,0 +1,18 @@
+Testkonsulent 158
+Mail: konsulent158@example.com
+Telefon: +45 00 00 01 58
+Adresse: Testvej 158, 0000 Testby
+
+HVEM ER KONSULENTEN?
+Testkonsulent 158 er projektleder med ti års erfaring i energisektoren (2016 til 2026). Gennem hele perioden har fokus været at styre komplekse leverancer fra opstart til stabil drift med tydelig opfølgning på budget, tidsplan og risici.
+
+LEDELSESERFARING I ENERGISEKTOREN
+Fra 2016 til 2021 ledte konsulenten flere projekter omkring afregning, målerdata og samarbejde mellem forretningsafdelinger og eksterne leverandører. Fra 2021 flyttede ansvaret over på større tekniske moderniseringsprogrammer i energiselskaber, hvor koordinering af flere parallelle teams stod centralt.
+
+STYRING AF TEKNISKE SPOR
+* Terraform (fem år, 2021 til 2026): Var ansvarlig for planlægning, budget og interessenthåndtering i et femårigt program, hvor infrastrukturteams indførte fælles arbejdsgange omkring Terraform.
+* Docker (tre år, 2023 til 2026): Ledte et treårigt leverancespor med fokus på overgang til pakning af energiselskabets applikationer i Docker, herunder leverandørstyring og godkendelsesporte.
+* AWS og Kubernetes (to år, 2024 til 2026): Koordinerede fra 2024 til 2026 de organisatoriske og tidsmæssige rammer for et program, hvor nye driftsplatforme i AWS og Kubernetes blev klargjort og overdraget til driftsorganisationen.
+
+CERTIFICERINGER OG RAMMER
+Testkonsulent 158 er certificeret i PRINCE2 og ITIL samt vant til SAFe. Taler og skriver dansk og engelsk. Konsulenten er sikkerhedsgodkendt.

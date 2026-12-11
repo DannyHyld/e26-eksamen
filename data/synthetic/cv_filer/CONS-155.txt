@@ -1,0 +1,10 @@
+Testkonsulent 155
+konsulent155@example.com
++45 00 00 01 55
+Testvej 155, 0000 Testby
+
+Gennem fjorten år, fra 2012 til 2026, har Testkonsulent 155 arbejdet som løsningsarkitekt i pharmabranchen med ansvar for virksomhedskritiske forretningssystemer til produktion, logistik og økonomi. Allerede fra 2012 var konsulenten arkitekt for større tilpasninger og integrationsmønstre omkring ABAP, et område hvor konsulenten gennem alle fjorten år har tegnet løsningerne og fastlagt standarder for eksterne og interne teams. Fra 2014 til 2026 designede konsulenten overgangen til og den løbende målarkitektur for SAP S/4HANA i tolv år på tværs af flere produktionsselskaber. Samtidig fastlagde konsulenten gennem elleve år, fra 2015 til 2026, drifts- og landskabsarkitekturen omkring SAP Basis, så opgraderinger, systemkopier og valideringskrav hang sammen med kvalitetssikringen i pharma. Arbejdet er gennemført efter TOGAF og ITIL i tæt samspil med forretningschefer og globale driftsorganisationer.
+
+Inden årene som arkitekt arbejdede Testkonsulent 155 tre år som udvikler i detailhandlen, fra 2009 til 2012. Under disse projekter deltog konsulenten jævnligt i styregruppemøder for at fremlægge fremdrift for butiksledelsen, men selve hverdagen bestod af praktisk softwareudvikling: konsulenten skrev programkode, udviklede nye funktioner til lager- og kassesystemer, vedligeholdt eksisterende moduler og fejlrettede driftsproblemer i tæt samarbejde med øvrige udviklere i Scrum teams. I det sidste år i detailhandlen, fra 2011 til 2012, kodede og vedligeholdt konsulenten tekniske lognings- og kontrolfunktioner, der understøttede virksomhedens certificering inden for ISO 27001.
+
+Testkonsulent 155 taler og skriver dansk og engelsk, har gennemført kurser i TOGAF og agil leverance, og er sikkerhedsgodkendt.

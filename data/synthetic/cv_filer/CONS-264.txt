@@ -1,0 +1,18 @@
+Testkonsulent 264
+Mail: konsulent264@example.com
+Tlf.: +45 00 00 02 64
+Testvej 264, 0000 Testby
+
+Kort introduktion
+Testkonsulent 264 arbejder i krydsfeltet mellem sikkerhedsarkitektur og forretningskrav og har i alt seks års konsulenterfaring fordelt på detailhandlen og banksektoren. Konsulenten trives i omskiftelige miljøer med mange interessenter og kommunikerer ubesværet på både dansk og engelsk. Konsulenten er ikke sikkerhedsgodkendt.
+
+Opgavehistorik
+
+Detailkæde i Danmark, arkitekt gennem fem år (2021 til 2026)
+Fra 2021 til 2026 fungerede Testkonsulent 264 som løsnings- og sikkerhedsarkitekt på tværs af koncernens butiks- og hovedkontorssystemer i detailbranchen. Gennem fire år fra 2022 til 2026 tegnede konsulenten målbilledet og fastlagde de overordnede principper for virksomhedens overgang til Zero Trust, samtidig med at konsulenten i samme fireårige periode designede hele strukturen for adgangsstyring omkring IAM. Fra 2023 til 2026, altså i tre år, var konsulenten arkitekt for det nye overvågningsdesign baseret på SIEM, hvor datastrømme og ansvarsfordeling mellem drift og sikkerhedsteam blev fastlagt. I de seneste to år fra 2024 til 2026 designede konsulenten desuden den tekniske og organisatoriske ramme, som sikrede efterlevelse af NIS2 på tværs af koncernen. Arbejdet skete i tæt samarbejde med forretningen efter TOGAF og SAFe.
+
+Nordisk bank, udvikler i ét år (2020 til 2021)
+Inden skiftet til detailhandlen arbejdede konsulenten et år som udvikler i banksektoren. På opgaven deltog konsulenten jævnligt i styregruppemøder og hjalp med statusoverblik til afdelingsledelsen, mens hovedopgaven i dagligdagen var rent teknisk implementering: vedkommende skrev, programmerede, fejlrettede og vedligeholdt infrastrukturkode i Terraform gennem hele året.
+
+Uddannelse og kurser
+Cand.scient. i datalogi, suppleret med kurser i TOGAF og forretningsdrevet arkitektur.

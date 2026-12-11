@@ -1,0 +1,15 @@
+Testkonsulent 275
+konsulent275@example.com
++45 00 00 02 75
+Testvej 275, 0000 Testby
+
+Baggrund
+Testkonsulent 275 har siden 2013 arbejdet som systemudvikler i den offentlige sektor. Gennem de tretten år frem til 2026 har hverdagen budt på tæt samspil med både forretningsafdelinger, driften og ledelsen. Konsulenten har ofte fungeret som teknisk sparringspartner for projektledelsen, deltog i styregruppemøder omkring større lovændringer og hjalp med at vurdere tidsforbrug for kommende leverancer, men hovedopgaven har hele tiden været praktisk udvikling og direkte kodning i produktionssystemerne.
+
+Arbejde i den offentlige sektor
+Fra 2013 til 2026, gennem alle tretten år, har Testkonsulent 275 programmeret, fejlrettet og vedligeholdt transaktionstunge borger- og skattesystemer baseret på CICS. Opgaverne har spændt fra nyudvikling ved lovændringer til akut fejlretning i spidsbelastningsperioder. I hele den samme trettenårige periode fra 2013 til 2026 skrev, tilrettede og vedligeholdt konsulenten omfattende batchkørsler og driftsafviklinger med JCL, så natlige opdateringer og udvekslinger mellem offentlige registre forløb uden nedetid.
+
+Fra 2015 og frem til i dag i 2026, i alt elleve år, har konsulenten tillige udviklet, fejlrettet og optimeret systemnære komponenter direkte på z/OS. Leverancerne er gennemført i agile teams kombineret med strukturerede driftsprocedurer efter ITIL og Scrum.
+
+Øvrige oplysninger
+Uddannet datamatiker med efteruddannelse i softwarekvalitet og agil leverance. Begår sig sikkert på både dansk og engelsk i skrift og tale. Aktuelt sikkerhedsgodkendt.

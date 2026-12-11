@@ -1,0 +1,24 @@
+Testkonsulent 218
+Adresse: Testvej 218, 0000 Testby
+Telefon: +45 00 00 02 18 | Mail: konsulent218@example.com
+
+Profilresumé
+Systemudvikler med elleve års sammenhængende erfaring fra banksektoren fra 2015 til 2026. Testkonsulent 218 kombinerer dyb praktisk kodning i klassiske stormaskinesystemer med nyere skyudvikling og trives i miljøer, hvor stabilitet, præcision og sporbarhed vægtes højt.
+
+Nøglekompetencer
+* DB2: elleve års kodning og vedligeholdelse (2015 til 2026)
+* z/OS: ti års udvikling og driftstilpasning (2016 til 2026)
+* CICS: ti års transaktionsudvikling og fejlretning (2016 til 2026)
+* JCL: ni års programmering af batchkørsler (2017 til 2026)
+* Azure: to års udvikling af nye integrationstjenester (2024 til 2026)
+
+Udvalgte opgaver i banksektoren
+
+Hybrid kerneplatform i dansk storbank (2024 til 2026)
+Fortsatte udviklingen og vedligeholdelsen af centrale bankfunktioner på z/OS, CICS, JCL og DB2, mens vedkommende samtidig programmerede nye integrationsmoduler i Azure gennem de seneste to år. Opgaverne omfattede kodeændringer ved lovkrav, fejlretning i produktion samt tæt samarbejde med forretningsejere i et SAFe- og Scrum-setup.
+
+Kernebank, betalinger og afvikling (2015 til 2024)
+Testkonsulent 218 startede i 2015 med kodning og optimering mod DB2 til konti og posteringer. Fra 2016 blev opgaverne udvidet med programmering og fejlretning på z/OS og i CICS til online transaktioner, og fra 2017 med opbygning og vedligeholdelse af natlige afviklingskæder i JCL.
+
+Uddannelse, metoder og formelle forhold
+Datamatiker samt kurser i ITIL og agil leverance. Arbejder på dansk og engelsk i skrift og tale. Sikkerhedsgodkendt.

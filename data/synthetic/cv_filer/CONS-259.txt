@@ -1,0 +1,14 @@
+Testkonsulent 259
+Mail: konsulent259@example.com | Telefon: +45 00 00 02 59 | Adresse: Testvej 259, 0000 Testby
+
+Løsningsarkitekt | Bank | SAP Basis | ABAP | Fiori | SAP S/4HANA
+
+Testkonsulent 259 har tre års fokuseret erfaring som løsningsarkitekt i banksektoren fra 2023 til 2026. Arbejdet handler om at fastlægge gennemtænkte tekniske rammer, reducere kompleksitet og skabe klare arkitekturbeslutninger for bankens forretningssystemer.
+
+Fra 2023 til 2026 har Testkonsulent 259 i alle tre år været arkitekt for bankens drifts- og systemlandskab omkring SAP Basis, hvor konsulenten tegnede løsningen for miljøstruktur, opgraderingsstier og adskillelse mellem test og produktion. I samme treårige periode designede konsulenten arkitekturretningslinjer for kundetilpassede udvidelser i ABAP samt fastlagde sammenhængen og brugerrejsearkitekturen for interne sagsbehandlerflader i Fiori.
+
+I det seneste et år fra 2025 til 2026 har Testkonsulent 259 desuden været arkitekt for bankens indledende transitionsdesign mod SAP S/4HANA, herunder afgrænsning af standardfunktionalitet, afhængigheder og overgangsplan i tæt samarbejde med økonomiafdeling og IT-ledelse.
+
+Kurser og metoder: Certificeret i TOGAF og ITIL Foundation med praktisk erfaring i agil leverance og workshops med forretningsinteressenter.
+Sprog: Dansk og engelsk på forhandlingsniveau.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

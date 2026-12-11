@@ -1,0 +1,20 @@
+Testkonsulent 239
+Testvej 239, 0000 Testby
+E-mail: konsulent239@example.com
+Telefon: +45 00 00 02 39
+
+INTRODUKTION
+Testkonsulent 239 er applikationsudvikler med tre års erfaring i detailbranchen fra 2023 til 2026. Fokus ligger på hurtig, gennemtestet udvikling af kundevendte løsninger og interne butiksværktøjer i tæt samarbejde med produktejere og forretning.
+
+KARRIEREFORLØB I DETAILBRANCHEN
+Udvikler, detailvirksomhed (2023 til 2026)
+Har i tre år udviklet, programmeret og vedligeholdt nye funktioner i både Flask og .NET til virksomhedens digitale salgs- og lagerløsninger. Gennem de seneste to år fra 2024 til 2026 har Testkonsulent 239 desuden skrevet databaselogik, vedligeholdt skemaer og fejlrettet ydeevne i MySQL. I det seneste år (2025 til 2026) har konsulenten også kodet og fejlrettet integrationskomponenter i Java. Teamet arbejder efter Scrum med faste kodegennemgange og tæt dialog med butiksdriften.
+
+TEKNISK OVERBLIK
+* Flask: 3 år (2023 til 2026)
+* .NET: 3 år (2023 til 2026)
+* MySQL: 2 år (2024 til 2026)
+* Java: 1 år (2025 til 2026)
+
+UDDANNELSE, SPROG OG GODKENDELSE
+Bachelor i softwareudvikling samt kursus i agil test og Scrum. Behersker dansk og engelsk i både skrift og tale. Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

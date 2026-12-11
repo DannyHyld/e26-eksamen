@@ -1,0 +1,18 @@
+Testkonsulent 149
+Mail: konsulent149@example.com
+Telefon: +45 00 00 01 49
+Adresse: Testvej 149, 0000 Testby
+
+Testkonsulent 149 har gennem femten år, fra 2011 til 2026, arbejdet som projektleder i pharma. Rollen har omfattet både klassisk vandfaldsstyring og agil leverance i store, regulerede organisationer, hvor tæt kontakt til produktion, forskning og ledelse er afgørende.
+
+Rapporteringsprogram og dataplatform i pharma (2021 til 2026)
+De seneste fem år ledte konsulenten et tværgående rapporteringsprogram med fokus på udrulning af Power BI til mere end ti afdelinger i virksomheden. Fra 2023 til 2026 havde Testkonsulent 149 samtidig styringsansvaret for et treårigt leverancespor omkring SQL datagrundlag, hvor tidsplan, leverandørkontrakter og accepttest blev koordineret på tværs af flere teams. I perioden 2024 til 2026 kom to nye delprojekter til, hvor konsulenten styrede tidsplaner og budgetter for analyseinitiativer baseret på Spark og Python. Alle fire spor blev ledet gennem faste styregruppemøder, risikologs og løbende interessenthåndtering uden at projektlederen selv stod for teknisk udvikling.
+
+Forretningskritiske systemudrulninger i pharma (2016 til 2021)
+Var ansvarlig for en række flerårige IT-projekter inden for klinisk opfølgning og dokumentstyring. Ledte projektgrupper på op til tolv medarbejdere og sikrede rettidige overleveringer til driftsorganisationen.
+
+Proces- og leveranceprojekter i pharma (2011 til 2016)
+Koordinerede de første fem år flere mindre og mellemstore opgraderinger i tæt samarbejde med kvalitetssikring og interne brugergrupper.
+
+Certificeringer, sprog og sikkerhed
+PRINCE2 Practitioner, Scrum Master og ITIL kursus. Behersker dansk og engelsk i skrift og tale. Konsulenten er sikkerhedsgodkendt.

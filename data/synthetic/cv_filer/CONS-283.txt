@@ -1,0 +1,19 @@
+Testkonsulent 283
+E-mail: konsulent283@example.com
+Telefon: +45 00 00 02 83
+Adresse: Testvej 283, 0000 Testby
+
+Sikkerhedsspecialist med to års erfaring fra detailbranchen (2024 til 2026). Testkonsulent 283 arbejder med at omsætte krav til tydelige sikkerhedsdesigns, som både forretning og drift kan arbejde efter i en hverdag med mange butikker og eksterne samarbejdspartnere.
+
+Udvalgte opgaver og ansvarsområder
+- Fastlagde over to år en samlet ramme og kontrolstruktur for ISO 27001 hos en landsdækkende detailkæde, herunder risikovurderinger og design af årshjul for opfølgning.
+- Designede i et år løsningsprincipper og organisatorisk model for efterlevelse af NIS2, så ledelsesrapportering og hændelseshåndtering hang sammen med den øvrige styring.
+- Var arkitekt for opsætning og regeldesign i SIEM over et år, med fokus på hvilke hændelser fra detailforretningens systemer der skulle overvåges og eskaleres.
+- Tegnede gennem et år en ny rollemodel og rettighedsstruktur for IAM, så adgange for fastansatte, sæsonmedarbejdere og leverandører blev styret ensartet.
+
+Samarbejde og metode
+I projekterne deltager Testkonsulent 283 i workshops med driftsfolk, compliance-medarbejdere og forretningsenheder. Arbejdet tager afsæt i strukturerede metoder fra ITIL og agil leverance samt en bacheloruddannelse i informationssikkerhed fra 2024.
+
+Praktiske oplysninger
+Sprog: Taler og skriver dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

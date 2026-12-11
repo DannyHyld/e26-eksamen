@@ -1,0 +1,26 @@
+Testkonsulent 140
+E-mail: konsulent140@example.com | Telefon: +45 00 00 01 40
+Adresse: Testvej 140, 0000 Testby
+
+ARKITEKTURPROFIL
+Testkonsulent 140 er en erfaren IT-arkitekt med elleve års erfaring i banksektoren i perioden 2015 til 2026. Konsulenten har gennem hele forløbet designet robuste arkitekturer til banker og finansielle kerneplatforme, hvor krav til oppetid, sporbarhed og forretningskontinuitet er afgørende.
+
+TEKNISK DOMÆNEOVERBLIK
+* COBOL: 11 års arkitekterfaring (2015 til 2026)
+* z/OS: 11 års arkitekterfaring (2015 til 2026)
+* DB2: 11 års arkitekterfaring (2015 til 2026)
+* Azure: 4 års arkitekterfaring (2022 til 2026)
+
+NØGLEPROJEKTER I BANKSEKTOREN
+Større dansk bank, ledende løsningsarkitekt (2022 til 2026)
+Var arkitekt for en hybrid målarkitektur, der koblede bankens eksisterende kernetjenester i COBOL, z/OS og DB2 sammen med nye skymoduler i Azure. Testkonsulent 140 tegnede løsningen, fastlagde integrationsmønstre og udarbejdede beslutningsoplæg til arkitekturrådet og forretningsledelsen.
+
+Nordisk finanskoncern, systemarkitekt (2015 til 2022)
+Designede datamodeller, systemafgrænsninger og afviklingsarkitektur for betalingssystemer og kontoføring baseret på COBOL, z/OS og DB2. Fastlagde tekniske retningslinjer for ydeevne og sikker drift i tæt samarbejde med bankens produktteams.
+
+CERTIFICERINGER
+TOGAF og ITIL samt erfaring med agil leverance i SAFe-rammeværk.
+
+SPROG OG SIKKERHED
+Sprog: Dansk og engelsk flydende i skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

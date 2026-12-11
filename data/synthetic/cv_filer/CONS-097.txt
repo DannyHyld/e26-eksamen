@@ -1,0 +1,15 @@
+Testkonsulent 097
+konsulent097@example.com | +45 00 00 00 97 | Testvej 97, 0000 Testby
+
+KORT OM PROFILEN
+Testkonsulent 097 er senior løsningsarkitekt med seksten års erfaring fra den offentlige sektor, spændende fra 2010 til 2026. Fokus ligger på at tegne langtidsholdbare og gennemskuelige arkitekturer, som lever op til offentlige krav om dokumentation, udbud, tilgængelighed og stabil drift.
+
+ARKITEKTURARBEJDE I DEN OFFENTLIGE SEKTOR
+Gennem alle seksten år siden 2010 har Testkonsulent 097 været arkitekt for cloudbaserede løsninger på AWS hos ministerier, styrelser og fællesoffentlige programmer. Konsulenten har fastlagt konto- og sikkerhedsstrukturer, tegnet integrationsmønstre og udarbejdet beslutningsgrundlag til arkitekturråd og styregrupper.
+
+Fra 2012 til 2026, svarende til fjorten år, har konsulenten designet standardiserede skabeloner og styringsprincipper for infrastruktur i Terraform, så flere leverandørteams kan levere ensartet og reproducerbart. Siden 2013 har arbejdet i tretten år desuden omfattet Docker, hvor konsulenten har fastlagt containerstandarder, afviklingsarkitektur og retningslinjer for driftsoverdragelse efter ITIL og TOGAF. Samarbejdet sker dagligt med projektledere, sikkerhedsansvarlige og forretningsrepræsentanter i både klassiske og agile SAFe-leverancer.
+
+UDDANNELSE OG FORMELLE OPLYSNINGER
+Cand.scient. i datalogi, certificeret i TOGAF og SAFe.
+Sprog: Dansk og engelsk på forhandlingsniveau.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

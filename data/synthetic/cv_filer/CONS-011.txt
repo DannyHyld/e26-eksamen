@@ -1,0 +1,18 @@
+Testkonsulent 011
+Mail: konsulent011@example.com
+Telefon: +45 00 00 00 11
+Adresse: Testvej 11, 0000 Testby
+
+Teknisk profil
+Systemudvikler med ni års erfaring fra den offentlige sektor (2017 til 2026). Testkonsulent 011 arbejder struktureret med vedligeholdelse, fejlretning og nyudvikling i stabile produktionsmiljøer med høje krav til datakvalitet og rettidig kørsel.
+
+Opgavehistorik i den offentlige sektor
+* 2021 til 2026 (fem år), offentlig myndighed: Programmerede, vedligeholdt og fejlrettede batchkørsler i JCL samt online transaktionsprogrammer i CICS på z/OS. Deltog i løbende opgraderinger og koordinerede testforløb med fagkonsulenter og driftsafdeling.
+* 2019 til 2021 (to år), offentlig sagsbehandlingsplatform: Udviklede og skrev nye jobkæder i JCL og vedligeholdt eksisterende applikationer på z/OS og i CICS. Håndterede fejlretning i produktion samt dokumentation af kørselsafhængigheder.
+* 2017 til 2019 (to år), offentlig registerdrift: Skrev og vedligeholdt driftskritiske jobstrømme i JCL (i alt ni års erfaring fra 2017 til 2026) og assisterede ved kvartalsvise ændringsvinduer efter ITIL.
+
+Samlet teknisk erfaring
+JCL: 9 år. CICS: 7 år. z/OS: 7 år.
+
+Kurser og formalia
+Datamatiker med kurser i ITIL og agil leverance. Testkonsulent 011 behersker dansk og engelsk i både skrift og tale og er sikkerhedsgodkendt.

@@ -1,0 +1,16 @@
+Testkonsulent 168
+E-mail: konsulent168@example.com | Tlf.: +45 00 00 01 68 | Testvej 168, 0000 Testby
+
+Rolle og samlet erfaring: Systemudvikler i banksektoren gennem seksten år, fra 2010 til 2026.
+
+Kort profil: Testkonsulent 168 er en driftsvant udvikler med lang praktisk erfaring i at kode, fejlrette og vedligeholde centrale banksystemer. Arbejdsdagen har i mange år været præget af tæt samarbejde med forretningsanalytikere, testere og driftsafdelinger i et reguleret finansielt miljø.
+
+Teknisk erfaring:
+z/OS gennem fjorten år fra 2012 til 2026, med daglig udvikling, fejlfinding og tilpasning på platformen.
+JCL gennem tolv år fra 2014 til 2026, hvor konsulenten har skrevet, vedligeholdt og optimeret omfattende batchforløb til regnskab, bogføring og natlige kørsler.
+CICS gennem tolv år fra 2014 til 2026, med programmering og vedligeholdelse af online transaktioner til filialer og kundeservice.
+
+Opgavehistorik i banksektoren:
+Fra 2014 til 2026 programmerede og fejlrettede Testkonsulent 168 centrale afregnings- og kontoløsninger på z/OS med brug af både CICS til realtidstransaktioner og JCL til natlige batchkørsler. I perioden 2012 til 2014 indgik konsulenten i et udviklingsteam på z/OS med fokus på stabilisering og fejlretning, og fra 2010 til 2012 bestod arbejdet i vedligeholdelse, test og mindre tilretninger i bankens interne applikationer.
+
+Metoder, sprog og sikkerhed: Erfaring med Scrum, agil leverance og ITIL-ændringshåndtering. Taler og skriver både dansk og engelsk. Ikke sikkerhedsgodkendt.

@@ -1,0 +1,8 @@
+Testkonsulent 022
+konsulent022@example.com | +45 00 00 00 22 | Testvej 22, 0000 Testby
+
+Gennem de seneste tre år, siden 2023, har Testkonsulent 022 arbejdet som informationssikkerhedsspecialist i energisektoren. Fokus har hele vejen igennem været at designe robuste sikkerhedsløsninger og fastlægge klare rammer for kritisk infrastruktur i tæt dialog med forretningsansvarlige, driftsorganisationer og eksterne rådgivere. Arbejdet foregår typisk i iterative forløb inspireret af Scrum og ITIL, hvor risikovurderinger hurtigt bliver omsat til praksisnære arkitekturbeslutninger.
+
+I alle tre år fra 2023 til 2026 har Testkonsulent 022 været arkitekt for arbejdet med ISO 27001 hos energiselskaber, herunder design af kontrolkataloger, klassificeringsmodeller og procedurer for løbende auditering. Siden 2024, svarende til to års erfaring, har opgaverne desuden omfattet Zero Trust, hvor konsulenten har tegnet løsningen for strengere adgangsstyring, identitetsverificering og opdeling af følsomme driftszoner. I det seneste år, fra 2025 til 2026, er fokus blevet udvidet til NIS2, hvor rollen har bestået i at fastlægge styringsmodeller, krav til beredskabsplaner og dokumentation over for myndigheder.
+
+Testkonsulent 022 har gennemført efteruddannelse i risikostyring, TOGAF og agil projektstyring og er vant til at formidle komplekse sikkerhedskrav til både tekniske grupper og direktionsniveau. Begge arbejdssprog, dansk og engelsk, beherskes ubesværet i skrift og tale. Konsulenten er sikkerhedsgodkendt.

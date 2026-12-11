@@ -1,0 +1,14 @@
+Testkonsulent 069
+konsulent069@example.com | +45 00 00 00 69 | Testvej 69, 0000 Testby
+
+ERHVERVSERFARING I DETAILHANDLEN
+Gennem tolv år fra 2014 til 2026 har Testkonsulent 069 arbejdet som cloud-ingeniør i detailbranchen, hvor tempoet er højt og nedetid under spidsbelastninger direkte rammer omsætningen. Rollen har gennem hele perioden været teknisk og udførende, med vægt på at skrive konfigurationskode, bygge nye miljøer og fejlrette løsninger i produktion.
+
+Fra 2015 til 2026, i alt elleve år, har konsulenten udviklet, vedligeholdt og standardiseret containerbaserede applikationsmiljøer i Docker på tværs af flere webshops og lagersystemer. Siden 2016, svarende til ti års praktisk erfaring, har arbejdet desuden omfattet løbende kodning, udrulning og fejlretning i Azure til både kundevendte platforme og interne driftssystemer. I de seneste otte år fra 2018 til 2026 har opgaverne også dækket AWS, hvor konsulenten kodede automatiserede opsætninger, vedligeholdt netværksregler og fejlrettede driftskritiske tjenester for nordiske detailkæder.
+
+Samarbejdet er foregået i tværfaglige teams sammen med forretningsansvarlige, produktledere og eksterne leverandører.
+
+BAGGRUND, KURSER OG RAMMER
+Uddannet inden for it og infrastruktur med efterfølgende kurser i ITIL, Scrum og agil leverancestyring. Vant til at dokumentere løsninger og indgå i vagt- og overdragelsesforløb.
+Sprog: Dansk og engelsk i både skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

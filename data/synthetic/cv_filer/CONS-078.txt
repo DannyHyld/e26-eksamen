@@ -1,0 +1,17 @@
+Testkonsulent 078
+Testvej 78, 0000 Testby | +45 00 00 00 78 | konsulent078@example.com
+
+Arkitekt med tolv års erfaring fra den offentlige sektor (2014 til 2026). Testkonsulent 078 har gennem hele perioden hjulpet styrelser og kommunale fællesskaber med at designe robuste løsninger, der forener gennemprøvede kernesystemer med moderne cloud-arkitektur.
+
+KERNEPLATFORM OG TRANSAKTIONSARKITEKTUR
+Gennem størstedelen af karrieren i det offentlige har opgaven været at tegne løsninger og fastlægge arkitekturprincipper for samfundskritiske registre og udbetalingssystemer. Det dækker elleve års erfaring (2015 til 2026) som arkitekt for både CICS og DB2, hvor konsulenten udarbejdede transaktionsmønstre, datamodeller og driftsretningslinjer. Siden 2017, i alt ni år, har konsulenten desuden designet programstrukturer og snitflader omkring COBOL, og fra 2018 til 2026, svarende til otte år, fastlagt tekniske målarkitekturer på z/OS.
+
+MODERNISERING OG HYBRID ARKITEKTUR
+I de seneste fire år fra 2022 til 2026 har Testkonsulent 078 været arkitekt for trinvis kobling mellem eksisterende offentlige kernesystemer og nye digitale tjenester i Azure. Arbejdet har sikret klare grænseflader, sikker adgangsstyring og realistiske overgangsplaner i dialog med forretning og ledelse.
+
+ARBEJDSFORM OG UDDANNELSE
+Certificeret i TOGAF og SAFe samt efteruddannelse i ITIL og offentlig it-styring.
+
+SPROG OG GODKENDELSE
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

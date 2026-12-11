@@ -1,0 +1,19 @@
+Testkonsulent 026
+Mail: konsulent026@example.com | Tlf.: +45 00 00 00 26 | Adresse: Testvej 26, 0000 Testby
+
+PROFILKORT
+- Rolle: IT-arkitekt med fem års erfaring i banksektoren.
+- Hovedfokus: Design af sammenhængende løsninger mellem centrale banksystemer og nyere platforme.
+- Sprog: Dansk.
+- Sikkerhed: Sikkerhedsgodkendt.
+
+ERFARING I BANKSEKTOREN
+Testkonsulent 026 har i fem år arbejdet som arkitekt i finansielle virksomheder og har gennem hele perioden fastlagt løsningsdesigns på z/OS. Opgaverne har handlet om at sikre høj oppetid, tydelig dokumentation og gnidningsfri overlevering til drift og udviklingsteams.
+
+Udvalgte indsatsområder uden faste årstal:
+- Kernesystemer (fem år): Var arkitekt for kapacitets- og integrationsdesign på z/OS i tæt samarbejde med driftsansvarlige og forretningsanalytikere.
+- Betalings- og kontoløsninger (tre år): Designede datastrukturer og adgangsmønstre omkring DB2 samt fastlagde grænseflader for eksisterende moduler baseret på COBOL.
+- Modernisering af bankplatform (tre år): Tegnede løsningen for samspillet mellem centrale funktioner og nye services på Azure, så banken kunne udrulle ændringer i mindre trin med lav driftsrisiko.
+
+METODER OG KURSER
+Testkonsulent 026 arbejder struktureret efter TOGAF, ITIL og agil leverance. Har gennemført kurser i forretningsarkitektur og risikostyring i den finansielle sektor. Vant til at holde arkitekturgennemgange for både teknikere og ledelse på dansk.

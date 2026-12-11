@@ -1,0 +1,17 @@
+Testkonsulent 099
+konsulent099@example.com
++45 00 00 00 99
+Testvej 99, 0000 Testby
+
+PROFIL
+Dataudvikler og dataingeniør med tre års praktisk erfaring i detailbranchen siden 2023. Testkonsulent 099 arbejder tæt sammen med indkøb, lager og e-handel om at omsætte rå salgsdata til pålidelige datagrundlag i daglig drift.
+
+ERFARING FRA DETAILHANDLEN
+I de seneste to år har Testkonsulent 099 udviklet, vedligeholdt og fejlrettet forespørgsler, tabeller og datamodeller i SQL til opfølgning på butikssalg og lagerbeholdning. Over de samme to år har konsulenten skrevet modulære transformationer, datakvalitetstests og dokumentation i dbt, så forretningens nøgletal opdateres stabilt hver morgen.
+
+I det seneste år har opgaverne desuden omfattet praktisk programmering i Python, hvor vedkommende har skrevet og fejlrettet scripts til datarensning og automatisk indlæsning fra leverandørfiler. Det første af de tre år i branchen gik med grundlæggende dataforberedelse, kvalitetssikring, test og samarbejde med forretningsanalytikere i et agilt Scrum-team.
+
+UDDANNELSE OG FORMALIA
+Professionsbachelor i dataanalyse og softwareudvikling med kurser i agil leverance og datakvalitet.
+Sprog: Dansk i skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

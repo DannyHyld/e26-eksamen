@@ -1,0 +1,10 @@
+Testkonsulent 031
+Mail: konsulent031@example.com | Telefon: +45 00 00 00 31 | Adresse: Testvej 31, 0000 Testby
+
+Testkonsulent 031 har i syv år, fra 2019 til 2026, arbejdet som systemudvikler i den offentlige sektor med fokus på driftskritiske borger- og ydelsessystemer. Arbejdet har foregået i tæt samspil med sagsbehandlere, forretningskonsulenter og testkoordinatorer i faste Scrum-teams, hvor stabil drift og korrekt lovgivningsunderstøttelse har haft højeste prioritet.
+
+Fra 2020 til 2026, svarende til seks års praktisk erfaring, har konsulenten udviklet, vedligeholdt og fejlrettet systemkomponenter på z/OS. En central del af opgaverne har i fem år, fra 2021 til 2026, været at programmere og optimere databaseadgang og tabeller i DB2, så store datamængder kan behandles hurtigt og fejlfrit ved lovændringer og årsafslutninger.
+
+Siden 2023 har Testkonsulent 031 desuden haft tre års hands-on udviklingserfaring med både COBOL og JCL. I det daglige har arbejdet omfattet at skrive nye beregningsprogrammer i COBOL, opbygge og rette natlige jobkørsler i JCL samt gennemføre systematisk fejlretning og dokumentation efter ITIL-principper. Konsulenten har løbende opdateret sine færdigheder gennem kurser i agil leverance og offentlig systemforvaltning.
+
+Arbejdssproget er dansk i både skrift og tale. Testkonsulent 031 er sikkerhedsgodkendt.

@@ -1,0 +1,15 @@
+Testkonsulent 115
+Testvej 115, 0000 Testby | +45 00 00 01 15 | konsulent115@example.com
+
+Testkonsulent 115 har i otte år, fra 2018 til 2026, været projektleder i detailhandlen med særligt ansvar for komplekse infrastruktur- og platformsskift. Gennem alle opgaver har rollen været rent ledelsesmæssig med fokus på tidsplaner, budgetansvar, risikostyring og koordination af udviklings- og driftsteams.
+
+Projektstyring af Docker- og containerprogrammer (5 år, 2021 til 2026)
+Ledte gennem fem år detailkædens overgang til Docker på tværs af lager, webshop og butikssystemer. Testkonsulent 115 styrede leveranceplanen for Docker-migreringen, koordinerede afhængigheder mellem seks Scrum-teams og rapporterede fremdrift for Docker-initiativerne til topledelsen. Alle tekniske opgaver i Docker blev løst af ingeniørerne, mens projektlederen sikrede økonomi, bemanding og forretningsaccept.
+
+Koordinering af Terraform-leverancer (3 år, 2022 til 2025)
+Var i tre år ansvarlig for styring og budgetopfølgning på et program, hvor infrastrukturen blev standardiseret med Terraform. Koordinerede leverandører, faciliterede risikoworkshops for Terraform-udrulningen og sikrede, at Terraform-milepælene fulgte kædens sæsonkalender.
+
+Ledelse af AWS-flytning (2 år, 2024 til 2026)
+Styrede i to år et strategisk projekt for flytning af detailkædens salgsplatform til AWS. Havde kontrakt- og budgetansvar over for AWS-partnere, koordinerede beredskabsplaner for AWS-skiftet og stod for den samlede interessenthåndtering. I perioden 2018 til 2021 ledte vedkommende desuden generelle butiks- og forsyningsprojekter i samme detailkoncern.
+
+Certificeret i PRINCE2 og SAFe. Taler og skriver flydende dansk og engelsk. Ikke sikkerhedsgodkendt.

@@ -1,0 +1,24 @@
+Testkonsulent 065
+Testvej 65, 0000 Testby | +45 00 00 00 65 | konsulent065@example.com
+
+OVERBLIK
+Senior IT-arkitekt med seksten års erfaring fra energisektoren (2010 til 2026) kombineret med to års tidlig udviklererfaring fra den offentlige sektor (2008 til 2010). Testkonsulent 065 er sikkerhedsgodkendt og vant til at arbejde på både dansk og engelsk i komplekse tekniske miljøer.
+
+KARRIEREFORLØB
+
+Løsningsarkitekt, energisektoren (2010 til 2026)
+I seksten år har Testkonsulent 065 haft rollen som arkitekt for centrale it-platforme hos danske og internationale energiselskaber.
+* Fastlagde fra 2013 til 2026 (tretten år) arkitekturprincipper og standardmønstre for infrastruktur som kode baseret på Terraform.
+* Tegnede fra 2013 til 2026 (tretten år) containerplatforme og skalerbare driftsmiljøer med Kubernetes.
+* Designede fra 2014 til 2026 (tolv år) virksomhedsdækkende cloud-landskaber og landingszoner i Azure.
+* Udarbejdede løsningsbeskrivelser og beslutningsoplæg til arkitekturboards samt sparrede med forretningsenheder under SAFe og TOGAF.
+
+Systemudvikler, offentlig sektor (2008 til 2010)
+Arbejdede i to år som udvikler i en offentlig it-organisation, hvor opgaverne omfattede kodning og vedligeholdelse af brugerstyring og interne moduler. Heraf kodede og fejlrettede konsulenten løsninger inden for IAM i et år (2009 til 2010) i et tværfagligt driftsteam.
+
+CERTIFICERINGER OG METODER
+TOGAF Certified, SAFe Architect samt kursus i ITIL og agil porteføljestyring.
+
+FAKTABOKS
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Aktiv sikkerhedsgodkendelse.

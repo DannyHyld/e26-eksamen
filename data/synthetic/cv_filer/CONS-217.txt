@@ -1,0 +1,19 @@
+Testkonsulent 217
+Mail: konsulent217@example.com | Telefon: +45 00 00 02 17 | Adresse: Testvej 217, 0000 Testby
+
+Projektleder til offentlige IT-leverancer
+Testkonsulent 217 har seks års erfaring som IT-projektleder i den offentlige sektor. Opgaverne har omfattet styring af både nyudvikling og videreudvikling af fagsystemer, hvor klare milepæle, stram økonomistyring og god kontakt til både styregrupper og udviklingsteams er afgørende for leverancen.
+
+Ledelsesopgaver fordelt på teknologiområder
+
+Styring af Java-baserede fagsystemer (fire års erfaring)
+Ledte leveranceteams og eksterne samarbejdspartnere på større offentlige sagsbehandlingssystemer bygget på Java. Havde budgetansvar, udarbejdede risikovurderinger og koordinerede accepttest sammen med sagsbehandlere og jurister.
+
+Koordinering af Python-leverancer (tre års erfaring)
+Var ansvarlig for planlægning, fremdrift og kvalitetssikring på offentlige delprojekter med Python til databehandling og automatisering af arbejdsgange. Sikrede tydelige kravspecifikationer og faste statusmøder med forretningsejere.
+
+Ledelse af webprojekter med Flask (to års erfaring)
+Styrede udviklingsforløb og leverandøraftaler for mindre borger- og medarbejdervendte selvbetjeningsløsninger i Flask. Arbejdet foregik i korte sprint efter Scrum og agil leverance, hvor Testkonsulent 217 stod for prioritering, tidsplan og overdragelse til drift efter ITIL.
+
+Formelle rammer
+Certificeret i PRINCE2 og Scrum. Uddannet cand.scient.pol. med efteruddannelse i IT-projektledelse. Behersker dansk og engelsk flydende. Ingen sikkerhedsgodkendelse.

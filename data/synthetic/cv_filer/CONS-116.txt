@@ -1,0 +1,16 @@
+Testkonsulent 116
+Mail: konsulent116@example.com | Telefon: +45 00 00 01 16 | Adresse: Testvej 116, 0000 Testby
+
+UDVALGTE TEKNISKE LEVERANCER I BANKSEKTOREN (14 ÅR, 2012 TIL 2026)
+Datawarehouse og kerneforespørgsler (14 år): Har siden 2012 skrevet, optimeret og vedligeholdt forretningslogik og komplekse datatræk i SQL på tværs af regnskab, kredit og tilsynsindberetning.
+Transformationslag (13 år): Udviklede, vedligeholdt og fejlrettede fra 2013 til 2026 modulære datamodeller og tests i dbt, så bankens analytikere fik dokumenterede og ensartede datagrundlag.
+Ledelsesrapportering (13 år): Programmerede og vedligeholdt gennem tretten år semantiske modeller og rapporter i Power BI til direktion, økonomi og risikostyring.
+Storskala databehandling (10 år): Har i ti år, fra 2016 til 2026, udviklet og fejlrettet batch- og datapipelines i Spark til beregning af risikotal og kundeadfærd.
+
+PROFIL OG ARBEJDSFORM
+Testkonsulent 116 er en erfaren dataingeniør, der gennem fjorten år i banksektoren har haft hænderne dybt i koden og datagrundlaget. Arbejdet foregår i tæt samarbejde med forretningsanalytikere, controllere og øvrige udviklere i agile Scrum-teams, hvor kodekvalitet, gennemsigtighed og stabil natlig drift står centralt. Testkonsulent 116 bidrager desuden med sparring ved datamodellering og fejlfinding i produktion.
+
+BAGGRUND, SPROG OG GODKENDELSE
+Cand.scient. i datalogi samt kurser i agil leverance og finansiel rapportering.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

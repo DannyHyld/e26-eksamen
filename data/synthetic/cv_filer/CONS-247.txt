@@ -1,0 +1,16 @@
+Testkonsulent 247
+konsulent247@example.com
++45 00 00 02 47
+Testvej 247, 0000 Testby
+
+Ledelsesprofil
+Testkonsulent 247 er IT-projektleder med ti års erfaring i banksektoren fra 2016 til 2026. Konsulenten har speciale i at lede forretningskritiske moderniseringsprojekter med mange afhængigheder, stramme myndighedsfrister og tydeligt budgetansvar. Gennem hele karrieren har fokus været på styring, risikohåndtering, leverandørkontrakter og rapportering til styregrupper.
+
+Styrede programmer og tekniske domæner i bankbranchen
+* Kernebank og forretningslogik (2021 til 2026, fem år): Ledte større forandringsprojekter med omfattende ændringer i COBOL. Havde ansvar for tidsplan, ressourceallokering, testkoordinering og løbende afstemning med bankens forretningsområder.
+* Transaktionsafvikling (2021 til 2026, fem år): Var ansvarlig for leveranceplanlægning og fremdriftsstyring på projekter omkring CICS, herunder koordinering af produktionssætninger i weekender og beredskabsplaner.
+* Datamigrering og opgradering (2024 til 2026, to år): Styrede et tværgående projektforløb rettet mod omlægning og oprydning i DB2. Koordinerede afhængigheder mellem driftsorganisation, forretning og eksterne konsulenter.
+* Batchafvikling (2024 til 2026, to år): Ledte planlægningen og gennemsigtigheden omkring produktionskørsler og omlægning af jobkæder i JCL i samarbejde med driftschefer.
+
+Metoder, sprog og godkendelse
+Testkonsulent 247 er certificeret i PRINCE2, ITIL og SAFe og har gennemført flere interne lederkurser i konflikthåndtering og forretningsstyring. Sprog: Dansk og engelsk på højt niveau i både skrift og tale. Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

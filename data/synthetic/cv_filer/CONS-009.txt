@@ -1,0 +1,18 @@
+Testkonsulent 009
+Adresse: Testvej 9, 0000 Testby | Tlf.: +45 00 00 00 09 | Mail: konsulent009@example.com
+
+Ledelsesprofil
+Erfaren it-projektleder med seksten års erfaring fra medicinalbranchen. Testkonsulent 009 er vant til at styre komplekse leverancer i et reguleret miljø med skarpe krav til dokumentation, kvalitet og tidsplaner.
+
+Større programmer i medicinalindustrien (2010 til 2026)
+Gennem seksten år i pharmasektoren har konsulenten haft ansvaret for projektstyring, leverandørkoordinering, risikohåndtering og budgetansvar på tværs af produktion, kvalitet og økonomi.
+* Modernisering af kernesystemer: I fire år (2022 til 2026) ledte Testkonsulent 009 udrulningen af SAP S/4HANA og koordinerede forretningsrepræsentanter, testledere og eksterne leverandører frem mod idriftsættelse.
+* Brugerflader og selvbetjening: Gennem fire år styrede konsulenten flere delprojekter med fokus på udrulning af Fiori, hvor fokus lå på træning, interessenthåndtering og godkendelsesforløb.
+* Teknisk opgradering og tilpasninger: I fem år var konsulenten ansvarlig for planer, ressourcer og økonomi i projekter omkring SAP Basis, og gennem fem år ledte vedkommende leverancer med tilretninger i ABAP med fuldt budgetansvar og styregrupperapportering.
+
+Styringsmetoder og uddannelse
+Cand.merc. i projektledelse. Certificeret i PRINCE2 Practitioner, SAFe og ITIL.
+
+Sprog og status
+Arbejdssprog: Dansk.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

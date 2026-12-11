@@ -1,0 +1,14 @@
+Testkonsulent 213
+Mail: konsulent213@example.com | Telefon: +45 00 00 02 13 | Adresse: Testvej 213, 0000 Testby
+
+Testkonsulent 213 har gennem ti år fra 2016 til 2026 fungeret som løsnings- og cloud-arkitekt i detailhandlen. Arbejdet har været centreret om at fastlægge tekniske målbilleder for store butikskæder og handelsvirksomheder, hvor stabil drift i spidsbelastningsperioder skal gå hånd i hånd med kontrollerede driftsomkostninger. Dialogen med både forretningsledelse og tekniske leveranceteams har været en central del af hverdagen, struktureret gennem TOGAF, SAFe og løbende arkitekturråd.
+
+Siden 2016 har konsulenten i alle ti år været arkitekt for løsninger på både Azure og AWS samt fastlagt standarder og referencearkitekturer for automatiseret miljøetablering med Terraform. Det har gjort detailvirksomhederne i stand til at rulle nye markeder og salgskanaler ud efter ensartede skabeloner med klar styring af sikkerhed, netværksopdeling og driftsansvar. Løsningerne blev tegnet med tydelige grænseflader til både indkøbs-, lager- og kassesystemer.
+
+Fra 2020 til 2026 har Testkonsulent 213 desuden i seks år designet containerstrategier og applikationsmønstre baseret på Docker. Her blev ældre monopollignende butiksløsninger opdelt i mindre, udskiftelige tjenester, som leveranceteams kunne idriftsætte uafhængigt af hinanden efter ITIL-principper for ændringsstyring. Samarbejdet med forretningen fokuserede på at omsætte forretningsmål til konkrete arkitekturprincipper og beslutningsgrundlag.
+
+Faktaboks
+Rolle: Arkitekt (ti år i detailhandlen)
+Teknologier: Azure (ti år), Terraform (ti år), AWS (ti år), Docker (seks år)
+Sprog: Dansk
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt

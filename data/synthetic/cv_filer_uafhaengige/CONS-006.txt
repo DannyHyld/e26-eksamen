@@ -1,0 +1,28 @@
+CURRICULUM VITAE
+Test Testesen
+Testvej 6, 0000 Testby
+Tlf. +45 00000006 | testesen.006@example.com
+
+Mainframeudvikler i banksektoren
+
+Jeg er Test Testesen og har arbejdet med mainframe i ni år, hele tiden i og omkring banker. Jeg kan lide at sidde med koden selv: skrive moduler, teste dem og rette fejl, når de dukker op i drift. Jeg arbejder struktureret og plejer at køre mine opgaver på et Kanban-board.
+
+PROJEKTER
+2017 - 2020  Stor dansk bank, kontoafstemning
+Udvikling og vedligehold af transaktioner i CICS og COBOL på z/OS. Skrev og testede nye programmer, rettede fejl fra produktion.
+
+2020 - 2023  Pengeinstitut, betalingsmodul
+Videreudvikling af COBOL-programmer og CICS-skærmbilleder. Gennemgik andres kode og skrev testcases.
+
+2021 - nu  Bank, migrering af dele af flowet
+Opbygning af en lille brik på Azure, der henter udtræk fra mainframen. Mit første møde med cloud.
+
+KOMPETENCER
+Mainframe, CICS, z/OS, COBOL, Kanban, fejlfinding
+
+UDDANNELSE
+Datamatiker, 2016
+
+Sprog: dansk. Jeg har ingen sikkerhedsgodkendelse i øjeblikket.
+
+Test Testesen

@@ -1,0 +1,19 @@
+Testkonsulent 106
+Mail: konsulent106@example.com | Telefon: +45 00 00 01 06 | Adresse: Testvej 106, 0000 Testby
+
+RESUMÉ
+Løsningsarkitekt med fire års målrettet erfaring i banksektoren fra 2022 til 2026. Testkonsulent 106 rådgiver ledelse og projekter om sammenhængende applikationslandskaber, standardisering og tekniske overgange uden at miste grebet om forretningens driftskrav.
+
+DOKUMENTERET ARKITEKTURERFARING
+Periode: 2022 til 2026 (4 år) | Branche: Bank | Rolle: Arkitekt
+SAP S/4HANA (4 år): Var arkitekt for overgangen fra ældre økonomisystemer til en samlet kerneplatform. Fastlagde integrationsprincipper og tegnede løsningen på tværs af regnskab og controlling.
+SAP Basis (4 år): Designede driftsarkitektur, miljøstrategi og opgraderingsplaner for landskabet samt fastlagde retningslinjer for overvågning og beredskab.
+Fiori (2 år, 2024 til 2026): Tegnede løsningen for brugervendte selvbetjeningsflader, fastlagde rolle- og adgangsstrukturer og afstemte designet med bankens forretningsenheder.
+
+METODER OG SAMARBEJDE
+Testkonsulent 106 arbejder efter TOGAF og ITIL i tæt samspil med projektledere, forretningsanalytikere og leverandører. Er vant til at præsentere arkitekturbeslutninger i arkitekturråd, udarbejde beslutningsoplæg og sikre sporbarhed i dokumentationen. Har desuden gennemført kurser i agil leverance og risikostyring i den finansielle sektor.
+
+UDDANNELSE OG PRAKTISKE FORHOLD
+Cand.it. i forretningsorienteret IT-arkitektur.
+Sprog: Dansk.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

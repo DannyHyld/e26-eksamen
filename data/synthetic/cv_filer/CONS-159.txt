@@ -1,0 +1,8 @@
+Testkonsulent 159
+Testvej 159, 0000 Testby | +45 00 00 01 59 | konsulent159@example.com
+
+Testkonsulent 159 har arbejdet som dataingeniør i banksektoren i tretten år, fra 2013 til 2026. Gennem hele karrieren har arbejdet været forankret i daglig programmering, vedligeholdelse og fejlretning af bankens dataplatforme, så risikostyring, finansafdeling og kundevendte enheder har kunnet regne med rettidige og ensartede tal.
+
+Helt fra begyndelsen i 2013 og frem til 2026 har dbt været en fast del af værktøjskassen, hvilket giver tretten års praktisk erfaring med at udvikle transformationsmodeller, opbygge test på datakvalitet og vedligeholde afhængigheder mellem datatabeller. Året efter, fra 2014 til 2026, kom Spark ind i opgaverne. Over de tolv år har Testkonsulent 159 programmeret og optimeret store datakørsler i Spark, der behandler daglige transaktionsmængder, samt fejlrettet flaskehalse ved måneds- og årsafslutninger. Fra 2016 til 2026, altså i ti år, har konsulenten samtidig udviklet og vedligeholdt datamodeller og rapporter i Power BI til både bankens ledelse og forretningsanalytikere.
+
+Samarbejdet i banken har gennem årene foregået i tværfaglige Scrum teams sammen med produktejere, analytikere og driftsansvarlige. Konsulenten har taget kurser i Scrum, agil leverance og datastyring i finansielle virksomheder. Arbejdssprogene er dansk og engelsk i skrift og tale, og konsulenten er sikkerhedsgodkendt.

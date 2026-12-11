@@ -1,0 +1,20 @@
+Testkonsulent 136
+Mail: konsulent136@example.com | Tlf.: +45 00 00 01 36 | Testvej 136, 0000 Testby
+
+PROFIL
+Softwareudvikler med solid erfaring fra både banksektoren og den offentlige sektor. Testkonsulent 136 har gennem syv år kodet, vedligeholdt og fejlrettet forretningskritiske løsninger i tæt samarbejde med forretning og drift.
+
+BANKSEKTOREN (2021 TIL 2026, 5 ÅR SOM UDVIKLER)
+* Skrev, opdaterede og fejlrettede kerneprogrammer i COBOL i fem år (2021 til 2026) til konto- og betalingssystemer.
+* Udviklede og vedligeholdt batchkørsler og jobkontrol i JCL i fem år (2021 til 2026).
+* Programmerede og tilpassede onlinetransaktioner i CICS i fire år (siden 2022).
+* Kodede nye integrationstjenester og driftskomponenter i Azure i fire år (siden 2022) for at koble bankens kernesystemer sammen med nyere digitale kanaler.
+* Arbejdede det seneste år (2025 til 2026) med kodning, systemtilpasning og fejlfinding direkte på z/OS.
+
+DEN OFFENTLIGE SEKTOR (2019 TIL 2021, 2 ÅR SOM UDVIKLER)
+* Ansat som udvikler i to år hos en offentlig myndighed, hvor Testkonsulent 136 programmerede tilpasninger, udtræk og fejlrettelser i ABAP til sags- og økonomistyring.
+
+UDDANNELSE, METODER OG FORMALIA
+Kurser i Scrum, ITIL og agil leverance. Vant til at arbejde i tværfaglige produktteams.
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

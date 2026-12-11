@@ -1,0 +1,16 @@
+Testkonsulent 090
+konsulent090@example.com | +45 00 00 00 90 | Testvej 90, 0000 Testby
+
+BAGGRUND
+Projektleder med otte års erfaring fra banksektoren fra 2018 til 2026. Testkonsulent 090 har specialiseret sig i at lede forretningskritiske projekter i finansielle institutioner, hvor krav fra tilsyn, sikkerhed og drift skal balanceres mod stramme tidsplaner og faste budgetter.
+
+LEDELSESOPGAVER I BANKSEKTOREN
+* Moderne transaktions- og kernebankprogram (2022 til 2026): Ledte et fireårigt opgraderings- og stabiliseringsprogram omkring CICS og COBOL. Havde fuldt budgetansvar, koordinerede fire udviklingsteams og rapporterede månedligt til bankens styregruppe.
+* Datamigrering og myndighedsrapportering (2020 til 2024): Styrede gennem fire år leverancer på DB2 med fokus på risikostyring, testplaner, leverandøropfølgning og godkendelse fra compliance og revision.
+* Batchoptimering og driftsplanlægning (2022 til 2024): Var ansvarlig for et toårigt initiativ omkring JCL, hvor Testkonsulent 090 koordinerede omlægning af natkørsler sammen med driftsafdelingen og sikrede gnidningsfri overdragelse uden nedetid.
+* Tværgående bankprojekter (2018 til 2020): Ledte mindre forretnings- og complianceprojekter, udarbejdede beslutningsoplæg og etablerede faste styringsmodeller.
+
+METODER OG FORMELLE KRAV
+Certificeret i PRINCE2, SAFe og ITIL. Uddannet cand.merc.
+Sprog: Dansk på modersmålsniveau.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

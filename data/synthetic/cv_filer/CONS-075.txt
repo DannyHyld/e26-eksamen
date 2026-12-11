@@ -1,0 +1,13 @@
+Testkonsulent 075
+konsulent075@example.com | +45 00 00 00 75 | Testvej 75, 0000 Testby
+
+PROJEKTOVERSIGT
+
+Ny handels- og ordrearkitektur for nordisk detailkæde (2020 til 2026)
+Som hovedarkitekt i detailbranchen tegnede Testkonsulent 075 løsningen for en sammenhængende ordreplatform, der samlede fysiske butikker og digital handel. Konsulenten var arkitekt for kernetjenester i Java og fastlagde de tekniske rammer for mindre delsystemer baseret på Flask og Python samt den overordnede datamodel i MySQL. Undervejs afholdt vedkommende løbende workshops med indkøbs- og butiksledelse og deltog i faste driftsmøder for at følge op på stabilitet og skalerbarhed, mens hovedopgaven hele vejen var at designe arkitekturen og træffe tekniske retningsvalg.
+
+Opbygning af lager- og prissætningsplatform i detailhandlen (2014 til 2020)
+I de første seks år som arkitekt i detailsektoren designede Testkonsulent 075 virksomhedens centrale datastrukturer i MySQL fra 2014, hvilket i dag udgør tolv års samlet arkitekterfaring med MySQL. Fra 2015 fastlagde vedkommende arkitekturen for interne tjenester i Flask og Python (elleve års erfaring frem til 2026), og fra 2017 tegnede konsulenten løsninger i Java (ni års erfaring frem til 2026). Samlet rummer forløbet tolv års uafbrudt arkitekterfaring i detailbranchen.
+
+CERTIFICERINGER, SPROG OG SIKKERHED
+Certificeret i TOGAF og Scrum samt kursus i ITIL. Taler og skriver både dansk og engelsk. Aktivt sikkerhedsgodkendt.

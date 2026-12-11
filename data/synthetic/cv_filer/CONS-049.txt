@@ -1,0 +1,16 @@
+Testkonsulent 049
+konsulent049@example.com | +45 00 00 00 49 | Testvej 49, 0000 Testby
+
+Testkonsulent 049 har ni års praktisk erfaring som dataingeniør i detailhandlen fra 2017 til 2026. Hverdagen handler om at bygge stabile datastrømme, kode transformationer og sikre pålidelige tal til indkøb, lagerstyring og salg i store detailkæder.
+
+Nøgleopgaver i detailbranchen
+* Dataplatform og transformationer (2019 til 2026): Skrev, testede og vedligeholdt i syv år datamodeller og forretningslogik i dbt, så butiks- og salgsdata leveres ensartet til hele organisationen. Fejlrettede datakvalitetsproblemer og indførte faste kontrolrutiner.
+* Databehandling og automatisering (2020 til 2026): Programmerede i seks år indlæsningsrutiner og datavalidering i Python til håndtering af store mængder transaktions- og kampagnedata fra både fysiske butikker og netbutikker.
+* Forespørgsler og databaselag (2018 til 2026): Udviklede og optimerede gennem otte år komplekse datatræk og sammenstillinger i SQL for at nedbringe køretider og understøtte daglig drift i detailhandlen.
+
+Samarbejde og metoder
+Testkonsulent 049 arbejder tæt sammen med forretningsanalytikere og produktejere i Scrum-teams og deltager aktivt i sprintplanlægning og løbende forbedringer. Har taget kurser i agil leverance, datamodellering og Lean.
+
+Praktiske oplysninger
+Sprog: Dansk og engelsk på højt niveau.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

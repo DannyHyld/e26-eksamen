@@ -1,0 +1,14 @@
+Testkonsulent 194
+konsulent194@example.com | +45 00 00 01 94 | Testvej 194, 0000 Testby
+
+Testkonsulent 194 har arbejdet syv år som softwareudvikler i banksektoren fra 2019 til 2026. Hele forløbet har fundet sted i danske pengeinstitutter med fokus på kernebank, betalingsafvikling og modernisering af driftskritiske funktioner. Arbejdet har hele tiden været praktisk udvikling, fejlfinding og vedligeholdelse i tæt samarbejde med driftsafdelinger og forretningskonsulenter.
+
+* 2023 til 2026 (tre år): Udviklede nye integrationer og tjenester i Azure som led i bankens gradvise åbning af kernefunktioner, samtidig med at konsulenten programmerede og fejlrettede onlinetransaktioner i CICS. Sideløbende fortsatte det faste arbejde med udvikling og vedligeholdelse i z/OS, DB2 og JCL.
+* 2019 til 2023 (fire år): Skrev og vedligeholdt natlige afviklingskørsler i JCL, byggede og optimerede databaseløsninger i DB2 og fejlrettede driftskritiske programmer under z/OS. Deltog i løbende opgraderinger og gennemførte systematisk fejlfinding i tæt samspil med bankens testkoordinatorer.
+
+Samlet teknisk erfaringsgrundlag i banksektoren: syv år med z/OS, syv år med DB2, syv år med JCL, tre år med CICS og tre år med Azure.
+
+Fakta om Testkonsulent 194:
+Uddannelse og kurser: Datamatiker, kursus i ITIL-ændringsstyring og agil arbejdsform efter Kanban.
+Sprog: Dansk i skrift og tale.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

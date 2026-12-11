@@ -1,0 +1,17 @@
+Testkonsulent 083
+Mail: konsulent083@example.com
+Tlf.: +45 00 00 00 83
+Adresse: Testvej 83, 0000 Testby
+
+KORT PROFIL
+IT-arkitekt med fire års erfaring i den offentlige sektor siden 2022. Testkonsulent 083 hjælper styrelser og offentlige driftsorganisationer med at binde ældre kernesystemer sammen med moderne platforme, altid gennem klare arkitekturbeslutninger, dokumentation og tæt samarbejde med sagsbehandlere og leverandører.
+
+ERFARING OG OPGAVER I DEN OFFENTLIGE SEKTOR
+2024 til 2026: Løsningsarkitekt på modernisering af offentligt fagsystem. Testkonsulent 083 var arkitekt for snitfladerne mellem eksisterende mainframe-afvikling på z/OS (to års arkitekturerfaring i perioden) og en ny platform i Azure. Samtidig designede konsulenten afviklingsmønstre for CICS og JCL, og i det seneste år (2025 til 2026) tegnede løsningen for udfasning af udvalgte COBOL-moduler i samarbejde med eksterne leverandører.
+
+2022 til 2024: Arkitekt i offentlig it-styrelse. Fastlagde sammenhængende målarkitektur for batch- og transaktionsafvikling med CICS og JCL samt planlagde integrationer mod Azure. Samlet set har konsulenten fire års erfaring som arkitekt med CICS, JCL og Azure i den offentlige sektor (2022 til 2026). Arbejdet fulgte offentlige arkitekturstandarder, TOGAF og ITIL med løbende kvalitetssikring i arkitekturboards.
+
+BAGGRUND, SPROG OG GODKENDELSE
+Uddannet cand.scient. i datalogi med efteruddannelse i TOGAF og offentlig digitalisering.
+Sprog: Dansk og engelsk flydende.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

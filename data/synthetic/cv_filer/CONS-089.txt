@@ -1,0 +1,23 @@
+Testkonsulent 089
+E-mail: konsulent089@example.com
+Tlf.: +45 00 00 00 89
+Adresse: Testvej 89, 0000 Testby
+
+INDLEDNING
+Softwareudvikler med fire års erfaring i banksektoren (2022 til 2026). Testkonsulent 089 trives i krydsfeltet mellem etablerede bankplatforme og nyere miljøer, hvor stabilitet, test og grundig fejlretning er afgørende.
+
+PROJEKTLISTE I BANKSEKTOREN
+
+2025 til 2026: Systemudvikler på transaktions- og kontosystem i dansk bank.
+Testkonsulent 089 udviklede og fejlrettede programmer i CICS (et års praktisk erfaring), vedligeholdt og skrev batchjobs i JCL samt optimerede databasekald i DB2 på z/OS. Parallelt fortsatte vedligeholdelsen af bankens integrationskomponenter i Azure.
+
+2024 til 2025: Udvikler i bankens kernebank-team.
+Programmerede og vedligeholdt kørsler på z/OS (samlet to års erfaring fra 2024 til 2026), skrev jobstrømme i JCL (i alt to år) og fejlrettede forespørgsler og tabelændringer i DB2 (i alt to år). Bidrog til teknisk dokumentation og faste releases efter ITIL.
+
+2022 til 2024: Udvikler på digital kundeløsning i bankbranchen.
+Skrev, vedligeholdt og fejlrettede applikationskomponenter i Azure (samlet tre års erfaring fra 2023 til 2026 efter et indledende år med indkøring, test og vedligeholdelse i bankens udviklingsteam). Samarbejdede dagligt med forretningsanalytikere i Scrum.
+
+UDDANNELSE OG FORMALIA
+Datamatiker samt interne bankkurser i sikker udvikling og ændringsstyring.
+Sprog: Dansk.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

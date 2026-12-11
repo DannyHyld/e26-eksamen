@@ -1,0 +1,18 @@
+CV
+Navn: Test Arkitekt 54
+E-mail: test.arkitekt54@example.com
+Telefon: (+45) 00 00 00 54
+Adresse: Testgade 54, 0000 Testbjerg
+
+Jeg hedder Test Arkitekt 54 og er løsningsarkitekt. De seneste fem år har jeg arbejdet i statslige styrelser med stabile batch- og betalingssystemer. Jeg tager ansvar for arkitekturen, for snitfladerne mellem systemerne og for de tekniske beslutninger undervejs. Jeg kan godt lide DDD og arbejder i SAFe-organisationer. Jeg kommunikerer på dansk. Ingen sikkerhedsgodkendelse lige nu.
+
+2021 - 2026   Styrelse, betalingsplatform
+Arkitekt på et program, der skulle gøre en gammel batchløsning mere robust. Jeg tog beslutninger om, hvordan COBOL-programmer og CICS-transaktioner skulle tale sammen, og hvordan nattens kørsler skulle struktureres.
+Her brugte jeg også JCL og z/OS (cirka et år hver), og i det sidste halve år begyndte vi at flytte dele til Azure.
+
+2022 - 2023   Styrelse, cloud
+Skrev ikke selv koden, men udarbejdede designdokumenter og tegnede snit til Azure (fire år i alt med platformen).
+
+Kompetencer: COBOL (5 år), CICS (3 år), Azure (4 år), JCL, z/OS, DDD, SAFe
+
+Uddannelse: Bachelor i softwareudvikling

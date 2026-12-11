@@ -1,0 +1,17 @@
+Testkonsulent 205
+Mail: konsulent205@example.com | Telefon: +45 00 00 02 05 | Testvej 205, 0000 Testby
+
+Sikkerhedsspecialist med fokus på finansiel sektor
+Testkonsulent 205 har i elleve år fra 2015 til 2026 arbejdet som sikkerhedsspecialist i banksektoren. Arbejdet handler om at tegne og fastlægge holdbare sikkerhedsløsninger, som beskytter kundedata, betalingssystemer og interne arbejdsgange mod cybertrusler. Gennem hele karrieren har fokus været på design, arkitekturprincipper og tæt dialog med risikoafdelinger, compliance og IT-drift.
+
+Overvågning og hændelsesdesign
+Siden 2015 har vedkommende gennem elleve år designet og fastlagt overvågningsmodeller og korrelationsprincipper for SIEM i større danske pengeinstitutter. Testkonsulent 205 var arkitekt for opbygningen af hændelseshåndtering, eskaleringsveje og krav til logindsamling på tværs af forretningskritiske banksystemer.
+
+Identitets- og adgangsstyring
+Gennem ti år fra 2016 til 2026 designede konsulenten løsninger og styringsmodeller inden for IAM. Opgaverne omfattede rollestrukturer, adgangsprincipper med mindst muligt privilegium, livscyklusprocesser for medarbejdere og eksterne samarbejdspartnere samt fastlæggelse af kontrolpunkter til intern revision.
+
+Regulatorisk sikkerhedsdesign
+I syv år fra 2019 til 2026 har arbejdet i høj grad rettet sig mod NIS2, hvor konsulenten tegnede løsninger til risikostyring, leverandørkrav og beredskabsmodeller for bankens kerneområder. Løsningerne blev forankret i eksisterende governance efter ITIL og TOGAF.
+
+Rammer og formalia
+Uddannet datamatiker med efteruddannelse i risikostyring og TOGAF. Arbejdssprog er udelukkende dansk. Konsulenten er sikkerhedsgodkendt.

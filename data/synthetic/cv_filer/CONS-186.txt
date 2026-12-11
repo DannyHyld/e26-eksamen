@@ -1,0 +1,22 @@
+Testkonsulent 186
+konsulent186@example.com
++45 00 00 01 86
+Testvej 186, 0000 Testby
+
+NØGLETAL OG OVERBLIK
+* Rolle: Systemudvikler med 10 års erfaring i detailbranchen (2016 til 2026)
+* CICS: 9 års kodning og vedligeholdelse (2017 til 2026)
+* JCL: 9 års udvikling af batchkørsler (2017 til 2026)
+* DB2: 8 års databaseudvikling og optimering (2018 til 2026)
+* z/OS: 6 års udvikling og fejlretning på platformen (2020 til 2026)
+* Sprog: Dansk og engelsk
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
+
+TRANSAKTIONSSYSTEMER OG BATCHKØRSLER
+Testkonsulent 186 har siden 2016 udviklet driftskritiske løsninger til vareflow, prissætning og butiksafregning i detailhandlen. Fra 2017 har arbejdet i høj grad været rettet mod transaktionshåndtering i CICS samt opbygning og fejlretning af natlige batchforløb i JCL. Fra 2018 blev ansvaret udvidet til at skrive og optimere komplekse databasestrukturer i DB2, så store salgsmængder fra hundredvis af butikker kunne afvikles uden forsinkelser. Siden 2020 har Testkonsulent 186 desuden vedligeholdt og programmeret direkte op mod systemfunktioner under z/OS, herunder fejlfinding ved spidsbelastninger omkring udsalg og højtider.
+
+SAMARBEJDE OG METODE
+Udviklingsarbejdet er udført i tværfaglige teams med forretningskonsulenter, testere og driftsansvarlige. Konsulenten har arbejdet struktureret efter ITIL-ændringsprocesser samt Kanban til løbende vedligeholdelse og fejlretning. Fokus har ligget på gennemskuelig kode, grundig dokumentation og stabil overlevering til drift.
+
+BAGGRUND
+Uddannet datamatiker med efteruddannelseskurser i systemtest, ITIL Foundation og agil teamorganisering. Har arbejdet i internationale detailkoncerner med både dansk og engelsk som dagligt samarbejdssprog. Har ingen sikkerhedsgodkendelse.

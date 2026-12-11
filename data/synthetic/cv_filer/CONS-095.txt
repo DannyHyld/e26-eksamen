@@ -1,0 +1,10 @@
+Testkonsulent 095
+Mail: konsulent095@example.com
+Telefon: +45 00 00 00 95
+Adresse: Testvej 95, 0000 Testby
+
+Testkonsulent 095 har elleve års sammenhængende erfaring som systemudvikler i energisektoren fra 2015 til 2026. Gennem hele perioden har konsulenten haft fast sæde i udviklingsteams hos store forsynings- og energiselskaber, hvor ansvaret både har omfattet daglig programmering og hyppig sparring med forretningsledelsen. Som erfaren teknisk nøgleperson har Testkonsulent 095 ofte deltaget i styregruppemøder, fremlagt tekniske konsekvensvurderinger for projektledelsen og hjulpet med at afstemme prioriteringer i SAFe- og Scrum-forløb, alt imens hovedindsatsen hver uge har været praktisk udvikling og fejlretning i selve koden.
+
+Fra 2015 til 2026, svarende til alle elleve år, har konsulenten programmeret, vedligeholdt og fejlrettet forretningskritiske transaktionsprogrammer i CICS på z/OS til målerdata, netafregning og kundehåndtering. Fra 2016 til 2026 (ti år) har vedkommende desuden udviklet, optimeret og fejlrettet databaserutiner og adgangslogik i DB2, så natlige og løbende afregningskørsler overholder faste tidsfrister. Siden 2017, i alt ni år, har konsulenten skrevet nye forretningsmoduler og vedligeholdt eksisterende programkode i COBOL i tæt samarbejde med testere, forretningseksperter og driftsorganisationen efter ITIL.
+
+Konsulenten er uddannet datalog med supplerende kurser i kvalitetssikring og agil leverance. Arbejdssprogene er både dansk og engelsk i skrift og tale. Testkonsulent 095 er sikkerhedsgodkendt.

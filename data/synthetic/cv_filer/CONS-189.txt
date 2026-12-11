@@ -1,0 +1,20 @@
+Navn: Testkonsulent 189
+E-mail: konsulent189@example.com
+Telefon: +45 00 00 01 89
+Adresse: Testvej 189, 0000 Testby
+Rolle: Løsningsarkitekt (3 år, 2023 til 2026)
+Branche: Banksektoren
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+
+ARKITEKTURARBEJDE I BANKSEKTOREN
+Testkonsulent 189 har i tre år, fra 2023 til 2026, fungeret som løsningsarkitekt i banksektoren med ansvar for at tegne sammenhængende løsninger omkring økonomistyring, rapportering og interne rådgiverværktøjer. Allerede fra opstarten i 2023 har fokus omfattet tre års arkitekturdesign af brugervendte løsninger i Fiori, hvor krav fra bankrådgivere og complianceafdelinger blev omsat til overskuelige designskitser og klare integrationssnit.
+
+Fra 2024 til 2026 blev ansvaret udvidet til også at omfatte to års arkitektarbejde på SAP S/4HANA og to år med SAP Basis. Her fastlagde Testkonsulent 189 principper for systemlandskab, driftsstabilitet, opgraderingsstier og datastrømme på tværs af bankens finansmoduler. I det seneste år, fra 2025 til 2026, har konsulenten desuden været arkitekt for udvidelsesmodeller i ABAP, hvor retningslinjer for tilpasninger og kodestandarder blev udarbejdet sammen med de udførende udviklingsteams.
+
+SAMARBEJDE OG BAGGRUND
+Arbejdet er udført i tæt dialog med produktansvarlige, risikoenheder og eksterne implementeringspartnere under både Scrum og traditionel vandfaldsstyring. Relevante kurser og uddannelse omfatter:
+* Kandidatgrad i forretningsinformatik
+* Kursus i arkitekturrammeværket TOGAF
+* Certificering i ITIL Foundation og agil kravhåndtering
+* Erfaring med engelsksprogede leverandørteams såvel som danske forretningsenheder

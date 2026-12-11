@@ -1,0 +1,13 @@
+Testkonsulent 274
+Testvej 274, 0000 Testby | Telefon: +45 00 00 02 74 | Mail: konsulent274@example.com
+
+Testkonsulent 274 har i fjorten år, fra 2012 til 2026, virket som enterprise- og løsningsarkitekt i banksektoren. Gennem hele karrieren har fokus været på at tegne langtidsholdbare målbilleder, fastlægge arkitekturprincipper og sikre høj driftsstabilitet i en stærkt reguleret finansiel virkelighed. Konsulenten rådgiver både direktion, programledelse og tekniske teams og har stor rutine i at skabe sammenhæng mellem forretningsstrategi og tekniske valg.
+
+Allerede fra 2012 og frem til 2026, i alt fjorten år, har konsulenten været arkitekt for bankens skymiljøer og designet løsninger på Azure. Fra 2014 til 2026, i tolv år, har vedkommende fastlagt arkitekturstandarder og modulstrukturer for infrastrukturdesign med Terraform, så nye banktjenester kan etableres ensartet og revisionssikkert. Siden 2015, gennem elleve år, har Testkonsulent 274 derudover tegnet løsninger på AWS samt udarbejdet den overordnede arkitektur for afviklingsplatforme baseret på Kubernetes.
+
+Ud over det tekniske designarbejde har konsulenten bidraget til arkitekturråd, leverandørvurderinger og metodeudvikling efter TOGAF, SAFe og ITIL. Uddannet cand.scient. i datalogi med certificering i TOGAF.
+
+Overblik over centrale forhold
+- Primære arkitekturområder: Azure (14 år), Terraform (12 år), AWS (11 år) og Kubernetes (11 år) i bankbranchen.
+- Arbejdssprog: Dansk i skrift og tale.
+- Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

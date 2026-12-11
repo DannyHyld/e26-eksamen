@@ -1,0 +1,19 @@
+Test Arkitekt 114
+IT-arkitekt - kerne-API'er og databaser
+testarkitekt114@example.org | 00 00 01 14
+Testboulevarden 114, 0000 Testby | linkedin.com/in/eksempel-114
+
+Jeg er specialiseret it-arkitekt med syv års erfaring fra energiselskaber. Jeg beskæftiger mig med kerne-API'er og databaser og står for løsningsdesign, risikovurdering og samspil på tværs af Java, Flask og Python. Jeg bruger TOGAF som ramme. Jeg taler dansk og engelsk, og jeg har gyldig sikkerhedsgodkendelse til fortrolige opgaver.
+
+Teknologi: Python (syv år), Java (fem år), Flask (tre år).
+
+Projekter
+2019 - 2022, stort energiselskab: Design af en API-platform, hvor Java-tjenester og Python-baserede tjenester i Flask skulle tale sammen. Jeg skrev arkitektur og tog stilling til databasestruktur og versionering af API'er.
+2022 - 2026, energiselskab: Videreudvikling af arkitekturen og risikovurdering af nye integrationer. Rådgav teams om designvalg og reviewede løsninger.
+
+Uddannelse: Cand.scient. i datalogi. TOGAF 9, certificeret.
+
+Test Arkitekt 114
+
+Sådan arbejder jeg
+Jeg tegner løsningen i et sprog, både forretningen og udviklerne forstår, og skriver korte begrundelser for mine valg. Jeg følger op med review, når teamene går i gang, og er vant til at sætte tydelige rammer for sikkerhed og drift.

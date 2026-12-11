@@ -1,0 +1,22 @@
+Testkonsulent 127
+E-mail: konsulent127@example.com | Telefon: +45 00 00 01 27
+Adresse: Testvej 127, 0000 Testby
+
+PROJEKTHISTORIK I ENERGISEKTOREN (NYESTE ØVERST)
+
+2021 til 2026: Energiselskab, senior sikkerhedsspecialist
+Fastlagde den samlede sikkerhedsarkitektur for selskabets produktions- og administrationsmiljøer. Testkonsulent 127 designede overvågningsmodeller i SIEM, tegnede løsningen for bruger- og maskinidentiteter i IAM og udarbejdede en langsigtet køreplan baseret på Zero Trust. Samarbejdede tæt med både driftsteams og forretningsledelse om prioritering af sikkerhedstiltag.
+
+2018 til 2021: Forsyningsvirksomhed inden for energi, sikkerhedsspecialist
+Var arkitekt for indførelsen af Zero Trust som gennemgående designprincip for fjerntilgang og netværkssegmentering. Designede samtidig logindsamling og alarmstrukturer i SIEM fra 2018 samt en central adgangsmodel i IAM fra 2019, som samlede rettighedsstyringen på tværs af afdelinger.
+
+2016 til 2018: Energikoncern, informationssikkerhedsspecialist
+Udarbejdede sikkerhedskrav, risikomodeller og overordnede designprincipper for kritiske forsyningssystemer i tæt samspil med interne projektteams.
+
+SAMMENFATNING AF ERFARING
+Samlet set bringer Testkonsulent 127 ti års erfaring som sikkerhedsspecialist i energibranchen fra 2016 til 2026, herunder otte år med Zero Trust, otte år med SIEM og syv år med IAM.
+
+CERTIFICERINGER, SPROG OG SIKKERHED
+Kurser i TOGAF, ITIL og agil leverance.
+Sprog: Dansk og engelsk flydende.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

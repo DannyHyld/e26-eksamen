@@ -1,0 +1,17 @@
+Testkonsulent 058
+Mail: konsulent058@example.com
+Telefon: +45 00 00 00 58
+Adresse: Testvej 58, 0000 Testby
+
+Nøglekompetencer som projektleder
+* 12 års erfaring som projektleder i banksektoren (2014 til 2026)
+* 3 års erfaring som projektleder i detailhandlen (2011 til 2014)
+* Certificeret i PRINCE2 og Scrum samt erfaring med SAFe og ITIL
+* Dansk og engelsk på forretningsniveau
+* Gyldig sikkerhedsgodkendelse
+
+Banksektoren (2014 til 2026)
+Testkonsulent 058 har i tolv år ledet IT-projekter i danske banker med ansvar for tidsplaner, økonomi, risikostyring og leverandørkoordinering. I fem år (2021 til 2026) styrede vedkommende udrulnings- og brugerfladeprojekter omkring Fiori, herunder forretningsafklaring og testledelse på tværs af rådgiverenheder. Fra 2018 til 2021 ledte vedkommende gennem tre år projektleverancer med tilpasninger i ABAP, hvor fokus var på bemanding, scope og milepælsopfølgning. Derudover var Testkonsulent 058 i to år (2016 til 2018) ansvarlig for projektstyringen i et drifts- og opgraderingsforløb omkring SAP Basis. I alle opgaver har rollen været styring og koordinering, ikke teknisk udvikling.
+
+Detailhandlen (2011 til 2014)
+Forud for banksektoren arbejdede vedkommende tre år som projektleder i detailbranchen. Her koordinerede og styrede Testkonsulent 058 i to år (2012 til 2014) leveranceprojekter omkring nye analyse- og planlægningsværktøjer baseret på Python, med ansvar for budget, interessenter og udrulning til butiksledelsen.

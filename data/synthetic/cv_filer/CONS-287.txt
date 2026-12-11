@@ -1,0 +1,23 @@
+Testkonsulent 287
+konsulent287@example.com | +45 00 00 02 87 | Testvej 287, 0000 Testby
+
+Kort præsentation
+Med 15 års sammenhængende erfaring som udvikler i detailbranchen hjælper Testkonsulent 287 handelsvirksomheder med at bygge og holde driftskritiske løsninger kørende. Arbejdet foregår tæt på produktejere og driftsteams med korte feedbacksløjfer og fokus på fejlfri kode.
+
+Teknisk erfaring i tal
+- Java: 15 år
+- Python: 14 år
+- .NET: 14 år
+- Flask: 11 år
+
+Udvalgte opgaver i detailsektoren
+Kædeplatform for større detailkoncern
+Over en årrække programmerede og vedligeholdt Testkonsulent 287 ordre- og lagertjenester i Java og .NET. Konsulenten stod samtidig for at skrive og fejlrette mindre servicemoduler i Python og Flask, som forbandt butikssystemer med hovedkontorets planlægning. Opgaven indebar løbende fejlretning ved høj belastning i udsalgsperioder og tæt samarbejde med interne testfolk.
+
+Kampagne- og prissystem til dagligvarehandel
+I et tidligere flerårigt forløb udviklede konsulenten beregningsmoduler i Python og byggede tilhørende webtjenester i Flask. Samtidig vedligeholdt og omskrivede konsulenten ældre prisrutiner i Java og .NET, så nye kampagneregler kunne rulles ud uden nedetid.
+
+Kurser og praktisk information
+Datamatiker samt efteruddannelse i Scrum og agil leverance.
+Sprog: Dansk og engelsk på forhandlingsniveau.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

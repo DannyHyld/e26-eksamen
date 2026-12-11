@@ -1,0 +1,12 @@
+Testkonsulent 195
+Mail: konsulent195@example.com
+Tlf.: +45 00 00 01 95
+Adresse: Testvej 195, 0000 Testby
+
+Gennem seks års arbejde som softwareudvikler i først medicinalbranchen og derefter energisektoren har Testkonsulent 195 opbygget en bred og praktisk udviklingsprofil. Selvom konsulenten i perioder har været tæt på ledelseslaget, deltog i styregruppemøder og præsenterede tekniske statusvurderinger for programledelsen, har kerneopgaven i alle stillinger været selv at skrive, teste og vedligeholde produktionskode.
+
+De seneste fire år, fra 2022 til 2026, har Testkonsulent 195 arbejdet som udvikler hos en dansk energivirksomhed. I det første år lå vægten på indkøring, test og vedligeholdelse af eksisterende forretningsfunktioner, inden arbejdet fra 2023 til 2026 tog form omkring tre års kodning og fejlretning i .NET til afregnings- og kundesystemer. Fra 2024 til 2026 blev opgaven udvidet med to års udvikling og vedligeholdelse af databaselag i MySQL. I det seneste år, fra 2025 til 2026, har konsulenten desuden programmeret nye webtjenester i Flask og skrevet mindre integrationskomponenter i Java. På de større tværgående initiativer deltog konsulenten i styregruppemøder for at afklare tekniske risici, mens selve ugen gik med kodning, kodereviews og sprintleverancer under Scrum.
+
+Før skiftet til energi arbejdede konsulenten to år som udvikler i pharmabranchen fra 2020 til 2022. Her udviklede, konfigurerede og vedligeholdt vedkommende driftstjenester og datastrømme i Azure under skrappe dokumentations- og kvalitetskrav.
+
+Baggrund: Bachelor i softwareteknologi samt kurser i Scrum og kvalitetssikring. Sprog: Dansk og engelsk. Ikke sikkerhedsgodkendt.

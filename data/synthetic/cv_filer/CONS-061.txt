@@ -1,0 +1,25 @@
+Testkonsulent 061
+Mail: konsulent061@example.com | Telefon: +45 00 00 00 61 | Adresse: Testvej 61, 0000 Testby
+
+PROFIL
+IT-sikkerhedsspecialist med tolv års sammenhængende erfaring fra pharmabranchen i perioden 2014 til 2026. Testkonsulent 061 har gennem hele karrieren arbejdet med at designe sikkerhedsarkitekturer og fastlægge strukturerede sikkerhedsmodeller i regulerede produktionsmiljøer. Samarbejdet har spændt fra kvalitetsafdelinger til internationale driftsteams under både ITIL og agile leverancemodeller.
+
+FAGLIGE FOKUSOMRÅDER
+* IAM: 12 års erfaring (2014 til 2026) med design af adgangsstyring og rollemodeller.
+* NIS2: 11 års erfaring (2015 til 2026) med at fastlægge krav, risikorammer og kontrolstrukturer målrettet NIS2.
+* SIEM: 10 års erfaring (2016 til 2026) med at tegne løsninger for central sikkerhedsovervågning og hændelseskorrelation.
+* ISO 27001: 8 års erfaring (2018 til 2026) med udformning af ledelsessystemer for informationssikkerhed.
+
+UDVALGTE OPGAVER
+Sikkerhedsarkitektur til lægemiddelproduktion (2020 til 2026)
+Var arkitekt for en ny global adgangsmodel baseret på IAM og designede udvidelsen af eksisterende SIEM på tværs af flere fabrikker i pharmasektoren. Fastlagde samtidig styrende processer til efterlevelse af ISO 27001 og opdaterede virksomhedens beredskab mod NIS2 i tæt dialog med forretningsledelsen.
+
+Etablering af sikkerhedsovervågning og styring (2014 til 2020)
+Testkonsulent 061 tegnede den overordnede løsning for IAM i en større pharmavirksomhed fra 2014, indarbejdede tidlige NIS2-rammer fra 2015, designede SIEM-opsætningen fra 2016 og fastlagde strukturen for ISO 27001 fra 2018.
+
+KURSER OG CERTIFICERINGER
+Certificeret i TOGAF og ITIL Foundation samt efteruddannelse i risikostyring til regulerede virksomheder.
+
+PRAKTISKE OPLYSNINGER
+Sprog: Dansk og engelsk på forhandlingsniveau.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

@@ -1,0 +1,16 @@
+Testkonsulent 226
+Mail: konsulent226@example.com | Tlf.: +45 00 00 02 26 | Testvej 226, 0000 Testby
+
+RESUMÉ
+IT-projektleder med syv års erfaring i medicinalbranchen (pharma) fra 2019 til 2026. Testkonsulent 226 har specialiseret sig i at styre komplekse infrastruktur- og platformsprojekter i regulerede miljøer med fokus på budget, tidsplan, kvalitet og overholdelse af GxP-krav.
+
+PROJEKTLEDELSE I PHARMA (2019 TIL 2026)
+Gennem de seneste fire år, fra 2022 til 2026, har Testkonsulent 226 ledet flere parallelle udrulninger af platforme baseret på Azure og Kubernetes. Ansvaret dækkede projektplanlægning, bemanding, budgetansvar og koordinering mellem interne kvalitetssikringsteams, forretningsejere og eksterne konsulenthuse. Sideløbende har vedkommende haft ansvaret for styregrupperapportering og risikohåndtering på tværs af flere lokationer.
+
+Fra 2024 til 2026, svarende til to års erfaring, styrede konsulenten indførelsen af standardiserede leveranceprocesser omkring Terraform, hvor hovedfokus var ændringsledelse, milepæle og overdragelse til drift. Tidligere i forløbet, fra 2020 til 2022 (to år), koordinerede vedkommende et migrationsprogram på AWS med tæt opfølgning på leverandøraftaler, compliance-dokumentation og godkendelsesporte.
+
+METODER OG PRAKTISKE FORHOLD
+* Certificeringer: PRINCE2 Practitioner, SAFe Agilist og ITIL 4 Foundation.
+* Uddannelse: Cand.merc. i projektledelse og forretningsudvikling.
+* Sprog: Dansk og engelsk flydende i både skrift og tale.
+* Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

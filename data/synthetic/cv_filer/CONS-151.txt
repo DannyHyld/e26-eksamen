@@ -1,0 +1,23 @@
+Testkonsulent 151
+Mail: konsulent151@example.com
+Telefon: +45 00 00 01 51
+Adresse: Testvej 151, 0000 Testby
+
+KORT PROFIL
+Dataingeniør med elleve års erfaring fra den offentlige sektor (2015 til 2026) og to års tidligere erfaring i detailhandlen (2013 til 2015). Testkonsulent 151 arbejder hænderne nede i data, fra indlæsning og transformation til færdige rapporteringsløsninger.
+
+TEKNISK PROFIL I PRAKSIS
+* Power BI: elleve års erfaring i det offentlige med udvikling og vedligeholdelse af ledelsesrapporter og datamodeller.
+* Spark: ti års praktisk erfaring (siden 2016) med at programmere og optimere store datakørsler i offentlige registre.
+* SQL: syv år (2019 til 2026) med at skrive forespørgsler, datavask og fejlretning i offentlige datavarehuse.
+* .NET: et års udviklingserfaring (2014 til 2015) fra detailbranchen.
+
+OPGAVEHISTORIK
+Offentlig sektor, dataingeniør (2015 til 2026)
+Siden 2015 har Testkonsulent 151 bygget og vedligeholdt rapporteringsløsninger i Power BI til styrelser og kommuner. Fra 2016 udviklede konsulenten databehandlingsjobs i Spark til samkøring af store offentlige datasæt, og fra 2019 programmerede og fejlrettede konsulenten centrale tabeller og udtræk i SQL. Arbejdet skete i agile leveranceteams med faste sprinter og tæt sparring med fagpersoner.
+
+Detailhandel, dataingeniør (2013 til 2015)
+Begyndte karrieren i en detailvirksomhed med ansvar for salgsdata og opfølgning på varelager. I det andet år (2014 til 2015) skrev og vedligeholdt konsulenten mindre datahentningsprogrammer i .NET til butikssystemer.
+
+METODE OG FORMALIA
+Kurser i Scrum og agil leverance. Sprog: dansk og engelsk. Ingen sikkerhedsgodkendelse.

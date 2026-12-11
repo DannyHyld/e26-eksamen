@@ -1,0 +1,25 @@
+Testkonsulent 041
+Mail: konsulent041@example.com
+Telefon: +45 00 00 00 41
+Adresse: Testvej 41, 0000 Testby
+
+Profil
+Testkonsulent 041 har arbejdet som cloud-ingeniør i banksektoren i 11 år fra 2015 til 2026. Fokus ligger på stabil drift, automatiseret udrulning og praktisk kodning af infrastruktur i regulerede finansielle miljøer. Samarbejdet foregår tæt sammen med driftsteams, forretningsenheder og compliance-ansvarlige efter faste arbejdsgange i Scrum og ITIL.
+
+Kernekompetencer
+* Docker: 10 års praktisk erfaring (2016 til 2026) med at bygge, skrive og vedligeholde containeropsætninger.
+* Azure: 8 års erfaring (2018 til 2026) med opsætning, udvikling og fejlretning af skymiljøer.
+* Terraform: 7 års erfaring (2019 til 2026) med at kode og vedligeholde infrastrukturmoduler.
+
+Udvalgte opgaver
+Banksektoren, cloud-ingeniør (2019 til 2026)
+Testkonsulent 041 udviklede og vedligeholdt genanvendelige moduler i Terraform til nye finansielle driftsmiljøer i Azure. Derudover skrev og fejlrettede vedkommende opsætninger i Docker, så udrulninger på tværs af test og produktion kørte ensartet og hurtigt. Arbejdet omfattede løbende parprogrammering, kodegennemgang og koordinering i agil leverance.
+
+Banksektoren, cloud-ingeniør (2015 til 2019)
+Startede i et centralt infrastrukturteam i en dansk bank og programmerede værktøjer til driftsautomatisering. Fra 2016 implementerede og vedligeholdt vedkommende containerbaserede driftsmiljøer i Docker, og fra 2018 indgik Azure i det daglige kodearbejde ved flytning af bankens kerneapplikationer.
+
+Kurser og metoder
+Certificeret i ITIL Foundation samt kurser i agil leverance, Scrum og samarbejde i større finansielle organisationer.
+
+Sprog og sikkerhedsgodkendelse
+Taler og skriver flydende dansk og engelsk. Ingen sikkerhedsgodkendelse.

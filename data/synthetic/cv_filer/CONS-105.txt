@@ -1,0 +1,19 @@
+Testkonsulent 105
+konsulent105@example.com | +45 00 00 01 05 | Testvej 105, 0000 Testby
+
+OM KONSULENTEN
+Testkonsulent 105 er en praktisk orienteret softwareudvikler med seks års samlet udviklingserfaring fordelt på bank og detailhandel. Arbejdsformen er tæt på koden med fokus på stabil vedligeholdelse, fejlretning og tydelig dialog med forretningsbrugere i agile Scrum-teams.
+
+ERFARING I BANKSEKTOREN (5 ÅR, 2021 TIL 2026)
+Som udvikler i en nordisk bankorganisation har Testkonsulent 105 arbejdet fem fulde år med SAP S/4HANA. Hverdagen har bestået i at udvikle udvidelser, fejlrette konteringsflows og vedligeholde standardnære løsninger til bogholderi og indkøb.
+I tre af årene, fra 2023 til 2026, programmerede og vedligeholdt vedkommende brugerflader i Fiori, så sagsbehandlere fik enklere arbejdsgange til godkendelser og rapportering.
+Fra 2022 til 2024 skrev og fejlrettede vedkommende kundetilpassede moduler og grænseflader i ABAP gennem to år.
+Derudover omfattede opgaverne to år fra 2021 til 2023 med teknisk vedligeholdelse, fejlretning og transportopsætning i SAP Basis.
+
+ERFARING I DETAILHANDLEN (1 ÅR, 2020 TIL 2021)
+Inden skiftet til banksektoren arbejdede Testkonsulent 105 i et år som udvikler i detailbranchen. Her udviklede, konfigurerede og vedligeholdt vedkommende containeriserede tjenester i Docker til lager- og kassesystemer, herunder daglig fejlretning under højsæson.
+
+UDDANNELSE, SPROG OG STATUS
+Professionsbachelor i softwareudvikling samt kursus i ITIL Foundation.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

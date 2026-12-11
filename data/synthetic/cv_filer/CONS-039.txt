@@ -1,0 +1,15 @@
+Testkonsulent 039
+konsulent039@example.com | +45 00 00 00 39 | Testvej 39, 0000 Testby
+
+Testkonsulent 039 har tre års erfaring som softwareudvikler i pharmaindustrien, siden 2023. Arbejdet foregår tæt på produktion, kvalitetssikring og logistik, hvor sporbarhed, grundig test og overholdelse af myndighedskrav er en naturlig del af hverdagen.
+
+UDVIKLINGSOPGAVER I PHARMAINDUSTRIEN
+I det seneste år, fra 2025 til 2026, har arbejdet været koncentreret om tre hovedområder i virksomhedens nye forretningsplatform:
+- ABAP (et år): Programmerede rapporter, tilpasninger og datavalideringer til produktions- og batchdokumentation samt fejlrettede eksisterende funktioner.
+- SAP S/4HANA (et år): Udviklede og vedligeholdt forretningsnære udvidelser i SAP S/4HANA i tæt dialog med procesejere og testansvarlige.
+- SAP Basis (et år): Skrev driftsnære opsætningsscripts, vedligeholdt transportgange og fejlrettede tekniske systemopgaver inden for SAP Basis.
+
+I de første to år som udvikler i pharmabranchen, fra 2023 til 2025, arbejdede Testkonsulent 039 med generel systemvedligeholdelse, datakvalitet, testautomatisering og fejlretning i et agilt leveranceteam organiseret efter Scrum.
+
+KURSER, SPROG OG SIKKERHED
+Har gennemført kurser i Scrum, ITIL og god dokumentationspraksis i regulerede virksomheder. Taler og skriver dansk. Ingen sikkerhedsgodkendelse.

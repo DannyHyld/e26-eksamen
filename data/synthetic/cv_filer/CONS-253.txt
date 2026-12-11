@@ -1,0 +1,13 @@
+Testkonsulent 253
+Mail: konsulent253@example.com
+Telefon: +45 00 00 02 53
+Adresse: Testvej 253, 0000 Testby
+
+Nuværende spor: Sikkerhedsarkitekt i den offentlige sektor (2019 til 2026)
+Testkonsulent 253 har gennem de seneste syv år arbejdet som arkitekt i den offentlige sektor med ansvar for at omsætte lovkrav og trusselsbilleder til konkrete sikkerhedsdesign. Siden 2019 har konsulenten i alle syv år designet principper, segmentering og adgangsmodeller ud fra Zero Trust på tværs af myndigheder og fagsystemer. Fra 2020 til 2026, i alt seks år, var Testkonsulent 253 arkitekt for opbygningen af tekniske og organisatoriske kontroller i overensstemmelse med ISO 27001. Over de seneste fem år fra 2021 til 2026 har konsulenten desuden fastlagt målarkitekturen og de tekniske efterlevelseskrav under NIS2 i tæt dialog med informationssikkerhedschefer og leverandører.
+
+Tidligere spor: Systemudvikler i detailbranchen (2017 til 2019)
+Inden overgangen til arkitekturrollen arbejdede Testkonsulent 253 i to år fra 2017 til 2019 som udvikler i detailhandlen. Her udviklede, programmerede og fejlrettede konsulenten kundetilpassede funktioner og integrationer i SAP S/4HANA som del af et agilt leveranceteam med tæt kontakt til indkøbs- og lagerafdelingen.
+
+Uddannelse, kurser og formelle forhold
+Certificeret i TOGAF og ITIL Foundation samt efteruddannet i Scrum og agil leverance. Konsulenten taler og skriver dansk og engelsk på højt niveau. Testkonsulent 253 har aktiv sikkerhedsgodkendelse.

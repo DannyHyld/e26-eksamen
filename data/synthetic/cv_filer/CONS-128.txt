@@ -1,0 +1,23 @@
+Testkonsulent 128
+Mail: konsulent128@example.com | Tlf.: +45 00 00 01 28 | Testvej 128, 0000 Testby
+
+TEKNISK PROFIL
+Testkonsulent 128 er en praktisk orienteret cloud-ingeniør med 14 års erfaring i medicinalbranchen fra 2012 til 2026. Gennem hele karrieren har fokus været på selv at udvikle, kode, automatisere og fejlrette driftsstabile skyplatforme, der opfylder kravene i regulerede pharma-miljøer.
+
+TEKNOLOGIOVERSIGT
+Kubernetes: 14 års praktisk udviklings- og driftserfaring (2012 til 2026)
+Azure: 14 års erfaring med kodning og opsætning af skymiljøer (2012 til 2026)
+Terraform: 12 års erfaring med at skrive og vedligeholde infrastruktur som kode (siden 2014)
+AWS: 11 års erfaring med implementering og vedligeholdelse (siden 2015)
+
+UDVALGTE OPGAVER I PHARMA
+International medicinalvirksomhed (2018 til 2026)
+Skrev og vedligeholdt genanvendelige moduler i Terraform til opbygning af isolerede produktions- og testmiljøer på tværs af både Azure og AWS. Testkonsulent 128 kodede desuden opsætning, skalering og fejlrettelse af klynger i Kubernetes, så forsknings- og produktionsteams kunne udrulle applikationer sikkert og hurtigt.
+
+Biotek- og pharmavirksomhed (2012 til 2018)
+Udviklede og vedligeholdt skymiljøer i Azure og containerorkestrering i Kubernetes fra 2012. Fra 2014 programmerede konsulenten skabeloner i Terraform til automatiseret miljøetablering, og fra 2015 udvidede vedkommende platformen med produktionsmiljøer i AWS.
+
+METODER, SPROG OG SIKKERHEDSGODKENDELSE
+Erfaring med Scrum, SAFe og ITIL samt samarbejde i internationale teams.
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

@@ -1,0 +1,18 @@
+Testkonsulent 266
+E-mail: konsulent266@example.com
+Telefon: +45 00 00 02 66
+Adresse: Testvej 266, 0000 Testby
+
+Nøgleoplysninger
+Rolle: Cloudingeniør (tre års erfaring, 2023 til 2026)
+Branche: Energisektoren
+Sprog: Dansk og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt
+
+Teknisk arbejde i praksis
+Testkonsulent 266 har siden slutningen af 2023 arbejdet som cloudingeniør i energibranchen med fokus på driftsstabile platforme til forsynings- og produktionsdata. Det første år gik med at opbygge kendskab til driftsprocesser, overvågning og fejlretning i samarbejde med driften og udviklingsteams. Fra 2024 til 2026, i alt to år, har konsulenten dagligt skrevet, bygget og vedligeholdt løsninger baseret på Docker, så applikationer kan pakkes og idriftsættes ensartet på tværs af miljøer.
+
+I det seneste år, fra 2025 til 2026, har Testkonsulent 266 udvidet arbejdet med praktisk kodning i Terraform (ét års erfaring) til automatiseret oprettelse og vedligeholdelse af driftsmiljøer. I samme periode har konsulenten programmeret og fejlrettet opsætninger direkte i AWS (ét års erfaring) for at understøtte skalering og sikker afvikling i energivirksomhedens produktionsmiljøer.
+
+Uddannelse og arbejdsform
+Professionsbachelor i IT-teknologi (2023). Har gennemført kurser i Scrum, Kanban og ITIL-driftsprocesser. Konsulenten arbejder struktureret i agile teams og lægger vægt på enkel dokumentation, systematisk fejlfinding og tæt dialog med både teknikere og forretning.

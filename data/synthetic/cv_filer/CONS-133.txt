@@ -1,0 +1,13 @@
+Testkonsulent 133
+Testvej 133, 0000 Testby | +45 00 00 01 33 | konsulent133@example.com
+
+DATAPLATTFORME OG DATABEHANDLING I MEDICINALBRANCHEN
+Testkonsulent 133 har fjorten års erfaring som dataingeniør i medicinal- og pharmabranchen. Gennem alle fjorten år har det centrale tekniske fundament været praktisk udvikling i Spark, hvor konsulenten har skrevet datapipelines, optimeret tunge beregninger og vedligeholdt produktionskørsler for forsknings- og produktionsdata. Over ti år er der desuden opbygget bred kodeerfaring med SQL til datarensning, udtræk og opbygning af validerede datalag til regulerede miljøer.
+
+RAPPORTERING OG FORRETNINGSNÆRE LEVERANCER
+I elleve år har Testkonsulent 133 udviklet og fejlrettet løsninger i Power BI for ledelse, kvalitetsafdelinger og forsyningskæde i pharmasektoren. Konsulenten har bygget datamodeller, implementeret beregningslogik og vedligeholdt rapportering, så data fra Spark og SQL omsættes direkte til overskuelige beslutningsgrundlag for forretningen. Arbejdet foregår i tæt daglig dialog med forretningsbrugere, hvor krav omsættes til konkrete og testede leverancer.
+
+ARBEJDSFORM, KURSER OG FORMALIA
+Erfaren i Scrum, SAFe og struktureret dokumentation i medicinalindustrien. Har gennemført kurser i agil leverance og datakvalitetsstyring.
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

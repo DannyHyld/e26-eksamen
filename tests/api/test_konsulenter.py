@@ -130,3 +130,77 @@ def test_ukendt_status_giver_400(api, forbindelse):
     )
 
     assert svar.status_code == 400
+
+
+def test_cv_med_kun_tekst_faar_erfaringerne_trukket_ud(api, forbindelse):
+    data = {
+        "cv_tekst": "Testkonsulent 017\n\nCOBOL-programmør i banksektoren. Skrev COBOL i seks år.",
+        "kilde_reference": "mappe/CONS-017.txt",
+    }
+
+    svar = api.post("/konsulenter", json=data, headers=SEARCHER)
+
+    assert svar.status_code == 201
+    with forbindelse.cursor() as cursor:
+        cursor.execute("SELECT rolle, teknologi, arbejdsform FROM kompetenceerfaringer")
+        erfaringer = list(cursor.fetchall())
+    forbindelse.commit()
+    assert erfaringer == [("udvikler", "COBOL", "kodede")]
+
+
+def test_cv_med_kun_tekst_uden_teknologier_giver_400(api, forbindelse):
+    data = {"cv_tekst": "Glad og samarbejdsvillig.", "kilde_reference": "mappe/CONS-018.txt"}
+
+    assert api.post("/konsulenter", json=data, headers=SEARCHER).status_code == 400
+
+
+FALSK_CV = (
+    "Testkonsulent 017 | konsulent017@example.com | +45 00 00 00 17\n\n"
+    "COBOL-programmør i banksektoren. Testkonsulent 017 skrev COBOL i seks år."
+)
+
+
+def tekst_cv(tekst: str = FALSK_CV) -> dict:
+    return {"cv_tekst": tekst, "kilde_reference": "mappe/CONS-017.txt"}
+
+
+def test_falske_personoplysninger_ender_ikke_i_audit_log(api, forbindelse):
+    api.post("/konsulenter", json=tekst_cv(), headers=SEARCHER)
+
+    with forbindelse.cursor() as cursor:
+        cursor.execute("SELECT * FROM audit_log")
+        alt = str(list(cursor.fetchall()))
+    forbindelse.commit()
+    for spor in ("Testkonsulent", "example.com", "+45 00"):
+        assert spor not in alt
+
+
+def test_fejlsvar_gentager_ikke_cv_teksten(api, forbindelse):
+    tekst = "Testkonsulent 018\n\nGlad og samarbejdsvillig."
+
+    svar = api.post("/konsulenter", json=tekst_cv(tekst), headers=SEARCHER)
+
+    assert svar.status_code == 400
+    assert "Testkonsulent" not in svar.get_data(as_text=True)
+    assert "samarbejdsvillig" not in svar.get_data(as_text=True)
+
+
+@pytest.mark.parametrize(
+    "data",
+    [
+        {"cv_tekst": 42, "kilde_reference": "mappe/CONS-017.txt"},
+        {"cv_tekst": FALSK_CV},
+        {"cv_tekst": "COBOL " * 20_000, "kilde_reference": "mappe/CONS-017.txt"},
+    ],
+    ids=["tekst som tal", "uden reference", "for lang tekst"],
+)
+def test_ugyldigt_tekst_cv_giver_400(api, forbindelse, data):
+    assert api.post("/konsulenter", json=data, headers=SEARCHER).status_code == 400
+
+
+def test_samme_tekst_cv_to_gange_giver_201_og_saa_200(api, forbindelse):
+    foerste = api.post("/konsulenter", json=tekst_cv(), headers=SEARCHER)
+    anden = api.post("/konsulenter", json=tekst_cv(), headers=SEARCHER)
+
+    assert (foerste.status_code, anden.status_code) == (201, 200)
+    assert foerste.get_json()["konsulent_id"] == anden.get_json()["konsulent_id"]

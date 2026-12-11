@@ -1,0 +1,16 @@
+Testkonsulent 300
+konsulent300@example.com
++45 00 00 03 00
+Testvej 300, 0000 Testby
+
+Senior IT-arkitekt med 15 års sammenhængende erfaring fra banksektoren (2011 til 2026). Testkonsulent 300 har specialiseret sig i at designe robuste løsninger til centrale bankplatforme, hvor kravene til oppetid, dataintegritet og rettidig afvikling er blandt de strengeste i branchen.
+
+Arkitektur og design i bankverdenen
+Siden 2011 har Testkonsulent 300 tegnet overordnede løsningsdesigns, udarbejdet beslutningsgrundlag for arkitekturråd og fastlagt tekniske standarder på tværs af betalings-, konto- og bogføringssystemer. Gennem 13 år (2013 til 2026) har konsulenten været arkitekt for drifts- og platformsløsninger på z/OS med fokus på kapacitetsplanlægning, robusthed og sikker overgang ved større opgraderinger.
+
+Over 12 år (2014 til 2026) designede konsulenten strukturer og køreplaner for natlige batchforløb baseret på JCL, så komplekse afhængigheder mellem afregningskørsler kunne afvikles forudsigeligt og dokumenterbart. Derudover har Testkonsulent 300 i 11 år (2015 til 2026) designet transaktionsarkitektur og integrationsmønstre i CICS, så både interne rådgiversystemer og kundevendte kanaler får hurtige og stabile svar.
+
+Metoder og praktiske oplysninger
+Arbejdet hviler på velafprøvede metoder fra TOGAF, ITIL og agil leverance, suppleret med en kandidatgrad i datalogi fra 2011. Konsulenten samarbejder dagligt med både forretningsarkitekter, driftschefer og udviklingsteams.
+Sprog: Dansk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

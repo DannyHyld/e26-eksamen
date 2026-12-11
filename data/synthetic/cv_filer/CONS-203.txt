@@ -1,0 +1,22 @@
+Testkonsulent 203
+Mail: konsulent203@example.com
+Telefon: +45 00 00 02 03
+Adresse: Testvej 203, 0000 Testby
+
+Nøgleoverblik
+* Rolle: Systemudvikler med otte år i den offentlige sektor (2018 til 2026) og to år i banksektoren (2016 til 2018)
+* Teknologier i offentlig sektor: SAP S/4HANA (seks år), ABAP (seks år), SAP Basis (seks år), Fiori (seks år)
+* Teknologi i banksektoren: ISO 27001 (et år)
+* Sprog: Dansk og engelsk
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt
+
+Erfaring
+
+2018 til 2026: Systemudvikler hos offentlige myndigheder
+Testkonsulent 203 har i otte år arbejdet med forretningskritiske løsninger i den offentlige sektor. Fra 2020 til 2026 programmerede, udviklede og vedligeholdt vedkommende løsninger på SAP S/4HANA gennem seks år. Arbejdet dækkede seks års kodning i ABAP til økonomimoduler og sagsintegrationer, seks års teknisk konfiguration, fejlretning og vedligeholdelse i SAP Basis samt seks års udvikling af brugerflader i Fiori til interne sagsbehandlere. I de første to år af ansættelsen fra 2018 til 2020 bestod opgaverne i tilpasning, fejlretning og opgradering af eksisterende offentlige økonomisystemer i samarbejde med driften under ITIL og SAFe.
+
+2016 til 2018: Systemudvikler i banksektoren
+I to år udviklede og vedligeholdt Testkonsulent 203 interne kontrolrutiner og logningsmoduler for et pengeinstitut. Heraf gik et år, fra 2017 til 2018, til konkret kodning og vedligeholdelse af tekniske sikkerhedskontroller og revisionsrapporter rettet mod efterlevelse af ISO 27001.
+
+Uddannelse og kurser
+Cand.merc.dat samt efteruddannelse i ITIL og agil leverance. Arbejder ubesværet på dansk og engelsk og har gyldig sikkerhedsgodkendelse.

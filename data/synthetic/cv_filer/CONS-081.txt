@@ -1,0 +1,25 @@
+Testkonsulent 081
+E-mail: konsulent081@example.com
+Telefon: +45 00 00 00 81
+Adresse: Testvej 81, 0000 Testby
+
+PROFIL
+Løsningsarkitekt med seks års erfaring fra detailbranchen (2020 til 2026). Testkonsulent 081 arbejder tæt sammen med forretningschefer, indkøbsafdelinger og driftsteams om at tegne driftsstabile platforme til kæder og webbutikker. Arbejdet tager udgangspunkt i klare arkitekturprincipper, TOGAF og agil leverance i samarbejde med leveranceteams.
+
+KERNEKOMPETENCER
+* Azure: fem års arkitekturerfaring (2021 til 2026), fastlagde landing zones og netværksdesign.
+* AWS: fire år som arkitekt (2022 til 2026), designede skalerbare miljøer til sæsonspidsbelastning.
+* Terraform: tre år fra 2023 til 2026, fastlagde modulstrukturer og standarder for infrastrukturdesign.
+* Kubernetes: to år (2024 til 2026), var arkitekt for containerplatformens målarkitektur og adskillelse af miljøer.
+
+UDVALGTE PROJEKTER
+2023 til 2026: Arkitekt for ny handelsplatform hos nordisk detailkæde. Testkonsulent 081 tegnede løsningen på tværs af Azure og AWS, fastlagde retningslinjer for Terraform og designede driftsmodellen omkring Kubernetes. Opgaven omfattede workshops med forretningen samt tekniske beslutningsoplæg til arkitekturrådet.
+
+2020 til 2023: Løsningsarkitekt i moderniseringsprogram i detailhandlen. Fastlagde målarkitektur for skiftet til Azure, udarbejdede referencearkitekturer og gennemførte leverandørgennemgange efter ITIL og Scrum.
+
+UDDANNELSE OG KURSER
+Cand.merc.(it.). Kurser i TOGAF, agil arkitekturstyring og risikovurdering i detailbranchen.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Dansk: flydende i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

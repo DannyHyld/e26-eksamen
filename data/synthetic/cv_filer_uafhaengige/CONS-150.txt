@@ -1,0 +1,25 @@
+EKSEMPEL ARKITEKT 150
+it-arkitekt, mainframe og bank
+
+Kontaktoplysninger
+eksempel.arkitekt150@example.com
+(+45) 00 00 01 50
+Eksempelgade 150, 0000 Eksempelby
+linkedin.com/in/eksempel-arkitekt-150
+
+Profil
+Jeg er it-arkitekt med seks års erfaring fra danske banker. Jeg rådgiver udviklingsteams og forretningen om opbygning og struktur af store mainframeløsninger. Jeg arbejder med TOGAF og er sikkerhedsgodkendt til arbejde i offentlige miljøer. Jeg taler dansk og engelsk.
+
+Erfaring
+2020 - 2026   it-arkitekt, bank
+Tegnede løsninger til batch og online på mainframe. JCL (fem år), z/OS (fire år), COBOL (to år). Jeg har også arbejdet med Azure (fire år) som del af moderniseringen.
+
+2019 - 2020   udvikler, offentlig myndighed
+Et års arbejde som udvikler, hvor jeg selv skrev kode, mod en MySQL-database. Det gav mig en forståelse for, hvordan det ser ud nedefra.
+
+Uddannelse: Cand.it., certificeret i TOGAF.
+
+Eksempel Arkitekt 150
+
+Sådan arbejder jeg
+Jeg sætter mig ind i bankens forretning og tager tid til at lytte til udviklerne, før jeg lander et design. Jeg skriver korte beskrivelser af struktur og snitflader, som teamene kan bruge i hverdagen, og jeg følger op på, at det bliver fulgt. Referencer kan udleveres på forespørgsel.

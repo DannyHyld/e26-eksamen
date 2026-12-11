@@ -1,0 +1,10 @@
+Testkonsulent 231
+Mail: konsulent231@example.com | Telefon: +45 00 00 02 31 | Adresse: Testvej 231, 0000 Testby
+
+Testkonsulent 231 har arbejdet som systemudvikler i banksektoren i syv år, fra 2019 til 2026. Hverdagen har været præget af forretningskritiske transaktionssystemer, hvor stabil kode, grundig fejlfinding og præcise leverancer i rette tid er helt afgørende.
+
+Gennem alle syv år (2019 til 2026) har konsulenten udviklet, vedligeholdt og fejlrettet online-transaktioner i CICS til brug i kundevendte og interne bankfunktioner. Siden 2020, altså i seks år, har Testkonsulent 231 skrevet ny forretningslogik og vedligeholdt eksisterende kernemoduler i COBOL i forbindelse med renteændringer, bogføring og regulatoriske krav. Fra 2021 til 2026 har fem års praktisk erfaring omfattet programmering og fejlretning af batchafviklinger i JCL, så natkørsler og afstemninger afvikles stabilt. Endelig har de seneste tre år fra 2023 til 2026 indeholdt udvikling og vedligeholdelse af dataadgang og tabelstrukturer i DB2.
+
+Samarbejdet er foregået i faste bankteams med forretningsanalytikere, testere og driftsfolk, hvor opgaverne blev planlagt i Scrum og leveret efter bankens ITIL-processer for ændringshåndtering. Konsulenten har en datamatikeruddannelse samt kurser i struktureret test og bankforståelse.
+
+Arbejdssproget er dansk i både skrift og tale. Testkonsulent 231 har ingen sikkerhedsgodkendelse.

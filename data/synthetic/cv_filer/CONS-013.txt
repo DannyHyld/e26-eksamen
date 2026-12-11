@@ -1,0 +1,18 @@
+Testkonsulent 013
+Mail: konsulent013@example.com | Telefon: +45 00 00 00 13 | Adresse: Testvej 13, 0000 Testby
+
+Om profilen
+Dataingeniør med to års erfaring i energisektoren (2024 til 2026). Testkonsulent 013 trives i tæt samarbejde med forretningsanalytikere og driftsteams om at gøre måledata og forbrugsdata klar til daglig opfølgning.
+
+Praktisk erfaring i energisektoren
+I det første år arbejdede konsulenten bredt med datakvalitet, kortlægning af datakilder og dokumentation i et agilt team under Scrum. I det seneste år, fra 2025 til 2026, har arbejdet været dybt teknisk og kodebaseret:
+* Skrev og vedligeholdt dataudtræk, tabeller og forespørgsler i SQL gennem et år til brug for månedlig afregning og driftsopfølgning.
+* Programmerede og fejlrettede datapipelines i Python (1 års erfaring) til automatisk indlæsning og validering af tidsseriedata.
+* Udviklede skalerbare databehandlingsjob i Spark gennem et år til behandling af store datamængder fra energinettet.
+* Udviklede, vedligeholdt og fejlrettede ledelsesrapporter og datamodeller i Power BI (1 års erfaring) i dialog med forretningen.
+
+Uddannelse og arbejdsform
+Cand.scient. i datalogi og databehandling. Har gennemført kurser i Scrum, datakvalitet og agil leverance.
+
+Sprog og sikkerhed
+Testkonsulent 013 taler og skriver dansk og engelsk flydende. Sikkerhedsgodkendt.

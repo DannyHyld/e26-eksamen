@@ -1,0 +1,16 @@
+Testkonsulent 178
+Mail: konsulent178@example.com
+Telefon: +45 00 00 01 78
+Adresse: Testvej 178, 0000 Testby
+
+Karriereforløb
+Testkonsulent 178 kombinerer seks års erfaring som data- og løsningsarkitekt i energisektoren med en tidligere baggrund på tre år som systemudvikler i detailhandlen. Kombinationen giver en jordnær tilgang til arkitekturdesign, hvor løsninger er realistiske at bygge og drive.
+
+Nuværende rolle: Dataarkitekt i energisektoren (2020 til 2026)
+Siden 2020 har konsulenten været arkitekt for store dataplatforme til målerdata, elproduktion og forbrugsanalyser hos energiselskaber. Gennem alle seks år har vedkommende designet datapipelines og behandlingsmønstre omkring Spark. Fra 2023 til 2026, altså tre år, har Testkonsulent 178 desuden fastlagt arkitekturstandarder for analyse- og beregningskomponenter i Python. I de seneste to år fra 2024 til 2026 har arkitekturarbejdet også omfattet design af datamodeller og forespørgselslag i SQL samt udformning af rapporteringsarkitektur i Power BI til handels- og driftsenheder.
+
+Tidligere rolle: Systemudvikler i detailhandlen (2017 til 2020)
+Før skiftet til arkitektrollen arbejdede konsulenten tre år som udvikler i detailbranchen. Her programmerede, fejlrettede og vedligeholdt vedkommende interne butiks- og driftsløsninger i tæt samarbejde med forretningen. I det sidste år, fra 2019 til 2020, bestod udviklingsopgaverne i et års praktisk arbejde med vedligeholdelse, tilpasninger og fejlretning omkring SAP Basis.
+
+Kurser og formalia
+Kurser i TOGAF, Scrum og agil leverance. Begår sig ubesværet på dansk og engelsk. Ingen sikkerhedsgodkendelse.

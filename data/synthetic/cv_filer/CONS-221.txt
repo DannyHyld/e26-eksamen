@@ -1,0 +1,27 @@
+Testkonsulent 221
+Mail: konsulent221@example.com
+Telefon: +45 00 00 02 21
+Adresse: Testvej 221, 0000 Testby
+
+PROFIL
+Testkonsulent 221 er en erfaren systemudvikler med syv års sammenhængende arbejde i den offentlige sektor fra 2019 til 2026. Fokus ligger på stabil drift, nyudvikling og fejlretning i store statslige og kommunale forretningssystemer med tæt dialog til både sagsbehandlere og driftsteams.
+
+KERNEKOMPETENCER
+* ABAP: 7 års praktisk erfaring (2019 til 2026)
+* SAP Basis: 7 års praktisk erfaring (2019 til 2026)
+* SAP S/4HANA: 5 års praktisk erfaring (2021 til 2026)
+* Fiori: 5 års praktisk erfaring (2021 til 2026)
+
+UDVALGTE PROJEKTER
+Offentlig styrelse, applikationsudvikler (2021 til 2026)
+Udviklede og vedligeholdt nye brugergrænseflader i Fiori samt forretningslogik i ABAP på SAP S/4HANA. Testkonsulent 221 programmerede tilpasninger ved lovændringer, fejlrettede produktionshændelser og vedligeholdt tekniske opsætninger i SAP Basis i et agilt team organiseret efter Scrum og ITIL.
+
+Kommunalt fællesskab, udvikler (2019 til 2021)
+Skrev rapporter og integrationsmoduler i ABAP og fejlrettede driftskritiske kørsler. Vedligeholdt daglig teknisk overvågning og opdateringer i SAP Basis i tæt samarbejde med interne fagspecialister og eksterne leverandører.
+
+UDDANNELSE OG KURSER
+Professionsbachelor i IT og systemudvikling. Kurser i ITIL 4 Foundation og agil leverance i offentlige udviklingsteams.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

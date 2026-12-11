@@ -1,0 +1,19 @@
+Testkonsulent 124
+Mail: konsulent124@example.com
+Tlf.: +45 00 00 01 24
+Adresse: Testvej 124, 0000 Testby
+
+OVERBLIK
+Testkonsulent 124 er en rutineret IT-projektleder med ni års erfaring i den offentlige sektor fra 2017 til 2026. Fokus ligger udelukkende på projektledelse, leverancestyring, planlægning, risikohåndtering og budgetansvar for større offentlige digitaliseringsprogrammer. Den tekniske udvikling og arkitektur håndteres altid af projektets specialister, mens Testkonsulent 124 leder fremdriften og koordinerer mellem styregruppe, forretning og leverandører.
+
+LEDELSESERFARING OG LEVERANCER
+Statsligt moderniseringsprogram, projektleder (2021 til 2026)
+Ledte i fem år et større offentligt implementeringsforløb omkring SAP S/4HANA med fuldt budgetansvar og løbende rapportering til styregruppen. Fra 2023 til 2026 styrede Testkonsulent 124 desuden arbejdspakkerne for brugerflader i Fiori, og fra 2024 til 2026 koordinerede vedkommende leveranceplanerne for specialtilpasninger i ABAP. På tværs af SAP S/4HANA, Fiori og ABAP var ansvaret stramt afgrænset til tidsplaner, ressourceallokering, leverandørstyring og godkendelsesporte, så udviklingsholdene kunne levere uden blokeringer.
+
+Tværkommunalt økonomiprojekt, projektleder (2017 til 2021)
+Var ansvarlig for planlægning, udbudsstøtte, interessenthåndtering og milepælsopfølgning på tværs af kommunale enheder i den offentlige forvaltning. Koordinerede foranalyse og leverandørvalg frem mod den senere overgang til SAP S/4HANA.
+
+CERTIFICERINGER, SPROG OG SIKKERHED
+Certificeret i PRINCE2 og SAFe samt erfaring med ITIL.
+Sprog: Behersker dansk og engelsk i tale og på skrift.
+Sikkerhedsgodkendelse: Testkonsulent 124 er sikkerhedsgodkendt.

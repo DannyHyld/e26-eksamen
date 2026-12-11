@@ -1,0 +1,10 @@
+Testkonsulent 222
+konsulent222@example.com | +45 00 00 02 22 | Testvej 222, 0000 Testby
+
+Testkonsulent 222 arbejder som dataingeniør og har brugt de seneste ni år på at opbygge, kode og vedligeholde datapipelines og rapporteringsløsninger. Fra 2020 til 2026, i alt seks år, har hovedvægten ligget i energisektoren, hvor dagligdagen har handlet om store måledatamængder, produktionsdata og løbende fejlretning sammen med analytikere og forretningsansvarlige. Før det arbejdede vedkommende tre år som dataingeniør i den offentlige sektor fra 2017 til 2020.
+
+I energisektoren har Testkonsulent 222 kodet databehandlingsjobs i Spark i fem år (2021 til 2026) og skrevet samt vedligeholdt datatransformationer i dbt i fire år (2022 til 2026). Derudover har vedkommende gennem fire år fra 2022 til 2026 udviklet og tilpasset datamodeller og ledelsesrapporter i Power BI samt skrevet og optimeret udtræk i SQL i tre år (2023 til 2026). Arbejdet er gennemført i tværfaglige teams med Kanban og ugentlige prioriteringer sammen med forretningen.
+
+Under de tre år i den offentlige sektor bestod opgaverne i at programmere dataindtag, rette fejl i eksisterende datastrømme og indføre faste testrutiner. I det sidste år af ansættelsen fra 2019 til 2020 kodede og vedligeholdt konsulenten datatjenester i AWS, svarende til et års praktisk erfaring på platformen.
+
+Faglig baggrund omfatter en kandidatgrad i datalogi samt efteruddannelse i Scrum og datakvalitet. Konsulenten taler og skriver flydende dansk og engelsk. Ingen sikkerhedsgodkendelse.

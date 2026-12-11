@@ -1,0 +1,24 @@
+Testkonsulent 298
+E-mail: konsulent298@example.com
+Telefon: +45 00 00 02 98
+Adresse: Testvej 298, 0000 Testby
+
+Sikkerhedsspecialist i den offentlige sektor
+Testkonsulent 298 rådgiver og designer sikkerhedsløsninger for danske myndigheder og offentlige institutioner. Med otte års erfaring som sikkerhedsspecialist på det generelle sikkerhedsområde samt to års særskilt fokus på sikkerhedsdesign omkring SAP Basis kombinerer konsulenten overblik med praktisk forståelse for offentlig drift.
+
+Fokusområder og erfaringsår
+SIEM: 8 år (2018 til 2026)
+NIS2: 7 år (2019 til 2026)
+IAM: 6 år (2020 til 2026)
+Zero Trust: 4 år (2022 til 2026)
+SAP Basis: 2 år (2024 til 2026)
+
+Udvalgte designopgaver
+Gennem otte år har Testkonsulent 298 været arkitekt for logningsstrategier og overvågningsdesign i SIEM for flere offentlige myndigheder. Sideløbende designede konsulenten over syv år rammer for efterlevelse af NIS2, fastlagde over seks år adgangs- og rettighedsmodeller i IAM og tegnede gennem fire år en gradvis overgang til Zero Trust på tværs af følsomme forvaltningsnetværk.
+
+I perioden 2024 til 2026 gennemførte konsulenten desuden et toårigt forløb som sikkerhedsspecialist i det offentlige, hvor opgaven var at designe hærdningsstandarder, adgangskontroller og sikkerhedsprincipper for SAP Basis.
+
+Formelle forhold
+Uddannet cand.it. med kurser i ITIL og TOGAF.
+Sprog: Dansk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

@@ -1,0 +1,15 @@
+Test Enterprise Arkitekt 270
+Tlf: 00 00 02 70 | Mail: test.arkitekt270@example.org
+Testvænget 270, 0000 Testby
+født 01.01.1900
+
+Enterprise-arkitekt med otte års erfaring fra energiselskaber. Specialiseret i skalerbare cloud-miljøer. Jeg laver målbilleder, designprincipper og anbefalinger for tekniske valg. Jeg har arbejdet med SAFe og integrationsarkitektur. Jeg taler dansk og engelsk. Ingen aktiv sikkerhedsgodkendelse.
+
+Erfaring
+2018 - 2022, energiselskab: Målbillede for en cloud-platform til driftsdata. Anbefalede AWS som platform og tegnede, hvordan applikationer skulle pakkes (Docker, fem år).
+2022 - 2026, energiselskab: Container-orkestrering med Kubernetes (seks år) og AWS (fire år). Jeg skrev principper, som teamene skulle følge, og deltog i arkitekturforum.
+
+Uddannelse: Civilingeniør i it.
+
+Sådan arbejder jeg
+Jeg starter med at forstå forretningens behov, og derefter tegner jeg et enkelt billede, som både drift og udviklere kan kigge på. Jeg skriver korte beslutningsnotater, så valgene kan genfindes senere, og jeg tager gerne en tur ud til teamene for at høre, hvad der virker i praksis. Referencer kan udleveres ved forespørgsel.

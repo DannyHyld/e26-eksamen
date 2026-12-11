@@ -1,0 +1,22 @@
+Testkonsulent 198
+E-mail: konsulent198@example.com
+Telefon: +45 00 00 01 98
+Adresse: Testvej 198, 0000 Testby
+
+KARRIEREFORLØB I ENERGISEKTOREN
+Testkonsulent 198 er en erfaren it-projektleder med tolv års sammenhængende ledelseserfaring i energisektoren fra 2014 til 2026. Konsulenten har haft det overordnede ansvar for tidsplan, økonomi, leverandørstyring og forankring i forretningen på både store infrastrukturprogrammer og nyere datainitiativer.
+
+UDVALGTE PROJEKTER (SENESTE FØRST)
+
+Projektleder, koncernfælles rapporterings- og dataprogram (2021 til 2026)
+Ledte i fem år etablering og udvidelse af et datatransformationsspor baseret på dbt. Fra 2023 til 2026 styrede konsulenten desuden et treårigt datakonsolideringsspor omkring SQL, og fra 2024 til 2026 var Testkonsulent 198 ansvarlig for to års udrulning af nye ledelses- og driftsrapporter i Power BI til handel, produktion og økonomi. Arbejdet bestod udelukkende i projektledelse, budgetansvar, risikostyring og styregrupperapportering.
+
+Projektleder, kunde- og driftsmodernisering i energiselskab (2014 til 2021)
+Styrede gennem syv år en række tværgående forretnings- og it-projekter omkring kundeservice, afregningsprocesser og leverandørskift i energibranchen. Koordinerede interne fagspecialister, indkøb og eksterne konsulenthuse gennem faste faseovergange.
+
+LEDELSESMETODER
+PRINCE2 Practitioner, SAFe-certificering, ITIL Foundation og en kandidatgrad i erhvervsøkonomi.
+
+FORMELLE OPLYSNINGER
+Sprog: Dansk og engelsk på forhandlingsniveau.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

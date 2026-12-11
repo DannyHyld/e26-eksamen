@@ -1,0 +1,26 @@
+Testkonsulent 276
+Kontakt: konsulent276@example.com | +45 00 00 02 76 | Testvej 276, 0000 Testby
+
+Profiltekst
+Testkonsulent 276 er en erfaren teknisk arkitekt med femten års sammenhængende baggrund i banksektoren fra 2011 til 2026. Konsulenten har stor erfaring med at tegne løsninger, fastlægge datastrukturer og sikre sammenhæng mellem forretningsbehov og it-landskab i komplekse finansielle organisationer.
+
+Kompetenceoverblik
+- .NET: 11 års arkitekturerfaring (2015 til 2026)
+- Python: 11 års arkitekturerfaring (2015 til 2026)
+- MySQL: 11 års erfaring med løsnings- og databasearkitektur (2015 til 2026)
+- Metoder: TOGAF, SAFe, Scrum og forretningsanalyse
+
+Erfaring
+
+Løsningsarkitekt, større dansk bank (2015 til 2026)
+Gennem elleve år har Testkonsulent 276 været arkitekt for bankens interne rådgivnings-, beregnings- og datarapporteringsplatforme. Konsulenten designede forretningskritiske løsninger bygget på .NET og fastlagde samtidig arkitekturen for analytiske og automatiserede komponenter i Python. Dertil tegnede konsulenten datamodeller, replikeringsstrategier og driftsarkitektur baseret på MySQL på tværs af flere forretningsområder. Rollen omfattede beslutningsoplæg til arkitekturrådet samt tæt sparring med udviklingsteams.
+
+Systemarkitekt, finansiel virksomhed i banksektoren (2011 til 2015)
+I de første fire år som arkitekt i banksektoren udarbejdede konsulenten overordnede målbilleder, integrationsprincipper og systemdesigns til understøttelse af kredit- og rådgivningsprocesser.
+
+Kurser og metoder
+Civilingeniør i datalogi. Certificeret i TOGAF og videreuddannet i agil virksomhedsarkitektur.
+
+Sprog og sikkerhed
+Sprog: Dansk og engelsk på forretningsniveau.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

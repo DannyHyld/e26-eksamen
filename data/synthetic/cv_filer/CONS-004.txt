@@ -1,0 +1,16 @@
+Testkonsulent 004
+Mail: konsulent004@example.com
+Telefon: +45 00 00 00 04
+Adresse: Testvej 4, 0000 Testby
+
+Præsentation
+Testkonsulent 004 har arbejdet som informationssikkerhedsspecialist i energisektoren i seks år fra 2020 til 2026. Rollen kombinerer teknisk sikkerhedsarkitektur med fast deltagelse i styregruppemøder, risikofora og koordinering mellem drift og ledelse efter ITIL og TOGAF.
+
+Opgave 1: Sikkerhedsprogram for forsyningsnet i energisektoren (2020 til 2026)
+Gennem alle seks år designede og fastlagde Testkonsulent 004 rammeværket for informationssikkerhed efter ISO 27001 hos en større dansk energivirksomhed. Konsulenten deltog løbende i styregruppemøder for at præsentere risikobilledet, men kernen i leverancen var arkitekturarbejdet. Fra 2021 til 2026, svarende til fem års erfaring, var konsulenten arkitekt for og tegnede løsningen til virksomhedens SIEM, så hændelser fra både administrative systemer og forsyningskritiske miljøer blev korreleret efter faste mønstre.
+
+Opgave 2: Regulatorisk tilpasning i energisektoren (2023 til 2026)
+I de seneste tre år designede konsulenten den tekniske og organisatoriske målmodel for NIS2. Arbejdet indebar at fastlægge krav til logning, beredskabsplaner og leverandørstyring samt at tegne løsningen sammen med lokale driftschefer og eksterne rådgivere i et agilt leveranceforløb.
+
+Baggrund, sprog og godkendelser
+Cand.merc.dat. med kurser i risikostyring, ITIL og beredskabsledelse. Arbejder ubesværet på dansk og engelsk. Testkonsulent 004 er sikkerhedsgodkendt.

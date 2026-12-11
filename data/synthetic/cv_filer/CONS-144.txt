@@ -1,0 +1,18 @@
+Testkonsulent 144
+Mail: konsulent144@example.com
+Telefon: +45 00 00 01 44
+Adresse: Testvej 144, 0000 Testby
+
+Testkonsulent 144 har tolv års erfaring som projektleder i banksektoren, hvor perioden fra 2014 til 2026 har været præget af større transformationsprojekter med fuldt tidsplans-, risiko- og budgetansvar. Konsulenten arbejder udelukkende med ledelse, styring og koordinering og har aldrig siddet med kodning eller teknisk opsætning.
+
+Modernisering af containerplatform i stor dansk bank (2021 til 2026)
+Som projektleder styrede Testkonsulent 144 et femårigt program omkring indførelsen af Docker på tværs af bankens udviklingsafdelinger. Fra 2024 til 2026 omfattede ansvaret ligeledes et toårigt spor for Kubernetes, hvor konsulenten koordinerede bemanding, leverandøraftaler, afhængigheder og godkendelser i styregruppen. Selve arbejdet med Docker og Kubernetes blev udført af tekniske specialister, mens projektlederen holdt sammen på tidsplan, budget og beslutningsgrundlag for ledelsen.
+
+Skyprogram og infrastrukturstyring i bank (2022 til 2026)
+I fire år ledte konsulenten bankens program for overgang til AWS samt den tilhørende udrulning af Terraform på tværs af fire forretningsområder. Opgaven gjaldt udarbejdelse af styringsmodeller, risikoregistre og statusrapportering for AWS sporet og løbende koordinering af milepæle mellem driftsenheder og teams omkring Terraform. Ved gentagne leverancegates sikrede projektlederen, at både AWS migrationen og overdragelsen af Terraform procedurer overholdt aftalte rammer og bankens interne krav.
+
+Tidligere projektledelse i bank (2014 til 2021)
+Ledte syv år med sammenlægning af interne systemer, procesforbedringer og leverandørskift i tæt samarbejde med forretningen.
+
+Metoder, sprog og godkendelse
+Certificeret i PRINCE2 og SAFe. Sprog: dansk og engelsk. Sikkerhedsgodkendt.

@@ -1,0 +1,16 @@
+Testkonsulent 139
+Testvej 139, 0000 Testby | +45 00 00 01 39 | konsulent139@example.com
+
+FJORTEN ÅRS PROJEKTLEDELSE I PHARMA
+Testkonsulent 139 har fjorten års erfaring som IT-projektleder i medicinalbranchen. Som projektleder har vedkommende ledt komplekse forandrings- og infrastrukturprogrammer i regulerede pharmamiljøer med fokus på tydelig styring, budgetansvar, tidsplaner og samarbejde med kvalitets- og forretningsenheder.
+
+UDVALGTE FORLØB OG ANSVARSOMRÅDER
+* Skytransformation i medicinalproduktion: I fem år styrede og koordinerede Testkonsulent 139 flytning og konsolidering af forretningskritiske systemer i Azure, herunder leverandørstyring, risikohåndtering og løbende afrapportering til styregruppen.
+* Multi-cloud og containerinitiativer: Ledte gennem tre år tværgående projektspor omkring både AWS og Docker, hvor målet var hurtigere og mere ensartede leverancer mellem interne teams og eksterne partnere.
+* Plattformodernisering: Havde i to år projektledelsen og det samlede koordineringsansvar for et program, der indførte Kubernetes som fælles driftsplatform på tværs af flere pharmasites.
+* Tidligere pharmaprojekter: Gennem de øvrige år i medicinalindustrien ledte konsulenten forretningsnære it-projekter, udbud og organisatorisk implementering fra opstart til overdragelse i drift.
+
+CERTIFICERINGER, SPROG OG SIKKERHED
+PRINCE2, SAFe og ITIL samt kurser i projektstyring i regulerede brancher.
+Sprog: Dansk i skrift og tale.
+Sikkerhedsgodkendelse: Testkonsulent 139 er sikkerhedsgodkendt.

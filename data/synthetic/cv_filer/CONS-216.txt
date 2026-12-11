@@ -1,0 +1,23 @@
+Testkonsulent 216
+Testvej 216, 0000 Testby
+Telefon: +45 00 00 02 16 | Mail: konsulent216@example.com
+
+Kort biografi
+Erfaren applikationsudvikler med ni års arbejde i energisektoren (2017 til 2026) efterfulgt af et tidligere år i detailhandlen (2016 til 2017). Testkonsulent 216 har primært kodet forretningslogik, integrationer og brugerflader til afregning, vedligehold og kundeservice i forsyningsvirksomheder.
+
+Teknisk erfaring i tal
+* SAP S/4HANA: ni år (2017 til 2026, energisektoren)
+* ABAP: syv år (2019 til 2026, energisektoren)
+* Fiori: seks år (2020 til 2026, energisektoren)
+* COBOL: et år (2016 til 2017, detailhandlen)
+
+Udvalgte opgaver
+
+Forsynings- og afregningsplatform i energiselskab (2017 til 2026)
+Udviklede og vedligeholdt løsninger i SAP S/4HANA gennem ni år for en større aktør i energibranchen. Fra 2019 programmerede og fejlrettede Testkonsulent 216 kundespecifik forretningslogik og snitflader i ABAP til målerhåndtering og fakturering. Siden 2020 har arbejdet også omfattet udvikling og vedligeholdelse af brugerflader i Fiori, så teknikere og kundeservice fik enklere arbejdsgange. Leverancerne blev planlagt i Scrum med løbende test sammen med forretningskonsulenter.
+
+Kasseløsning og batchkørsler hos detailkæde (2016 til 2017)
+Vedligeholdt, fejlrettede og videreudviklede i et år programmer i COBOL til natlige salgsopgørelser og vareafstemninger i en dansk detailvirksomhed.
+
+Kurser, sprog og sikkerhed
+Kurser i Scrum og ITIL. Taler og skriver dansk og engelsk. Ikke sikkerhedsgodkendt.

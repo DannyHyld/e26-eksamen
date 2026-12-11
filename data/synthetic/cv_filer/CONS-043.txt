@@ -1,0 +1,18 @@
+Testkonsulent 043
+Mail: konsulent043@example.com
+Tlf.: +45 00 00 00 43
+Adresse: Testvej 43, 0000 Testby
+
+Kort præsentation
+Løsningsarkitekt med ni års erfaring fra banksektoren. Testkonsulent 043 har gennem hele sin karriere som arkitekt tegnet skalerbare skyløsninger og fastlagt tekniske principper for store finansielle organisationer, hvor driftssikkerhed, risikostyring og overholdelse af finansielle regler er afgørende.
+
+Arkitekturerfaring uden faste årstal, opgjort i samlet praksis
+* Multi-cloud målarkitektur i banksektoren: Otte års erfaring med at designe løsninger på AWS samt syv års erfaring som arkitekt for platforme i Azure. Har udarbejdet sammenlignelige arkitekturmønstre, så bankens forretningsområder kan placere kritiske systemer ensartet på tværs af begge platforme.
+* Standardiseret infrastrukturdesign: Syv års erfaring med at fastlægge strukturer og retningslinjer for Terraform, herunder modulopbygning, miljøadskillelse og governance for udviklings- og driftsteams.
+* Tværgående forankring: Testkonsulent 043 har faciliteret arkitekturråd, afholdt workshops med produktejere og sparret med leverandører i store SAFe-programmer.
+
+Metoder og efteruddannelse
+Certificeret i TOGAF og SAFe samt gennemførte kurser i finansiel risikostyring, arkitekturstyring og ITIL. Har desuden undervist interne teams i dokumentation af løsningsdesign og tekniske beslutningslogge.
+
+Sprog og godkendelse
+Arbejder ubesværet på både dansk og engelsk i internationale bankmiljøer. Har en gyldig sikkerhedsgodkendelse.

@@ -1,0 +1,22 @@
+Testkonsulent 207
+Mail: konsulent207@example.com
+Telefon: +45 00 00 02 07
+Adresse: Testvej 207, 0000 Testby
+
+Karriereforløb (ældste til nyeste)
+
+2015 til 2017: Systemudvikler i pharmasektoren
+Testkonsulent 207 indledte karrieren med to års udviklingsarbejde hos en medicinalvirksomhed. Her programmerede og vedligeholdt vedkommende infrastrukturkode i Terraform gennem begge år for at understøtte reproducerbare test- og produktionsmiljøer til interne laboratorie- og kvalitetssystemer. Arbejdet stillede høje krav til sporbarhed, testdokumentation og faste ændringsprocedurer efter ITIL.
+
+2017 til 2021: Systemudvikler i banksektoren
+I 2017 skiftede Testkonsulent 207 til banksektoren, hvor arbejdet blev rettet mod forretningskritiske stormaskinesystemer. Fra 2017 udviklede, skrev og fejlrettede vedkommende batchafvikling i JCL og driftsrutiner på z/OS. Fra 2018 kom transaktionsprogrammering og vedligeholdelse i CICS til, hvor fokus var kort svartid og høj stabilitet på betalings- og kontofunktioner.
+
+2021 til 2026: Seniorudvikler i banksektoren
+Siden 2021 har konsulenten fortsat kodningen i JCL, z/OS og CICS og samtidig udvidet opgaverne med fem års praktisk udvikling i Azure. Her blev der skrevet integrationskomponenter og støttefunktioner i Azure, som bandt bankens kernefunktioner sammen med nyere selvbetjeningskanaler. Opgaverne blev gennemført i agile teams efter Scrum og SAFe med tæt kontakt til forretningsejere.
+
+Samlet teknisk erfaring pr. december 2026
+* Ni år som udvikler i banksektoren: JCL (ni år), z/OS (ni år), CICS (otte år siden 2018), Azure (fem år siden 2021)
+* To år som udvikler i pharmasektoren: Terraform (to år)
+
+Sprog og sikkerhed
+Taler og skriver flydende dansk og engelsk. Ikke sikkerhedsgodkendt.

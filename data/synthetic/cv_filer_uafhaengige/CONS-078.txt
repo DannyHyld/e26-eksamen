@@ -1,0 +1,23 @@
+TEST ENTERPRISE ARKITEKT 78
+Test Enterprise Arkitekt 78 | Testvej 78, 0000 Testby
+test.arkitekt78@example.com | +45 00 00 00 78
+Født 01.01.1900
+
+KORT FORTALT
+Enterprise-arkitekt i tolv år hos offentlige myndigheder. Jeg arbejder med de centrale kernesystemer og tager mig af løsningsdesign, risikovurdering og samspillet på tværs af systemer. Jeg er vant til integrationsarkitektur. Jeg taler dansk og engelsk. Ikke sikkerhedsgodkendt.
+
+TEKNOLOGIER OG ÅR
+CICS, 11 år
+DB2, 11 år
+COBOL, 9 år
+z/OS, 8 år
+Azure, 4 år
+
+OPGAVER
+2014 - 2018, kommunal og statslig it-leverandør: Tegnede arkitektur for DB2-databaser og CICS-transaktioner på mainframe. Skrev designoplæg og vurderede risici ved ændringer.
+2018 - 2022, central myndighed: Arkitektur på tværs af mainframe og nyere systemer. Beskrev, hvordan COBOL-moduler kunne udstille funktioner til andre systemer.
+2022 - 2026: Rådgivning om flytning af dele af platformen til Azure. Review af andres design og deltagelse i arkitekturudvalg.
+
+Uddannelse: Diplomingeniør, 2010.
+
+Note: jeg har ikke været i job siden november 2026.

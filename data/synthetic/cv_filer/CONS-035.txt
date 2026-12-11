@@ -1,0 +1,10 @@
+Testkonsulent 035
+Testvej 35, 0000 Testby | +45 00 00 00 35 | konsulent035@example.com
+
+Gennem 13 år, fra 2013 til 2026, har Testkonsulent 035 fungeret som projektleder og programansvarlig i den offentlige sektor. Opgaverne har spændt fra store udbudsforløb til flerstrengede overgangsprojekter, hvor konsulenten altid har haft det overordnede styrings-, tidsplans- og budgetansvar uden selv at sidde med teknisk udvikling eller konfiguration.
+
+I perioden 2023 til 2026 ledte Testkonsulent 035 et omfattende offentligt transformationsprogram omkring SAP S/4HANA og Fiori. Over disse tre år styrede konsulenten flere leverandørspor, havde budgetansvar for hele programmet og koordinerede forretningstests for brugerflader i Fiori samt datakonvertering ind i SAP S/4HANA. Hver måned rapporterede Testkonsulent 035 risici, bemanding og milepæle for SAP S/4HANA og Fiori til departementets styregruppe.
+
+Tidligere, gennem fem år i perioden 2018 til 2023, var konsulenten ansvarlig for en portefølje af forvaltnings- og opgraderingsprojekter med fokus på ABAP og SAP Basis. Her koordinerede projektlederen leveranceplaner mellem eksterne ABAP-leverandører og interne driftsgrupper inden for SAP Basis, styrede release-vinduer for SAP Basis og sikrede overholdelse af kontrakter og servicemål for tilpasninger leveret i ABAP. I de første fem år af karrieren i det offentlige, fra 2013 til 2018, styrede konsulenten generelle digitaliserings- og sagsbehandlingsprojekter.
+
+Certificeret i PRINCE2, SAFe og ITIL. Arbejder rutineret på både dansk og engelsk. Er sikkerhedsgodkendt.

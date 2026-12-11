@@ -1,0 +1,12 @@
+Testkonsulent 072
+Testvej 72, 0000 Testby | +45 00 00 00 72 | konsulent072@example.com
+
+Gennem femten år fra 2011 til 2026 har Testkonsulent 072 arbejdet som it-arkitekt i energisektoren med ansvar for at fastlægge langtidsholdbare løsninger til forsyning, økonomi og driftsplanlægning. Fra starten i 2011 har konsulenten været arkitekt for både SAP S/4HANA og SAP Basis, hvilket i dag udgør femten års erfaring med hvert område. Opgaverne har omfattet udarbejdelse af målarkitekturer, teknisk styring af større opgraderinger og løbende afstemning mellem forretningens krav og driftsorganisationens rammer.
+
+Siden 2012 har Testkonsulent 072 desuden haft fjorten års arkitekterfaring med ABAP, hvor fokus har været på at tegne udvidelsesmodeller, fastlægge grænseflader og sikre ensartede designprincipper for interne og eksterne udviklingsteams. Fra 2015 til 2026, svarende til elleve år, har konsulenten ligeledes designet brugergrænsefladearkitekturer baseret på Fiori, så medarbejdere på kraftværker, i kundeservice og i administrationen arbejder i sammenhængende forløb. I hele perioden har konsulenten deltaget i arkitekturråd, udarbejdet beslutningsgrundlag til ledelser og understøttet agile leverancer efter SAFe og TOGAF.
+
+FAKTALISTE
+* Rolle og branche: Arkitekt, 15 år i energisektoren.
+* Kurser og certificeringer: TOGAF, SAFe og ITIL.
+* Sprog: Dansk.
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

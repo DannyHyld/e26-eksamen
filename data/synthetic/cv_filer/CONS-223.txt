@@ -1,0 +1,24 @@
+CV: Testkonsulent 223
+Adresse: Testvej 223, 0000 Testby
+E-mail: konsulent223@example.com
+Telefon: +45 00 00 02 23
+
+Testkonsulent 223 har gennem fjorten år, fra 2012 til 2026, virket som løsningsarkitekt i banksektoren. Fokus er at tegne robuste og sporbare systemlandskaber, der lever op til skrappe finansielle krav til driftssikkerhed, oppetid og dokumentation.
+
+SENESTE OPDRAG I BANKSEKTOREN
+
+Kernebank og rådgivningsplatform (2019 til 2026)
+Var arkitekt for moderniseringen af interne sagsbehandlingssystemer og eksterne kundeportaler. Testkonsulent 223 fastlagde snitflader og domæneopdeling for tjenester baseret på .NET og Java, mens udvalgte interne værktøjer blev designet på Flask. Sideløbende tegnede konsulenten datamodeller og replikeringsprincipper på MySQL til rapportering og sagslogning. Samarbejdede tæt med forretningsområder, compliance og udviklingsteams under SAFe.
+
+Kredit- og betalingsløsninger (2012 til 2019)
+Designede integrationsarkitektur og fælles standarder på tværs af flere forretningsenheder i en større dansk bank. Fastlagde tekniske retningslinjer for løsninger bygget i .NET, Java og Flask, og indførte fra 2016 fælles arkitekturprincipper for anvendelsen af MySQL.
+
+SAMLET ERFARING
+* Løsningsarkitekt i bank: 14 år
+* .NET: 13 års arkitekterfaring (siden 2013)
+* Flask: 13 års arkitekterfaring (siden 2013)
+* Java: 12 års arkitekterfaring (siden 2014)
+* MySQL: 10 års arkitekterfaring (siden 2016)
+
+METODER, SPROG OG GODKENDELSE
+Certificeret i TOGAF 9 og uddannet i ITIL samt agil arkitekturstyring. Arbejdssprog er dansk i både skrift og tale. Testkonsulent 223 er sikkerhedsgodkendt.

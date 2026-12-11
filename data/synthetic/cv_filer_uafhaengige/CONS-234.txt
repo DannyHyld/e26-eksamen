@@ -1,0 +1,19 @@
+Eksempel Systemarkitekt 234
+(+45) 00 00 02 34
+eksempel.234@example.com
+Eksempelstien 234, 0000 Eksempelby
+
+Systemarkitekt med fire års praksis i offentlige myndigheder, hvor jeg arbejder på datapipelines og rapportering. Jeg tager mig af løsningsdesign, risikovurdering og samspil på tværs af dbt, SQL, Power BI og Spark. Jeg bruger TOGAF og integrationsarkitektur. Dansk og engelsk. Jeg er sikkerhedsgodkendt til arbejde i offentlige miljøer.
+
+Erfaring
+2022 - 2026, offentlig myndighed:
+- tegnede arkitekturen for et nyt datalager
+- skrev beskrivelser af, hvordan SQL-modeller og dbt skulle struktureres (dbt i et år)
+- valgte, hvordan Power BI skulle læse fra lageret (tre år)
+- vurderede Spark til tunge kørsler (to år)
+- afholdt designreviews med udviklerne
+
+Uddannelse: Cand.it., TOGAF-certificeret.
+
+Sådan arbejder jeg
+Jeg tegner løsningerne, så både forretning og udviklere kan følge dem, og jeg skriver korte begrundelser for de valg, jeg tager. Jeg bruger tid på at lytte til teamene, før jeg lander et design. Jeg tager gerne ansvar for, at arkitekturen faktisk bliver fulgt, når teamet går i gang. Referencer kan udleveres på forespørgsel.

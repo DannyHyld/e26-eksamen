@@ -1,0 +1,9 @@
+Testkonsulent 137 | konsulent137@example.com | +45 00 00 01 37 | Testvej 137, 0000 Testby
+
+Testkonsulent 137 har i fjorten år, fra 2012 til 2026, arbejdet som løsnings- og dataarkitekt i detailhandlen. Gennem hele perioden har hovedopgaven været at tegne målarkitektur, fastlægge designprincipper og skabe sammenhæng mellem forretningens behov i butiksdrift, lagerstyring, prissætning og e-handel på den ene side og virksomhedens tekniske dataplatforme på den anden.
+
+I alle fjorten år har Testkonsulent 137 været arkitekt for løsninger baseret på Python, Spark og dbt. Konsulenten har designet skalerbare datastrømme i Spark til store transaktionsmængder fra detailkæder, fastlagt strukturen for transformationer og datakvalitet i dbt samt tegnet rammerne for analytiske tjenester og automatisering i Python. Siden 2016, altså gennem ti år, har ansvaret desuden omfattet design af ledelses- og butiksrapportering i Power BI, så kædeledelse og indkøbere har kunnet følge salg og kampagner på et fælles og konsistent datagrundlag.
+
+Samarbejdet med kommercielle direktører, produktejere og udviklingsteams bygger på klare arkitekturbeslutninger og praktisk styring gennem metoder som TOGAF, SAFe og agil leverance. Konsulenten har desuden taget kurser i forretningsarkitektur og datastyring.
+
+Testkonsulent 137 kommunikerer flydende på både dansk og engelsk. Der foreligger ingen godkendelse, da konsulenten er ikke sikkerhedsgodkendt.

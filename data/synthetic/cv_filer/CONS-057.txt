@@ -1,0 +1,21 @@
+Testkonsulent 057
+Mail: konsulent057@example.com
+Telefon: +45 00 00 00 57
+Adresse: Testvej 57, 0000 Testby
+
+Udvikler i den offentlige sektor (2017 til 2026)
+Testkonsulent 057 har ni års sammenhængende erfaring som systemudvikler i den offentlige sektor, hvor hverdagen består af nyudvikling, vedligeholdelse og fejlretning i store borger- og fagsystemer.
+
+Projektforløb, nyeste øverst
+
+Offentlig myndighed, systemudvikler (2021 til 2026)
+I de seneste fem år har Testkonsulent 057 skrevet og vedligeholdt programkode i COBOL samt kodet og fejlrettet kørselsopsætninger i JCL til myndighedens kerneforretning. Samtidig indgik dagligt udviklingsarbejde i CICS til realtidsbehandling af sager og løbende vedligeholdelse af datahåndtering i DB2. Samarbejdet foregik i et tværfagligt Scrum-team med tæt kontakt til fagspecialister og testere.
+
+Offentlig styrelse, systemudvikler (2019 til 2021)
+Arbejdede to år med videreudvikling og fejlretning i CICS og DB2 i forbindelse med lovændringer og nye beregningsregler. Programmerede rettelser, udarbejdede enhedstests og bistod ved produktionssætninger.
+
+Offentlig forvaltning, systemudvikler (2017 til 2019)
+Startede i 2017 som udvikler i et driftstæt team og kodede fra 2018 løsninger i CICS. Samlet set giver forløbet otte års praktisk kodning i CICS (2018 til 2026), syv år i DB2 (2019 til 2026), fem år i COBOL (2021 til 2026) og fem år i JCL (2021 til 2026).
+
+Uddannelse, sprog og sikkerhed
+Videregående teknisk uddannelse samt kurser i Scrum og ITIL. Flydende dansk og engelsk. Ingen sikkerhedsgodkendelse.

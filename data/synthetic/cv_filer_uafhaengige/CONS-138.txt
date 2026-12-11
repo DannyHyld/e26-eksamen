@@ -1,0 +1,26 @@
+Test Testrup
+Specialiseret it-projektleder
+
+Kontakt
+E-mail: test.testrup@example.org
+Telefon: 00 00 01 38
+Adresse: Eksempelvej 138, 0000 Testrup
+Født: 01.01.1900
+
+Om mig
+Det her er CV'et for Test Testrup, it-projektleder med otte års erfaring fra stat og styrelser. Jeg er god til infrastruktur som kode og cloud. Jeg koordinerer tværfaglige teams og fremdriften i skiftet fra gamle servere til moderne miljøer. Jeg arbejder agilt og kan lide Scrum. Jeg taler dansk og engelsk. Jeg har ingen sikkerhedsgodkendelse.
+
+Projekter
+2018 - 2021: Styrelse. Flytning af en fagapplikation i containere. Teamet brugte Docker, og jeg tog mig af plan og interessenter.
+2021 - 2024: Offentlig myndighed. Kubernetes-klynger til flere afdelinger (fem år med Kubernetes og Docker i alt). Jeg havde ansvaret for forløbet og bemandingen.
+2024 - 2026: Styrelse. Opsætning af miljøer i AWS med Terraform. Tre år med begge dele.
+
+Uddannelse: Bachelor i it, Scrum Master (PSM I).
+
+Test Testrup
+
+Sådan arbejder jeg
+Jeg holder et lille, fast rytmeforløb med teamene og taler åbent om forsinkelser og risici. Jeg er ikke selv teknikeren, men jeg forstår nok til at stille de rigtige spørgsmål og sikre, at beslutningerne tages i tide.
+
+Kompetencer
+Projektledelse, Scrum, Docker, Kubernetes, Terraform, AWS

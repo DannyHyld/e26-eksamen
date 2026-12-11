@@ -1,0 +1,17 @@
+Testkonsulent 007
+Testvej 7, 0000 Testby | Mail: konsulent007@example.com | Tlf.: +45 00 00 00 07
+
+Kort profil
+It-arkitekt med to års erfaring i banksektoren fra 2024 til 2026. Testkonsulent 007 samarbejder tæt med udviklingsteams, produktledere og risikofunktioner om at omsætte forretningskrav til klare tekniske beslutninger.
+
+Arkitekturopgaver i banksektoren (2024 til 2026)
+I det første år som it-arkitekt i banken fastlagde konsulenten fælles arkitekturprincipper for dokumentation, testmiljøer og overdragelse til drift i tråd med TOGAF og Scrum. I det seneste år, fra 2025 til 2026, har opgaverne haft et konkret teknisk tyngdepunkt:
+* Designede containerbaseret driftsarkitektur med Docker (1 års erfaring) og tegnede løsningen for orkestrering og skalerbarhed i Kubernetes (1 års erfaring).
+* Var arkitekt for hybrid skyudrulning, hvor konsulenten fastlagde netværksopdeling og ansvarsgrænser på både Azure (1 års erfaring) og AWS (1 års erfaring).
+* Sparrede løbende med arkitekturboardet om omkostningskontrol, leverandørvalg og risikovurdering på tværs af bankens afdelinger.
+
+Kurser og certificeringer
+Kandidat i softwareteknologi. Certificeret i TOGAF Foundation og kursus i agil arkitekturstyring.
+
+Sprog og godkendelser
+Testkonsulent 007 arbejder på både dansk og engelsk i tale og skrift. Ikke sikkerhedsgodkendt.

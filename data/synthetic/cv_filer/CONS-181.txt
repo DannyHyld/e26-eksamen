@@ -1,0 +1,33 @@
+Testkonsulent 181
+E-mail: konsulent181@example.com
+Telefon: +45 00 00 01 81
+Adresse: Testvej 181, 0000 Testby
+
+PROFIL
+Testkonsulent 181 er en erfaren softwareudvikler med ti års sammenhængende arbejde i energisektoren fra 2016 til 2026. Fokus ligger på stabil backendudvikling, databaser og driftskritiske webtjenester til forsyningsvirksomheder og energihandel. Samarbejdet sker tæt med forretningsanalytikere, produktejere og driftsteams i agile Scrum-forløb.
+
+KERNEKOMPETENCER
+* Systemudvikling i energibranchen (10 år, 2016 til 2026)
+* MySQL: 9 års praktisk udvikling og forespørgselsoptimering (siden 2017)
+* Flask: 9 års erfaring med opbygning og drift af webtjenester (siden 2017)
+* Python: 8 års kodning og vedligeholdelse (siden 2018)
+* .NET: 8 års udvikling af forretningskomponenter (siden 2018)
+
+UDVALGTE PROJEKTER
+2021 til 2026: Udvikler, afregningsplatform hos dansk energiselskab
+Testkonsulent 181 udviklede og vedligeholdt centrale moduler til forbrugsafregning og målerdata. Programmerede nye integrationer i Python og Flask, fejlrettede ydeevneproblemer i MySQL og skrev udvidelser til eksisterende .NET-tjenester. Deltog i daglig sprintplanlægning efter Scrum og gennemførte kodereviews på tværs af to udviklingsteams.
+
+2018 til 2021: Udvikler, handels- og prognosesystem i energisektoren
+Skrev beregningsmotorer i Python og .NET, vedligeholdt datamodeller i MySQL og udbyggede interne webgrænseflader med Flask. Arbejdede tæt sammen med risikoafdelingen om kravspecifikation og testforløb.
+
+2016 til 2018: Udvikler, kundeportal hos forsyningsvirksomhed
+Startede i branchen med fejlrettelse og løbende vedligeholdelse af ældre energiløsninger. Fra 2017 programmerede konsulenten nye tjenester i Flask og byggede databaselag i MySQL.
+
+UDDANNELSE OG KURSER
+* Professionsbachelor i softwareudvikling
+* Kursus i Scrum og agil leverance
+* ITIL Foundation introduktionskursus
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

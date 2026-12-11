@@ -1,0 +1,23 @@
+Testkonsulent 112
+Mail: konsulent112@example.com | Telefon: +45 00 00 01 12 | Adresse: Testvej 112, 0000 Testby
+
+NØGLEPROFIL TIL OFFENTLIGE OPGAVER
+Testkonsulent 112 er en senior IT-projektleder med 15 års sammenhængende erfaring i den offentlige sektor fra 2011 til 2026. Gennem hele perioden har arbejdet været forankret i styrelser og kommunale fællesskaber med fokus på sikkerhedsprogrammer, kontraktstyring, budgetansvar og forankring i driften.
+
+DOKUMENTEREDE OPGAVER
+1. Program- og projektleder, NIS2-implementering i statslig myndighed (2021 til 2026, 5 år)
+Ledte og koordinerede myndighedens femårige arbejde med forberedelse og gennemførelse af NIS2-krav. Havde ansvar for styregruppeoplæg, risikorapportering og tværgående koordinering mellem jura, drift og leverandører.
+
+2. Projektleder, etablering og driftsoverdragelse af SIEM i offentlig sektor (2019 til 2024, 5 år)
+Styrede et femårigt udbuds- og implementeringsforløb for overvågningsplatformen SIEM. Var ansvarlig for milepæle, økonomi og godkendelsesprøver.
+
+3. Projektleder, sikkerhedsmodernisering med Zero Trust (2017 til 2021, 4 år)
+Var ansvarlig for et fireårigt program i en offentlig driftsorganisation omkring indførelse af Zero Trust. Testkonsulent 112 styrede leverandører, tidsplaner og interessentkommunikation.
+
+4. Projektleder, informationssikkerhed efter ISO 27001 (2014 til 2017, 3 år)
+Ledte i tre år opbygning og forankring af processer efter ISO 27001, samt i de indledende år 2011 til 2014 generelle offentlige digitaliseringsprojekter.
+
+FORMELLE KVALIFIKATIONER
+Cand.scient.pol., certificeret i PRINCE2, SAFe og ITIL.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

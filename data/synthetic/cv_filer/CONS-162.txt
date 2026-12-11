@@ -1,0 +1,10 @@
+Testkonsulent 162
+konsulent162@example.com | +45 00 00 01 62 | Testvej 162, 0000 Testby
+
+Testkonsulent 162 er softwareudvikler med femten års sammenhængende erfaring fra den offentlige sektor, fra 2011 til 2026, kombineret med tre års udviklingsopgaver i detailbranchen i perioden 2023 til 2026. Gennem hele karrieren har fokus ligget på at kode, vedligeholde og fejlrette driftstunge applikationer tæt på sagsbehandlere, forretningsejere og driftsteams.
+
+I den offentlige sektor har udviklingsarbejdet spændt bredt over både borgerrettede løsninger og interne forvaltningssystemer. Testkonsulent 162 har programmeret i Python i alle femten år siden 2011, blandt andet til databehandling, regelmotorer og integrationer mellem myndigheder. Fra 2012 til 2026, svarende til fjorten års praksis, har vedkommende udviklet databaselag, optimeret forespørgsler og fejlrettet datamodeller i MySQL. Derudover har konsulenten skrevet og vedligeholdt forretningslogik i .NET gennem tolv år fra 2014 til 2026 samt programmeret fagsystemer i Java i elleve år fra 2015 til 2026.
+
+Sideløbende har konsulenten løst udviklingsopgaver i detailhandlen gennem tre år fra 2023 til 2026. Her har arbejdet bestået i at vedligeholde kasse- og ordrekomponenter samt i det seneste år, fra 2025 til 2026, at kode logopsamling, hændelsesregler og tilpasninger til virksomhedens SIEM-opsætning. Det praktiske samarbejde er sket i tværfaglige teams med Scrum, agil leverance og faste gennemgange af kodekvalitet og dokumentation efter ITIL.
+
+Konsulenten har deltaget i løbende kurser inden for testdrevet udvikling og agil teamledelse. Arbejdssprog er både dansk og engelsk på forhandlingsniveau. Ikke sikkerhedsgodkendt.

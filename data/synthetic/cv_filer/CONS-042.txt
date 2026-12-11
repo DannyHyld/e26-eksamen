@@ -1,0 +1,10 @@
+Testkonsulent 042
+konsulent042@example.com | +45 00 00 00 42 | Testvej 42, 0000 Testby
+
+Testkonsulent 042 har otte års erfaring som IT-arkitekt i den offentlige sektor, dækkende perioden fra 2018 til 2026. Gennem hele forløbet har opgaven været at tegne løsninger, fastlægge målarkitektur og sikre sammenhæng mellem forretningskrav og langtidsholdbare platforme hos offentlige myndigheder. Arbejdet er udført i tæt dialog med styrelser, leverandører og udviklingsteams under faste styringsmodeller som TOGAF, SAFe og ITIL.
+
+I de første fire år, fra 2018 til 2022, var Testkonsulent 042 arkitekt for modernisering og konsolidering af centrale stormaskineløsninger i det offentlige. Her designede og specificerede vedkommende arkitekturen på tværs af z/OS, CICS, COBOL og JCL. Det indebar blandt andet at tegne snitflader mellem transaktionsbehandling i CICS og natlige kørsler i JCL, ligesom arkitekturen for ældre COBOL-systemer på z/OS blev dokumenteret og tilpasset skærpede krav til driftssikkerhed og sporbarhed.
+
+Fra 2022 til 2026 skiftede tyngdepunktet til skybaseret målarkitektur, hvor fire års arbejde har været koncentreret om Azure i den offentlige sektor. Her fastlagde vedkommende referencearkitekturer i Azure, vurderede overgangen fra ældre platforme til moderne driftsmodeller og udarbejdede beslutningsoplæg til direktion og arkitekturråd. Workshops med forretningsrepræsentanter og udbudsfaglige rådgivere har været en fast del af hverdagen.
+
+Uddannelsesbaggrunden omfatter en videregående IT-uddannelse suppleret med kurser i TOGAF, løsningsarkitektur og offentlig digitalisering. Arbejdssprogene er både dansk og engelsk på forhandlingsniveau. Testkonsulent 042 er sikkerhedsgodkendt og vant til at håndtere fortroligt materiale i offentlige myndigheder.

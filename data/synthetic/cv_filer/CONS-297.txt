@@ -1,0 +1,10 @@
+Testkonsulent 297
+konsulent297@example.com | +45 00 00 02 97 | Testvej 297, 0000 Testby
+
+Testkonsulent 297 har i ti år fra 2016 til 2026 arbejdet som softwareudvikler i banksektoren. Gennem hele karrieren har fokus været på stabil backend- og applikationsudvikling til kernefunktioner som kunderegistrering, betalingsafvikling og intern sagsbehandling i tæt samspil med forretningsanalytikere og testspecialister.
+
+De seneste ni år (2017 til 2026) har konsulenten skrevet, vedligeholdt og fejlrettet komplekse applikationer i Java samt udviklet og optimeret databaser og datamodeller i MySQL. Opgaverne har spændt fra nyudvikling af kundevendte komponenter til løbende fejlretning og opgradering af driftskritiske moduler med høje krav til oppetid og sporbarhed.
+
+Siden 2018 har Testkonsulent 297 desuden opbygget otte års praktisk erfaring med at kode forretningstjenester i .NET og bygge letvægts webtjenester i Flask. Konsulenten har både skrevet nye integrationer fra bunden og ryddet op i eksisterende kodebaser i agile leveranceteams, hvor Scrum og faste kodegennemgange har været en del af hverdagen.
+
+Det første år i branchen (2016 til 2017) arbejdede konsulenten med vedligeholdelse, enhedstest og fejlretning på bankens interne rådgiverværktøjer. Uddannelsesmæssigt har konsulenten en professionsbachelor i softwareudvikling fra 2016 og kurser i sikker kodning. Arbejdssprogene er dansk og engelsk, og der er ingen sikkerhedsgodkendelse.

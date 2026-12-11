@@ -1,0 +1,20 @@
+Testkonsulent 103
+Adresse: Testvej 103, 0000 Testby | Telefon: +45 00 00 01 03 | Mail: konsulent103@example.com
+
+KORT OVERBLIK
+Rolle: IT-projektleder med 11 års erfaring (2015 til 2026) i den offentlige sektor.
+Metoder: PRINCE2, SAFe, Scrum og ITIL.
+Sprog: Dansk og engelsk på forhandlingsniveau.
+Godkendelse: Sikkerhedsgodkendt.
+
+PROJEKTERFARING I DET OFFENTLIGE
+Fra 2022 til 2026 styrede Testkonsulent 103 et flerårigt moderniseringsforløb i en statslig styrelse. Opgaven indebar fire års projektledelse af leverancer baseret på Docker samt to års koordinering af teams, der arbejdede med Kubernetes fra 2024 til 2026. Fokus lå på tidsplan, budgetansvar, risikolog og samarbejde mellem forretningskontorer og tekniske leverandører.
+
+Mellem 2021 og 2024 ledte vedkommende et offentligt platformsskifte omkring Azure over tre år. Rollen bestod i at styre udbudsopfølgning, koordinere tværgående arbejdspakker og klargøre beslutningsoplæg til styregruppen, så milepæle og myndighedskrav blev overholdt.
+
+I perioden 2019 til 2021 var Testkonsulent 103 ansvarlig for et toårigt infrastrukturprojekt i en offentlig driftsorganisation med fokus på Terraform. Arbejdet omfattede leverandørstyring, bemandingsplanlægning, løbende fremdriftsrapportering og afstemning med informationssikkerhed.
+
+Fra 2015 til 2019 ledte vedkommende mindre og mellemstore offentlige digitaliseringsprojekter inden for borgerrettede sagsbehandlingssystemer med fokus på gevinstrealisering, testkoordinering og forankring i driften.
+
+BAGGRUND OG KURSER
+Kandidatgrad i offentlig forvaltning og IT. Certificeret i PRINCE2 Practitioner og SAFe Agilist. Deltager jævnligt i efteruddannelse inden for offentlig kontraktstyring og agil leverance.

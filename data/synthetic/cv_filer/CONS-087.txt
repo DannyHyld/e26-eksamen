@@ -1,0 +1,23 @@
+Testkonsulent 087
+Mail: konsulent087@example.com
+Telefon: +45 00 00 00 87
+Adresse: Testvej 87, 0000 Testby
+
+PROFIL
+Senior systemudvikler med femten års sammenhængende erfaring i pharma-branchen fra 2011 til 2026. Testkonsulent 087 arbejder hjemmevant i regulerede miljøer med høje krav til sporbarhed, dokumentation, ændringsstyring og validering. Samarbejdet foregår dagligt med kvalitetssikring, produktionsplanlægning og driftsteams.
+
+TEKNISK ERFARING (2011 TIL 2026)
+* SAP Basis: femten års hands-on erfaring med vedligeholdelse, fejlretning, systemopgraderinger og tekniske tilpasninger (2011 til 2026).
+* ABAP: tretten års udviklingserfaring (2013 til 2026), hvor konsulenten har skrevet rapporter, udvidelser og integrationer.
+* Fiori: tolv års erfaring (2014 til 2026) med at udvikle og fejlrette brugerflader til produktion og lager.
+* SAP S/4HANA: elleve års erfaring (2015 til 2026) med tilpasning, kodning og løbende vedligeholdelse af kerneprocesser.
+
+UDVALGTE FORLØB I PHARMA
+2018 til 2026: Seniorudvikler hos dansk medicinalvirksomhed. Testkonsulent 087 programmerede nye produktions- og sporbarhedsmoduler i ABAP på SAP S/4HANA, byggede tilhørende Fiori-applikationer til operatører og fejlrettede komplekse driftsproblemer i SAP Basis.
+
+2011 til 2018: Systemudvikler i pharma-produktion. Vedligeholdt og opgraderede SAP Basis-miljøer, udviklede forretningslogik i ABAP samt implementerede de første Fiori-løsninger og overgangen til SAP S/4HANA i et agilt Scrum-setup.
+
+UDDANNELSE, SPROG OG SIKKERHED
+Datamatiker samt kurser i god dokumentationspraksis og ITIL.
+Sprog: Dansk flydende i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

@@ -1,0 +1,26 @@
+Testkonsulent 145
+Adresse: Testvej 145, 0000 Testby
+Mail: konsulent145@example.com
+Telefon: +45 00 00 01 45
+
+ROLLER OG STYRING
+Testkonsulent 145 er projektleder med syv års erfaring i detailbranchen, fra 2019 til 2026. Fokus ligger på sikker fremdrift, klar ansvarsfordeling mellem leverandører og forretning samt stram opfølgning på budget, scope og tidsplan.
+
+BRANCHEERFARING I DETAILHANDEL
+Alle opgaver har fundet sted i større detailkæder med høj sæsonbelastning, fysiske butikker, lagerstyring og centrale indkøbsfunktioner, hvor nedetid hurtigt mærkes i salget.
+
+PROJEKTFORLØB (NYESTE ØVERST)
+Program for platformskifte til SAP S/4HANA (2024 til 2026)
+Ledte i to år detailkædens forberedelse og etapevise overgang til SAP S/4HANA. Testkonsulent 145 havde budgetansvar, styrede eksterne konsulenthuse og koordinerede testforløb sammen med indkøb, økonomi og butiksdrift.
+
+Koordinering af brugerflader i Fiori (2022 til 2026)
+Var i fire år ansvarlig for et løbende leverancespor med nye arbejdsgange i Fiori til butikschefer og lagermedarbejdere. Styrede prioritering i tæt dialog med produktejere og sikrede uddannelse ude i forretningen.
+
+Driftsstabilisering og videreudvikling omkring SAP Basis og ABAP (2021 til 2026)
+Styrede gennem fem år både driftsprojekter omkring SAP Basis og planlagte opgraderingsspor, hvor leverandørteams arbejdede i ABAP. Koordinerede skift mellem projekter og fast drift efter ITIL principper.
+
+Butiksprocesser og leverandørskifte (2019 til 2021)
+Ledte to års indledende projekter i detailhandlen med fokus på bestillingsrutiner og samarbejde mellem lager og hovedkontor.
+
+FORMALIA
+Kurser i PRINCE2, Scrum og ITIL. Arbejdssprog er dansk og engelsk. Ikke sikkerhedsgodkendt.

@@ -1,0 +1,22 @@
+Testkonsulent 046
+Mail: konsulent046@example.com
+Telefon: +45 00 00 00 46
+Adresse: Testvej 46, 0000 Testby
+
+Resumé
+Testkonsulent 046 kombinerer otte års erfaring som systemarkitekt i energisektoren med en tidligere baggrund som udvikler i medicinalbranchen. Styrken ligger i at omsætte komplekse drifts- og forretningskrav til robuste arkitekturer, der kan bygges og driftes stabilt over mange år.
+
+Erhvervserfaring
+
+Systemarkitekt i energisektoren (2018 til 2026, otte år)
+I denne rolle har Testkonsulent 046 været arkitekt for centrale produktions- og afregningssystemer hos energiselskaber. Arbejdet har bestået i at tegne målarkitekturen, udarbejde tekniske principper og guide udviklingsteams i tæt samarbejde med forretningen.
+* Flask: Otte års arkitekturerfaring (2018 til 2026) med at designe letvægtstjenester og integrationslag.
+* Java: Syv års erfaring (2019 til 2026) med at fastlægge arkitektur for forretningskritiske kernemoduler.
+* MySQL: Fem års erfaring (2021 til 2026) med at designe datamodeller og databasestrukturer til høj belastning.
+* Python: Fire års erfaring (2022 til 2026) med at tegne analyse- og beregningskomponenter til energistyring.
+
+Softwareudvikler i pharma (2016 til 2018, to år)
+Begyndte karrieren i to år som udvikler i medicinalbranchen, hvor opgaven var at kode og vedligeholde interne forretningsapplikationer. I et af disse år (2017 til 2018) programmerede og implementerede vedkommende tekniske sikkerhedsmekanismer efter principperne for Zero Trust i samarbejde med sikkerhedsteamet.
+
+Metoder, sprog og sikkerhed
+Erfaring med TOGAF, Scrum og agil leverance. Behersker dansk og engelsk flydende i skrift og tale. Har gyldig sikkerhedsgodkendelse.

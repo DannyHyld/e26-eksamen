@@ -1,0 +1,101 @@
+"""Integrationstests af indlæsning af CV-filer fra en mappe mod en rigtig MySQL.
+
+CV'erne er syntetiske, og personoplysningerne er tydeligt falske. Testene viser, at intet af
+dem når databasen.
+"""
+
+import pytest
+
+from infrastructure.acl.mappe_cv_kilde import MappeCVKilde
+from infrastructure.jobs.indlaes_cv_filer import indlaes_cv_filer
+from tests.unit.testdata import TIDSPUNKT
+
+pytestmark = pytest.mark.integration
+
+UDVIKLER = """Testkonsulent 101
+Testvej 101, 0000 Testby | konsulent101@example.com | +45 00 00 01 01
+
+Profil
+Mainframe-udvikler i banksektoren. Testkonsulent 101 skrev COBOL i otte år.
+Arbejdssprog: dansk og engelsk. Sikkerhedsgodkendt.
+"""
+
+PROJEKTLEDER = """Testkonsulent 102
+Testvej 102, 0000 Testby | konsulent102@example.com | +45 00 00 01 02
+
+Profil
+IT-projektleder i banksektoren. Testkonsulent 102 var ansvarlig for COBOL-migreringen i seks år.
+Arbejdssprog: dansk. Ikke sikkerhedsgodkendt.
+"""
+
+UDEN_TEKNOLOGI = "Testkonsulent 103\n\nGlad og samarbejdsvillig."
+
+FALSKE_SPOR = ("Testkonsulent", "example.com", "+45 00", "Testvej", "Testby")
+TABELLER = (
+    "konsulentprofiler",
+    "kompetenceerfaringer",
+    "cv_kilder",
+    "domaenehaendelser",
+    "audit_log",
+)
+
+
+def skriv(mappe, **filer) -> MappeCVKilde:
+    for navn, tekst in filer.items():
+        (mappe / f"{navn}.txt").write_text(tekst, encoding="utf-8")
+    return MappeCVKilde(mappe)
+
+
+def raekker(forbindelse, sql: str) -> list[tuple]:
+    with forbindelse.cursor() as cursor:
+        cursor.execute(sql)
+        resultat = list(cursor.fetchall())
+    forbindelse.commit()
+    return resultat
+
+
+def test_cv_filer_bliver_til_profiler_med_udtrukne_erfaringer(forbindelse, tmp_path):
+    kilde = skriv(tmp_path, **{"CONS-101": UDVIKLER, "CONS-102": PROJEKTLEDER})
+
+    resultat = indlaes_cv_filer(forbindelse, kilde, TIDSPUNKT)
+
+    assert (resultat.nye, resultat.eksisterende, resultat.afviste) == (2, 0, 0)
+    erfaringer = raekker(
+        forbindelse, "SELECT rolle, teknologi, arbejdsform FROM kompetenceerfaringer"
+    )
+    assert sorted(erfaringer) == [
+        ("projektleder", "COBOL", "ledte"),
+        ("udvikler", "COBOL", "kodede"),
+    ]
+
+
+def test_ingen_falske_personoplysninger_naar_databasen(forbindelse, tmp_path):
+    indlaes_cv_filer(forbindelse, skriv(tmp_path, **{"CONS-101": UDVIKLER}), TIDSPUNKT)
+
+    alt_i_databasen = " ".join(str(raekker(forbindelse, f"SELECT * FROM {t}")) for t in TABELLER)
+
+    for spor in FALSKE_SPOR:
+        assert spor not in alt_i_databasen
+
+
+def test_cv_uden_teknologier_springes_over_uden_at_stoppe_resten(forbindelse, tmp_path):
+    kilde = skriv(tmp_path, **{"CONS-101": UDVIKLER, "CONS-103": UDEN_TEKNOLOGI})
+
+    resultat = indlaes_cv_filer(forbindelse, kilde, TIDSPUNKT)
+
+    assert (resultat.nye, resultat.afviste) == (1, 1)
+
+
+def test_anden_koersel_opretter_ingen_nye_profiler(forbindelse, tmp_path):
+    kilde = skriv(tmp_path, **{"CONS-101": UDVIKLER, "CONS-102": PROJEKTLEDER})
+    indlaes_cv_filer(forbindelse, kilde, TIDSPUNKT)
+
+    resultat = indlaes_cv_filer(forbindelse, kilde, TIDSPUNKT)
+
+    assert (resultat.nye, resultat.eksisterende) == (0, 2)
+    assert raekker(forbindelse, "SELECT COUNT(*) FROM konsulentprofiler") == [(2,)]
+
+
+def test_manglende_mappe_giver_fejl(forbindelse, tmp_path):
+    with pytest.raises(FileNotFoundError):
+        indlaes_cv_filer(forbindelse, MappeCVKilde(tmp_path / "findes_ikke"), TIDSPUNKT)

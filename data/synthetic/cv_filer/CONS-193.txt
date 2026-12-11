@@ -1,0 +1,16 @@
+Testkonsulent 193
+Testvej 193, 0000 Testby
+Telefon: +45 00 00 01 93
+Mail: konsulent193@example.com
+
+PROFIL
+Systemudvikler med seks års samlet udviklingserfaring, fordelt på fire år i banksektoren (2022 til 2026) og to år i den offentlige sektor (2020 til 2022). Testkonsulent 193 trives i strukturerede udviklingsteams, hvor stabil drift og grundig fejlretning vægtes lige så højt som nye funktioner.
+
+ERFARING FRA BANKSEKTOREN (2022 TIL 2026)
+Har i fire år arbejdet som udvikler på bankens finans- og afregningsplatforme. Det første år gik med fejlretning, testautomatisering og indkøring i bankens udviklingsprocesser. Fra 2023 til 2026, svarende til tre år, udviklede og vedligeholdt konsulenten tekniske komponenter i SAP Basis samt tilpasninger og datastrømme i SAP S/4HANA. Siden 2024 har Testkonsulent 193 desuden opbygget to års konkret kodning i ABAP, herunder skrivning af udvidelser, rapporter og fejlrettelser til bankens regnskabs- og rapporteringsprocesser. Samarbejdet foregik i faste Scrum-sprints sammen med forretningsanalytikere og drift.
+
+ERFARING FRA DEN OFFENTLIGE SEKTOR (2020 TIL 2022)
+Arbejdede i to år som udvikler hos en offentlig myndighed, hvor opgaven bestod i at programmere, vedligeholde og fejlrette sagsbehandlingsværktøjer og datakørsler i Python. Deltog i brugerafprøvninger og skrev teknisk dokumentation til intern drift.
+
+FAGLIG BAGGRUND OG RAMMER
+Uddannet professionsbachelor i softwareudvikling med kurser i ITIL og agil udvikling. Arbejder ubesværet på dansk og engelsk i både tale og skrift. Ikke sikkerhedsgodkendt.

@@ -1,0 +1,11 @@
+Testkonsulent 202
+Testvej 202, 0000 Testby
++45 00 00 02 02 | konsulent202@example.com
+
+Gennem seks år fra 2020 til 2026 har Testkonsulent 202 arbejdet som dataudvikler i energisektoren. Fokus har hele tiden ligget på praktisk kodning af dataløsninger til forsyningsselskaber, netdrift og produktionsopfølgning, hvor præcise måledata er afgørende for den daglige drift. Samarbejdet har spændt fra driftsplanlæggere til økonomiafdelinger, ofte i agile forløb organiseret med Scrum og løbende brugerafprøvning.
+
+De seneste fire år, fra 2022 til 2026, har Power BI været en fast del af det tekniske arbejde. Her udviklede og vedligeholdt Testkonsulent 202 datamodeller, beregningslogik og rapportpakker, som gjorde timebaserede forbrugsdata tilgængelige for driftsansvarlige på tværs af flere energiselskaber. Tidligere i perioden blev grundlaget lagt gennem løbende udvikling og fejlretning af indlæsningsrutiner til forsyningsdata.
+
+Fra 2024 til 2026 er porteføljen udvidet med to års målrettet kodning i SQL og dbt. I disse opgaver skrev og programmerede vedkommende transformationslag, testede datakvalitet ved natlige kørsler og fejlrettede afvigelser i afregningsgrundlaget. Kombinationen af dbt, SQL og Power BI gav kortere vej fra rå målerdata til færdige nøgletal uden manuelle mellemregninger.
+
+Arbejdsformen bygger på klar kravspecifikation, ITIL-orienteret driftsstabilitet og faste kvalitetsgennemgange med kolleger i leveranceteamet. Testkonsulent 202 behersker både dansk og engelsk flydende i skrift og tale. Konsulenten er ikke sikkerhedsgodkendt.

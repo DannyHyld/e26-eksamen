@@ -1,0 +1,21 @@
+Testkonsulent 096
+E-mail: konsulent096@example.com
+Tlf.: +45 00 00 00 96
+Adresse: Testvej 96, 0000 Testby
+
+KOMPETENCEOVERSIGT
+Dataingeniør med ti års praktisk erfaring i energibranchen (2016 til 2026).
+* Spark: ni års udvikling og optimering (2017 til 2026)
+* Python: syv års programmering og fejlretning (2019 til 2026)
+* Power BI: seks års udvikling af datamodeller og rapporter (2020 til 2026)
+* dbt: seks års kodning af datatransformationer og tests (2020 til 2026)
+
+PROJEKTNOTER FRA ENERGISEKTOREN
+2021 til 2026: Dataplatformsudvikler hos energiselskab. Testkonsulent 096 skrev datapipelines til store mængder produktions- og forbrugsdata i Spark og Python, udviklede modulære transformationslag i dbt og byggede drifts- og ledelsesrapporter i Power BI. Opgaverne indebar løbende fejlretning, automatiseret test af datakvalitet og tæt samarbejde med analytikere i Scrum.
+
+2016 til 2021: Dataingeniør på energihandels- og prognoseplatform. Indledte med at udvikle og vedligeholde dataindtag i energibranchen, skalerede fra 2017 beregningsjobs i Spark, programmerede fra 2019 dataverifikationsscripts i Python og byggede fra 2020 de første rapporteringsløsninger i Power BI koblet på dbt. Testkonsulent 096 bidrog desuden med dokumentation og overdragelse til drift efter ITIL.
+
+UDDANNELSE, SPROG OG GODKENDELSE
+Civilingeniør i matematisk modellering. Kurser i agil leverance.
+Sprog: Dansk og engelsk flydende.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

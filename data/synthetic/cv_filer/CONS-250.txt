@@ -1,0 +1,14 @@
+Testkonsulent 250
+Mail: konsulent250@example.com
+Telefon: +45 00 00 02 50
+Adresse: Testvej 250, 0000 Testby
+
+Testkonsulent 250 har tretten års erfaring som softwareudvikler i detailbranchen, hvor arbejdet fra 2013 til 2026 har været koncentreret om forretningskritiske systemer til vareflow, prisberegning og lagerstyring. Fokus har gennem hele perioden været på stabil kode, grundig fejlfinding og et tæt samarbejde med forretningens driftsansvarlige.
+
+Fra 2014 til 2026, svarende til tolv år, har Testkonsulent 250 programmeret, udbygget og vedligeholdt centrale applikationer i COBOL, herunder kampagneberegninger, varedisponering og afstemning mellem centrallager og butikker. Siden 2015 har konsulenten i elleve år udviklet og fejlrettet online-transaktioner i CICS, så ekspeditioner og vareopslag afvikles hurtigt selv under spidsbelastning i højsæsoner.
+
+I ti år fra 2016 til 2026 har konsulenten desuden kodet og vedligeholdt programkomponenter i miljøer på z/OS, hvor stabilitet og planlagte udgivelser er afgørende for detailkædens daglige åbningstider. Siden 2017, i alt ni år, har konsulenten skrevet og optimeret dataudtræk samt programlogik op mod DB2, så lagerrapportering og ordrebehandling fungerer uden flaskehalse.
+
+Arbejdet er udført i både agile Scrum-teams og efter faste ændringsprocesser inspireret af ITIL. Konsulenten har løbende gennemført kurser i agil leverance, testteknik og kravhåndtering.
+
+Sprog: Dansk flydende i skrift og tale. Sikkerhedsgodkendelse: Testkonsulent 250 er sikkerhedsgodkendt.

@@ -1,0 +1,18 @@
+Testkonsulent 154
+Mail: konsulent154@example.com | Telefon: +45 00 00 01 54 | Adresse: Testvej 154, 0000 Testby
+
+UDVALGTE OPGAVER I BANKSEKTOREN
+
+Platformarkitekt, ny afviklingsplatform i bank (2021 til 2026)
+Testkonsulent 154 har i fem år fungeret som arkitekt i banksektoren med ansvar for at tegne den tekniske platform bag nye kunde- og betalingsløsninger. Gennem alle fem år fastlagde konsulenten arkitekturen for bankens afviklingsmiljø baseret på Kubernetes og designede den tilhørende opbygning af miljøer og netværk gennem Terraform. Opgaven indebar at skabe ensartede principper for skalerbarhed, adskillelse mellem test og produktion samt dokumenterede godkendelsesforløb over for intern revision.
+
+Arkitekt, standardisering af applikationsleverancer i bank (2025 til 2026)
+I det seneste år tegnede Testkonsulent 154 desuden retningslinjer for pakning og klargøring af bankens applikationer i Docker, så flere udviklingsteams kunne arbejde efter samme skabelon ved overdragelse til drift.
+
+ARKITEKTURTILGANG OG SAMARBEJDE
+Konsulenten arbejder struktureret efter TOGAF og ITIL og er vant til at præsentere beslutningsoplæg for både tekniske specialister og forretningsledelse. I hverdagen foregår samarbejdet tæt med sikkerhedsansvarlige, driftsgrupper og agile leveranceteams.
+
+FORMALIA
+Kurser: TOGAF certificering og ITIL Foundation.
+Sprog: Dansk og engelsk i skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

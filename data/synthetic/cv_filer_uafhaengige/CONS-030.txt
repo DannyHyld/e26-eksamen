@@ -1,0 +1,16 @@
+Test Projektleder 30 - IT-projektleder, offentlig sektor
+Mail: test.030@example.com   Tlf: 00 00 00 30
+Adresse: Testallé 30, 0000 Testrup
+LinkedIn: linkedin.com/in/eksempel-projektleder-030
+
+Kort om mig
+Erfaren it-projektleder med 14 års erfaring, primært for stat og styrelser. Jeg arbejder med store SAP- og ERP-løsninger og har ansvar for økonomi, risici og eksterne leverandører. Jeg arbejder efter ITIL i det daglige. Jeg har gyldig sikkerhedsgodkendelse og kan arbejde med fortrolige opgaver. Sprog: dansk og engelsk.
+
+Udvalgte projekter
+2013 - 2019: Styrelse, forretningssystem. Projektleder for udvikling og drift. I teamet var der ABAP-udviklere og Basis-folk (SAP Basis), og jeg holdt styr på budgetter, leverandørforhold og risikoregister. ABAP og Basis har jeg haft med i to år hver.
+2019 - 2022: Ministerium, nyt brugerflade-lag med Fiori. Programleder for et lag af apps oven på SAP. Fiori har fulgt mig i fire år.
+2022 - 2026: Offentlig myndighed, videreudvikling og drift. Leverandørstyring, ændringsstyring og budgetopfølgning.
+
+Uddannelse: HD i organisation og ledelse. ITIL Foundation.
+
+(Test Projektleder 30)

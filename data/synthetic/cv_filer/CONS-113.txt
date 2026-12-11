@@ -1,0 +1,18 @@
+Testkonsulent 113
+konsulent113@example.com | +45 00 00 01 13 | Testvej 113, 0000 Testby
+
+KORT OM MIG
+Jeg arbejder som cloud-ingeniør i banksektoren, hvor jeg siden 2024 til 2026 har opbygget to års praktisk erfaring med moderne infrastruktur og driftsautomatisering. Testkonsulent 113 trives i tværfaglige teams med agil leverance og kort vej fra udvikling til sikker drift.
+
+HVAD JEG HAR ARBEJDET MED I BANKSEKTOREN (2 ÅR)
+Azure (1 år, 2025 til 2026): Skrev opsætninger, vedligeholdt skymiljøer og fejlrettede netværks- og rettighedsproblemer for bankens interne applikationer.
+Terraform (1 år, 2025 til 2026): Programmerede og vedligeholdt infrastrukturkode med Terraform, så nye test- og driftsmiljøer kunne oprettes ensartet og sporbart.
+Docker (1 år, 2024 til 2025): Udviklede containeropsætninger i Docker, fejlrettede opstartsproblemer og vedligeholdt standardbilleder i samarbejde med applikationsudviklere.
+
+ARBEJDSFORM OG SAMARBEJDE
+I banken indgår Testkonsulent 113 i et Scrum-team sammen med driftsspecialister og forretningsrepræsentanter. Fokus har været på dokumentation, ændringskontrol efter ITIL og hurtig fejlretning i testmiljøer, så bankens krav til stabilitet og sporbarhed overholdes.
+
+UDDANNELSE OG PRAKTISK INFO
+Bachelor i datalogi, afsluttet 2024, suppleret med interne kurser i finansiel compliance og agil leverance.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

@@ -1,0 +1,18 @@
+Projektleder, selvstændig
+Test Projektleder 126
+Eksempelvej 126, 0000 Eksempelby | eksempel126@example.com | +45 00 00 01 26
+
+Selvstændig projektleder med ni års erfaring fra staten, hvor jeg har arbejdet med de centrale kernesystemer. Jeg tager mig af økonomi, risici og leverandører i større initiativer med DB2, z/OS og JCL. Jeg arbejder med ITIL og SAFe. Sprog: dansk. Jeg er sikkerhedsgodkendt til arbejde i offentlige miljøer.
+
+Projekter
+Styrelse (2017 - 2020): Projektleder på en opgradering af databaselaget. DB2 fulgte mig i fem år i alt.
+Styrelse (2020 - 2023): Overgang til ny version af z/OS (tre år). Jeg havde ansvaret for plan og kommunikation med driftsleverandøren.
+Ministerium (2023 - 2026): Planlægning af ændringer i batchkørsler (JCL, to år). Budgetopfølgning, risikologs og styregruppemøder.
+
+Uddannelse: HD, ITIL Foundation, SAFe Practitioner.
+
+Sådan arbejder jeg
+Jeg holder tæt kontakt til driftsleverandører og interne teams, og jeg følger op på risici hver uge. Mine statusrapporter er korte og ærlige. Jeg har ført budgetter for projekter i størrelsesordenen mange millioner kroner og har erfaring med at styre ændringer i miljøer, der ikke må gå ned.
+
+Kompetencer
+Projektledelse, ITIL, SAFe, leverandørstyring, DB2, z/OS, JCL

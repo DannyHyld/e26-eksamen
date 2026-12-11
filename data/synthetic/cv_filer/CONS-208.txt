@@ -1,0 +1,21 @@
+Testkonsulent 208
+Testvej 208, 0000 Testby
+Telefon: +45 00 00 02 08 | Mail: konsulent208@example.com
+
+Præsentation
+Testkonsulent 208 er en erfaren IT-arkitekt med fjorten års arkitektarbejde i banksektoren og to forudgående år som systemudvikler i pharmabranchen. Fokus i arkitektrollen ligger på at tegne robuste, langtidsholdbare løsninger omkring centrale kerneplatforme og binde dem sammen med moderne driftsmiljøer. Metoderne i værktøjskassen omfatter TOGAF, SAFe og ITIL.
+
+Udvalgte opdrag og erfaring
+
+Kernebank og transaktionsarkitektur (banksektoren, fjorten år som arkitekt)
+* Var arkitekt for transaktionsplatforme og snitflader i CICS gennem tretten år, hvor målet var høj tilgængelighed og forudsigelig kapacitet.
+* Designede afviklingsarkitektur og jobkæder i JCL i elleve år med vægt på stramme natkørselsvinduer og enkel fejlhåndtering.
+* Fastlagde systemarkitektur og driftsmønstre på z/OS gennem elleve år i tæt parløb med bankens platformsteams og revisionsfunktioner.
+* Tegnede i de seneste tre år integrationsmønstre og målbilleder i Azure, så udvalgte banktjenester gradvist kunne flyttes ud uden at forstyrre den eksisterende kerne.
+
+Udvikling af kvalitetssystemer (pharmabranchen, to år som udvikler)
+* Arbejdede i to år som udvikler i en medicinalvirksomhed, hvor Testkonsulent 208 i et år programmerede, opbyggede og vedligeholdt containeropsætninger i Docker til isolerede testmiljøer.
+* Deltagelse i løbende fejlretning, dokumenterede frigivelser og samarbejde med kvalitetssikringsteamet.
+
+Uddannelse og formelle oplysninger
+Diplomingeniør i informationsteknologi samt certificering i TOGAF. Arbejdssprog: dansk. Ingen sikkerhedsgodkendelse.

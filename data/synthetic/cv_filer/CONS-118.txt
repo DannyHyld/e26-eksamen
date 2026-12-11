@@ -1,0 +1,10 @@
+Testkonsulent 118
+Adresse: Testvej 118, 0000 Testby | Telefon: +45 00 00 01 18 | Mail: konsulent118@example.com
+
+Testkonsulent 118 er sikkerhedsspecialist med elleve års samlet erfaring fordelt mellem den offentlige sektor og pharmabranchen. De seneste otte år, fra 2018 til 2026, har arbejdet ligget hos statslige og kommunale myndigheder, hvor vedkommende har haft ansvaret for at designe sammenhængende sikkerhedsarkitekturer og omsætte lovkrav til konkrete tekniske mønstre. I den offentlige sektor har Testkonsulent 118 været arkitekt for segmentering og adgangsmodeller efter Zero Trust i syv år fra 2019 til 2026, designet overvågnings- og logningsarkitektur omkring SIEM i seks år fra 2020 til 2026 samt fastlagt tekniske krav og kontroller til efterlevelse af NIS2 gennem fire år fra 2022 til 2026.
+
+Forud for tiden i det offentlige arbejdede vedkommende i tre år, fra 2015 til 2018, som sikkerhedsspecialist i pharmabranchen. Her tegnede løsningen og fastlagde sikkerhedsprincipper, adgangskontroller og revisionsspor for produktionskritiske miljøer på z/OS i to år fra 2016 til 2018, mens det første år fokuserede på risikovurderinger og sikkerhedsdesign af interne forretningsprocesser.
+
+Arbejdsformen bygger på TOGAF, ITIL og tæt sparring med både forretningsejere, jurister og tekniske teams. Uddannelsesbaggrunden er en kandidatgrad i it-sikkerhed suppleret med løbende efteruddannelse i risikostyring.
+
+Fakta: Taler og skriver dansk og engelsk. Ikke sikkerhedsgodkendt.

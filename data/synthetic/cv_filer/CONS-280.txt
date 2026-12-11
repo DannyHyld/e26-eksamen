@@ -1,0 +1,22 @@
+Testkonsulent 280
+E-mail: konsulent280@example.com | Telefon: +45 00 00 02 80 | Adresse: Testvej 280, 0000 Testby
+
+Nøgledata
+Rolle: Cloudingeniør med fire års erfaring (2022 til 2026)
+Branche: Medicinalbranchen (pharma)
+Sprog: Dansk og engelsk i skrift og tale
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+
+Erfaring fra pharma
+
+Cloudingeniør, international medicinalvirksomhed (2024 til 2026)
+I de seneste to år har Testkonsulent 280 udviklet, skrevet og vedligeholdt infrastruktur og driftsmiljøer til forsknings- og produktionsnære applikationer. Konsulenten har kodet og fejlrettet infrastrukturmoduler i Terraform (to års erfaring) samt programmeret og tilpasset skymiljøer på Azure (to års erfaring). Samtidig er arbejdet med pakning, orkestrering og løbende fejlretning i Docker og Kubernetes fortsat som en fast del af hverdagen i tæt samarbejde med udviklings- og kvalitetsteams.
+
+Cloudingeniør, dansk pharma-virksomhed (2022 til 2024)
+Testkonsulent 280 startede i 2022 i drifts- og platformsafdelingen med overvågning, dokumentation og fejlfinding. Fra 2023 begyndte konsulenten at kode opsætninger og vedligeholde afviklingsmiljøer i Docker og Kubernetes, hvilket i dag giver tre års sammenhængende praktisk erfaring med både Docker og Kubernetes (2023 til 2026).
+
+Teknisk værktøjskasse
+Docker (3 år), Kubernetes (3 år), Terraform (2 år), Azure (2 år).
+
+Uddannelse og kurser
+Diplomingeniør i softwareteknologi (2022). Kurser i Scrum, ITIL og kvalitetsprocesser i regulerede miljøer.

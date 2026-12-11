@@ -1,0 +1,19 @@
+Testkonsulent 060
+Mail: konsulent060@example.com
+Telefon: +45 00 00 00 60
+Adresse: Testvej 60, 0000 Testby
+
+Profilkort
+* Arkitekt i den offentlige sektor: 7 år (2019 til 2026)
+* Udvikler i energisektoren: 3 år (2016 til 2019)
+* Sprog: Dansk og engelsk
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt
+
+Arkitekturarbejde i den offentlige sektor (2019 til 2026)
+Gennem syv år har Testkonsulent 060 været løsningsarkitekt for digitale sags- og borgerløsninger hos offentlige myndigheder. Rollen har omfattet at tegne målarkitekturen, udarbejde tekniske standarder og rådgive både ledelse og udviklingsteams. I alle syv år (2019 til 2026) designede vedkommende løsninger baseret på .NET, Python og Flask, hvor snitflader, skalerbarhed og driftsvenlighed blev fastlagt i tæt samarbejde med forretningen. I fire år, fra 2022 til 2026, var Testkonsulent 060 desuden arkitekt for databaselag og datamodeller bygget på MySQL til offentlige registre.
+
+Udviklingsarbejde i energisektoren (2016 til 2019)
+Inden skiftet til arkitektrollen arbejdede vedkommende i tre år som udvikler i energisektoren, hvor fokus lå på at kode, teste og vedligeholde afregnings- og forsyningsapplikationer. I et af disse år (2018 til 2019) programmerede og fejlrettede vedkommende transaktionskomponenter i CICS som del af et driftsnært udviklingsteam.
+
+Metoder og efteruddannelse
+Certificeret i TOGAF samt kurser i Scrum, agil leverance og interessenthåndtering på tværs af myndigheder og leverandører.

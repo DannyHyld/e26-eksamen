@@ -1,0 +1,18 @@
+Testkonsulent 135
+Adresse: Testvej 135, 0000 Testby
+E-mail: konsulent135@example.com
+Telefon: +45 00 00 01 35
+
+PROJEKTLEDELSE I BANKSEKTOREN (2023 TIL 2026)
+Testkonsulent 135 har tre års erfaring som IT-projektleder i bankbranchen. Konsulenten skriver ikke kode, men leder tværfaglige datateams, styrer leveranceplaner, håndterer risici og har budgetansvar over for bankens styregrupper.
+
+Nordisk detailbank, projektleder for dataplatform (2024 til 2026)
+Ledte et program på tolv specialister, der leverede nye risikorapporter og lovpligtige indberetninger. Testkonsulent 135 styrede milepæle, afhængigheder og leverandøraftaler på tværs af fire tekniske spor: datatransformation i dbt, analysemoduler i Python, datavarehuslag i SQL og ledelsesrapportering i Power BI. Mens udviklerne byggede løsningerne i dbt, Python, SQL og Power BI, koordinerede Testkonsulent 135 forretningskrav, godkendelser i styregruppen, testplaner og overdragelse til drift.
+
+Dansk erhvervsbank, projektleder for rapportering og data (2023 til 2024)
+Var ansvarlig for tidsplan, økonomi og interessenthåndtering i bankens modernisering af kundedata og nøgletal. Koordinerede ugentlige leverancer fra dataholdet, som arbejdede i SQL, dbt, Python og Power BI, og sikrede at forretningens prioriteringer blev omsat til klare arbejdspakker i et agilt setup efter Scrum og PRINCE2. Samlet giver forløbene tre års dokumenteret projektledererfaring med leverancer omkring dbt, Power BI, SQL og Python i banksektoren.
+
+KURSER, SPROG OG SIKKERHED
+Certificeret i PRINCE2 og Scrum.
+Sprog: Dansk og engelsk i tale og skrift.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

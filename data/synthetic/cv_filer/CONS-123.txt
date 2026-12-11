@@ -1,0 +1,19 @@
+Testkonsulent 123
+Testvej 123, 0000 Testby
+E-mail: konsulent123@example.com
+Telefon: +45 00 00 01 23
+
+BAGGRUND
+Testkonsulent 123 er IT-sikkerhedsspecialist med to års erfaring i den offentlige sektor fra 2024 til 2026. Rollen har haft et tydeligt fokus på at designe sikkerhedsløsninger, opstille krav og fastlægge strukturer for adgang, data og overvågning i tæt samarbejde med offentlige myndigheder og forretningsansvarlige.
+
+OPGAVER I DEN OFFENTLIGE SEKTOR
+Regional forvaltning (2025 til 2026)
+Som sikkerhedsspecialist designede Testkonsulent 123 rammerne for efterlevelse af NIS2 på tværs af udvalgte fagsystemer og udarbejdede designforslag til logning og hændelsesovervågning i SIEM. Det seneste år har opgaven også inddraget tilpasning af eksisterende adgangsmodeller i IAM samt løbende opdatering af designet omkring datatransformationer i dbt, så adgang til følsomme tabeller fulgte myndighedens retningslinjer.
+
+Statslig institution (2024 til 2025)
+Tegnede løsningen for roller og rettigheder i IAM og fastlagde strukturen for sporbarhed og dokumentation i datamodeller bygget omkring dbt. Testkonsulent 123 udarbejdede desuden risikovurderinger og beslutningsoplæg til ledelsen, så forretning og drift kunne træffe oplyste valg under implementeringen.
+
+METODER OG FORMALIA
+Kurser i ITIL og agil leverance samt praktisk erfaring med tværfaglige arbejdsgrupper.
+Sprog: Dansk i skrift og tale.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

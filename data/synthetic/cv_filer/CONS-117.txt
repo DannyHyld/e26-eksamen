@@ -1,0 +1,23 @@
+Testkonsulent 117
+konsulent117@example.com | +45 00 00 01 17 | Testvej 117, 0000 Testby
+
+PROFIL
+Senior IT-arkitekt med ti års erfaring i pharmabranchen fra 2016 til 2026. Testkonsulent 117 har gennem et årti tegnet og fastlagt arkitekturen for regulerede forretningsplatforme, hvor sporbarhed, validering og stabil global drift er afgørende for produktion og forsyningskæde.
+
+ARKITEKTURKOMPETENCER
+SAP S/4HANA (9 år): Design af kernearkitektur, processnitflader og opgraderingsveje.
+SAP Basis (9 år): Fastlæggelse af teknisk landskabsarkitektur, driftssikkerhed og miljøstruktur.
+Fiori (7 år): Arkitektur for brugerflader, rolleopdeling og ensartet brugeroplevelse.
+ABAP (6 år): Fastlæggelse af kodestandarder, udvidelsesarkitektur og opdeling mellem standard og kundetilpasninger.
+
+OPGAVEHISTORIK I PHARMA
+Lead arkitekt, globalt forretningsprogram (2017 til 2026)
+Var i ni år arkitekt for overgangen til og udbygningen af en samlet platform på SAP S/4HANA og SAP Basis. Fra 2019 til 2026 designede Testkonsulent 117 i syv år brugerfladearkitekturen i Fiori, og fra 2020 til 2026 fastlagde vedkommende gennem seks år arkitekturprincipper for kundetilpasninger i ABAP.
+
+Løsningsarkitekt, forstudie og produktionsstøtte (2016 til 2017)
+Tegnede løsningen for indledende systemkonsolidering i pharmavirksomhedens europæiske fabrikker og udarbejdede målbilleder til styregruppen.
+
+METODER, UDDANNELSE OG FORMALIA
+Civilingeniør i produktion og IT. Certificeret i TOGAF og ITIL Foundation samt erfaring med SAFe.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.

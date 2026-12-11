@@ -1,0 +1,13 @@
+Testkonsulent 091
+E-mail: konsulent091@example.com
+Telefon: +45 00 00 00 91
+Adresse: Testvej 91, 0000 Testby
+
+Testkonsulent 091 har arbejdet som dataingeniør i detailbranchen i syv år, fra 2019 til 2026, med et skarpt fokus på at bygge pålidelige datapipelines til vareflow, prissætning og kampagneopfølgning. Gennem alle syv år har konsulenten programmeret, vedligeholdt og fejlrettet databehandlingsløsninger i Python, fra indlæsning af kasse- og lagerdata til automatiseret kvalitetssikring for indkøbs- og marketingafdelinger.
+
+I de seneste fire år (2022 til 2026) har Testkonsulent 091 udviklet og vedligeholdt strukturerede transformationsmodeller i dbt, så detailkædens analytikere arbejder på ensartede og dokumenterede nøgletal. Derudover har konsulenten gennem tre år (2023 til 2026) skrevet og optimeret distribuerede datakørsler i Spark til håndtering af store mængder salgs- og transaktionsdata i højsæsoner. Arbejdet udføres i tæt samarbejde med produktejere og forretningsanalytikere i agile Scrum-forløb med fast fokus på kodekvalitet og rettidige leverancer.
+
+* Uddannelse: Cand.scient. i datalogi.
+* Kurser og metoder: Scrum, agil leverance og datakvalitetsstyring.
+* Sprog: Dansk og engelsk i skrift og tale.
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

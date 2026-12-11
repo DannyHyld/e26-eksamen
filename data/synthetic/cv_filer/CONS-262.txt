@@ -1,0 +1,10 @@
+Testkonsulent 262
+konsulent262@example.com, +45 00 00 02 62, Testvej 262, 0000 Testby
+
+Testkonsulent 262 har gennem ni år, fra 2017 til 2026, arbejdet som IT-projektleder i banksektoren. Fokus har udelukkende ligget på projektstyring, interessenthåndtering, tidsplaner, risikostyring og budgetansvar i komplekse leveranceforløb. Rollen har indebåret tæt koordinering mellem forretningsområder, udviklingsteams og leverandører uden egen deltagelse i kodning eller teknisk arkitektur.
+
+I de seneste fire år, fra 2022 til 2026, ledte Testkonsulent 262 en række større digitaliseringsprojekter i banken, hvor leverancerne byggede på .NET. Her lå ansvaret på økonomistyring, ressourceplanlægning, milepælsopfølgning og afrapportering til styregruppen. Forud for dette, i perioden 2020 til 2022, styrede konsulenten et toårigt program med fokus på interne analyseværktøjer, hvor udviklingsteamet leverede løsninger i Python og Flask. Det gav to års erfaring med at lede Python-projekter og to års projektledelseserfaring med Flask-leverancer.
+
+I begyndelsen af perioden i banksektoren, fra 2017 til 2019, koordinerede og ledte konsulenten et toårigt moderniseringsforløb omkring bankens løsninger baseret på Java, efterfulgt af et år med foranalyse, gevinstrealisering og overdragelse til drift frem mod 2020. På tværs af alle opgaver er arbejdet gennemført efter PRINCE2, SAFe og agil leverance, suppleret med løbende kursusforløb i forandringsledelse og leverandørstyring.
+
+Uddannelsesmæssigt har konsulenten en kandidatgrad i erhvervsøkonomi og IT samt certificering i PRINCE2 Practitioner. Konsulenten begår sig sikkert på både dansk og engelsk i skrift og tale og har ingen sikkerhedsgodkendelse.

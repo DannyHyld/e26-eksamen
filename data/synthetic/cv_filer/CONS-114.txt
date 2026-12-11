@@ -1,0 +1,20 @@
+Testkonsulent 114
+Mail: konsulent114@example.com | Telefon: +45 00 00 01 14 | Adresse: Testvej 114, 0000 Testby
+
+ARKITEKTURPROFIL
+Løsningsarkitekt med syv års erfaring i energisektoren fra 2019 til 2026. Testkonsulent 114 er certificeret i TOGAF og arbejder tæt sammen med både forretningsledelse og udviklingsteams om at tegne langtidsholdbare applikationslandskaber.
+
+ARKITEKTUROPGAER I ENERGISEKTOREN (7 ÅR)
+Datadrevet prognoseplatform for elnettet (2019 til 2026, 7 år)
+Var arkitekt for en central prognose- og beregningsplatform i en dansk energikoncern. Gennem alle syv år designede og fastlagde Testkonsulent 114 den overordnede løsningsarkitektur baseret på Python, herunder opdeling af moduler, datakontrakter og krav til driftsstabilitet.
+
+Afregnings- og kundesystemer (2020 til 2025, 5 år)
+Tegnede løsningen og fastlagde integrationsmønstre over fem år for forretningskritiske tjenester bygget på Java. Samarbejdede tæt med forretningsarkitekter og eksterne leverandører om at reducere koblinger mellem energiselskabets ældre systemer og nye kundevendte løsninger.
+
+Interne driftstjenester og sagsportaler (2023 til 2026, 3 år)
+Designede i tre år arkitekturen for letvægts webtjenester baseret på Flask til brug for driftspersonale og netplanlæggere. Fastlagde sikkerhedsprincipper, snitflader og overdragelseskrav til driften.
+
+METODER, UDDANNELSE OG FORMALIA
+Civilingeniør i softwareteknologi. Certificeret i TOGAF samt kurser i SAFe og agil leverance.
+Sprog: Dansk og engelsk på højt niveau.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

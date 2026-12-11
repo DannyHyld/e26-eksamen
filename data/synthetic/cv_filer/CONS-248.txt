@@ -1,0 +1,22 @@
+Testkonsulent 248
+Mail: konsulent248@example.com
+Telefon: +45 00 00 02 48
+Adresse: Testvej 248, 0000 Testby
+
+Hovedpunkter
+* 15 års erfaring som systemudvikler i den offentlige sektor.
+* 14 års praktisk programmering og vedligeholdelse på z/OS.
+* 12 års erfaring med at skrive, tilrette og fejlrette kørsler i JCL.
+* 11 års kodning af forretningslogik og lovændringer i COBOL.
+* Sikkerhedsgodkendt, taler og skriver dansk og engelsk.
+
+Udvalgte opgaveforløb
+
+Driftssikre offentlige udbetalingssystemer
+Gennem en længere årrække i den offentlige forvaltning har Testkonsulent 248 arbejdet som fast tilknyttet udvikler på centrale register- og udbetalingsløsninger. Konsulenten programmerede lovbestemte satsændringer og nye beregningsregler i COBOL over elleve år, hvor præcision og sporbarhed var afgørende for rettidige udbetalinger. Parallelt hermed skrev og vedligeholdt konsulenten natlige batchforløb i JCL gennem tolv år samt fejlrettede komplekse afbrydelser i tæt samarbejde med driftsoperatører og forretningseksperter.
+
+Videreudvikling af offentlig værtsplatform
+I fjorten år ud af de i alt femten år som offentlig udvikler har Testkonsulent 248 kodet, testet og vedligeholdt applikationskomponenter i miljøer baseret på z/OS. Arbejdet omfattede løbende optimering af kørselstider, fejlfinding i produktionshændelser og dokumentation af tekniske ændringer efter ITIL-retningslinjer.
+
+Kurser og samarbejde
+Har gennemført kurser i Scrum, ITIL Foundation og struktureret systemtest. Testkonsulent 248 indgår naturligt i tværfaglige teams og formidler tekniske problemstillinger klart på både dansk og engelsk. Aktiv sikkerhedsgodkendelse foreligger.

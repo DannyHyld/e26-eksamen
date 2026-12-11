@@ -1,0 +1,21 @@
+Testkonsulent 027
+Testvej 27, 0000 Testby | +45 00 00 00 27 | konsulent027@example.com
+
+RESUMÉ
+Senior softwareudvikler med 14 års erfaring i detailbranchen fra 2012 til 2026 samt et års nyere udviklingserfaring i pharmaindustrien fra 2025 til 2026. Testkonsulent 027 kombinerer mange års praktisk kodning i stabile driftssystemer med en struktureret tilgang til automatisering og kvalitetssikring.
+
+OPGAVER
+Pharmavirksomhed, 2025 til 2026 (1 år)
+Udviklede og vedligeholdt infrastrukturkode i Terraform til produktions- og testmiljøer i pharmasektoren. Skrev genanvendelige moduler, fejlrettede opsætninger og samarbejdede tæt med valideringsteams under skrappe dokumentationskrav.
+
+Detailhandelskoncern, 2012 til 2026 (14 år)
+I hele 14 år programmerede og vedligeholdt Testkonsulent 027 virksomhedens forretningskritiske salgs-, lager- og afregningssystemer i CICS. Sideløbende fejlrettede og udviklede konsulenten databasekomponenter i DB2 gennem 13 år og skrev samt optimerede driftssikre løsninger på z/OS i 10 år. Arbejdet fandt sted i faste leveranceteams med fokus på høj tilgængelighed i travle handelsperioder.
+
+TEKNISK OVERBLIK
+- CICS: 14 års kodning og vedligeholdelse (detail)
+- DB2: 13 års udvikling og fejlretning (detail)
+- z/OS: 10 års praktisk systemudvikling (detail)
+- Terraform: 1 års kodning af opsætninger (pharma)
+
+CERTIFICERINGER OG PRAKTISKE FORHOLD
+Kurser i Scrum, ITIL og agil leverance. Taler og skriver dansk. Er sikkerhedsgodkendt.

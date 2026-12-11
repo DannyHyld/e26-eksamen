@@ -1,0 +1,22 @@
+Test Udvikler 246
+Backend-udvikler
+Tlf. 00-00-02-46
+test246@example.org
+Testbakken 246, 0000 Testby
+
+Om mig: Jeg har arbejdet ni år som systemudvikler i det offentlige, mest med API- og backend-løsninger. Jeg skriver kode, tester og retter fejl selv. I mit team bruger vi CI/CD og Scrum. Jeg taler dansk og engelsk. Jeg er sikkerhedsgodkendt til arbejde i offentlige miljøer.
+
+Projekter
+2017 - 2021, kommune: Flask-API'er til selvbetjening. Flask har været med i otte år af mit arbejdsliv, så jeg bruger det næsten dagligt.
+2021 - 2024, styrelse: Fagsystem på .NET. Seks år med .NET i alt.
+2024 - 2026, myndighed: Python-tjenester og rettelser i produktion. Python fem år.
+
+Uddannelse: Datamatiker.
+
+Test Udvikler 246
+
+Sådan arbejder jeg
+Jeg holder af små, hyppige leverancer og automatiserede kørsler, der fanger fejl tidligt. Jeg læser andres kode grundigt og skriver tests til det, jeg afleverer. Jeg er vant til at sidde tæt med fagfolk fra sagsbehandlingen, så løsningerne passer til deres hverdag.
+
+Kompetencer
+API'er, backend, Flask, .NET, Python, CI/CD, Scrum

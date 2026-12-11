@@ -1,0 +1,16 @@
+Testkonsulent 008
+Mail: konsulent008@example.com | Telefon: +45 00 00 00 08 | Adresse: Testvej 8, 0000 Testby
+
+Kort om konsulenten
+Testkonsulent 008 er cybersikkerhedsspecialist med ti års erfaring fra detailbranchen. Arbejdet handler om at tegne realistiske sikkerhedsløsninger, som både beskytter butikskæder, logistik og e-handel og samtidig fungerer i en travl hverdag.
+
+Ti år i detailbranchen
+Siden 2016 har Testkonsulent 008 haft ansvaret for teknisk sikkerhedsdesign hos større aktører i detailhandlen. Gennem alle ti år fastlagde konsulenten krav, kontroller og arkitekturrammer i tråd med NIS2, så beredskab, leverandørkrav og risikostyring hang sammen på tværs af organisationen. Over ni år, fra 2017 til 2026, designede konsulenten en sammenhængende Zero Trust-model for adgang mellem butikker, hovedkontor og lagre.
+
+Fra 2018 til 2026, i otte år, var konsulenten arkitekt for detailvirksomhedernes SIEM og tegnede løsningen for central logindsamling, hændelsesregler og samarbejde med driftsteamet. I de seneste seks år, siden 2020, designede og fastlagde konsulenten desuden virksomhedens IAM-arkitektur med tydelige rollemodeller og periodiske adgangsgennemgange. Arbejdet foregår i tæt samspil med forretningsledelse og it-drift med støtte i ITIL og Scrum.
+
+Overblik over erfaring
+* Rolle: Cybersikkerhedsspecialist i detailbranchen (10 år)
+* Teknologier: NIS2 (10 år), Zero Trust (9 år), SIEM (8 år), IAM (6 år)
+* Sprog: Dansk (flydende i skrift og tale)
+* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

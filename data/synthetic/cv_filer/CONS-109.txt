@@ -1,0 +1,23 @@
+Testkonsulent 109
+Mail: konsulent109@example.com | Telefon: +45 00 00 01 09 | Adresse: Testvej 109, 0000 Testby
+
+UDDANNELSE OG KURSER
+Professionsbachelor i softwareudvikling, afsluttet 2024.
+Kurser i Scrum, agil leverance og offentlig digitalisering.
+
+KORT PROFIL
+Testkonsulent 109 er en engageret softwareudvikler med to års erfaring fra den offentlige sektor siden 2024 til 2026. Er vant til at indgå i tværfaglige udviklingsteams, hvor opgaverne spænder fra nyudvikling til fejlretning og vedligeholdelse af borgerrettede og interne fagsystemer.
+
+ERFARING SOM UDVIKLER I DET OFFENTLIGE (2 ÅR, 2024 TIL 2026)
+Sagsbehandlingsportal i kommunalt it-fællesskab (2024 til 2026)
+I to år har Testkonsulent 109 udviklet, skrevet og vedligeholdt webtjenester i Flask. Arbejdet omfatter daglig fejlretning, tilpasning af formularflows og tæt dialog med sagsbehandlere om nye funktioner. I det ene af årene, fra 2025 til 2026, programmerede vedkommende desuden hjælpescripts og databehandlingsrutiner i Python til løsningen.
+
+Databaselag og integration til fagsystem (2025 til 2026)
+Har i et år skrevet forespørgsler, vedligeholdt skemaændringer og fejlrettet ydeevneproblemer i MySQL til den offentlige portal.
+
+Tilpasning af internt registreringsmodul (2024 til 2025)
+Udviklede og fejlrettede gennem et år mindre forretningskomponenter i .NET i samarbejde med seniorudviklere og forretningsejere.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

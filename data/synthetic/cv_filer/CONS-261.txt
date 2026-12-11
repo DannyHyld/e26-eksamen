@@ -1,0 +1,27 @@
+Testkonsulent 261
+Mail: konsulent261@example.com | Telefon: +45 00 00 02 61 | Adresse: Testvej 261, 0000 Testby
+
+Profil
+Testkonsulent 261 er softwareudvikler med fem års samlet udviklingserfaring fordelt på tre år i den offentlige sektor og to år i medicinalbranchen (pharma). Arbejdet har hele vejen igennem handlet om praktisk kodning, fejlretning og vedligeholdelse af driftskritiske løsninger i tæt samarbejde med forretningsrepræsentanter og testteams.
+
+Kernekompetencer
+- z/OS: 3 års praktisk udviklingserfaring
+- DB2: 3 års erfaring med kodning og vedligeholdelse
+- Flask: 2 års udviklingserfaring
+- JCL: 1 års erfaring med opsætning og fejlretning af jobstrømme
+- Arbejdsmetoder: Scrum, agil leverance og ITIL
+
+Udvalgte projekter
+
+Systemudvikler, offentlig myndighed (2023 til 2026)
+I de seneste tre år har Testkonsulent 261 udviklet, vedligeholdt og fejlrettet centrale sagsbehandlingssystemer i den offentlige sektor. Opgaverne omfatter daglig programmering på z/OS og tilretninger op mod DB2 gennem alle tre år. I det seneste år fra 2025 til 2026 skrev og tilpassede konsulenten desuden JCL til natlige batchkørsler. Leverancerne foregik i korte sprintforløb i samarbejde med driften.
+
+Udvikler, medicinalvirksomhed i pharma (2021 til 2023)
+Gennem to år programmerede og videreudviklede konsulenten interne værktøjer til dokumentationsstyring baseret på Flask. Opgaven omfattede kodning af nye funktioner, fejlretning og løbende tilpasning til krav fra kvalitetssikring.
+
+Uddannelse og kurser
+Professionsbachelor i softwareudvikling (2021). Internt kursus i Scrum og struktureret test.
+
+Sprog og sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk på forhandlingsniveau i skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

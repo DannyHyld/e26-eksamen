@@ -1,0 +1,18 @@
+Testkonsulent 291
+konsulent291@example.com | +45 00 00 02 91 | Testvej 291, 0000 Testby
+
+Projektledelsesprofil
+Testkonsulent 291 er en rolig og struktureret projektleder med lang erfaring fra den offentlige sektor. Opgaverne har omfattet komplekse drifts- og moderniseringsprojekter med mange myndighedsinteressenter, faste lovgivningsfrister og eksterne driftsleverandører.
+
+Erfaring fra den offentlige sektor
+Over otte år har Testkonsulent 291 ledet større tekniske leverancer og opgraderingsprojekter i offentlige styrelser:
+- Styrede og koordinerede gennem fire år projekter med fokus på driftsovergang og datamigrering omkring DB2.
+- Havde i fire år leverance- og budgetansvar for opgraderings- og stabilitetsprojekter på z/OS.
+- Ledte gennem to år et forløb om ydelsesoptimering og leverandørskifte for transaktionsmiljøer med CICS.
+
+Derudover har konsulenten i to år haft rollen som projektleder for et offentligt brugerfladeprojekt baseret på Fiori. Her koordinerede Testkonsulent 291 kravindsamling med sagsbehandlere, fulgte op på milepæle og sikrede en kontrolleret idriftsættelse uden afbrydelse af den daglige borgerbetjening.
+
+Certificeringer og praktiske oplysninger
+Certificeret i PRINCE2 Practitioner, SAFe og ITIL. Vant til at udarbejde beslutningsoplæg til styregrupper og lede tværfaglige projektteams.
+Arbejdssprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

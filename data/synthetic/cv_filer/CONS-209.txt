@@ -1,0 +1,24 @@
+Testkonsulent 209
+Mail: konsulent209@example.com | Telefon: +45 00 00 02 09 | Adresse: Testvej 209, 0000 Testby
+
+Cloud-ingeniør med ti års erfaring i den offentlige sektor (2016 til 2026)
+
+Teknologier og varighed (praktisk kodning og vedligeholdelse)
+* Azure: ni år (2017 til 2026)
+* Terraform: otte år (2018 til 2026)
+* Docker: syv år (2019 til 2026)
+* AWS: seks år (2020 til 2026)
+
+Udvalgte offentlige opgaver
+
+Fælles skyplatform for styrelse (2021 til 2026)
+Testkonsulent 209 udviklede og vedligeholdt infrastrukturkode i Terraform til både Azure og AWS. Vedkommende programmerede skabeloner til miljøoprettelse, fejlrettede netværks- og rettighedsopsætninger og skrev containerkonfigurationer i Docker til fagapplikationer. Samarbejdede tæt med applikationsteams og driftsafdeling under ITIL og Scrum.
+
+Containerisering og miljøautomatisering for kommunalt fællesskab (2019 til 2021)
+Skrev og vedligeholdt konfigurationer i Docker samt genanvendelige moduler i Terraform til drift i Azure og AWS. Opgaven reducerede manuel klargøring af testmiljøer og skabte ensartede leverancer på tværs af leverandører.
+
+Indførelse af skybaserede driftsmiljøer i statslig organisation (2016 til 2019)
+Startede som cloud-ingeniør i 2016 med opbygning og drift af offentlige platforme, fra 2017 med kodning og konfiguration i Azure og fra 2018 med infrastruktur som kode i Terraform. Testkonsulent 209 sørgede løbende for fejlretning, dokumentation og overdragelse til det interne driftsteam.
+
+Kurser, sprog og sikkerhed
+Kurser i Scrum, ITIL og offentlig udbuds- og leverandørstyring. Behersker dansk og engelsk i skrift og tale. Ikke sikkerhedsgodkendt.

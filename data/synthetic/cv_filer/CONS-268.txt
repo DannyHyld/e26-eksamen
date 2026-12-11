@@ -1,0 +1,21 @@
+Testkonsulent 268
+Testvej 268, 0000 Testby
+Telefon: +45 00 00 02 68
+Mail: konsulent268@example.com
+
+Faglig profil
+Testkonsulent 268 er løsningsarkitekt med fem års erfaring fra banksektoren fra 2021 til 2026. Fokus ligger på at omsætte komplekse forretningskrav til robuste målbilleder, tydelige snitflader og holdbare arkitekturprincipper i tæt samspil med produktansvarlige og udviklingsteams.
+
+Arkitekturkompetencer
+- Flask: Fem års erfaring som arkitekt for tjenester og interne bankløsninger (2021 til 2026).
+- .NET: Fire års erfaring med at designe og fastlægge løsningsarkitektur på virksomhedens kerneplatforme (2022 til 2026).
+- Java: Tre års erfaring med at tegne løsninger og gennemføre arkitekturgennemgange for centrale forretningssystemer (2023 til 2026).
+- Rammeværk og metoder: TOGAF, agil leverance, Scrum og struktureret interessenthåndtering.
+
+Opgavehistorik i banksektoren
+I perioden 2021 til 2026 har Testkonsulent 268 haft ansvar for arkitekturen på flere sammenhængende moderniseringsspor i banken. Siden 2021 tegnede konsulenten løsninger for interne beregnings- og sagsflows baseret på Flask. Fra 2022 til 2026 designede vedkommende udvidelser på bankens .NET-platforme, og fra 2023 til 2026 var konsulenten arkitekt for nye integrationslag og forretningskomponenter i Java. Rollen omfattede arkitekturbeslutninger, teknisk kvalitetssikring og sparring med leveranceledelsen.
+
+Uddannelse, sprog og godkendelse
+Kandidat i softwarekonstruktion (2021) samt kursus i TOGAF og forretningsanalyse.
+Sprog: Dansk og engelsk i både skrift og tale.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

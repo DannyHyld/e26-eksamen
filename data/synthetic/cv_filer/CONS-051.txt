@@ -1,0 +1,10 @@
+Testkonsulent 051
+Mail: konsulent051@example.com
+Telefon: +45 00 00 00 51
+Adresse: Testvej 51, 0000 Testby
+
+Testkonsulent 051 er sikkerhedsspecialist med en samlet baggrund på ni år fordelt på detailhandlen og den offentlige sektor. Fra 2018 til 2026 har vedkommende i otte år arbejdet som sikkerhedsspecialist i detailbranchen, hvor kerneopgaven har været at designe sikkerhedsløsninger og fastlægge tekniske kontroller for store butikskæder og digitale handelsplatforme. Gennem alle otte år har Testkonsulent 051 tegnet og videreudviklet overvågningsdesign baseret på SIEM, så sikkerhedshændelser opsamles og prioriteres systematisk på tværs af organisationen. I syv af disse år, fra 2019 til 2026, har arbejdet samtidig omfattet at designe arkitektur og retningslinjer for både Zero Trust og IAM, herunder rollemodeller, rettighedsstyring og adgangskontrol til forretningskritiske systemer.
+
+Inden skiftet til detailhandlen arbejdede vedkommende et år fra 2017 til 2018 som sikkerhedsspecialist i den offentlige sektor. Her designede og specificerede vedkommende sikkerhedskontroller og adgangsprincipper omkring forretningsmoduler bygget i ABAP i tæt samarbejde med interne revisorer og forretningsansvarlige.
+
+Gennem hele karrieren har arbejdet været præget af struktureret metodebrug med ITIL, risikostyring og faste workshops med både ledelse og driftsteams. Efteruddannelsen tæller kurser i sikkerhedsarkitektur, beredskabsplanlægning og interessenthåndtering. Testkonsulent 051 behersker dansk og engelsk flydende i både skrift og tale og har en gyldig sikkerhedsgodkendelse.

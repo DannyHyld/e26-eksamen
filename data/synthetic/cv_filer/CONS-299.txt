@@ -1,0 +1,23 @@
+Testkonsulent 299
+Mail: konsulent299@example.com
+Telefon: +45 00 00 02 99
+Adresse: Testvej 299, 0000 Testby
+
+Projektkatalog og teknisk profil
+Testkonsulent 299 er en erfaren udvikler med 12 år i banksektoren og et års supplerende erfaring fra medicinalbranchen (pharma). Arbejdet foregår i tæt samarbejde med driftsfolk og forretningsenheder med fokus på stabil kode og gennemtestede ændringer.
+
+Udvalgte projekter
+
+Kernebank og ERP-udvikling i nordisk bank (2017 til 2026)
+Gennem ni år udviklede, tilpassede og vedligeholdt Testkonsulent 299 løsninger på SAP S/4HANA og kodede brugergrænseflader i Fiori til bankens økonomi- og finansafdelinger. I hele perioden programmerede konsulenten samtidig forretningslogik i ABAP og udførte teknisk vedligeholdelse og fejlretning inden for SAP Basis.
+
+Drift og videreudvikling i dansk pengeinstitut (2014 til 2017)
+Arbejdede i de første tre år i banksektoren som udvikler på interne økonomisystemer. Fra 2015 til 2017 skrev og vedligeholdt konsulenten programmer i ABAP samt rettede fejl og opsatte tekniske justeringer i SAP Basis, hvilket samlet giver 11 års erfaring med både ABAP og SAP Basis.
+
+Sikkerhedsudvikling i medicinalvirksomhed (2013 til 2014)
+Før skiftet til banksektoren arbejdede Testkonsulent 299 et år som udvikler i pharma. Her kodede, testede og vedligeholdt konsulenten datakoblinger og tilpassede regler i SIEM til overvågning af interne produktionssystemer.
+
+Kurser og formalia
+Datamatiker samt kurser i Scrum og ITIL.
+Sprog: Dansk og engelsk.
+Sikkerhedsgodkendelse: Sikkerhedsgodkendt.

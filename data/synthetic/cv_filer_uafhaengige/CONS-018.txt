@@ -1,0 +1,22 @@
+Eksempel Person 18
+Projektleder, pharma og data
+eksempel.person18@example.org
+(+45) 00 00 00 18
+Eksempelgade 18, 0000 Eksempelby
+født 01.01.1900
+
+PROFIL
+Jeg har 14 år som projektleder, hovedsageligt i medicinalindustrien. Mit speciale er projekter, hvor data skal flyttes og samles til rapportering. Jeg har ansvaret for plan, budget og samarbejdet med leverandører, og jeg sidder tæt på de tekniske teams, så jeg forstår, hvad de bygger. Leverandørstyring er en stor del af min hverdag. Arbejdssprog er dansk og engelsk.
+
+ERFARING
+
+Pharma, 2012 - 2025
+Projektleder på flere dataprojekter for en større lægemiddelvirksomhed. Teamene arbejdede med SQL, Spark og Python (cirka tre år i hver), og jeg styrede tidsplaner, interessenter og eksterne leverandører. Jeg stod for status til styregruppen og for risikolog og forandringsstyring.
+
+Bank, 2023 - 2026
+Kortere opgave for en bank som projektleder på et batchprojekt. Teamet brugte JCL, og jeg sørgede for, at leverancerne kom til tiden. Cirka et år med JCL i alt.
+
+Eksempel Person 18 har ikke en aktiv sikkerhedsgodkendelse.
+
+UDDANNELSE OG KURSER
+Cand.merc.
