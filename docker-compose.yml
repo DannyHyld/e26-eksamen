@@ -30,6 +30,10 @@ services:
       MYSQL_DATABASE: ${MYSQL_DATABASE}
       MYSQL_USER: ${MYSQL_USER}
       MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      # Ingen ":?" her: mangler en nøgle, kan rollen bare ikke logge ind, og
+      # "docker compose up db" virker stadig uden nøgler i .env.
+      API_NOEGLE_SEARCHER: ${API_NOEGLE_SEARCHER:-}
+      API_NOEGLE_BI_LAESER: ${API_NOEGLE_BI_LAESER:-}
     ports:
       - "127.0.0.1:8000:8000"
     depends_on:
