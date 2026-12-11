@@ -149,3 +149,37 @@ def test_persondata_i_indlaesningsfil_filtreres_vaek_af_acl(forbindelse, tmp_pat
     assert "Hemmeligt Testnavn" not in samlet_payload
     assert "hemmelig@example.dk" not in samlet_payload
     assert "010190-1234" not in samlet_payload
+
+
+def _frameldt_med_ugyldig_dato() -> str:
+    alle = json.loads(SYNTETISKE_KONSULENTER.read_text(encoding="utf-8"))
+    post = dict(next(p for p in alle if p["status"] == "frameldt"))
+    post["frameldt_dato"] = "ikke-en-dato"
+    return json.dumps([post])
+
+
+@pytest.mark.parametrize(
+    ("indhold", "fejl"),
+    [
+        ("{ikke json", json.JSONDecodeError),
+        ('{"status": "aktiv"}', ValueError),
+        ("[1, 2]", ValueError),
+        (_frameldt_med_ugyldig_dato(), ValueError),
+    ],
+    ids=["oedelagt json", "ikke en liste", "post er ikke et objekt", "ugyldig frameldt_dato"],
+)
+def test_ugyldig_fil_afvises_uden_at_skrive_noget(forbindelse, tmp_path, indhold, fejl):
+    sti = tmp_path / "konsulenter.json"
+    sti.write_text(indhold, encoding="utf-8")
+
+    with pytest.raises(fejl):
+        indlaes_syntetiske_konsulenter(forbindelse, sti, TIDSPUNKT)
+
+    assert _raekker(forbindelse, "SELECT COUNT(*) FROM konsulentprofiler") == [(0,)]
+
+
+def test_manglende_fil_afvises_uden_at_skrive_noget(forbindelse, tmp_path):
+    with pytest.raises(FileNotFoundError):
+        indlaes_syntetiske_konsulenter(forbindelse, tmp_path / "findes_ikke.json", TIDSPUNKT)
+
+    assert _raekker(forbindelse, "SELECT COUNT(*) FROM konsulentprofiler") == [(0,)]

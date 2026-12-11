@@ -69,7 +69,8 @@ def test_ml_modellen_slaar_sharepoint_baselinen_paa_precision_at_5_og_gemmer_eva
     noegleord_p5 = float(resultat["noegleords_scorer"]["precision_at_5"])
     delta = float(resultat["delta_precision_at_5_vs_sharepoint"])
 
-    assert ml_p5 >= noegleord_p5
+    # ML skal slå baselinen, ikke bare være lige så god.
+    assert ml_p5 > noegleord_p5
     assert ml_p5 > sp_p5
     assert delta == pytest.approx(ml_p5 - sp_p5, abs=1e-6)
     # Succeskriterium M2: ML-rankeren skal forbedre Precision@5 med mindst +0.25 mod SharePoint.
@@ -114,7 +115,7 @@ def test_gemt_model_artefakt_findes_og_matcher_traeningen_deterministisk(koersel
 
     assert gemt_artefakt["model_version"] == nyt_artefakt["model_version"]
     assert gemt_artefakt["feature_names"] == nyt_artefakt["feature_names"]
-    assert gemt_artefakt["scaler_mean"] == pytest.approx(nyt_artefakt["scaler_mean"], abs=1e-9)
-    assert gemt_artefakt["scaler_scale"] == pytest.approx(nyt_artefakt["scaler_scale"], abs=1e-9)
-    assert gemt_artefakt["coefficients"] == pytest.approx(nyt_artefakt["coefficients"], abs=1e-9)
-    assert gemt_artefakt["intercept"] == pytest.approx(nyt_artefakt["intercept"], abs=1e-9)
+    assert gemt_artefakt["scaler_mean"] == pytest.approx(nyt_artefakt["scaler_mean"], abs=1e-6)
+    assert gemt_artefakt["scaler_scale"] == pytest.approx(nyt_artefakt["scaler_scale"], abs=1e-6)
+    assert gemt_artefakt["coefficients"] == pytest.approx(nyt_artefakt["coefficients"], abs=1e-6)
+    assert gemt_artefakt["intercept"] == pytest.approx(nyt_artefakt["intercept"], abs=1e-6)

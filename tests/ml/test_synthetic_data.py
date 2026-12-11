@@ -259,8 +259,8 @@ def test_skriv_syntetiske_data_stratificerer_og_rydder_raw_cvs(tmp_path: Path) -
 def test_genererede_filer_paa_disk_matcher_seed_42() -> None:
     konsulent_fil = STANDARD_UDGANGSMAPPE / "konsulenter.json"
     opgave_fil = STANDARD_UDGANGSMAPPE / "opgaver.json"
-    if not (konsulent_fil.is_file() and opgave_fil.is_file()):
-        return
+    # Filerne ligger i git. En stille return ville lade testen bestå uden at teste noget.
+    assert konsulent_fil.is_file() and opgave_fil.is_file(), "data/synthetic mangler"
 
     forventede_konsulenter = generer_konsulenter(SEED)
     forventede_opgaver = generer_opgaver(forventede_konsulenter, SEED)

@@ -21,7 +21,12 @@ class MLMatchScorer:
 
     def __init__(self, artefakt_sti: Path | None = None) -> None:
         sti = _STANDARD_ARTEFAKT if artefakt_sti is None else Path(artefakt_sti)
-        data = json.loads(sti.read_text(encoding="utf-8"))
+        try:
+            tekst = sti.read_text(encoding="utf-8")
+        except OSError as fejl:
+            # En tydelig besked i opstartsloggen frem for en rå traceback fra filsystemet.
+            raise ValueError(f"Modelartefaktet kunne ikke læses: {sti.name}") from fejl
+        data = json.loads(tekst)
         if not isinstance(data, dict):
             raise ValueError("Modelartefakt skal være et JSON-objekt")
 

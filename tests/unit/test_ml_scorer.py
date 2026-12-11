@@ -479,8 +479,11 @@ def test_forklar_match_viser_mangel_ved_delvist_match_uden_branche(tmp_path):
         {"model_version": "   "},
         {"scaler_scale": [-1.0] + [1.0] * (len(FEATURE_NAVN) - 1)},
         {"intercept": True},
+        {"coefficients": None},
+        {"coefficients": [0.1]},
+        {"coefficients": [float("nan")] * len(FEATURE_NAVN)},
     ],
-    ids=["tom version", "negativ scale", "bool intercept"],
+    ids=["tom version", "negativ scale", "bool intercept", "mangler", "forkert laengde", "NaN"],
 )
 def test_korrupt_artefakt_afvises_ved_opstart(tmp_path, overskrivning):
     artefakt = {
@@ -497,3 +500,26 @@ def test_korrupt_artefakt_afvises_ved_opstart(tmp_path, overskrivning):
 
     with pytest.raises(ValueError):
         MLMatchScorer(sti)
+
+
+def test_manglende_artefakt_giver_tydelig_fejl_ved_opstart(tmp_path):
+    with pytest.raises(ValueError, match="kunne ikke læses"):
+        MLMatchScorer(tmp_path / "findes_ikke.json")
+
+
+def test_ekstreme_featurevaerdier_giver_en_sandsynlighed_mellem_0_og_1(tmp_path):
+    artefakt = {
+        "model_version": "ekstrem-v1",
+        "feature_names": list(FEATURE_NAVN),
+        "scaler_mean": [0.0] * len(FEATURE_NAVN),
+        "scaler_scale": [1e-9] * len(FEATURE_NAVN),
+        "coefficients": [1e6] * len(FEATURE_NAVN),
+        "intercept": 0.0,
+    }
+    sti = tmp_path / "ekstrem.json"
+    sti.write_text(json.dumps(artefakt), encoding="utf-8")
+    scorer = MLMatchScorer(sti)
+    krav = _kravprofil(rolle="udvikler", branche="bank", boer_krav=("COBOL",))
+    profil = _profil(rolle="udvikler", arbejdsform="kodede", branche="bank", teknologier=("COBOL",))
+
+    assert 0.0 <= scorer.sandsynlighed(krav, profil) <= 1.0

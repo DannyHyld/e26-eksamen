@@ -2,6 +2,8 @@
 
 import pytest
 
+from api.app import create_app
+from domain.match.value_objects import MatchScore
 from tests.api.conftest import BI_NOEGLE, SEARCHER_NOEGLE, bearer
 
 pytestmark = pytest.mark.integration
@@ -310,3 +312,25 @@ def test_match_og_godkendelse_skrives_i_audit_loggen(api, forbindelse):
 
     assert ("searcher", "POST /opgaver/<uuid:opgave_id>/match", 201) in log
     assert ("searcher", "POST /shortlister/<uuid:shortlist_id>/godkend", 200) in log
+
+
+class FastScorer:
+    """Stub af MatchScorerPort, så testen ikke afhænger af den trænede model."""
+
+    model_version = "stub-v1"
+
+    def score(self, kravprofil, profil):
+        return MatchScore(
+            score=42.0, model_version=self.model_version, aarsager=("Fast testscore",)
+        )
+
+
+def test_match_bruger_den_scorer_appen_er_lavet_med(monkeypatch, forbindelse):
+    monkeypatch.setenv("API_NOEGLE_SEARCHER", SEARCHER_NOEGLE)
+    klient = create_app(match_scorer=FastScorer()).test_client()
+    indlaes(klient, "cv-cobol", "COBOL")
+
+    [kandidat] = match(klient, opret_opgave(klient)).get_json()["kandidater"]
+
+    assert kandidat["model_version"] == "stub-v1"
+    assert kandidat["aarsager"] == ["Fast testscore"]
