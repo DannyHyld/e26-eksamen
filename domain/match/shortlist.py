@@ -45,7 +45,7 @@ class ShortlistKandidat:
 
 @dataclass(kw_only=True)
 class Shortlist:
-    """Forslaget til én opgave, som konsulentchefen skal godkende.
+    """Forslaget til én opgave, som searcheren skal godkende.
 
     Alle regler om kandidaterne ligger her, så de håndhæves ét sted, uanset om kaldet kommer
     fra API'et eller hændelseslæseren. version tælles op af repositoriet ved hver gemning.
@@ -131,16 +131,16 @@ class Shortlist:
             )
         )
 
-    def godkend(self, konsulentchef_id: str, aktive_ids: set[UUID], tidspunkt: datetime) -> None:
-        """I5: konsulentchefens godkendelse.
+    def godkend(self, searcher_id: str, aktive_ids: set[UUID], tidspunkt: datetime) -> None:
+        """I5: searcherens godkendelse.
 
         aktive_ids hentes fra KonsulentKatalog lige før kaldet. Det er sikkerhedsnettet, hvis
         hændelseslæseren endnu ikke har nået at markere en kandidat som inaktiv.
         """
         if self.status is ShortlistStatus.GODKENDT:
             raise AlleredeGodkendtFejl(f"Shortlist {self.id} er allerede godkendt")
-        if not konsulentchef_id.strip():
-            raise ValueError("En godkendelse kræver en konsulentchef")
+        if not searcher_id.strip():
+            raise ValueError("En godkendelse kræver en searcher")
         # Afviste kandidater sendes ikke til kunden, så deres status er ligegyldig her.
         ikke_afviste = [k for k in self.kandidater if k.beslutning is not KandidatBeslutning.AFVIST]
         if not ikke_afviste:
@@ -155,7 +155,7 @@ class Shortlist:
         for kandidat in ikke_afviste:
             kandidat.beslutning = KandidatBeslutning.GODKENDT
         self.status = ShortlistStatus.GODKENDT
-        self.godkendt_af = konsulentchef_id.strip()
+        self.godkendt_af = searcher_id.strip()
         self.godkendt_tidspunkt = tidspunkt
         self.haendelser.append(
             ShortlistGodkendt(

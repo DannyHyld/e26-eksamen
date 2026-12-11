@@ -99,7 +99,7 @@ def test_afvist_konsulent_kan_ikke_tilfoejes_igen():
 def test_kandidat_kan_ikke_tilfoejes_til_godkendt_shortlist():
     profil = lav_profil()
     shortlist = shortlist_med(profil)
-    shortlist.godkend("chef-1", ids(profil), TIDSPUNKT)
+    shortlist.godkend("searcher-1", ids(profil), TIDSPUNKT)
 
     with pytest.raises(AlleredeGodkendtFejl):
         shortlist.tilfoej_kandidat(lav_profil(), lav_score(), KRAV)
@@ -165,7 +165,7 @@ def test_afvisning_af_konsulent_der_ikke_er_paa_listen_afvises():
 def test_afvisning_paa_godkendt_shortlist_afvises():
     profil = lav_profil()
     shortlist = shortlist_med(profil)
-    shortlist.godkend("chef-1", ids(profil), TIDSPUNKT)
+    shortlist.godkend("searcher-1", ids(profil), TIDSPUNKT)
 
     with pytest.raises(AlleredeGodkendtFejl):
         shortlist.afvis_kandidat(profil.konsulent_id, "Fortrudt", TIDSPUNKT)
@@ -208,7 +208,7 @@ def test_marker_inaktiv_for_konsulent_der_ikke_er_paa_listen_goer_intet():
 def test_marker_inaktiv_aendrer_ikke_en_godkendt_shortlist():
     profil = lav_profil()
     shortlist = shortlist_med(profil)
-    shortlist.godkend("chef-1", ids(profil), TIDSPUNKT)
+    shortlist.godkend("searcher-1", ids(profil), TIDSPUNKT)
     shortlist.haendelser.clear()
 
     shortlist.marker_inaktiv(profil.konsulent_id, TIDSPUNKT)
@@ -224,20 +224,20 @@ def test_shortlist_med_aktive_kandidater_kan_godkendes():
     a, b = lav_profil(), lav_profil()
     shortlist = shortlist_med(a, b)
 
-    shortlist.godkend(" chef-1 ", ids(a, b), TIDSPUNKT)
+    shortlist.godkend(" searcher-1 ", ids(a, b), TIDSPUNKT)
 
     assert shortlist.status is ShortlistStatus.GODKENDT
-    assert shortlist.godkendt_af == "chef-1"
+    assert shortlist.godkendt_af == "searcher-1"
     assert shortlist.godkendt_tidspunkt == TIDSPUNKT
     assert all(k.beslutning is KandidatBeslutning.GODKENDT for k in shortlist.kandidater)
-    assert shortlist.haendelser == [ShortlistGodkendt(shortlist.id, "chef-1", TIDSPUNKT)]
+    assert shortlist.haendelser == [ShortlistGodkendt(shortlist.id, "searcher-1", TIDSPUNKT)]
 
 
 def test_tom_shortlist_kan_ikke_godkendes():
     shortlist = ny_shortlist()
 
     with pytest.raises(TomShortlistFejl):
-        shortlist.godkend("chef-1", set(), TIDSPUNKT)
+        shortlist.godkend("searcher-1", set(), TIDSPUNKT)
 
 
 def test_shortlist_med_kun_afviste_kandidater_kan_ikke_godkendes():
@@ -246,25 +246,25 @@ def test_shortlist_med_kun_afviste_kandidater_kan_ikke_godkendes():
     shortlist.afvis_kandidat(profil.konsulent_id, "Forkert rolle", TIDSPUNKT)
 
     with pytest.raises(TomShortlistFejl):
-        shortlist.godkend("chef-1", ids(profil), TIDSPUNKT)
+        shortlist.godkend("searcher-1", ids(profil), TIDSPUNKT)
 
 
 def test_shortlist_kan_ikke_godkendes_to_gange():
     profil = lav_profil()
     shortlist = shortlist_med(profil)
-    shortlist.godkend("chef-1", ids(profil), TIDSPUNKT)
+    shortlist.godkend("searcher-1", ids(profil), TIDSPUNKT)
 
     with pytest.raises(AlleredeGodkendtFejl):
-        shortlist.godkend("chef-1", ids(profil), TIDSPUNKT)
+        shortlist.godkend("searcher-1", ids(profil), TIDSPUNKT)
 
 
-@pytest.mark.parametrize("konsulentchef_id", ["", "   "])
-def test_godkendelse_uden_konsulentchef_afvises(konsulentchef_id):
+@pytest.mark.parametrize("searcher_id", ["", "   "])
+def test_godkendelse_uden_searcher_afvises(searcher_id):
     profil = lav_profil()
     shortlist = shortlist_med(profil)
 
     with pytest.raises(ValueError):
-        shortlist.godkend(konsulentchef_id, ids(profil), TIDSPUNKT)
+        shortlist.godkend(searcher_id, ids(profil), TIDSPUNKT)
 
     assert shortlist.status is ShortlistStatus.AABEN
 
@@ -275,7 +275,7 @@ def test_kandidat_markeret_inaktiv_blokerer_godkendelse():
     shortlist.marker_inaktiv(b.konsulent_id, TIDSPUNKT)
 
     with pytest.raises(InaktivKandidatFejl):
-        shortlist.godkend("chef-1", ids(a, b), TIDSPUNKT)
+        shortlist.godkend("searcher-1", ids(a, b), TIDSPUNKT)
 
     assert shortlist.status is ShortlistStatus.AABEN
 
@@ -286,7 +286,7 @@ def test_kandidat_der_ikke_laengere_er_aktiv_blokerer_godkendelse_foer_outbox_ha
 
     # b mangler i aktive_ids, men hændelseslæseren har endnu ikke markeret b.
     with pytest.raises(InaktivKandidatFejl):
-        shortlist.godkend("chef-1", ids(a), TIDSPUNKT)
+        shortlist.godkend("searcher-1", ids(a), TIDSPUNKT)
 
     assert shortlist.status is ShortlistStatus.AABEN
 
@@ -297,7 +297,7 @@ def test_afvist_kandidat_der_senere_er_blevet_inaktiv_blokerer_ikke_godkendelse(
     shortlist.afvis_kandidat(afvist.konsulent_id, "Forkert branche", TIDSPUNKT)
     shortlist.marker_inaktiv(afvist.konsulent_id, TIDSPUNKT)
 
-    shortlist.godkend("chef-1", ids(aktiv), TIDSPUNKT)
+    shortlist.godkend("searcher-1", ids(aktiv), TIDSPUNKT)
 
     beslutninger = {k.konsulent_id: k.beslutning for k in shortlist.kandidater}
     assert shortlist.status is ShortlistStatus.GODKENDT

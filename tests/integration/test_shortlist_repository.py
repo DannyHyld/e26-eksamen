@@ -61,12 +61,12 @@ def test_godkendelse_gemmes_med_status_godkendt_af_og_tidspunkt(forbindelse):
     shortlist = ny_shortlist(forbindelse, profil)
     repo.gem(shortlist)
 
-    shortlist.godkend("chef-1", {profil.konsulent_id}, TIDSPUNKT)
+    shortlist.godkend("searcher-1", {profil.konsulent_id}, TIDSPUNKT)
     repo.gem(shortlist)
 
     hentet = repo.hent(shortlist.id)
     assert hentet.status is ShortlistStatus.GODKENDT
-    assert hentet.godkendt_af == "chef-1"
+    assert hentet.godkendt_af == "searcher-1"
     assert hentet.godkendt_tidspunkt == TIDSPUNKT
     assert hentet.kandidater[0].beslutning is KandidatBeslutning.GODKENDT
     assert hentet.version == 2
@@ -100,7 +100,7 @@ def test_kun_aabne_shortlister_findes_til_haendelseslaeseren(forbindelse):
     profil = lav_profil()
     aaben = ny_shortlist(forbindelse, profil)
     godkendt = ny_shortlist(forbindelse, profil)
-    godkendt.godkend("chef-1", {profil.konsulent_id}, TIDSPUNKT)
+    godkendt.godkend("searcher-1", {profil.konsulent_id}, TIDSPUNKT)
     repo.gem(aaben)
     repo.gem(godkendt)
 
