@@ -38,7 +38,7 @@ class InaktivKandidatFejl(DomaeneFejl):
 
 
 class ManglendeAfvisningsAarsagFejl(DomaeneFejl):
-    """I6: en afvisning kræver en årsag, så konsulentchefens vurdering kan følges op."""
+    """I6: en afvisning kræver en årsag, så searcherens vurdering kan følges op."""
 
 
 class ProfilFrameldtFejl(DomaeneFejl):
