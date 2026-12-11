@@ -1,0 +1,22 @@
+Eksempel Løsningsarkitekt 102, født 01.01.1900
+eksempel102@example.com | (+45) 00 00 01 02...
+
+(se nedenfor)
+Telefon: +45 00000002  (privat)
+Adresse: Eksempelvej 102, 0000 Eksempelby
+
+Profil
+Løsningsarkitekt med ni års erfaring fra banksektoren. Jeg arbejder med dataanalyse og ledelsesinformation. Jeg står for løsningsdesign, risikovurdering og samspillet mellem komponenter, og jeg bruger SAFe og TOGAF i det daglige. Før jeg blev arkitekt, havde jeg en kort periode i energisektoren. Jeg taler dansk og engelsk. Ikke sikkerhedsgodkendt.
+
+Arkitekt, bank, 2017 - 2026
+Spark (otte år), SQL (seks år) og Power BI (fem år) har været kernen i de løsninger, jeg har tegnet. Jeg har lavet løsningsdesign til datalager og rapporter for flere afdelinger, vurderet risici og afstemt med forretningen.
+- 2017 - 2021: dataplatform, Spark og SQL.
+- 2021 - 2026: ledelsesrapportering i Power BI, designprincipper.
+
+Udvikler, energi, 2015 - 2017
+Kort periode som udvikler hos et energiselskab. Skrev kode til data i AWS (to år).
+
+Uddannelse: Cand.polyt.
+Frameldt i oktober 2026.
+
+Eksempel Løsningsarkitekt 102

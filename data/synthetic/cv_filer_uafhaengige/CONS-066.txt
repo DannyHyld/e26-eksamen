@@ -1,0 +1,26 @@
+Eksempel Person 66
+Arkitekt, data og rapportering
+linkedin.com/in/eksempel-person-66
+eksempel.person66@example.org / 0000 0066
+Eksempelvej 66, 0000 Eksempelby
+
+Jeg har været arkitekt i to år hos kunder i finanssektoren. Jeg laver målbilleder, designprincipper og anbefalinger til tekniske valg for løsninger med Power BI, SQL, dbt og Python. Jeg er vant til DDD og integrationsarkitektur. Jeg taler dansk og engelsk. Jeg har ikke sikkerhedsgodkendelse.
+
+Hvad jeg har lavet
+- Designet datamodel og lag til rapportering for en bank. Jeg valgte, hvordan dbt-modeller og SQL skulle struktureres, og tegnede, hvordan data flyder fra kildesystemer til rapporter.
+- Beskrevet principper for datakvalitet.
+- Valgt, hvordan Power BI skulle kobles på, og hvordan Python kunne bruges til små transformationer.
+- Præsenteret løsningsforslag for arkitekturforum.
+
+2024 - 2026, bank, alle ovenstående opgaver.
+
+Uddannelse
+Cand.it., 2023
+
+Eksempel Person 66
+
+Sådan arbejder jeg
+Jeg starter med at tale med dem, der skal bruge rapporterne, og tegner derefter et enkelt målbillede. Jeg skriver korte beslutningsnotater, så de tekniske valg kan genfindes. Jeg er ny som arkitekt, men har sat mig grundigt ind i bankens dataflow og har let ved at skabe dialog mellem forretning og udviklere.
+
+Kompetencer
+Power BI, SQL, dbt, Python, DDD, integrationsarkitektur

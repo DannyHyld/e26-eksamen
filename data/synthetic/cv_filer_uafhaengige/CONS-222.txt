@@ -1,0 +1,21 @@
+Test Dataplatform 222
+Dataplatformudvikler
+eksempel222@example.org / +45 00000022 / Eksempelvej 222, 0000 Eksempelby
+
+Jeg er selvstændig udvikler af dataplatforme med seks års tyngde i forsyningsbranchen. Jeg bygger datapipelines og rapportering og har dagligt udviklingsansvar for nye moduler og integrationer. Jeg modellerer efter stjerneskemaer. Sprog: dansk og engelsk. Ingen sikkerhedsgodkendelse.
+
+2018 - 2024 energi og forsyning
+Ansvarlig for at skrive og vedligeholde pipelines i Spark (fem år), dbt (fire år), SQL (tre år) og rapporter i Power BI (fire år). Jeg byggede nye datamodeller og rettede fejl i natlige kørsler.
+
+2021 - 2022 offentlig
+Opgave for en offentlig kunde, hvor jeg flyttede nogle jobs til AWS.
+
+Uddannelse: Cand.it.
+
+Frameldt 24. november 2026.
+
+Sådan arbejder jeg
+Jeg skriver selv koden og tager ansvar for, at datamodellerne er til at forstå for dem, der skal bruge rapporterne. Jeg dokumenterer pipelines kort og tydeligt, og jeg sætter gerne tid af til at køre nye kørsler sammen med brugerne, før de går i drift. Referencer kan udleveres.
+
+Kompetencer
+Datapipelines, rapportering, stjerneskemaer, Spark, dbt, SQL, Power BI, AWS

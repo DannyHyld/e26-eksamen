@@ -1,0 +1,29 @@
+{
+  "dato": "2026-12-11",
+  "cv_filer": {
+    "antal_cv": 300,
+    "fejlede_cv": 0,
+    "teknologi_precision": 1.0,
+    "teknologi_recall": 1.0,
+    "rolle_rigtig": 0.97,
+    "arbejdsform_rigtig": 0.996,
+    "branche_rigtig": 0.978,
+    "teknologi_aar_gns_fejl": 0.17,
+    "sikkerhedsgodkendt_rigtig": 1.0,
+    "baseline_rolle_hyppigste": 0.283,
+    "baseline_arbejdsform_fra_rolle": 1.0
+  },
+  "cv_filer_uafhaengige": {
+    "antal_cv": 25,
+    "fejlede_cv": 0,
+    "teknologi_precision": 1.0,
+    "teknologi_recall": 1.0,
+    "rolle_rigtig": 0.84,
+    "arbejdsform_rigtig": 1.0,
+    "branche_rigtig": 0.988,
+    "teknologi_aar_gns_fejl": 1.63,
+    "sikkerhedsgodkendt_rigtig": 0.76,
+    "baseline_rolle_hyppigste": 0.18,
+    "baseline_arbejdsform_fra_rolle": 1.0
+  }
+}

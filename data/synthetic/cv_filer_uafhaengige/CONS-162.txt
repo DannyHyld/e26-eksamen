@@ -1,0 +1,23 @@
+Test Udvikler 162
+Tlf: 00 00 01 62 | test162@example.org
+Testvej 162, 0000 Testby
+linkedin.com/in/eksempel-udvikler-162
+
+Systemudvikler med 15 års erfaring i den offentlige sektor. Jeg arbejder med moderne web- og servicesystemer og løser tekniske opgaver direkte i koden. Jeg arbejder struktureret med Scrum og automatiseret test. Jeg har også været med på et par opgaver i detailhandlen. Sprog: dansk og engelsk. Ingen sikkerhedsgodkendelse.
+
+Teknologier: Python (15 år), MySQL (14 år), .NET (12 år), Java (11 år).
+
+Projekter
+2011 - 2015: Kommune, selvbetjeningsløsning. .NET-backend og MySQL. Skrev og testede kode.
+2015 - 2019: Styrelse, sagsbehandlingssystem. Python-tjenester, fejlrettelser og tests.
+2019 - 2023: Offentlig myndighed, Java-moduler og integrationer.
+2023 - 2024: Detailkæde. Systemudvikler, hvor jeg i et år var med i opsætningen af overvågning med SIEM.
+2024 - 2026: Kommune, videreudvikling.
+
+Uddannelse: Datamatiker.
+
+Sådan arbejder jeg
+Jeg går efter enkel og læsbar kode, og jeg skriver tests undervejs. Jeg trives med at tage fat på gamle systemer og gøre dem lettere at vedligeholde. Jeg sparrer gerne med yngre udviklere og deler ud af erfaringerne i teamet.
+
+Kompetencer
+Java, .NET, Python, MySQL, SIEM, Scrum, automatiseret test

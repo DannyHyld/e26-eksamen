@@ -1,0 +1,25 @@
+Test Mainframeudvikler 186
+test186@example.com
+00 00 01 86
+Testvej 186, 0000 Testrup
+
+Systemudvikler på mainframe, specialiseret i kernefunktioner. Ti års erfaring fra større detailkæder. Jeg har dagligt udviklingsansvar for nye moduler og integrationer. Jeg kan lide CI/CD og automatiseret test, og jeg taler dansk og engelsk. Jeg har ingen aktiv sikkerhedsgodkendelse.
+
+2016 - 2026 detail
+CICS (ni år), JCL (ni år), DB2 (otte år) og z/OS (seks år).
+Jeg byggede transaktioner til lagerstyring og kasser, skrev batchjob og tilpassede databasekald. Jeg skrev tests til alt nyt, og vi lavede automatiske kørsler ved hver ændring.
+
+Typiske opgaver
+- nye moduler til prisopdateringer
+- integrationer mellem butikkernes systemer og centralt lager
+- fejlfinding i produktion i weekenden
+
+Uddannelse: Datamatiker
+
+Test Mainframeudvikler 186
+
+Sådan arbejder jeg
+Jeg skriver koden selv og tager ansvar for resultatet hele vejen til drift. Jeg tester grundigt, fordi fejl på kasserne koster penge, og jeg dokumenterer det, jeg bygger, så kollegerne kan overtage det. Jeg trives med at sidde tæt på forretningen og høre, hvad butikkerne mangler.
+
+Kompetencer
+Mainframe, CICS, z/OS, JCL, DB2, CI/CD, automatiseret test

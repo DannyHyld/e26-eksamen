@@ -1,0 +1,20 @@
+EKSEMPEL ARKITEKT 42
+
+Selvstændig it-arkitekt | eksempel.arkitekt42@example.org | 00000042 | Eksempelvej 42, 0000 Eksempelstrup
+
+Profil
+Jeg er selvstændig arkitekt med otte års erfaring fra offentlige myndigheder, hvor jeg har arbejdet med de store kernesystemer. Jeg tegner løsninger, sætter rammer for de tekniske valg og sikrer, at det, der bliver bygget, passer til planen. Jeg bruger domain driven design (DDD) og integrationsarkitektur, og jeg har gyldig sikkerhedsgodkendelse. Jeg taler dansk og engelsk.
+
+Teknologier
+CICS, JCL, COBOL, z/OS og Azure. Hver teknologi har jeg arbejdet med i cirka fire år.
+
+Roller og opgaver
+Enterprise- og løsningsarkitekt, 2018 - 2026
+- Lavede målbilleder og køreplaner for en moderniseringsindsats af et centralt udbetalingssystem hos en offentlig myndighed.
+- Beskrev snitflader mellem COBOL-batch (kørt via JCL) og onlinetransaktioner i CICS.
+- Vurderede, hvordan dele af løsningen kunne flyttes til Azure uden at miste stabilitet.
+- Udarbejdede arkitekturprincipper, reviewede teamenes tekniske designs og kvalitetssikrede leverancerne.
+
+Uddannelse: Civilingeniør, IT. Certificeret i TOGAF.
+
+Eksempel Arkitekt 42, født 01.01.1900

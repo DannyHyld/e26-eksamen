@@ -1,0 +1,24 @@
+Eksempel Arkitekt 174
+Enterprise-arkitekt | offentlig sektor | skalerbare cloud-miljøer
+
+Eksempelallé 174, 0000 Eksempelby | eksempel174@example.org | +45 00 00 01 74
+
+I 15 år har jeg været enterprise-arkitekt for offentlige myndigheder, med fokus på skalerbare cloud-miljøer. Jeg har haft ansvar for det tekniske design, kvalitetssikring og roadmaps. Jeg arbejder med DDD og integrationsarkitektur. Jeg taler dansk og engelsk og er sikkerhedsgodkendt til arbejde i offentlige miljøer.
+
+Tekniske områder
+Kubernetes (15 år), AWS (13 år), Docker (13 år), Terraform (12 år).
+
+Udvalgte opdrag
+- Udformede køreplan for flytning af en større myndigheds applikationer til containere og cloud.
+- Ansvarlig for kvalitetssikring af designs fra tre leverandører.
+- Beskrev standarder for opsætning af miljøer i kode.
+- Sad i arkitekturudvalg og afstemte beslutninger med driftsteamene.
+
+2011 - 2026, flere offentlige myndigheder.
+
+Uddannelse: Civilingeniør, 2009. Certificeret AWS Solutions Architect.
+
+Eksempel Arkitekt 174, født 01.01.1900
+
+Sådan arbejder jeg
+Jeg tager mig tid til at forstå driftens vilkår, før jeg tegner noget. Jeg skriver korte principper, som teamene faktisk kan bruge, og jeg sætter mig gerne ind i leverandørernes løsninger, så vi kan stille de rigtige krav. Referencer kan udleveres.

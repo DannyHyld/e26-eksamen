@@ -1,0 +1,21 @@
+Test Leveranceleder 90
+leverance og projektledelse, bank
+Mail test090@example.org, Tlf. 00-00-00-90
+Testgade 90, 0000 Testrup
+
+Selvstændig leveranceleder med otte års erfaring i bank og finans. Mit arbejdsfelt er kernefunktioner på mainframe. Jeg er teknisk sparringspartner for styregrupper i projekter om CICS, COBOL, JCL og DB2, og jeg arbejder efter ITIL. Jeg taler dansk. Jeg har sikkerhedsgodkendelse til arbejde i offentlige miljøer.
+
+Erfaring
+2018 - 2021: Bank, ændringer i kontosystem. Projektleder for et team på tolv. Tog mig af tidsplan, budget og leverandørstyring. COBOL og CICS blev brugt i hele perioden (cirka fire år).
+2021 - 2023: Finanshus, batchmodernisering. Planlægning af JCL-kørsler og DB2-ændringer i samarbejde med driftsleverandøren. JCL i to år.
+2023 - 2026: Bank, stabil drift og nye leverancer. Gik til styregruppemøder og fulgte op på risici. DB2 (fire år i alt).
+
+Uddannelse: Datamatiker, ITIL Foundation
+
+Test Leveranceleder 90
+
+Sådan arbejder jeg
+Jeg er vant til at oversætte mellem driften og forretningen. Jeg holder styr på afhængigheder, følger op på risici og sørger for, at styregruppen kan træffe beslutninger på et solidt grundlag.
+
+Kompetencer
+Leveranceledelse, ITIL, CICS, COBOL, JCL, DB2

@@ -1,0 +1,24 @@
+Test Projektleder 294
+Teknisk projektleder, mainframe, offentlig sektor
+test294@example.com | 00 00 02 94 | Testgade 294, 0000 Testrup
+
+Jeg har ni års erfaring som teknisk projektleder i den offentlige sektor og fokuserer på store mainframeløsninger. Jeg har ledet leverancer, tidsplaner og interessenter i programmer om DB2, JCL, COBOL og CICS. Jeg arbejder struktureret med Scrum. Jeg taler dansk og engelsk. Jeg er sikkerhedsgodkendt til arbejde i offentlige miljøer.
+
+2017 - 2020  Styrelse, kerneløsning
+Projektleder. CICS og COBOL (henholdsvis fem og to år med dem) var kernen i systemet. Jeg styrede leverandører og plan.
+
+2020 - 2023  Ministerium
+Programmer med batchkørsler i JCL (fire år) og database i DB2 (tre år). Mødtes ugentligt med interessenterne.
+
+2023 - 2026  Offentlig myndighed
+Ledelse af leverancer og løbende planlægning.
+
+Uddannelse: Cand.merc. i it.
+
+Test Projektleder 294. Frameldt i november 2026.
+
+Sådan arbejder jeg
+Jeg sidder tæt på teamene og følger op på afhængigheder mellem de gamle systemer og de nye. Jeg skriver statusrapporter, som styregruppen kan læse på få minutter, og jeg tager gerne ansvar for kontakten til leverandørerne. Jeg kender mainframemiljøerne godt nok til at stille de rigtige spørgsmål.
+
+Kompetencer
+Projektledelse, Scrum, DB2, JCL, COBOL, CICS
