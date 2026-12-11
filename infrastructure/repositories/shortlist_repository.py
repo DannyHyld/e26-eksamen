@@ -35,6 +35,16 @@ class MySQLShortlistRepository:
         with transaktion(self._connection) as cursor:
             return _hent(cursor, shortlist_id)
 
+    def hent_aaben_for_opgave(self, opgave_id: UUID) -> Shortlist | None:
+        with transaktion(self._connection) as cursor:
+            cursor.execute(
+                "SELECT id FROM shortlister WHERE opgave_id = %s AND status = 'aaben'"
+                " ORDER BY oprettet LIMIT 1",
+                (str(opgave_id),),
+            )
+            raekke = cursor.fetchone()
+            return None if raekke is None else _hent(cursor, UUID(raekke["id"]))
+
     def hent_aabne_med_kandidat(self, konsulent_id: UUID) -> list[Shortlist]:
         with transaktion(self._connection) as cursor:
             cursor.execute(

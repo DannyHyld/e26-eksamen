@@ -7,6 +7,7 @@ import pytest
 from domain.events import (
     KandidatAfvist,
     KandidatMarkeretInaktiv,
+    MatchRangeringUdfoert,
     ShortlistGodkendt,
     ShortlistOprettet,
 )
@@ -303,3 +304,37 @@ def test_afvist_kandidat_der_senere_er_blevet_inaktiv_blokerer_ikke_godkendelse(
     assert shortlist.status is ShortlistStatus.GODKENDT
     assert beslutninger[aktiv.konsulent_id] is KandidatBeslutning.GODKENDT
     assert beslutninger[afvist.konsulent_id] is KandidatBeslutning.AFVIST
+
+
+# Rangering og gentagne afvisninger
+
+
+def test_rangeringen_registreres_med_modelversion():
+    shortlist = ny_shortlist()
+
+    shortlist.registrer_rangering(3, "noegleord-v1", TIDSPUNKT)
+
+    assert shortlist.haendelser == [
+        MatchRangeringUdfoert(shortlist.opgave_id, 3, "noegleord-v1", TIDSPUNKT)
+    ]
+
+
+def test_samme_afvisning_to_gange_giver_kun_en_haendelse():
+    profil = lav_profil()
+    shortlist = shortlist_med(profil)
+
+    shortlist.afvis_kandidat(profil.konsulent_id, "Mangler z/OS", TIDSPUNKT)
+    shortlist.afvis_kandidat(profil.konsulent_id, " Mangler z/OS ", TIDSPUNKT)
+
+    assert len(shortlist.haendelser) == 1
+
+
+def test_ny_aarsag_paa_afvist_kandidat_gemmes_med_ny_haendelse():
+    profil = lav_profil()
+    shortlist = shortlist_med(profil)
+    shortlist.afvis_kandidat(profil.konsulent_id, "Mangler z/OS", TIDSPUNKT)
+
+    shortlist.afvis_kandidat(profil.konsulent_id, "Forkert branche", TIDSPUNKT)
+
+    assert shortlist.kandidater[0].afvisnings_aarsag == "Forkert branche"
+    assert len(shortlist.haendelser) == 2

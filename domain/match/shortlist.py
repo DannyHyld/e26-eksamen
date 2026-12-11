@@ -8,6 +8,7 @@ from domain.events import (
     DomaeneHaendelse,
     KandidatAfvist,
     KandidatMarkeretInaktiv,
+    MatchRangeringUdfoert,
     ShortlistGodkendt,
     ShortlistOprettet,
 )
@@ -100,6 +101,13 @@ class Shortlist:
         kandidat = self._find(konsulent_id)
         if kandidat is None:
             raise KandidatIkkePaaShortlistFejl(f"Konsulent {konsulent_id} står ikke på listen")
+        # Samme afvisning to gange, fx når en request sendes igen efter en timeout, må ikke
+        # give en ekstra hændelse og tælle dobbelt i Power BI.
+        if (
+            kandidat.beslutning is KandidatBeslutning.AFVIST
+            and kandidat.afvisnings_aarsag == aarsag.strip()
+        ):
+            return
         kandidat.beslutning = KandidatBeslutning.AFVIST
         kandidat.afvisnings_aarsag = aarsag.strip()
         self.haendelser.append(
@@ -107,6 +115,23 @@ class Shortlist:
                 shortlist_id=self.id,
                 konsulent_id=konsulent_id,
                 aarsag=kandidat.afvisnings_aarsag,
+                tidspunkt=tidspunkt,
+            )
+        )
+
+    def registrer_rangering(
+        self, antal_kandidater: int, model_version: str, tidspunkt: datetime
+    ) -> None:
+        """Noterer, hvilken model der lavede forslaget.
+
+        Hændelsen gemmes sammen med shortlisten, så Power BI kan følge hver modelversion, og
+        så en afvist kandidat altid kan spores tilbage til den model, der foreslog den.
+        """
+        self.haendelser.append(
+            MatchRangeringUdfoert(
+                opgave_id=self.opgave_id,
+                antal_kandidater=antal_kandidater,
+                model_version=model_version,
                 tidspunkt=tidspunkt,
             )
         )

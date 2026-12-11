@@ -39,5 +39,12 @@ def klient(app):
     return app.test_client()
 
 
+@pytest.fixture
+def api(app, forbindelse):
+    """Klient til endpoint-testene mod MySQL. Databasen er klar, så audit-loggen er slået til."""
+    app.config["AUDIT_AKTIV"] = True
+    return app.test_client()
+
+
 def bearer(noegle: str) -> dict[str, str]:
     return {"Authorization": f"Bearer {noegle}"}
