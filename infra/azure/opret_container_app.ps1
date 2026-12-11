@@ -1,5 +1,5 @@
 ﻿<#
-Opretter eller opdaterer e26-eksamen i Azure Container Apps i Denmark East.
+Opretter eller opdaterer e26-eksamen i Azure Container Apps i Germany West Central.
 
 Kør fra repo-mappen i Windows PowerShell, efter at du har logget ind med az login:
 
@@ -16,7 +16,11 @@ param(
 )
 
 $ResourceGroup = "rg-e26-eksamen"
-$Location = "denmarkeast"
+# Resource group'en blev oprettet i Denmark East og kan ikke flyttes. Den rummer kun metadata.
+$ResourceGroupLocation = "denmarkeast"
+# Container Apps findes ikke i Denmark East. Germany West Central er tilladt af skolens
+# Azure-politik og ligger i EU, så data om konsulenterne bliver i EU.
+$Location = "germanywestcentral"
 $Miljoe = "cae-e26-eksamen"
 $App = "ca-e26-eksamen"
 $Image = "ghcr.io/dannyhyld/e26-eksamen:$CommitHash"
@@ -37,10 +41,10 @@ Write-Host "1/4 Registrerer de Azure-tjenester, abonnementet skal bruge"
 Invoke-Az provider register --namespace Microsoft.App --wait
 Invoke-Az provider register --namespace Microsoft.OperationalInsights --wait
 
-Write-Host "2/4 Resource group $ResourceGroup i $Location"
-Invoke-Az group create --name $ResourceGroup --location $Location --output none
+Write-Host "2/4 Resource group $ResourceGroup i $ResourceGroupLocation"
+Invoke-Az group create --name $ResourceGroup --location $ResourceGroupLocation --output none
 
-Write-Host "3/4 Container Apps-miljø $Miljoe"
+Write-Host "3/4 Container Apps-miljø $Miljoe i $Location"
 # show fejler, hvis miljøet ikke findes. Fejlteksten skjules, og kun exit-koden bruges.
 az containerapp env show --name $Miljoe --resource-group $ResourceGroup --output none 2>$null
 if ($LASTEXITCODE -ne 0) {
