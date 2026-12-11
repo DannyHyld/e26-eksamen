@@ -139,8 +139,8 @@ def test_match_giver_kun_kandidater_med_skal_krav_og_gemmer_haendelserne(api, fo
     assert svar.status_code == 201
     [kandidat] = svar.get_json()["kandidater"]
     assert kandidat["konsulent_id"] == cobol
-    assert kandidat["model_version"] == "noegleord-v1"
-    assert "Fandt 'COBOL'" in kandidat["aarsager"]
+    assert kandidat["model_version"] == "logreg-v1"
+    assert kandidat["aarsager"] and any("cobol" in a.lower() for a in kandidat["aarsager"])
     assert haendelsestyper(forbindelse)[-2:] == ["ShortlistOprettet", "MatchRangeringUdfoert"]
 
 

@@ -1,0 +1,1 @@
+Selvstændig udvikler (2 år) med tyngde i banksektoren i forretningskritiske integrationsplatforme. Har dagligt udviklingsansvar for nye moduler og integrationer i MySQL, Java, .NET, Flask. Arbejdsform understøttet af Scrum og automatiseret test. Sprog: dansk. Ingen aktiv sikkerhedsgodkendelse.

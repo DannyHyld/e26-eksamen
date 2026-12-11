@@ -3,7 +3,7 @@
 from datetime import UTC, datetime
 from uuid import UUID
 
-from flask import Blueprint, g, jsonify, request
+from flask import Blueprint, current_app, g, jsonify, request
 
 from api.db import db
 from api.sikkerhed import kraev_rolle
@@ -11,7 +11,6 @@ from application.match import shortlister as use_cases
 from domain.match.match_ranker_service import MatchRankerService
 from domain.match.shortlist import Shortlist
 from domain.match.value_objects import OpgaveKravprofil, SkalKrav, SkalKravType
-from infrastructure.ml.noegleords_scorer import NoegleordsScorer
 from infrastructure.repositories.aktive_profiler import MySQLAktiveProfiler
 from infrastructure.repositories.opgave_repository import MySQLOpgaveRepository
 from infrastructure.repositories.shortlist_repository import MySQLShortlistRepository
@@ -38,8 +37,7 @@ def koer_match(opgave_id: UUID):
         MySQLOpgaveRepository(db()),
         MySQLAktiveProfiler(db()),
         MySQLShortlistRepository(db()),
-        # Nøgleords-baselinen, indtil ML-modellen er trænet. Så skiftes kun denne linje.
-        MatchRankerService(NoegleordsScorer()),
+        MatchRankerService(current_app.extensions["match_scorer"]),
         opgave_id,
         _nu(),
     )

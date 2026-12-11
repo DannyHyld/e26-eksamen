@@ -1,0 +1,1 @@
+Selvstændig systemudvikler (11 år) med tyngde i banksektoren på mainframe-platforme. Arbejder primært hands-on med udvikling, test og fejlretning i z/OS, JCL, CICS, DB2, Azure. Arbejdsform understøttet af Scrum. Sprog: dansk og engelsk. Har gyldig sikkerhedsgodkendelse til fortrolige opgaver.

@@ -1,0 +1,1086 @@
+[
+  {
+    "id": "de7c13dd-4bec-5650-843d-2f6e98ceb1bb",
+    "opgave_kode": "OPG-01",
+    "split": "train",
+    "titel": "Mainframe løsningsarkitekt til offentlig modernisering",
+    "opgave_tekst": "Offentlig styrelse søger sikkerhedsgodkendt løsningsarkitekt til at designe modernisering og snitflader omkring z/OS, CICS og DB2.",
+    "oensket_rolle": "arkitekt",
+    "branche": "offentlig",
+    "skal_krav": [
+      {
+        "type": "sikkerhedsgodkendelse",
+        "vaerdi": ""
+      },
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "z/OS",
+      "CICS",
+      "DB2",
+      "COBOL"
+    ],
+    "soegestreng_sharepoint": "mainframe arkitekt offentlig",
+    "relevante_konsulent_koder": [
+      "CONS-083",
+      "CONS-244",
+      "CONS-056",
+      "CONS-042",
+      "CONS-150",
+      "CONS-026",
+      "CONS-300",
+      "CONS-140"
+    ]
+  },
+  {
+    "id": "c8f7576b-9400-591d-9276-19bc53cc7b87",
+    "opgave_kode": "OPG-02",
+    "split": "train",
+    "titel": "JCL og z/OS batchudvikler til afregning i energisektoren",
+    "opgave_tekst": "Energiselskab søger hands-on udvikler til batchkørsler og afregningsmoduler i JCL, z/OS og DB2.",
+    "oensket_rolle": "udvikler",
+    "branche": "energi",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "JCL"
+      },
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "z/OS",
+      "DB2"
+    ],
+    "soegestreng_sharepoint": "mainframe energi JCL",
+    "relevante_konsulent_koder": [
+      "CONS-033",
+      "CONS-161",
+      "CONS-218",
+      "CONS-063",
+      "CONS-034",
+      "CONS-107",
+      "CONS-186",
+      "CONS-225",
+      "CONS-129",
+      "CONS-104",
+      "CONS-119",
+      "CONS-029",
+      "CONS-089",
+      "CONS-136",
+      "CONS-275",
+      "CONS-031",
+      "CONS-207",
+      "CONS-011",
+      "CONS-180",
+      "CONS-064",
+      "CONS-057"
+    ]
+  },
+  {
+    "id": "af1a4a14-4b6b-556f-935a-28d1998eeb25",
+    "opgave_kode": "OPG-03",
+    "split": "train",
+    "titel": ".NET og MySQL-udvikler til offentlig digitalisering",
+    "opgave_tekst": "Offentlig myndighed søger softwareudvikler til videreudvikling af borgerservices i .NET og MySQL.",
+    "oensket_rolle": "udvikler",
+    "branche": "offentlig",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": ".NET"
+      },
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "MySQL",
+      "Java",
+      "Python"
+    ],
+    "soegestreng_sharepoint": ".NET offentlig MySQL",
+    "relevante_konsulent_koder": [
+      "CONS-162",
+      "CONS-047",
+      "CONS-246",
+      "CONS-044",
+      "CONS-181",
+      "CONS-281",
+      "CONS-195",
+      "CONS-109",
+      "CONS-071",
+      "CONS-297",
+      "CONS-254",
+      "CONS-062",
+      "CONS-153",
+      "CONS-143",
+      "CONS-243",
+      "CONS-239"
+    ]
+  },
+  {
+    "id": "96dbfd42-1b66-5b2e-a10f-14464e2ffcea",
+    "opgave_kode": "OPG-04",
+    "split": "train",
+    "titel": "Mainframe løsningsarkitekt til API-integration i bank",
+    "opgave_tekst": "Bank søger løsningsarkitekt til at designe API-lag foran eksisterende mainframe-systemer med CICS, DB2 og Azure.",
+    "oensket_rolle": "arkitekt",
+    "branche": "bank",
+    "skal_krav": [
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "CICS",
+      "DB2",
+      "Azure",
+      "COBOL"
+    ],
+    "soegestreng_sharepoint": "mainframe arkitekt bank",
+    "relevante_konsulent_koder": [
+      "CONS-242",
+      "CONS-150",
+      "CONS-026",
+      "CONS-140",
+      "CONS-043",
+      "CONS-208",
+      "CONS-300",
+      "CONS-065",
+      "CONS-166",
+      "CONS-274",
+      "CONS-054",
+      "CONS-176",
+      "CONS-083",
+      "CONS-042",
+      "CONS-244"
+    ]
+  },
+  {
+    "id": "450d22c5-6cd8-534e-adda-5e0c6dce55a1",
+    "opgave_kode": "OPG-05",
+    "split": "train",
+    "titel": "Azure cloud engineer til infrastruktur som kode i energi",
+    "opgave_tekst": "Energiselskab søger cloud engineer til opbygning af landing zones i Azure med Terraform, Kubernetes og Docker.",
+    "oensket_rolle": "cloud_engineer",
+    "branche": "energi",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "Azure"
+      }
+    ],
+    "boer_krav": [
+      "Terraform",
+      "Kubernetes",
+      "Docker"
+    ],
+    "soegestreng_sharepoint": "Azure energi Terraform",
+    "relevante_konsulent_koder": [
+      "CONS-041",
+      "CONS-209",
+      "CONS-128",
+      "CONS-280",
+      "CONS-238",
+      "CONS-157",
+      "CONS-273",
+      "CONS-069",
+      "CONS-001",
+      "CONS-296",
+      "CONS-010"
+    ]
+  },
+  {
+    "id": "2b34133d-2e34-5aaf-a9f7-416d4e9afab8",
+    "opgave_kode": "OPG-06",
+    "split": "train",
+    "titel": "AWS og Kubernetes-specialist til offentlig platform",
+    "opgave_tekst": "Offentlig digitaliseringsenhed søger cloud engineer med stærk erfaring i Kubernetes, AWS og container-automatisering.",
+    "oensket_rolle": "cloud_engineer",
+    "branche": "offentlig",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "Kubernetes"
+      },
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "AWS",
+      "Terraform",
+      "Docker"
+    ],
+    "soegestreng_sharepoint": "Kubernetes offentlig AWS",
+    "relevante_konsulent_koder": [
+      "CONS-001",
+      "CONS-296",
+      "CONS-052",
+      "CONS-077",
+      "CONS-010",
+      "CONS-128",
+      "CONS-273",
+      "CONS-070",
+      "CONS-157"
+    ]
+  },
+  {
+    "id": "a541b26e-7c81-53c2-873e-5bb5395d9d3d",
+    "opgave_kode": "OPG-07",
+    "split": "train",
+    "titel": "Multi-cloud arkitekt til AWS og Kubernetes i bank",
+    "opgave_tekst": "Dansk bank søger cloud-arkitekt til design af skalerbar platform på AWS og Kubernetes med høje krav til oppetid.",
+    "oensket_rolle": "arkitekt",
+    "branche": "bank",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "AWS"
+      }
+    ],
+    "boer_krav": [
+      "Kubernetes",
+      "Terraform",
+      "Docker"
+    ],
+    "soegestreng_sharepoint": "AWS arkitekt bank",
+    "relevante_konsulent_koder": [
+      "CONS-274",
+      "CONS-174",
+      "CONS-043",
+      "CONS-212",
+      "CONS-097",
+      "CONS-213",
+      "CONS-007",
+      "CONS-249",
+      "CONS-081",
+      "CONS-165",
+      "CONS-270"
+    ]
+  },
+  {
+    "id": "f1ebfa25-c5d3-551a-8f2e-c775cc753fe7",
+    "opgave_kode": "OPG-08",
+    "split": "train",
+    "titel": "IT-projektleder til cloud-migrering i detailhandel",
+    "opgave_tekst": "Detailkoncern søger projektleder til flytning af e-handelsplatforme til Azure og Kubernetes med fokus på tidsplan og leverandørstyring.",
+    "oensket_rolle": "projektleder",
+    "branche": "detail",
+    "skal_krav": [
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "Azure",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "soegestreng_sharepoint": "cloud projektleder detail",
+    "relevante_konsulent_koder": [
+      "CONS-032",
+      "CONS-115",
+      "CONS-144",
+      "CONS-139",
+      "CONS-164"
+    ]
+  },
+  {
+    "id": "fab852c3-a58f-5329-b761-262be7e5ad86",
+    "opgave_kode": "OPG-09",
+    "split": "train",
+    "titel": "Data engineer til Spark og dbt-dataplatform i bank",
+    "opgave_tekst": "Finanshus søger data engineer til automatiserede pipelines i Spark, Python, SQL og dbt til risikorapportering.",
+    "oensket_rolle": "data_engineer",
+    "branche": "bank",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "Spark"
+      }
+    ],
+    "boer_krav": [
+      "Python",
+      "SQL",
+      "dbt"
+    ],
+    "soegestreng_sharepoint": "Spark Python bank",
+    "relevante_konsulent_koder": [
+      "CONS-116",
+      "CONS-159",
+      "CONS-191",
+      "CONS-130",
+      "CONS-240",
+      "CONS-096",
+      "CONS-014",
+      "CONS-133",
+      "CONS-201",
+      "CONS-151"
+    ]
+  },
+  {
+    "id": "502ccd5c-c0c0-59b2-9a94-8e4d0c8fa8f7",
+    "opgave_kode": "OPG-10",
+    "split": "train",
+    "titel": "Power BI og SQL-specialist til energianalyse",
+    "opgave_tekst": "Energiselskab søger specialist i Power BI, SQL og dbt til stjerneskemaer og forbrugsrapportering.",
+    "oensket_rolle": "data_engineer",
+    "branche": "energi",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "Power BI"
+      }
+    ],
+    "boer_krav": [
+      "SQL",
+      "dbt"
+    ],
+    "soegestreng_sharepoint": "Power BI energi SQL",
+    "relevante_konsulent_koder": [
+      "CONS-202",
+      "CONS-295",
+      "CONS-116",
+      "CONS-271",
+      "CONS-096",
+      "CONS-133",
+      "CONS-159",
+      "CONS-013",
+      "CONS-191",
+      "CONS-084"
+    ]
+  },
+  {
+    "id": "6f4a653c-29f3-5206-9af5-3dbe6a48921a",
+    "opgave_kode": "OPG-11",
+    "split": "train",
+    "titel": "Data-arkitekt til pharma datawarehouse",
+    "opgave_tekst": "International pharmavirksomhed søger data-arkitekt til design af skalerbart datagrundlag i Spark, SQL og dbt.",
+    "oensket_rolle": "arkitekt",
+    "branche": "pharma",
+    "skal_krav": [
+      {
+        "type": "sprog",
+        "vaerdi": "en"
+      }
+    ],
+    "boer_krav": [
+      "SQL",
+      "Spark",
+      "dbt",
+      "Python"
+    ],
+    "soegestreng_sharepoint": "arkitekt pharma SQL",
+    "relevante_konsulent_koder": [
+      "CONS-228",
+      "CONS-187",
+      "CONS-236",
+      "CONS-260",
+      "CONS-060",
+      "CONS-234",
+      "CONS-075",
+      "CONS-114",
+      "CONS-257",
+      "CONS-178"
+    ]
+  },
+  {
+    "id": "38562a80-da80-5279-9f75-c5eb13e40326",
+    "opgave_kode": "OPG-12",
+    "split": "train",
+    "titel": "Projektleder til BI- og dataplatform i offentlig sektor",
+    "opgave_tekst": "Offentlig myndighed søger projektleder til udrulning af fælles ledelsesinformation i Power BI og SQL.",
+    "oensket_rolle": "projektleder",
+    "branche": "offentlig",
+    "skal_krav": [
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "Power BI",
+      "SQL",
+      "Python",
+      "dbt"
+    ],
+    "soegestreng_sharepoint": "projektleder offentlig SQL",
+    "relevante_konsulent_koder": [
+      "CONS-279",
+      "CONS-211",
+      "CONS-017",
+      "CONS-019",
+      "CONS-018",
+      "CONS-198",
+      "CONS-177",
+      "CONS-214",
+      "CONS-085",
+      "CONS-192",
+      "CONS-217",
+      "CONS-262"
+    ]
+  },
+  {
+    "id": "2f8d35f4-fa67-5c32-bb1e-dd397e1c327b",
+    "opgave_kode": "OPG-13",
+    "split": "train",
+    "titel": "SAP S/4HANA og ABAP-udvikler til pharma-produktion",
+    "opgave_tekst": "Pharmavirksomhed søger erfaren ABAP-udvikler til tilpasninger og integrationer i SAP S/4HANA og Fiori.",
+    "oensket_rolle": "udvikler",
+    "branche": "pharma",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "ABAP"
+      }
+    ],
+    "boer_krav": [
+      "SAP S/4HANA",
+      "Fiori",
+      "SAP Basis"
+    ],
+    "soegestreng_sharepoint": "SAP ABAP pharma",
+    "relevante_konsulent_koder": [
+      "CONS-122",
+      "CONS-087",
+      "CONS-093",
+      "CONS-005",
+      "CONS-059",
+      "CONS-299",
+      "CONS-094",
+      "CONS-204",
+      "CONS-088",
+      "CONS-235",
+      "CONS-039",
+      "CONS-067",
+      "CONS-183",
+      "CONS-080",
+      "CONS-203"
+    ]
+  },
+  {
+    "id": "afa62e0a-5d00-5aa1-8629-e3600aeb8530",
+    "opgave_kode": "OPG-14",
+    "split": "train",
+    "titel": "SAP S/4HANA projektleder til detailkoncern",
+    "opgave_tekst": "Detailkæde søger projektleder til opgradering af ERP til SAP S/4HANA med styring af forretning og eksterne leverandører.",
+    "oensket_rolle": "projektleder",
+    "branche": "detail",
+    "skal_krav": [
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "SAP S/4HANA",
+      "Fiori",
+      "SAP Basis",
+      "ABAP"
+    ],
+    "soegestreng_sharepoint": "SAP projektleder detail",
+    "relevante_konsulent_koder": [
+      "CONS-163",
+      "CONS-020",
+      "CONS-058",
+      "CONS-035",
+      "CONS-098",
+      "CONS-030",
+      "CONS-045",
+      "CONS-124",
+      "CONS-229"
+    ]
+  },
+  {
+    "id": "b17fc3ac-e9fc-550c-8b43-6909a355f226",
+    "opgave_kode": "OPG-15",
+    "split": "train",
+    "titel": "SAP-arkitekt til energiforsyning",
+    "opgave_tekst": "Energiselskab søger SAP-arkitekt til integration mellem SAP S/4HANA, afregningssystemer og eksterne datakilder.",
+    "oensket_rolle": "arkitekt",
+    "branche": "energi",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "SAP S/4HANA"
+      }
+    ],
+    "boer_krav": [
+      "SAP Basis",
+      "Fiori",
+      "ABAP"
+    ],
+    "soegestreng_sharepoint": "SAP arkitekt energi",
+    "relevante_konsulent_koder": [
+      "CONS-072",
+      "CONS-117",
+      "CONS-189",
+      "CONS-100",
+      "CONS-288",
+      "CONS-241",
+      "CONS-036",
+      "CONS-188",
+      "CONS-106"
+    ]
+  },
+  {
+    "id": "48cf5d53-db1b-550d-be13-9faf8030c068",
+    "opgave_kode": "OPG-16",
+    "split": "train",
+    "titel": "SAP Basis-udvikler til offentlig økonomistyring",
+    "opgave_tekst": "Styrelse søger SAP-specialist til opgradering og teknisk fejlretning i SAP Basis, ABAP og SAP S/4HANA.",
+    "oensket_rolle": "udvikler",
+    "branche": "offentlig",
+    "skal_krav": [
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "SAP Basis",
+      "SAP S/4HANA",
+      "ABAP"
+    ],
+    "soegestreng_sharepoint": "SAP offentlig ABAP",
+    "relevante_konsulent_koder": [
+      "CONS-203",
+      "CONS-067",
+      "CONS-005",
+      "CONS-059",
+      "CONS-080",
+      "CONS-122",
+      "CONS-093",
+      "CONS-183",
+      "CONS-193",
+      "CONS-087",
+      "CONS-235",
+      "CONS-299",
+      "CONS-216",
+      "CONS-088",
+      "CONS-136",
+      "CONS-253"
+    ]
+  },
+  {
+    "id": "b397cab9-349b-54ef-9c30-5878b316cff9",
+    "opgave_kode": "OPG-17",
+    "split": "train",
+    "titel": "Python og Flask backend-udvikler til API-platform",
+    "opgave_tekst": "Detailvirksomhed søger backend-udvikler til REST API i Python, Flask og MySQL med automatiserede tests.",
+    "oensket_rolle": "udvikler",
+    "branche": "detail",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "Python"
+      }
+    ],
+    "boer_krav": [
+      "Flask",
+      "MySQL",
+      "Java"
+    ],
+    "soegestreng_sharepoint": "Python Flask detail",
+    "relevante_konsulent_koder": [
+      "CONS-215",
+      "CONS-162",
+      "CONS-181",
+      "CONS-047",
+      "CONS-281",
+      "CONS-071",
+      "CONS-254",
+      "CONS-091",
+      "CONS-243",
+      "CONS-062"
+    ]
+  },
+  {
+    "id": "90d5fecd-b80f-51f8-ab5a-f1becc3e62ea",
+    "opgave_kode": "OPG-18",
+    "split": "train",
+    "titel": "Java backend-udvikler til bankintegration",
+    "opgave_tekst": "Dansk bank søger erfaren Java-udvikler til højtydende API-services og databasedesign mod MySQL.",
+    "oensket_rolle": "udvikler",
+    "branche": "bank",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "Java"
+      }
+    ],
+    "boer_krav": [
+      "MySQL",
+      "Flask",
+      ".NET"
+    ],
+    "soegestreng_sharepoint": "Java bank MySQL",
+    "relevante_konsulent_koder": [
+      "CONS-297",
+      "CONS-062",
+      "CONS-239",
+      "CONS-044",
+      "CONS-047",
+      "CONS-254",
+      "CONS-153",
+      "CONS-281",
+      "CONS-120",
+      "CONS-071",
+      "CONS-162",
+      "CONS-195"
+    ]
+  },
+  {
+    "id": "5b185c27-e58e-5401-ab8e-6e52accc3baa",
+    "opgave_kode": "OPG-19",
+    "split": "train",
+    "titel": ".NET-arkitekt til offentlig sagsbehandling",
+    "opgave_tekst": "Offentlig myndighed søger softwarearkitekt til modernisering af sagsbehandlingssystem på .NET og MySQL.",
+    "oensket_rolle": "arkitekt",
+    "branche": "offentlig",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": ".NET"
+      },
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "MySQL",
+      "Java",
+      "Python"
+    ],
+    "soegestreng_sharepoint": ".NET arkitekt offentlig",
+    "relevante_konsulent_koder": [
+      "CONS-060",
+      "CONS-260",
+      "CONS-236",
+      "CONS-037",
+      "CONS-268",
+      "CONS-232",
+      "CONS-276",
+      "CONS-265",
+      "CONS-003",
+      "CONS-196"
+    ]
+  },
+  {
+    "id": "95e574af-8bab-5f92-a8c4-cc2f0f4991fa",
+    "opgave_kode": "OPG-20",
+    "split": "train",
+    "titel": "Backend projektleder til API-modernisering i energi",
+    "opgave_tekst": "Energiselskab søger teknisk projektleder til koordinering af tre backend-teams på en ny API-platform i Java og Python.",
+    "oensket_rolle": "projektleder",
+    "branche": "energi",
+    "skal_krav": [
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "Python",
+      "Java",
+      ".NET",
+      "MySQL"
+    ],
+    "soegestreng_sharepoint": "projektleder energi Java",
+    "relevante_konsulent_koder": [
+      "CONS-085",
+      "CONS-256",
+      "CONS-227",
+      "CONS-214",
+      "CONS-175",
+      "CONS-278",
+      "CONS-262",
+      "CONS-258",
+      "CONS-018",
+      "CONS-019",
+      "CONS-111",
+      "CONS-101"
+    ]
+  },
+  {
+    "id": "42cbbcdf-669a-5699-9382-ec2d80170d96",
+    "opgave_kode": "OPG-21",
+    "split": "train",
+    "titel": "IT-sikkerhedsspecialist til Zero Trust i bank",
+    "opgave_tekst": "Finansiel institution søger sikkerhedsspecialist til udrulning af IAM, Zero Trust og overvågning i SIEM.",
+    "oensket_rolle": "security_specialist",
+    "branche": "bank",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "IAM"
+      }
+    ],
+    "boer_krav": [
+      "Zero Trust",
+      "SIEM",
+      "ISO 27001"
+    ],
+    "soegestreng_sharepoint": "IAM bank SIEM",
+    "relevante_konsulent_koder": [
+      "CONS-206",
+      "CONS-290",
+      "CONS-205",
+      "CONS-015",
+      "CONS-219",
+      "CONS-008",
+      "CONS-272",
+      "CONS-283",
+      "CONS-051",
+      "CONS-298",
+      "CONS-127",
+      "CONS-160",
+      "CONS-131",
+      "CONS-170"
+    ]
+  },
+  {
+    "id": "59a133b2-57be-5471-906b-22b6d96129e3",
+    "opgave_kode": "OPG-22",
+    "split": "train",
+    "titel": "NIS2-specialist til kritisk energiinfrastruktur",
+    "opgave_tekst": "Energiselskab søger sikkerhedsspecialist til gap-analyse og teknisk implementering af NIS2 og ISO 27001.",
+    "oensket_rolle": "security_specialist",
+    "branche": "energi",
+    "skal_krav": [
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "NIS2",
+      "ISO 27001",
+      "Zero Trust"
+    ],
+    "soegestreng_sharepoint": "NIS2 energi",
+    "relevante_konsulent_koder": [
+      "CONS-022",
+      "CONS-160",
+      "CONS-015",
+      "CONS-147",
+      "CONS-272",
+      "CONS-290",
+      "CONS-004",
+      "CONS-092",
+      "CONS-118",
+      "CONS-283",
+      "CONS-051",
+      "CONS-021",
+      "CONS-008",
+      "CONS-206",
+      "CONS-127",
+      "CONS-205",
+      "CONS-264",
+      "CONS-253",
+      "CONS-237"
+    ]
+  },
+  {
+    "id": "f2443688-a6a2-52d5-b468-89f419de0214",
+    "opgave_kode": "OPG-23",
+    "split": "train",
+    "titel": "Sikkerhedsarkitekt til pharma cloud-miljø",
+    "opgave_tekst": "Pharmakoncern søger arkitekt til design af adgangsstyring og Zero Trust på tværs af internationale miljøer.",
+    "oensket_rolle": "arkitekt",
+    "branche": "pharma",
+    "skal_krav": [
+      {
+        "type": "sprog",
+        "vaerdi": "en"
+      }
+    ],
+    "boer_krav": [
+      "Zero Trust",
+      "IAM",
+      "ISO 27001",
+      "SIEM"
+    ],
+    "soegestreng_sharepoint": "arkitekt pharma IAM",
+    "relevante_konsulent_koder": [
+      "CONS-219",
+      "CONS-206",
+      "CONS-002",
+      "CONS-147",
+      "CONS-048",
+      "CONS-272",
+      "CONS-092",
+      "CONS-237",
+      "CONS-170",
+      "CONS-253"
+    ]
+  },
+  {
+    "id": "59740ca6-e2fc-5c1f-bf1c-fed3968df126",
+    "opgave_kode": "OPG-24",
+    "split": "train",
+    "titel": "Projektleder til NIS2 og sikkerhedsprogram i offentlig sektor",
+    "opgave_tekst": "Offentlig styrelse søger sikkerhedsgodkendt projektleder til tværgående NIS2- og ISO 27001-complianceprogram.",
+    "oensket_rolle": "projektleder",
+    "branche": "offentlig",
+    "skal_krav": [
+      {
+        "type": "sikkerhedsgodkendelse",
+        "vaerdi": ""
+      },
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "NIS2",
+      "ISO 27001",
+      "IAM",
+      "SIEM"
+    ],
+    "soegestreng_sharepoint": "NIS2 projektleder offentlig",
+    "relevante_konsulent_koder": [
+      "CONS-245",
+      "CONS-267",
+      "CONS-112",
+      "CONS-173",
+      "CONS-210",
+      "CONS-169",
+      "CONS-252",
+      "CONS-142"
+    ]
+  },
+  {
+    "id": "2dc0b56b-ab70-5f44-906b-f1bf966106c8",
+    "opgave_kode": "OPG-25",
+    "split": "test",
+    "titel": "Mainframe-udvikler til cloud-migrering i bank (Opgave A)",
+    "opgave_tekst": "Større dansk bank skal migrere kernefunktioner fra mainframe til Azure og søger en hands-on udvikler med solid erfaring i COBOL, CICS, DB2 og API-integration mod Azure.",
+    "oensket_rolle": "udvikler",
+    "branche": "bank",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "Azure"
+      },
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "COBOL",
+      "CICS",
+      "DB2"
+    ],
+    "soegestreng_sharepoint": "mainframe bank Azure",
+    "relevante_konsulent_koder": [
+      "CONS-218",
+      "CONS-180",
+      "CONS-136",
+      "CONS-029",
+      "CONS-089",
+      "CONS-064",
+      "CONS-207"
+    ]
+  },
+  {
+    "id": "39415fda-11ca-58a8-a7fd-c6e2eeabb098",
+    "opgave_kode": "OPG-26",
+    "split": "test",
+    "titel": "Mainframe-udvikler til offentlig stabilisering med clearance (Opgave B)",
+    "opgave_tekst": "Offentlig styrelse søger sikkerhedsgodkendt mainframe-udvikler til batch-kørsler og stabilisering i z/OS, JCL, COBOL og DB2.",
+    "oensket_rolle": "udvikler",
+    "branche": "offentlig",
+    "skal_krav": [
+      {
+        "type": "sikkerhedsgodkendelse",
+        "vaerdi": ""
+      },
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "z/OS",
+      "JCL",
+      "COBOL",
+      "DB2"
+    ],
+    "soegestreng_sharepoint": "mainframe offentlig z/OS",
+    "relevante_konsulent_koder": [
+      "CONS-119",
+      "CONS-129",
+      "CONS-107",
+      "CONS-275",
+      "CONS-292",
+      "CONS-225",
+      "CONS-011",
+      "CONS-095",
+      "CONS-250",
+      "CONS-031",
+      "CONS-218",
+      "CONS-180",
+      "CONS-027"
+    ]
+  },
+  {
+    "id": "cc0cb6ce-0e01-56a7-937f-d12185a79f5e",
+    "opgave_kode": "OPG-27",
+    "split": "test",
+    "titel": "Mainframe-projektleder til moderniseringsprogram i bank (Opgave C)",
+    "opgave_tekst": "Dansk bank søger en stærk it-projektleder til at lede et mainframe-moderniseringsprogram omkring COBOL og z/OS med flere leverandører og tæt dialog med forretningen.",
+    "oensket_rolle": "projektleder",
+    "branche": "bank",
+    "skal_krav": [
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "COBOL",
+      "z/OS",
+      "CICS",
+      "DB2"
+    ],
+    "soegestreng_sharepoint": "mainframe projektleder bank",
+    "relevante_konsulent_koder": [
+      "CONS-038",
+      "CONS-028",
+      "CONS-055",
+      "CONS-090",
+      "CONS-076",
+      "CONS-233",
+      "CONS-171",
+      "CONS-291",
+      "CONS-247",
+      "CONS-126"
+    ]
+  },
+  {
+    "id": "8c08739f-e374-5946-9978-36f1e81e2722",
+    "opgave_kode": "OPG-28",
+    "split": "test",
+    "titel": "Cloud-arkitekt til Azure og Kubernetes i energisektoren",
+    "opgave_tekst": "Energiselskab søger cloud-arkitekt til at designe containerplatform på Azure og Kubernetes med automatiseret infrastruktur i Terraform.",
+    "oensket_rolle": "arkitekt",
+    "branche": "energi",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "Azure"
+      }
+    ],
+    "boer_krav": [
+      "Kubernetes",
+      "Terraform",
+      "Docker"
+    ],
+    "soegestreng_sharepoint": "Azure arkitekt energi",
+    "relevante_konsulent_koder": [
+      "CONS-065",
+      "CONS-176",
+      "CONS-086",
+      "CONS-274",
+      "CONS-165",
+      "CONS-213",
+      "CONS-152",
+      "CONS-249",
+      "CONS-212",
+      "CONS-026",
+      "CONS-043"
+    ]
+  },
+  {
+    "id": "60a88c56-be63-5cc9-b637-42a813a430a9",
+    "opgave_kode": "OPG-29",
+    "split": "test",
+    "titel": "Data engineer til Python, SQL og Power BI i pharma",
+    "opgave_tekst": "Pharmavirksomhed søger data engineer til opbygning af kliniske datapipelines i Python, SQL og dbt med afrapportering i Power BI.",
+    "oensket_rolle": "data_engineer",
+    "branche": "pharma",
+    "skal_krav": [
+      {
+        "type": "teknologi",
+        "vaerdi": "Python"
+      }
+    ],
+    "boer_krav": [
+      "SQL",
+      "Power BI",
+      "dbt"
+    ],
+    "soegestreng_sharepoint": "Python Power BI pharma",
+    "relevante_konsulent_koder": [
+      "CONS-049",
+      "CONS-014",
+      "CONS-096",
+      "CONS-271",
+      "CONS-130",
+      "CONS-084",
+      "CONS-285",
+      "CONS-099",
+      "CONS-146"
+    ]
+  },
+  {
+    "id": "4437023c-58ee-53ba-9fbb-6e6defaa98d6",
+    "opgave_kode": "OPG-30",
+    "split": "test",
+    "titel": "Sikkerhedsspecialist til NIS2 og IAM i offentlig sektor",
+    "opgave_tekst": "Offentlig myndighed søger sikkerhedsgodkendt specialist til teknisk implementering af NIS2, IAM-roller og sikkerhedsovervågning i SIEM.",
+    "oensket_rolle": "security_specialist",
+    "branche": "offentlig",
+    "skal_krav": [
+      {
+        "type": "sikkerhedsgodkendelse",
+        "vaerdi": ""
+      },
+      {
+        "type": "sprog",
+        "vaerdi": "da"
+      }
+    ],
+    "boer_krav": [
+      "NIS2",
+      "IAM",
+      "ISO 27001",
+      "SIEM"
+    ],
+    "soegestreng_sharepoint": "NIS2 IAM offentlig",
+    "relevante_konsulent_koder": [
+      "CONS-182",
+      "CONS-298",
+      "CONS-283",
+      "CONS-205",
+      "CONS-147",
+      "CONS-051",
+      "CONS-219",
+      "CONS-253",
+      "CONS-206",
+      "CONS-179",
+      "CONS-008",
+      "CONS-290",
+      "CONS-190",
+      "CONS-004",
+      "CONS-092",
+      "CONS-272"
+    ]
+  }
+]

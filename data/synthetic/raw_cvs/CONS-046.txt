@@ -1,0 +1,1 @@
+Har arbejdet 8 år som enterprise-arkitekt i moderne web- og servicesystemer hos kunder i energisektoren. Har haft ansvar for arkitektur, snitflader og tekniske beslutninger omkring MySQL, Python, Flask, Java, Zero Trust. Vant til DDD og SAFe. Supplerende opgaveerfaring fra pharmabranchen. Taler dansk og engelsk. Har gyldig sikkerhedsgodkendelse til fortrolige opgaver.
