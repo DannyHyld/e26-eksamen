@@ -1,4 +1,4 @@
-<#
+﻿<#
 Giver container app'en forbindelsen til MySQL, API-nøglerne og CORS.
 Kør efter opret_mysql.ps1, med værdierne sat i din PowerShell. De havner ikke i git:
     $env:MYSQL_ADMIN_ADGANGSKODE = "..."
@@ -20,10 +20,12 @@ foreach ($navn in "MYSQL_ADMIN_ADGANGSKODE", "API_NOEGLE_SEARCHER", "API_NOEGLE_
     }
 }
 
+# az er en .cmd-fil i Windows PowerShell, så en fejl i az stopper ikke scriptet af sig selv.
+# Fejlbeskeden viser kun de første ord af kommandoen, så en adgangskode aldrig havner i loggen.
 function Invoke-Az {
     & az @args
     if ($LASTEXITCODE -ne 0) {
-        throw "az fejlede: az $($args -join ' ')"
+        throw "az fejlede: az $(($args | Select-Object -First 3) -join ' ')"
     }
 }
 

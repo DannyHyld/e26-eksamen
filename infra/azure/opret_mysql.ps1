@@ -1,4 +1,4 @@
-<#
+﻿<#
 Opretter MySQL-databasen til e26-eksamen i Azure Database for MySQL (Flexible Server).
 Kør fra repo-mappen i Windows PowerShell, efter at du har logget ind med az login:
     $env:MYSQL_ADMIN_ADGANGSKODE = "<lang tilfældig adgangskode>"
@@ -28,15 +28,19 @@ if (-not $env:MYSQL_ADMIN_ADGANGSKODE) {
 }
 
 # az er en .cmd-fil i Windows PowerShell, så en fejl i az stopper ikke scriptet af sig selv.
+# Fejlbeskeden viser kun de første ord af kommandoen, så en adgangskode aldrig havner i loggen.
 function Invoke-Az {
     & az @args
     if ($LASTEXITCODE -ne 0) {
-        throw "az fejlede: az $($args -join ' ')"
+        throw "az fejlede: az $(($args | Select-Object -First 3) -join ' ')"
     }
 }
 
 Write-Host "Abonnement, der bruges:"
 Invoke-Az account show --query name --output tsv
+
+Write-Host "Registrerer MySQL-tjenesten i abonnementet (kun første gang)"
+Invoke-Az provider register --namespace Microsoft.DBforMySQL --wait
 
 Write-Host "1/3 MySQL-server $Server i $Location"
 az mysql flexible-server show --name $Server --resource-group $ResourceGroup --output none 2>$null
