@@ -22,13 +22,6 @@ def kun_searcher():
     return jsonify(ok=True)
 
 
-@pytest.fixture(autouse=True)
-def ingen_rigtig_llm(monkeypatch):
-    # En lokal .env kan slå trin 2 til mod en rigtig udbyder. Testene må aldrig kalde den, så
-    # trin 2 er slået fra, medmindre en test selv giver appen en falsk LLM.
-    monkeypatch.setenv("LLM_UDBYDER", "ingen")
-
-
 @pytest.fixture
 def app(monkeypatch):
     monkeypatch.setenv("API_NOEGLE_SEARCHER", SEARCHER_NOEGLE)

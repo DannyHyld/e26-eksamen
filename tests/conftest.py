@@ -7,6 +7,7 @@ tabeller, så testene ikke påvirker hinanden.
 
 import os
 import re
+import urllib.request
 
 import pymysql
 import pytest
@@ -40,6 +41,22 @@ _TOEM_TABELLER = (
     "TRUNCATE TABLE audit_log",
     "SET FOREIGN_KEY_CHECKS = 1",
 )
+
+
+@pytest.fixture(autouse=True)
+def _ingen_rigtig_llm(monkeypatch):
+    """En lokal .env kan slå trin 2 til med en rigtig nøgle. Ingen test må kalde udbyderen.
+
+    Trin 2 er derfor slået fra, nøglen er fjernet, og urlopen fejler. En test, der har brug
+    for en LLM eller for urlopen, sætter selv en falsk ind.
+    """
+    monkeypatch.setenv("LLM_UDBYDER", "ingen")
+    monkeypatch.delenv("OPENAI_API_KEY", raising=False)
+
+    def _intet_netvaerk(*args, **kwargs):
+        raise RuntimeError("En test må ikke kalde netværket")
+
+    monkeypatch.setattr(urllib.request, "urlopen", _intet_netvaerk)
 
 
 @pytest.fixture(scope="session", autouse=True)
