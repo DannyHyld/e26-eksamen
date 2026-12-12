@@ -3,11 +3,13 @@
 Facit kommer fra et menneske, der læser CV'erne, og ikke fra generatorens formel. Det gør
 målingen uafhængig af de regler, modellen er trænet på.
 
-Trin 1:  python -m ml.facit lav
-    For hver testopgave samles top 5 fra hver ranker (SharePoint-søgningen, nøgleordsscoreren og
+Trin 1:  python -m ml.facit lav [ranker ...]
+    Uden rankere samles top 5 fra hver ranker (SharePoint-søgningen, nøgleordsscoreren og
     ML-modellen) i én pulje. Rækkefølgen blandes med et fast seed, og ingen kan se, hvilken
     ranker der foreslog hvem. Danny læser de rensede CV'er i data/facit/til_vurdering.md og
     skriver ja eller nej i data/facit/vurderinger.csv (semikolon, så den åbner i dansk Excel).
+    Med "lav ml" består puljen kun af ML-modellens top 5. Det er halvt så meget at læse, men så
+    kan kun ML-modellen måles, og vurderingen er ikke blind over for, hvem der foreslog hvem.
 
 Trin 2:  python -m ml.facit maal
     Precision@5 for hver ranker og Recall@30 for ML-modellen mod Dannys facit. Gemmes i
@@ -71,20 +73,26 @@ def rangeringer(data_mappe: Path = STANDARD_DATA_MAPPE) -> tuple[dict, dict, dic
     return resultat, test, tekster
 
 
-def pulje(top: dict[str, list[str]], opgave_kode: str) -> list[str]:
-    valgte = sorted({k for navn in RANKERE for k in top[navn][:PULJE_DYBDE]})
+def pulje(
+    top: dict[str, list[str]], opgave_kode: str, rankere: tuple[str, ...] = RANKERE
+) -> list[str]:
+    valgte = sorted({k for navn in rankere for k in top[navn][:PULJE_DYBDE]})
     random.Random(f"{SEED}:{opgave_kode}").shuffle(valgte)
     return valgte
 
 
-def lav(mappe: Path = FACIT_MAPPE, data_mappe: Path = STANDARD_DATA_MAPPE) -> int:
+def lav(
+    mappe: Path = FACIT_MAPPE,
+    data_mappe: Path = STANDARD_DATA_MAPPE,
+    rankere: tuple[str, ...] = RANKERE,
+) -> int:
     top_alle, opgaver, tekster = rangeringer(data_mappe)
     mappe.mkdir(parents=True, exist_ok=True)
     noegle, linjer, raekker = {}, ["# CV'er til vurdering", ""], []
     for kode, top in top_alle.items():
         opgave = opgaver[kode]
-        etiketter = {f"K{nr}": k for nr, k in enumerate(pulje(top, kode), start=1)}
-        noegle[kode] = {"etiketter": etiketter, "top30": top}
+        etiketter = {f"K{nr}": k for nr, k in enumerate(pulje(top, kode, rankere), start=1)}
+        noegle[kode] = {"etiketter": etiketter, "top30": top, "rankere": list(rankere)}
         skal = ", ".join(f"{s['type']}: {s['vaerdi']}" for s in opgave["skal_krav"])
         linjer += [
             f"## {kode}: {opgave['titel']}",
@@ -131,19 +139,25 @@ def maal(mappe: Path = FACIT_MAPPE) -> dict:
     def gennemsnit(vaerdier: list[float]) -> float:
         return round(sum(vaerdier) / len(vaerdier), 3) if vaerdier else 0.0
 
+    # Kun rankere, hvis top 5 er bedømt i alle opgaver, kan måles. En pulje med kun ML-modellen
+    # siger intet om de andre, og Recall@30 kræver bedømte kandidater uden for ML'ens top 5.
+    i_puljen = set.intersection(*(set(n.get("rankere", RANKERE)) for n in noegle.values()))
     resultat: dict[str, object] = {
         f"precision_at_5_{navn}": gennemsnit(
             [len(set(n["top30"][navn][:5]) & relevante[k]) / 5 for k, n in noegle.items()]
         )
         for navn in RANKERE
+        if navn in i_puljen
     }
-    resultat["recall_at_30_ml"] = gennemsnit(
-        [
-            len(set(n["top30"]["ml"]) & relevante[k]) / len(relevante[k])
-            for k, n in noegle.items()
-            if relevante[k]
-        ]
-    )
+    if i_puljen - {"ml"}:
+        resultat["recall_at_30_ml"] = gennemsnit(
+            [
+                len(set(n["top30"]["ml"]) & relevante[k]) / len(relevante[k])
+                for k, n in noegle.items()
+                if relevante[k]
+            ]
+        )
+    resultat["bedoemte_rankere"] = sorted(i_puljen)
     resultat["antal_opgaver"] = len(noegle)
     resultat["antal_relevante"] = sum(len(r) for r in relevante.values())
     (mappe / "maaling.json").write_text(json.dumps(resultat, indent=2) + "\n", encoding="utf-8")
@@ -151,8 +165,11 @@ def maal(mappe: Path = FACIT_MAPPE) -> dict:
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["lav"]:
-        print(f"Puljen har {lav()} kandidater. Udfyld data/facit/vurderinger.csv.")
+    if sys.argv[1:2] == ["lav"]:
+        valgte = tuple(sys.argv[2:]) or RANKERE
+        if not set(valgte) <= set(RANKERE):
+            raise SystemExit(f"Ukendt ranker. Vælg blandt: {', '.join(RANKERE)}")
+        print(f"Puljen har {lav(rankere=valgte)} kandidater. Udfyld data/facit/vurderinger.csv.")
     elif sys.argv[1:] == ["maal"]:
         print(json.dumps(maal(), indent=2))
     else:

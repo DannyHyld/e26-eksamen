@@ -62,3 +62,16 @@ def test_ukendt_kandidat_i_vurderingerne_stopper_maalingen(tmp_path):
 
     with pytest.raises(ValueError, match="OPG-T K9"):
         maal(tmp_path)
+
+
+def test_en_pulje_med_kun_ml_maaler_kun_ml_og_ingen_recall(tmp_path):
+    skriv(tmp_path, {"K1": "ja", "K2": "nej", "K3": "nej"})
+    noegle = json.loads((tmp_path / "noegle.json").read_text(encoding="utf-8"))
+    noegle["OPG-T"]["rankere"] = ["ml"]
+    (tmp_path / "noegle.json").write_text(json.dumps(noegle), encoding="utf-8")
+
+    resultat = maal(tmp_path)
+
+    assert resultat["precision_at_5_ml"] == 0.2
+    assert "precision_at_5_sharepoint" not in resultat and "recall_at_30_ml" not in resultat
+    assert resultat["bedoemte_rankere"] == ["ml"]
