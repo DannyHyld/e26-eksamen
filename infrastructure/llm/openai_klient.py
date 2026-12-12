@@ -26,6 +26,8 @@ class OpenAIKlient:
         self._base_url = base_url.rstrip("/")
         self._timeout = timeout
         self.model_version = model
+        # Tokens i det seneste kald. Bruges af testsættet til at regne prisen pr. match.
+        self.sidste_forbrug: dict | None = None
 
     def svar(self, system: str, besked: str) -> str:
         krop = {
@@ -49,4 +51,5 @@ class OpenAIKlient:
         # Timeouten sikrer, at en hængende udbyder aldrig binder en Gunicorn-worker.
         with urllib.request.urlopen(anmodning, timeout=self._timeout) as svar:  # nosec B310
             indhold = json.loads(svar.read().decode("utf-8"))
+        self.sidste_forbrug = indhold.get("usage")
         return indhold["choices"][0]["message"]["content"]

@@ -26,7 +26,10 @@ def fanget(monkeypatch):
         kald["headers"] = dict(anmodning.header_items())
         kald["krop"] = json.loads(anmodning.data)
         kald["timeout"] = timeout
-        svar = {"choices": [{"message": {"content": '{"valgte": []}'}}]}
+        svar = {
+            "choices": [{"message": {"content": '{"valgte": []}'}}],
+            "usage": {"prompt_tokens": 1200, "completion_tokens": 80},
+        }
         return FalskSvar(json.dumps(svar).encode())
 
     monkeypatch.setattr(modul.urllib.request, "urlopen", falsk_urlopen)
@@ -45,6 +48,14 @@ def test_klienten_sender_system_og_besked_som_json_med_timeout(fanget):
     assert fanget["krop"]["model"] == "en-model"
     assert fanget["krop"]["response_format"] == {"type": "json_object"}
     assert [b["role"] for b in fanget["krop"]["messages"]] == ["system", "user"]
+
+
+def test_klienten_husker_tokens_fra_seneste_kald(fanget):
+    klient = OpenAIKlient("test-noegle", "en-model")
+
+    klient.svar("system-tekst", "besked-tekst")
+
+    assert klient.sidste_forbrug == {"prompt_tokens": 1200, "completion_tokens": 80}
 
 
 def test_adressen_skal_bruge_https():

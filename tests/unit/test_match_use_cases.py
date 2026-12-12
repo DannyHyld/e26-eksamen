@@ -8,9 +8,10 @@ from application.fejl import IkkeFundetFejl, IngenEgnedeKandidaterFejl
 from application.match import shortlister as use_cases
 from domain.events import MatchRangeringUdfoert, ShortlistOprettet
 from domain.fejl import InaktivKandidatFejl
-from domain.match.match_ranker_service import MatchRankerService
+from domain.match.match_ranker_service import SPOERGSMAAL_PRAEFIKS, MatchRankerService
 from domain.match.value_objects import (
     KandidatBeslutning,
+    MatchResultat,
     MatchScore,
     ShortlistStatus,
     VurderetKandidat,
@@ -355,3 +356,28 @@ def test_et_langt_modelnavn_bliver_ikke_skaaret_af():
     shortlist = koer_med(profiler, vurdering)
 
     assert shortlist.kandidater[0].match_score.model_version == "fast-v1+claude-sonnet-5-5-20261201"
+
+
+def test_spoergsmaalet_bliver_anden_aarsag_med_praefiks_og_hoejst_150_tegn():
+    profil = lav_profil()
+    forudvalg = [MatchResultat(profil, MatchScore(70, "fast-v1", ("ML-årsag",)))]
+    vurderet = VurderetKandidat(profil.konsulent_id, "Har kodet COBOL.", "x" * 300)
+
+    valgte = MatchRankerService.anvend_vurdering(forudvalg, [vurderet], 5, "falsk-llm")
+
+    assert valgte[0].match_score.aarsager == (
+        "Har kodet COBOL.",
+        SPOERGSMAAL_PRAEFIKS + "x" * 150,
+        "ML-årsag",
+    )
+
+
+def test_uden_spoergsmaal_kommer_der_ingen_tom_aarsag():
+    profil = lav_profil()
+    forudvalg = [MatchResultat(profil, MatchScore(70, "fast-v1", ("ML-årsag",)))]
+
+    valgte = MatchRankerService.anvend_vurdering(
+        forudvalg, [VurderetKandidat(profil.konsulent_id, "God.")], 5, "falsk-llm"
+    )
+
+    assert valgte[0].match_score.aarsager == ("God.", "ML-årsag")

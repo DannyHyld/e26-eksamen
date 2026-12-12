@@ -7,6 +7,7 @@ import pytest
 
 from api.app import create_app
 from domain.match.value_objects import MatchScore
+from infrastructure.llm.kandidat_vurdering import standard_prompt
 from tests.api.conftest import BI_NOEGLE, SEARCHER_NOEGLE, bearer
 
 pytestmark = pytest.mark.integration
@@ -346,16 +347,24 @@ class FalskLLM:
 
     def svar(self, system, besked):
         etiket = re.search(r'<kandidat id="(K\d+)">', besked).group(1)
-        valgt = {"kandidat": etiket, "begrundelse": "Har selv kodet COBOL."}
+        valgt = {
+            "kandidat": etiket,
+            "begrundelse": "Har selv kodet COBOL.",
+            "spoergsmaal": "Hvor meget CICS har du brugt?",
+        }
         return json.dumps({"valgte": [valgt]})
 
 
-def test_match_med_trin_2_bruger_llm_ens_valg_og_begrundelse(monkeypatch, forbindelse):
+def test_match_med_trin_2_bruger_llm_ens_valg_begrundelse_og_spoergsmaal(monkeypatch, forbindelse):
     monkeypatch.setenv("API_NOEGLE_SEARCHER", SEARCHER_NOEGLE)
     klient = create_app(llm_klient=FalskLLM()).test_client()
     indlaes(klient, "cv-cobol", "COBOL")
 
     [kandidat] = match(klient, opret_opgave(klient)).get_json()["kandidater"]
 
-    assert kandidat["aarsager"][0] == "Har selv kodet COBOL."
-    assert kandidat["model_version"] == "logreg-v2+falsk-llm"
+    assert kandidat["aarsager"][:2] == [
+        "Har selv kodet COBOL.",
+        "Spørg: Hvor meget CICS har du brugt?",
+    ]
+    # Promptens version kommer med, så shortlisten kan spores til den prompt, der lavede den.
+    assert kandidat["model_version"] == "logreg-v2+falsk-llm/" + standard_prompt().version
