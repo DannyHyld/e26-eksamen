@@ -119,16 +119,20 @@ def koer_trin_2(
 def _for_lange_felter(raa: str) -> list[str]:
     """Felter over promptens grænser. Domænet skærer dem af, men det viser, om prompten holder."""
     try:
-        poster = json.loads(raa[raa.index("{") : raa.rindex("}") + 1]).get("valgte", [])
-    except ValueError, AttributeError:
+        # index og json.loads kaster begge ValueError, når svaret ikke er JSON.
+        data = json.loads(raa[raa.index("{") : raa.rindex("}") + 1])
+    except ValueError:
         return []
-    return [
-        f"{p.get('kandidat')}: {felt} {len(p.get(felt) or '')} tegn"
-        for p in poster
-        if isinstance(p, dict)
-        for felt, loft in (("begrundelse", 200), ("spoergsmaal", 150))
-        if len(p.get(felt) or "") > loft
-    ]
+    poster = data.get("valgte", []) if isinstance(data, dict) else []
+    fund = []
+    for post in poster:
+        if not isinstance(post, dict):
+            continue
+        for felt, loft in (("begrundelse", 200), ("spoergsmaal", 150)):
+            tekst = post.get(felt)
+            if isinstance(tekst, str) and len(tekst) > loft:
+                fund.append(f"{post.get('kandidat')}: {felt} {len(tekst)} tegn")
+    return fund
 
 
 def tilfaelde(optager: Optager, gange: int = GANGE) -> dict:
