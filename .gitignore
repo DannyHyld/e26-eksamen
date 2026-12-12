@@ -1,5 +1,6 @@
 # Hemmeligheder må aldrig i git. Kun .env.example uden rigtige værdier committes.
 .env
+.env.azure
 
 # Lokalt Python-miljø og cache, som hver maskine laver selv.
 .venv/
