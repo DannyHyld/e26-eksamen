@@ -1,17 +1,109 @@
-Testkonsulent 048
-Mail: konsulent048@example.com
+# Testkonsulent 048
+
+**Sikkerhedsarkitekt, offentlig sektor**
+E-mail: konsulent048@example.com
 Telefon: +45 00 00 00 48
 Adresse: Testvej 48, 0000 Testby
 
-Sikkerhedsarkitektur i den offentlige sektor
-Testkonsulent 048 er en erfaren IT-arkitekt med otte års specialiseret praksis i den offentlige sektor siden 2018. Fokus har gennem hele perioden været at fastlægge sikkerhedsarkitektur, omsætte lovkrav til konkrete arkitekturprincipper og sikre ensartet styring på tværs af myndigheder og driftsleverandører.
+---
 
-Udvalgte arkitekturopgaver
-Gennem alle otte år, fra 2018 til 2026, har Testkonsulent 048 designet strukturer og målarkitekturer med afsæt i NIS2, så offentlige institutioner kan dokumentere modstandskraft, hændelsesberedskab og forsyningskædesikkerhed. Vedkommende har udarbejdet rammeværk, risikovurderinger og arkitekturbeslutninger i samarbejde med ledelser og jurister.
+## Faglig profil
 
-I syv år (2019 til 2026) har rollen omfattet at tegne arkitekturen for central logindsamling og overvågning baseret på SIEM. Opgaven bestod i at specificere datakilder, alarmprincipper og ansvarsfordeling mellem driftsorganisationer uden selv at sidde med daglig kodning.
+Jeg har arbejdet som sikkerhedsarkitekt og it-arkitekt i den offentlige sektor i otte år fra efteråret 2018 til december 2026. Mit fokus er at omsætte lovkrav, trusselsbilleder og myndighedsstandarder til konkrete arkitekturbeslutninger, som både driftsorganisationer, leverandører og ledelser kan styre efter.
 
-I seks år (2020 til 2026) har vedkommende desuden været arkitekt for gradvis indførelse af Zero Trust i komplekse offentlige netværks- og brugermiljøer, hvor segmentering og løbende verificering blev fastlagt i fælles referencearkitekturer.
+I samarbejdet er jeg direkte, veldokumenteret og jordnær. Sikkerhed skaber kun værdi, når den passer ind i den virkelighed, som sagsbehandlere og driftsteams arbejder i til daglig. Derfor bruger jeg tid på at forstå organisationens kritiske arbejdsgange, før jeg fastlægger tekniske kontrolkrav og overvågningsmodeller. Når sager er tidspressede, eksempelvis op til myndighedstilsyn eller ved skærpede beredskabskrav, skaber jeg ro ved at prioritere de tiltag, der nedbringer den største risiko først.
 
-Metoder, sprog og sikkerhedsgodkendelse
-Certificeret i TOGAF og fortrolig med ITIL og offentlige udbudsprocesser. Behersker dansk og engelsk i skrift og tale. Testkonsulent 048 er sikkerhedsgodkendt.
+Testkonsulent 048 er vant til at præsentere arkitekturvalg og risikovurderinger for både direktioner, styregrupper og tekniske specialister. Jeg har en gyldig sikkerhedsgodkendelse og stor rutine i at arbejde i klassificerede og samfundskritiske miljøer.
+
+## Kerneområder
+
+Samlet erfaring som arkitekt i den offentlige sektor: 8 år (2018 til 2026).
+
+* NIS2 (8 år): Arkitekturdesign til efterlevelse, risikostyring, leverandørkrav, hændelsesrapportering og tekniske minimumskrav på tværs af statslige, regionale og kommunale organisationer.
+* SIEM (7 år): Design af central logindsamling, korrelationsprincipper, overvågningsarkitektur og samspil mellem teknisk overvågning og beredskabsprocesser.
+* Zero Trust (6 år): Målbilleder, netværks- og zonelagdeling, identitetsbaseret adgangskontrol og trinvis indfasning i store, sammensatte it-landskaber.
+
+---
+
+## Udvalgte projekter i kronologisk rækkefølge
+
+### Central statslig styrelse med samfundskritisk infrastruktur
+Periode: Foråret 2025 til december 2026
+Rolle: Sikkerhedsarkitekt
+Branche: Offentlig sektor
+
+Styrelsen skulle bringe hele sin digitale driftsplatform og samarbejdet med eksterne driftsleverandører i fuld overensstemmelse med de skærpede krav under NIS2 og samtidig reducere angrebsfladen i det interne netværk.
+* Fastlagde den overordnede sikkerhedsarkitektur for efterlevelse af NIS2 på tværs af infrastruktur, applikationer og leverandørgrænseflader.
+* Designede en opdateret målbillede-arkitektur for Zero Trust med strengere adskillelse mellem administrative zoner, driftsmiljøer og almindelige brugerarbejdspladser.
+* Tegnede løsningen for udvidet logopsamling og hændelseskorrelation i SIEM, så kritiske systemer leverede ensartede spor til døgnovervågningen.
+* Udarbejdede arkitekturkrav til udbudsmateriale og gennemgik leverandørernes tekniske løsningsforslag for direktionen.
+* Ledte tekniske afklaringsforløb med interne driftsansvarlige for at sikre realistisk udrulning uden afbrydelse af kritiske myndighedsopgaver.
+
+Udbytte: Styrelsen fik en godkendt flerårig implementeringsplan, lukkede de vigtigste overvågningshuller og bestod en uafhængig gennemgang uden væsentlige påbud.
+Teknologier og rammeværk: NIS2, Zero Trust, SIEM.
+
+### Regionalt sundheds- og sygehusvæsen
+Periode: 2023 til foråret 2025
+Rolle: Løsnings- og sikkerhedsarkitekt
+Branche: Offentlig sektor
+
+Regionen drev et bredt landskab af kliniske støttesystemer, administrative løsninger og eksterne partneropkoblinger og havde brug for en samlet arkitektur for overvågning og segmentering.
+* Var arkitekt for regionens tekniske spor for NIS2-efterlevelse med fokus på forsyningskædesikkerhed, beredskab og klassificering af kritiske aktiver.
+* Designede principperne for Zero Trust ved adgang fra både interne netværk og eksterne vedligeholdelsesforbindelser for medicinsk udstyr og driftsleverandører.
+* Fastlagde arkitekturen for central hændelsesovervågning i SIEM, herunder prioritering af logkilder, opbevaringstider og varslingsveje til sikkerhedsteamet.
+* Tegnede løsningen for ansvarsfordeling mellem lokal it-drift og central sikkerhedsovervågning og dokumenterede arbejdsgange til overdragelse.
+* Sparrede løbende med it-ledelsen om budgetprioritering mellem kortsigtede risikoreduktioner og langsigtede arkitekturskift.
+
+Udbytte: Overvågningsdækningen på de mest kritiske regionale systemer steg markant, og adgangsmodellen for eksterne teknikere blev strammet op efter ensartede regler.
+Teknologier og rammeværk: NIS2, Zero Trust, SIEM.
+
+### Tværkommunalt it-samarbejde
+Periode: 2022 til 2023
+Rolle: Teknisk sikkerhedsarkitekt
+Branche: Offentlig sektor
+
+Flere kommuner ønskede at etablere en fælles sikkerhedsarkitektur for delte borgertjenester og fælles driftsfunktioner, så den enkelte kommune ikke skulle løse komplekse overvågnings- og adgangskrav alene.
+* Designede en fælles log- og overvågningsarkitektur i SIEM med klar dataadskillelse mellem de deltagende kommuner.
+* Fastlagde arkitekturmønstre for Zero Trust ved brugeradgang og tværkommunal dataudveksling, så tillid ikke længere blev baseret på netværksplacering alene.
+* Var arkitekt for kortlægningen af kommende NIS2-forpligtelser og oversatte kravene til fælles tekniske byggeblokke, som kommunerne kunne genbruge.
+* Gennemførte workshops med kommunale it-chefer og tekniske koordinatorer for at samle lokale behov i én fælles referencearkitektur.
+
+Udbytte: Samarbejdet kunne gå i drift med én fælles overvågningsmodel og sparede betydelige dobbeltinvesteringer i de deltagende kommuner.
+Teknologier og rammeværk: Zero Trust, SIEM, NIS2.
+
+### Statslig forvaltningsmyndighed på transport- og beredskabsområdet
+Periode: 2020 til 2022
+Rolle: It-arkitekt med sikkerhedsansvar
+Branche: Offentlig sektor
+
+Myndigheden skulle modernisere sin sikkerhedsovervågning og påbegynde overgangen væk fra en traditionel perimeterbaseret netværksmodel.
+* Tegnede løsningen for en ny central SIEM-arkitektur til samling af sikkerhedshændelser fra centrale driftssystemer og eksterne driftsleverandører.
+* Designede fra slutningen af 2020 de første arkitekturprincipper for Zero Trust og fastlagde en trinvis plan for pilotområder med høje følsomhedskrav.
+* Fastlagde krav og tekniske kontrolpunkter i tråd med NIS2-udviklingen, så myndighedens arkitektur var forberedt på kommende skærpelser af tilsynskravene.
+* Udarbejdede beslutningsoplæg til myndighedens it-råd og fulgte op på tekniske afvigelser ved løbende leverandørmøder.
+
+Udbytte: Tiden fra en sikkerhedshændelse opstod til den blev opdaget og vurderet faldt betragteligt, og myndigheden fik et tydeligt fundament for den videre indfasning af ny adgangskontrol.
+Teknologier og rammeværk: SIEM, Zero Trust, NIS2.
+
+### Offentlig forsynings- og myndighedsinstans
+Periode: Efteråret 2018 til 2020
+Rolle: Sikkerhedsarkitekt
+Branche: Offentlig sektor
+
+Organisationen havde behov for en gennemgribende oprydning i sin sikkerhedsarkitektur efter en intern revision, der pegede på manglende overblik over logning og usammenhængende styring af kritiske systemer.
+* Var arkitekt for opbygningen af en struktureret sikkerhedsstyrings- og efterlevelsesarkitektur målrettet kravsporet omkring NIS2 og samfundskritisk drift.
+* Designede fra begyndelsen af 2019 en samlet overvågningsstruktur i SIEM, herunder krav til logformater, tidsmærkning og sporbarhed for de vigtigste fagsystemer.
+* Fastlagde tekniske kontrolkrav ved ændringer i driftsmiljøet og opstillede klare overdragelseskriterier for nye projekter.
+* Gennemførte løbende opfølgning med interne arkitekter og eksterne konsulenter for at sikre sammenhæng mellem papirpolitikker og faktisk driftsarkitektur.
+
+Udbytte: Revisionsbemærkningerne blev lukket inden for fristen, og organisationen stod med en sammenhængende arkitektur for både overvågning og dokumentation.
+Teknologier og rammeværk: NIS2, SIEM.
+
+---
+
+## Uddannelse, metodecertificeringer, sprog og sikkerhed
+
+* Uddannelse: Cand.it. i it-ledelse og systemarkitektur, dansk universitet, afsluttet 2018.
+* Certificeringer og kurser: TOGAF certificeret arkitekt, PRINCE2 Foundation, ITIL 4 Foundation samt kurser i risikostyring og kriseberedskab i offentlige organisationer.
+* Sprog: Dansk på modersmålsniveau og flydende engelsk i skrift og tale.
+* Sikkerhedsgodkendelse: Testkonsulent 048 har en gyldig sikkerhedsgodkendelse, som vedligeholdes løbende i forbindelse med opgaver i den offentlige sektor.

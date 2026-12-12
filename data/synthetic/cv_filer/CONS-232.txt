@@ -1,21 +1,153 @@
-Testkonsulent 232
-Testvej 232, 0000 Testby
-Telefon: +45 00 00 02 32
-E-mail: konsulent232@example.com
+# CV: Testkonsulent 232
 
-RESUMÉ
-Løsningsarkitekt med ni års erfaring fra 2017 til 2026 i pharmasektoren. Testkonsulent 232 designer langtidsholdbare applikations- og integrationslandskaber, der forener stramme regulatoriske krav med effektive udviklingsteams.
+**Rolle:** Løsningsarkitekt og it-arkitekt inden for pharma
+**Mail:** konsulent232@example.com
+**Telefon:** +45 00 00 02 32
+**Adresse:** Testvej 232, 0000 Testby
+**Sprog:** Dansk (modersmål), Engelsk (flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-ERFARING I MEDICINALBRANCHEN
-Senior løsningsarkitekt, pharmavirksomhed (2021 til 2026)
-Var arkitekt for en samlet modernisering af applikationer til klinisk dokumentation og kvalitetssikring. Designede de overordnede snitflader og komponentstrukturer for løsninger i .NET (fem år) og Java (fem år), samtidig med at konsulenten fastlagde arkitekturen for analyse- og automatiseringstjenester i Python. Deltager fast i virksomhedens arkitekturråd og sparrer tæt med produktejere og valideringsansvarlige.
+---
 
-IT-arkitekt, pharmavirksomhed (2017 til 2021)
-Tegnede løsningsforslag og tekniske principper for interne forsknings- og laboratorieapplikationer. Siden 2019 har Testkonsulent 232 designet datanære tjenester i Python, hvilket bringer den samlede arkitekterfaring med Python op på syv år (2019 til 2026). Fokus i perioden var enkel vedligeholdelse, sporbarhed og ensartet dokumentation på tværs af teams.
+## 1. Profil og arbejdsform
 
-ARKITEKTURMETODER OG UDDANNELSE
-Cand.scient. i datalogi. Certificeret i TOGAF og SAFe for Architects samt kursus i GxP-systemvalidering.
+Testkonsulent 232 er en erfaren løsningsarkitekt med 9 års sammenhængende erfaring fra pharma- og life science-sektoren. Gennem de seneste ni år har fokus ligget på at designe skalerbare, validerbare og driftsstabile it-arkitekturer i regulerede miljøer, hvor krav til sporbarhed, dokumentation og kvalitet er høje.
 
-PRAKTISKE FORHOLD
-* Sprog: Dansk og engelsk på forhandlingsniveau i skrift og tale.
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+I det daglige samarbejde fungerer Testkonsulent 232 som et fast bindeled mellem forretningsansvarlige i forskning, klinisk drift og produktion på den ene side og udviklingshold og leverandører på den anden. Tilgangen er struktureret og konkret: først afdækkes de regulatoriske rammer, de forretningsmæssige arbejdsgange og de kritiske datastrømme, og derefter udarbejdes klare arkitekturbeslutninger, som alle parter kan gennemskue og arbejde videre fra.
+
+Arbejdsformen er udpræget arkitekturfaglig. Konsulenten fastlægger målarkitekturer, tegner løsningsdesign, vurderer tekniske risici og gennemfører arkitekturreviews for udviklingsteams. Kommunikationen tilpasses målgruppen, så både kvalitetsafdelinger, produktansvarlige og tekniske specialister har et fælles grundlag for beslutninger.
+
+---
+
+## 2. Kernekompetencer og teknologier
+
+| Område | Erfaring | Fokus i opgaveløsningen |
+|---|---|---|
+| Arkitekt i pharma | 9 år (2018 til 2026) | Løsningsarkitektur, systemlandskab, integrationsdesign, valideringsklar dokumentation |
+| Python | 7 år (2020 til 2026) | Arkitekturdesign for datapipelines, laboratorieanalyse og beregningskomponenter |
+| Java | 5 år (2022 til 2026) | Løsningsdesign for kerneapplikationer, sagsbehandling og grænseflader på tværs af sites |
+| .NET | 5 år (2018 til 2022) | Arkitektur for produktionsnære applikationer, kvalitetssystemer og interne portaler |
+| Metoder og rammeværk | Løbende | TOGAF, SAFe, ITIL, Scrum, GxP og GAMP 5 principper |
+
+---
+
+## 3. Udvalgte kundeprojekter
+
+### International medicinalvirksomhed (Pharma)
+**Periode:** Januar 2025 til december 2026 (2 år)
+**Rolle:** Løsningsarkitekt
+**Forretningsmæssig baggrund:** Virksomheden havde behov for at samle forsknings- og laboratoriedata fra fire europæiske udviklingsenheder i en ny fælles målarkitektur for at nedbringe gennemløbstiden i tidlig lægemiddeludvikling og sikre ensartet dokumentation over for myndigheder.
+
+**Opgaver og leverancer:**
+- Designede den overordnede løsningsarkitektur for udveksling af forsøgsdata mellem laboratorieudstyr, interne registre og analysemoduler baseret på Python og Java.
+- Fastlagde principper for sporbarhed, versionsstyring af datastrømme og adskillelse mellem forretningslogik og datatransformation.
+- Tegnede løsningen for centrale integrationssnitflader i Java, der koblede kliniske registreringer sammen med kvalitetskontrol.
+- Var arkitekt for et modulært beregningslag i Python, som udviklingsteamet efterfølgende implementerede til forskernes datagennemgang.
+- Gennemførte løbende arkitekturreviews og godkendte tekniske ændringsforslag i samarbejde med virksomhedens kvalitetssikringsfunktion.
+- Udarbejdede arkitekturbeskrivelser og beslutningslogge, som indgik direkte i virksomhedens valideringspakke.
+
+**Resultater:** Arkitekturen reducerede antallet af manuelle dataoverførsler mellem laboratorier og analysefunktioner markant og gav en ensartet valideringsdokumentation på tværs af de fire enheder.
+**Teknologier:** Python, Java.
+
+---
+
+### Nordisk biofarma-producent (Pharma)
+**Periode:** Januar 2023 til december 2024 (2 år)
+**Rolle:** It-arkitekt
+**Forretningsmæssig baggrund:** Som følge af voksende produktionsvolumen skulle kunden modernisere sit applikationslandskab omkring batchfrigivelse og afvigelseshåndtering, så sagsbehandlingstiden ved kvalitetskontrol kunne nedbringes uden at gå på kompromis med sporbarhed.
+
+**Opgaver og leverancer:**
+- Var arkitekt for en ny lagdelt løsning til håndtering af batchdokumentation og kvalitetshændelser bygget med Java som kernesystem.
+- Designede komponentstrukturen for analyse- og overvågningsmoduler i Python, der opsamlede afvigelsesmønstre fra produktionsrapporter.
+- Fastlagde arkitekturkrav til brugerrettigheder, logning og revisionsspor i tæt dialog med kvalitetssikring og forretningsejere.
+- Tegnede løsningen for samspillet mellem eksisterende produktionsregistreringer og de nye sagsbehandlingskomponenter i Java.
+- Støttede leverandørvalg ved at udarbejde arkitekturkriterier og gennemgå tekniske løsningsforslag fra eksterne leverandører.
+
+**Resultater:** Den nye målarkitektur muliggjorde en mere ensartet sagsgang ved batchfrigivelse og skabte tydeligt ejerskab over snitflader mellem kvalitet og produktion.
+**Teknologier:** Python, Java.
+
+---
+
+### Dansk lægemiddelvirksomhed med global klinisk forskning (Pharma)
+**Periode:** Januar 2022 til december 2022 (1 år)
+**Rolle:** Løsningsarkitekt
+**Forretningsmæssig baggrund:** Kunden stod over for en gradvis udfasning af ældre interne applikationer og ønskede en samlet overgangsarkitektur, der forbandt eksisterende forretningssystemer med nye forskningsplatforme.
+
+**Opgaver og leverancer:**
+- Designede overgangsarkitekturen, som gjorde det muligt at koble eksisterende systemer i .NET sammen med nyere komponenter i Java og Python.
+- Fastlagde fælles dataformater og kontraktprincipper for udveksling af kliniske stamdata på tværs af afdelinger.
+- Tegnede løsningen for en trinvis migrering, så igangværende kliniske studier kunne fortsætte uden driftsafbrydelser.
+- Var arkitekt for sikkerheds- og adgangsmodellen på tværs af både .NET, Java og Python applikationerne.
+- Afholdt arbejdsworkshops med forretningsejere og udviklingsansvarlige for at afklare tekniske afhængigheder og risici.
+
+**Resultater:** Overgangsarkitekturen gjorde det muligt at udfase to forældede systemer inden for tidsplanen uden tab af historiske studiedata.
+**Teknologier:** Python, Java, .NET.
+
+---
+
+### Europæisk medicinproducent med dansk udviklingsafdeling (Pharma)
+**Periode:** Januar 2020 til december 2021 (2 år)
+**Rolle:** Teknisk arkitekt
+**Forretningsmæssig baggrund:** Udviklingsafdelingen havde brug for en mere sammenhængende teknisk arkitektur til understøttelse af stabilitetsstudier og prøveplanlægning, da eksisterende løsninger var spredt på flere mindre værktøjer.
+
+**Opgaver og leverancer:**
+- Var arkitekt for en samlet løsning til prøveplanlægning, hvor forretningsapplikationen blev designet på .NET og den statistiske efterbehandling på Python.
+- Designede strukturen for overførsel af måleresultater fra laboratorier til centrale rapportmoduler med fuld sporing af godkendelser.
+- Fastlagde retningslinjer for modulopdeling, fejlsøgning og testbarhed, som de udførende udviklere fulgte i implementeringen.
+- Tegnede løsningen for håndtering af roller, elektroniske signaturer og ændringshistorik i overensstemmelse med interne kvalitetskrav.
+- Gennemgik løbende løsningsforslag og sikrede overholdelse af koncernens overordnede arkitekturprincipper.
+
+**Resultater:** Samlingen af arbejdsgangene gav kortere behandlingstid for stabilitetsrapporter og færre fejl i prøveplanlægningen.
+**Teknologier:** Python, .NET.
+
+---
+
+### Mellemstor dansk life science- og pharmavirksomhed (Pharma)
+**Periode:** Januar 2019 til december 2019 (1 år)
+**Rolle:** It-arkitekt
+**Forretningsmæssig baggrund:** Virksomheden skulle udvide sin interne portal til dokumentstyring og uddannelsesregistrering for produktionsmedarbejdere forud for en planlagt myndighedsinspektion.
+
+**Opgaver og leverancer:**
+- Designede målarkitekturen for udvidelsen af den interne dokument- og træningsportal baseret på .NET.
+- Fastlagde krav til arkivering, versionshistorik og adgangskontrol, så dokumentationen levede op til inspektionskravene.
+- Tegnede løsningen for sammenkobling mellem personaleoversigter og medarbejdernes dokumenterede kursusstatus.
+- Var arkitekt for den tekniske opdeling i moduler, så fremtidige ændringer kunne valideres isoleret uden fuld genvalidering.
+- Bidrog med arkitekturdokumentation og risikoanalyser til den afsluttende kvalitetsgodkendelse.
+
+**Resultater:** Kunden bestod myndighedsinspektionen uden kritiske anmærkninger på dokument- og træningsområdet.
+**Teknologier:** .NET.
+
+---
+
+### Produktionsenhed i større medicinalkoncern (Pharma)
+**Periode:** Januar 2018 til december 2018 (1 år)
+**Rolle:** Løsningsarkitekt
+**Forretningsmæssig baggrund:** Produktionsenheden ønskede en ensartet teknisk struktur for registrering af udstyrsvedligeholdelse og kalibrering på tværs af tre pakkelinjer.
+
+**Opgaver og leverancer:**
+- Designede en samlet løsningsarkitektur for vedligeholdelses- og kalibreringsregistrering på .NET.
+- Fastlagde datamodellen for anlægsoversigter, kalibreringsintervaller og godkendelsesflows.
+- Tegnede løsningen for varsling ved kommende kalibreringsfrister til driftsplanlæggere og teknikere.
+- Var arkitekt for snitfladen mellem vedligeholdelsesmodulet og afdelingens kvalitetsrapportering.
+- Afstemte arkitekturbeslutninger med lokale driftsansvarlige og leverede designgrundlag til udviklingsteamet.
+
+**Resultater:** Løsningen gav bedre overblik over kalibreringsstatus og reducerede risikoen for uplanlagte driftsstop på pakkelinjerne.
+**Teknologier:** .NET.
+
+---
+
+## 4. Uddannelse, certificeringer og kurser
+
+- **Cand.scient. i Datalogi**, Dansk universitet (afsluttet 2017)
+- **TOGAF Certified Enterprise Architect**, certificering i struktureret it-arkitektur
+- **SAFe Architect**, certificering i arkitektur i skalerede agile organisationer
+- **ITIL Foundation**, certificering i it-serviceledelse
+- **Kurser i GxP, GMP og GAMP 5**, løbende opdatering i validering af it-systemer i pharma-industrien
+
+---
+
+## 5. Sprog og sikkerhedsgodkendelse
+
+- **Dansk:** Modersmål, både mundtligt og skriftligt på højt fagligt niveau.
+- **Engelsk:** Flydende i skrift og tale, herunder udarbejdelse af international arkitektur- og valideringsdokumentation.
+- **Sikkerhedsgodkendelse:** Testkonsulent 232 har gyldig sikkerhedsgodkendelse.

@@ -1,20 +1,107 @@
-Testkonsulent 263
-Adresse: Testvej 263, 0000 Testby
-Telefon: +45 00 00 02 63
-Mail: konsulent263@example.com
+TESTKONSULENT 263
+IT-projektleder inden for informationssikkerhed og styring i banksektoren
 
-Sammenfatning
-Erfaren leverance- og projektleder med otte års sammenhængende erfaring fra banksektoren. Testkonsulent 263 har primært stået i spidsen for regulatoriske forløb og sikkerhedsprojekter, hvor opgaven har været at styre tidsplaner, ressourcer, budgetter og fremdrift på tværs af forretning, intern revision og tekniske teams. Konsulenten arbejder udelukkende med ledelse og styring og tager sig ikke af kodning eller løsningsdesign.
+Kontakt: konsulent263@example.com | Telefon: +45 00 00 02 63 | Adresse: Testvej 263, 0000 Testby
+Nøgledata: 8 års erfaring som projektleder i banksektoren | Sprog: Dansk | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Ledelseserfaring fra bankbranchen
-* Fem års projektledelse af større indsatser inden for SIEM, med ansvar for leverandørkoordinering, indkøbsproces, budgetopfølgning og ibrugtagning i driften.
-* Fem års ansvar for at lede og koordinere tværorganisatoriske programmer målrettet NIS2, herunder risikostyring, milepælsplaner og løbende rapportering til direktionen.
-* Fire års styring af udrulningsprojekter for IAM, hvor fokus var på samarbejde med afdelingsledere, fremdriftsstyring og organisatorisk forankring i bankens enheder.
-* To års projektansvar for forberedelse og gennemførelse af ISO 27001-arbejdet i banken, herunder planlægning af interne audits og opfølgning på handlingsplaner.
+LEDELSESPROFIL OG SAMARBEJDSFORM
+Testkonsulent 263 har 8 års sammenhængende erfaring som projektleder i den danske og nordiske banksektor med særligt fokus på informationssikkerhed, adgangsstyring, overvågning og efterlevelse af regulatoriske krav. Konsulenten tager ansvar for hele projektets livscyklus fra foranalyse og forretningsgrundlag til leverandørstyring, milepælsopfølgning og formel overdragelse til drift.
 
-Metoder og baggrund
-Testkonsulent 263 arbejder struktureret efter PRINCE2, IPMA og agil projektstyring og har gennemført kurser i forandringsledelse, konflikthåndtering og ITIL. Uddannet cand.merc. i projekt- og forretningsudvikling med særligt fokus på styring i den finansielle sektor.
+I samarbejdet er vedkommende struktureret, tydelig og nærværende. Konsulenten skaber ro omkring komplekse sikkerhedsprojekter ved at oversætte myndighedskrav og revisionsfund til konkrete handleplaner, realistiske tidsplaner og klare beslutningsoplæg til direktion og styregrupper. Hverdagen består af ledelse, styring, koordinering og økonomiopfølgning, hvor tekniske specialister, forretningsområder, jura og intern revision bringes til at arbejde i samme retning. Konsulenten udfører ikke selv kodning eller teknisk opsætning, men sikrer at faglige eksperter har klare rammer, beslutninger og ressourcer til at levere til tiden.
 
-Sprog og godkendelse
-Arbejdssprog: Dansk i skrift og tale.
-Sikkerhedsgodkendelse: Aktivt sikkerhedsgodkendt.
+FAGLIGE ANSVARSOMRÅDER I BANKSEKTOREN
+- Projektledelse i banksektoren: 8 år (januar 2019 til december 2026)
+- SIEM (projektledelse af sikkerhedsovervågning og logningsprogrammer): 5 år
+- NIS2 (projektledelse af direktivefterlevelse, foranalyser og beredskab): 5 år
+- IAM (projektledelse af identitets- og adgangsstyring): 4 år
+- ISO 27001 (projektledelse af ledelsessystem for informationssikkerhed): 2 år
+
+UDVALGTE PROJEKTER OG ANSÆTTELSER
+
+Større dansk detailbank | Januar 2025 til December 2026 (2 år)
+Rolle: Senior IT-projektleder | Branche: Bank
+Forretningsmæssig baggrund:
+Detailbanken igangsatte et toårigt sikkerhedsprogram for at opfylde skærpede myndighedskrav under NIS2 og samtidig opbygge et certificerbart ledelsessystem for informationssikkerhed efter ISO 27001 på tværs af centrale forretnings- og driftsenheder.
+Ledelse og gennemførte opgaver:
+- Ledte den samlede projektorganisation med deltagere fra it-drift, forretningsområder, jura, risikostyring og intern revision.
+- Havde budgetansvar og styrede tidsplan, milepæle og økonomiopfølgning med månedlig rapportering til direktion og styregruppe.
+- Koordinerede udarbejdelsen af politikker, risikovurderinger, kontroller og ledelsesgennemgange inden for ISO 27001.
+- Var ansvarlig for fremdrift og leverandørstyring i bankens NIS2-arbejdsspor, herunder beredskabsplaner og procedurer for hændelsesrapportering.
+- Etablerede faste ugentlige opfølgningsmøder og en stram risikolog, så afhængigheder mellem afdelinger blev løst hurtigt.
+- Sikrede forankring og overdragelse af nye styringsprocesser til bankens permanente sikkerhedsorganisation.
+Resultater: Programmet blev afsluttet til tiden og inden for det vedtagne budget, og banken bestod den uafhængige forhåndsvurdering uden væsentlige bemærkninger.
+Fagområder i projektet: ISO 27001, NIS2
+
+Nordisk erhvervsbank | Januar 2024 til December 2024 (1 år)
+Rolle: IT-projektleder | Branche: Bank
+Forretningsmæssig baggrund:
+Erhvervsbanken havde behov for at samle og stramme op på brugerrettigheder og central sikkerhedsovervågning som et centralt led i forberedelsen til NIS2 på tværs af bankens danske afdelinger.
+Ledelse og gennemførte opgaver:
+- Styrede et tværgående projekt med samtidige leverancer inden for SIEM-overvågning, IAM-processer og NIS2-efterlevelse.
+- Koordinerede afhængigheder mellem eksterne sikkerhedsrådgivere, bankens driftsafdeling og afdelingsledere i forretningen.
+- Var ansvarlig for projektets styringsmodel, ændringshåndtering og løbende afrapportering til bankens sikkerhedskomité.
+- Ledte workshops med forretningsansvarlige om kravene i NIS2 og omsatte ledelsesbeslutninger til prioriterede leveranceplaner.
+- Havde budgetansvar og varetog kontraktmæssig opfølgning på aftalte leverancer fra eksterne leverandører.
+Resultater: Indførte dokumenteret kvartalsvis rettighedsgennemgang under IAM, samlede overvågning af kritiske banksystemer i SIEM og lukkede prioriterede mangler mod NIS2.
+Fagområder i projektet: NIS2, SIEM, IAM
+
+Dansk realkredit- og bankkoncern | Januar 2023 til December 2023 (1 år)
+Rolle: Projektleder for sikkerhedsprogrammer | Branche: Bank
+Forretningsmæssig baggrund:
+Efter sammenlægning af flere interne driftsenheder skulle koncernen harmonisere sine processer for adgangsstyring, central logopsamling og beredskabsplanlægning på tværs af forretningslinjerne.
+Ledelse og gennemførte opgaver:
+- Ledte planlægningen og den trinvise udrulning af fælles IAM-processer for både fastansatte og eksterne konsulenter.
+- Koordinerede indslusningen af yderligere kildesystemer i koncernens SIEM-platform i tæt samarbejde med drifts- og sikkerhedsansvarlige.
+- Styrede den tværgående kortlægning af organisatoriske og driftsmæssige krav under NIS2 på tværs af koncernen.
+- Var ansvarlig for interessenthåndtering, udarbejdelse af beslutningsoplæg til styregruppen og løbende risikostyring.
+- Koordinerede formel godkendelse og overdragelse af nye driftsrutiner til den daglige it-organisation.
+Resultater: Nedbragte antallet af uafsluttede brugeradgange markant og gav koncernledelsen et samlet statusbillede på sikkerhedsniveauet i de sammenlagte enheder.
+Fagområder i projektet: NIS2, SIEM, IAM
+
+Regional sparekasse og bankforretning | Januar 2022 til December 2022 (1 år)
+Rolle: Projektleder | Branche: Bank
+Forretningsmæssig baggrund:
+Sparekassen ønskede mere ensartet styring af medarbejderrettigheder i filialnettet og ønskede samtidig en tidlig foranalyse af de kommende krav i NIS2 til bestyrelsens investeringsplan.
+Ledelse og gennemførte opgaver:
+- Var ansvarlig for projektplan, ressourcekoordinering og ugentlig statusrapportering til it-ledelsen.
+- Ledte foranalysen af NIS2 og udarbejdede en prioriteret flerårig gennemførelsesplan med tilhørende budgetoverslag.
+- Styrede indførelsen af rollebaserede godkendelsesgange for IAM i sparekassens filialer og centrale stabe.
+- Koordinerede undervisning og kommunikation til afdelingsledere om nye rutiner for bestilling, ændring og lukning af brugerrettigheder.
+Resultater: Skabte et klart beslutningsgrundlag for bestyrelsens sikkerhedsinvesteringer og halverede behandlingstiden på adgangsbestillinger i filialerne.
+Fagområder i projektet: NIS2, IAM
+
+Dansk netbank og erhvervsinstitut | Januar 2021 til December 2021 (1 år)
+Rolle: Projektleder | Branche: Bank
+Forretningsmæssig baggrund:
+Bankinstituttet stod over for skærpede revisionsbemærkninger omkring brugeradministration og manglende samlet sikkerhedslogning og havde brug for en stramt styret oprydningsindsats.
+Ledelse og gennemførte opgaver:
+- Ledte et genopretningsprojekt opdelt i to tæt koordinerede spor for henholdsvis IAM og SIEM.
+- Havde budgetansvar og styrede eksterne leverandører mod faste milepæle og dokumenterede acceptkriterier.
+- Koordinerede løbende afstemninger med intern revision om dokumentationskrav og verifikation af afsluttede tiltag.
+- Var ansvarlig for risikostyring, eskalering af blokeringer og afklaring af prioriteringer i styregruppen.
+Resultater: Alle revisionsbemærkninger blev lukket inden den fastsatte tidsfrist, og instituttet fik faste driftsprocesser for både brugerrettigheder og sikkerhedsovervågning.
+Fagområder i projektet: IAM, SIEM
+
+Landsdækkende finans- og bankkoncern | Januar 2019 til December 2020 (2 år)
+Rolle: IT-projektleder | Branche: Bank
+Forretningsmæssig baggrund:
+Koncernen skulle udskifte sin tidligere fragmenterede sikkerhedsovervågning med en fælles, central SIEM-løsning på tværs af bankens kernefunktioner.
+Ledelse og gennemførte opgaver:
+- Styrede hele projektforløbet fra indledende kravindsamling og leverandørvurdering til kontraktindgåelse og gennemførelsesplan for SIEM.
+- Ledte et tværfagligt projektteam bestående af driftsfolk, sikkerhedsanalytikere og forretningsrepræsentanter.
+- Havde budgetansvar og gennemførte månedlig økonomiopfølgning samt styregrupperapportering.
+- Koordinerede accepttest, beredskabsøvelser og overdragelse til den faste sikkerhedsdrift.
+- Sikrede klare snitflader og ansvarsfordeling mellem intern it-drift og ekstern driftsleverandør efter idriftsættelsen.
+Resultater: Løsningen blev sat i drift til aftalt tid med fuld dækning af bankens prioriterede systemer og markant hurtigere opdagelse af sikkerhedsafvigelser.
+Fagområder i projektet: SIEM
+
+UDDANNELSE OG CERTIFICERINGER
+- Cand.merc.(it.), Dansk handelshøjskole (2013 til 2018)
+- PRINCE2 Practitioner (2019)
+- ITIL Foundation (2020)
+- SAFe Agilist (2022)
+- Kursus i styregruppekommunikation og forandringsledelse (2024)
+
+PRAKTISKE OPLYSNINGER
+- Sprog: Dansk (modersmål, flydende i skrift og tale).
+- Sikkerhedsgodkendelse: Testkonsulent 263 har en gyldig sikkerhedsgodkendelse.

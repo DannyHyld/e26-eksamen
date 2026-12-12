@@ -1,26 +1,92 @@
 Testkonsulent 029
 konsulent029@example.com | +45 00 00 00 29 | Testvej 29, 0000 Testby
+Aktiv selvstændig udvikler | Dansk | Ikke sikkerhedsgodkendt
 
-TEKNISK ERFARING (BANKSEKTOREN, 2017 TIL 2026)
-Rolle: Systemudvikler i ni år
-- JCL: ni år (2017 til 2026)
-- COBOL: syv år (2019 til 2026)
-- CICS: syv år (2019 til 2026)
-- DB2: fem år (2021 til 2026)
-- Azure: to år (2024 til 2026)
+LIDT OM MIG OG HVORDAN JEG ARBEJDER
 
-KORT OM PROFILEN
-Testkonsulent 029 har arbejdet ni år som udvikler i bankverdenen med fokus på stabil batchafvikling, hurtige transaktioner og løbende vedligeholdelse af kerneapplikationer. Konsulenten trives i tværfaglige leveranceteams, hvor tæt dialog med forretningsanalytikere sikrer færre fejl i produktion.
+Jeg hedder Testkonsulent 029 og har brugt de sidste ni år som udvikler i bankverdenen. Jeg har valgt at lade projekterne herunder tale for sig selv i stedet for at fylde forsiden med en lang liste over stikord. Det giver efter min erfaring et langt mere ærligt billede af, hvad jeg faktisk sidder og koder til daglig.
 
-PROJEKTKLIP
-Kredit- og betalingsløsninger, 2024 til 2026
-Udviklede og fejlrettede nye integrationskomponenter på Azure som supplement til bankens centrale kerne. Samtidig vedligeholdt Testkonsulent 029 eksisterende programmer i COBOL, CICS, DB2 og JCL.
+Jeg er en ret nøgtern type i et udviklingsteam. Jeg gider ikke lange snakke uden konklusion, men jeg sætter mig grundigt ind i forretningsreglerne, inden jeg begynder at skrive kode. Når en bank skal have rettet en fejl i en natkørsel eller bygget nye funktioner ind i et tungt kontosystem, vil jeg gerne forstå både sammenhængen i forretningen og konsekvenserne for driften. Kolleger ved, at jeg tager ejerskab for det, jeg afleverer, at jeg tester mine egne ændringer ordentligt, og at jeg ikke går hjem, hvis en kritisk leverance hænger i luften. Samtidig siger jeg pænt og tydeligt fra, hvis en tidsplan mangler testtid, eller hvis et krav strider mod måden systemerne faktisk hænger sammen på. Jeg er ikke sikkerhedsgodkendt (har ingen aktiv sikkerhedsgodkendelse), men er vant til bankernes strenge interne krav til adgang, logning og ændringskontrol.
 
-Afregningsmotor i større bank, 2021 til 2024
-Programmerede og tilpassede forespørgsler og datamoduler i DB2 samt udbyggede brugertransaktioner i CICS og batchjob i JCL og COBOL. Arbejdede efter Scrum med faste to-ugers sprint.
+HVAD JEG HAR LAVET (NYESTE FØRST)
 
-Driftsnær batchudvikling, 2017 til 2021
-Skrev, testede og fejlrettede natlige afviklingskæder i JCL fra starten af perioden og byggede fra 2019 videre med programmering i COBOL og CICS.
+Større dansk detailbank (Bank)
+Siden slutningen af 2024 og frem til december 2026 (2 år)
+Udvikler i kerne- og integrationshold
 
-UDDANNELSE, SPROG OG GODKENDELSE
-Datamatiker samt kurser i Scrum og ITIL. Arbejdssprog er dansk. Ingen sikkerhedsgodkendelse.
+Banken var i gang med at bygge nye digitale selvbetjenings- og rådgiverfunktioner oven på sine eksisterende kontosystemer, og mit team stod for bindeleddet mellem stormaskineverdenen og de nye skymoduler. Det er det sted, hvor jeg for alvor har opbygget to års praktisk udviklingserfaring i Azure side om side med mit faste arbejde i bankens centrale systemer.
+
+I hverdagen har jeg siddet meget tæt på koden. Jeg udviklede komponenter i Azure til modtagelse, validering og videresendelse af kontohændelser fra bankens kernebank. Samtidig programmerede og tilpassede jeg eksisterende forretningslogik i COBOL og online-transaktioner i CICS, så udvalgte kontobevægelser kunne stilles til rådighed hurtigere end tidligere. Jeg skrev og optimerede forespørgsler samt nye hjælpetabeller i DB2, når datamængderne gav udslag i svartiderne, og jeg vedligeholdt de tilhørende JCL-kørsler til daglig afstemning og fejlsikring mellem miljøerne. Når der opstod afvigelser i test eller i produktion, stod jeg for fejlsøgning på tværs af hele kæden og skrev rettelser samt tilhørende testtilfælde.
+
+Ved udgangen af 2026 kører første og anden del af løsningen stabilt i produktion, og vi har fået nedbragt antallet af manuelle afstemningsfejl mellem kernebank og sky. Med dette projekt runder jeg i øvrigt ni år med JCL, syv år med både COBOL og CICS, fem år med DB2 samt to år med Azure i banksektoren.
+
+Nordisk finanskoncern (Bank)
+Foråret 2023 til efteråret 2024 (cirka 1,5 år)
+Systemudvikler, værdipapirområdet
+
+Her blev jeg hentet ind i et team, der skulle stramme op på stabiliteten og udvide funktionaliteten i afviklingen af værdipapirhandler og udbyttebetalinger. Kravene kom løbende fra både børsregler og skatteindberetning, og der var sjældent god tid op til skæringsdatoerne.
+
+Noter fra arbejdet på opgaven:
+- Skrev nye beregningsprogrammer i COBOL til håndtering af ændrede udbytteregler og gebyrsatser.
+- Udviklede og fejlrettede skærmtransaktioner i CICS til sagsbehandlerne i backoffice, når handler skulle korrigeres manuelt.
+- Udbyggede eksisterende tabeller og skrev tilrettede dataudtræk i DB2 for at støtte revisions- og kontrolrapporter.
+- Programmerede og vedligeholdt komplekse JCL-kørselsforløb for natlig afvikling, herunder genstartsprocedurer når eksterne filer kom for sent frem.
+- Deltog i fejlfinding ved månedsskifte og rettede flere gamle ydeevneproblemer, som havde plaget natholdet i længere tid.
+
+Resultatet var mere stabile natkørsler og kortere gennemløbstid ved store udbyttedage. Alt blev dokumenteret i teamets interne driftsmappe og overdraget til de faste udviklere, inden jeg stoppede i efteråret 2024.
+
+Dansk realkredit- og bankkoncern (Bank)
+December 2021 til foråret 2023 (cirka 1,5 år)
+Udvikler på ydelses- og skatteområdet
+
+Koncernen skulle tilpasse sin ydelsesberegning og årsopgørelse til nye regler og samtidig rydde op i ældre programmer, som var svære at vedligeholde. Det var her, jeg begyndte mit sammenhængende arbejde med DB2 oven i mine øvrige bankteknologier.
+
+Jeg kodede ændringer i COBOL til beregning af renter, bidrag og indberetningsbeløb og sørgede for, at gamle særregler blev ryddet op uden at ødelægge historiske beregninger. Derudover programmerede jeg nye opslagsfunktioner i CICS til rådgivere og kundeservice, så de kunne se detaljerede beregningsgrundlag direkte på sagen. En stor del af tiden gik på at skrive og teste databaseopdateringer i DB2 samt tilpasse de tilhørende batchforløb i JCL til årsafslutning og skatteindberetning. Under testperioderne arbejdede jeg tæt sammen med forretningstestere og rettede løbende fejl i beregningsgrundlag og filformater.
+
+Årsopgørelsen for både 2022 og begyndelsen af 2023 gik igennem uden kritiske afvigelser, og koncernens interne team overtog en mere overskuelig kodebase med færre specialtilfælde.
+
+Landsdækkende bankfællesskab (Bank)
+December 2019 til november 2021 (2 år)
+Udvikler, betalings- og kortområdet
+
+Bankfællesskabet leverede centrale betalingsløsninger til en lang række danske pengeinstitutter. Her trådte Testkonsulent 029 for første gang fuldt ind i både programudvikling og transaktionsudvikling ud over batchafvikling.
+
+Jeg udviklede nye funktioner og fejlrettede eksisterende moduler i COBOL til spærring, tvistbehandling og afregning på kortområdet. Jeg programmerede desuden online-transaktioner i CICS, så kundeservice i medlemsbankerne fik hurtigere opdatering af kortstatus. Sideløbende vedligeholdt og udbyggede jeg de daglige og ugentlige JCL-jobs, som stod for udveksling af afregningsfiler og kontrolkørsler mellem medlemsbankerne. Når der opstod fejl i en natkørsel, var jeg med til at finde rodårsagen, rette programmer eller opsætning og sikre, at genkørslen forløb rent.
+
+Over de to år var jeg med til at levere fire større udgivelser uden nedetid for medlemsbankerne og nedbragte mængden af gentagne driftsalarmer i natholdet.
+
+Regional sparekasse og bankkoncern (Bank)
+December 2018 til november 2019 (1 år)
+Udvikler på batch- og kreditområdet
+
+Sparekassen havde behov for bedre stabilitet i sine natlige og månedlige kørselsforløb omkring kreditopfølgning, restancehåndtering og bogføring. Der var mange håndholdte genkørsler og mangelfuld dokumentation.
+
+Jeg kodede, omstrukturerede og fejlrettede et stort antal JCL-jobs, procedurer og kørselsafhængigheder. Jeg skrev klarere fejltrin og kontrolpunkter ind i afviklingen, så driften hurtigere kunne se, hvilken fil eller hvilket trin der fejlede, og genstarte uden risiko for dobbeltbogføring. Jeg vedligeholdt desuden månedlige dataudtræk i JCL til brug for intern bogføring og kreditudvalg og gennemførte grundige prøvekørsler i testmiljøet før hver produktionssætning.
+
+Sparekassen opnåede markant færre afbrudte natkørsler og sparede betydelig tid på manuel opfølgning i driftsgruppen.
+
+Mindre dansk erhvervsbank (Bank)
+December 2017 til november 2018 (1 år)
+Juniorudvikler / udvikler
+
+Mit første år i banksektoren foregik i en mindre erhvervsbank, hvor jeg sad tæt på regnskabs- og driftsafdelingen. Opgaven handlede om at vedligeholde og udvide de faste daglige kørsler til kontoafstemning, arkivering og regnskabsudtræk.
+
+Jeg skrev og tilpassede JCL-scripts, rettede fejl i kørselsplaner og filallokeringer, satte nye udtræksjobs op til bogholderiet og lærte bankverdenens krav til test, dokumentation og godkendelse fra bunden. En vigtig del af arbejdet var at rydde op i forældede kørsler og sikre, at arkiveringsreglerne blev overholdt ved hver månedsafslutning.
+
+Det gav banken en mere driftsikker daglig afstemning og gav mig et solidt håndværksmæssigt fundament for mine næste opgaver i finanssektoren.
+
+BAGGRUND, KURSER OG PRAKTISKE TING
+
+Uddannelse
+Datamatiker fra dansk erhvervsakademi, afsluttet i 2017.
+
+Kurser og metoder
+Scrum og agil teamudvikling (2023)
+ITIL grundlæggende drifts- og ændringshåndtering (2020)
+Bankinterne kurser i testmetodik og kvalitetssikring (2019)
+
+Sprog
+Dansk i skrift og tale.
+
+Sikkerhedsgodkendelse
+Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

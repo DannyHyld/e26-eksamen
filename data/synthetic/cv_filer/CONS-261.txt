@@ -1,27 +1,85 @@
-Testkonsulent 261
-Mail: konsulent261@example.com | Telefon: +45 00 00 02 61 | Adresse: Testvej 261, 0000 Testby
+CV: Testkonsulent 261
+Systemudvikler | Offentlig sektor og pharma
 
-Profil
-Testkonsulent 261 er softwareudvikler med fem års samlet udviklingserfaring fordelt på tre år i den offentlige sektor og to år i medicinalbranchen (pharma). Arbejdet har hele vejen igennem handlet om praktisk kodning, fejlretning og vedligeholdelse af driftskritiske løsninger i tæt samarbejde med forretningsrepræsentanter og testteams.
+KONTAKTOPLYSNINGER
+Navn: Testkonsulent 261
+E-mail: konsulent261@example.com
+Telefon: +45 00 00 02 61
+Adresse: Testvej 261, 0000 Testby
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål), engelsk (flydende i skrift og tale)
 
-Kernekompetencer
-- z/OS: 3 års praktisk udviklingserfaring
-- DB2: 3 års erfaring med kodning og vedligeholdelse
-- Flask: 2 års udviklingserfaring
-- JCL: 1 års erfaring med opsætning og fejlretning af jobstrømme
-- Arbejdsmetoder: Scrum, agil leverance og ITIL
+PROFIL
+Jeg er en driftsorienteret systemudvikler med fem års praktisk erfaring i at skrive, vedligeholde og fejlrette forretningskritisk kode i regulerede miljøer. De seneste tre år har jeg arbejdet som udvikler i den offentlige sektor med tunge kernesystemer på z/OS og DB2 samt et års intensivt arbejde med JCL til afvikling af natkørsler og dataleverancer. Forud for dette arbejdede jeg to år som udvikler i pharmabranchen, hvor jeg byggede og videreudviklede interne webapplikationer i Flask.
 
-Udvalgte projekter
+Testkonsulent 261 trives i opgaver, hvor stabilitet, sporbarhed og høj datakvalitet er afgørende. I samarbejdet med både produktansvarlige, driftsfolk og faglige sagsbehandlere oversætter jeg komplekse lovkrav og forretningsregler til gennemskuelig kode, der er nem at teste og vedligeholde. Jeg er vant til at indgå i tværfaglige teams med korte afklaringsrunder, grundig dokumentation af ændringer og tydelig kommunikation, når tidsplaner eller tekniske afhængigheder kræver justering.
 
-Systemudvikler, offentlig myndighed (2023 til 2026)
-I de seneste tre år har Testkonsulent 261 udviklet, vedligeholdt og fejlrettet centrale sagsbehandlingssystemer i den offentlige sektor. Opgaverne omfatter daglig programmering på z/OS og tilretninger op mod DB2 gennem alle tre år. I det seneste år fra 2025 til 2026 skrev og tilpassede konsulenten desuden JCL til natlige batchkørsler. Leverancerne foregik i korte sprintforløb i samarbejde med driften.
+OVERBLIK OVER ERFARING OG KOMPETENCER
+Roller og brancher:
+- Systemudvikler i offentlig sektor: 3 år (november 2023 til oktober 2026)
+- Applikationsudvikler i pharma: 2 år (november 2021 til oktober 2023)
 
-Udvikler, medicinalvirksomhed i pharma (2021 til 2023)
-Gennem to år programmerede og videreudviklede konsulenten interne værktøjer til dokumentationsstyring baseret på Flask. Opgaven omfattede kodning af nye funktioner, fejlretning og løbende tilpasning til krav fra kvalitetssikring.
+Teknologier og erfaring:
+- z/OS: 3 år (kodning, vedligeholdelse og fejlfinding i kernesystemer)
+- DB2: 3 år (databaseudvikling, tabeller, forespørgsler og optimering)
+- Flask: 2 år (udvikling og fejlretning af interne webapplikationer)
+- JCL: 1 år (opbygning, tilpasning og fejlretning af kørselsjob og jobstrømme)
 
-Uddannelse og kurser
-Professionsbachelor i softwareudvikling (2021). Internt kursus i Scrum og struktureret test.
+PROJEKT- OG ANSÆTTELSESHISTORIK
 
-Sprog og sikkerhedsgodkendelse
-Sprog: Dansk (modersmål) og engelsk på forhandlingsniveau i skrift og tale.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Systemudvikler, Statslig styrelse (offentlig sektor)
+Periode: Maj 2025 til oktober 2026 (1 år og 6 måneder)
+Baggrund: Styrelsen driver et landsdækkende register- og udbetalingssystem, der håndterer løbende borgerdata og årlige lovændringer med stramme krav til oppetid og korrekt afregning.
+Opgaver i hverdagen:
+- Udviklede og tilpassede forretningslogik i kernesystemet på z/OS som følge af nye lovmæssige beregningsregler.
+- Skrev og vedligeholdt jobstrømme og natkørsler i JCL fra oktober 2025 til oktober 2026 for at sikre rettidig dataudveksling med eksterne myndigheder.
+- Programmerede nye databaseudtræk, ændrede tabeller og optimerede tunge forespørgsler i DB2, så låsekonflikter under spidsbelastning blev reduceret.
+- Fejlrettede hændelser fra produktionsdriften ved at analysere kørselslogge, genskabe fejl i testmiljøet og levere dokumenterede rettelser.
+- Udarbejdede gennemgang af egne og kollegers kodeændringer samt skrev tekniske testcases sammen med styrelsens fagspecialister.
+Resultater: Gennemløbstiden på udvalgte månedlige afregningskørsler faldt med over tyve procent, og alle lovændringer blev sat i produktion til tiden uden kritiske fejl.
+Teknologier: z/OS, DB2, JCL
+
+Udvikler, Kommunalt it-fællesskab (offentlig sektor)
+Periode: November 2023 til april 2025 (1 år og 6 måneder)
+Baggrund: Det kommunale it-fællesskab stod over for en omfattende oprydning og videreudvikling af fælles sagsbehandlings- og borgerregistre med fokus på færre driftsstop og hurtigere svar på opslag.
+Opgaver i hverdagen:
+- Programmerede nye moduler og rettede eksisterende funktioner på z/OS til brug for sagsbehandlere i tilsluttede kommuner.
+- Vedligeholdt og udvidede datamodeller, visninger og databaseforespørgsler i DB2 med fokus på konsistente data på tværs af registre.
+- Fejlrettede historiske uoverensstemmelser i datagrundlaget ved at skrive målrettede oprydningsprogrammer og kontrollere kørslernes output.
+- Deltog i daglige tavlemøder, afklarede ændringsønsker med forretningsrepræsentanter og dokumenterede ændringer i driftsvejledningerne.
+- Understøttede driftsafdelingen ved større releases med verifikation af testdata og efterkontrol i DB2.
+Resultater: Antallet af manuelle fejlrettelser i driften blev halveret i løbet af det første år, og responstiden på hyppige borgeropslag blev mærkbart forbedret.
+Teknologier: z/OS, DB2
+
+Applikationsudvikler, International medicinalvirksomhed (pharma)
+Periode: November 2022 til oktober 2023 (1 år)
+Baggrund: Virksomhedens kvalitets- og produktionsafdeling havde brug for et samlet internt værktøj til registrering af afvigelser, godkendelsesflows og dokumentation under skærpede krav til sporbarhed.
+Opgaver i hverdagen:
+- Udviklede nye brugerflader, formularer og forretningsregler i Flask til registrering og opfølgning på kvalitetsafvigelser.
+- Skrev automatiserede enhedstest og valideringstjek for at sikre, at alle indtastninger overholdt virksomhedens interne kvalitetskrav.
+- Vedligeholdt eksisterende Flask-moduler og gennemførte løbende fejlretninger på baggrund af tilbagemeldinger fra laboratorie- og produktionsmedarbejdere.
+- Arbejdede tæt sammen med engelsktalende specialister i koncernens internationale kvalitetsteam om afklaring af krav og godkendelse af leverancer.
+- Dokumenterede kodeændringer og udarbejdede frigivelsesnoter i overensstemmelse med afdelingens ændringsprocedure.
+Resultater: Testkonsulent 261 bidrog til at samle registreringer fra tre manuelle regnearksprocesser i én fælles Flask-løsning, hvilket forkortede behandlingstiden på afvigelser og styrkede revisionssporet.
+Teknologier: Flask
+
+Udvikler, Dansk lægemiddelproducent (pharma)
+Periode: November 2021 til oktober 2022 (1 år)
+Baggrund: Virksomheden ønskede at digitalisere planlægningen af interne prøvetagninger og give koordinatorer et hurtigt overblik over status på igangværende analyser.
+Opgaver i hverdagen:
+- Programmerede centrale visninger, filtreringsfunktioner og skemaer i Flask ud fra prioriterede brugerhistorier.
+- Vedligeholdt og fejlrettede eksisterende funktioner i applikationen i tæt dialog med laboratoriekoordinatorer.
+- Skrev klare fejlmeddelelser og brugervalidering i Flask, så fejlagtige indtastninger blev fanget før gemning.
+- Deltog i sprintplanlægning, demonstrationer for brugerne og efterfølgende justeringer af funktionaliteten.
+Resultater: Løsningen blev taget i daglig brug af hele planlægningsteamet og reducerede antallet af dobbeltregistreringer i den ugentlige prøveplanlægning.
+Teknologier: Flask
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+- Professionsbachelor i softwareudvikling, Dansk erhvervsakademi, 2018 til 2021
+- ITIL 4 Foundation, 2024
+- Kursus i agil systemudvikling og Scrum i regulerede organisationer, 2022
+
+SPROG OG FORMELLE FORHOLD
+- Dansk: Modersmål, både skriftligt og mundtligt
+- Engelsk: Flydende på forhandlings- og arbejdsniveau i internationale projekter
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse, klar til opgaver med adgang til følsomme offentlige data

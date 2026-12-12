@@ -1,10 +1,53 @@
-Testkonsulent 042
-konsulent042@example.com | +45 00 00 00 42 | Testvej 42, 0000 Testby
+# CURRICULUM VITAE
 
-Testkonsulent 042 har otte års erfaring som IT-arkitekt i den offentlige sektor, dækkende perioden fra 2018 til 2026. Gennem hele forløbet har opgaven været at tegne løsninger, fastlægge målarkitektur og sikre sammenhæng mellem forretningskrav og langtidsholdbare platforme hos offentlige myndigheder. Arbejdet er udført i tæt dialog med styrelser, leverandører og udviklingsteams under faste styringsmodeller som TOGAF, SAFe og ITIL.
+**Navn:** Testkonsulent 042
+**E-mail:** konsulent042@example.com
+**Telefon:** +45 00 00 00 42
+**Adresse:** Testvej 42, 0000 Testby
+**Status:** Aktiv konsulent
+**Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse
 
-I de første fire år, fra 2018 til 2022, var Testkonsulent 042 arkitekt for modernisering og konsolidering af centrale stormaskineløsninger i det offentlige. Her designede og specificerede vedkommende arkitekturen på tværs af z/OS, CICS, COBOL og JCL. Det indebar blandt andet at tegne snitflader mellem transaktionsbehandling i CICS og natlige kørsler i JCL, ligesom arkitekturen for ældre COBOL-systemer på z/OS blev dokumenteret og tilpasset skærpede krav til driftssikkerhed og sporbarhed.
+---
 
-Fra 2022 til 2026 skiftede tyngdepunktet til skybaseret målarkitektur, hvor fire års arbejde har været koncentreret om Azure i den offentlige sektor. Her fastlagde vedkommende referencearkitekturer i Azure, vurderede overgangen fra ældre platforme til moderne driftsmodeller og udarbejdede beslutningsoplæg til direktion og arkitekturråd. Workshops med forretningsrepræsentanter og udbudsfaglige rådgivere har været en fast del af hverdagen.
+## Faglig og personlig profil
 
-Uddannelsesbaggrunden omfatter en videregående IT-uddannelse suppleret med kurser i TOGAF, løsningsarkitektur og offentlig digitalisering. Arbejdssprogene er både dansk og engelsk på forhandlingsniveau. Testkonsulent 042 er sikkerhedsgodkendt og vant til at håndtere fortroligt materiale i offentlige myndigheder.
+Testkonsulent 042 er en rolig, analytisk og praksisnær løsningsarkitekt med otte års samlet erfaring fra den offentlige sektor i Danmark. Karrieren spænder over to tydelige og komplementære hovedspor: fire års arkitekturarbejde med samfundskritiske stormaskinesystemer på z/OS med CICS, COBOL og JCL, efterfulgt af fire års arkitekturdesign af moderne offentlige platforme i Azure. Netop kombinationen af dyb forståelse for eksisterende offentlige kernesystemer og moderne cloud-arkitektur gør vedkommende i stand til at tegne realistiske målbilleder, der rent faktisk kan gennemføres i en kompleks myndighedsvirkelighed.
+
+I samarbejdet med styrelser, kommunale fællesskaber og leverandører lægger Testkonsulent 042 vægt på klarhed, gennemsigtige beslutningsoplæg og respekt for både forretningens lovgivningsmæssige rammer og driftens hverdag. Arkitektur handler i vedkommendes optik ikke om flotte plancher, men om tydelige snitflader, dokumenterede afvejninger og holdbare valg, som både ledelsen og udviklingsteamene kan forstå og følge. Under tidspres, eksempelvis ved lovændringer med faste ikrafttrædelsesdatoer eller kritiske faseovergange, bidrager vedkommende med overblik, skarpe prioriteringer og strukturerede arkitekturbeslutninger, der holder projekterne på sporet.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Statslig styrelse (Offentlig sektor)
+Fra foråret 2025 til december 2026 har Testkonsulent 042 fungeret som ledende løsningsarkitekt på et større moderniseringsprogram for styrelsens fagsystemer. Baggrunden for opgaven var behovet for at afløse flere forældede sagsbehandlingssystemer med en sammenhængende og skalerbar platform, der kunne håndtere hyppige lovændringer og højere krav til tilgængelighed og sporbarhed.
+
+Som arkitekt fastlagde Testkonsulent 042 det samlede målbillede og tegnede løsningsarkitekturen i Azure, herunder opdeling i faglige domæner, adgangsmodeller, datastrømme og integrationsmønstre mod øvrige offentlige registre. Vedkommende udarbejdede arkitekturbeslutningsnotater til styrelsens arkitekturråd, gennemgik leverandørernes tekniske løsningsforslag og sikrede, at sikkerhedskrav, logning og beredskabsplaner blev indtænkt fra start. I tæt samspil med forretningsarkitekter og produktansvarlige blev komplekse juridiske regler omsat til klare principper for datakvalitet og sporbarhed. Opgaven mundede ud i en godkendt målbilledearkitektur og tre produktionssatte delløsninger i Azure, som ved afslutningen af delprojektet blev overdraget med fuld arkitekturdokumentation til styrelsens interne arkitektteam. Teknologier brugt i opgaven: Azure.
+
+### Kommunalt it-fællesskab (Offentlig sektor)
+I godt to år fra januar 2023 til marts 2025 var Testkonsulent 042 it-arkitekt for etableringen af en fælleskommunal selvbetjenings- og integrationsplatform i Azure. Formålet var at samle borgerrettede indberetningsløsninger fra en række medlemskommuner på et fælles teknisk fundament for at sænke driftsomkostningerne og give kommunerne en mere ensartet sagsgang.
+
+I den daglige arkitektrolle designede vedkommende den overordnede platformarkitektur i Azure med tydelig adskillelse mellem de enkelte kommuners data, fælles snitflader mod nationale registre og ensartede mønstre for overvågning og fejlhåndtering. Testkonsulent 042 tegnede løsningen på både overordnet og detaljeret niveau, ledede ugentlige arkitekturafklaringer med eksterne leverandører og fastlagde de tekniske krav i udbudsmaterialet for delkomponenter. Vedkommende gennemførte løbende arkitekturreviews af leverancerne, identificerede risici i samspillet mellem ældre kommunale fagsystemer og den nye løsning og foreslog konkrete overgangsarkitekturer, så kommunerne kunne tilslutte sig i etaper uden afbrydelse af borgerbetjeningen. Resultatet blev en fuldt idriftsat platform i Azure, hvor de første ti kommuner gik i drift til planlagt tid og med et dokumenteret referencegrundlag for de efterfølgende udrulninger. Teknologier brugt i opgaven: Azure.
+
+### Statslig register- og udbetalingsmyndighed (Offentlig sektor)
+Fra august 2021 til december 2022 varetog Testkonsulent 042 rollen som løsningsarkitekt på myndighedens centrale udbetalings- og beregningsplatform på z/OS. Baggrunden var nye lovkrav om hyppigere genberegninger og tættere kontrol af udbetalingsgrundlaget, hvilket krævede en væsentlig tilpasning af kernesystemernes opbygning uden at gå på kompromis med stabiliteten i de månedlige masseudbetalinger.
+
+Testkonsulent 042 var arkitekt for det reviderede løsningsdesign på tværs af online-transaktioner i CICS, forretningslogik i COBOL og de omfattende natlige kørselsforløb styret gennem JCL på z/OS. Vedkommende tegnede de opdaterede dataflow, fastlagde snitfladerne mellem nye kontrolmoduler og eksisterende beregningsprogrammer i COBOL og definerede tidsmæssige afhængigheder og genstartspunkter i JCL-kæderne, så fejl kunne håndteres uden at forsinke udbetalingerne. Desuden indgik vedkommende i arkitekturgodkendelser med driftsleverandøren, kvalitetssikrede tekniske specifikationer fra udviklingsholdene og sikrede fuld sammenhæng mellem lovtekstens beregningsregler og den dokumenterede systemarkitektur. Løsningen gik i produktion før den lovbestemte skæringsdato, og myndighedens drifts- og arkitekturgruppe overtog et gennemarbejdet sæt arkitekturtegninger og afhængighedskort. Teknologier brugt i opgaven: z/OS, CICS, COBOL, JCL.
+
+### Tværoffentligt borgerservice- og beregningscenter (Offentlig sektor)
+I perioden fra marts 2020 til juli 2021 arbejdede Testkonsulent 042 som it-arkitekt på et program, der skulle adskille tunge beregningsprocesser fra brugervendte forespørgsler i centrets centrale forvaltningssystemer. Baggrunden var voksende datamængder og længere svartider for sagsbehandlerne i spidsbelastningsperioder, hvilket truede de fastsatte servicemål.
+
+Vedkommende designede en ny strukturel opdeling af løsningen på z/OS, hvor brugervendte opslag i CICS blev afkoblet fra de mest ressourcekrævende batchberegninger i COBOL og JCL. Testkonsulent 042 kortlagde eksisterende flaskehalse i transaktionsflowet, fastlagde tydelige grænser for hvilke funktioner der skulle afvikles synkront i CICS og hvilke der hørte hjemme i planlagte JCL-kørsler, og tegnede nye grænseflader mellem modulerne. Arbejdet indebar tæt dialog med både fagkonsulenter, forvaltningsledelse og driftsarkitekter for at afveje krav til opdateringshastighed mod stabil drift og forudsigelige kørselsvinduer. Efter indførelsen af den nye arkitektur faldt sagsbehandlernes svartider mærkbart i spidsbelastningstimerne, og natkørslerne holdt sig sikkert inden for det aftalte tidsrum. Teknologier brugt i opgaven: z/OS, CICS, COBOL, JCL.
+
+### Statslig forvaltningsmyndighed (Offentlig sektor)
+Fra januar 2019 til februar 2020 var Testkonsulent 042 løsningsarkitekt i et tværgående oprydnings- og dokumentationsinitiativ på myndighedens eksisterende stormaskineløsning på z/OS. Myndigheden stod foran et kommende leverandørskifte og havde brug for et samlet og retvisende arkitekturoverblik over sine forretningskritiske applikationer, før udbuddet kunne gennemføres.
+
+I opgaven kortlagde og tegnede vedkommende den samlede applikations- og integrationsarkitektur for myndighedens centrale programmer i COBOL, brugertransaktioner i CICS og driftskæder i JCL på z/OS. Testkonsulent 042 fastlagde en ensartet arkitekturstandard til beskrivelse af moduler, dataafhængigheder og snitflader mod eksterne offentlige parter, gennemførte strukturerede workshops med erfarne fag- og driftsmedarbejdere for at fastholde kritisk systemviden og udarbejdede de tekniske bilag til udbudsgrundlaget. Arbejdet skabte et klart og verificeret arkitekturfundament, som gjorde myndigheden i stand til at gennemføre leverandørskiftet med reduceret risiko og bedre styring af fremtidige ændringer. Teknologier brugt i opgaven: z/OS, CICS, COBOL, JCL.
+
+---
+
+## Uddannelse, certificeringer og formelle forhold
+
+Testkonsulent 042 er uddannet kandidat i datalogi (cand.scient.) fra et dansk universitet, afsluttet i 2018. Derudover har vedkommende gennemført TOGAF-certificering inden for enterprise- og løsningsarkitektur, kursus i PRINCE2 til styring af komplekse offentlige projekter samt efteruddannelse i agil leverance og fællesoffentlige arkitekturprincipper.
+
+Sprogfærdighederne omfatter dansk på modersmålsniveau i skrift og tale samt flydende engelsk på professionelt forretnings- og dokumentationsniveau, herunder erfaring med internationale leverandørsamarbejder. Konsulenten har en aktiv og gyldig sikkerhedsgodkendelse til arbejde med følsomme offentlige systemer.

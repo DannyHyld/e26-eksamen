@@ -1,19 +1,147 @@
-Testkonsulent 074
-Mail: konsulent074@example.com | Telefon: +45 00 00 00 74 | Adresse: Testvej 74, 0000 Testby
+CURRICULUM VITAE
 
-PROJEKTLEDERPROFIL
-Testkonsulent 074 har ni års erfaring som it-projektleder i banksektoren. Styrken ligger i sikker fremdriftsstyring, budgetansvar, interessenthåndtering og klar kommunikation mellem forretningsledelse, risikofunktioner og tekniske leveranceteams. Rollen er entydigt projekt- og programledelse, ikke teknisk udvikling.
+Navn: Testkonsulent 074
+E-mail: konsulent074@example.com
+Telefon: +45 00 00 00 74
+Adresse: Testvej 74, 0000 Testby
+Rolle: Senior it-projektleder (banksektoren)
+Status: Aktiv freelancekonsulent
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-UDVALGTE BANKPROJEKTER
-Dataplatform til risikorapportering
-Ledte et tværfagligt projektteam bestående af specialister og forretningsrepræsentanter i en større bank. Var ansvarlig for tidsplan, økonomi, risikostyring og leverancekoordinering for initiativer, der omfattede fem års projektledelseserfaring på tværs af Spark-leverancer og fire års styring af løsninger baseret på SQL.
 
-Modernisering af rapporteringsgrundlag
-Styrede implementering, interessentafstemning og gevinstrealisering på dataprojekter i banksektoren, herunder tre års projektledelseserfaring med leverancer baseret på dbt samt koordinering mod eksisterende Spark- og SQL-spor. Testkonsulent 074 sikrede faste styregrupperapporteringer, afklaring af afhængigheder og godkendte overdragelser til drift.
+LEDELSESPROFIL
 
-METODER OG CERTIFICERINGER
-Certificeret i PRINCE2 og SAFe samt kurser i forandringsledelse og leverandørstyring.
+Testkonsulent 074 er en rutineret it-projektleder med 9 års målrettet erfaring fra bank- og finanssektoren. Specialet er at styre komplekse dataprojekter, regulatoriske programmer og forretningskritiske leverancer sikkert i mål, hvor både tidsplaner, budgetter, myndighedskrav og organisatorisk forankring skal hænge sammen.
 
-SPROG OG GODKENDELSER
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Gennem de seneste 5 år har projekterne i høj grad været teknologisk båret af Spark (5 år), SQL (4 år) og dbt (3 år). Det skal dog understreges helt tydeligt, at Testkonsulent 074 udelukkende arbejder i rollen som projektleder og styringsansvarlig. Konsulenten har aldrig selv kodet, skrevet SQL-forespørgsler, bygget modeller i dbt eller programmeret i Spark. Styrken ligger i at forstå sammenhængen, afhængighederne og risiciene i leverancer baseret på Spark, SQL og dbt godt nok til at stille skarpe ledelsesspørgsmål, fjerne blokeringer for de tekniske teams og oversætte fremdrift og risici til et klart beslutningsgrundlag for styregrupper og direktion.
+
+I samarbejdet er Testkonsulent 074 struktureret, lyttende og fast i sin styring. Konsulenten skaber ro omkring udviklingsteams, forretningsanalytikere og dataansvarlige ved at holde fast i en tydelig ansvarsfordeling, realistiske milepæle og rettidig eskalering. Når projekter kommer under pres fra stramme indberetningsfrister eller uventede afhængigheder, prioriterer konsulenten hårdt sammen med projektejeren, så kerneleverancen når i mål uden at brænde teamet ud.
+
+
+STYRINGS- OG DOMÆNEKOMPETENCER
+
+* Projekt- og programledelse i banksektoren: 9 år med ansvar for tidsplan, økonomi, risikostyring, leverandørstyring og styregrupperapportering.
+* Ledelse af dataleverancer baseret på Spark: 5 års projektledelseserfaring med styring af teams og afhængigheder i Spark-projekter (udelukkende ledelse og styring, ingen egen kodning).
+* Ledelse af leverancer baseret på SQL: 4 års projektledelseserfaring med styring af datakvalitet, testforløb og leverancer bygget i SQL (udelukkende ledelse og styring, ingen egen kodning).
+* Ledelse af leverancer baseret på dbt: 3 års projektledelseserfaring med koordinering af transformations- og rapporteringsprojekter i dbt (udelukkende ledelse og styring, ingen egen kodning).
+* Governance og compliance i finansielle virksomheder: Styregruppeledelse, budgetansvar, risikolog, forandringsledelse og overdragelse til drift.
+
+
+PROJEKTHISTORIK I BANKSEKTOREN
+
+Foråret 2025 til december 2026
+Kunde: Større dansk detailbank (bank)
+Rolle: Senior it-projektleder
+Mandat og budget: Ansvarlig for 18 projektdeltagere fordelt på to tekniske leveranceteams og forretningsrepræsentanter samt et samlet budget på et tocifret millionbeløb.
+
+Forretningsmæssig baggrund: Banken skulle modernisere hele sit datagrundlag til kreditrisiko- og myndighedsrapportering. Den tekniske løsning blev bygget af bankens specialister i Spark, SQL og dbt, og behovet var en fast projektledelse, der kunne binde forretning, risikostyring og it sammen under skarpe tidsfrister.
+
+Projektledelsesansvar:
+* Ledte det samlede leveranceforløb for de tekniske teams, der udviklede datapipelines i Spark, udtræk i SQL og transformationslag i dbt, uden selv at udføre kodning eller teknisk udvikling.
+* Havde det fulde budgetansvar, udarbejdede månedlige økonomiprognoser og styrede ressourceallokering mellem interne ansatte og eksterne konsulenter.
+* Styrede ugentlige fremdriftsmøder, afhængighedstavler og risikolog med fokus på afstemninger mellem Spark-kørsler, SQL-kontroller og dbt-leverancer.
+* Koordinerede brugeraccepttest sammen med bankens kredit- og finansafdeling og sikrede formel godkendelse før idriftsættelse.
+* Rapporterede direkte til styregruppen, forberedte beslutningsoplæg om ændringsønsker og håndterede prioriteringer ved skærpede myndighedskrav.
+
+Resultat og overdragelse: Første og anden fase gik i produktion til aftalt tid og inden for budget. Driftsorganisationen overtog de færdige Spark-, SQL- og dbt-leverancer med aftalte servicemål og klar ansvarsfordeling.
+Teknologier i projektet (udelukkende ledet og styret): Spark, SQL, dbt.
+
+
+Slutningen af 2023 til foråret 2025
+Kunde: Nordisk finanskoncern (bank)
+Rolle: Projektleder
+Mandat og budget: Ledelse af et tværgående projektteam på 12 personer med fuldt tidsplans- og økonomi-ansvar.
+
+Forretningsmæssig baggrund: Koncernen etablerede en fælles platform for likviditetsopfølgning på tværs af flere forretningsområder. De tekniske hold opbyggede tung databehandling i Spark, forretningsmodeller i dbt og kontroludtræk i SQL.
+
+Projektledelsesansvar:
+* Var ansvarlig for projektplan, milepæle, omfangsstyring og leverancekoordinering for de udviklere og specialister, som arbejdede i Spark, SQL og dbt.
+* Styrede samarbejdet mellem forretningsejere, compliance og de tekniske teams, så krav til datakvalitet blev oversat til klare leverancepakker, mens al teknisk udformning i dbt, SQL og Spark forblev hos specialisterne.
+* Koordinerede leverandørkontrakter, bemanding og onboarding af nye ressourcer undervejs i projektet.
+* Ledte løbende risikogenngange og fjernede organisatoriske flaskehalse omkring dataadgang og godkendelser.
+* Planlagde og styrede overgangen til daglig drift, herunder undervisning af forretningsbrugere.
+
+Resultat og overdragelse: Platformen blev taget i brug efter planen og gav koncernens finansafdeling dagligt overblik frem for ugentlige manuelle rapporter.
+Teknologier i projektet (udelukkende ledet og styret): Spark, SQL, dbt.
+
+
+Slutningen af 2022 til slutningen af 2023
+Kunde: Dansk realkredit- og bankkoncern (bank)
+Rolle: It-projektleder
+Mandat og budget: Ansvarlig for projektstyring, interessenter og budgetopfølgning i et tværfagligt team på 10 personer.
+
+Forretningsmæssig baggrund: Efter en intern revision skulle koncernen styrke datakvaliteten og sporbarheden i sin porteføljeovervågning. Det tekniske team implementerede nye datastrømme i Spark og kontrolregler i SQL.
+
+Projektledelsesansvar:
+* Ledte projektet fra opstart til lukning og styrede alle leverancer i det spor, hvor udviklingsteamet byggede løsninger i Spark og SQL.
+* Havde ansvar for styregruppemøder, statusrapportering, ændringshåndtering og løbende budgetstyring.
+* Koordinerede testplaner og afstemningsforløb mellem forretningens dataejere og de tekniske specialister, der håndterede Spark og SQL.
+* Fulgte op på revisionsbemærkninger og dokumenterede fremdriften over for intern revision og ledelse.
+
+Resultat og overdragelse: Samtlige revisionspunkter blev lukket til tiden, og projektet blev afsluttet under budget med fuld forankring i forretningen.
+Teknologier i projektet (udelukkende ledet og styret): Spark, SQL.
+
+
+Slutningen af 2021 til slutningen af 2022
+Kunde: Regional erhvervsbank (bank)
+Rolle: Projektleder
+Mandat og budget: Projektledelse af 8 personer samt styring af ekstern leverandør.
+
+Forretningsmæssig baggrund: Banken igangsatte første etape af en ny dataplatform til erhvervsrisiko, hvor kernen blev opbygget af et teknisk hold i Spark.
+
+Projektledelsesansvar:
+* Ledte opstartsfasen, udarbejdede projektgrundlag, interessentanalyse og detaljeret faseplan for leverancerne i Spark.
+* Styrede eksterne leverandører på tid, økonomi og kvalitet og sikrede fremdrift uden selv at deltage i teknisk programmering i Spark.
+* Koordinerede workshops mellem kreditafdeling, risikoafdeling og det tekniske team for at afklare prioriteter og leveranceomfang.
+* Havde ansvar for månedlig budgetrapportering og håndtering af risici i styregruppen.
+
+Resultat og overdragelse: Første etape leverede et godkendt fundament til videre udbygning, og bankens interne ledelse fik fuld gennemsigtighed i økonomi og afhængigheder.
+Teknologier i projektet (udelukkende ledet og styret): Spark.
+
+
+2019 til slutningen af 2021
+Kunde: Nordisk investeringsbank (bank)
+Rolle: Projektleder
+Mandat og budget: Ledelse af forretnings- og it-projekt med 14 deltagere på tværs af to lande.
+
+Forretningsmæssig baggrund: Banken strømlinede sine processer for kundekendskab, dokumentindsamling og regulatorisk opfølgning for at nedbringe sagsbehandlingstiden for erhvervskunder.
+
+Projektledelsesansvar:
+* Ledte tre delprojekter på tværs af compliance, forretning og it og koordinerede fælles milepæle og afhængigheder.
+* Havde budgetansvar, gennemførte løbende ressourceplanlægning og sikrede beslutninger i en bredt sammensat styregruppe.
+* Styrede udrulningsplan, træning af medarbejdere og opfølgning på gevinstrealisering efter idriftsættelse.
+* Koordinerede samarbejdet med eksterne rådgivere og sikrede klar ansvarsfordeling mellem forretning og it.
+
+Resultat og overdragelse: Gennemløbstiden ved oprettelse af nye erhvervskunder blev reduceret markant, og de nye arbejdsgange blev forankret på tværs af begge lande.
+
+
+Slutningen af 2017 til 2019
+Kunde: Større dansk pengeinstitut (bank)
+Rolle: Projektleder
+Mandat og budget: Fastansat projektleder med ansvar for interne udviklings- og procesprojekter i kreditområdet.
+
+Forretningsmæssig baggrund: Pengeinstituttet samlede interne arbejdsgange for kreditbevillinger, dokumentkontrol og ledelsesrapportering i et mere ensartet forløb.
+
+Projektledelsesansvar:
+* Styrede tidsplaner, opgavelister og leveranceopfølgning i tæt samarbejde med filialledere, kreditchefer og it-afdelingen.
+* Ledte ugentlige projektmøder, testkoordinering og forberedelse af udrulning til rådgivere.
+* Udarbejdede beslutningsoplæg, risikovurderinger og overdragelsesplaner ved afslutning af hver leverance.
+* Koordinerede fejlopfølgning i indkøringsperioden efter produktionssætning.
+
+Resultat og overdragelse: Projekterne blev leveret stabilt og gav en mærkbar forenkling af hverdagen i rådgivningsenhederne.
+
+
+UDDANNELSE OG CERTIFICERINGER
+
+* Cand.merc. i strategi og organisation, Dansk Handelshøjskole (2017)
+* PRINCE2 Practitioner (2019)
+* SAFe Agilist (2022)
+* Certificeret Scrum Master (2020)
+* Kursus i risikostyring og governance i den finansielle sektor (2021)
+
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+* Sprog: Dansk på modersmålsniveau samt engelsk på højt forretningsniveau i både skrift og tale.
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

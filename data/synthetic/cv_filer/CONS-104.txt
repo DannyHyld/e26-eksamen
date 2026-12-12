@@ -1,21 +1,132 @@
-Testkonsulent 104
-Mail: konsulent104@example.com
-Telefon: +45 00 00 01 04
-Adresse: Testvej 104, 0000 Testby
+# CV: Testkonsulent 104
 
-ERFARINGSNOTATER FRA BANKSEKTOREN (15 ÅR SOM UDVIKLER, 2011 TIL 2026)
+**Kontakt:** Testkonsulent 104 | Testvej 104, 0000 Testby | +45 00 00 01 04 | konsulent104@example.com
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse
 
-Kernebank og transaktionsbehandling, 2014 til 2026
-Gennem tolv år har Testkonsulent 104 programmeret, vedligeholdt og fejlrettet forretningskritiske online-transaktioner i CICS hos en større dansk bank. Som erfaren systemudvikler deltog vedkommende løbende i styregruppemøder og afstemte prioriteringer med produktansvarlige, mens hovedparten af arbejdsugen gik med at skrive ny funktionalitet, optimere svartider og rette produktionsfejl tæt på driften.
+---
 
-Batchafvikling og natkørsler, 2013 til 2026
-I tretten år har arbejdet omfattet at skrive, tilpasse og vedligeholde omfattende jobstrømme i JCL til betalinger, afstemninger og månedsluk. Testkonsulent 104 fejlrettede kritiske afbrud under natkørsler, skrev hjælperutiner til testmiljøer og koordinerede frigivelser med bankens driftsafdeling efter ITIL-processer.
+## Faglig og personlig profil
 
-Platformsopgraderinger og driftstilpasning, 2015 til 2026
-Over elleve år har vedkommende udviklet, tilpasset og vedligeholdt kernekomponenter på z/OS. Opgaverne dækkede konvertering af eksisterende programmer ved versionsskift, fejlretning af hukommelses- og kørselsfejl samt teknisk sparring med yngre udviklere i Scrum-teams.
+Testkonsulent 104 er senior systemudvikler med 15 års sammenhængende udviklingserfaring fra den danske og nordiske banksektor. Hovedarbejdet har hele karrieren været praktisk kodning, vedligeholdelse, ydeevneoptimering og fejlretning i bankernes centrale transaktions- og batchsystemer med 13 års erfaring i JCL, 12 års erfaring i CICS og 11 års erfaring i z/OS. Det er kodekvalitet, stabil drift og gennemtestede løsninger, der driver arbejdet i hverdagen.
 
-Indledende bankopgaver, 2011 til 2013
-Startede som udvikler i banksektoren med vedligeholdelse af eksisterende afregningsmoduler, enhedstest og dokumentation af ændringer i tæt samarbejde med forretningen.
+Som erfaren udvikler bliver Testkonsulent 104 jævnligt inviteret med ind i afklaringsfora og har i flere større bankprojekter deltaget i styregruppemøder for at give tekniske vurderinger af driftsrisici, afhængigheder og realistiske leverancetidspunkter. Rollen har dog altid været den kodende specialists, ikke projektlederens. I samarbejdet er vedkommende saglig, grundig og direkte. Kolleger og forretningsrepræsentanter sætter pris på evnen til at omsætte komplekse tekniske problemstillinger i z/OS, CICS og JCL til et klart sprog på både dansk og engelsk, også når der opstår kritiske fejl i natkørsler eller travle produktionsvinduer.
 
-FORMELLE OPLYSNINGER
-Uddannet datamatiker med efterfølgende kurser i agil leverance og finansiel regulering. Behersker dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.
+---
+
+## Erfaring og kundeprojekter
+
+### Senior systemudvikler, Større dansk detailbank (bank)
+**Periode:** Foråret 2024 til december 2026 (2,5 år)
+**Anvendte teknologier:** CICS, z/OS, JCL
+
+Banken gennemførte en omfattende opdatering af sine centrale betalings- og kontotransaktioner for at håndtere højere spidsbelastninger og kortere afviklingsvinduer om natten. Testkonsulent 104 indgik som nøgleudvikler i kernetemaet på bankens centrale platform.
+
+* Udviklede og programmerede nye online-transaktionsprogrammer i CICS til behandling af realtidsbetalinger og saldoopdateringer.
+* Skrev, optimerede og vedligeholdt komplekse batchkørsler i JCL, så natlige afstemninger og bogføringer afsluttede sikkert inden bankens åbningstid.
+* Fejlrettede driftskritiske hændelser i z/OS-miljøet gennem grundig gennemgang af joblogs, dumps og transaktionsspor.
+* Gennemførte kodegennemgange for andre udviklere i teamet og bidrog til ensartede kodestandarder for CICS og JCL.
+* Deltog i styregruppemøder hver måned som teknisk udviklingsrepræsentant for at fremlægge status på kodning, testfund og driftsrisici, mens den daglige opgave forblev udvikling og fejlretning.
+* Overdrog færdigtestede programmer, afviklingsplaner og kørselsdokumentation til bankens driftsgruppe.
+
+**Resultat:** Transaktionsgennemstrømningen i CICS steg markant under spidsbelastning, og det samlede natlige afviklingsvindue i JCL under z/OS blev forkortet med over en time.
+
+### Systemudvikler, Nordisk bankkoncern (bank)
+**Periode:** Efteråret 2021 til foråret 2024 (2,5 år)
+**Anvendte teknologier:** CICS, z/OS, JCL
+
+Koncernen konsoliderede betalings- og kontobehandling fra to nordiske forretningsenheder ind på en fælles kerneplatform. Udviklingsopgaven krævede omfattende tilpasninger af eksisterende transaktions- og batchprogrammer med stramme krav til nul fejl ved selve skiftedagen.
+
+* Programmerede tilpasninger og nye moduler i CICS til håndtering af tværgående valuta- og kontoregler.
+* Skrev og vedligeholdt JCL-jobs til konvertering, datakontrol og afstemning mellem gamle og nye kontostrukturer på z/OS.
+* Udviklede automatiserede testkørsler i JCL, så gentagne generalprøver af datamigreringen kunne afvikles ensartet på z/OS.
+* Fejlrettede ydeevneproblemer og låsekonflikter i CICS efter belastningstest sammen med testspecialister fra de nordiske lande.
+* Deltog i styregruppemøder op mod de større migreringsmilepæle for at redegøre for tekniske løsninger og restfejl, mens hovedarbejdet foregik direkte i koden.
+* Dokumenterede programændringer og hjalp med stabilisering i de første måneder efter produktionssætning.
+
+**Resultat:** Konsolideringen blev gennemført i planlagt weekendvindue uden datatab, og alle efterfølgende natkørsler i JCL og transaktioner i CICS kørte stabilt på z/OS.
+
+### Senior udvikler, Dansk bank- og realkreditinstitut (bank)
+**Periode:** Efteråret 2019 til efteråret 2021 (2 år)
+**Anvendte teknologier:** CICS, z/OS, JCL
+
+Instituttet skulle udvide sin løsning til låneadministration og løbende rentetilpasning som følge af nye regulatoriske krav til kundeoversigter og bogføringsspor.
+
+* Udviklede nye online-rutiner og skærmtransaktioner i CICS til brug for rådgivere og backoffice-medarbejdere.
+* Skrev og rettede batchprogrammer og afviklingskæder i JCL til kvartalsvise og årlige rente- og gebyrkørsler på z/OS.
+* Vedligeholdt og fejlrettede eksisterende kerneprogrammer på z/OS med fokus på stabil hukommelsesudnyttelse og forudsigelige svartider.
+* Samarbejdede tæt med forretningsanalytikere om præcise beregningsregler og verificerede resultaterne gennem system- og regressionstest.
+* Overdrog løsningen til vedligeholdelsesteamet med opdaterede driftsvejledninger og fejlhåndteringsprocedurer.
+
+**Resultat:** De nye beregnings- og bogføringsrutiner i CICS, JCL og z/OS gik i drift til tiden og bestod ekstern revision uden anmærkninger.
+
+### Systemudvikler, Fælles datacentral for danske pengeinstitutter (bank)
+**Periode:** Efteråret 2017 til efteråret 2019 (2 år)
+**Anvendte teknologier:** CICS, z/OS, JCL
+
+Datacentralen leverede kernebanksystemer til en lang række danske pengeinstitutter og havde brug for en erfaren udvikler til både nyudvikling og kritisk fejlretning på kerneområdet for konto- og kortafregning.
+
+* Programmerede nye transaktioner og grænsefladekomponenter i CICS til daglig afregning på tværs af tilsluttede banker.
+* Vedligeholdt og optimerede store batchkæder i JCL under z/OS, hvor stabilitet og overholdelse af stramme afregningsfrister var afgørende.
+* Indgik i teknisk fejlfinding ved produktionshændelser og skrev varige rettelser til rodårsager i CICS og JCL.
+* Deltog i styregruppemøder ved større halvårlige frigivelser for at besvare tekniske spørgsmål om kodeændringer og ydeevne, samtidig med at hverdagen udelukkende var dedikeret til udvikling og vedligeholdelse.
+* Støttede yngre udviklere med sparring om fejlfinding og bedste praksis i z/OS.
+
+**Resultat:** Antallet af genkørsler i de månedlige afregningskørsler blev reduceret væsentligt, og svartiderne i centrale CICS-transaktioner blev stabiliseret.
+
+### Udvikler, Mellemstor dansk erhvervsbank (bank)
+**Periode:** Efteråret 2015 til efteråret 2017 (2 år)
+**Anvendte teknologier:** CICS, z/OS, JCL
+
+Erhvervsbanken moderniserede sine interne kredit- og engagementsmoduler for at give erhvervsrådgivere hurtigere adgang til opdaterede limiter og sikkerhedsstillelser.
+
+* Udviklede og tilpassede online-moduler i CICS samt tilhørende opdateringsrutiner på z/OS.
+* Skrev nye JCL-afviklinger til daglig sammenstilling af kreditdata og opdatering af kontrolrapporter.
+* Gennemførte enheds- og integrationstest samt rettede fejl fundet under brugeraccepttest.
+* Hjalp med overdragelse og dokumentation til bankens interne it-afdeling.
+
+**Resultat:** Rådgiverne fik opdaterede engagementsdata hver morgen uden manuelle mellemregninger, og løsningen i CICS, z/OS og JCL kørte problemfrit i driften.
+
+### Systemudvikler, Landsdækkende pengeinstitut (bank)
+**Periode:** Efteråret 2014 til efteråret 2015 (1 år)
+**Anvendte teknologier:** CICS, JCL
+
+Pengeinstituttet gennemførte en opdatering af sine kunde- og gebyrberegningsmoduler, hvor både online-forespørgsler og månedlige batchkørsler skulle tilpasses nye produktpakker.
+
+* Kodede ændringer og fejlrettelser i eksisterende CICS-transaktioner til gebyroversigter og kontostatus.
+* Skrev og rettede JCL-jobs til månedlig opkrævning, kontroludskrifter og fejlopfølgning.
+* Udførte testkørsler sammen med forretningen og sikrede stabil idriftsættelse af de opdaterede moduler.
+
+**Resultat:** De nye produktpakker blev indført rettidigt og uden fejl i månedens kundeafregninger.
+
+### Udvikler, Dansk investerings- og depotbank (bank)
+**Periode:** Efteråret 2013 til efteråret 2014 (1 år)
+**Anvendt teknologi:** JCL
+
+Bankens værdipapir- og depotafdeling oplevede gentagne forsinkelser i afstemningskørsler ved månedsskifter og havde brug for oprydning og videreudvikling af batchopsætningen.
+
+* Skrev nye JCL-kørsler og ryddede op i forældede jobafhængigheder for at gøre natkørslerne hurtigere og lettere at overvåge.
+* Fejlrettede afbrudte batchkørsler og etablerede tydeligere fejlkoder samt genstartspunkter i JCL.
+* Dokumenterede hele afviklingskæden til gavn for både drift og udvikling.
+
+**Resultat:** Afstemningskørslerne ved månedsskifter blev både hurtigere og mere pålidelige med markant færre manuelle indgreb.
+
+### Udvikler, Regionalt pengeinstitut (bank)
+**Periode:** Slutningen af 2011 til efteråret 2013 (2 år)
+**Anvendt teknologi:** Bankens interne kerne- og rapporteringsplatform
+
+I starten af karrieren indgik Testkonsulent 104 i et fast udviklingsteam, der vedligeholdt og udbyggede pengeinstituttets interne kontorapportering og kontrolrutiner.
+
+* Udviklede mindre rapporterings- og afstemningsfunktioner på baggrund af krav fra økonomi- og complianceafdelingen.
+* Fejlrettede eksisterende programmoduler, gennemførte test og udarbejdede teknisk dokumentation for egne ændringer.
+
+**Resultat:** Skabte et solidt fundament i bankdomænet og leverede stabile forbedringer til afdelingens faste månedlige rutiner.
+
+---
+
+## Uddannelse, kurser og praktiske forhold
+
+* **Datamatiker**, dansk erhvervsakademi (2011).
+* **Efteruddannelse og kurser:** Løbende interne og eksterne fagkurser i agil udvikling, Scrum, systematisk test samt driftsstabilitet i banksektoren.
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale).
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt.

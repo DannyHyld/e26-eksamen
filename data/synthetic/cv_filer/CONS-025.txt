@@ -1,21 +1,123 @@
-Testkonsulent 025
-konsulent025@example.com | +45 00 00 00 25 | Testvej 25, 0000 Testby
+# Testkonsulent 025
+Data- og løsningsarkitekt med speciale i detailhandel
 
-FAKTA
-Rolle: Løsningsarkitekt (otte års erfaring, 2018 til 2026)
+E-mail: konsulent025@example.com | Telefon: +45 00 00 00 25 | Adresse: Testvej 25, 0000 Testby
+Status: Aktiv konsulent (opdateret december 2026)
+Sprog: Dansk og engelsk (flydende i både skrift og tale)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
+
+## Personlig og faglig profil
+
+Testkonsulent 025 er en forretningsorienteret data- og løsningsarkitekt med otte års målrettet erfaring fra nordisk og dansk detailhandel. Profilen kombinerer stærk teknisk arkitekturforståelse med indgående kendskab til detailbranchens kerneprocesser: varedisponering, kampagnestyring, svindopfølgning, butiksdrift og samspillet mellem fysiske butikker og nethandel. Gennem alle otte år har konsulenten designet dataplatforme og ledelsesrapportering baseret på Python og Power BI, og gennem de seneste seks år har Spark udgjort kernen i de skalerbare databehandlingsarkitekturer, som konsulenten har tegnet til store transaktionsmængder.
+
+I samarbejdet er Testkonsulent 025 nysgerrig, lydhør og skarp til at skære ind til kernen. Detailvirksomheder arbejder med stramme marginer og hurtige sæsonskift, og profilen trives i miljøer, hvor arkitekturen skal give kategorichefer, indkøbere og butiksledere brugbare beslutningsgrundlag frem for tunge, langsomme it-forløb. Konsulenten fokuserer entydigt på arkitektur, datamodellering, designprincipper og løsningsbeskrivelser og sørger gennem tæt sparring med udviklingsteams for, at det vedtagne design bliver omsat rent og holdbart i praksis.
+
+## Faglige fokusområder
+
+Arkitektur og datamodellering:
+* Målarkitekturer og referencearkitekturer for detailvirksomheders dataplatforme (8 år)
+* Design af skalerbare databehandlingsforløb og store transaktionsmodeller med Spark (6 år)
+* Arkitekturdesign for analytiske beregningsmoduler, prognoser og datakvalitet i Python (8 år)
+
+Rapportering og forretningsindsigt:
+* Design af semantiske datamodeller, nøgletalsdefinitioner og selvbetjeningsarkitektur i Power BI (8 år)
+* Harmonisering af salgs-, lager-, indkøbs- og kampagnedata på tværs af fysiske butikker og nethandel
+
+Leverance og samarbejde:
+* Workshopfacilitering med indkøb, kategori, økonomi og it-ledelse
+* Arkitekturstyring, designgennemgange og struktureret overdragelse til interne teams
+
+## Udvalgte kundeprojekter i detailhandlen
+
+### Landsdækkende dansk dagligvarekoncern
+Periode: Siden foråret 2025 til december 2026 (igangværende)
 Branche: Detailhandel
-Sprog: Dansk og engelsk
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+Rolle: Ledende data- og løsningsarkitekt
 
-ARKITEKTUR I DETAILHANDLEN
-Testkonsulent 025 har gennem otte år i detailbranchen været arkitekt for datadrevne løsninger til varestyring, prissætning og salgsopfølgning. Samarbejdet har spændt fra indkøbsafdelinger og butikschefer til udviklingsteams, hvor opgaven har været at fastlægge en sammenhængende teknisk retning og sikre skalerbare leverancer.
+Baggrund: Dagligvarekoncernen ønskede at samle data fra flere hundrede butikker for at give både kædeledelse og butikschefer et hurtigere og mere præcist billede af dækningsbidrag, varetilgængelighed og madspild.
 
-UDVALGTE OPGAVER
-Nordisk detailkæde, 2020 til 2026
-Tegnede løsningen for koncernens fælles analyseplatform baseret på Spark, Python og Power BI. Fastlagde datamodeller, arkitekturprincipper og integrationsmønstre på tværs af butikker og onlinehandel. Herigennem opnåede Testkonsulent 025 seks års arkitekturerfaring med Spark samt fortsat fordybelse i Python og Power BI.
+Design og ansvar:
+* Tegnede den samlede målarkitektur for koncernens næste generations analyse- og rapporteringsplatform.
+* Fastlagde arkitekturprincipper for storskala behandling af daglige kasseboner og lagerbevægelser ved brug af Spark.
+* Designede strukturen for prognose- og svindberegningskomponenter baseret på Python, herunder klare snitflader mellem rådata og forretningsmodeller.
+* Var arkitekt for et fælles, stramt styret semantisk lag i Power BI, så nøgletal for bruttoavance, kampagneeffekt og svind blev opgjort ens på tværs af alle kæder.
+* Sparrede løbende med koncernens interne udviklingsteams og afholdt månedlige arkitekturgennemgange for at fastholde kvaliteten i udbygningen.
 
-Dansk dagligvarekoncern, 2018 til 2020
-Designede de første fælles rapporterings- og prognoseløsninger med Python og Power BI, som samlet giver otte års erfaring med begge teknologier frem til 2026. Var arkitekt for overgangen fra manuelle opgørelser til ensartede forretningsrapporter til ledelsen.
+Resultat: De første forretningsområder er sat i drift med markant hurtigere opdatering af daglige salgstallene og ensartede nøgletal mellem økonomi og drift.
+Anvendte teknologier: Python, Spark, Power BI.
 
-METODER OG EFTERUDDANNELSE
-Certificeret i TOGAF og SAFe samt træning i Scrum og agil produktudvikling. Vant til at dokumentere arkitekturvalg klart for både forretning og teknikere.
+### Nordisk detailkæde inden for bolig og indretning
+Periode: Fra efteråret 2023 til foråret 2025
+Branche: Detailhandel
+Rolle: Dataarkitekt
+
+Baggrund: Efter hurtig vækst i nethandlen manglede kæden et sammenhængende datagrundlag til styring af sortiment, lagerbinding og kampagner på tværs af flere nordiske markeder.
+
+Design og ansvar:
+* Designede en fælles nordisk datamodel, der forenede ordredata fra netbutikker med salgs- og lagerdata fra de fysiske varehuse.
+* Fastlagde designmønstre for indlæsning og aggregering af høje datamængder ved sæsonudsalg med Spark.
+* Udarbejdede designspecifikationer for automatiserede datakvalitetskontroller og sortimentsanalyser i Python.
+* Tegnede en skalerbar rapporteringsarkitektur i Power BI med klar rollebaseret opdeling mellem landechefer, indkøbere og lokale butikschefer.
+* Udarbejdede styringsprincipper for oprettelse og vedligeholdelse af nye rapporter, så spredning af modstridende tal blev bremset.
+
+Resultat: Kæden samlede hele den kommercielle rapportering på ét arkitekturgrundlag og reducerede tiden til klargøring af ugentlige sortimentsmøder væsentligt.
+Anvendte teknologier: Python, Spark, Power BI.
+
+### Større dansk nonfood- og byggemarkedskæde
+Periode: I to år fra efteråret 2021 til efteråret 2023
+Branche: Detailhandel
+Rolle: Løsningsarkitekt
+
+Baggrund: Kæden gennemførte en større opdatering af sine indkøbs- og lagerprocesser og havde brug for en arkitekt, der kunne binde de nye forretningskrav sammen med koncernens analyseplatform.
+
+Design og ansvar:
+* Var arkitekt for samlingen af indkøbs-, leverandør- og salgsdata i en samlet lagdelt platform med Spark som central behandlingsmotor.
+* Designede beregningsarkitekturen i Python til opgørelse af leveringsevne, genbestillingspunkter og sæsonudsving.
+* Fastlagde designstandarder for koncernens ledelses- og driftsrapportering i Power BI, herunder fælles dimensioner for varegrupper, butikker og kampagner.
+* Faciliterede afklaringsforløb mellem kategorichefer, logistik og it-afdelingen for at fastlægge entydige forretningsdefinitioner.
+* Overdrog færdige arkitekturtegninger, designprincipper og beslutningslog til kædens nyoprettede interne datateam.
+
+Resultat: Indkøbsafdelingen fik for første gang et samlet overblik over lagerdage og leverandørpræstationer på tværs af hele sortimentet.
+Anvendte teknologier: Python, Spark, Power BI.
+
+### Specialiseret skandinavisk detailvirksomhed inden for tekstil og livsstil
+Periode: Fra slutningen af 2020 til efteråret 2021
+Branche: Detailhandel
+Rolle: Løsningsarkitekt
+
+Baggrund: Stigende transaktionsvolumener fra både kundeklub og butiksnet gjorde den eksisterende rapporteringsløsning for langsom ved kampagnestart og årsafslutning.
+
+Design og ansvar:
+* Tegnede overgangen til en ny, skalerbar databehandlingsarkitektur med Spark til behandling af detaljerede kundeklub- og kassetransaktioner.
+* Designede samspillet mellem datapreparering i Python og de færdige analysemodeller i Power BI.
+* Fastlagde krav til opdateringsfrekvens, datakvalitet og sporbarhed for markedsførings- og salgsrapportering.
+* Gennemførte designgennemgange sammen med eksterne leverandører for at sikre ensartet implementering.
+
+Resultat: Nattens datakørsler blev afviklet stabilt inden butiksåbning selv på årets travleste handelsdage, og løsningen dannede ramme for virksomhedens videre vækst.
+Anvendte teknologier: Python, Spark, Power BI.
+
+### Dansk detailkoncern med landsdækkende butiksnet
+Periode: Fra slutningen af 2018 til slutningen af 2020
+Branche: Detailhandel
+Rolle: It- og dataarkitekt
+
+Baggrund: Koncernen ønskede at afløse lokale manuelle salgsopgørelser med en ensartet, centralt styret rapporteringsløsning til både hovedkontor og butiksledere.
+
+Design og ansvar:
+* Designede koncernens første fælles datamodel for salg, varelager og kampagneopfølgning på tværs af alle butikker.
+* Fastlagde arkitekturen for databehandling og valideringsforløb baseret på Python.
+* Var arkitekt for opbygningen af en struktureret rapporteringsløsning i Power BI til direktion, kategorichefer og regionschefer.
+* Definerede faste processer for tilføjelse af nye butikker og nøgletal samt overdragelse til intern drift.
+
+Resultat: Koncernen opnåede én fælles sandhed for daglige salgs- og avancetal på tværs af hele organisationen.
+Anvendte teknologier: Python, Power BI.
+
+## Uddannelse, certificeringer og rammevilkår
+
+* Cand.merc.dat., dansk handelshøjskole (afsluttet 2018)
+* TOGAF certificeret i virksomheds- og løsningsarkitektur
+* Certificeret i Scrum samt erfaring med SAFe og agil leverance i tværfaglige produktteams
+* Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
+
+Testkonsulent 025 er aktuelt i opgave hos kunde frem til udgangen af 2026 og står til rådighed for nye arkitekturforløb efter aftale.

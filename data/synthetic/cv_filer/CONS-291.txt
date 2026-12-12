@@ -1,18 +1,133 @@
-Testkonsulent 291
-konsulent291@example.com | +45 00 00 02 91 | Testvej 291, 0000 Testby
+TESTKONSULENT 291
+Senior it-projektleder med speciale i den offentlige sektor
 
-Projektledelsesprofil
-Testkonsulent 291 er en rolig og struktureret projektleder med lang erfaring fra den offentlige sektor. Opgaverne har omfattet komplekse drifts- og moderniseringsprojekter med mange myndighedsinteressenter, faste lovgivningsfrister og eksterne driftsleverandører.
+STAMDATA
+Navn: Testkonsulent 291
+Mail: konsulent291@example.com
+Telefon: +45 00 00 02 91
+Adresse: Testvej 291, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Erfaring fra den offentlige sektor
-Over otte år har Testkonsulent 291 ledet større tekniske leverancer og opgraderingsprojekter i offentlige styrelser:
-- Styrede og koordinerede gennem fire år projekter med fokus på driftsovergang og datamigrering omkring DB2.
-- Havde i fire år leverance- og budgetansvar for opgraderings- og stabilitetsprojekter på z/OS.
-- Ledte gennem to år et forløb om ydelsesoptimering og leverandørskifte for transaktionsmiljøer med CICS.
+LEDELSESPROFIL OG SAMARBEJDSFORM
 
-Derudover har konsulenten i to år haft rollen som projektleder for et offentligt brugerfladeprojekt baseret på Fiori. Her koordinerede Testkonsulent 291 kravindsamling med sagsbehandlere, fulgte op på milepæle og sikrede en kontrolleret idriftsættelse uden afbrydelse af den daglige borgerbetjening.
+Jeg er en rolig og handlekraftig it-projektleder med ti års samlet erfaring fra den offentlige sektor. Gennem otte år har jeg ledet komplekse drifts-, moderniserings- og myndighedsprojekter omkring samfundskritiske kerneplatforme, og de seneste to år har jeg derudover stået i spidsen for brugervendte sagsbehandlingsløsninger.
 
-Certificeringer og praktiske oplysninger
-Certificeret i PRINCE2 Practitioner, SAFe og ITIL. Vant til at udarbejde beslutningsoplæg til styregrupper og lede tværfaglige projektteams.
-Arbejdssprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Min tilgang til projektledelse bygger på tydelige aftaler, gennemsigtig risikostyring og tæt kontakt til hverdagen hos både udviklere, driftsfolk og sagsbehandlere. I offentlige projekter er der ofte mange interessenter med forskellige hensyn, lige fra lovgivning og borgerservice til økonomi og driftsstabilitet. Her skaber Testkonsulent 291 fælles fodslag ved at gøre fremdrift, afhængigheder og beslutningsbehov lette at forstå for både styregrupper og leveranceteams. Jeg trives med budgetansvar, leverandørstyring og faste milepæle, og jeg er vant til at arbejde i både klassiske og agile styringsmodeller.
+
+FAGLIGT OVERBLIK
+
+- Projektledelse i den offentlige sektor: 10 år samlet (8 år inden for offentlige kernesystemer og driftsprojekter samt 2 år inden for moderne brugerfladeprojekter)
+- Erfaring med styring af teknologitunge leverancer: DB2 (4 år), z/OS (4 år), CICS (2 år) og Fiori (2 år)
+- Spidskompetencer: Program- og projektledelse, budget- og økonomistyring, leverandørstyring, interessenthåndtering, risikostyring og sikker overdragelse til drift
+
+PROJEKT- OG ANSÆTTELSESHISTORIK (NYESTE ØVERST)
+
+Statslig styrelse (Offentlig sektor)
+Januar 2025 til december 2026 (2 år) | It-projektleder
+
+Forretningsmæssig baggrund: Styrelsen skulle samle sagsbehandling, godkendelsesflows og borgerhenvendelser på tværs af flere regionale kontorer i en mere ensartet og tilgængelig brugerflade for at nedbringe sagsbehandlingstiden og reducere fejlindtastninger.
+
+Ansvar og daglige opgaver:
+- Ledte projektet fra opstart og kravspecificering til fuld udrulning på tværs af styrelsens afdelinger med et tværfagligt team på femten personer.
+- Havde budgetansvar for hele leverancen og gennemførte månedlig økonomiopfølgning, prognoser og ændringshåndtering over for styregruppen.
+- Styrede samarbejdet med både interne produktejere og eksterne leverandører, der leverede de nye brugerflader bygget i Fiori.
+- Koordinerede brugertests, tilgængelighedsvurderinger og undervisning af over tohundrede sagsbehandlere, så overgangen til Fiori forløb uden driftsforstyrrelser.
+- Var ansvarlig for risikolog, afhængigheder til eksisterende registre samt formel godkendelse af leverancer før produktionssætning.
+- Rapporterede løbende til styrelsens direktion og indgik i internationale erfaringsudvekslingsfora på engelsk om offentlig digitalisering.
+
+Resultater: Projektet blev afleveret inden for aftalt budget og tidsplan, og gennemsnitlig behandlingstid på standardsager faldt med nitten procent efter de første seks måneder i drift.
+Teknologier i projektet: Fiori.
+
+Central offentlig forvaltningsmyndighed (Offentlig sektor)
+Januar 2023 til december 2024 (2 år) | Senior projektleder
+
+Forretningsmæssig baggrund: Myndigheden drev et af landets mest belastede opkrævnings- og registreringssystemer og skulle gennemføre en større stabiliserings- og kapacitetsudvidelse for at sikre rettidig udbetaling og afregning ved lovændringer.
+
+Ansvar og daglige opgaver:
+- Ledte et flerårigt moderniserings- og driftsprojekt omkring myndighedens centrale stormaskineplatform på z/OS.
+- Var ansvarlig for den samlede tidsplan, milepælsopfølgning og koordinering mellem forretningskontorer, leverandører og internt driftscenter.
+- Styrede leverancer på tværs af transaktionsbehandling i CICS og databaselaget i DB2, så nye lovkrav blev indført uden at gå på kompromis med svartider.
+- Havde budgetansvar for eksterne konsulentydelser og driftsforberedelser samt løbende afstemning med økonomiafdelingen.
+- Koordinerede omfattende generalprøver, ydelsestests og beredskabsplaner for weekendkonverteringer på z/OS, CICS og DB2.
+- Afholdt ugentlige statusmøder med både danske og udenlandske leverandørteams på dansk og engelsk.
+
+Resultater: Samtlige planlagte lovændringer blev sat i produktion til tiden med høj oppetid og uden forsinkelse i myndighedens årlige massekørsler.
+Teknologier i projektet: DB2, z/OS, CICS.
+
+Kommunalt it-fællesskab (Offentlig sektor)
+Januar 2022 til december 2022 (1 år) | Projektleder
+
+Forretningsmæssig baggrund: Et tværkommunalt it-fællesskab ønskede at opgradere sine centrale databaser og driftsmiljøer for at sikre bedre dataudveksling mellem medlemskommunerne og reducere planlagt nedetid ved vedligeholdelse.
+
+Ansvar og daglige opgaver:
+- Ledte opgraderingsprojektet på tværs af tolv medlemskommuner og koordinerede krav fra både forvaltninger og centrale driftsspecialister.
+- Styrede planlægning og gennemførelse af opgraderingsaktiviteter relateret til DB2 og z/OS i tæt samarbejde med driftsleverandøren.
+- Var ansvarlig for kontrakt- og leveranceopfølgning, godkendelseskriterier og håndtering af afvigelser i testforløbet.
+- Havde budgetansvar for projektets delramme og sikrede gennemsigtig fordeling af omkostninger mellem de deltagende kommuner.
+- Koordinerede kommunikation til kommunale systemansvarlige før, under og efter hvert planlagt driftsvindue.
+
+Resultater: Opgraderingen blev gennemført inden for et enkelt planlagt weekendvindue, og den efterfølgende vedligeholdelsesbyrde for medlemskommunerne blev reduceret.
+Teknologier i projektet: DB2, z/OS.
+
+Statslig driftsorganisation (Offentlig sektor)
+Januar 2021 til december 2021 (1 år) | Projektleder
+
+Forretningsmæssig baggrund: Driftsorganisationen skulle konsolidere driften af to ældre statslige fagsystemer ind i ét samlet driftsmiljø for at styrke sikkerheden, sænke omkostningerne og forbedre overvågningen.
+
+Ansvar og daglige opgaver:
+- Var ansvarlig for udarbejdelse af flytteplan, risikoanalyse og tilbagefaldsplan for overdragelsen af de to fagsystemer.
+- Ledte det tekniske flytteprojekt og koordinerede afhængigheder mellem systemejere, netværksansvarlige og specialister på z/OS og DB2.
+- Styrede prøveflytninger og dataverifikation, så myndighederne kunne dokumentere fuld dataintegritet efter flytningen.
+- Havde budgetansvar for projektets gennemførelse og rapporterede månedligt til organisationens porteføljeråd.
+- Sikrede formel driftsaccept og opdaterede driftsaftaler før overlevering til den løbende forvaltning.
+
+Resultater: Begge fagsystemer blev flyttet uden datatab og inden for det aftalte driftsvindue, hvilket gav en målbar besparelse på de årlige driftsomkostninger.
+Teknologier i projektet: DB2, z/OS.
+
+Regional forvaltningsenhed (Offentlig sektor)
+Januar 2019 til december 2020 (2 år) | Projektleder
+
+Forretningsmæssig baggrund: Forvaltningsenheden gennemførte en gennemgribende forbedring af sine interne sagsgange, dokumenthåndtering og myndighedsrapportering for at skabe større ensartethed mellem afdelingerne.
+
+Ansvar og daglige opgaver:
+- Ledte projektet gennem analyse, procesdesign, leverandørvalg og implementering i tæt samarbejde med afdelingsledere.
+- Var ansvarlig for projektplan, risikostyring, gevinstrealisering og kvartalsvis rapportering til forvaltningsledelsen.
+- Styrede eksterne rådgivere og systemleverandører ud fra klare milepæle og aftalte kvalitetskrav.
+- Koordinerede workshops, uddannelse af nøglepersoner og lokal forankring i seks geografisk spredte enheder.
+- Havde budgetansvar og fulgte tæt op på bemanding, eksterne ydelser og tidsforbrug gennem hele toårsperioden.
+
+Resultater: Enheden fik ensartede arbejdsgange på tværs af alle afdelinger og en mere stabil rapportering til de politiske udvalg.
+
+Nationalt direktorat (Offentlig sektor)
+Januar 2017 til december 2018 (2 år) | Projektleder
+
+Forretningsmæssig baggrund: Direktoratet skulle gennemføre udbud, leverandørskifte og sikker idriftsættelse af en ny drifts- og forvaltningsaftale for sine borgerrettede kerneregistre.
+
+Ansvar og daglige opgaver:
+- Ledte hele overdragelsesprojektet mellem afgående og tiltrædende driftsleverandør under stramme tids- og kvalitetskrav.
+- Var ansvarlig for kravspecifikation, evalueringsproces og afklaring af kontraktuelle snitflader sammen med udbudsjurister.
+- Styrede den ugentlige fremdriftskontrol og eskalerede rettidigt udfordringer til styregruppen, hvor Testkonsulent 291 fungerede som fast referent og rådgiver.
+- Koordinerede overdragelse af dokumentation, testmiljøer og driftsprocedurer med interne fagkontorer.
+- Havde budgetansvar for overdragelsesfasen og sikrede overholdelse af de fastsatte milepælsbetalinger.
+
+Resultater: Leverandørskiftet blev gennemført uden afbrydelse for borgere og sagsbehandlere og med fuld overholdelse af direktoratets økonomiske ramme.
+
+UDDANNELSE, KURSER OG METODECERTIFICERINGER
+
+Uddannelse:
+- Cand.scient.adm., dansk universitet (2016)
+- Bachelor i offentlig forvaltning, dansk universitet (2014)
+
+Metodecertificeringer og kurser:
+- PRINCE2 Practitioner (2019)
+- SAFe Agilist (2022)
+- Scrum Master certificering (2020)
+- ITIL Foundation (2018)
+- Kurser i offentlig udbudsret, kontraktstyring og gevinstrealisering (2018 til 2024)
+
+Sprog og sikkerhedsgodkendelse:
+- Dansk: Modersmål, flydende i skrift og tale.
+- Engelsk: Flydende i skrift og tale, vant til internationale leverandør- og projektmiljøer.
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse til arbejde med fortrolige offentlige systemer.

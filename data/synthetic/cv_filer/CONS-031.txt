@@ -1,10 +1,168 @@
-Testkonsulent 031
-Mail: konsulent031@example.com | Telefon: +45 00 00 00 31 | Adresse: Testvej 31, 0000 Testby
+# CV: Testkonsulent 031
 
-Testkonsulent 031 har i syv år, fra 2019 til 2026, arbejdet som systemudvikler i den offentlige sektor med fokus på driftskritiske borger- og ydelsessystemer. Arbejdet har foregået i tæt samspil med sagsbehandlere, forretningskonsulenter og testkoordinatorer i faste Scrum-teams, hvor stabil drift og korrekt lovgivningsunderstøttelse har haft højeste prioritet.
+**Navn:** Testkonsulent 031
+**Mail:** konsulent031@example.com
+**Telefon:** +45 00 00 00 31
+**Adresse:** Testvej 31, 0000 Testby
+**Rolle:** Systemudvikler med speciale i offentlige kernesystemer
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
+**Sprog:** Dansk (modersmål)
 
-Fra 2020 til 2026, svarende til seks års praktisk erfaring, har konsulenten udviklet, vedligeholdt og fejlrettet systemkomponenter på z/OS. En central del af opgaverne har i fem år, fra 2021 til 2026, været at programmere og optimere databaseadgang og tabeller i DB2, så store datamængder kan behandles hurtigt og fejlfrit ved lovændringer og årsafslutninger.
+---
 
-Siden 2023 har Testkonsulent 031 desuden haft tre års hands-on udviklingserfaring med både COBOL og JCL. I det daglige har arbejdet omfattet at skrive nye beregningsprogrammer i COBOL, opbygge og rette natlige jobkørsler i JCL samt gennemføre systematisk fejlretning og dokumentation efter ITIL-principper. Konsulenten har løbende opdateret sine færdigheder gennem kurser i agil leverance og offentlig systemforvaltning.
+## Personlig og faglig profil
 
-Arbejdssproget er dansk i både skrift og tale. Testkonsulent 031 er sikkerhedsgodkendt.
+Testkonsulent 031 er en grundig og rolig udvikler med syv års samlet erfaring fra den offentlige sektor, hvor hovedvægten har ligget på vedligeholdelse, nyudvikling og stabilisering af forretningskritiske borger- og myndighedssystemer. Gennem de seneste seks år har arbejdet været forankret på stormaskineplatformen z/OS, suppleret med fem års praktisk udvikling mod DB2 samt tre års konkret programmeringserfaring i både COBOL og JCL.
+
+I det daglige samarbejde udmærker Testkonsulent 031 sig ved en systematisk tilgang til komplekse lovkrav og uoverskuelige datagrundlag. Når en forretningsafdeling beskriver en ny lovændring eller en uforklarlig afvigelse i en udbetalingskørsel, tager konsulenten sig tid til at spore problemet helt ned i programkoden og datastrukturerne, før der foreslås rettelser. Kommunikationen med sagsbehandlere, forretningsanalytikere og driftspersonale holdes klar og uden unødig fagsnak, så alle kender konsekvenserne af en ændring, før den sættes i produktion.
+
+Under pressede driftsforløb, eksempelvis ved årsafslutninger eller lovpligtige skæringsdatoer i statslige registre, bevarer konsulenten overblikket og arbejder struktureret gennem fejllister, testkørsler og dokumentation. Kvalitet i leverancerne vægtes højt, og kode afleveres først, når både fejlhåndtering, gennemløbstid og driftsvejledninger er på plads.
+
+---
+
+## Faglige hovedkompetencer
+
+* **Rolle og erfaring:** 7 år som udvikler i den offentlige sektor (december 2019 til december 2026)
+* **Platform og drift:** z/OS (6 år)
+* **Database:** DB2 (5 år)
+* **Programmering og batchafvikling:** COBOL (3 år), JCL (3 år)
+* **Arbejdsform:** Nyudvikling, videreudvikling, fejlretning, ydelsesoptimering, test og vedligeholdelse af produktionskode
+* **Domæneviden:** Statslig sagsbehandling, skatte- og afgiftsberegning, offentlige udbetalinger, myndighedsregistre og kommunale fællessystemer
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Statslig skatte- og inddrivelsesmyndighed (offentlig sektor)
+**Periode:** Januar 2025 til december 2026 (2 år)
+**Rolle:** Udvikler
+
+**Baggrund:**
+Myndigheden skulle gennemføre en række lovbestemte justeringer i beregningsgrundlaget for afgifter og restancer samt nedbringe kørselstiden i de månedlige afstemningsjob. Systemkomplekset håndterer flere millioner sager og kræver høj driftssikkerhed omkring måneds- og årsskifter.
+
+**Opgaver og ansvar:**
+* Udviklede og vedligeholdt beregningsmoduler i COBOL baseret på nye lovkrav og sagsbehandlingsregler fra forretningen.
+* Skrev, rettede og optimerede batchjob i JCL til månedlige og årlige masseafviklinger på z/OS.
+* Programmerede dataudtræk, opdateringsrutiner og tabellæsning mod DB2 samt gennemgik tunge opslag for at fjerne flaskehalse.
+* Fejlrettede akutte driftsafvigelser i produktionskørsler og dokumenterede årsager samt forebyggende rettelser.
+* Udarbejdede enhedstest, testdata og kørselsplaner i tæt samarbejde med myndighedens forretningstestere.
+* Deltog i faglige kodegennemgange med teamets øvrige udviklere for at sikre ensartet struktur og læsbarhed i ny og ændret kode.
+
+**Resultat og overdragelse:**
+Alle lovændringer gik i produktion til de fastsatte skæringsdatoer uden driftsstop. Den samlede kørselstid for månedsafstemningen blev reduceret med knap en fjerdedel, og alle ændrede moduler blev overdraget med opdaterede drifts- og fejlhåndteringsbeskrivelser til myndighedens eget vedligeholdelsesteam.
+
+**Teknologier:** z/OS, DB2, COBOL, JCL
+
+---
+
+### Statslig udbetalingsstyrelse (offentlig sektor)
+**Periode:** Januar 2024 til december 2024 (1 år)
+**Rolle:** Systemudvikler
+
+**Baggrund:**
+Styrelsen stod over for en omfattende opdatering af reglerne for beregning, efterregulering og kontrol af borgerrettede ydelser. Der var behov for en udvikler, som hurtigt kunne sætte sig ind i eksisterende programkode og levere stabile ændringer inden for stramme tidsfrister.
+
+**Opgaver og ansvar:**
+* Programmerede regelændringer og kontrolrutiner i COBOL til både løbende sagsbehandling og årlige efterreguleringer.
+* Skrev nye JCL-kørselsstrømme og vedligeholdt eksisterende batchplaner på z/OS for natlige overførsler og afstemninger.
+* Vedligeholdt og tilpassede programadgang til centrale borger- og ydelsestabeller i DB2.
+* Fejlrettede fejlbehæftede udbetalingssager ved at analysere logfiler, datatilstande og programforløb i detaljen.
+* Udførte regressionstest i styrelsens testmiljø før hver produktionssætning.
+
+**Resultat og overdragelse:**
+Efterreguleringskørslen blev afviklet uden forsinkelse i udbetalingerne, og antallet af manuelle sagsrettelser faldt mærkbart i månederne efter idriftsættelsen. Kildekode og testdokumentation blev afleveret fuldt opdateret til styrelsens interne udviklere.
+
+**Teknologier:** z/OS, DB2, COBOL, JCL
+
+---
+
+### Kommunalt it-fællesskab (offentlig sektor)
+**Periode:** Januar 2023 til december 2023 (1 år)
+**Rolle:** Udvikler
+
+**Baggrund:**
+Et tværkommunalt it-fællesskab skulle konsolidere datagrundlaget fra flere kommuners borger- og ejendomsregistre for at skabe ensartet opdatering og bedre datakvalitet på tværs af medlemskommunerne.
+
+**Opgaver og ansvar:**
+* Udviklede datavaliderings- og oprydningsrutiner rettet mod fælles databasetabeller i DB2 på z/OS.
+* Vedligeholdt eksisterende datakontroller og indlæsningsprogrammer i tæt dialog med kommunale dataansvarlige.
+* Fejlrettede uoverensstemmelser mellem historiske registeropslag og aktuelle opslagstabeller.
+* Opbyggede faste testscenarier, som gjorde det muligt for medlemskommunerne at godkende dataudtræk før idriftsættelse.
+* Dokumenterede tabelforhold, nøgler og dataafhængigheder til brug for den fremtidige vedligeholdelse.
+
+**Resultat og overdragelse:**
+Datakvaliteten i de fælles tabeller blev løftet markant, så fejlrate ved indlæsning faldt til under en halv procent. Løsningen blev overdraget til den faste drifts- og udviklingsafdeling gennem fælles gennemgangssessioner.
+
+**Teknologier:** z/OS, DB2
+
+---
+
+### Statslig registermyndighed (offentlig sektor)
+**Periode:** Januar 2022 til december 2022 (1 år)
+**Rolle:** Systemudvikler
+
+**Baggrund:**
+Myndigheden skulle udvide et landsdækkende grundregister med nye oplysningsfelter og historikspor for at understøtte øgede dokumentationskrav fra tilknyttede offentlige aftagere.
+
+**Opgaver og ansvar:**
+* Udviklede udvidelser til eksisterende registertabeller og tilhørende opdateringslogik i DB2 på z/OS.
+* Vedligeholdt og fejlrettede rutiner for periodiske dataudtræk til andre offentlige myndigheder.
+* Gennemførte ydelsesmålinger på tunge tabelopslag og tilpassede programkald for at undgå låsekonflikter i spidsbelastningsperioder.
+* Afviklede system- og integrationstest sammen med aftagende offentlige teams.
+
+**Resultat og overdragelse:**
+De nye registerfelter blev sat i drift planmæssigt uden nedetid for de tilknyttede myndigheder. Låseproblemer ved større opslag blev elimineret, og vedligeholdelsesdokumentationen blev godkendt ved overdragelsen.
+
+**Teknologier:** z/OS, DB2
+
+---
+
+### Regional offentlig it-driftsorganisation (offentlig sektor)
+**Periode:** Januar 2021 til december 2021 (1 år)
+**Rolle:** Udvikler
+
+**Baggrund:**
+Organisationen havde behov for en udvikler til at styrke den daglige vedligeholdelse og fejlretning på udvalgte administrative systemer, der afvikles på z/OS.
+
+**Opgaver og ansvar:**
+* Vedligeholdt eksisterende driftsnære programmer og hjælperutiner på z/OS.
+* Fejlrettede indmeldte hændelser fra driftsovervågningen og sagsbehandlingsafdelingerne.
+* Udviklede mindre kontrolprogrammer til daglig verifikation af indgående og udgående datafiler.
+* Udarbejdede og opdaterede fejlfindingsvejledninger til driftsvagten, så kendte fejl kunne håndteres hurtigere.
+
+**Resultat og overdragelse:**
+Antallet af gentagne driftsforstyrrelser blev nedbragt, og gennemløbstiden på fejlretning faldt støt hen over året. Alle rettelser og vejledninger blev forankret i driftsteamets faste procedurer.
+
+**Teknologier:** z/OS
+
+---
+
+### Offentlig forvaltningsmyndighed (offentlig sektor)
+**Periode:** December 2019 til december 2020 (1 år)
+**Rolle:** Udvikler (fastansættelse)
+
+**Baggrund:**
+Første ansættelse efter endt uddannelse i en offentlig myndigheds udviklingsafdeling med ansvar for interne borger- og journalregistre.
+
+**Opgaver og ansvar:**
+* Udviklede mindre funktionsudvidelser og rettelser i myndighedens eksisterende registerløsninger.
+* Fejlrettede dataindlæsninger og hjalp med oprensning af dubletter i sagsdata.
+* Deltog i systematisk test før opdateringer og skrev fejlbeskrivelser samt ændringsnotater.
+* Arbejdede tæt sammen med erfarne udviklere og sagsbehandlere om at omsætte forretningskrav til konkret programkode.
+
+**Resultat og overdragelse:**
+Skabte et solidt fagligt fundament for arbejdet med offentlige myndighedssystemer og afleverede gennemtestede rettelser på alle tildelte arbejdspakker.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Datamatiker**, dansk erhvervsakademi, afsluttet 2019
+* **ITIL 4 Foundation**, certificering i it-servicestyring og driftsprocesser, 2022
+* **Scrum og agil udvikling i offentlige projekter**, efteruddannelseskursus, 2023
+* **Intern efteruddannelse i stormaskineudvikling og batchafvikling**, 2021
+
+## Sprog og formelle forhold
+
+* **Sprog:** Dansk på modersmålsniveau, skriftligt og mundtligt. Alle projekter og al dokumentation har været gennemført på dansk.
+* **Sikkerhedsgodkendelse:** Indehaver af gyldig sikkerhedsgodkendelse til arbejde i den offentlige sektor.

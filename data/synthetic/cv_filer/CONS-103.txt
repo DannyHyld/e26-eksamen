@@ -1,20 +1,141 @@
-Testkonsulent 103
-Adresse: Testvej 103, 0000 Testby | Telefon: +45 00 00 01 03 | Mail: konsulent103@example.com
+# Konsulentprofil: Testkonsulent 103
 
-KORT OVERBLIK
-Rolle: IT-projektleder med 11 års erfaring (2015 til 2026) i den offentlige sektor.
-Metoder: PRINCE2, SAFe, Scrum og ITIL.
-Sprog: Dansk og engelsk på forhandlingsniveau.
-Godkendelse: Sikkerhedsgodkendt.
+* **Navn:** Testkonsulent 103
+* **E-mail:** konsulent103@example.com
+* **Telefon:** +45 00 00 01 03
+* **Adresse:** Testvej 103, 0000 Testby
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-PROJEKTERFARING I DET OFFENTLIGE
-Fra 2022 til 2026 styrede Testkonsulent 103 et flerårigt moderniseringsforløb i en statslig styrelse. Opgaven indebar fire års projektledelse af leverancer baseret på Docker samt to års koordinering af teams, der arbejdede med Kubernetes fra 2024 til 2026. Fokus lå på tidsplan, budgetansvar, risikolog og samarbejde mellem forretningskontorer og tekniske leverandører.
+---
 
-Mellem 2021 og 2024 ledte vedkommende et offentligt platformsskifte omkring Azure over tre år. Rollen bestod i at styre udbudsopfølgning, koordinere tværgående arbejdspakker og klargøre beslutningsoplæg til styregruppen, så milepæle og myndighedskrav blev overholdt.
+## Kerneprofil
 
-I perioden 2019 til 2021 var Testkonsulent 103 ansvarlig for et toårigt infrastrukturprojekt i en offentlig driftsorganisation med fokus på Terraform. Arbejdet omfattede leverandørstyring, bemandingsplanlægning, løbende fremdriftsrapportering og afstemning med informationssikkerhed.
+Testkonsulent 103 har 11 års erfaring som projektleder i den offentlige sektor, hvor vedkommende har styret komplekse it-anskaffelser, platformsomlægninger og digitaliseringsprogrammer i statslige styrelser, kommunale it-fællesskaber og regionale enheder. Fokus har hele vejen igennem været ledelse, styring, økonomi, leverandørkoordinering og organisatorisk forankring. I de seneste fire år har projekterne i høj grad handlet om modernisering af drifts- og applikationsplatforme med Docker (4 år), Azure (3 år), Kubernetes (2 år) og Terraform (2 år), hvor Testkonsulent 103 har ledet de tværfaglige teams og eksterne leverandører uden selv at udføre teknisk kodning eller opsætning.
 
-Fra 2015 til 2019 ledte vedkommende mindre og mellemstore offentlige digitaliseringsprojekter inden for borgerrettede sagsbehandlingssystemer med fokus på gevinstrealisering, testkoordinering og forankring i driften.
+Samarbejdsformen er kendetegnet ved høj gennemsigtighed, struktureret opfølgning og respekt for de politiske og lovgivningsmæssige rammer, som præger offentlige it-projekter. Testkonsulent 103 trives i krydsfeltet mellem kontorchefer, udbudsjurister, driftsansvarlige og tekniske specialister. Når uforudsete afhængigheder eller tidsmæssigt pres opstår, skaber vedkommende overblik gennem klare handlingsplaner, realistiske risikovurderinger og konsekvent styring af beslutningsveje på både dansk og engelsk.
 
-BAGGRUND OG KURSER
-Kandidatgrad i offentlig forvaltning og IT. Certificeret i PRINCE2 Practitioner og SAFe Agilist. Deltager jævnligt i efteruddannelse inden for offentlig kontraktstyring og agil leverance.
+## Fagligt fokus
+
+* **Projekt- og programledelse:** 11 år i den offentlige sektor (efteråret 2015 til efteråret 2026) med ansvar for budget, tidsplan, kvalitet, risici og gevinstrealisering.
+* **Teknologiske leveranceområder (ledelse og styring):** 4 års projektledelse på løsninger med Docker, 3 år med Azure, 2 år med Kubernetes og 2 år med Terraform.
+* **Offentlig styring:** Erfaring med offentlige udbud, leverandørstyring på standardkontrakter, styregrupperapportering, myndighedskrav og driftsoverdragelse.
+
+---
+
+## Udvalgte kundeprojekter og leverancer
+
+### 1. Etablering af fælles driftsplatform til fagsystemer
+**Kunde og sektor:** Statslig styrelse (offentlig)
+**Periode og rolle:** Efteråret 2024 til efteråret 2026 (2 år) som it-projektleder
+**Teknologier i leverancen:** Azure, Kubernetes, Docker, Terraform
+
+**Baggrund:** Styrelsen skulle udfase en aldrende driftsopsætning og samle en række kritiske fagsystemer på en ny, skalerbar og ensartet platform baseret på Azure, Kubernetes, Docker og Terraform. Projektet involverede både interne driftsfolk, eksterne platformskonsulenter og flere applikationsleverandører.
+
+**Ansvar og opgaver:**
+* Ledte det samlede projekt med fuldt budgetansvar og direkte rapportering til styrelsens vicedirektør og styregruppe.
+* Koordinerede tidsplaner og afhængigheder mellem platformsteamet, der arbejdede med Azure og Terraform, og de applikationsteams, som pakkede fagsystemerne til Docker og Kubernetes.
+* Stod for løbende leverandørstyring, herunder opfølgning på aftalte milepæle, godkendelse af leverancer og håndtering af kontrakttillæg.
+* Etablerede fælles risikostyring og beredskabsplaner for selve flytningen af fagsystemerne, så borger- og sagsbehandleradgang blev påvirket mindst muligt.
+* Faciliterede månedlige statusmøder med både danske interessenter og engelsktalende specialistressourcer hos leverandøren.
+* Styrede overdragelsen til styrelsens interne driftsorganisation, herunder bemandingsplan, driftsaftaler og kompetenceoverførsel.
+
+**Resultat:** Den nye platform i Azure med Kubernetes, Docker og Terraform blev taget i drift inden for den godkendte budgetramme, og de første syv fagsystemer blev flyttet planmæssigt uden væsentlige driftsforstyrrelser.
+
+### 2. Omlægning af borgerrettede fagsystemer til ny platform
+**Kunde og sektor:** Kommunalt it-fællesskab (offentlig)
+**Periode og rolle:** Efteråret 2023 til efteråret 2024 (1 år) som teknisk projektleder
+**Teknologier i leverancen:** Azure, Docker
+
+**Baggrund:** Et fællesskab på tværs af flere danske kommuner ønskede at samle driften af udvalgte borgerrettede løsninger på en fælles platform i Azure med brug af Docker for at opnå hurtigere opdateringer og mere ensartet drift.
+
+**Ansvar og opgaver:**
+* Var ansvarlig for fremdrift, økonomi og koordinering mellem de deltagende kommuners it-chefer og den valgte driftsleverandør.
+* Ledte planlægningen af pilotafprøvninger, godkendelsestests og trinvise driftsætninger for løsningerne i Azure og Docker.
+* Afholdt ugentlige koordineringsmøder med både leverandørens arkitekter og kommunernes forretningsansvarlige for at sikre klare snitflader.
+* Udarbejdede beslutningsoplæg om sikkerhedsvurderinger, databehandleraftaler og opdeling af driftsansvar.
+* Sikrede afsluttende evaluering og forankring i it-fællesskabets faste driftsstyring.
+
+**Resultat:** Alle planlagte kommuner kom i drift på løsningen i Azure og Docker til tiden, og samarbejdet etablerede en genanvendelig skabelon for kommende systemflytninger.
+
+### 3. Standardisering af test- og leverancemiljøer
+**Kunde og sektor:** Regional offentlig it-organisation (offentlig)
+**Periode og rolle:** Efteråret 2022 til efteråret 2023 (1 år) som projektleder
+**Teknologi i leverancen:** Docker
+
+**Baggrund:** Organisationen oplevede gentagne forsinkelser i testforløb, fordi leverandører og interne teams arbejdede med uensartede testmiljøer. Projektet skulle indføre en fælles arbejdsgang med standardiserede miljøer baseret på Docker.
+
+**Ansvar og opgaver:**
+* Ledte projektet fra opstart og interessentanalyse til godkendt ibrugtagning på tværs af fem udviklings- og testgrupper.
+* Koordinerede samarbejdet mellem driftsafdeling, testledere og tekniske specialister omkring kravene til de nye miljøer i Docker.
+* Stod for opfølgning på tidsplan, håndtering af modstand mod nye arbejdsgange og tilrettelæggelse af introduktionsforløb for projektteams.
+* Rapporterede løbende om gevinstrealisering og reduktion af ventetider til afdelingsledelsen.
+
+**Resultat:** Klargøringstiden for nye testmiljøer faldt fra uger til få dage, og standarden omkring Docker blev gjort obligatorisk for nye projekter i organisationen.
+
+### 4. Modernisering af sagsbehandlingssystem og udbudsforløb
+**Kunde og sektor:** Statslig forvaltningsmyndighed (offentlig)
+**Periode og rolle:** Efteråret 2020 til efteråret 2022 (2 år) som projektleder
+**Teknologi i leverancen:** Ikke teknologispecifik (udbud, anskaffelse og forretningsimplementering)
+
+**Baggrund:** Myndigheden skulle udskifte et forældet sagsbehandlingssystem for over 350 sagsbehandlere gennem et offentligt udbud efterfulgt af en stram implementeringsfase.
+
+**Ansvar og opgaver:**
+* Ledte først udarbejdelsen af kravspecifikation og evalueringsmodel i tæt samarbejde med udbudsjurister og fagkontorer.
+* Styrede efter kontraktindgåelsen den samlede implementering, herunder tidsplan, budget, ændringshåndtering og leverandøropfølgning.
+* Koordinerede forretningsmæssig datarensning, accepttest og uddannelse af superbrugere på tværs af tre geografiske lokationer.
+* Sikrede formaliseret overdragelse til drift og efterfølgende forankring i myndighedens forvaltningsenhed.
+
+**Resultat:** Det nye sagsbehandlingssystem blev sat i drift som planlagt med høj brugertilfredshed og uden overskridelse af den bevilgede ramme.
+
+### 5. Fælles digital selvbetjeningsløsning for borgere
+**Kunde og sektor:** Tværkommunalt digitaliseringssamarbejde (offentlig)
+**Periode og rolle:** Foråret 2019 til efteråret 2020 (1,5 år) som projektleder
+**Teknologi i leverancen:** Ikke teknologispecifik (borgerrettet digitalisering og forandringsledelse)
+
+**Baggrund:** Flere kommuner gik sammen om at etablere en fælles selvbetjeningsindgang på et specialiseret borgerområde for at skabe ensartet service og lavere sagsbehandlingstid.
+
+**Ansvar og opgaver:**
+* Koordinerede kravindsamling og arbejdsgangsanalyser med borgerservice og fagmedarbejdere i de deltagende kommuner.
+* Ledte leverandørsamarbejdet frem mod godkendt pilottest og trinvis udrulning.
+* Havde ansvar for kommunikationsplan, interessenthåndtering og rapportering til den tværkommunale styregruppe.
+
+**Resultat:** Selvbetjeningsgraden steg markant i de første seks måneder efter lanceringen, og kommunerne reducerede antallet af fejlbehæftede ansøgninger.
+
+### 6. Konsolidering af myndighedsløsninger og ny driftsaftale
+**Kunde og sektor:** Ministerielt it-center (offentlig)
+**Periode og rolle:** Foråret 2017 til foråret 2019 (2 år) som projektleder
+**Teknologi i leverancen:** Ikke teknologispecifik (driftsomlægning og kontraktstyring)
+
+**Baggrund:** Efter en organisatorisk sammenlægning skulle it-centret samle driften af en række mindre myndighedssystemer under én samlet driftsaftale og lukke ned for overflødige løsninger.
+
+**Ansvar og opgaver:**
+* Var ansvarlig for planlægning og gennemførelse af transitionen fra to tidligere driftsleverandører til den nye fælles driftsorganisation.
+* Ledte faste styregruppe- og leverandørmøder med fokus på overholdelse af servicemål, risikoreduktion og økonomi.
+* Koordinerede nedlukning og arkivering af udfasede systemer i overensstemmelse med offentlige arkivkrav.
+
+**Resultat:** Konsolideringen blev gennemført uden datatab og med en dokumenteret årlig driftsbesparelse.
+
+### 7. Datakvalitet og overgang til ny driftsorganisation
+**Kunde og sektor:** Offentlig registermyndighed (offentlig)
+**Periode og rolle:** Efteråret 2015 til foråret 2017 (1,5 år) som projektleder
+**Teknologi i leverancen:** Ikke teknologispecifik (forretnings- og registerprojekt)
+
+**Baggrund:** Registermyndigheden gennemførte et større oprydnings- og kvalitetsprojekt forud for en planlagt omlægning af registerdriften.
+
+**Ansvar og opgaver:**
+* Ledte delprojekter inden for datakvalitetskontrol, dokumentation af forretningsregler og klargøring af nye driftsprocesser.
+* Koordinerede arbejdet mellem forretningskonsulenter, jurister og it-drift og fulgte tæt op på fremdrift og handleplaner.
+
+**Resultat:** Datakvaliteten nåede de opstillede mål før fristen, hvilket gjorde den efterfølgende driftsomlægning gennemførbar uden forsinkelser.
+
+---
+
+## Uddannelse, certificeringer og rammevilkår
+
+* **Cand.scient.adm. i offentlig forvaltning**, dansk universitet (2015).
+* **PRINCE2 Practitioner**, certificeret projektleder.
+* **Statens IT-projektmodel**, gennemført kursusforløb i styring af statslige it-projekter.
+* **SAFe Agilist** og **ITIL Foundation**, metodecertificeringer i agil leverance og servicestyring.
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i både skrift og tale).
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse.

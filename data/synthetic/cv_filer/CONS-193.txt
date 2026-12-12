@@ -1,16 +1,85 @@
+# Curriculum Vitae: Testkonsulent 193
+
+**Kontakt**
 Testkonsulent 193
-Testvej 193, 0000 Testby
-Telefon: +45 00 00 01 93
 Mail: konsulent193@example.com
+Telefon: +45 00 00 01 93
+Adresse: Testvej 193, 0000 Testby
+Status: Aktiv
 
-PROFIL
-Systemudvikler med seks års samlet udviklingserfaring, fordelt på fire år i banksektoren (2022 til 2026) og to år i den offentlige sektor (2020 til 2022). Testkonsulent 193 trives i strukturerede udviklingsteams, hvor stabil drift og grundig fejlretning vægtes lige så højt som nye funktioner.
+## Faglig og personlig profil
 
-ERFARING FRA BANKSEKTOREN (2022 TIL 2026)
-Har i fire år arbejdet som udvikler på bankens finans- og afregningsplatforme. Det første år gik med fejlretning, testautomatisering og indkøring i bankens udviklingsprocesser. Fra 2023 til 2026, svarende til tre år, udviklede og vedligeholdt konsulenten tekniske komponenter i SAP Basis samt tilpasninger og datastrømme i SAP S/4HANA. Siden 2024 har Testkonsulent 193 desuden opbygget to års konkret kodning i ABAP, herunder skrivning af udvidelser, rapporter og fejlrettelser til bankens regnskabs- og rapporteringsprocesser. Samarbejdet foregik i faste Scrum-sprints sammen med forretningsanalytikere og drift.
+Testkonsulent 193 er en grundig og løsningsorienteret udvikler med seks års praktisk erfaring, fordelt på fire år i banksektoren og to år i den offentlige sektor. Konsulenten trives i roller, hvor kodekvalitet, stabil drift og tydelig afklaring med forretningen hænger tæt sammen. I samarbejdet med både funktionskonsulenter, driftspersonale og forretningsansvarlige arbejder Testkonsulent 193 roligt og direkte, og sørger altid for, at tekniske problemstillinger bliver forklaret i et sprog, som beslutningstagere kan handle på.
 
-ERFARING FRA DEN OFFENTLIGE SEKTOR (2020 TIL 2022)
-Arbejdede i to år som udvikler hos en offentlig myndighed, hvor opgaven bestod i at programmere, vedligeholde og fejlrette sagsbehandlingsværktøjer og datakørsler i Python. Deltog i brugerafprøvninger og skrev teknisk dokumentation til intern drift.
+Erfaringen spænder fra udvikling og drift af finansielle kernesystemer i SAP Basis, SAP S/4HANA og ABAP til datadrevne løsninger og automatisering i Python for offentlige myndigheder. Under pressede produktionssætninger og fejlretning i kritiske kørsler bevarer konsulenten overblikket, arbejder struktureret med test og fejlfinding og sikrer ordentlig dokumentation, så kolleger nemt kan tage over bagefter.
 
-FAGLIG BAGGRUND OG RAMMER
-Uddannet professionsbachelor i softwareudvikling med kurser i ITIL og agil udvikling. Arbejder ubesværet på dansk og engelsk i både tale og skrift. Ikke sikkerhedsgodkendt.
+## Erfaring og udvalgte kundeprojekter
+
+### Udvikler, Større dansk detailbank (Banksektoren)
+**Periode:** Slutningen af 2024 til december 2026
+
+**Forretningsmæssig baggrund:** Banken gennemførte en række tilpasninger af sin økonomikerne for at understøtte nye krav til bogføring, intern afregning og myndighedsindberetning uden at forstyrre de daglige bankkørsler.
+
+**Udført arbejde i hverdagen:**
+- Udviklede, programmerede og vedligeholdt kundespecifikke tilretninger og udvidelser i ABAP på bankens SAP S/4HANA-platform.
+- Fejlrettede bogførings- og udtræksprogrammer i ABAP efter ændringer i forretningsregler og kontostrukturer.
+- Udførte tekniske opdateringer, fejlfinding og systemnære driftsopgaver i SAP Basis i samarbejde med bankens driftsgruppe.
+- Arbejdede med transportstyring, ydelsesjustering og overvågning af kørsler i SAP S/4HANA og SAP Basis.
+- Skrev testtilfælde og gennemførte fejlretning sammen med økonomimedarbejdere før hver planlagt udgivelse.
+- Dokumenterede tekniske ændringer og støttede interne udviklere ved overdragelse af nye moduler.
+
+**Leverance og resultat:** Banken fik sat de planlagte regnskabs- og afregningstilpasninger i drift uden uplanlagte driftsstop, og mængden af manuelle efterposteringer i økonomiafdelingen faldt mærkbart.
+
+**Teknologier i projektet:** ABAP, SAP S/4HANA, SAP Basis.
+
+### Systemudvikler, Nordisk finanskoncern (Banksektoren)
+**Periode:** Slutningen af 2023 til slutningen af 2024
+
+**Forretningsmæssig baggrund:** Koncernen var midt i en større teknisk overgang til SAP S/4HANA på tværs af sine finansielle forretningsområder og havde brug for en hands-on udvikler, der kunne sikre stabil opsætning, fejlretning og sammenhæng mellem test- og produktionsmiljøer.
+
+**Udført arbejde i hverdagen:**
+- Vedligeholdt, tilpassede og fejlrettede systemopsætning og tekniske komponenter i SAP Basis på tværs af udviklings-, test- og produktionsmiljøer.
+- Bidrog til konverteringsforberedelser, tekniske kontroller og fejlretning i SAP S/4HANA under flere generalprøver.
+- Løste drifts- og rettighedsrelaterede fejl i SAP Basis, så testteams kunne gennemføre brugeraccepttest uden forsinkelser.
+- Samarbejdede tæt med koncernens økonomifolk om afvikling af kritiske datakørsler i SAP S/4HANA.
+- Udarbejdede tjeklister til idriftsættelse og bistod under selve overgangen til det nye miljø.
+
+**Leverance og resultat:** Overgangen til SAP S/4HANA blev gennemført inden for det aftalte driftsvindue, og bankens interne driftsteam overtog et gennemtestet og stabilt miljø med klar dokumentation.
+
+**Teknologier i projektet:** SAP S/4HANA, SAP Basis.
+
+### Udvikler, Dansk erhvervsbank (Banksektoren)
+**Periode:** Slutningen af 2022 til slutningen af 2023
+
+**Forretningsmæssig baggrund:** Som optakt til bankens kommende fornyelse af økonomi- og bogføringsområdet var der behov for at rydde op i eksisterende dataleverancer, rette langvarige fejl i periodiske kørsler og afklare afhængigheder mellem bankens interne systemer.
+
+**Udført arbejde i hverdagen:**
+- Analyserede, vedligeholdt og fejlrettede eksisterende udtræks- og afstemningsrutiner i bankens økonomimiljø.
+- Gennemgik og ryddede op i forældede datakørsler og ubenyttede tilretninger før den efterfølgende platformsovergang.
+- Udviklede testgrundlag og afstemte kontroltal sammen med regnskabsmedarbejdere.
+- Dokumenterede tekniske grænseflader og fejlscenarier, så næste projektfase havde et opdateret udgangspunkt.
+
+**Leverance og resultat:** Erhvervsbanken fik reduceret antallet af driftsfejl i de månedlige kørsler og fik et klart teknisk overblik, som gjorde den senere udskiftning mere forudsigelig.
+
+### Udvikler, Statslig styrelse (Offentlig sektor)
+**Periode:** I to år fra slutningen af 2020 til slutningen af 2022
+
+**Forretningsmæssig baggrund:** Styrelsen havde brug for at automatisere indsamling, validering og behandling af indberetninger fra borgere og virksomheder for at forkorte sagsbehandlingstiden og mindske risikoen for manuelle tastefejl.
+
+**Udført arbejde i hverdagen:**
+- Udviklede, programmerede og vedligeholdt datavaliderings- og behandlingsprogrammer i Python til styrelsens sagsbehandling.
+- Skrev automatiserede kontrolrutiner i Python, der fangede ugyldige indberetninger og gav sagsbehandlerne tydelige fejlbeskeder.
+- Fejlrettede eksisterende moduler i Python ved lovændringer og nye indberetningskrav.
+- Udviklede enhedstest og kørte faste regressionstest før opdateringer blev lagt i produktion.
+- Samarbejdede med jurister og sagsbehandlere om at omsætte regelændringer til præcis og testbar programlogik.
+
+**Leverance og resultat:** Sagsbehandlingstiden på udvalgte indberetningstyper blev nedbragt væsentligt, og Testkonsulent 193 afleverede en veldokumenteret kodebase i Python til styrelsens interne udviklingsteam.
+
+**Teknologier i projektet:** Python.
+
+## Uddannelse, kurser og praktiske oplysninger
+
+- **Uddannelse:** Professionsbachelor i softwareudvikling, dansk erhvervsakademi (2017 til 2020)
+- **Certificeringer og kurser:** Scrum Developer, ITIL Foundation, kursus i agil leverance og systematisk test
+- **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+- **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt

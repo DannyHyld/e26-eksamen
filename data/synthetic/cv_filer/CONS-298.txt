@@ -1,24 +1,157 @@
-Testkonsulent 298
-E-mail: konsulent298@example.com
-Telefon: +45 00 00 02 98
-Adresse: Testvej 298, 0000 Testby
+# CV: TESTKONSULENT 298
 
-Sikkerhedsspecialist i den offentlige sektor
-Testkonsulent 298 rådgiver og designer sikkerhedsløsninger for danske myndigheder og offentlige institutioner. Med otte års erfaring som sikkerhedsspecialist på det generelle sikkerhedsområde samt to års særskilt fokus på sikkerhedsdesign omkring SAP Basis kombinerer konsulenten overblik med praktisk forståelse for offentlig drift.
+**Navn:** Testkonsulent 298
+**Mail:** konsulent298@example.com
+**Telefon:** +45 00 00 02 98
+**Adresse:** Testvej 298, 0000 Testby
 
-Fokusområder og erfaringsår
-SIEM: 8 år (2018 til 2026)
-NIS2: 7 år (2019 til 2026)
-IAM: 6 år (2020 til 2026)
-Zero Trust: 4 år (2022 til 2026)
-SAP Basis: 2 år (2024 til 2026)
+| Nøglefakta | Detaljer |
+|---|---|
+| Primær rolle | IT-sikkerhedsspecialist og sikkerhedsarkitekt |
+| Sektorfokus | Den offentlige sektor (8 års sammenhængende erfaring) |
+| Sikkerhedsgodkendelse | Gyldig sikkerhedsgodkendelse |
+| Sprog | Dansk (modersmål, flydende i skrift og tale) |
+| Status | Aktiv konsulent |
 
-Udvalgte designopgaver
-Gennem otte år har Testkonsulent 298 været arkitekt for logningsstrategier og overvågningsdesign i SIEM for flere offentlige myndigheder. Sideløbende designede konsulenten over syv år rammer for efterlevelse af NIS2, fastlagde over seks år adgangs- og rettighedsmodeller i IAM og tegnede gennem fire år en gradvis overgang til Zero Trust på tværs af følsomme forvaltningsnetværk.
+---
 
-I perioden 2024 til 2026 gennemførte konsulenten desuden et toårigt forløb som sikkerhedsspecialist i det offentlige, hvor opgaven var at designe hærdningsstandarder, adgangskontroller og sikkerhedsprincipper for SAP Basis.
+## Samarbejdsform og faglig tilgang
 
-Formelle forhold
-Uddannet cand.it. med kurser i ITIL og TOGAF.
-Sprog: Dansk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Testkonsulent 298 er en analytisk og struktureret it-sikkerhedsspecialist med 8 års målrettet erfaring inden for den offentlige sektor. Min styrke ligger i at omsætte komplekse sikkerhedskrav, myndighedsforventninger og trusselsbilleder til konkrete, gennemførbare arkitektur- og løsningsdesigns, som driftsorganisationer rent faktisk kan vedligeholde i hverdagen.
+
+I offentlige it-miljøer krydser sikkerhedsbeslutninger ofte hensyn til borgervendt tilgængelighed, stramme driftsvinduer, eksterne leverandøraftaler og politiske tidsplaner. Jeg arbejder tæt sammen med både forretningsansvarlige, jurister, driftsarkitekter og leverandørteams for at sikre, at sikkerhed bliver indbygget i selve designet i stedet for at blive et sent tillæg. Min kommunikation er nøgtern og beslutningsorienteret: jeg synliggør risici, opstiller tydelige valgmuligheder og dokumenterer konsekvenserne, så ledelsen kan træffe oplyste valg.
+
+Gennem alle 8 år har jeg arbejdet med design af overvågnings-, adgangs- og segmenteringsløsninger til statslige, regionale og kommunale organisationer, og jeg bærer en gyldig sikkerhedsgodkendelse til følsomme offentlige opgaver.
+
+---
+
+## Faglige fokusområder og erfaringsomfang
+
+- **SIEM (8 år, 2018 til 2026):** Design af logindsamlingsarkitektur, korrelationslogik, hændelseskategorisering og beredskabsprocesser på tværs af offentlige systemlandskaber.
+- **NIS2 (7 år, 2019 til 2026):** Fastlæggelse af kravdesign, tekniske kontrolrammer, leverandørkrav og risikostyringsmodeller til løbende opfyldelse af NIS2 i samfundskritiske myndigheder.
+- **IAM (6 år, 2021 til 2026):** Arkitektur og målbilleder for identitetslivscyklus, rollebaseret adgangsstyring, privilegeret adgang og adgangskontrol til offentlige fagsystemer.
+- **Zero Trust (4 år, 2023 til 2026):** Design af principper for eksplicit verifikation, mikro-opdeling af interne zoner og reduktion af tillid i komplekse myndighedsnetværk.
+- **SAP Basis (2 år, 2025 til 2026):** Sikkerhedsdesign på basislaget, herunder adskillelse af systemlandskaber, logning af administrative handlinger og sikring af driftsgrænseflader i statslige økonomisystemer.
+
+---
+
+## Udvalgte offentlige sikkerhedsopgaver
+
+### Statslig styrelse inden for forvaltning og økonomi
+**Periode:** Januar 2025 til december 2026 (2 år)
+**Branche:** Offentlig sektor
+**Rolle:** Senior IT-sikkerhedsspecialist (konsulent)
+
+**Forretningsmæssig baggrund:**
+Styrelsen skulle styrke modstandskraften i sine centrale forvaltnings- og økonomisystemer som led i indfrielse af skærpede statslige sikkerhedskrav og fuld tilpasning til NIS2 på tværs af både nyere fagsystemer og driftskritiske kerneplatforme.
+
+**Arkitektur- og designbidrag:**
+- Var arkitekt for et sammenhængende sikkerhedsmålbillede, der koblede adgangsstyring i IAM med central hændelsesovervågning i SIEM.
+- Designede sikkerhedskontroller og zoneadskillelse for styrelsens SAP Basis-miljø, herunder klare grænser mellem udviklings-, test- og produktionssystemer.
+- Tegnede løsningen for udvidet overvågning af privilegerede systemhandlinger i SAP Basis, så kritiske ændringer automatisk blev ført ind i styrelsens SIEM.
+- Fastlagde principper for Zero Trust i styrelsens interne netværks- og brugeradgang med fokus på løbende verifikation af enheder og rettigheder.
+- Udarbejdede tekniske kravspecifikationer og kontrolkataloger for NIS2 til styrelsens leverandørstyring og hændelsesrapportering.
+- Afholdt designgennemgange med driftsleverandørens specialister for at sikre, at alle arkitekturkrav blev omsat korrekt uden at forstyrre månedlige regnskabskørsler.
+
+**Resultater:**
+Styrelsen opnåede fuld sporbarhed på administrative handlinger i de centrale økonomisystemer, reducerede antallet af ubegrænsede basisrettigheder markant og fik godkendt sin NIS2-efterlevelsesplan ved ekstern revision.
+
+**Anvendte teknologier:** IAM, NIS2, SIEM, Zero Trust, SAP Basis
+
+---
+
+### Kommunalt it-fællesskab
+**Periode:** Januar 2023 til december 2024 (2 år)
+**Branche:** Offentlig sektor
+**Rolle:** Sikkerhedsspecialist (konsulent)
+
+**Forretningsmæssig baggrund:**
+Et fællesskab på tværs af flere danske kommuner ønskede at hæve det fælles sikkerhedsniveau for borgervendte og interne systemer, samtidig med at brugeradministrationen på tværs af kommunale forvaltninger skulle ensartes.
+
+**Arkitektur- og designbidrag:**
+- Designede en fælles Zero Trust-referencearkitektur til gradvis udfasning af brede netværksadgange mellem kommunale lokaliteter og centrale driftsmiljøer.
+- Fastlagde rollebilleder, godkendelsesgange og livscyklusregler i IAM for både kommunale medarbejdere, vikarer og eksterne konsulenter.
+- Tegnede løsningen for konsolidering af logkilder fra fagsystemer og netværkskomponenter ind i en fælles SIEM-platform med ensartede alarmeringskriterier.
+- Modellerede tekniske foranstaltninger og dokumentationskrav under NIS2, så medlemskommunerne fik en fælles skabelon til risikovurdering og beredskabsplaner.
+- Udarbejdede beslutningsoplæg for styregruppen om rækkefølgen af sikkerhedsløftene på baggrund af konsekvens- og modenhedsvurderinger.
+
+**Resultater:**
+Fællesskabet fik etableret en ensartet adgangsmodel for over 15.000 kommunale brugere og nedbragte tiden fra hændelsesregistrering til vurdering væsentligt.
+
+**Anvendte teknologier:** Zero Trust, IAM, NIS2, SIEM
+
+---
+
+### Regional sundheds- og driftsorganisation
+**Periode:** Januar 2021 til december 2022 (2 år)
+**Branche:** Offentlig sektor
+**Rolle:** Specialist i informationssikkerhed (konsulent)
+
+**Forretningsmæssig baggrund:**
+Organisationen stod over for stigende krav til beskyttelse af følsomme borger- og driftsdata samt behovet for hurtigere afdækning af uautoriserede adgangsforsøg døgnet rundt.
+
+**Arkitektur- og designbidrag:**
+- Var arkitekt for en ny struktur i IAM til opdeling af brugerrettigheder efter tjenstligt behov på tværs af administrative og driftsnære enheder.
+- Designede opdaterede detektionsscenarier og eskalationsveje i SIEM med fokus på usædvanlige logins, rettighedsændringer og store dataudtræk.
+- Fastlagde kravene til teknisk logningsdybde og opbevaringsperioder i tråd med forberedelserne til NIS2 og regionale sikkerhedspolitikker.
+- Gennemførte arkitekturgranskninger af nye fagsystemer inden idriftsættelse, hvor Testkonsulent 298 stillede bindende designkrav til adgangskontrol og sporbarhed.
+- Sparrede løbende med regionens it-ledelse om prioritering af tekniske sikkerhedsforbedringer uden at hæmme daglig drift.
+
+**Resultater:**
+Antallet af falske alarmer i den centrale overvågning faldt med over en tredjedel, mens dækningen af kritiske systemer steg markant.
+
+**Anvendte teknologier:** IAM, NIS2, SIEM
+
+---
+
+### Offentlig forsynings- og infrastrukturmyndighed
+**Periode:** December 2019 til december 2020 (1 år)
+**Branche:** Offentlig sektor
+**Rolle:** IT-sikkerhedsspecialist (konsulent)
+
+**Forretningsmæssig baggrund:**
+Myndigheden havde ansvar for samfundskritiske data- og overvågningstjenester og igangsatte et flerårigt program for at forberede organisationens tekniske kontroller til kommende europæiske krav i NIS2.
+
+**Arkitektur- og designbidrag:**
+- Designede en samlet gab-analyse og et teknisk målbillede for efterlevelse af NIS2 på tværs af myndighedens primære it-platforme.
+- Tegnede løsningen for udbygning af den eksisterende SIEM-opsætning med fokus på kritisk infrastruktur og eksterne leverandørforbindelser.
+- Fastlagde klassifikationsniveauer for sikkerhedshændelser og definerede krav til rettidig indberetning til relevante sektormyndigheder.
+- Udarbejdede arkitekturprincipper for adskillelse af driftsnetværk og administrative arbejdsstationer.
+
+**Resultater:**
+Myndigheden fik en realistisk og forankret implementeringsplan, som gjorde det muligt at igangsætte de første tekniske sikkerhedsløft inden for eksisterende budgetramme.
+
+**Anvendte teknologier:** NIS2, SIEM
+
+---
+
+### Statslig borgerservicemyndighed
+**Periode:** December 2018 til november 2019 (1 år)
+**Branche:** Offentlig sektor
+**Rolle:** IT-sikkerhedsspecialist (fastansat)
+
+**Forretningsmæssig baggrund:**
+Myndigheden ønskede at bevæge sig fra spredt lokal logning til en samlet, centralt designet sikkerhedsovervågning for at øge overblikket over sine borgervendte portaler.
+
+**Arkitektur- og designbidrag:**
+- Designede strukturen for central indsamling og normalisering af sikkerhedslogs i myndighedens første fælles SIEM-løsning.
+- Fastlagde prioriteringen af, hvilke systemer og hændelsestyper der skulle tilkobles i første og anden bølge ud fra forretningskritikalitet.
+- Definerede samarbejdsflader og vurderingskriterier mellem driftsafdelingen og sikkerhedsteamet ved mistanke om sikkerhedsbrud.
+- Udarbejdede dokumentation og arkitekturtegninger til brug for myndighedens årlige sikkerhedsgennemgang.
+
+**Resultater:**
+Etablerede et samlet overblik over sikkerhedshændelser på tværs af myndighedens centrale portaler og dannede grundlaget for den videre modning af sikkerhedsarbejdet.
+
+**Anvendte teknologier:** SIEM
+
+---
+
+## Uddannelse og metodecertificeringer
+
+- **Cand.scient. i Informationssikkerhed og Systemdesign**, Dansk universitet, 2016 til 2018
+- **Bachelor i Datalogi og Organisationsdesign**, Dansk universitet, 2013 til 2016
+- **TOGAF Certified (Enterprise Architecture)**, 2022
+- **ITIL 4 Foundation**, 2020
+- **PRINCE2 Foundation**, 2019
+- **Sprog:** Dansk (modersmål, skrift og tale)
+- **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse

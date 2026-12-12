@@ -1,20 +1,147 @@
-Testkonsulent 200
-Testvej 200, 0000 Testby | +45 00 00 02 00 | konsulent200@example.com
+# CV: Testkonsulent 200
 
-PROFIL
-Sikkerhedsgodkendt it-arkitekt med seks års erfaring fra banksektoren (2020 til 2026) og en tidligere baggrund på to år som systemudvikler i detailbranchen (2018 til 2020). Testkonsulent 200 kombinerer praktisk udviklingsforståelse med evnen til at designe solide sikkerheds- og governance-arkitekturer i regulerede finansielle virksomheder.
+**Navn:** Testkonsulent 200
+**Mail:** konsulent200@example.com
+**Telefon:** +45 00 00 02 00
+**Adresse:** Testvej 200, 0000 Testby
+**Hovedprofil:** Sikkerhedsarkitekt (banksektoren) og tidligere systemudvikler (detailhandlen)
+**Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse
 
-SIKKERHEDSARKITEKTUR I BANKSEKTOREN (2020 TIL 2026)
-Har i seks år været it-arkitekt i et dansk pengeinstitut med ansvar for at tegne sikkerhedsløsninger på tværs af forretning og infrastruktur:
-* ISO 27001 (fem år, 2021 til 2026): Fastlagde arkitektur for informationssikkerhed, kontrolrammer og revisionsparathed.
-* NIS2 (fire år, 2022 til 2026): Designede efterlevelsesmodeller, risikoprocesser og krav til underleverandører.
-* SIEM (tre år, 2023 til 2026): Tegnede overvågnings- og logningsarkitektur i tæt samspil med bankens sikkerhedshold.
-* Zero Trust (to år, 2024 til 2026): Var arkitekt for adgangs- og segmenteringsmodeller på tværs af bankens kernetjenester.
+---
 
-I sit første år som arkitekt fra 2020 til 2021 arbejdede Testkonsulent 200 med overordnede sikkerhedsprincipper og interessentafklaring i bankens arkitekturudvalg.
+## Personlig og faglig profil
 
-SYSTEMUDVIKLING I DETAILBRANCHEN (2018 TIL 2020)
-Før skiftet til banksektoren udviklede, tilpassede og fejlrettede konsulenten gennem to år forretningsfunktioner til vare- og økonomistyring på SAP S/4HANA i en større detailkæde.
+Testkonsulent 200 er sikkerhedsarkitekt med 6 års erfaring fra banksektoren suppleret af 2 års praktisk baggrund som udvikler i detailhandlen. Kombinationen af dyb forståelse for sikkerhedsarkitektur, regulatoriske rammeværker og egen kodeerfaring gør konsulenten i stand til at tegne løsninger, der både holder til ekstern revision og faktisk kan bygges og driftes i praksis af udviklings- og driftsteams.
 
-METODER, KURSER OG FORMALIA
-Kandidat i informationsteknologi med kurser i TOGAF, ITIL og Scrum. Arbejder flydende på dansk og engelsk. Aktiv sikkerhedsgodkendelse.
+I det daglige samarbejde fungerer Testkonsulent 200 som en rolig og tydelig brobygger mellem direktion, compliance, intern revision og tekniske teams. Konsulenten formidler sikkerhedsrisici i et enkelt forretningssprog uden at skabe unødig alarmisme, og står fast på dokumenterede prioriteringer, når tidsplaner eller revisionsfrister er under pres. Når der skal gennemføres større sikkerhedsløft, sikrer konsulenten klar ansvarsfordeling, målbare kontroller og gennemarbejdet overdragelse til kundens faste sikkerhedsorganisation.
+
+---
+
+## Fagligt fokus og metode
+
+* **Sikkerhedsarkitektur i banksektoren (6 år):** ISO 27001 (5 år), NIS2 (4 år), SIEM (3 år), Zero Trust (2 år).
+* **Systemudvikling i detailhandlen (2 år):** SAP S/4HANA (2 år).
+* **Rammeværker og leverancemetoder:** TOGAF, ITIL Foundation, Scrum og agil leverance.
+
+---
+
+## Projekthistorik
+
+### Større dansk detailbank
+**Periode:** Siden december 2024 til december 2026 (2 år)
+**Branche:** Bank
+**Rolle:** Sikkerhedsarkitekt
+
+**Baggrund:** Banken igangsatte et flerårigt sikkerhedsprogram for at leve op til skærpede europæiske krav til modstandsdygtighed, styrke overvågningen af kritiske betalingssystemer og indføre en mere findelt tillidsmodel på tværs af netværk og applikationer.
+
+**Arkitekturarbejde:**
+* Tegnede den overordnede målarkitektur for bankens gradvise indførelse af Zero Trust på tværs af kundeplatforme, interne arbejdspladser og kernebankssystemer.
+* Designede sikkerhedskontroller og styringsstrukturer, der koblede kravene fra NIS2 direkte til bankens eksisterende ledelsessystem for informationssikkerhed efter ISO 27001.
+* Var arkitekt for udbygningen af bankens centrale log- og hændelsesarkitektur omkring SIEM, herunder krav til logkilder, korrelationsregler og eskalering ved sikkerhedshændelser.
+* Fastlagde sikkerhedsprincipper og arkitekturkrav til leverandørstyring, netværkssegmentering og nødprocedurer for kritiske forretningsprocesser.
+* Rådgav bankens arkitekturråd og it-sikkerhedsudvalg om risikobaseret prioritering af investeringer og faser.
+
+**Resultat og overdragelse:** Banken bestod ekstern gennemgang uden kritiske anmærkninger og fik etableret en sammenhængende sikkerhedsarkitektur, som det interne arkitekturteam nu driver videre.
+**Anvendte teknologier og standarder:** Zero Trust, NIS2, ISO 27001, SIEM.
+
+---
+
+### Nordisk finanskoncern
+**Periode:** Fra december 2023 til december 2024 (1 år)
+**Branche:** Bank
+**Rolle:** Enterprise- og sikkerhedsarkitekt
+
+**Baggrund:** Finanskoncernen havde behov for at ensrette sin sikkerhedsovervågning og hændelsesrapportering på tværs af nordiske datterselskaber, hvor lokale løsninger gjorde det vanskeligt at skabe hurtigt overblik ved angreb eller driftsforstyrrelser.
+
+**Arkitekturarbejde:**
+* Designede den tværgående arkitektur for central logindsamling og sikkerhedsovervågning baseret på SIEM på tværs af tre forretningsområder.
+* Fastlagde en fælles kontrolramme, der samlede krav fra NIS2 og koncernens certificering under ISO 27001 i ét ensartet dokumentationsspor.
+* Var arkitekt for sammenhængen mellem tekniske alarmer, beredskabsplaner og de lovpligtige indberetningsfrister over for myndigheder.
+* Udarbejdede løsningsbeskrivelser og gennemførte arkitekturreviews af centrale forretningsprojekter for at sikre indbygget sikkerhed fra start.
+* Sparrede tæt med den nordiske sikkerhedschef om afgrænsning af roller mellem koncernsikkerhed og lokale driftsteams.
+
+**Resultat og overdragelse:** Koncernen fik markant hurtigere detektion af uregelmæssigheder og én fælles rapporteringsmodel til ledelse og tilsyn. Alle arkitekturdokumenter blev overdraget til koncernens faste arkitekter.
+**Anvendte teknologier og standarder:** NIS2, ISO 27001, SIEM.
+
+---
+
+### Dansk erhvervs- og investeringsbank
+**Periode:** Fra december 2022 til december 2023 (1 år)
+**Branche:** Bank
+**Rolle:** Sikkerhedsarkitekt
+
+**Baggrund:** Banken ønskede tidligt at forberede sin tekniske arkitektur og sine styringsprocesser på kommende krav til cybersikkerhed i finanssektoren samt lukke gab identificeret i den årlige sikkerhedsaudit.
+
+**Arkitekturarbejde:**
+* Gennemførte en samlet gabanalyse og tegnede målbilledet for bankens efterlevelse af NIS2 i samspil med ISO 27001.
+* Designede forbedrede sikkerhedskrav til adgangsstyring, adskillelse af test- og produktionsmiljøer samt risikovurdering af kritiske underleverandører.
+* Fastlagde en struktur for teknisk risikoregister, der koblede konkrete arkitektursvagheder til ledelsesbeslutninger og handlingsplaner.
+* Faciliterede arbejdsgruppemøder med driftsansvarlige, udviklingschefer og compliance for at forankre de nye krav realistisk i hverdagen.
+* Udarbejdede beslutningsgrundlag til direktionen med tydelig tids- og ressourceestimering for hvert sikkerhedstiltag.
+
+**Resultat og overdragelse:** Banken stod med en godkendt køreplan og lukkede samtlige væsentlige revisionsbemærkninger inden årsskiftet. Ansvaret blev overdraget til den interne informationssikkerhedsfunktion.
+**Anvendte teknologier og standarder:** NIS2, ISO 27001.
+
+---
+
+### Regionalt pengeinstitut
+**Periode:** Fra december 2021 til december 2022 (1 år)
+**Branche:** Bank
+**Rolle:** Sikkerhedsarkitekt
+
+**Baggrund:** Pengeinstituttet ønskede at formalisere og løfte modenheden i sit arbejde med informationssikkerhed som forberedelse til en samlet certificering og skærpede forventninger fra eksterne samarbejdspartnere.
+
+**Arkitekturarbejde:**
+* Var arkitekt for opbygningen af de tekniske sikkerhedskontroller og den tilhørende systemdokumentation under ISO 27001.
+* Designede klassificeringsmodel for forretningskritiske systemer og data, så beskyttelsesniveauet matchede den reelle forretningsrisiko.
+* Fastlagde tekniske krav til sårbarhedshåndtering, ændringskontrol og løbende sikkerhedstest ved systemopdateringer.
+* Gennemførte arkitekturgennemgang af pengeinstituttets vigtigste kundevendte og interne platforme sammen med IT-driften.
+
+**Resultat og overdragelse:** Pengeinstituttet opnåede en sammenhængende og reviderbar sikkerhedsstruktur efter ISO 27001 med klart ejerskab i både IT og forretning.
+**Anvendte teknologier og standarder:** ISO 27001.
+
+---
+
+### Mellemstor dansk sparekasse
+**Periode:** Fra december 2020 til december 2021 (1 år)
+**Branche:** Bank
+**Rolle:** Sikkerhedsarkitekt
+
+**Baggrund:** Sparekassen stod foran en modernisering af flere interne betalings- og kundesystemer og havde brug for en sikkerhedsarkitekt til at etablere klare designprincipper før de nye løsninger blev sat i drift.
+
+**Arkitekturarbejde:**
+* Designede grundlæggende sikkerhedsmønstre for databeskyttelse, netværksadskillelse og rettighedstildeling på tværs af sparekassens applikationslandskab.
+* Var arkitekt for sikkerhedsvurderinger ved indkøb af nye eksterne forretningssystemer og opsatte faste tjekpunkter for teknisk godkendelse.
+* Fastlagde krav til logning, backupadskillelse og gendannelsesprøver i tæt samarbejde med IT-driften.
+* Udarbejdede overskuelige arkitekturtegninger og sikkerhedsretningslinjer, som udviklings- og driftspartnere skulle efterleve.
+
+**Resultat og overdragelse:** Sparekassen fik etableret en fast arkitekturpraksis for nye IT-projekter, hvilket mindskede antallet af dyre efterjusteringer op til idriftsættelse.
+**Fokusområder:** Sikkerhedsarkitektur, risikovurdering og sikkerhedskrav ved systemanskaffelse.
+
+---
+
+### Landsdækkende detailkoncern
+**Periode:** I to år fra december 2018 til december 2020
+**Branche:** Detail
+**Rolle:** Systemudvikler (fastansat)
+
+**Baggrund:** Detailkoncernen rullede en ny fælles forretningsplatform ud til over hundrede butikker og centrallagre for at opnå hurtigere varegenopfyldning, mere præcis prisstyring og bedre lageroverblik.
+
+**Udviklingsarbejde:**
+* Udviklede og programmerede tilpasninger og forretningslogik i SAP S/4HANA inden for lagerstyring, indkøb og vareallokering til butikkerne.
+* Skrev udvidelser til automatisk prisopdatering og kampagnehåndtering i tæt samarbejde med koncernens indkøbs- og logistikspecialister.
+* Vedligeholdt eksisterende moduler i SAP S/4HANA og fejlrettede driftskritiske hændelser i forbindelse med sæsonudsalg og højtider.
+* Deltog i kodereviews, automatiseret test og løbende fejlretning efter hver udrulningsbølge til nye butiksregioner.
+* Dokumenterede udviklede komponenter og snitflader til brug for det faste applikationsteam.
+
+**Resultat og overdragelse:** Samtlige butikker og lagre kom stabilt på den nye platform med hurtigere vareflow og færre lagerafvigelser, før Testkonsulent 200 i december 2020 skiftede spor til sikkerhedsarkitektur i banksektoren.
+**Anvendte teknologier:** SAP S/4HANA.
+
+---
+
+## Uddannelse, certificeringer, sprog og sikkerhed
+
+* **Uddannelse:** Cand.it. i informationssikkerhed og softwarekonstruktion, Dansk universitet, afsluttet 2018.
+* **Certificeringer og kurser:** TOGAF Foundation (2021), ITIL Foundation (2020), Scrum og agil leverance (2019).
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale).
+* **Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse.

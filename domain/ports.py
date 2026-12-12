@@ -6,6 +6,7 @@ reglerne (ports and adapters, rapportens afsnit 4.2). Protocol betyder, at en kl
 hvis den har metoderne. Den behøver ikke arve herfra.
 """
 
+from collections.abc import Sequence
 from typing import Protocol
 from uuid import UUID
 
@@ -13,7 +14,12 @@ from domain.katalog.konsulent_profil import KonsulentProfil
 from domain.katalog.value_objects import AnonymiseretProfil
 from domain.match.opgave import Opgave
 from domain.match.shortlist import Shortlist
-from domain.match.value_objects import MatchScore, OpgaveKravprofil
+from domain.match.value_objects import (
+    MatchResultat,
+    MatchScore,
+    OpgaveKravprofil,
+    VurderetKandidat,
+)
 
 
 class KonsulentProfilRepository(Protocol):
@@ -75,3 +81,20 @@ class MatchScorerPort(Protocol):
     model_version: str
 
     def score(self, kravprofil: OpgaveKravprofil, profil: AnonymiseretProfil) -> MatchScore: ...
+
+
+class VurderingFejl(Exception):
+    """Trin 2 kunne ikke bruges, fordi LLM'en ikke svarede, eller svaret ikke kunne læses."""
+
+
+class KandidatVurderingPort(Protocol):
+    """Trin 2: læser de rensede CV'er for ML-modellens forudvalg og vælger de bedste.
+
+    Kaster VurderingFejl, hvis vurderingen ikke kan bruges. Så bruges ML-rækkefølgen.
+    """
+
+    model_version: str
+
+    def vurder(
+        self, kravprofil: OpgaveKravprofil, kandidater: Sequence[MatchResultat], antal: int
+    ) -> list[VurderetKandidat]: ...

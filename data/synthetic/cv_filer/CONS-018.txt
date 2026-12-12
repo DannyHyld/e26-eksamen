@@ -1,18 +1,168 @@
+CURRICULUM VITAE
+
 Testkonsulent 018
-Mail: konsulent018@example.com | Telefon: +45 00 00 00 18 | Adresse: Testvej 18, 0000 Testby
+Mail: konsulent018@example.com
+Telefon: +45 00 00 00 18
+Adresse: Testvej 18, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Profil
-Testkonsulent 018 er en erfaren teknisk projektleder med sytten års samlet erfaring fordelt på fjorten år i medicinalbranchen og tre år i banksektoren. Styrken ligger i stram leverancestyring, budgetkontrol og tydelig kommunikation mellem forretning og it.
+LEDELSESPROFIL
 
-Erfaring fra medicinalbranchen (14 år, 2012 til 2026)
-Gennem fjorten år i pharmasektoren ledte Testkonsulent 018 både enkeltprojekter og større programmer med fuldt budgetansvar og styregrupperapportering.
-* I tre år styrede konsulenten et dataplatformsinitiativ omkring Spark, hvor leverandører og interne specialister blev koordineret mod faste milepæle.
-* Gennem tre år var konsulenten ansvarlig for fremdrift, risici og kvalitetssikring i dataprojekter baseret på SQL.
-* I tre år ledte og koordinerede vedkommende leveranceforløb, hvor analyseteams udviklede løsninger i Python til produktionsopfølgning.
-* De øvrige år i medicinalbranchen dækkede projektledelse af forretningsnære it-projekter, udbud og forandringsledelse.
+Testkonsulent 018 er en senior it-projektleder med 17 års samlet erfaring fordelt på 14 år i medicinal- og life science-branchen samt 3 år i banksektoren. Erfaringen spænder fra komplekse, regulatorisk tunge programmer i internationale produktions- og forskningsmiljøer til stramt styrede kerneprojekter i den finansielle sektor.
 
-Erfaring fra banksektoren (3 år, 2009 til 2012)
-I tre år ledte konsulenten drifts- og vedligeholdelsesprojekter i en dansk bank. Herunder var vedkommende i et år ansvarlig for planlægning og koordinering af opgraderingsleverancer omkring JCL.
+Gennem de seneste tre år har Testkonsulent 018 ledet større dataplatforms- og analyseleverancer i pharma med anvendelse af SQL, Spark og Python. Tidligere i karrieren omfattede projektledelsesansvaret også et års ledelse af et kritisk batchspor baseret på JCL i banksektoren. Konsulenten koder ikke selv, men har tilstrækkelig teknisk indsigt til at udfordre estimater, afdække risici i afhængigheder og føre kvalificerede samtaler med både arkitekter, datateams og forretningsledere.
 
-Metode, sprog og sikkerhedsgodkendelse
-Uddannet civiløkonom. Certificeret i PRINCE2, SAFe og ITIL. Arbejder på dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.
+I samarbejdet er Testkonsulent 018 struktureret, tydelig og rolig under pres. I regulerede brancher, hvor dokumentation, sporbarhed og godkendelsesporte er ufravigelige, formår konsulenten at holde momentum i leverancerne uden at gå på kompromis med kvaliteten. Kommunikationen tilpasses målgruppen, uanset om det handler om en international styregruppe på engelsk eller et praktisk opfølgningsmøde med drifts- og kvalitetspersonale på dansk.
+
+ERFARINGSOVERSIGT
+
+Roller og brancher:
+* Projektleder i pharma og life science: 14 år (december 2012 til december 2026)
+* Projektleder i banksektoren: 3 år (december 2009 til november 2012)
+
+Teknologier i ledede projekter:
+* SQL: 3 år (pharma, 2024 til 2026)
+* Spark: 3 år (pharma, 2024 til 2026)
+* Python: 3 år (pharma, 2024 til 2026)
+* JCL: 1 år (bank, 2011 til 2012)
+
+UDVALGTE PROJEKTER OG ANSÆTTELSER
+
+1. International medicinalvirksomhed (Pharma)
+Periode: Januar 2024 til december 2026 (3 år)
+Rolle: Senior projektleder
+
+Baggrund:
+Virksomheden iværksatte et treårigt program for at samle kliniske forsøgsdata og produktionsdata på en fælles global analyseplatform. Formålet var at forkorte analysetiden på tværs af landegrænser og sikre ensartet datakvalitet over for internationale sundhedsmyndigheder.
+
+Mit ansvar i hverdagen:
+* Ledte et internationalt projektteam på tolv personer fordelt på Danmark og udlandet, med engelsk som dagligt arbejdssprog.
+* Havde fuldt budget- og leveranceansvar over for den globale styregruppe med månedlige beslutningsmøder.
+* Koordinerede prioritering af datapipelines i Spark og Python samt strukturerede dataudtræk i SQL på tværs af tre leverancespor.
+* Styrede krav til validering, sporbarhed og kvalitetsgodkendelse i tæt samarbejde med virksomhedens kvalitetsorganisation.
+* Forhandlede ændringsanmodninger og leveranceplaner med to eksterne konsulenthuse.
+* Planlagde trinvis idriftsættelse, træning af superbrugerne og endelig overdragelse til global drift.
+
+Resultat og teknologier:
+Platformen blev udrullet til alle planlagte forsknings- og produktionsenheder inden for tidsplan og godkendt økonomisk ramme, og godkendelsesprocessen gennemførte myndighedsrevision uden bemærkninger.
+Teknologier i projektet: SQL, Spark, Python.
+
+2. Dansk biofarmaceutisk koncern (Pharma)
+Periode: Marts 2021 til december 2023 (knap 3 år)
+Rolle: Projektleder
+
+Baggrund:
+Koncernen udvidede sin produktionskapacitet og skulle samtidig modernisere styringen af afvigelseshåndtering, dokumentgodkendelse og kvalitetsrapportering på to danske fabrikker.
+
+Mit ansvar i hverdagen:
+* Ledte omlægningen af forretningsprocesser og tilhørende it-understøttelse i tæt samspil med produktionsledelse og kvalitetssikring.
+* Udarbejdede projektcharter, detaljeret milepælsplan og valideringsplan i overensstemmelse med koncernens kvalitetskrav.
+* Koordinerede ressourcer på tværs af produktion, it-drift og ekstern systemleverandør.
+* Faciliterede ugentlige risikogenemgange og sikrede hurtig eskalering af flaskehalse i godkendelseskæden.
+* Stod for planlægning af testforløb, undervisning af 180 medarbejdere og løbende opfølgning i hypercare-perioden.
+
+Resultat og teknologier:
+De nye arbejdsgange blev sat i drift uden produktionsstop, og gennemløbstiden på afvigelsessager faldt betydeligt i løbet af det første halve år.
+
+3. Nordisk lægemiddelproducent (Pharma)
+Periode: September 2018 til februar 2021 (2,5 år)
+Rolle: Projektleder
+
+Baggrund:
+Virksomheden manglede fælles planlægningsprocesser for forsyningskæde og lagerstyring på tværs af sine europæiske enheder, hvilket førte til skæv lagerbinding og forsinkede leverancer.
+
+Mit ansvar i hverdagen:
+* Var ansvarlig for projektets samlede fremdrift, økonomi og interessenthåndtering i fire lande.
+* Ledte arbejdsgrupper med planlæggere og indkøbere på både dansk og engelsk for at fastlægge fælles standardprocesser.
+* Koordinerede datamigrering, datavask og prøveafvikling før skift til den fælles planlægningsmodel.
+* Styrede leverandørens leverancer ud fra aftalte betalingsmilepæle og kvalitetskriterier.
+* Afviklede ledelsesorienteringer og sikrede lokal forankring på hvert produktionssted.
+
+Resultat og teknologier:
+Alle fire enheder overgik til den fælles planlægningsmodel, hvilket forbedrede leveringssikkerheden og gav ledelsen et samlet overblik over lagerbeholdninger.
+
+4. Internationalt life science-selskab (Pharma)
+Periode: Juni 2015 til august 2018 (3 år)
+Rolle: Projektleder
+
+Baggrund:
+Selskabet ønskede en mere gennemsigtig porteføljestyring af sine kliniske studier samt bedre opfølgning på milepæle og budgetter på tværs af udviklingsafdelingerne.
+
+Mit ansvar i hverdagen:
+* Ledte etableringen af en fælles porteføljestyringsmodel og tilhørende rapporteringskadence for kliniske projektledere.
+* Koordinerede kravspecifikation, udbudsproces og kontraktindgåelse med udvalgt leverandør.
+* Havde budgetansvar og styrede projektteamet gennem designfase, brugerafprøvning og udrulning.
+* Sikrede at nye godkendelses- og ændringsprocesser blev dokumenteret og indarbejdet i de eksisterende kvalitetsmanualer.
+
+Resultat og teknologier:
+Ledelsen fik samlet kvartals- og månedsrapportering på tværs af hele studieporteføljen, og usikkerheden i budgetopfølgningen blev markant reduceret.
+
+5. Dansk medicinalvirksomhed (Pharma)
+Periode: December 2012 til maj 2015 (2,5 år)
+Rolle: Projektleder
+
+Baggrund:
+Virksomhedens kvalitetslaboratorier stod over for stigende prøvevolumener og havde brug for at ensarte prøveflow, dokumentation og planlægning af udstyrskalibrering.
+
+Mit ansvar i hverdagen:
+* Ledte projektet i tæt samarbejde med laboratoriechefer, kemikere og interne it-koordinatorer.
+* Planlagde og styrede arbejdsgangsanalyser, tidsplaner og risikohåndtering gennem hele forløbet.
+* Koordinerede valideringsdokumentation og brugeraccepttest, så løsningen levede op til gældende revisionskrav.
+* Sikrede systematisk oplæring af laboratoriepersonale og overlevering til lokal systemejer.
+
+Resultat og teknologier:
+Prøveflowet blev ensartet på tværs af to laboratorier, og spildtiden ved manuel opfølgning på kalibreringer faldt tydeligt.
+
+6. Større dansk detailbank (Bank)
+Periode: Juni 2011 til november 2012 (1,5 år, heraf 1 år med særskilt ansvar for batchsporet)
+Rolle: Projektleder
+
+Baggrund:
+Banken gennemførte en konsolidering af sine natlige afregnings- og afstemningskørsler for at forkorte natvinduet og reducere antallet af manuelle driftsindgreb.
+
+Mit ansvar i hverdagen:
+* Ledte projektsporet for tilpasning og omlægning af natlige batchkørsler gennem et helt år fra juni 2011 til juni 2012, med direkte styring af leverancerne omkring JCL.
+* Koordinerede testvinduer, afhængigheder og produktionssætninger mellem kernebankdrift, udviklere og forretningsansvarlige.
+* Styrede afvigelseshåndtering, fejlprioritering og beredskabsplaner i forbindelse med weekendomlægninger.
+* Udarbejdede ugentlige statusrapporter til bankens it-direktion samt opfølgning på driftsstabilitet efter skiftet.
+
+Resultat og teknologier:
+Kørselstiden for natafviklingen blev forkortet efter planen, og antallet af driftsalarmer faldt mærkbart i månederne efter idriftsættelse.
+Teknologi i projektet: JCL (1 år).
+
+7. Nordisk finanskoncern (Bank)
+Periode: December 2009 til maj 2011 (1,5 år)
+Rolle: Projektleder
+
+Baggrund:
+Erhvervsbankdivisionen skulle indføre ensartede interne kontrolprocedurer og opdaterede rådgiverprocesser ved kreditbehandling af mellemstore erhvervskunder.
+
+Mit ansvar i hverdagen:
+* Ledte projektgruppen bestående af kreditkonsulenter, jurister og procesansvarlige i Danmark og Norden.
+* Planlagde workshops, kravafklaring og udrulningsplan til rådgivningscentre.
+* Koordinerede intern undervisning, kommunikation og opfølgning på efterlevelse efter implementering.
+* Havde løbende opfølgning på projektets økonomi og milepæle over for områdedirektøren.
+
+Resultat og teknologier:
+De nye kontrol- og rådgiverprocesser blev taget i brug i alle planlagte erhvervscentre til den fastsatte tidsfrist.
+
+UDDANNELSE
+
+2009: Cand.oecon. fra dansk universitet
+2006: Bachelor i økonomi fra dansk universitet
+
+CERTIFICERINGER OG METODER
+
+* PRINCE2 Practitioner
+* SAFe Agilist
+* Certificeret Scrum Master
+* ITIL Foundation
+* Kurser i reguleret projektledelse, leverandørstyring og forandringsledelse
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+* Dansk: Modersmål, flydende i skrift og tale.
+* Engelsk: Flydende på forhandlings- og ledelsesniveau i skrift og tale, anvendt dagligt i internationale projekter.
+* Sikkerhedsgodkendelse: Testkonsulent 018 har ingen aktiv sikkerhedsgodkendelse.

@@ -1,19 +1,89 @@
-Testkonsulent 014
-konsulent014@example.com | +45 00 00 00 14 | Testvej 14, 0000 Testby
+TESTKONSULENT 014
+Dataingeniør med fokus på medicinal- og pharmabranchen
 
-Introduktion
-Testkonsulent 014 er dataingeniør med fire års erfaring fra medicinalbranchen. Fokus er kodebaseret databehandling, reproducerbare datastrømme og tæt samarbejde med kvalitetssikring og forretningsenheder i en reguleret sektor.
+KONTAKT OG NØGLEDATA
+Navn: Testkonsulent 014
+E-mail: konsulent014@example.com
+Telefon: +45 00 00 00 14
+Adresse: Testvej 14, 0000 Testby
+Status: Aktiv konsulent
+Erfaring: 4 år som dataingeniør i medicinalbranchen (2022 til 2026)
+Teknologier: SQL (3 år), dbt (2 år), Spark (2 år), Python (1 år)
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Udvalgte leverancer i medicinalbranchen
-* Dataplatform til produktionsovervågning: Gennem tre år udviklede, skrev og fejlrettede Testkonsulent 014 forespørgsler, tabeller og datakvalitetstjek i SQL til opfølgning på produktionspartier.
-* Transformation og dokumentation af analysedata: I to år programmerede og vedligeholdt konsulenten modulære datamodeller og test i dbt, så analytikere fik ensartede og dokumenterede datasæt.
-* Storskala databehandling af kliniske og logistiske data: Over to år udviklede og fejlrettede konsulenten distribuerede kørsler i Spark samt gennem et år skrev og vedligeholdt hjælpescripts og datavalidering i Python.
+FAGLIG PROFIL
+Testkonsulent 014 er en grundig og løsningsorienteret dataingeniør med 4 års erfaring inden for medicinal- og pharmabranchen. Hverdagen handler om selv at skrive, udvikle, programmere, vedligeholde og fejlrette datapipelines og datatransformationer, der leverer pålidelige og sporbare data til produktion, kvalitetssikring og kliniske analyser.
 
-Samlet erfaring
-Fire år som dataingeniør i pharmasektoren med konkret erfaring i SQL (3 år), dbt (2 år), Spark (2 år) og Python (1 år).
+Arbejdet i en stærkt reguleret branche har givet en fast vane for rene datamodeller, gennemtestet kode og tydelig dokumentation, så både dataanalytikere og kvalitetsafdelinger kan stole på tallene. Konsulenten kommunikerer klart og ukompliceret på både dansk og engelsk med både teknikere og forretningsfolk. I flere af de nyere projekter har konsulenten desuden deltaget i styregruppemøder for at gennemgå datakvalitet, tekniske afhængigheder og leverancefremdrift, mens det daglige hovedarbejde hele tiden har været praktisk kodning i Python, dbt, Spark og SQL. Konsulenten har gyldig sikkerhedsgodkendelse.
 
-Uddannelse og metode
-Kandidatgrad i matematisk modellering. Arbejder dagligt efter Scrum og har gennemført kurser i datagovernance og kvalitetssikring i medicinalindustrien.
+KUNDEPROJEKTER OG ERFARING
 
-Sprog og sikkerhedsgodkendelse
-Behersker dansk og engelsk flydende. Har gældende sikkerhedsgodkendelse.
+International medicinalvirksomhed (Pharma)
+Periode: December 2025 til december 2026
+Rolle: Dataingeniør
+Baggrund:
+Virksomheden havde behov for at samle produktions- og kvalitetsdata fra flere fabrikker i én fælles analytisk dataplatform, så afvigelser i fremstillingen kunne opdages hurtigere og dokumenteres entydigt over for interne og eksterne kvalitetsfunktioner.
+Daglige opgaver:
+* Udviklede og programmerede dataindlæsnings- og behandlingsrutiner i Python og Spark til store mængder produktions- og batchdata.
+* Skrev modulære datatransformationer og automatiserede datakvalitetstest i dbt og SQL, så fejl i rådata blev fanget før videre rapportering.
+* Vedligeholdt eksisterende databehandlingskæder og optimerede langsomme udtræk i SQL og Spark for at forkorte den natlige kørselstid.
+* Fejlrettede afvigelser i historiske dataoverførsler og dokumenterede ændringer med fuld sporbarhed.
+* Deltog i styregruppemøder for at fremlægge målinger af datakvalitet og tekniske risici for ledelsen, mens hovedparten af arbejdstiden lå i selve kodebasen.
+Resultater:
+Kørselstiden for de natlige datakørsler blev reduceret mærkbart, og kvalitetsafdelingen fik et ensartet og verificeret datagrundlag på tværs af produktionsstederne.
+Teknologier: Python, dbt, Spark, SQL
+
+Dansk lægemiddelproducent (Pharma)
+Periode: December 2024 til november 2025
+Rolle: Dataingeniør
+Baggrund:
+Lægemiddelproducenten moderniserede sin dataplatform til opfølgning på forsyningskæde, lagerholdbarhed og produktionsplanlægning. Tidligere manuelle datatræk skulle erstattes af automatiserede og testbare datamodeller.
+Daglige opgaver:
+* Skrev transformationslag og forretningslogik i dbt og SQL til beregning af lageromsætning, holdbarhedsrisici og leveringssikkerhed.
+* Udviklede distribuerede databehandlingsjob i Spark til samkøring af store transaktions- og logdatasæt fra flere produktionslinjer.
+* Vedligeholdt datatest, navngivningsstandarder og dokumentation direkte i dbt-projekterne, så nye analytikere let kunne genbruge tabellerne.
+* Fejlrettede datadubletter og uoverensstemmelser mellem råkilder og rapporteringslag i tæt dialog med forretningens nøglebrugere.
+* Har deltaget i styregruppemøder som teknisk bidragyder for at afklare prioriteringer i datamodellen, mens den primære rolle var daglig kodning og vedligeholdelse.
+Resultater:
+Planlægningsteamet kunne skifte fra ugentlige manuelle regnearksudtræk til dagligt opdaterede og kvalitetssikrede datasæt med færre fejlkilder.
+Teknologier: dbt, Spark, SQL
+
+Nordisk farmaceutisk koncern (Pharma)
+Periode: December 2023 til november 2024
+Rolle: Dataplatformsudvikler / Dataingeniør
+Baggrund:
+Koncernen ønskede en mere stabil struktur for sine kliniske og kommercielle rapporteringsdata på tværs af de nordiske markeder, hvor eksisterende forespørgsler var langsomme og vanskelige at vedligeholde.
+Daglige opgaver:
+* Skrev og omskrivede komplekse forespørgsler, visninger og datamodeller i SQL til brug for kliniske og kommercielle analyser.
+* Udviklede strukturerede kvalitetstjek i SQL, der kontrollerede fuldstændighed og sammenhæng ved hver indlæsning.
+* Vedligeholdt tabelstrukturer og fejlrettede fejlbehæftede sammenkoblinger på tværs af kildesystemer.
+* Samarbejdede med analytikere og kvalitetsansvarlige om præcise definitioner af nøgletal og datalinjer.
+Resultater:
+Testkonsulent 014 skabte en mere overskuelig datastruktur i SQL med markant færre fejl i de månedlige analyser og hurtigere svartider for brugerne.
+Teknologier: SQL
+
+Dansk biotek- og medicinalvirksomhed (Pharma)
+Periode: December 2022 til november 2023
+Rolle: Junior dataingeniør
+Baggrund:
+Virksomheden befandt sig i en opbygningsfase med voksende mængder forsøgs- og produktionsdata og havde brug for faste strukturer til dataindsamling, validering og dokumentation.
+Daglige opgaver:
+* Udviklede og vedligeholdt skemaregler, feltdefinitioner og datakataloger for interne forsøgs- og produktionsdatasæt.
+* Skrev krav- og testspecifikationer til datavalidering og hjalp med at opspore og rette mangelfulde dataleverancer fra samarbejdspartnere.
+* Vedligeholdt strukturering af rådata og sikrede tydelig sporbarhed fra modtagelse til arkivering.
+* Fejlrettede fejlformaterede indlæsningsfiler sammen med laboratorie- og produktionsmedarbejdere.
+Resultater:
+Virksomheden fik etableret ensartede datastandarder og reducerede mængden af fejlbehæftede dataleverancer i de efterfølgende projektfaser.
+Teknologier: Datamodellering og datavalidering
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+* Cand.scient. i datavidenskab, dansk universitet (2022)
+* Bachelor i datalogi (2020)
+* Scrum-certificering (agil udvikling i tværfaglige teams)
+* PRINCE2-certificering (grundlæggende projektstruktur og leverancestyring)
+* Kursus i datakvalitet, dokumentationskrav og sporbarhed i medicinalbranchen
+
+SPROG OG SIKKERHEDSGODKENDELSE
+* Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

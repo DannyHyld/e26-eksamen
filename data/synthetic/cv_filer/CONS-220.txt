@@ -1,26 +1,127 @@
-Testkonsulent 220
-Adresse: Testvej 220, 0000 Testby
+# Curriculum Vitae: Testkonsulent 220
+
+**Stamdata**
+Navn: Testkonsulent 220
+E-mail: konsulent220@example.com
 Telefon: +45 00 00 02 20
-Mail: konsulent220@example.com
+Adresse: Testvej 220, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk (modersmål) og engelsk (gode skriftlige og mundtlige kundskaber)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Senior stormaskineudvikler med seksten års erfaring i den offentlige sektor (2010 til 2026). Testkonsulent 220 arbejder med udvikling, vedligeholdelse og fejlretning af store borger- og skatterelaterede kernesystemer, hvor høj oppetid og nøjagtige beregninger er ufravigelige krav.
+---
 
-Udvalgte projekter (nyeste øverst)
+## Samlet profil
 
-Videreudvikling af statsligt udbetalingssystem (2018 til 2026)
-* Programmerede ny beregningslogik og lovændringer i COBOL (seksten års samlet erfaring siden 2010).
-* Udviklede og vedligeholdt online transaktioner i CICS samt databasefunktioner i DB2 (tolv års erfaring med begge teknologier siden 2014).
-* Fejlrettede og optimerede afvikling og systemkørsler på z/OS (fjorten års erfaring siden 2012).
-* Deltog i agile leverancer og faste driftsoverdragelser med forretning og testteam.
+Testkonsulent 220 er en seniorudvikler med 16 års erfaring fra den offentlige sektor. Karrieren har fra starten været forankret i tunge, lovregulerede kerne- og registersystemer hos statslige styrelser, fællesoffentlige registerforvaltninger, kommunale it-fællesskaber og kommuner. Systemerne behandler dagligt skatte-, ydelses-, person- og borgerdata, hvor lovmedholdelighed og høj driftsstabilitet er ufravigelige krav.
 
-Modernisering af offentligt register (2014 til 2018)
-* Skrev og vedligeholdt moduler i COBOL på z/OS til behandling af store datamængder.
-* Indtrådte i 2014 i kodning og tilpasning af skærmtransaktioner i CICS samt tabeller og forespørgsler i DB2.
-* Bidrog til dokumentation, regressionstest og fejlretning i produktionsdrift efter ITIL.
+I det daglige samarbejde bidrager Testkonsulent 220 med ro, grundighed og stor respekt for eksisterende forretningslogik. Mange offentlige kernesystemer bærer på årtiers lovændringer og særregler, og konsulenten tager sig tid til at forstå sammenhængen i koden, før nye regler skrives ind. Kommunikation med forretningsjurister, sagsbehandlere, arkitekter og testansvarlige foregår i et ligefremt sprog, hvor tekniske begrænsninger og afledte konsekvenser forklares klart. Når en lovændring har en ufravigelig ikrafttrædelsesdato, holder konsulenten fokus på rene rettelser, grundige enhedstests og en overdragelse, som driftsorganisationen kan stole på.
 
-Forvaltning af kommunalt økonomisystem (2010 til 2014)
-* Testkonsulent 220 udviklede og vedligeholdt fra 2010 kerneprogrammer i COBOL til bogføring og årsafslutning.
-* Fra 2012 omfattede arbejdet også løbende fejlretning og tilpasning i driftsmiljøet på z/OS.
+Fagligt omfatter erfaringen 16 års udvikling i COBOL, 14 år på z/OS samt 12 år med både DB2 og CICS i den offentlige sektor.
 
-Uddannelse, sprog og sikkerhed
-Datamatiker med kurser i ITIL og agil leverance. Flydende i dansk og engelsk i skrift og tale. Ikke sikkerhedsgodkendt.
+---
+
+## Erfaringsoversigt
+
+* **Sektor:** Offentlig sektor (16 år)
+* **Rolle:** Seniorudvikler, systemudvikler og programmør (16 år)
+* **Teknologier:** COBOL (16 år), z/OS (14 år), DB2 (12 år), CICS (12 år)
+* **Arbejdsområder:** Lovimplementering, ydelsesberegning, offentlige grundregistre, transaktionsbehandling, dataoprensning og driftsstabilisering
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Statslig register- og skattemyndighed (Offentlig)
+**Periode:** Foråret 2024 til december 2026
+**Rolle:** Seniorudvikler
+
+**Baggrund:** Myndigheden gennemførte en række lovbestemte ændringer i centrale beregnings- og afregningssystemer for borgere og virksomheder, samtidig med at ældre programkomponenter skulle stabiliseres og dokumenteres til fremtidig forvaltning.
+
+**Udført arbejde:** Jeg udviklede nye beregningsmoduler i COBOL til implementering af ændrede sats- og fradragsregler på z/OS. Jeg programmerede og tilpassede tilhørende onlinetransaktioner i CICS, så sagsbehandlerne straks kunne se de opdaterede beregningsgrundlag i sagsbillederne. I forlængelse heraf skrev og optimerede jeg databasekald og tabelforespørgsler i DB2, så de månedlige massekørsler fortsat kunne afvikles inden for det afsatte driftsvindue. En væsentlig del af hverdagen bestod i at fejlrette særskilte randtilfælde meldt ind fra produktionsdriften og vedligeholde ældre programmer, så uensartet kode blev bragt op på teamets standarder. Jeg gennemførte løbende kodereviews for nyere udviklere i teamet og deltog i gennemgang af testresultater sammen med forretningskonsulenterne.
+
+**Leverance:** Samtlige lovændringer blev sat i drift til de fastsatte ikrafttrædelsesdatoer uden driftsstop og med færre fejlhenvendelser efter årsopgørelsen end tidligere år.
+**Teknologier:** COBOL, z/OS, DB2, CICS
+
+### Kommunalt it-fællesskab for ydelsesadministration (Offentlig)
+**Periode:** 2021 til foråret 2024 (3 år)
+**Rolle:** Systemudvikler
+
+**Baggrund:** It-fællesskabet drev en landsdækkende udbetalings- og sagsbehandlingsplatform til sociale ydelser for danske kommuner. Over tre år gennemgik løsningen både nye lovreformer og teknisk oprydning.
+
+**Udført arbejde:** I rollen som systemudvikler skrev jeg nye forretningsprogrammer i COBOL på z/OS til beregning af tillæg, modregninger og efterreguleringer. Jeg udviklede og vedligeholdt skærmtransaktioner i CICS, som gjorde det muligt for kommunale sagsbehandlere at simulere ændringer, inden udbetaling blev godkendt. Jeg programmerede opdateringsrutiner og afstemningsudtræk mod DB2 for at sikre fuld sporbarhed på samtlige udbetalingslinjer. Ved fejl i produktionskørsler fejlsøgte og fejlrettede jeg årsagen hurtigt i tæt samarbejde med driftsvagten. Derudover bidrog jeg med opbygning af faste regressionstestdata, så fremtidige ændringer kunne afprøves hurtigere.
+
+**Leverance:** Platformen leverede rettidige månedlige udbetalinger gennem hele treårsperioden på trods af gentagne regelændringer, og antallet af manuelle efterberegninger i kommunerne blev nedbragt.
+**Teknologier:** COBOL, z/OS, DB2, CICS
+
+### Statslig styrelse på beskæftigelsesområdet (Offentlig)
+**Periode:** 2019 til 2021
+**Rolle:** Udvikler
+
+**Baggrund:** Styrelsen skulle udvide udvekslingen af borger- og ydelsesoplysninger mellem centrale registre og kommunale sagsbehandlingssystemer for at undgå dobbeltindtastninger og fejludbetalinger.
+
+**Udført arbejde:** Jeg udviklede udvekslings- og valideringsprogrammer i COBOL på z/OS, som kontrollerede indkommende indberetninger mod eksisterende registeroplysninger. Jeg skrev nye onlinetjenester i CICS til direkte opslag i borgerhistorik og tilpassede tilhørende tabeller og adgangsrutiner i DB2. Jeg vedligeholdt de eksisterende behandlingsprogrammer under løbende regelændringer og fejlrettede uoverensstemmelser mellem indberettede og lagrede perioder. Samarbejdet med styrelsens testteam og eksterne leverandører foregik på både dansk og engelsk.
+
+**Leverance:** Udvekslingen mellem styrelsen og kommunerne gik i stabil drift med færre afviste indberetninger og hurtigere opdatering af borgerdata.
+**Teknologier:** COBOL, z/OS, DB2, CICS
+
+### Fællesoffentlig registerforvaltning (Offentlig)
+**Periode:** 2017 til 2019
+**Rolle:** Udvikler
+
+**Baggrund:** Registerforvaltningen skulle forbedre datakvaliteten og svartiderne i et centralt offentligt grundregister, som danner grundlag for opslag fra hundredvis af offentlige myndigheder.
+
+**Udført arbejde:** Jeg programmerede oprydnings- og kontrolprogrammer i COBOL på z/OS for at identificere og korrigere historiske uoverensstemmelser i stamdata. Jeg optimerede adgangen til store historiktabeller i DB2 og vedligeholdt de centrale opslagstransaktioner i CICS, så spidsbelastninger i dagtimerne blev håndteret stabilt. Jeg fejlrettede fejl i adresse- og statusopdateringer samt dokumenterede de ændrede programforløb grundigt til forvaltningens driftsgruppe.
+
+**Leverance:** Opslagstiderne i grundregistret blev forbedret mærkbart, og flere års akkumulerede datainkonsistenser blev rettet uden gener for tilsluttede myndigheder.
+**Teknologier:** COBOL, z/OS, DB2, CICS
+
+### Regional offentlig forvaltning (Offentlig)
+**Periode:** 2015 til 2017
+**Rolle:** Udvikler
+
+**Baggrund:** En regional forvaltning samlede sine administrative afregnings- og tilskudssystemer på en fælles central driftsplatform for at sikre mere ensartet drift og rapportering.
+
+**Udført arbejde:** Her arbejdede jeg for første gang bredt med både DB2 og CICS sammen med COBOL på z/OS. Jeg udviklede nye skærmbilleder og transaktionsprogrammer i CICS til registrering og godkendelse af ansøgninger. Jeg skrev konverterings- og indlæsningsprogrammer i COBOL, der overførte historiske sager til de nye tabeller i DB2. Jeg vedligeholdt og fejlrettede afregningsrutinerne under de første produktionskørsler og støttede superbrugerne under brugertesten.
+
+**Leverance:** Forvaltningen fik samlet sine tilskudsordninger på én platform med entydige afstemninger og kortere behandlingstid.
+**Teknologier:** COBOL, z/OS, DB2, CICS
+
+### Større dansk kommune (Offentlig)
+**Periode:** 2013 til 2015
+**Rolle:** Programmør og udvikler
+
+**Baggrund:** Kommunen opgraderede sine centrale opkrævnings- og ejendomsbidragssystemer og flyttede afviklingen over på en opdateret opsætning på z/OS.
+
+**Udført arbejde:** Jeg vedligeholdt og tilpassede eksisterende opkrævningsprogrammer i COBOL på z/OS i forbindelse med nye takster og betalingsfrister. Jeg skrev kontrolprogrammer i COBOL til sammenligning af opkrævningslister før og efter flytningen. Derudover fejlrettede jeg fejl i årsopgørelseskørsler og dokumenterede programafhængigheder for kommunens it-afdeling.
+
+**Leverance:** Opkrævningskørslerne for kommunens borgere og virksomheder fortsatte uden forsinkelser gennem hele overgangsperioden.
+**Teknologier:** COBOL, z/OS
+
+### Statslig forvaltningsenhed (Offentlig)
+**Periode:** Slutningen af 2010 til udgangen af 2012 (2 år)
+**Rolle:** Udvikler
+
+**Baggrund:** Forvaltningsenheden drev et ældre sags- og journalregister skrevet i COBOL og havde brug for løbende tilpasninger til nye indberetningskrav.
+
+**Udført arbejde:** Jeg programmerede nye rapportudtræk og datakontroller i COBOL til støtte for enhedens månedlige ledelsesrapportering. Jeg vedligeholdt eksisterende beregningsprogrammer, rettede fejl meldt ind fra sagsbehandlerne og deltog i afprøvning af ændringer før frigivelse.
+
+**Leverance:** Enheden fik stabile månedlige statistikudtræk og nedbragte antallet af manuelle rettelser i de årlige opgørelser.
+**Teknologier:** COBOL
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Datamatiker**, Dansk erhvervsakademi, afsluttet 2010
+* **Kursus i agil udvikling og Scrum i offentlige projekter**, 2019
+* **ITIL Foundation**, 2016
+* **Efteruddannelse i systematisk test og fejlfinding i store kernesystemer**, 2022
+
+---
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål
+* **Engelsk:** Gode skriftlige og mundtlige kundskaber, vant til dokumentation og tværnationale leverandørsamarbejder
+* **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse

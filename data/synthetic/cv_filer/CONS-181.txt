@@ -1,33 +1,144 @@
-Testkonsulent 181
-E-mail: konsulent181@example.com
-Telefon: +45 00 00 01 81
-Adresse: Testvej 181, 0000 Testby
+# CURRICULUM VITAE
 
-PROFIL
-Testkonsulent 181 er en erfaren softwareudvikler med ti års sammenhængende arbejde i energisektoren fra 2016 til 2026. Fokus ligger på stabil backendudvikling, databaser og driftskritiske webtjenester til forsyningsvirksomheder og energihandel. Samarbejdet sker tæt med forretningsanalytikere, produktejere og driftsteams i agile Scrum-forløb.
+**Navn:** Testkonsulent 181
+**Rolle:** Senior softwareudvikler inden for energisektoren
+**E-mail:** konsulent181@example.com
+**Telefon:** +45 00 00 01 81
+**Adresse:** Testvej 181, 0000 Testby
+**Status:** Aktiv freelancekonsulent
+**Sprog:** Dansk (modersmål), engelsk (flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
 
-KERNEKOMPETENCER
-* Systemudvikling i energibranchen (10 år, 2016 til 2026)
-* MySQL: 9 års praktisk udvikling og forespørgselsoptimering (siden 2017)
-* Flask: 9 års erfaring med opbygning og drift af webtjenester (siden 2017)
-* Python: 8 års kodning og vedligeholdelse (siden 2018)
-* .NET: 8 års udvikling af forretningskomponenter (siden 2018)
+---
 
-UDVALGTE PROJEKTER
-2021 til 2026: Udvikler, afregningsplatform hos dansk energiselskab
-Testkonsulent 181 udviklede og vedligeholdt centrale moduler til forbrugsafregning og målerdata. Programmerede nye integrationer i Python og Flask, fejlrettede ydeevneproblemer i MySQL og skrev udvidelser til eksisterende .NET-tjenester. Deltog i daglig sprintplanlægning efter Scrum og gennemførte kodereviews på tværs af to udviklingsteams.
+## Personlig og faglig profil
 
-2018 til 2021: Udvikler, handels- og prognosesystem i energisektoren
-Skrev beregningsmotorer i Python og .NET, vedligeholdt datamodeller i MySQL og udbyggede interne webgrænseflader med Flask. Arbejdede tæt sammen med risikoafdelingen om kravspecifikation og testforløb.
+Testkonsulent 181 er en erfaren dansk softwareudvikler med ti års samlet udviklingserfaring fra energisektoren, fra slutningen af 2016 til december 2026. Gennem hele karrieren har fokus ligget på praktisk systemudvikling, vedligeholdelse og fejlretning af forretningskritiske løsninger til elnet, fjernvarme, vedvarende energi og energihandel. Det tekniske tyngdepunkt er Python (otte år), Flask (ni år), MySQL (ni år) og .NET (otte år).
 
-2016 til 2018: Udvikler, kundeportal hos forsyningsvirksomhed
-Startede i branchen med fejlrettelse og løbende vedligeholdelse af ældre energiløsninger. Fra 2017 programmerede konsulenten nye tjenester i Flask og byggede databaselag i MySQL.
+I det daglige arbejde lægger Testkonsulent 181 vægt på gennemskuelig kode, hurtig fejlfinding og løsninger, der er lette at overdrage til kundens interne udviklere efter endt opgave. Samarbejdet med forretningssiden, driftsingeniører og produktejere tager udgangspunkt i konkrete data og klare afklaringer, så misforståelser om målerdata, afregningsregler og tidsserier bliver fanget tidligt i forløbet. Når leverancefrister er stramme, eksempelvis ved lovpligtige tarifændringer eller sæsonskift i varmeproduktionen, prioriterer konsulenten stabilitet, grundige tests og løbende dialog om risiko frem for uigennemtænkte genveje.
 
-UDDANNELSE OG KURSER
-* Professionsbachelor i softwareudvikling
-* Kursus i Scrum og agil leverance
-* ITIL Foundation introduktionskursus
+Kunder fremhæver især en rolig og systematisk arbejdsmåde i komplekse arvesystemer, hvor nye funktioner skal bygges sideløbende med sikker drift af eksisterende beregningsmotorer. Konsulenten trives både i små selvstændige opgaver og i større agile leveranceteams, hvor skriftlig dokumentation og sparring med yngre udviklere indgår som en fast del af hverdagen.
 
-SPROG OG SIKKERHEDSGODKENDELSE
-Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+---
+
+## Teknisk og branchemæssig erfaringsoversigt
+
+* **Rolle:** Udvikler og seniorudvikler (10 år, 2016 til 2026)
+* **Branche:** Energi, herunder netselskaber, fjernvarme, elforsyning, kraftvarme, vindenergi og energihandel (10 år)
+* **Teknologier:** Python (8 år), MySQL (9 år), Flask (9 år), .NET (8 år)
+* **Arbejdsform:** Praktisk kodning, nyudvikling, videreudvikling, databasedesign, fejlretning, test og vedligeholdelse
+* **Leverancemetoder:** Scrum, Kanban, agil leverance og driftsorienteret overdragelse efter ITIL
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Marts 2025 til december 2026 (nuværende opgave)
+**Kunde:** Regionalt netselskab (energisektoren)
+**Rolle:** Seniorudvikler
+**Baggrund:** Netselskabet skulle modernisere sin interne platform til opsamling og validering af timebaserede målerdata fra flere hundrede tusinde elforbrugere samt understøtte nye krav til datakvalitet ved afregning og netplanlægning.
+**Opgaver og ansvar:**
+* Udviklede nye indlæsnings- og valideringsmoduler i Python til kontrol af manglende eller afvigende måleraflæsninger i døgndrift.
+* Skrev webtjenester og interne sagsbehandlingsvisninger i Flask, som kundens dataanalytikere bruger til manuel godkendelse af korrektioner.
+* Programmerede og optimerede tabeller, indekser og udtræksforespørgsler i MySQL til håndtering af store historiske målerserier.
+* Fejlrettede eksisterende batchkørsler ved overgang mellem sommer- og vintertid samt ved ændrede nettariffer.
+* Vedligeholdt automatiserede enheds- og integrationstests for centrale beregningsfunktioner for at reducere fejl ved nye udgivelser.
+* Dokumenterede datastrømme og afholdt løbende kodegennemgange med netselskabets faste udviklingsteam.
+**Resultat og overdragelse:** Antallet af manuelle datakorrektioner faldt mærkbart i løbet af det første driftsår, og de nye moduler kører stabilt i daglig produktion med løbende overdragelse til interne udviklere.
+**Teknologier:** Python, Flask, MySQL
+
+### August 2023 til februar 2025
+**Kunde:** Nordisk energihandelsselskab (energisektoren)
+**Rolle:** Udvikler
+**Baggrund:** Selskabet ønskede at samle prognosedata, markedspriser og produktionsmeldinger på tværs af flere nordiske budområder i én fælles beregnings- og rapporteringsløsning til kortsigtet elhandel.
+**Opgaver og ansvar:**
+* Programmerede dataindsamlings- og beregningskomponenter i Python til daglig klargøring af elpris- og forbrugsprognoser.
+* Udviklede og vedligeholdt eksisterende afregnings- og porteføljemoduler i .NET, som dannede grundlag for kundens regnskabsmæssige opfølgning.
+* Skrev interne kontrolgrænseflader i Flask til hurtig visning af afvigelser mellem planlagt og faktisk produktion.
+* Designet og vedligeholdt databasestrukturer og lagrede rutiner i MySQL til hurtig opslagshastighed ved morgenens handelssessioner.
+* Fejlrettede tidszoneproblemer og afrundingsforskelle i udvekslingen mellem de ældre .NET-komponenter og de nye Python-tjenester.
+* Deltog i daglige standups på dansk og engelsk med handlere og udviklere på tværs af nordiske kontorer.
+**Resultat og overdragelse:** Morgenkørslerne blev markant hurtigere og mere stabile, og alle komponenter blev afleveret med fejlfindingsvejledninger og testdatasæt til den interne it-afdeling.
+**Teknologier:** Python, .NET, Flask, MySQL
+
+### Januar 2022 til juli 2023
+**Kunde:** Større dansk fjernvarmeselskab (energisektoren)
+**Rolle:** Udvikler
+**Baggrund:** Fjernvarmeselskabet udbyggede sit ledningsnet til nye byområder og havde behov for en pålidelig løsning til overvågning af fremløbstemperaturer, afkøling hos slutkunder og beregning af incitamentstariffer.
+**Opgaver og ansvar:**
+* Udviklede beregningsprogrammer i Python til daglig opgørelse af kunders afkølingsniveauer og identifikation af anlæg med unormalt varmetab.
+* Byggede og vedligeholdt interne webværktøjer i Flask til driftspersonale og kundeservice, så rådgivere hurtigt kunne slå historik op under kundesamtaler.
+* Skrev og fejlrettede integrationskomponenter i .NET, som udvekslede kunde- og kontraktoplysninger med selskabets afregningssystem.
+* Vedligeholdt og finjusterede databaser i MySQL med fokus på dataintegritet og hurtige månedsudtræk til økonomiafdelingen.
+* Skrev omfattende regressionstests før hver sæsonopdatering af tarifmodellen.
+**Resultat og overdragelse:** Selskabet fik et samlet datagrundlag til målrettet kundedialog om bedre afkøling, og løsningen blev fuldt overdraget til det interne udviklingsteam med driftsmanualer.
+**Teknologier:** Python, Flask, .NET, MySQL
+
+### Maj 2020 til december 2021
+**Kunde:** Operatør inden for vedvarende energi og vindkraft (energisektoren)
+**Rolle:** Udvikler
+**Baggrund:** Virksomheden drev et stort antal land- og havvindmøller og skulle samle driftsalarmer, produktionstal og vedligeholdelsesplaner i et centralt system til teknisk styring.
+**Opgaver og ansvar:**
+* Skrev dataparsere og aggregeringsscripts i Python, som indlæste ti-minutters produktionsdata og statuskoder fra vindmølleparker.
+* Udviklede en intern overvågningsportal i Flask, hvor driftskoordinatorer kunne filtrere hændelser og oprette arbejdsordrer.
+* Vedligeholdt og videreudviklede eksisterende rapporterings- og eksportmoduler i .NET til månedlig ejer- og investorrapportering.
+* Programmerede nye tabeller og vedligeholdelsesrutiner i MySQL til arkivering af historiske driftsdata uden at bremse den daglige indlæsning.
+* Fejlrettede fejlhåndtering ved ustabile forbindelser fra fjerntliggende anlæg, så data automatisk blev genindlæst uden dubletter.
+**Resultat og overdragelse:** Driftsorganisationen fik et ensartet overblik på tværs af flere mølletyper, og ved afslutning blev både kodebase og driftsrutiner overdraget gennem strukturerede gennemgange på engelsk og dansk.
+**Teknologier:** Python, Flask, .NET, MySQL
+
+### December 2018 til april 2020
+**Kunde:** Landsdækkende elforsyningsselskab (energisektoren)
+**Rolle:** Udvikler
+**Baggrund:** Som følge af skærpede krav til gennemsigtighed i elregninger og produktpakker igangsatte elforsyningsselskabet et projekt til fornyelse af sin beregnings- og kundeserviceplatform.
+**Opgaver og ansvar:**
+* Udviklede forretningslogik i .NET til håndtering af variable elprodukter, tillæg og acontoberegninger.
+* Skrev hjælpeværktøjer og datakontrolprogrammer i Python til kontrol af regningsgrundlag før udsendelse af store fakturakørsler.
+* Byggede mindre sagsbehandlingsværktøjer i Flask til hurtig gennemgang af afviste målerdata og korrektioner.
+* Vedligeholdt og fejlrettede databaselaget i MySQL, herunder oprydning i gamle tabeller og forbedring af tunge søgninger.
+* Arbejdede tæt sammen med testkoordinatorer om reproduktion og fejlretning af indmeldte afvigelser inden produktionssætning.
+**Resultat og overdragelse:** Fejlraten i de månedlige fakturakørsler blev nedbragt markant, og Testkonsulent 181 efterlod en veldokumenteret kodesamling samt testscripts til den videre drift.
+**Teknologier:** Python, Flask, .NET, MySQL
+
+### December 2017 til november 2018
+**Kunde:** Kommunalt forsyningsselskab med varme og el (energisektoren)
+**Rolle:** Udvikler
+**Baggrund:** Forsyningsselskabet havde brug for en samlet indberetnings- og kontrolapplikation til intern opfølgning på produktionsanlæg, brændselsforbrug og energiregnskaber.
+**Opgaver og ansvar:**
+* Udviklede interne webformularer og rapportvisninger i Flask til indtastning og godkendelse af månedlige driftsdata.
+* Programmerede forretningskomponenter i .NET til overførsel af godkendte produktionsdata til selskabets økonomisystem.
+* Opbyggede og vedligeholdt datamodellen i MySQL med versionshistorik på ændrede nøgletal.
+* Fejlrettede eksisterende udtræk og udarbejdede enkle brugervejledninger til driftsledere og controllere.
+**Resultat og overdragelse:** Løsningen erstattede en række manuelle regneark og gav en sporbart dokumenteret proces for månedlige energiregnskaber.
+**Teknologier:** Flask, .NET, MySQL
+
+### December 2016 til november 2017
+**Kunde:** Dansk kraftvarmeværk og energidistributør (energisektoren)
+**Rolle:** Udvikler (fastansat)
+**Baggrund:** Selskabet vedligeholdt og udbyggede egne produktions- og planlægningsapplikationer til styring af varmeproduktion, skiftehold og teknisk vedligehold.
+**Opgaver og ansvar:**
+* Programmerede nye skærmbilleder og beregningsfunktioner i .NET til planlægning af forebyggende vedligehold på kedler og pumper.
+* Vedligeholdt eksisterende kode, rettede fejl indmeldt fra kontrolrummet og gennemførte funktionelle tests før opdateringer.
+* Skrev mindre import- og eksportrutiner til daglig udveksling af produktionsplaner med eksterne samarbejdspartnere.
+* Deltog i fejlfinding ved driftsforstyrrelser i tæt samarbejde med driftsingeniører.
+**Resultat og overdragelse:** Stabil drift af centrale vedligeholdelsesmoduler og et solidt fagligt fundament inden for energisektorens processer og krav til oppetid.
+**Teknologier:** .NET
+
+---
+
+## Uddannelse
+
+* **2013 til 2016:** Professionsbachelor i softwareudvikling, dansk erhvervsakademi
+* **2010 til 2013:** Gymnasial uddannelse med fokus på matematik og fysik
+
+## Kurser og metodecertificeringer
+
+* **2023:** Certified Scrum Developer, agil leverance og iterativ udvikling
+* **2021:** ITIL 4 Foundation, drifts- og ændringsstyring
+* **2019:** Kursus i testdrevet udvikling og vedligeholdelsesvenlig arkitektur
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål, vant til skriftlig dokumentation, kravgennemgang og kundedialog
+* **Engelsk:** Flydende i skrift og tale, vant til internationale teams og teknisk dokumentation
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt

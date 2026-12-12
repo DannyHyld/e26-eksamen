@@ -1,19 +1,97 @@
-Testkonsulent 124
-Mail: konsulent124@example.com
-Tlf.: +45 00 00 01 24
-Adresse: Testvej 124, 0000 Testby
+# CURRICULUM VITAE: Testkonsulent 124
 
-OVERBLIK
-Testkonsulent 124 er en rutineret IT-projektleder med ni års erfaring i den offentlige sektor fra 2017 til 2026. Fokus ligger udelukkende på projektledelse, leverancestyring, planlægning, risikohåndtering og budgetansvar for større offentlige digitaliseringsprogrammer. Den tekniske udvikling og arkitektur håndteres altid af projektets specialister, mens Testkonsulent 124 leder fremdriften og koordinerer mellem styregruppe, forretning og leverandører.
+**Kontakt:** konsulent124@example.com | +45 00 00 01 24 | Testvej 124, 0000 Testby
+**Rolle:** Senior it-projektleder (offentlig sektor)
+**Sprog:** Dansk og engelsk
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-LEDELSESERFARING OG LEVERANCER
-Statsligt moderniseringsprogram, projektleder (2021 til 2026)
-Ledte i fem år et større offentligt implementeringsforløb omkring SAP S/4HANA med fuldt budgetansvar og løbende rapportering til styregruppen. Fra 2023 til 2026 styrede Testkonsulent 124 desuden arbejdspakkerne for brugerflader i Fiori, og fra 2024 til 2026 koordinerede vedkommende leveranceplanerne for specialtilpasninger i ABAP. På tværs af SAP S/4HANA, Fiori og ABAP var ansvaret stramt afgrænset til tidsplaner, ressourceallokering, leverandørstyring og godkendelsesporte, så udviklingsholdene kunne levere uden blokeringer.
+---
 
-Tværkommunalt økonomiprojekt, projektleder (2017 til 2021)
-Var ansvarlig for planlægning, udbudsstøtte, interessenthåndtering og milepælsopfølgning på tværs af kommunale enheder i den offentlige forvaltning. Koordinerede foranalyse og leverandørvalg frem mod den senere overgang til SAP S/4HANA.
+## Ledelsesprofil og arbejdsform
 
-CERTIFICERINGER, SPROG OG SIKKERHED
-Certificeret i PRINCE2 og SAFe samt erfaring med ITIL.
-Sprog: Behersker dansk og engelsk i tale og på skrift.
-Sikkerhedsgodkendelse: Testkonsulent 124 er sikkerhedsgodkendt.
+Testkonsulent 124 er en erfaren it-projektleder med 9 års sammenhængende erfaring fra den offentlige sektor, hvor hovedopgaven har været at styre komplekse digitaliserings-, moderniserings- og udrulningsprojekter sikkert fra beslutning til stabil drift. De seneste 5 år har projekterne haft stærkt fokus på indførelse og videreudvikling af SAP S/4HANA i statslige og kommunale organisationer, herunder 3 år med ledelse af udrulningsprojekter omkring Fiori og 2 år med styring af leverancespor, der omfattede tilretninger i ABAP.
+
+Arbejdsformen er entydigt forankret i projektledelse, governance, økonomi- og kontraktstyring samt forretningsforankring. Testkonsulent 124 leder hold, styrer tidsplaner, holder budgetansvar og koordinerer mellem forretningsledere, eksterne leverandører, arkitekter og udviklere, men arbejder aldrig selv teknisk og skriver aldrig kode. Når et projekt inddrager SAP S/4HANA, Fiori eller ABAP, er vedkommendes opgave at sikre tydeligt scope, realistiske milepæle, stram styring af ændringsønsker og rettidig eskalering til styregruppen, mens al programmering, konfigurering og teknisk fejlrettelse udelukkende varetages af specialisterne på holdet.
+
+I pressede forløb er Testkonsulent 124 kendt for at skabe ro gennem fakta, klar prioritering og ærlig rapportering. Udfordringer i leverancer, ressourceflaskehalse eller leverandørafvigelser bliver lagt åbent frem med konkrete handlingsmuligheder, så direktioner og styregrupper altid kan træffe oplyste valg. Vedkommende kommunikerer sikkert på både dansk og engelsk med såvel offentlige topledere som internationale leverandørteams.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Projektleder, statslig økonomistyrelse
+**Periode:** Januar 2025 til december 2026 (2 år) | **Branche:** Offentlig sektor
+
+Styrelsen gennemførte en omfattende fornyelse af sine fælles økonomiprocesser og selvbetjeningsløsninger på SAP S/4HANA med nye arbejdsflader i Fiori til både decentrale økonomimedarbejdere og ledere.
+
+Testkonsulent 124 ledte det samlede leveranceprojekt med et hold på 18 deltagere fordelt på forretningsrepræsentanter, interne driftsfolk og eksterne leverandører. Vedkommende havde det fulde budgetansvar og styrede den samlede tidsplan for både kernen i SAP S/4HANA og de nye brugerrejser i Fiori. I hverdagen koordinerede vedkommende sprintplanlægning, leverandørafleveringer og afhængigheder mellem testmiljøer, uden på noget tidspunkt selv at kode eller konfigurere i hverken SAP S/4HANA eller Fiori. En central del af opgaven var at styre ændringsanmodninger på Fiori-skærmbilleder og økonomiflows i SAP S/4HANA, så budgettet holdt og de lovpligtige årsafslutninger ikke blev bragt i fare. Derudover var vedkommende ansvarlig for månedlig styregrupperapportering, risikohåndtering og tilrettelæggelse af undervisning og ibrugtagning for mere end 600 brugere.
+
+**Resultat og overdragelse:** Løsningen på SAP S/4HANA og Fiori gik i produktion til den aftalte dato inden for den godkendte ramme, og ansvaret for videre forvaltning blev overdraget til styrelsens faste drifts- og systemejerorganisation.
+**Projektets teknologiske ramme (udelukkende ledelse og styring):** SAP S/4HANA, Fiori.
+
+---
+
+### Projektleder, kommunalt forvaltningsfællesskab
+**Periode:** I et år fra januar 2024 til december 2024 | **Branche:** Offentlig sektor
+
+Syv kommuner samarbejdede om at samle indkøbs-, faktura- og godkendelsesflows på en fælles platform baseret på SAP S/4HANA med ensartede godkendelsesflader i Fiori.
+
+Her var Testkonsulent 124 ansvarlig for projektets samlede gennemførelse fra opstart til fuld udrulning i alle syv kommuner. Vedkommende styrede samarbejdet med den eksterne implementeringsleverandør, gennemgik milepælsleverancer på SAP S/4HANA og fulgte tæt op på kvaliteten af brugertestene for de nye Fiori-flows. Selve den tekniske opsætning af SAP S/4HANA og udviklingen af Fiori-komponenter lå helt og holdent hos leverandørens udviklere og arkitekter, mens Testkonsulent 124 fokuserede på kontraktstyring, risikostyring, kommunale beslutningsprocesser og koordinering af superbrugere. Vedkommende ledte de månedlige styregruppemøder på tværs af de syv økonomichefer og håndterede uenigheder om processtandardisering hurtigt og konstruktivt.
+
+**Resultat og overdragelse:** Alle syv kommuner blev sat i drift på SAP S/4HANA og Fiori i fire planlagte bølger med markant kortere fakturabehandlingstid og fuld overdragelse til det fælles driftssekretariat.
+**Projektets teknologiske ramme (udelukkende ledelse og styring):** SAP S/4HANA, Fiori.
+
+---
+
+### It-projektleder, offentlig transport- og infrastrukturmyndighed
+**Periode:** Januar 2023 til december 2023 (1 år) | **Branche:** Offentlig sektor
+
+Myndigheden skulle konsolidere sine anlægs- og vedligeholdelsesregnskaber på SAP S/4HANA, hvilket krævede styring af en række skræddersyede leverandørtilpasninger udviklet i ABAP.
+
+Testkonsulent 124 styrede projektets økonomi, bemanding og leveranceplan og koordinerede arbejdet mellem myndighedens egne controllerteams og et eksternt leverandørhold, der stod for alle tilretninger i ABAP mod SAP S/4HANA. Vedkommende førte stram kontrol med estimater, tidssedler og godkendelse af ændringsønsker i ABAP-sporet, så unødige specialtilpasninger blev skåret fra til fordel for standardfunktionalitet i SAP S/4HANA. Vedkommende planlagde og ledte brugeraccepttest og fejlrettelsesrunder for samtlige ABAP-leverancer, altid i rollen som projektleder og aldrig som teknisk udførende eller udvikler. Vedkommende styrede desuden forberedelserne til overgangen, beredskabsplanen og den formelle godkendelse i myndighedens ændringsråd.
+
+**Resultat og overdragelse:** Konverteringen til SAP S/4HANA og de godkendte ABAP-tilpasninger blev sat i drift uden overskridelse af budgettet og overdraget med samlet drifts- og leverandørdokumentation.
+**Projektets teknologiske ramme (udelukkende ledelse og styring):** SAP S/4HANA, ABAP.
+
+---
+
+### Projektleder, statslig indkøbs- og driftsstyrelse
+**Periode:** Januar 2022 til december 2022 (1 år) | **Branche:** Offentlig sektor
+
+Styrelsen gennemførte første fase af sin overgang til SAP S/4HANA, hvor eksisterende kundespecifikke udvidelser i ABAP skulle gennemgås, prioriteres og tilpasses den nye platform.
+
+I rollen som projektleder ledte Testkonsulent 124 foranalysen, etablerede projektorganisationen og styrede samarbejdet mellem forretningens procesejere og det eksterne konsulenthus. Vedkommende koordinerede opgørelsen af eksisterende ABAP-programmer, sikrede forretningsmæssig stillingtagen til hvilke tilpasninger der skulle udfases eller medtages til SAP S/4HANA, og fulgte tæt op på fremdrift, leverancekvalitet og økonomi. Alt teknisk analyse- og kodearbejde i ABAP samt systemopsætning i SAP S/4HANA blev udført af leverandørens specialister, mens Testkonsulent 124 styrede tidsplan, kontraktlige milepæle, interessenthåndtering og rapportering til direktionen.
+
+**Resultat og overdragelse:** Styrelsen reducerede mængden af specialtilpasninger væsentligt og afsluttede første fase af SAP S/4HANA-overgangen til tiden, klar til næste udrulningsetape.
+**Projektets teknologiske ramme (udelukkende ledelse og styring):** SAP S/4HANA, ABAP.
+
+---
+
+### Projektleder, regional offentlig forvaltning
+**Periode:** I to år fra januar 2020 til december 2021 | **Branche:** Offentlig sektor
+
+Forvaltningen skulle forberede udbud, kravspecifikation og organisatorisk omstilling til nye fælles administrations- og økonomisystemer på tværs af flere regionale driftsenheder.
+
+Testkonsulent 124 ledte arbejdsgrupperne på tværs af økonomi, indkøb og jura og var ansvarlig for at samle et sammenhængende udbudsgrundlag. Vedkommende styrede tidsplan, konsulentbudget og høringsrunder hos brugerrepræsentanter, koordinerede evalueringen af indkomne tilbud og udarbejdede indstillinger til den politiske og administrative ledelse. Derudover planlagde vedkommende forandringsledelse og forberedte modtageorganisationen på kontraktindgåelsen.
+
+**Resultat og overdragelse:** Udbuddet blev gennemført uden klager inden for den fastsatte tidsramme, og en ny rammeaftale blev underskrevet og overdraget til det efterfølgende implementeringsprogram.
+
+---
+
+### Projektleder, ministeriel styrelse
+**Periode:** Januar 2018 til december 2019 (2 år) | **Branche:** Offentlig sektor
+
+Styrelsen gennemførte et toårigt digitaliseringsprogram for at forenkle sagsgange, nedbringe sagsbehandlingstider og styrke den løbende ledelsesopfølgning på tværs af fire kontorer.
+
+Her styrede Testkonsulent 124 leveranceplan, økonomi og bemanding for flere samtidige delprojekter. Vedkommende koordinerede arbejdet mellem kontorchefer, sagsbehandlere og eksterne leverandører, sikrede klare acceptkriterier for hver delleverance og fulgte systematisk op på gevinstrealisering efter idriftsættelse. Vedkommende havde desuden ansvaret for den månedlige statusrapportering til direktionen og håndtering af tværgående risici.
+
+**Resultat og overdragelse:** De nye sagsgange blev forankret i alle fire kontorer, og styrelsen opnåede kortere og mere ensartet sagsbehandlingstid.
+
+---
+
+## Uddannelse, certificeringer og praktiske oplysninger
+
+* **Uddannelse:** Cand.merc. i projektledelse og økonomistyring, dansk universitet (2017)
+* **Certificeringer:** PRINCE2 Practitioner, SAFe Program Consultant og certificeret Scrum Master
+* **Sprog:** Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale)
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse

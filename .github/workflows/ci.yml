@@ -70,7 +70,8 @@ jobs:
           cache-dependency-path: requirements-dev.txt
       - run: pip install -r requirements-dev.txt
       # Bandit leder efter usikker kode, fx hårdkodede adgangskoder og SQL bygget med strenge.
-      - run: bandit -r api application domain infrastructure
+      # B311 springes over: random bruges kun med fast seed til syntetiske data og simulering.
+      - run: bandit -r api application domain infrastructure bi ml --skip B311
       # pip-audit slår de faste versioner op i databaser over kendte sårbarheder.
       - run: pip-audit -r requirements.txt
 

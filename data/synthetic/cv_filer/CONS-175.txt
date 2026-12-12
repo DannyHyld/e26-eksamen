@@ -1,14 +1,146 @@
+CURRICULUM VITAE
+
 Testkonsulent 175
-E-mail: konsulent175@example.com
+Mail: konsulent175@example.com
 Telefon: +45 00 00 01 75
 Adresse: Testvej 175, 0000 Testby
+Status: Aktiv konsulent
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (har ingen aktiv sikkerhedsgodkendelse)
 
-Testkonsulent 175 er IT-projektleder med tolv års erfaring fra detailbranchen i perioden 2014 til 2026. Rollen har altid været ren ledelse af leverancer, økonomi, tidsplaner og samarbejde mellem butiksorganisation, indkøb og tekniske teams.
+PERSONLIG OG FAGLIG PROFIL
 
-Fra 2022 til 2026, i fire år, ledte konsulenten et stort omnichannel-program for en dansk detailkæde. Her havde vedkommende budgetansvar, risikostyring og overordnet koordinering for fire udviklingshold, der leverede nye tjenester i Java, .NET og Flask. I hverdagen styrede Testkonsulent 175 afhængigheder mellem Java-holdet, .NET-leverandørerne og det interne team omkring Flask, planlagde udgivelsesvinduer op mod højsæsoner og forhandlede omfang med styregruppen, når forretningens krav ændrede sig.
+Testkonsulent 175 er en forretningsorienteret it-projektleder med 12 års sammenhængende erfaring fra detailhandlen. Gennem hele perioden har opgaven været at lede og styre komplekse leverance- og forandringsprojekter på tværs af e-handel, varekatalog, ordrehåndtering, lagerprocesser, loyalitetsprogrammer og butiksdrift i danske og nordiske detailkoncerner.
 
-Allerede fra 2021 til 2026 har konsulenten desuden gennem fem år styret datakonsolidering og driftsprojekter omkring kundens ordredatabaser i MySQL. Opgaven indebar leverandørstyring, koordinering af vedligeholdelsesvinduer og afstemning af driftskrav til MySQL i samarbejde med økonomi- og logistikchefer, mens de tekniske specialister tog sig af selve implementeringen i MySQL, Java, .NET og Flask.
+I samarbejdet med både butiksledelse, indkøbere, e-handelsansvarlige og tekniske udviklingsteams er stilen pragmatisk, tydelig og handlingsorienteret. Detailhandlen arbejder efter faste sæsoner og kampagnetidspunkter, hvor en forsinkelse rammer omsætningen direkte. Derfor lægger Testkonsulent 175 stor vægt på realistiske tidsplaner, synlige afhængigheder og hurtig eskalering, når en leverance skrider. Under pres bevarer projektlederen overblikket, skaber ro omkring prioriteringerne og samler parterne om konkrete beslutninger.
 
-Tidligere, fra 2014 til 2021, fungerede konsulenten som projektleder på kasseudrulninger, lagerprojekter og leverandørskift i detailhandlen med brug af PRINCE2, Scrum og agil leverance. Har gennemført kurser i forandringsledelse og programstyring.
+I de seneste otte år har en stor del af projekterne involveret udviklingsteams og leverandører på teknologierne MySQL (5 år), Java (4 år), Flask (4 år) og .NET (4 år). Rollen har i samtlige projekter været ren projekt- og leveranceledelse med fokus på planlægning, budgetansvar, koordinering, teststyring og forretningsmæssig implementering, uden selv at programmere eller udføre teknisk kodning.
 
-Arbejder ubesværet på både dansk og engelsk i skrift og tale. Ikke sikkerhedsgodkendt.
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Landsdækkende dagligvare- og detailkoncern (detailhandel)
+Siden januar 2025 (januar 2025 til december 2026, 2 år)
+Rolle: Senior it-projektleder
+
+Forretningsmæssig baggrund: Koncernen skulle samle ordrehåndtering, lagerstatus i realtid og kundeprogram på en ny fælles kerneplatform for at understøtte både fysiske butikker og voksende nethandel i hele landet. Projektet omfattede flere interne udviklingsteams og to eksterne it-leverandører.
+
+Udførte opgaver i hverdagen:
+- Ledte det samlede leveranceprojekt med ansvar for tidsplan, milepæle og koordinering på tværs af forretning, e-handel og tre udviklingsteams.
+- Havde budgetansvar for projektet og fulgte månedligt op på timeforbrug, leverandørfakturaer og prognoser mod den godkendte ramme.
+- Koordinerede leverancer mellem teams, der udviklede tjenester i Java og Flask oven på et fælles datagrundlag i MySQL.
+- Styrede afhængigheder til kampagnekalenderen, så større udgivelser blev placeret uden for højsæson og spidsbelastningsuger.
+- Planlagde og ledte accepttest sammen med butikschefer, kundeservice og lagerledere.
+- Rapporterede månedligt til koncernens it- og kommercielle styregruppe om fremdrift, risici og beslutningsbehov.
+
+Resultat og overdragelse: Platformen blev rullet ud i tre etaper frem mod efteråret 2026 uden driftsforstyrrelser i højsæsonen og blev overdraget til den faste drifts- og forvaltningsorganisation med opdaterede driftsgange.
+Teknologier i projektet: MySQL, Java, Flask.
+
+Nordisk bolig- og livsstilskæde (detailhandel)
+I to år fra januar 2023 til december 2024
+Rolle: It-projektleder
+
+Forretningsmæssig baggrund: Kæden skulle lancere en opdateret e-handels- og prisberegningsløsning på tværs af Danmark, Sverige og Norge for at give mere ensartede kampagnepriser og hurtigere opdatering af varesortimentet.
+
+Udførte opgaver i hverdagen:
+- Styrede det tværnationale projektforløb på dansk og engelsk med deltagelse af landechefer, kommercielle ansvarlige og eksterne udviklingspartnere.
+- Koordinerede planlægning og leveranceafprøvning på tværs af løsningsdele baseret på .NET, Flask og MySQL.
+- Ledte ugentlige prioriteringsmøder for at styre ændringsønsker fra de tre lande inden for aftalt tid og økonomi.
+- Etablerede en struktureret testplan for prisberegninger, rabatter og lagertræk før åbning i hvert enkelt marked.
+- Koordinerede oplæring af webredaktører og kundeservicemedarbejdere samt opbygning af beredskab ved lancering.
+
+Resultat og overdragelse: Løsningen blev lanceret i alle tre lande inden for budgettet og gav en mærkbart hurtigere klargøring af nye sæsonkollektioner.
+Teknologier i projektet: .NET, Flask, MySQL.
+
+Dansk elektronik- og hvidevarekæde (detailhandel)
+Gennem hele 2022 (januar til december 2022, 1 år)
+Rolle: Projektleder
+
+Forretningsmæssig baggrund: Kæden havde udfordringer med mangelfulde produktdata og langsom opdatering af kampagnepriser mellem hovedkontor, webshop og fysiske varehuse. Projektet skulle etablere en samlet varekatalog- og kampagnemotor.
+
+Udførte opgaver i hverdagen:
+- Var ansvarlig for projektets samlede planlægning, interessenthåndtering og ugentlige opfølgning mod den eksterne udviklingsleverandør.
+- Koordinerede kravafklaring mellem indkøbsafdelingen, marketing og leverandørens udviklere, som byggede løsningen i Java med MySQL.
+- Styrede datarensning og prøveindlæsning af mere end halvtreds tusinde varenumre forud for idriftsættelse.
+- Håndterede leveranceafvigelser, kontraktopfølgning og eskaleringer til styregruppen.
+- Planlagde overdragelse til kædens egen systemforvaltning og sikrede færdig brugervejledning til indkøbere.
+
+Resultat og overdragelse: Den nye katalog- og kampagnemotor gik i drift før årets vigtigste salgsperiode og reducerede antallet af prisfejl mellem netbutik og varehuse væsentligt.
+Teknologier i projektet: MySQL, Java.
+
+Landsdækkende specialvarekæde (detailhandel)
+Et år fra januar til december 2021
+Rolle: Projektleder
+
+Forretningsmæssig baggrund: Efter opkøb af en mindre butikskæde skulle selskabet samle ordrehåndtering og kasseintegration på én fælles platform for at forenkle den daglige drift og få samlet salgsrapportering.
+
+Udførte opgaver i hverdagen:
+- Ledte integrations- og udrulningsprojektet på tværs af halvtreds butikker, økonomiafdelingen og en ekstern it-leverandør.
+- Koordinerede leveranceplan, testforløb og produktionssættelser for ordre- og integrationstjenester bygget i Java.
+- Styrede tidsplan for butiksvis omlægning uden for åbningstid, så salget ikke blev påvirket.
+- Havde løbende dialog med butikschefer om praktisk parathed, fejlhåndtering og bemanding ved skiftet.
+- Fulgte op på budget, ekstraarbejder og leverandørens afsluttende fejlretning.
+
+Resultat og overdragelse: Samtlige butikker blev samlet på den fælles løsning til tiden, og hovedkontoret fik dagligt overblik over salg og varebeholdning på tværs af hele kæden.
+Teknologier i projektet: Java.
+
+Skandinavisk mode- og tekstilkæde (detailhandel)
+Fra januar 2019 til december 2020 (2 år)
+Rolle: It-projektleder
+
+Forretningsmæssig baggrund: Kæden ønskede at styrke kundeloyaliteten og forenkle returhåndteringen mellem webshop og fysiske butikker gennem en ny kundeklub og en fælles butiksportal.
+
+Udførte opgaver i hverdagen:
+- Ledte det toårige projekt fra foranalyse og konceptafklaring til udrulning i Danmark, Norge og Sverige.
+- Styrede samarbejdet med udviklingshuset bag den nye portal- og kundeklubløsning på .NET samt interne interessenter fra marketing og butiksdrift.
+- Koordinerede pilotdrift i fem udvalgte butikker og omsatte feedback til justeringer før fuld lancering.
+- Havde ansvar for projektøkonomi, risikostyring og faste rapporteringer til den nordiske direktion.
+- Tilrettelagde undervisningsmateriale og introduktionsmøder for regionschefer og butikspersonale.
+
+Resultat og overdragelse: Kundeklubben nåede sine indmeldelsesmål inden for de første seks måneder, og ekspeditionstiden ved returnering af netordrer i butikkerne blev forkortet betydeligt.
+Teknologier i projektet: .NET.
+
+Dansk byggemarkeds- og boligkæde (detailhandel)
+Fra januar 2017 til december 2018 (2 år)
+Rolle: Projektleder
+
+Forretningsmæssig baggrund: Kæden igangsatte et større moderniseringsprojekt for at forbedre vareforsyningen mellem centrallager og lokale varehuse og mindske både udsolgte varer og overfyldte lagre.
+
+Udførte opgaver i hverdagen:
+- Ledte projektet på tværs af logistik, indkøb, varehusledelse og eksterne systemkonsulenter.
+- Koordinerede kortlægning af eksisterende bestillingsrutiner og fastlagde fælles arbejdsgange for automatisk genbestilling.
+- Styrede tidsplan, milepæle, økonomi og risikoopfølgning gennem hele toårsperioden.
+- Planlagde og fulgte op på afprøvning i udvalgte varehuse før bred udrulning i hele kæden.
+
+Resultat og overdragelse: Kæden opnåede højere varetilgængelighed på kernevarer og en mere jævn arbejdsbelastning på centrallageret.
+
+Landsdækkende detail- og helsekæde (detailhandel)
+2015 til 2016 (2 år)
+Rolle: Projektleder
+
+Forretningsmæssig baggrund: Kæden voksede hurtigt og havde behov for et fælles butiksplanlægnings- og vagtstyringssystem på tværs af over firs butikker for at skabe ensartet planlægning og bedre styr på lønomkostningerne.
+
+Udførte opgaver i hverdagen:
+- Styrede projektet fra leverandørvalg til fuld udrulning i hele butiksnettet.
+- Koordinerede kravspecifikation, opsætning af overenskomstregler og brugeraccepttest med løn- og personaleafdelingen.
+- Planlagde regional undervisning af butikschefer og sikrede tæt opfølgning i den første måned efter ibrugtagning.
+- Rapporterede løbende fremdrift og budgetstatus til driftsdirektøren.
+
+Resultat og overdragelse: Alle butikker tog løsningen i brug efter planen, og den månedlige lønindberetning blev væsentligt hurtigere og mindre fejlbehæftet.
+
+UDDANNELSE, CERTIFICERINGER OG SPROG
+
+Uddannelse:
+2014: Cand.merc. i virksomhedsledelse og forretningsudvikling
+2012: HA, erhvervsøkonomi
+
+Certificeringer og metoder:
+PRINCE2 Practitioner
+Scrum Master
+SAFe Agilist
+Kurser i agil leverance, leverandørstyring og forandringsledelse
+
+Sprog:
+Dansk på modersmålsniveau i skrift og tale.
+Engelsk på forhandlingsniveau i skrift og tale, erfarent anvendt i nordiske og internationale leverandørforløb.
+
+Sikkerhedsgodkendelse:
+Testkonsulent 175 er ikke sikkerhedsgodkendt og har ingen aktiv sikkerhedsgodkendelse.

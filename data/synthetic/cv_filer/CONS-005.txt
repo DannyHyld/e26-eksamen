@@ -1,26 +1,95 @@
-Testkonsulent 005
-Adresse: Testvej 5, 0000 Testby
-Mail: konsulent005@example.com
-Telefon: +45 00 00 00 05
+# Curriculum Vitae
 
-Erfaringsoversigt
-Syv års sammenhængende erfaring som systemudvikler i den offentlige sektor (2019 til 2026). Fokus på stabil videreudvikling, brugerflader og teknisk vedligeholdelse i store forretningskritiske løsninger.
-* SAP Basis: 6 år
-* Fiori: 6 år
-* ABAP: 3 år
+**Testkonsulent 005**
+konsulent005@example.com | +45 00 00 00 05 | Testvej 5, 0000 Testby
+Status: Aktiv freelancekonsulent | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Udvalgte opgaver
-Offentlig styrelse, systemudvikler (2020 til 2026)
-I seks år udviklede, vedligeholdt og fejlrettede Testkonsulent 005 applikationer i Fiori samt driftsnære konfigurationer og opgraderinger i SAP Basis. Konsulenten arbejdede i et Scrum-team tæt på sagsbehandlerne for at sikre hurtig rettelse af fejl og korte frigivelsescyklusser.
+## Personlig og faglig profil
 
-Offentlig økonomiplattform, systemudvikler (2023 til 2026)
-Som en del af den samme offentlige portefølje skrev og programmerede konsulenten i tre år tilretninger, rapporter og integrationsmoduler i ABAP. Opgaverne inkluderede testunderstøttelse, performancefejlretning og løbende oprydning i ældre kode.
+Testkonsulent 005 er en grundig og driftssikker systemudvikler med 7 års sammenhængende erfaring fra den offentlige sektor. Gennem hele karrieren har omdrejningspunktet været praktisk udvikling, tilretning, konfiguration og fejlretning i store offentlige økonomi-, administrations- og sagsbehandlingssystemer. Den samlede tekniske erfaringsprofil omfatter 6 års udvikling i Fiori, 6 års praktisk teknisk arbejde i SAP Basis samt 3 års programudvikling og fejlretning i ABAP.
 
-Offentlig driftsenhed, systemudvikler (2019 til 2020)
-Det første år som udvikler i den offentlige sektor omfattede fejlretning, teknisk analyse og dokumentation af eksisterende sagsgangsløsninger i samarbejde med interne produktejere.
+I det daglige teamsamarbejde er Testkonsulent 005 kendt som en rolig og pålidelig udvikler, der hellere bruger en halv time ekstra på at forstå en forretningsregel til bunds end at skrive en hurtig lappeløsning. Dialogen med sagsbehandlere, forretningskonsulenter og driftsfolk holdes enkel og konkret, så krav omsættes direkte til overskuelig kode og brugervenlige skærmbilleder. Når driftsfejl opstår midt i en årsafslutning eller lige efter en lovændring, arbejder konsulenten systematisk med fejlisolering, test og dokumenteret rettelse uden at miste kvaliteten af syne.
 
-Metoder og uddannelse
-Professionsbachelor i softwareudvikling. Kurser i Scrum, ITIL og testdrevet udvikling.
+## Projekt- og ansættelseshistorik
 
-Praktiske oplysninger
-Testkonsulent 005 taler og skriver flydende dansk og engelsk. Har gældende sikkerhedsgodkendelse.
+### Seniorudvikler, statslig borgerservice- og administrationsstyrelse (offentlig sektor)
+**Januar 2026 til december 2026 (1 år)**
+
+Styrelsen gennemførte en bred brugerflademodernisering for sine sagsbehandlere og økonomimedarbejdere med målet om at gøre daglige godkendelses- og opslagsgange hurtigere og mere overskuelige på tværs af flere afdelinger.
+
+I hverdagen udførte konsulenten følgende opgaver:
+* Udviklede nye sagsbehandlings- og godkendelsesapplikationer i Fiori fra bunden efter styrelsens fælles retningslinjer for tilgængelighed og brugervenlighed.
+* Tilrettede og udvidede eksisterende Fiori-applikationer med nye søgefiltre, oversigtslister og valideringer baseret på direkte tilbagemeldinger fra slutbrugerne.
+* Fejlrettede visningsfejl, manglende opdateringer og uhensigtsmæssige svartider i produktionssatte Fiori-løsninger.
+* Skrev automatiserede testforløb og gennemførte systematisk fejlsøgning sammen med forretningstestere forud for månedlige udgivelser.
+* Dokumenterede opsætning og ændringer, så styrelsens interne udviklere let kunne overtage videreudviklingen.
+
+Resultatet var en mærkbar reduktion i antallet af klik pr. sag og høj brugertilfredshed ved idriftsættelsen af fire nye applikationer.
+*Teknologi:* Fiori.
+
+### Udvikler, kommunalt it-fællesskab (offentlig sektor)
+**Juli 2024 til december 2025 (1,5 år)**
+
+Et tværkommunalt it-fællesskab stod for drift og løbende tilpasning af centrale økonomi- og indkøbsløsninger for en række danske kommuner. Opgaven omfattede både nyudvikling til slutbrugerne og tæt teknisk vedligeholdelse af selve driftsplatformen.
+
+I hverdagen udførte konsulenten følgende opgaver:
+* Kodede og tilpassede brugergrænseflader i Fiori til fakturagodkendelse, budgetopfølgning og intern kontering.
+* Udførte daglig transportstyring, bruger- og rolleopsætning samt teknisk konfiguration i SAP Basis på tværs af udviklings-, test- og produktionsmiljøer.
+* Fejlrettede adgangsfejl, kørselsstop og ydeevneflaskehalse i SAP Basis i forbindelse med kommunernes månedlige og årlige regnskabsafslutninger.
+* Implementerede og testede systemopdateringer og rettelsespakker i SAP Basis inden for aftalte driftsvinduer.
+* Vedligeholdt eksisterende Fiori-løsninger ved opgraderinger og rettede fejl rapporteret gennem fællesskabets servicedesk.
+
+Samtlige større regnskabskørsler forløb uden uplanlagte driftsstop, og de kommunale brugere fik hurtigere og mere stabile selvbetjeningsbilleder.
+*Teknologier:* Fiori, SAP Basis.
+
+### Systemudvikler, regional sundheds- og økonomiforvaltning (offentlig sektor)
+**Januar 2023 til juni 2024 (1,5 år)**
+
+Regionens økonomiforvaltning moderniserede sine interne rapporterings- og attesteringsforløb samtidig med en større teknisk opgradering af den underliggende systemplatform.
+
+I hverdagen udførte konsulenten følgende opgaver:
+* Udviklede og vedligeholdt applikationer i Fiori til regional budgetkontrol, varebestilling og ledelsesoverblik.
+* Konfigurerede tjenestekataloger, opstartsfliser og rettighedsprofiler i både Fiori og SAP Basis, så forskellige brugergrupper kun så relevante funktioner.
+* Gennemførte tekniske forberedelser, systemkopier til testmiljøer og efterfølgende fejlretning i SAP Basis i forbindelse med den planlagte platformsopgradering.
+* Fejlrettede fejl i udskrivningsopsætninger, baggrundskørsler og integrationskøer i SAP Basis.
+* Deltog i kodereviews i udviklingsteamet og afleverede gennemarbejdede drifts- og udviklingsnoter ved projektets afslutning.
+
+Opgraderingen og de nye brugerflader blev sat i drift til tiden med få efterfølgende fejlindmeldinger, og driftsstabiliteten blev styrket markant.
+*Teknologier:* Fiori, SAP Basis.
+
+### Udvikler, statslig økonomistyrelse (offentlig sektor)
+**Januar 2021 til december 2022 (2 år)**
+
+Styrelsen havde ansvar for fælles statslige regnskabs- og bevillingsløsninger, hvor hyppige lov- og finanslovsændringer krævede hurtig og præcis programudvikling kombineret med stabil teknisk drift.
+
+I hverdagen udførte konsulenten følgende opgaver:
+* Programmerede ny forretningslogik, rapporter, datakontroller og indlæsningsprogrammer i ABAP til understøttelse af opdaterede statslige regnskabsregler.
+* Udviklede og tilrettede brugergrænseflader i Fiori, som gav institutionernes økonomimedarbejdere et bedre overblik over posteringer og godkendelser.
+* Fejlrettede og optimerede ældre, langsomme rapporter og udtræk i ABAP, så tunge månedskørsler afviklede markant hurtigere.
+* Håndterede transportforløb, autorisationstilretninger, fejlfinding på baggrundsjob og løbende vedligeholdelse i SAP Basis.
+* Testede egne og kollegers ændringer grundigt sammen med forretningen forud for finanslovs- og årsskifteleverancer.
+
+Testkonsulent 005 leverede stabil kode gennem to hele finansår uden kritiske produktionsfejl ved årsskifte, og de optimerede kørsler nedbragte afviklingstiden betydeligt.
+*Teknologier:* ABAP, Fiori, SAP Basis.
+
+### Udvikler, offentlig uddannelses- og forvaltningsinstitution (offentlig sektor)
+**December 2019 til december 2020 (1 år)**
+
+Institutionen havde behov for teknisk forstærkning til vedligeholdelse, tilretning og stabilisering af sine centrale administrations- og økonomiløsninger.
+
+I hverdagen udførte konsulenten følgende opgaver:
+* Skrev og vedligeholdt tilpasninger, udtræksrapporter og valideringsprogrammer i ABAP til brug for økonomi- og studieadministrationen.
+* Fejlrettede eksisterende programmer i ABAP på baggrund af indmeldte brugerfejl og ændrede indberetningskrav.
+* Udførte daglig overvågning, transportstyring, brugeradministration og fejlretning af baggrundskørsler i SAP Basis.
+* Dokumenterede kodeændringer og tekniske driftsprocedurer som led i overdragelsen til institutionens faste it-afdeling.
+
+Institutionen fik afviklet en længere bunke af udestående fejlrettelser og opnåede en mere forudsigelig afvikling af de faste månedlige kørsler.
+*Teknologier:* ABAP, SAP Basis.
+
+## Uddannelse, kurser, sprog og sikkerhedsgodkendelse
+
+* **Professionsbachelor i softwareudvikling**, dansk erhvervsakademi (afsluttet 2019).
+* **Scrum Developer og agil leverance**, praktisk kursus i iterativ udvikling, kodereviews og leverance i produktteams.
+* **ITIL Foundation**, certificering i ændringsstyring, hændelseshåndtering og driftsmodning.
+* **Sprog:** Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale, vant til teknisk dokumentation og samarbejde på engelsk).
+* **Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse.

@@ -1,18 +1,79 @@
 Testkonsulent 271
-konsulent271@example.com | +45 00 00 02 71 | Testvej 271, 0000 Testby
+Dataingeniør (Data Engineer) | Energi og pharma
+Testvej 271, 0000 Testby | +45 00 00 02 71 | konsulent271@example.com
+Status: Aktiv konsulent | Sprog: Dansk og engelsk | Gyldig sikkerhedsgodkendelse
 
-Profil
-Testkonsulent 271 er dataingeniør med tre års praktisk erfaring siden 2023. Arbejdet har omfattet praktisk udvikling og vedligeholdelse af datapipelines, datamodeller og adgangsintegrationer i både energisektoren og medicinalbranchen (pharma).
+Om Testkonsulent 271
 
-Udvalgte opgaver
+Jeg er en nysgerrig, grundig og kodeglad dataingeniør med 3 års fuldtidserfaring siden december 2023. Min hovederfaring ligger i energisektoren, hvor jeg har bygget og vedligeholdt pålidelige datapipelines, transformationslag og ledelsesrapportering fra bunden, suppleret med et års specialiseret erfaring i medicinalbranchen (pharma) med fokus på automatiseret adgangsstyring omkring dataplatforme.
 
-Opgave 1: Dataingeniør, energiselskab (2023 til 2026, tre år)
-Gennem alle tre år udviklede, skrev og vedligeholdt Testkonsulent 271 datatransformationer og indlæsningsflows med Python (tre års erfaring) og dbt (tre års erfaring) til behandling af forbrugs- og netdata. I det seneste år, fra 2025 til 2026, kodede og fejlrettede konsulenten desuden forespørgsler og datamodeller i SQL (ét års erfaring) samt byggede og vedligeholdt rapporter og datagrundlag i Power BI (ét års erfaring) i tæt samarbejde med forretningsanalytikere.
+I hverdagen trives jeg bedst med at få data til at flyde rent, dokumenteret og testbart fra rå kilder ud til de mennesker, der skal træffe beslutninger på baggrund af tallene. Jeg har det bedst i tæt samarbejde med både forretningsanalytikere, økonomer og andre ingeniører, fordi de bedste datamodeller opstår, når man forstår forretningens definitioner helt ned i detaljen. Testkonsulent 271 arbejder struktureret med datakvalitet, automatiske tests og tydelig dokumentation, så løsningerne er nemme for teamet at overtage og videreudvikle.
 
-Opgave 2: Dataingeniør, medicinalvirksomhed i pharma (etårig opgave inden for perioden 2023 til 2026)
-Som dataingeniør på en tværgående dataplatform i pharma-branchen deltog konsulenten gennem et år i arbejdet med at kode, konfigurere og fejlrette rollebaserede dataadgange og integrationer op mod IAM (ét års erfaring), så analyseholdene fik sikker og sporbar adgang til produktionsdata. Samlet udgør begge spor tre års erfaring som dataingeniør.
+Jeg kommunikerer ligefremt og uden unødigt fagsprog, når jeg afklarer krav med forretningen, og jeg siger hurtigt til, hvis kilde- eller adgangsdata indeholder uoverensstemmelser, som bør løses ved roden frem for at blive skjult i rapporteringen.
 
-Uddannelse, sprog og sikkerhed
-Cand.scient. i datalogi (2023). Kurser i Scrum og agil leverance.
-Sprog: Behersker dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Overblik over erfaring og teknologier
+
+* Rolle: Dataingeniør / Data Engineer (3 år, december 2023 til december 2026)
+* Python: 3 års erfaring i energisektoren (udvikling af datapipelines, dataindlæsning og automatisering)
+* dbt: 3 års erfaring i energisektoren (opbygning, test og vedligeholdelse af modulære datatransformationer)
+* Power BI: 1 års erfaring i energisektoren (udvikling af datamodeller, beregninger og ledelsesrapporter)
+* SQL: 1 års erfaring i energisektoren (udvikling af udtræk, datakvalitetsregler og forespørgselsoptimering)
+* IAM: 1 års erfaring i pharma (programmering og vedligeholdelse af rolle- og rettighedsstyring omkring dataadgang)
+
+Projekt- og ansættelseserfaring
+
+1. Regionalt energiselskab (Energisektoren)
+Periode: December 2025 til nu (december 2026)
+Rolle: Dataingeniør (konsulent)
+Baggrund: Energiselskabet ønskede et mere gennemsigtigt og opdateret datagrundlag til styring af elforbrug, produktionsprognoser og kundefrafald på tværs af selskabets forretningsenheder.
+Udviklingsopgaver:
+* Udviklede og vedligeholdt indlæsningsscripts i Python til automatisk hentning og validering af måle- og markedsdata.
+* Skrev modulære transformationsmodeller og datakvalitetstests i dbt for at sikre ensartede nøgletal på tværs af afdelinger.
+* Udviklede forretningsnære rapporter, datamodeller og nøgletalsvisninger i Power BI i tæt dialog med forretningsanalytikere og afdelingsledere.
+* Fejlrettede afvigelser mellem rå måledata og rapporterede tal samt udvidede den automatiske overvågning af daglige datakørsler.
+* Dokumenterede forretningslogik og datastrømme, så interne analytikere kunne arbejde selvstændigt videre med datasættene.
+Leverancer og resultat: Ledelsen fik dagligt opdaterede rapporter i Power BI med markant færre manuelle fejl og kortere vej fra rå data til beslutning.
+Teknologier: Python, dbt, Power BI.
+
+2. Nordisk kraftvarme- og forsyningsvirksomhed (Energisektoren)
+Periode: December 2024 til november 2025
+Rolle: Dataingeniør (konsulent)
+Baggrund: Virksomheden skulle samle data fra flere ældre produktions- og afregningssystemer i en fælles analytisk dataplatform for at forbedre opfølgningen på brændselsforbrug og varmeleverancer.
+Udviklingsopgaver:
+* Skrev komplekse dataudtræk, sammenstillinger og datakvalitetskontroller i SQL for at afdække manglende og dublerede måleaflæsninger.
+* Udviklede og vedligeholdt strukturerede datamodeller og dokumentation i dbt med automatiserede test af nøglefelter og relationer.
+* Programmerede automatiserede dataindlæsnings- og fejlnotifikationsscripts i Python til håndtering af uregelmæssige leverancer fra eksterne datakilder.
+* Fejlrettede langsomme kørsler ved at omskrive tunge udtræk i SQL og opdele transformationerne mere hensigtsmæssigt i dbt.
+Leverancer og resultat: De daglige opdateringskørsler blev både hurtigere og mere stabile, og forretningen fik et samlet datagrundlag til sæsonplanlægning.
+Teknologier: SQL, dbt, Python.
+
+3. International medicinalvirksomhed (Pharma)
+Periode: December 2024 til november 2025 (sideløbende deltidskonsulentopgave)
+Rolle: Dataingeniør med fokus på adgangsstyring (konsulent)
+Baggrund: Virksomheden stod med skærpede krav til dokumentation og sporbarhed for, hvem der havde adgang til følsomme forsknings- og produktionsdata i virksomhedens analyseplatform.
+Udviklingsopgaver:
+* Udviklede og vedligeholdt konfigurationer og automatiserede synkroniseringsjob i virksomhedens IAM-løsning for data- og analysebrugere.
+* Programmerede regler for rollebaseret tildeling og automatisk tilbagetrækning af rettigheder ved jobskifte eller projektstop i IAM.
+* Fejlrettede uoverensstemmelser mellem personaleoplysninger og aktive adgangsroller i tæt samarbejde med it-sikkerheds- og datateamet.
+* Skrev løbende afstemningsrapporter til brug ved interne kvalitetskontroller og eksterne revisioner i pharma-miljøet.
+Leverancer og resultat: Tiden til oprettelse og nedlæggelse af brugeradgange blev reduceret betydeligt, og virksomheden bestod efterfølgende adgangsrevision uden anmærkninger.
+Teknologier: IAM.
+
+4. Dansk elnet- og energiselskab (Energisektoren)
+Periode: December 2023 til november 2024
+Rolle: Junior dataingeniør / Data Engineer (fastansat)
+Baggrund: Selskabet var i gang med at opbygge sit første dedikerede datateam for at udnytte stigende mængder data fra fjernaflæste målere til analyse af nettab og belastning.
+Udviklingsopgaver:
+* Skrev og vedligeholdt dataindsamlings- og rensningsscripts i Python til håndtering af store daglige serier af forbrugsdata.
+* Udviklede grundlæggende datamodeller, navngivningsstandarder og test i dbt i samarbejde med teamets erfarne ingeniører.
+* Fejlrettede dataindlæsningsfejl ved manglende målerdata og dokumenterede håndteringen af skift mellem sommer- og vintertid.
+* Deltog i sprintplanlægning og løbende dialog med netplanlæggere om deres behov for strukturerede datasæt.
+Leverancer og resultat: Teamet etablerede en stabil og genbrugelig datapipeline for forbrugsdata, som dannede fundamentet for selskabets videre analysearbejde.
+Teknologier: Python, dbt.
+
+Uddannelse, kurser, sprog og sikkerhed
+
+* Cand.scient. i datalogi med fokus på datamodellering og algoritmer, Dansk universitet, 2023
+* Kursus i Scrum og agil produktudvikling, 2024
+* Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale, vant til engelsksprogede teams i både energi og pharma)
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

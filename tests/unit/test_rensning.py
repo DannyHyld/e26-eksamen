@@ -111,3 +111,27 @@ def test_rensningen_aendrer_ikke_cv_teksterne_i_konsulenter_json():
     aendrede = [p["konsulent_kode"] for p in profiler if renset(p["cv_tekst"]) != p["cv_tekst"]]
 
     assert aendrede == []
+
+
+def test_navnet_findes_ogsaa_i_markdown():
+    tekst = renset(
+        "# Curriculum Vitae\n\n**Testkonsulent 001**\n\n**Testkonsulent 001** skrev COBOL."
+    )
+
+    assert "Testkonsulent" not in tekst
+
+
+def test_cv_for_navn_i_overskriften_findes():
+    tekst = renset("CV for Testkonsulent 062\n\nTestkonsulent 062 skrev COBOL.")
+
+    assert "Testkonsulent" not in tekst
+
+
+def test_en_titel_med_smaaord_er_ikke_et_navn_og_navnet_nedenunder_findes():
+    tekst = renset(
+        "IT-SIKKERHEDSSPECIALIST OG SIKKERHEDSARKITEKT\n\nTestkonsulent 118\n\n"
+        "Testkonsulent 118 er sikkerhedsarkitekt."
+    )
+
+    assert "Testkonsulent" not in tekst
+    assert "SIKKERHEDSARKITEKT" in tekst and "sikkerhedsarkitekt" in tekst

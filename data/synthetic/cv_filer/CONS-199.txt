@@ -1,20 +1,101 @@
-Testkonsulent 199
-Mail: konsulent199@example.com | Telefon: +45 00 00 01 99 | Adresse: Testvej 199, 0000 Testby
+# Testkonsulent 199
 
-TEKNISK PROFIL
-Cloudingeniør med femten års sammenhængende erfaring fra energibranchen. Testkonsulent 199 arbejder helt nede i den tekniske implementering, hvor automatiseret infrastruktur, stabil drift og hurtig fejlretning danner grundlag for forretningens digitale tjenester til elhandel, målerdata og netdrift.
+Testvej 199, 0000 Testby
+Telefon: +45 00 00 01 99 | Mail: konsulent199@example.com
+Senior cloud- og platformsingeniør med 15 års erfaring i energisektoren
+Ikke sikkerhedsgodkendt
 
-PLATFORMSERFARING I ENERGIBRANCHEN
-Gennem femten år som cloudingeniør i energisektoren har konsulenten opbygget tung praktisk rutine inden for følgende teknologier:
-* AWS: Tolv års praktisk arbejde med at opsætte, kode, vedligeholde og fejlrette platformstjenester, netværk og driftsmiljøer til forsynings- og energiselskaber.
-* Terraform: Tolv års udvikling og vedligeholdelse af infrastruktur som kode, herunder genanvendelige moduler, miljøopbygning og løbende fejlretning ved ændringer.
-* Kubernetes: Elleve års praktisk implementering, driftstilpasning og fejlfinding af containerorkestrering til forretningskritiske applikationer i energisektoren.
+---
 
-I de første tre år i branchen fokuserede Testkonsulent 199 på driftstjenester, overvågning og gradvis overgang til cloudbaserede miljøer, inden arbejdet samlede sig fuldt om AWS, Terraform og Kubernetes.
+## Kort om Testkonsulent 199
 
-DRIFTSSAMARBEJDE OG KURSER
-Arbejder i agile produktteams efter Scrum og Kanban med fast fokus på ITIL-baseret hændelses- og ændringshåndtering. Uddannet diplomingeniør i it med løbende kurser i driftsarkitektur og sikker infrastrukturstyring.
+Femten år i energibranchen har lært mig én ting: driftsstabilitet kommer ikke af lange præsentationer, men af gennemtænkt kode, gentagelige udrulninger og et godt samarbejde mellem udviklere og drift. Testkonsulent 199 arbejder tæt på koden og maskinrummet og trives bedst i roller, hvor man selv bygger, automatiserer, fejlretter og vedligeholder de platforme, som energihandel, produktionsstyring og netdrift hviler på.
 
-SPROG OG SIKKERHED
-Arbejdssprog: Dansk og engelsk i både skrift og tale.
+I hverdagen er samarbejdsformen uformel, direkte og løsningsorienteret. Når en kritisk produktionsplatform hakker under spidsbelastning, holder jeg hovedet koldt, finder årsagen i logs og konfigurationer, retter fejlen og sørger bagefter for at lukke hullet permanent i koden, så problemet ikke dukker op igen ugen efter. Jeg har let ved at tale med både produktudviklere, netværksfolk og forretningsansvarlige, og jeg lægger vægt på at efterlade ryddelige kodebaser og brugbare driftsvejledninger, så kundens egne folk kan drive løsningen videre uden at være afhængige af eksterne konsulenter.
+
+---
+
+## Projekter og ansættelser i energisektoren
+
+### Nordisk kraftvarme- og energikoncern (2024 til foråret 2026)
+**Rolle:** Senior cloud-ingeniør (freelance) | **Branche:** Energi
+
+Koncernen var midt i at samle driftsplatforme fra flere opkøbte produktionsselskaber under én fælles driftsmodel, hvor kravene til oppetid og hurtig skalerbarhed i varme- og elproduktionen var steget kraftigt.
+
+Jeg indgik direkte i platformsteamet og brugte hovedparten af tiden i koden. Jeg udviklede og vedligeholdt genanvendelige infrastrukturmoduler i Terraform til oprettelse af nye kontostrukturer, netværksopsætning og adgangsgrænser i AWS. Sideløbende skrev og vedligeholdt jeg klyngekonfigurationer og udrulningsskabeloner til Kubernetes, så applikationsteams selv kunne rulle opdateringer ud uden manuelle flaskehalse. En stor del af arbejdet bestod i at fejlrette ustabile arbejdsbelastninger under skiftende belastning i elmarkedet, optimere ressourceforbruget på tværs af klynger i AWS og opgradere Kubernetes-versioner uden nedetid. Ind imellem kørte jeg parprogrammering med interne driftsingeniører for at sikre, at koden blev forstået og ejet lokalt.
+
+Resultatet blev halverede udrulningstider for nye tjenester, lavere månedlige driftsudgifter i AWS og et internt platformsteam, der ved overdragelsen selv vedligeholdt både Terraform-kodebasen og de centrale Kubernetes-klynger.
+
+---
+
+### Større dansk vindenergivirksomhed (i tre år fra foråret 2021 til foråret 2024)
+**Rolle:** Platformsingeniør og cloud-udvikler (freelance) | **Branche:** Energi
+
+Virksomheden indsamlede store mængder sensordata fra hav- og landvindmøller og oplevede vokseværk i deres eksisterende driftsmiljøer, hvor manuelle ændringer ofte førte til forskelle mellem test og produktion.
+
+Her byggede jeg sammen med fire kolleger den nye fælles containerplatform helt fra grunden. Jeg programmerede moduler og miljødefinitioner i Terraform, så samtlige udviklings-, test- og produktionsmiljøer i AWS kunne genopbygges ensartet fra kode. Jeg udviklede løbende automatiserede udrulnings- og sikkerhedspolitikker til Kubernetes, skrev konfigurationer til automatisk skalering ved store dataindlæsninger og fejlrettede netværks- og belastningsproblemer mellem indsamlingstjenesterne. Senere i forløbet vedligeholdt jeg over ti produktionsklynger i Kubernetes og stod for en større refaktorering af vores Terraform-tilstande, så ændringer kunne rulles ud i mindre, sikre bidder uden at påvirke hele platformen.
+
+Da jeg afsluttede opgaven i foråret 2024, kørte over halvtreds forretningskritiske tjenester stabilt på platformen med ensartede miljøer i AWS og dokumenterede driftsprocedurer overdraget til virksomhedens faste team.
+
+---
+
+### Regionalt el- og netselskab (foråret 2019 til foråret 2021)
+**Rolle:** Cloud-ingeniør (freelance) | **Branche:** Energi
+
+Netselskabet skulle flytte en række interne beregnings- og måledatatjenester fra aldrende lokale serverrum over på en moderne, skalerbar platform for at kunne følge med den stigende elektrificering og nye tilslutninger i elnettet.
+
+Testkonsulent 199 havde ansvaret for den praktiske kode- og infrastrukturleverance i tæt parløb med to udviklingsteams. Jeg skrev infrastruktur som kode i Terraform til hele grundopsætningen i AWS, herunder netværksopdeling, logopsamling, backuppolitikker og miljøadskillelse. Derudover opsatte, programmerede og vedligeholdt jeg Kubernetes-klynger til de nye tjenester og fejlrettede løbende problemer med forsinkede jobkørsler og hukommelsesforbrug i produktionen. Jeg deltog desuden i vagtordningen under de første store afregningskørsler og finjusterede løbende skaleringsregler og overvågningsgrænser.
+
+Overflytningen gav netselskabet markant højere driftssikkerhed i spidsperioder og gjorde det muligt for udviklerne at levere rettelser på få timer frem for flere uger. Alle kodearkiver og kørevejledninger blev overdraget til den interne IT-drift.
+
+---
+
+### Internationalt energihandelsselskab (2017 til 2019)
+**Rolle:** Infrastruktur- og cloud-ingeniør (freelance) | **Branche:** Energi
+
+Energihandel stiller benhårde krav til svartider og oppetid i handlens åbningstider, hvor selv få minutters udfald kan koste dyrt. Selskabet ønskede at modernisere sin handelsnære infrastruktur og fjerne skrøbelige manuelle opsætninger.
+
+Jeg udviklede nye infrastrukturmoduler i Terraform til selskabets beregnings- og handelsmiljøer i AWS og omsatte eksisterende manuelle serveropsætninger til fuldt versionsstyret kode. Samtidig byggede og vedligeholdt jeg klynger i Kubernetes til afvikling af prissætnings- og risikotjenester, fejlrettede komplekse fejl i trafikruting og tjenesteopdagelse samt optimerede opstartstider ved genstart af kritiske komponenter. I hverdagen arbejdede jeg side om side med handelsudviklerne om at gøre testmiljøer i AWS hurtige at oprette og nedlægge igen efter brug, så udviklingsomkostningerne blev holdt nede.
+
+Projektet reducerede antallet af driftsforstyrrelser i handelstiden betydeligt og gav selskabet en reproducerbar platform, som det faste team let kunne udbygge.
+
+---
+
+### Dansk forsyningskoncern inden for el og varme (2015 til 2017)
+**Rolle:** Cloud-ingeniør (freelance) | **Branche:** Energi
+
+Koncernen tog sine første store skridt væk fra traditionelle serveropsætninger for at kunne udvikle nye digitale selvbetjenings- og forbrugsoversigter til private og erhvervskunder.
+
+Her var jeg med helt fra den tidlige implementering og skrev de første produktionsklare moduler i Terraform til drift i AWS. Jeg opsatte og vedligeholdt koncernens første produktionsmiljøer på Kubernetes, udviklede ensartede skabeloner til udrulning af kundevendte tjenester og fejlrettede stabilitetsproblemer i de tidlige versioner af containerorkestreringen. Jeg lagde stor vægt på at kode gentagelige gendannelsesrutiner i AWS, som vi afprøvede i praksis sammen med driftsafdelingen før idriftsættelse.
+
+Koncernen kom sikkert i produktion med sin nye kundeplatform, og den tidlige kodebase dannede grundlag for de næste års fortsatte udbygning.
+
+---
+
+### Mellemstort regionalt energiselskab (foråret 2014 til foråret 2015)
+**Rolle:** Cloud-ingeniør (freelance) | **Branche:** Energi
+
+Energiselskabet ønskede at samle sine kundeportaler og interne driftsoverblik på en fælles ekstern driftsplatform for at slippe for dyre hardwareudskiftninger i eget serverrum.
+
+I løbet af året udviklede jeg den grundlæggende driftsplatform i AWS og automatiserede opbygningen af netværk, miljøer og driftskomponenter ved hjælp af Terraform. Jeg skrev og vedligeholdt koden til miljøoprettelse, fejlrettede konfigurationsafvigelser mellem test og produktion og hjalp udviklingsteamet med at tilpasse deres udrulningsrutiner til den nye opsætning. Derudover stod jeg for dokumentation af daglige driftsopgaver og overdragelse til selskabets systemadministratorer.
+
+Selskabet fik lukket en række forældede fysiske servere og opnåede en mere forudsigelig driftsøkonomi samt kortere leveringstid på nye testmiljøer.
+
+---
+
+### Dansk energiproducent og forsyningsselskab (fastansat i tre år fra foråret 2011 til foråret 2014)
+**Rolle:** Infrastruktur- og cloud-ingeniør (fastansat) | **Branche:** Energi
+
+Min vej ind i energisektoren begyndte i en fastansættelse med ansvar for drift, automatisering og videreudvikling af interne driftsplatforme omkring el- og varmeproduktion.
+
+I de tre år udviklede og vedligeholdt jeg automatiseringsscripts til opsætning af virtuelle servere, overvågning af kritiske produktionsnære systemer og håndtering af sikkerhedsopdateringer. Jeg fejlrettede netværks- og driftsproblemer i tæt samarbejde med driftsoperatører på kraftværkerne, deltog i skifteholdsvagter og byggede ensartede procedurer for backup, logopsamling og gendannelse. Arbejdet gav en solid forståelse for energisektorens høje krav til oppetid og ændringskontrol, som jeg har taget med ind i samtlige senere freelanceopgaver.
+
+---
+
+## Baggrund, kurser, sprog og praktisk
+
+Uddannet diplomingeniør i IT og netværk fra dansk ingeniørhøjskole i 2011. Har derudover gennemført løbende kurser i ITIL driftsstyring, Scrum og agil leverance.
+
+Sprog: Dansk på modersmålsniveau og engelsk flydende i både skrift og tale fra mange år i internationale energimiljøer.
+
 Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

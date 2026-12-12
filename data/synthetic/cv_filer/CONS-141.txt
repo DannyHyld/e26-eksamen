@@ -1,27 +1,138 @@
-Testkonsulent 141
-Mail: konsulent141@example.com
-Telefon: +45 00 00 01 41
-Adresse: Testvej 141, 0000 Testby
+# Testkonsulent 141
+## Senior Løsnings- og Applikationsarkitekt inden for Pharma
 
-PROFIL
-Testkonsulent 141 har arbejdet som løsningsarkitekt i pharma i tolv år, fra 2014 til 2026. Rollen har samlet set handlet om at tegne holdbare arkitekturer til regulerede produktionsmiljøer og laboratorieplatforme, hvor sporbarhed og stabil drift vægter højt.
+E-mail: konsulent141@example.com | Telefon: +45 00 00 01 41 | Adresse: Testvej 141, 0000 Testby
 
-KERNEKOMPETENCER
-* Arkitekturdesign i .NET: tolv års praktisk erfaring (2014 til 2026)
-* Design af grænseflader og tjenester på Flask: elleve år (2015 til 2026)
-* Datamodellering og arkitektur omkring MySQL: ti år (2016 til 2026)
-* Metoder: TOGAF, ITIL og agil leverance i tværfaglige teams
+---
 
-UDVALGTE OPGAVER
-Løsningsarkitekt, klinisk dokumentationsplatform i pharma (2020 til 2026)
-Testkonsulent 141 var arkitekt for en samlet modernisering af virksomhedens kliniske platform. Opgaven omfattede at fastlægge snitflader mellem eksisterende .NET komponenter og letvægtstjenester bygget på Flask, samtidig med at datastrukturen i MySQL blev tegnet om for at støtte hurtigere validering og revision. Arbejdet foregik i tæt dialog med kvalitetssikring, driftsansvarlige og eksterne leverandører.
+## Kort om konsulenten
 
-Arkitekt, batchopfølgning og kvalitetsdata i pharma (2014 til 2019)
-Designede den overordnede applikationsarkitektur i .NET fra bunden og fastlagde fra 2015 principper for udstilling af data via Flask. Fra 2016 tegnede konsulenten løsningen for den centrale MySQL database, der samlede målinger fra produktionslinjer og gjorde dem tilgængelige for interne forretningsenheder.
+Testkonsulent 141 har 12 års samlet erfaring som it-arkitekt i pharmasektoren og har gennem hele karrieren arbejdet i krydsfeltet mellem komplekse forretningsprocesser, strenge regulatoriske kvalitetskrav og langtidsholdbare applikationsarkitekturer. Opgaverne har spændt fra klinisk datastyring og laboratorieunderstøttelse til produktionsplanlægning, kvalitetssikring og myndighedsrapportering i både danske og internationale lægemiddelvirksomheder.
 
-KURSER OG CERTIFICERINGER
-TOGAF certificering, ITIL Foundation samt løbende interne kurser i kvalitetssikring og interessenthåndtering.
+Arbejdsformen er kendetegnet ved grundighed, struktur og evnen til at skære igennem uklare krav. Som arkitekt prioriterer konsulenten tidlig dialog med kvalitetssikring, forretningsejere og udviklingsteams, så løsningsdesignet både kan valideres under GxP-krav og vedligeholdes effektivt i mange år. Kommunikationen er konkret og nøgtern på både dansk og engelsk, hvad enten modtageren er en lokal produktionschef eller en global arkitekturkomité.
 
-SPROG OG SIKKERHEDSGODKENDELSE
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Hovedfokus i samtlige ansættelser og konsulentopgaver har været selve arkitektur- og designarbejdet: at tegne målbilleder, fastlægge datamodeller og integrationsmønstre, udarbejde tekniske beslutningsoplæg og styre den arkitekturmæssige sammenhæng i komplekse løsninger baseret på .NET, Flask og MySQL.
+
+## Teknologisk og branchemæssig profil
+
+- Branchefokus: 12 års uafbrudt erfaring i pharmabranchen, herunder lægemiddelproduktion, klinisk udvikling, biotek og kvalitetssikring under GxP og strenge dokumentationskrav.
+- Rolleerfaring: 12 år som arkitekt (løsningsarkitekt, applikationsarkitekt, systemarkitekt og teknisk arkitekt) med rent fokus på design, arkitekturfastlæggelse og teknisk styring.
+- .NET (12 år, design og arkitektur): Målarkitektur, domæneopdeling, tjenestelag, sikkerhedsdesign og modernisering af forretningskritiske pharmasystemer.
+- Flask (11 år, design og arkitektur): Design af letvægts applikationstjenester, interne datagrænseflader og specialiserede moduler til laboratorie-, analyse- og integrationsformål.
+- MySQL (10 år, design og arkitektur): Datamodellering, normalisering, revisionsspor, dataintegritet, replikeringsdesign og ydeevnearkitektur for validerede databaser.
+
+## Sprog, sikkerhedsgodkendelse og formel baggrund
+
+- Sprog: Dansk (flydende i skrift og tale) og engelsk (forhandlingsniveau i skrift og tale, dagligt arbejdssprog i internationale pharmateams).
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt).
+- Uddannelse: Civilingeniør (cand.polyt.) i softwareteknologi, Dansk teknisk universitet (2014).
+- Metodecertificeringer: TOGAF, SAFe (Scaled Agile Framework) og ITIL Foundation.
+- Relevante kurser: Kursus i computeriseret systemvalidering (CSV) i lægemiddelindustrien, kursus i dataintegritet under GxP samt kursus i arkitekturstyring i regulerede virksomheder.
+
+---
+
+## Kronologisk projektoversigt (2015 til 2026)
+
+### Ledende løsningsarkitekt, International medicinalvirksomhed (pharma)
+Periode: Januar 2025 til december 2026 (2 år)
+Teknologier i løsningen: .NET, Flask, MySQL
+
+Virksomheden gennemførte en global konsolidering af sine kvalitetssystemer til registrering af afvigelser, ændringssager og frigivelse af lægemiddelbatcher på tværs af europæiske produktionssteder.
+
+Konkrete ansvarsområder og udført designarbejde:
+- Var arkitekt for den overordnede løsningsarkitektur og tegnede samspillet mellem virksomhedens centrale sagsbehandlingsplatform i .NET og lokale produktionsnære enheder.
+- Designede et separat integrations- og tjenestelag i Flask til indsamling af kvalitetsmålinger og udveksling af batchdata mellem fabrikkerne.
+- Fastlagde den logiske og fysiske datamodel i MySQL med fuldt revisionsspor, uforanderlige logtabeller og striks adskillelse mellem godkendte og foreløbige registreringer.
+- Udarbejdede formelle arkitekturspecifikationer og designbeskrivelser på engelsk til brug for virksomhedens valideringsteam og eksterne auditorer.
+- Fastlagde arkitekturprincipper for fejlhåndtering, kapacitetsplanlægning og sporbarhed på tværs af .NET, Flask og MySQL.
+- Gennemførte løbende designgennemgange med tre udviklingsteams for at sikre, at implementeringen fulgte den fastlagte arkitektur.
+
+Resultater: Løsningen bestod den interne og eksterne kvalitetsaudit uden kritiske bemærkninger, og produktionsstederne gik over til én fælles godkendelsesproces med væsentligt kortere gennemløbstid ved batchfrigivelse.
+
+### Applikationsarkitekt, Global pharmakoncern (pharma)
+Periode: Januar 2023 til december 2024 (2 år)
+Teknologier i løsningen: .NET, Flask, MySQL
+
+Koncernen ønskede at udskifte en række spredte regneark og ældre afdelingssystemer i den kliniske forsyningskæde med en sammenhængende platform til planlægning og sporing af forsøgslægemidler.
+
+Konkrete ansvarsområder og udført designarbejde:
+- Designede kerneapplikationens modulære arkitektur i .NET med tydelig adskillelse mellem planlægningslogik, brugergrænseflader og eksterne snitflader.
+- Tegnede løsningen for specialiserede beregnings- og rapporteringstjenester i Flask, der understøttede efterspørgselsprognoser til kliniske studier.
+- Var arkitekt for databasestrukturen i MySQL og fastlagde regler for dataintegritet, arkivering og sikkerhedskopiering over lange opbevaringsperioder.
+- Fastlagde snitfladekontrakter mellem de nye tjenester og eksisterende forsyningssystemer i tæt samarbejde med forretningsarkitekter og logistikspecialister.
+- Definerede ikke-funktionelle krav til svartider, oppetid og adgangsbegrænsning og fulgte op på efterlevelsen under hele projektforløbet.
+
+Resultater: Den kliniske forsyningsenhed fik et samlet datagrundlag for mere end 40 igangværende studier og nedbragte manuel dataindtastning og fejlrettelser i forsyningsplanerne markant.
+
+### System- og integrationsarkitekt, Dansk biotekvirksomhed i pharmabranchen (pharma)
+Periode: Januar 2021 til december 2022 (2 år)
+Teknologier i løsningen: .NET, Flask, MySQL
+
+Efter vækst i antallet af tidlige lægemiddelkandidater havde biotekvirksomheden behov for en skalerbar platform til registrering af forsøgsprotokoller, prøveresultater og intern dokumentgodkendelse.
+
+Konkrete ansvarsområder og udført designarbejde:
+- Var arkitekt for den samlede applikationsplatform i .NET og fastlagde opbygningen af sagsgange, godkendelsestrin og rollemodeller.
+- Designede letvægtstjenester i Flask til modtagelse, normalisering og validering af måledata fra laboratorieprocesser.
+- Tegnede løsningen for den centrale forskningsdatabase i MySQL med fokus på konsistente stamdata og effektiv fremsøgning på tværs af forsøgsserier.
+- Udarbejdede arkitekturvejledninger og beslutningsnotater, som Testkonsulent 141 præsenterede for både forskningsledelsen og den eksterne it-leverandør.
+- Fastlagde migreringsarkitektur for overførsel af historiske forsøgsdata med fuld dokumentation af datakvalitet før og efter flytning.
+
+Resultater: Forskerne fik hurtigere adgang til sammenlignelige forsøgsdata på tværs af projekter, og virksomheden stod med et skalerbart arkitekturfundament klar til efterfølgende kliniske faser.
+
+### Systemarkitekt, Nordisk lægemiddelproducent (pharma)
+Periode: Januar 2019 til december 2020 (2 år)
+Teknologier i løsningen: .NET, Flask, MySQL
+
+Producenten igangsatte et moderniseringsprogram for at harmonisere produktionsrapportering, udstyrslogbøger og vedligeholdelsesregistreringer mellem to nordiske fabrikker.
+
+Konkrete ansvarsområder og udført designarbejde:
+- Designede fælles applikationsarkitektur i .NET til håndtering af produktionshændelser, kalibreringsplaner og elektroniske underskrifter.
+- Var arkitekt for integrationsmoduler i Flask, der koblede lokale produktionsregistreringer sammen med koncernens centrale overblikssystemer.
+- Fastlagde databasearkitekturen i MySQL med fokus på høj skrivestabilitet, entydig tidsstempling og sikker adskillelse af fabriksdata.
+- Tegnede løsningen for fejlhåndtering ved midlertidige netværksudfald, så produktionsregistreringer aldrig gik tabt.
+- Gennemførte tekniske gennemgange af leverandørens deldesigns og godkendte arkitekturændringer i samarbejde med kvalitetssikringen.
+
+Resultater: De to fabrikker opnåede ensartet produktionsrapportering og hurtigere klargøring af dokumentation ved myndighedsinspektioner.
+
+### Teknisk arkitekt, Klinisk forskningsvirksomhed i pharmasektoren (pharma)
+Periode: Januar 2017 til december 2018 (2 år)
+Teknologier i løsningen: .NET, Flask, MySQL
+
+Virksomheden håndterede kliniske data på vegne af internationale medicinalkunder og skulle opbygge en ny portal til sikker dataindsamling, kontrol og kundeleverancer.
+
+Konkrete ansvarsområder og udført designarbejde:
+- Designede kundeadskilt løsningsarkitektur i .NET med tydelig logisk isolering mellem data fra forskellige medicinalkunder.
+- Fastlagde arkitekturen for datakontrol- og eksporttjenester i Flask, som understøttede faste dataleverancer til statistiske analyser.
+- Var arkitekt for indførelsen af MySQL som ny struktureret databaseplatform og tegnede datamodeller for studieopsætning, spørgeskemaer og auditlog.
+- Fastlagde standarder for ændringsdokumentation, versionshåndtering af dataskemaer og sporbarhed fra krav til design.
+- Rådgav projektledelsen om tekniske risici, opdeling af leverancer og afhængigheder mellem delsystemer.
+
+Resultater: Portalen muliggjorde hurtigere opstart af nye kliniske kundestudier og gav kunderne højere tillid til datakvalitet og adgangssikkerhed.
+
+### Løsningsarkitekt, Europæisk pharmavirksomhed (pharma)
+Periode: Januar 2016 til december 2016 (1 år)
+Teknologier i løsningen: .NET, Flask
+
+Virksomheden havde behov for at samle sin regulatoriske dokumentation om lægemiddelregistreringer og myndighedskorrespondance på tværs af europæiske markeder.
+
+Konkrete ansvarsområder og udført designarbejde:
+- Designede målarkitekturen for virksomhedens centrale registreringsplatform i .NET med understøttelse af landespecifikke godkendelsesforløb.
+- Var arkitekt for mindre hjælpe- og udvekslingstjenester i Flask, der håndterede metadataudtræk og statusrapportering til lokale datterselskaber.
+- Tegnede løsningen for snitflader til eksisterende dokumentarkiver og fastlagde principper for klassificering og sporbarhed.
+- Udarbejdede løsningsbeskrivelser og gennemførte arkitekturworkshops med regulatoriske specialister på tværs af flere lande.
+
+Resultater: De regulatoriske teams fik et samlet overblik over igangværende ansøgninger og fornyelser, hvilket reducerede risikoen for overskredne myndighedsfrister.
+
+### Løsningsarkitekt, Dansk lægemiddelvirksomhed (pharma)
+Periode: Januar 2015 til december 2015 (1 år)
+Teknologier i løsningen: .NET
+
+Virksomheden skulle modernisere et centralt internt system til styring af standardprocedurer, træningskrav og medarbejdergodkendelser i produktion og kvalitetssikring.
+
+Konkrete ansvarsområder og udført designarbejde:
+- Var arkitekt for udskiftningen af det eksisterende system med en ny modulopbygget løsning i .NET.
+- Designede applikationslag, godkendelsesflows og adgangsstrukturer tilpasset lægemiddelbranchens krav til dokumentkontrol.
+- Tegnede løsningen for integration til virksomhedens personaleregister, så medarbejderroller og træningsstatus holdtes opdaterede.
+- Fastlagde tekniske krav til testbarhed, logning og valideringsdokumentation i tæt samarbejde med kvalitetsafdelingen.
+
+Resultater: Løsningen blev idriftsat til aftalt tid og gav kvalitetsledelsen et pålideligt og revisionsklart overblik over medarbejdernes dokumenterede træning.

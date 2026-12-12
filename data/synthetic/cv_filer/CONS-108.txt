@@ -1,20 +1,131 @@
-Testkonsulent 108
-konsulent108@example.com | +45 00 00 01 08 | Testvej 108, 0000 Testby
+# CV: Testkonsulent 108
 
-PROFIL
-Cloud-ingeniør med fem års praktisk erfaring i detailhandlen. Testkonsulent 108 fokuserer på at udvikle, automatisere og vedligeholde skalerbare driftsplatforme til webshops, kassesystemer og lagerstyring, hvor oppetid under kampagner er afgørende.
+| Felt | Oplysninger |
+|---|---|
+| Navn | Testkonsulent 108 |
+| E-mail | konsulent108@example.com |
+| Telefon | +45 00 00 01 08 |
+| Adresse | Testvej 108, 0000 Testby |
+| Sprog | Dansk (modersmål), engelsk (flydende i skrift og tale) |
+| Sikkerhedsgodkendelse | Gyldig sikkerhedsgodkendelse |
+| Primær rolle | Cloud-ingeniør / platformsingeniør (5 års erfaring i detailbranchen) |
 
-UDVALGTE LEVERANCER I DETAILHANDLEN
-Containerplatform til e-handel og butiksdrift (fem års forløb)
-Udviklede og vedligeholdt klyngeopsætninger, udrulningsskabeloner og overvågning i Kubernetes gennem samtlige fem år som cloud-ingeniør. Arbejdet indebar løbende fejlretning ved spidsbelastning og tæt samarbejde med forretningens produktteams i Scrum.
+---
 
-Skyplatform til butiksanalyse og kundedata (tre års arbejde)
-Skrev og vedligeholdt skymiljøer, netværkspolitikker og driftsautomatisering i Azure gennem tre år. Fejlrettede rettighedsopsætninger og forbedrede leverancetiden for nye forretningstjenester i detailkæden.
+## Profil og arbejdsform
 
-Pakning af applikationer og multi-cloud-udvidelse (to års arbejde)
-Programmerede og vedligeholdt byggefiler og containerbilleder i Docker over to år. I en tilsvarende toårig periode udviklede og fejlrettede Testkonsulent 108 desuden driftskomponenter og lagertjenester i AWS i forbindelse med detailkædens ekspansion på tværs af markeder.
+Jeg er cloud-ingeniør med 5 års praktisk erfaring i detailhandlen, hvor jeg har kodet, opbygget og vedligeholdt driftsplatforme til e-handel, lagerstyring, prissætning og butiksnære løsninger. Detailbranchen er præget af markante udsving i trafikken omkring udsalg, højtider og kampagner, og netop derfor har jeg brugt det meste af min karriere på at skrive stabil og gentagelig driftskode, der kan skalere op og ned uden panik i driftsorganisationen.
 
-METODE OG BAGGRUND
-Professionsbachelor i IT-teknologi med efterfølgende kurser i ITIL og agil leverance.
-Sprog: Dansk og engelsk i både tale og skrift.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+I samarbejdet med udviklingsteams, produktansvarlige og driftsfolk er Testkonsulent 108 praktisk orienteret og direkte i kommunikationen. Jeg foretrækker at vise en fungerende løsning frem for lange oplæg, og jeg tager ansvar for at følge tingene helt ud i produktion, inklusiv overvågning, fejlretning og oprydning bagefter. Når der opstår driftsproblemer under en stor kampagneweekend, holder jeg fokus på først at genskabe stabil drift for butikker og kunder og derefter finde og rette den egentlige rodårsag i koden. Jeg arbejder hjemmevant i både danske og engelsksprogede teams.
+
+## Teknisk profil og arbejdsområder
+
+* **Kubernetes (5 år):** 2021 til 2026. Daglig kodning af klyngekonfiguration, automatisk skalering, fejlretning og opgraderinger af produktionsmiljøer i detailbranchen.
+* **Azure (3 år):** 2023 til 2026. Opbygning, vedligeholdelse og fejlretning af skymiljøer til butikssystemer, e-handel og kundeklubber.
+* **AWS (2 år):** 2021 til 2023. Udvikling og drift af skyinfrastruktur og containerplatforme for nordiske detailkæder.
+* **Docker (2 år):** 2024 til 2026. Udvikling, trimning og fejlretning af containerbilleder til både bagvedliggende tjenester og kundeorienterede platforme.
+* **Brancheerfaring:** 5 år udelukkende i detailhandlen (dagligvarekæde, bolig og livsstil, forbrugerelektronik, mode samt byggemarked).
+
+---
+
+## Projekthistorik
+
+### Landsdækkende dagligvarekæde
+**Periode:** Fra efteråret 2024 til efteråret 2026 (2 år)
+**Rolle:** Cloud-ingeniør
+**Branche:** Detail
+**Teknologier:** Kubernetes, Azure, Docker
+
+**Forretningsmæssig baggrund:** Dagligvarekæden skulle samle driften af sine digitale kundeklub-tjenester, lageropdateringer og butiksnære kassetjenester på en fælles skyplatform, der kunne modstå høj belastning i myldretiden og ved sæsonkampagner.
+
+**Udført arbejde:**
+* Udviklede og vedligeholdt produktionsklynger i Kubernetes på Azure til kædens centrale butiks- og kundetjenester.
+* Skrev og optimerede opsætningen af containerbilleder i Docker for at nedbringe opstartstiden ved hurtig skalering og reducere mængden af fejl mellem test og produktion.
+* Programmerede automatiske skaleringsregler og sundhedstjek i Kubernetes, så enkelte overbelastede tjenester ikke trak hele kasse- og kampagneplatformen ned.
+* Fejlrettede netværks-, ressource- og adgangsproblemer i Azure-miljøet i tæt samarbejde med applikationsudviklerne.
+* Vedligeholdt opgraderingsrutiner for både Kubernetes-klynger og tilhørende Docker-baserede tjenester uden nedetid for butikkerne.
+* Udarbejdede konkrete driftsvejledninger og afholdt tekniske gennemgange for kædens interne platformshold.
+
+**Resultat og overdragelse:** Platformen håndterede kædens største jule- og kampagneperioder uden driftsudfald, og antallet af manuelle indgreb under spidsbelastning faldt markant. Alle klyngeopsætninger og containerfiler blev overdraget veldokumenterede til det interne team ved projektets afslutning.
+
+---
+
+### Nordisk detailkoncern inden for bolig og livsstil
+**Periode:** Fra efteråret 2023 til efteråret 2024 (1 år)
+**Rolle:** Platformsingeniør og cloududvikler
+**Branche:** Detail
+**Teknologier:** Kubernetes, Azure
+
+**Forretningsmæssig baggrund:** Koncernen flyttede sin nordiske netbutik og ordrestyring fra et ældre lokalt driftscenter til en ny skyopsætning for at opnå kortere udgivelsestid og bedre driftsstabilitet på tværs af flere landemarkeder.
+
+**Udført arbejde:**
+* Kodede opsætningen af koncernens nye miljøer i Azure på tværs af test, godkendelse og produktion.
+* Udviklede og vedligeholdt driftskonfigurationer i Kubernetes til netbutikkens produktkatalog, indkøbskurv og ordrebehandling.
+* Fejlrettede ydeevneproblemer og hukommelseslækager i samarbejde med udviklingsteamet under forberedelsen til store udsalgsdage.
+* Programmerede og afprøvede gendannelses- og beredskabsrutiner i Azure, så fejl i én zone hurtigt kunne håndteres uden ordretab.
+* Samarbejdede dagligt på engelsk med både danske og udenlandske udviklere om fejlfinding og løbende forbedringer af driftsmiljøet.
+
+**Resultat og overdragelse:** Flytningen til Azure og Kubernetes blev gennemført uden tab af ordrer, og udgivelseshastigheden for nye funktioner i netbutikken blev forbedret betydeligt.
+
+---
+
+### Dansk kæde inden for elektronik og forbrugerelektronik
+**Periode:** Fra foråret 2023 til efteråret 2023 (6 måneder)
+**Rolle:** Cloud-ingeniør
+**Branche:** Detail
+**Teknologier:** Kubernetes, AWS
+
+**Forretningsmæssig baggrund:** Kæden oplevede ustabilitet i sine løsninger til produktkatalog og klik-og-hent, særligt når større produktlanceringer skabte pludselige stigninger i kundetrafikken.
+
+**Udført arbejde:**
+* Analyserede og fejlrettede ustabile driftsopsætninger i Kubernetes på AWS, hvor manglende ressourcegrænser førte til genstarter under høj belastning.
+* Kodede nye skalerings- og fordelingsregler i Kubernetes, så trafikspidser blev absorberet jævnt.
+* Vedligeholdt og opryddede i kædens AWS-miljøer, fjernede ubrugte ressourcer og skabte ensartethed mellem test- og produktionsmiljøer.
+* Gennemførte belastningstests sammen med e-handelsteamet og finjusterede opsætningen ud fra konkrete målinger.
+
+**Resultat og overdragelse:** De tilbagevendende udfald ved lanceringer ophørte, og kæden opnåede samtidig en mere forudsigelig driftsøkonomi i AWS.
+
+---
+
+### Skandinavisk modedetailvirksomhed
+**Periode:** Fra sommeren 2022 til foråret 2023 (ca. 1 år)
+**Rolle:** Cloududvikler
+**Branche:** Detail
+**Teknologier:** Kubernetes, AWS
+
+**Forretningsmæssig baggrund:** Virksomheden ekspanderede sin e-handel til flere europæiske markeder og havde brug for en mere ensartet platform til løbende udrulning af kampagnesider og lagerintegrationer.
+
+**Udført arbejde:**
+* Udviklede og vedligeholdt skymiljøer i AWS til virksomhedens e-handels- og lagerplatforme.
+* Skrev klyngekonfigurationer og udrulningsrutiner i Kubernetes, som gjorde det muligt for flere udviklingsteams at udgive ændringer uafhængigt af hinanden.
+* Fejlrettede driftsfejl på tværs af miljøerne og styrkede den løbende logopsamling og tilgængelighedskontrol.
+* Deltog i engelsksprogede driftsmøder og bistod Testkonsulent 108s kolleger i udviklingsteamet med fejlfinding i produktionsnære testmiljøer.
+
+**Resultat og overdragelse:** Virksomheden fik et stabilt fundament for nye landebutikker og kortere ventetid fra kodeændring til produktionssætning.
+
+---
+
+### Større dansk byggemarkedskæde
+**Periode:** Fra oktober 2021 til sommeren 2022 (ca. 9 måneder)
+**Rolle:** Cloud-ingeniør
+**Branche:** Detail
+**Teknologier:** Kubernetes, AWS
+
+**Forretningsmæssig baggrund:** Byggemarkedskæden var i gang med at udskifte ældre systemer til vareflow og prisberegning og skulle opbygge sin første containerbaserede driftsplatform i skyen.
+
+**Udført arbejde:**
+* Deltog i kodning og opsætning af de grundlæggende driftsmiljøer i AWS og Kubernetes.
+* Vedligeholdt daglige driftsopgaver, opdateringer og fejlretning i test- og produktionsklynger.
+* Programmerede automatiserede kontroller af driftsstatus og hjalp med at dokumentere adgangs- og sikkerhedsrutiner.
+* Samarbejdede tæt med interne udviklere om at få nye pris- og varemoduler pakket og idriftsat stabilt på platformen.
+
+**Resultat og overdragelse:** De første produktionsmoduler kom sikkert i drift og lagde grundlaget for kædens videre digitalisering af butiksdriften.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Professionsbachelor i softwareudvikling**, dansk erhvervsakademi (2021)
+* **ITIL 4 Foundation** (drifts- og ændringsstyring)
+* **Scrum og agil leverance i praksis** (kursus, 2022)
+* **Kursus i driftsstabilitet og beredskab i skymiljøer** (2024)

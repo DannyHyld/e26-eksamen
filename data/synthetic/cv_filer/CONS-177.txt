@@ -1,17 +1,99 @@
-Testkonsulent 177
-konsulent177@example.com | +45 00 00 01 77 | Testvej 177, 0000 Testby
+CV FOR TESTKONSULENT 177
 
-Kort profil
-Testkonsulent 177 er projektleder med otte års praktisk erfaring fra detailbranchen. Konsulenten specialiserer sig i at lede forretningsnære data- og rapporteringsprojekter, hvor ledelsesinformation, indkøbsdata og butikstal skal omsættes til brugbare beslutningsgrundlag inden for aftalt tid og økonomi.
+Kontaktdata
+Navn: Testkonsulent 177
+E-mail: konsulent177@example.com
+Telefon: +45 00 00 01 77
+Adresse: Testvej 177, 0000 Testby
+Sprog: Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-Erfaring og nøgletal
-* Projektledelse i detailhandlen: otte års erfaring med styring af tværgående projekter, budgetansvar og tæt interessenthåndtering.
-* Power BI: tre års erfaring med at lede udrulning af ledelsesrapportering, forretningsforankring og brugeradoption på tværs af butikschefer og hovedkontor.
-* dbt: tre års projektledelse af leverancer, hvor datateams strukturerede og kvalitetssikrede datamodeller i dbt til salg og lager.
-* SQL: to års koordinering af dataudtræk, kravspecifikationer og testforløb omkring eksisterende datakilder baseret på SQL.
+PROFIL OG ARBEJDSFORM
 
-Udvalgte leverancer
-Hos en landsdækkende detailvirksomhed styrede Testkonsulent 177 et samlet rapporteringsprogram, der forenede salgs- og lagerdata på tværs af kædens afdelinger. Rollen omfattede planlægning af iterationer efter Scrum, prioritering sammen med produktejere og opfølgning på leverancer fra de tekniske specialister omkring Power BI, dbt og SQL. Tidligere ledede konsulenten projekter inden for sortimentsstyring, kampagneplanlægning og butiksprocesser med brug af PRINCE2 og agil leverance.
+Gennem de seneste otte år har jeg arbejdet som projektleder i detailbranchen, hvor jeg har haft ansvaret for forretningskritiske it-, data- og forandringsprojekter hos danske og nordiske kæder. Min hverdag handler om at få forretningens ønsker, tekniske specialister og eksterne leverandører til at trække i samme retning under klare tidsplaner og budgetter. Detailhandel er en branche med korte beslutningsveje, skarpe sæsonudsving og direkte konsekvenser ude i butikkerne, hvis leverancerne ikke holder vand. Netop den nærhed til driften passer godt til min arbejdsform.
 
-Sprog og sikkerhed
-Dansk og engelsk på forhandlingsniveau. Ikke sikkerhedsgodkendt.
+I samarbejdet er jeg tydelig, struktureret og pragmatisk. Jeg lægger vægt på tidlig forventningsafstemning med styregrupper, kædechefer og produktejere, så mål, succeskriterier og afhængigheder ligger fast, før leverancen skydes i gang. Når uforudsete udfordringer opstår, eksempelvis manglende datakvalitet fra butiksnettet eller forsinkelser hos en underleverandør, tager Testkonsulent 177 hurtigt fat om problemstillingen, opstiller konkrete valgmuligheder med tids- og økonomikonsekvenser og sikrer beslutninger i rette forum. Jeg kommunikerer ubesværet på både dansk og engelsk i internationale detailkoncerner og fungerer ofte som bindeled mellem hovedkontorets kommercielle ledelse og de tekniske udviklingsteams.
+
+Siden slutningen af 2023 har jeg haft særligt fokus på at lede data- og rapporteringsprojekter baseret på dbt (3 år), Power BI (3 år) og SQL (2 år). Her kombinerer jeg klassisk projektledelse med en praktisk forståelse for, hvordan forretningens nøgletal, vareflow og salgsopfølgning omsættes til brugbare løsninger i hverdagen.
+
+OVERBLIK OVER ERFARING
+
+Rolle: Projektleder med 8 års erfaring (2018 til 2026) i detailbranchen.
+Teknologisk leveranceerfaring: dbt (3 år), Power BI (3 år) og SQL (2 år).
+Ledelsesansvar: Program- og projektstyring, budgetansvar, risikostyring, leverandørkoordinering, styregrupperapportering og forretningsmæssig forankring.
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Landsdækkende dansk dagligvarekæde
+Projektleder for ledelsesrapportering og datagrundlag i butiksdrift
+Fra december 2024 til december 2026
+
+Dagligvarekæden ønskede at samle opfølgningen på omsætning, spild, bemanding og kampagneeffekt i én fælles rapporteringsløsning, så både butikschefer og regionsledelse arbejdede ud fra de samme tal hver morgen. Tidligere brugte de forskellige afdelinger uensartede opgørelser, hvilket skabte lange drøftelser på driftsmøderne.
+
+Jeg ledte projektet fra opstart til fuld udrulning på tværs af kædens butikker og hovedkontor. Jeg havde det samlede budgetansvar for interne ressourcer og eksterne konsulenter, styrede den løbende planlægning i tæt samarbejde med kædens kommercielle direktør og koordinerede leverancerne mellem datafolk og forretningsanalytikere. I hverdagen var jeg ansvarlig for prioritering af krav, styring af risici og afhængigheder samt godkendelse af delleverancer baseret på dbt, Power BI og SQL. Jeg gennemførte månedlige styregruppemøder med tydelig fremdrifts- og økonomirapportering og sikrede samtidig en struktureret brugerinddragelse, hvor udvalgte butikschefer testede rapporterne i praksis før lancering.
+
+Projektet blev afleveret inden for det godkendte budget og efter den fastlagte hovedtidsplan. Overdragelsen til kædens faste drifts- og rapporteringsteam omfattede styringsmodel, opdateringsrutiner og træningsforløb for regionschefer. Anvendte teknologier i projektet var dbt, Power BI og SQL.
+
+Nordisk detailkoncern inden for bolig og indretning
+Projektleder for samlet salgs- og kampagneopfølgning
+Fra november 2023 til november 2024
+
+Koncernen drev både fysiske butikker og netbutik i flere nordiske lande og manglede et fælles overblik over kampagneeffekt og varelager på tværs af salgs- og leveringskanaler. Projektet foregik i et nordisk miljø med arbejdssprog på både dansk og engelsk.
+
+I rollen som projektleder var jeg ansvarlig for at etablere projektorganisationen, afgrænse leverancen i overskuelige faser og styre samarbejdet mellem hovedkontoret og de lokale landechefer. Jeg ledte et tværfagligt team af analytikere og datafolk, koordinerede datadefinitioner med indkøbs- og marketingafdelingerne og havde budgetansvar for projektets eksterne konsulenttimer. Jeg styrede fremdriften for opbygningen af datamodeller i dbt og udarbejdelsen af ledelsesrapporter i Power BI, og jeg håndterede eskaleringer omkring uensartede produktkoder fra de forskellige lande.
+
+Resultatet blev en fælles ugentlig ledelsesrapportering, der reducerede den manuelle forberedelsestid op til koncernens driftsmøder markant. Ved afslutningen gennemførte Testkonsulent 177 en formel overdragelse til koncernens interne forretningsstøtte. Anvendte teknologier i projektet var dbt og Power BI.
+
+Kæde af danske byggemarkeder
+Projektleder for omlægning af lageropfølgning og sortimentsplanlægning
+I halvandet år fra foråret 2022 til efteråret 2023
+
+Efter flere år med stærk vækst oplevede byggemarkedskæden stigende bindingsgrad på lageret og udfordringer med sæsonvarer, der enten blev udsolgt for tidligt eller lå tilbage efter højsæsonen. Ledelsen igangsatte derfor et tværgående projekt for at stramme planlægnings- og opfølgningsprocesserne mellem indkøb, centrallager og varehuse.
+
+Jeg ledte arbejdsgrupperne på tværs af indkøb, logistik og varehusdrift og var ansvarlig for tidsplan, milepæle og forankring i organisationen. Jeg styrede samarbejdet med eksterne procesrådgivere, koordinerede testforløb i fem pilotvarehuse og forberedte beslutningsoplæg til direktionen om nye genbestillingsgrænser og ansvarsfordeling. Derudover stod jeg for kommunikationsplanen til varehuscheferne, så ændringerne blev indført uden at forstyrre den travle forårssæson.
+
+Projektet gav en mærkbar forbedring i leveringsgraden på kernevarer og en klar ansvarsfordeling mellem centrallager og lokale varehuse, som kædens egen driftsafdeling overtog ved projektets afslutning.
+
+Specialbutikskæde med butikker i hele landet
+Projektleder for integration af indkøbs- og driftsprocesser efter opkøb
+Fra begyndelsen af 2021 til foråret 2022
+
+Efter opkøbet af en konkurrerende butikskæde stod virksomheden med to forskellige måder at planlægge kampagner, varedisponering og personalevagter på. Opgaven var at samle driften under én fælles model inden for tolv måneder.
+
+Jeg var ansvarlig for den samlede integrationsplan og ledte fire delprojekter inden for indkøb, butiksdrift, kundeservice og økonomi. Jeg styrede afhængigheder mellem delprojekterne, koordinerede udrulningen af fælles butiksmanualer og gennemførte ugentlige statusmøder med både eksisterende og tilkomne mellemledere. Jeg havde budgetansvar for projektets omkostninger og sikrede, at risici omkring fastholdelse af nøglemedarbejdere blev håndteret i tide.
+
+Sammenlægningen blev gennemført efter planen, og de opkøbte butikker overgik til den fælles driftsmodel uden omsætningstab i overgangsperioden.
+
+Større nordisk detailhandelsvirksomhed
+Projektleder for udrulning af kundeloyalitetskoncept
+Fra sommeren 2019 til slutningen af 2020
+
+Virksomheden ønskede at styrke kundefastholdelsen gennem et nyt medlems- og loyalitetskoncept på tværs af fysiske butikker og digitale kanaler i Norden.
+
+Jeg ledte projektgruppen bestående af repræsentanter fra kommerciel afdeling, kundeservice, butiksdrift og eksterne samarbejdspartnere. Jeg koordinerede tidsplaner for kampagnemateriale, medarbejdertræning og pilotafprøvning i udvalgte butikker, styrede løbende ændringsønsker fra landecheferne og rapporterede fremdrift, økonomi og risici til den nordiske styregruppe på engelsk og dansk.
+
+Konceptet blev lanceret i samtlige butikker til tiden og nåede sit første års tilmeldingsmål efter blot otte måneder, hvorefter driften blev overdraget til den kommercielle organisation.
+
+Dansk dagligvarekoncern
+Projektleder for procesharmonisering og bemandingsplanlægning
+2018 til sommeren 2019
+
+Som fastansat projektleder i koncernens driftsudviklingsafdeling fik jeg ansvaret for at harmonisere rutinerne for vagtplanlægning, vareopfyldning og lokal driftsopfølgning på tværs af to butikskæder.
+
+Jeg styrede kortlægningen af eksisterende arbejdsgange i butikkerne, koordinerede arbejdsgruppemøder med distriktschefer og HR og ledte pilotudrulningen af nye planlægningsrutiner i tolv testbutikker. Jeg havde ansvaret for at opsamle erfaringer, justere udrulningsplanen og rapportere gevinster til driftsdirektøren.
+
+Arbejdet resulterede i mere ensartede rutiner og et bedre overblik over timeforbruget i spidsbelastningsperioder, og modellen blev herefter rullet ud til hele butiksnettet.
+
+UDDANNELSE OG CERTIFICERINGER
+
+- Cand.merc. i strategi og organisation, Dansk handelshøjskole (2018)
+- PRINCE2 Practitioner (projektledelse og styring)
+- IPMA niveau C certificeret projektleder
+- Scrum Master certificering (agil leverance og teamkoordinering)
+- Kursus i forandringsledelse og interessenthåndtering i detailhandlen
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, flydende i skrift og tale
+- Engelsk: Flydende i skrift og tale, rutineret i nordiske og internationale styregrupper
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt

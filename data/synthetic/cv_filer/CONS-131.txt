@@ -1,21 +1,137 @@
+CURRICULUM VITAE
+
 Testkonsulent 131
-Testvej 131, 0000 Testby | Telefon: +45 00 00 01 31 | konsulent131@example.com
+Adresse: Testvej 131, 0000 Testby
+Telefon: +45 00 00 01 31
+Mail: konsulent131@example.com
+Status: Aktiv og tilgængelig efter aftale
+Sprog: Dansk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-SAMMENDRAG
-Testkonsulent 131 har gennem 14 år fra 2012 til 2026 arbejdet som IT-arkitekt i energisektoren med speciale i sikkerheds- og governancearkitektur. Før skiftet til arkitektsporet havde konsulenten et års praktisk erfaring som softwareudvikler i banksektoren.
+FAGLIG OG PERSONLIG PROFIL
 
-NUVÆRENDE SPOR SOM IT-ARKITEKT I ENERGISEKTOREN (2012 TIL 2026)
-Gennem 14 år i energibranchen har Testkonsulent 131 været arkitekt for sikkerhedsløsninger, tegnet målarkitekturer og fastlagt retningslinjer for kritisk infrastruktur i samarbejde med forretning og drift.
-* IAM: 13 års arkitekterfaring (siden 2013) med design af identitetsstyring, livscyklusprocesser og rollebaseret adgang.
-* SIEM: 11 års arkitekterfaring (siden 2015) med at designe logningsstrukturer, overvågningsprincipper og sammenhængende sikkerhedsrapportering.
-* ISO 27001: 10 års arkitekterfaring (siden 2016) med at fastlægge styringssystemer, kontroller og arkitekturkrav til informationssikkerhed.
+Testkonsulent 131 er en erfaren sikkerheds- og løsningsarkitekt med 14 års sammenhængende arkitekterfaring i energisektoren samt 1 års indledende baggrund som udvikler i banksektoren. Gennem de seneste mange år har fokus været at designe sammenhængende arkitekturer for adgangsstyring, sikkerhedsovervågning og ledelsessystemer for informationssikkerhed på tværs af elproduktion, distribution, fjernvarme og energihandel.
 
-I det seneste forløb hos en større energiaktør tegnede Testkonsulent 131 den samlede sikkerhedsmodel, hvor IAM og SIEM blev bundet direkte op på virksomhedens kontroller efter ISO 27001.
+I hverdagen arbejder konsulenten roligt, systematisk og tæt på både forretning, driftsfolk og tekniske specialister. Når et energiselskab står midt i en fusion, et myndighedstilsyn eller en udskiftning af centrale driftssystemer, bidrager Testkonsulent 131 med klare arkitekturtegninger, realistiske overgangsplaner og et sprog, som både ledelse og teknikere kan handle ud fra. Der lægges vægt på sporbare arkitekturbeslutninger, hvor risici, driftsomkostninger og praktisk anvendelighed vejes op mod hinanden, frem for teoretiske principper som ingen kan efterleve i driften.
 
-TIDLIGERE UDVIKLERERFARING I BANKSEKTOREN (2011 TIL 2012)
-Arbejdede i et år som udvikler i en dansk bank, hvor konsulenten selv kodede, skrev forespørgsler, vedligeholdt tabeller og fejlrettede databaseløsninger i MySQL til interne rådgiverværktøjer.
+I pressede forløb bevarer konsulenten overblikket ved at skære opgaver ned til de vigtigste afhængigheder og skabe enighed om snitflader, før implementeringen sættes i gang. Kolleger og kunder fremhæver især evnen til at lytte til driftens begrænsninger, dokumentere designet grundigt og sikre, at interne medarbejdere trygt kan overtage løsningen ved afslutningen af et opdrag.
 
-METODER, SPROG OG SIKKERHEDSGODKENDELSE
-Certificeret i TOGAF og ITIL. Erfaren i samarbejde med styregrupper og tværfaglige teams.
-Sprog: Dansk flydende i tale og skrift.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+KERNEKOMPETENCER OG ERFARING
+
+Roller:
+* Sikkerheds- og løsningsarkitekt i energisektoren: 14 år (2012 til 2026)
+* Systemudvikler i banksektoren: 1 år (2011 til 2012)
+
+Teknologier og standarder:
+* IAM: 13 års arkitektur- og designerfaring i energisektoren (2013 til 2026)
+* SIEM: 11 års arkitektur- og designerfaring i energisektoren (2015 til 2026)
+* ISO 27001: 10 års design- og arkitekterfaring i energisektoren (2016 til 2026)
+* MySQL: 1 års praktisk udviklings- og kodningserfaring i banksektoren (2011 til 2012)
+
+UDVALGTE KUNDEPROJEKTER OG ANSÆTTELSER
+
+2024 til december 2026 (2,5 år)
+Kunde: Landsdækkende dansk energiselskab (energi)
+Rolle: Senior sikkerheds- og løsningsarkitekt
+Baggrund: Efter sammenlægning af to store forsyningsområder havde koncernen brug for en samlet arkitektur for brugerstyring, hændelsesovervågning og certificerbar informationssikkerhed på tværs af både administrative miljøer og produktionsnære driftsmiljøer.
+Opgaver:
+* Designede den koncernfælles målarkitektur for IAM med tydelig rollemodel, opgaveadskillelse og livscyklusstyring for interne ansatte og eksterne montører.
+* Tegnede løsningen for central logopsamling og korrelation i SIEM, herunder klassifikation af kritiske hændelser fra både kontor- og driftsnetværk.
+* Fastlagde arkitekturprincipper og kontrolstruktur efter ISO 27001, så tekniske designvalg kunne kobles direkte til risikovurderinger og årlige revisioner.
+* Udarbejdede løsningsbeskrivelser og integrationsmønstre mellem personaleadministration, driftssystemer og IAM.
+* Gennemførte tekniske designgennemgange med interne driftsarkitekter og leverandører for at sikre ensartet efterlevelse.
+* Dokumenterede overgangsarkitekturen i etaper, så eksisterende forsyningsdrift kunne fortsætte uden planlagte nedetider.
+Resultater og overdragelse: Koncernen bestod sin eksterne certificering efter ISO 27001 uden væsentlige afvigelser. Samtlige designspecifikationer, arkitekturdiagrammer og beslutningslogge blev overdraget til et internt arkitekturteam, som i dag viderefører platformen.
+Anvendte teknologier: IAM, SIEM, ISO 27001.
+
+2022 til foråret 2024 (2 år)
+Kunde: Regionalt forsynings- og fjernvarmeselskab (energi)
+Rolle: Løsningsarkitekt for informationssikkerhed
+Baggrund: Selskabet oplevede voksende krav til dokumentation af adgangsrettigheder og hurtigere opdagelse af sikkerhedshændelser i takt med øget digitalisering af varmeværker og målerdata.
+Opgaver:
+* Var arkitekt for en ny IAM-struktur, der samlede brugeroprettelse, rettighedsgennemgang og rettidig nedlæggelse af adgange i ét samlet forløb.
+* Designede overvågningsmodellen i SIEM med klare regler for prioritering, alarmering og eskalering mellem dagdrift og vagtordning.
+* Fastlagde rammeværket for risikostyring og tekniske sikkerhedskontroller under ISO 27001 i tæt samarbejde med selskabets jurister og driftschefer.
+* Tegnede referencearkitektur for adskillelse af administrative adgange og driftsadgange til kritiske energianlæg.
+* Rådgav indkøbs- og udbudsprocessen med arkitekturkrav til nye driftsleverandører.
+Resultater og overdragelse: Tiden til at gennemføre kvartalsvis rettighedsgennemgang blev halveret, og beredskabet fik et samlet billede af sikkerhedshændelser. Ved afslutningen gennemførte konsulenten overdragelsesworkshops med interne sikkerhedskoordinatorer.
+Anvendte teknologier: IAM, SIEM, ISO 27001.
+
+2020 til 2022 (2 år)
+Kunde: Dansk el- og vindproduktionsselskab (energi)
+Rolle: Sikkerhedsarkitekt
+Baggrund: Selskabet udvidede sin portefølje af produktionsanlæg og havde behov for en skalerbar sikkerhedsarkitektur, som kunne rulles ud til nye anlæg efter en fast skabelon.
+Opgaver:
+* Designede standardiserede IAM-roller til teknikere, driftsoperatører og eksterne servicepartnere med tidsbegrænsede adgange.
+* Tegnede lognings- og korrelationsarkitekturen i SIEM, så afvigelser på centrale styresystemer blev fanget hurtigt og sporbart.
+* Fastlagde en praktisk kobling mellem tekniske sikkerhedskontroller og dokumentationskravene i ISO 27001.
+* Udarbejdede arkitekturvurderinger ved tilslutning af nye produktionsenheder og underleverandører.
+* Faciliteterede arbejdsmøder mellem produktionsteknikere og centrale sikkerhedsfolk for at afklare ansvarsgrænser.
+Resultater og overdragelse: Selskabet fik en ensartet sikkerhedsskabelon, som reducerede opstartstiden for nye anlæg betydeligt. Alle arkitekturtegninger og arbejdsgange blev forankret i selskabets faste arkitekturråd.
+Anvendte teknologier: IAM, SIEM, ISO 27001.
+
+2018 til 2020 (2 år)
+Kunde: Nordisk energihandels- og netselskab (energi)
+Rolle: Teknisk sikkerhedsarkitekt
+Baggrund: Handelsafdelingen og netdriften havde tidligere haft adskilte løsninger til adgangsstyring og sikkerhedslogning, hvilket gav blinde vinkler og høje udgifter ved revision.
+Opgaver:
+* Var arkitekt for en samlet IAM-løsning, der håndterede strenge krav til funktionsadskillelse i energihandlen.
+* Designede en fælles datamodel og hændelsesstruktur for SIEM, så både handelsplatforme og netdrift kunne overvåges ensartet.
+* Fastlagde kontrolpunkter, målepunkter og arkitekturstandarder i overensstemmelse med ISO 27001.
+* Afklarede afhængigheder med eksterne revisionsfirmaer og udarbejdede teknisk grundlag til ledelsesrapportering.
+* Gennemførte arkitekturgennemgang af større ændringsanmodninger før frigivelse til produktion.
+Resultater og overdragelse: Revisionsbemærkninger vedrørende manglende rettighedskontrol blev lukket inden for et år, og driftsorganisationen overtog et samlet og overskueligt dokumentationsgrundlag.
+Anvendte teknologier: IAM, SIEM, ISO 27001.
+
+2016 til 2018 (2 år)
+Kunde: Midtjysk energiforsyningsselskab (energi)
+Rolle: Arkitekt
+Baggrund: Selskabet besluttede at opbygge et struktureret ledelsessystem for informationssikkerhed og samtidig modernisere adgangsstyringen og hændelsesovervågningen.
+Opgaver:
+* Fastlagde den tekniske og organisatoriske kontrolarkitektur efter ISO 27001 fra bunden.
+* Designede videreudbygningen af IAM, så godkendelsesgange for forretningskritiske systemer blev entydige og sporbare.
+* Tegnede løsningen for udvidelse af SIEM med nye logkilder og tydelige regler for fastholdelse og gennemgang af logdata.
+* Skrev arkitekturretningslinjer for leverandøradgange og fjernvedligeholdelse.
+* Sparrede med it-ledelsen om prioritering af sikkerhedsinvesteringer over en treårig plan.
+Resultater og overdragelse: Selskabet etablerede et fungerende ledelsessystem for informationssikkerhed og fik fuldt overblik over eksterne adgange. Opgaven blev overdraget til en nyansat intern sikkerhedsansvarlig.
+Anvendte teknologier: ISO 27001, IAM, SIEM.
+
+2012 til 2016 (4 år)
+Kunde: Sjællandsk el- og gasdistributionsselskab (energi)
+Rolle: Løsningsarkitekt (fastansættelse)
+Baggrund: Fastansættelse som arkitekt med ansvar for gradvis opbygning af struktureret sikkerheds- og integrationsarkitektur i en periode med hastig vækst i digitale målere og selvbetjening.
+Opgaver:
+* Begyndte i 2012 med at tegne løsninger og snitflader for kundevendte og interne forsyningssystemer med fokus på stabil drift og adgangsgrænser.
+* Fra 2013 var arkitekt for selskabets første samlede IAM-platform, hvor roller, godkendelsesregler og adgangsstrukturer blev designet på tværs af forretningsområderne.
+* Fra 2015 designede den første koncernfælles SIEM-arkitektur til opsamling af sikkerhedsrelevante hændelser og opbygning af faste alarmeringskriterier.
+* Fastlagde dokumentationsstandarder for systemtegninger og arkitekturbeslutninger i it-afdelingen.
+* Deltog i evaluering af nye systemleverandører ud fra krav til adgangskontrol og sporbarhed.
+Resultater og overdragelse: Selskabet gik fra manuelle adgangsbestillinger og spredte logfiler til en sammenhængende arkitektur for både IAM og SIEM, som dannede grundlag for den videre drift efter konsulentens skifte til freelance.
+Anvendte teknologier: IAM (fra 2013), SIEM (fra 2015).
+
+2011 til 2012 (1 år)
+Kunde: Større dansk detailbank (bank)
+Rolle: Systemudvikler (fastansættelse)
+Baggrund: Første ansættelse efter endt uddannelse i et udviklingsteam, der vedligeholdt interne kunderegistre, rådgiverværktøjer og bagvedliggende databaser i bankens filialnet.
+Opgaver:
+* Udviklede og vedligeholdt databasestrukturer, tabeller og forespørgsler i MySQL til bankens interne sags- og kundemoduler.
+* Skrev og programmerede databehandlingsrutiner og udtræk i MySQL til brug for månedlige kontrolkørsler i bankdriften.
+* Fejlrettede fejl i eksisterende datakørsler og optimerede langsomme opslag i MySQL, som bremsede rådgivernes skærmbilleder.
+* Kodede automatiserede datavalideringer ved indlæsning af opdaterede kundestamdata fra filialerne.
+* Dokumenterede ændringer i datamodellen og deltog i teamets ugentlige kodegennemgange.
+Resultater og overdragelse: Flere tilbagevendende fejl i de natlige opdateringer blev fjernet, og svartiderne på de mest brugte rådgiveropslag blev mærkbart kortere. Erfaringen fra bankens krav til sporbarhed og adgangskontrol motiverede det efterfølgende skifte til arkitektrollen.
+Anvendte teknologier: MySQL.
+
+UDDANNELSE, CERTIFICERINGER OG KURSER
+
+* Cand.scient. i datalogi, dansk universitet (2011)
+* TOGAF 9 Certified, virksomhedsarkitektur (2017)
+* ITIL Foundation, it-servicestyring (2014)
+* PRINCE2 Foundation, projektmetode (2015)
+* Kursus i intern auditering og risikostyring i energisektoren (2019)
+
+SPROG OG FORMELLE FORHOLD
+
+* Sprog: Dansk (modersmål, flydende i skrift og tale)
+* Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
+* Arbejdsform: Freelancekonsulent, fuldtid eller deltid efter aftale

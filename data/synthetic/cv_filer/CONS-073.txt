@@ -1,21 +1,108 @@
+CURRICULUM VITAE
+
 Testkonsulent 073
-Mail: konsulent073@example.com | Telefon: +45 00 00 00 73 | Adresse: Testvej 73, 0000 Testby
+Adresse: Testvej 73, 0000 Testby
+Telefon: +45 00 00 00 73
+E-mail: konsulent073@example.com
 
-NØGLETAL
-Rolle: Løsningsarkitekt, 8 år (2018 til 2026) | Branche: Offentlig sektor | Sikkerhedsgodkendt: Ja | Sprog: Dansk og engelsk
+Nøgledata
+Rolle: It-arkitekt og løsningsarkitekt
+Branchefokus: Offentlig sektor (8 år)
+Status: Aktiv konsulent
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-UDVALGTE ARKITEKTURLEVERANCER
-Digital selvbetjening og sagsbehandling i offentlig styrelse (2021 til 2026)
-Testkonsulent 073 var arkitekt for en ny offentlig løsningsplatform og tegnede den overordnede opdeling mellem borgervendte tjenester og kernefagsystemer. Fastlagde servicestrukturer omkring Flask og Java, udarbejdede datadesign op mod MySQL og fastsatte arkitekturretningslinjer for komponenter bygget i Python. Indgik i tæt dialog med forretningsejere og sikkerhedsansvarlige under agil leverance.
 
-Arkitektur til datadeling på tværs af myndigheder (2018 til 2021)
-Designede en modulær integrationsarkitektur i det offentlige med Flask og Java fra 2018 samt arkitekturprincipper for MySQL og Python fra 2019. Udarbejdede løsningsbeskrivelser og gennemførte arkitekturreviews for udviklingsteams.
+FAGLIG OG PERSONLIG PROFIL
 
-KOMPETENCER (ARKITEKTUR OG DESIGN)
-* Flask: 8 år (siden 2018)
-* Java: 8 år (siden 2018)
-* MySQL: 7 år (siden 2019)
-* Python: 7 år (siden 2019)
+Testkonsulent 073 er en målrettet it-arkitekt med 8 års erfaring i den offentlige sektor, hvor opgaverne har spændt fra statslige styrelser og tilsynsmyndigheder til kommunale it-fællesskaber og regionale organisationer. Gennem årene har konsulenten opbygget et stærkt fundament inden for arkitektur og løsningsdesign baseret på Java (8 år), Flask (8 år), Python (7 år) og MySQL (7 år).
+
+I rollen som arkitekt fokuserer Testkonsulent 073 på at skabe løsninger, der både opfylder lovgivningsmæssige krav og er til at videreudvikle for de teams, der skal overtage driften. Konsulenten oversætter komplekse juridiske og forvaltningsmæssige rammer til overskuelige tekniske tegninger, klare snitfladebeskrivelser og velbegrundede arkitekturbeslutninger. Kommunikation med både kontorchefer, produktansvarlige, sikkerhedsrådgivere og udviklingsteams foregår i et ligefremt og præcist sprog uden unødige omveje.
+
+Når offentlige projekter rammes af stramme politiske deadlines eller ændrede lovkrav midt i forløbet, bevarer konsulenten roen og hjælper ledelsen med at se konsekvenserne af de forskellige valgmuligheder. Fokus ligger hele tiden på arkitekturdesign, kvalitetssikring og teknisk retning, mens selve implementeringen varetages af udviklingsteamet i tæt samspil med arkitekten.
+
+
+TEKNISK KERNEOMRÅDE
+
+* Java: 8 år som arkitekt for centrale backendtjenester og forretningskomponenter i den offentlige sektor.
+* Flask: 8 år som arkitekt for letvægtstjenester, snitflader og afgrænsede servicelag.
+* Python: 7 år som arkitekt for databehandling, regelmotorer og automatiserede forvaltningskomponenter.
+* MySQL: 7 år som arkitekt for datamodeller, datakonsistens, adgangsstyring og skalerbar lagring.
+
+
+UDVALGTE KUNDEPROJEKTER I DEN OFFENTLIGE SEKTOR
+
+Siden foråret 2025 til december 2026
+Statslig styrelse under centraladministrationen (offentlig)
+Rolle: Ledende løsningsarkitekt
+
+Styrelsen skulle erstatte et ældre sagsbehandlingssystem med en ny modulær platform, der kunne håndtere både borgerhenvendelser, sagsfordeling og lovpligtig journalisering under høje sikkerhedskrav.
+
+I projektet designede Testkonsulent 073 den samlede målarkitektur og opdelte løsningen i klare domæner med entydigt dataejerskab. Konsulenten var arkitekt for kernetjenesterne i Java og tegnede et adskilt servicelag i Flask til borgerrettede henvendelser og eksterne indberetninger. Derudover fastlagde konsulenten arkitekturen for regel- og kontrolkomponenter i Python samt den underliggende datamodel, indekseringsstrategi og revisionsspor i MySQL. En væsentlig del af hverdagen bestod i at lede tekniske designgennemgange med udviklingsteamet, afklare krav med informationssikkerhedsteamet og udarbejde beslutningsoplæg til styrelsens arkitekturråd.
+
+Resultatet blev en godkendt og gennemtestet første frigivelse i produktion, hvor gennemløbstiden i sagsbehandlingen faldt, og kravene til sporbarhed blev opfyldt fuldt ud. Arkitekturdokumentationen blev overdraget til styrelsens egne arkitekter.
+Teknologier: Java, Flask, Python, MySQL.
+
+
+2023 til foråret 2025
+Kommunalt it-fællesskab (offentlig)
+Rolle: Systemarkitekt
+
+Et fælleskommunalt samarbejde etablerede en ny selvbetjenings- og tilskudsløsning, som skulle betjene over 20 kommuner med fælles kernefunktioner men mulighed for lokal opsætning.
+
+Konsulenten tegnede løsningen på tværs af applikationslag, integrationssnitflader og databaselag. Hovedkomponenterne til sagsflow og udbetalingsgrundlag blev designet i Java, mens mindre, uafhængige servicemoduler til ansøgningsmodtagelse og validering blev fastlagt i Flask og Python. Konsulenten designede desuden den fælles datamodel og dataseparering mellem kommunerne i MySQL, så følsomme borgerdata forblev skarpt adskilt. Undervejs udarbejdede konsulenten arkitekturprincipper, deltog i udbuds- og leverandørvurderinger og fulgte op på kvaliteten i leverandørernes løsningsforslag.
+
+Løsningen blev sat i drift for den første bølge af kommuner uden alvorlige sikkerheds- eller driftsafvigelser, og den valgte opdeling gjorde senere tilkobling af nye kommuner enkel og forudsigelig.
+Teknologier: Java, Flask, Python, MySQL.
+
+
+2021 til 2023
+Regional sundheds- og driftsorganisation (offentlig)
+Rolle: Løsningsarkitekt
+
+Organisationen ønskede at samle en række lokale registrerings- og opfølgningsværktøjer i én fælles regional platform for at forbedre datakvalitet, tilgængelighed og ledelsesinformation.
+
+Testkonsulent 073 var arkitekt for overgangs- og målarkitekturen og fastlagde de tekniske rammer for integration til eksisterende regionale registre. Konsulenten designede centrale behandlingstjenester i Java, tegnede grænseflader i Flask og fastlagde strukturen for analyse- og datakontroltjenester i Python. Samtidig designede konsulenten databasestruktur, arkiveringsmodel og sikkerhedskrav i MySQL. I hverdagen sparrrede konsulenten med både kliniske nøglebrugere, driftsansvarlige og udviklere for at sikre, at løsningen fungerede stabilt under spidsbelastning.
+
+Overgangen erstattede seks ældre delsystemer med én sammenhængende platform, hvilket sænkede driftsomkostningerne og gav en ensartet datakvalitet på tværs af regionens afdelinger.
+Teknologier: Java, Flask, Python, MySQL.
+
+
+Slutningen af 2019 til 2021
+Offentlig uddannelses- og forskningsinstitution (offentlig)
+Rolle: Teknisk arkitekt
+
+Institutionen moderniserede sit ansøgnings-, optagelses- og studieadministrative system med fokus på bedre datakvalitet og mindre manuel efterbehandling i højsæsonen omkring studiestart.
+
+Her designede konsulenten applikationsarkitekturen i Java til de tunge forretningsprocesser og tegnede lette bruger- og integrationsgrænseflader i Flask samt automatiserede kontrolmoduler i Python. Konsulenten fastlagde endvidere den nye datamodel, historiklagring og ydelsesmål i MySQL. Gennem hele forløbet kvalitetssikrede konsulenten de tekniske designs, styrede tekniske afhængigheder mellem to leveranceteams og dokumenterede arkitekturbeslutninger løbende.
+
+Platformen håndterede den efterfølgende optagelsessæson uden nedetid, og institutionens sagsbehandlere oplevede markant færre manuelle rettelser.
+Teknologier: Java, Flask, Python, MySQL.
+
+
+December 2018 til slutningen af 2019
+Statsligt register og tilsynsmyndighed (offentlig)
+Rolle: Løsningsarkitekt
+
+Myndigheden påbegyndte en etapevis udskiftning af et ældre indberetningssystem, hvor virksomheder og borgere løbende indsendte lovpligtige oplysninger.
+
+Konsulenten var arkitekt for første etape af moderniseringen, hvor forretningskerne og regelvalidering blev tegnet i Java, mens nye modtage- og servicelag blev designet i Flask. Konsulenten fastlagde arkitekturstandarder for snitflader, logning og fejlhåndtering, gennemgik tekniske løsningsforslag med udviklingsteamet og udarbejdede en langsigtet teknisk køreplan for de efterfølgende faser.
+
+Første etape blev leveret til tiden og dannede et robust arkitektonisk afsæt for myndighedens videre digitalisering.
+Teknologier: Java, Flask.
+
 
 UDDANNELSE OG CERTIFICERINGER
-Kandidatgrad inden for informationsteknologi, certificeret i TOGAF samt kurser i Scrum og offentlig digitaliseringsstyring. Sikkerhedsgodkendt til arbejde i følsomme offentlige miljøer. Sprog: Dansk og engelsk.
+
+* Cand.it. i softwareudvikling og systemarkitektur, Dansk Universitet (2018)
+* TOGAF certificeret arkitekt (2022)
+* PRINCE2 Foundation (2020)
+* Certificering i agil systemudvikling og Scrum (2019)
+* Kursus i fællesoffentlig referencearkitektur og informationssikkerhed (2021)
+
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+* Dansk: Flydende på modersmålsniveau i skrift og tale.
+* Engelsk: Flydende i skrift og tale, vant til teknisk dokumentation og internationale leverandørmøder.
+* Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse.

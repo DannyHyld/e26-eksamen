@@ -1,17 +1,46 @@
 Testkonsulent 099
-konsulent099@example.com
-+45 00 00 00 99
-Testvej 99, 0000 Testby
+Dataingeniør, freelance
+konsulent099@example.com | +45 00 00 00 99 | Testvej 99, 0000 Testby
 
-PROFIL
-Dataudvikler og dataingeniør med tre års praktisk erfaring i detailbranchen siden 2023. Testkonsulent 099 arbejder tæt sammen med indkøb, lager og e-handel om at omsætte rå salgsdata til pålidelige datagrundlag i daglig drift.
+LIDT OM MIG OG HVORDAN JEG ARBEJDER
+Jeg har arbejdet tre år som dataingeniør i detailbranchen og kan bedst lide at sidde helt tæt på både koden og de mennesker, der faktisk skal bruge tallene i hverdagen. Det kan være indkøbere, der mangler et retvisende billede af lageromsætning, eller butikschefer og økonomifolk, som er trætte af tal, der aldrig helt stemmer mellem kassesystem og lager. Jeg er ikke typen, der gemmer mig bag lange præsentationer. Jeg vil hellere trække ærmerne op, finde ud af hvorfor en indlæsning knækker om natten, skrive en ordentlig rettelse og få lavet test, så samme fejl ikke dukker op igen ugen efter.
 
-ERFARING FRA DETAILHANDLEN
-I de seneste to år har Testkonsulent 099 udviklet, vedligeholdt og fejlrettet forespørgsler, tabeller og datamodeller i SQL til opfølgning på butikssalg og lagerbeholdning. Over de samme to år har konsulenten skrevet modulære transformationer, datakvalitetstests og dokumentation i dbt, så forretningens nøgletal opdateres stabilt hver morgen.
+Folk, jeg har arbejdet sammen med, beskriver ofte Testkonsulent 099 som nede på jorden, vedholdende og nem at tale med, også når en kampagneuge eller julehandel lægger pres på både systemer og tidsplaner. Hvis et krav fra forretningen er uklart, spørger jeg hellere to gange for meget end at gætte og aflevere noget skævt. Og når jeg afslutter en opgave, sørger jeg altid for, at koden er ryddet op og beskrevet, så den næste person på opgaven kan overtage uden at skulle gætte sig frem.
 
-I det seneste år har opgaverne desuden omfattet praktisk programmering i Python, hvor vedkommende har skrevet og fejlrettet scripts til datarensning og automatisk indlæsning fra leverandørfiler. Det første af de tre år i branchen gik med grundlæggende dataforberedelse, kvalitetssikring, test og samarbejde med forretningsanalytikere i et agilt Scrum-team.
+HVAD JEG HAR LAVET
 
-UDDANNELSE OG FORMALIA
-Professionsbachelor i dataanalyse og softwareudvikling med kurser i agil leverance og datakvalitet.
-Sprog: Dansk i skrift og tale.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Landsdækkende dagligvare- og detailkoncern (Detailbranchen)
+December 2025 til december 2026 | Dataingeniør
+
+Her kom jeg ind i en travl periode, hvor koncernen ville samle salgs-, kampagne- og svinddata på tværs af flere hundrede butikker i et langt mere pålideligt dagligt datagrundlag. De havde tidligere oplevet, at natkørsler fejlede i spidsbelastningsuger, hvilket betød, at indkøbsafdelingen sad uden friske tal om morgenen.
+
+I hverdagen sad jeg direkte med kode og fejlretning. Jeg udviklede nye indlæsnings- og valideringsscripts i Python, som kontrollerede filleverancer fra kasse- og lagersystemer, inden data kom videre ind i analyseplatformen. Samtidig skrev og optimerede jeg komplekse udtræk og datatransformationer i SQL, så de tunge daglige beregninger af bruttomargin og lagerbevægelser kørte væsentligt hurtigere end før. Jeg byggede og vedligeholdt desuden en række lagdelte modeller og automatiske datakvalitetstest i dbt, hvor jeg også fik ryddet op i dobbeltdefinitioner mellem økonomi og drift. Undervejs fejlrettede jeg flere drilske sager omkring returvarer og rabatkoder, som tidligere havde skævvredet kampagneopgørelserne.
+
+Resultatet blev stabile morgenleverancer gennem både påske-, sommer- og efterårskampagner samt en dokumenteret kodebase, som de faste udviklere selv kørte videre med efter overdragelsen.
+
+Skandinavisk kæde inden for boligudstyr og detailhandel (Detailbranchen)
+Marts 2025 til november 2025 | Dataingeniør
+
+Kæden var i gang med at samle data fra både fysiske butikker og egen nethandel, fordi ledelsen manglede et samlet overblik over lagerbinding, klik-og-hent-ordrer og returneringer. Jeg arbejdede tæt sammen med to forretningsanalytikere og en produktansvarlig.
+
+Min hverdag gik primært med at skrive, udbygge og vedligeholde datamodeller i dbt og underliggende beregninger i SQL. Jeg programmerede nye sammenstillinger af ordrelinjer, varekartotek og lagerstatus, så analytikerne ikke længere skulle lave manuelle korrektioner hver mandag. Jeg skrev også afstemningstest i dbt, som automatisk fangede manglende varenumre og negative lagerbeholdninger. Derudover fejlrettede jeg ældre SQL-forespørgsler, som havde givet tidsoverskridelser, når hele årets salgsdata skulle genberegnes. Inden jeg stoppede, lavede jeg korte gennemgange med teamet og opdaterede dokumentationen på samtlige centrale modeller.
+
+Specialiseret dansk webshop og butikskæde inden for fritidsudstyr (Detailbranchen)
+November 2024 til februar 2025 | Dataingeniør
+
+Et kortere, intensivt forløb hen over årets travleste handelssæson, hvor virksomheden havde brug for ekstra hænder til at få styr på datakvaliteten i deres salgs- og kunderegistreringer efter et skift i deres kassesystem.
+
+Jeg skrev nye transformationer i SQL og strukturerede tabellerne om i dbt, så historiske salgstal fra det gamle kassesystem kunne sammenlignes direkte med de nye data. Jeg fejlrettede flere fejl i sammenkoblingen mellem gavekort, delbetalinger og leveringsgebyrer, vedligeholdt eksisterende dbt-kørsler i spidsbelastningsperioden omkring julehandlen og sikrede daglig afstemning mod bogholderiets totaler. Ved afslutningen lå der et gennemtestet sæt modeller, som virksomhedens egen dataansvarlige nemt kunne overtage.
+
+Regional detailhandelsvirksomhed med fysiske butikker og lagerdrift (Detailbranchen)
+November 2023 til oktober 2024 | Junior dataingeniør
+
+Mit første år i branchen, hvor jeg var med til at bygge mere faste rutiner omkring indsamling og kvalitetssikring af butiks- og lagerdata. Virksomheden havde mange manuelle rutiner og forskellig praksis mellem afdelingerne, så behovet var helt lavpraktisk: at få rene, sammenlignelige data frem hver dag.
+
+Her lærte jeg detailbranchens datastruktur fra bunden. Jeg vedligeholdt eksisterende udtræk, fejlrettede manglende vareopdateringer, hjalp med at dokumentere datastrømme mellem lager, indkøb og økonomi og skrev mindre datakontroller, der fangede prisfejl og dubletter, før tallene ramte ledelsesopgørelserne. Det var også her, Testkonsulent 099 opbyggede vanen med altid at afstemme tekniske rettelser direkte med de medarbejdere, der bruger tallene ude i forretningen.
+
+UDDANNELSE, KURSER OG DET PRAKTISKE
+Jeg har en professionsbachelor i softwareudvikling fra et dansk erhvervsakademi (afsluttet i 2023). Derudover har jeg taget kursus i Scrum og agil leverance (2024) samt løbende faglige kurser inden for datamodellering og datakvalitet.
+
+Sprog: Dansk, flydende i skrift og tale.
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

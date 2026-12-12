@@ -1,17 +1,172 @@
-KONSULENTPROFIL: Testkonsulent 126
-Kontakt: konsulent126@example.com | +45 00 00 01 26 | Testvej 126, 0000 Testby
+CURRICULUM VITAE
 
-ROLLE OG STYRING
-Testkonsulent 126 har ni års erfaring som projektleder i den offentlige sektor, dækkende perioden fra 2017 til 2026. Som leveranceansvarlig har fokus ligget på tydelig styring af tidsplaner, økonomi, risici og leverandørkontrakter i komplekse offentlige it-organisationer.
+Testkonsulent 126
+Rolle: Projektleder og IT-projektleder (offentlig sektor)
+Mail: konsulent126@example.com
+Telefon: +45 00 00 01 26
+Adresse: Testvej 126, 0000 Testby
+Status: Aktiv konsulent
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk
 
-ERFARING I DEN OFFENTLIGE SEKTOR
-Fra 2021 til 2026 ledte Testkonsulent 126 en række opgraderings- og driftsprojekter med tilknytning til DB2, hvor ansvaret omfattede koordinering mellem forretningskontorer, testledere og eksterne driftsleverandører. Det giver fem års solid projektledererfaring omkring DB2-baserede miljøer.
+========================================================================
+PERSONLIG OG FAGLIG PROFIL
+========================================================================
 
-I perioden 2023 til 2026 havde konsulenten desuden det overordnede styrings- og budgetansvar for et treårigt moderniseringsforløb på platformen z/OS. Som del af den seneste etape fra 2024 til 2026 styrede og koordinerede Testkonsulent 126 i to år omlægningen af afhængigheder og køreplaner omkring JCL. I alle forløb var rollen ren projektledelse, hvor styregrupperapportering, gevinstopfølgning og ændringshåndtering sikrede stabil fremdrift.
+Testkonsulent 126 har ni års sammenhængende erfaring som projektleder i den offentlige sektor fra januar 2018 til december 2026. Erfaringen dækker både statslige styrelser, kommunale it-fællesskaber og regionale driftsorganisationer, hvor krav til driftssikkerhed, dokumentation, lovmedholdelighed og tæt styring af leverandører er afgørende i hverdagen.
 
-I de første år som offentlig projektleder fra 2017 til 2021 ledte konsulenten foranalyser, udbud og organisatorisk implementering i tværgående myndighedsprojekter.
+I samarbejdet er han rolig, direkte og systematisk. Han formår at oversætte komplekse tekniske afhængigheder til klare beslutningsoplæg for styregrupper, kontorchefer og forretningsejere, samtidig med at han holder en tæt og uformel dialog med udviklere, databasefolk og driftsansvarlige. Når tidsplaner strammes til op mod lovbestemte skæringsdatoer eller store driftsomlægninger, skaber Testkonsulent 126 hurtigt overblik over kritiske stier, risici og afklaringer, så teamet kan arbejde fokuseret uden støj.
 
-FORMALIA OG KURSER
-Certificeret i PRINCE2 og IPMA samt kursus i ITIL og offentlig kontraktstyring.
-Arbejdssprog: Dansk i tale og skrift.
-Sikkerhedsgodkendelse: Testkonsulent 126 er sikkerhedsgodkendt.
+De seneste fem år har tyngdepunktet ligget på ledelse af store forretningskritiske miljøer bygget på DB2, de seneste tre år også med direkte projektansvar for platforme på z/OS og de seneste to år for komplekse batchforløb styret i JCL. Han har solid erfaring med budgetansvar, udbud, leverandørstyring, testkoordinering og kontrolleret overdragelse til drift.
+
+========================================================================
+KERNEKOMPETENCER OG ERFARING
+========================================================================
+
+Roller og ledelse:
+* Projektleder og IT-projektleder i den offentlige sektor: 9 år (2018 til december 2026)
+* Budgetansvar, gevinstopfølgning, risikostyring og styregrupperapportering
+* Leverandørstyring, kontraktstyring, tværgående interessenthåndtering og testledelse
+* Driftsmodning, idriftsættelsesplaner og kontrolleret overdragelse til linjeorganisation
+
+Teknologidomæner (ledelses- og styringsansvar):
+* DB2: 5 år (2022 til december 2026)
+* z/OS: 3 år (2024 til december 2026)
+* JCL: 2 år (2025 til december 2026)
+
+Brancher:
+* Offentlig sektor (statslige styrelser, kommunale it-fællesskaber, offentlige udbetalingsmyndigheder og regioner)
+
+========================================================================
+PROJEKT- OG ANSÆTTELSESHISTORIK
+========================================================================
+
+1. Statslig forvaltningsstyrelse (Offentlig sektor)
+Periode: Januar 2025 til december 2026 (2 år)
+Rolle: Projektleder
+Teknologier i projektet: DB2, z/OS, JCL
+
+Forretningsmæssig baggrund:
+Styrelsen gennemførte et toårigt stabiliserings- og omlægningsprogram for sine borgerrettede beregnings- og udbetalingssystemer. Målet var at nedbringe driftsforstyrrelser i natkørslerne, sikre overholdelse af nye lovkrav og gøre vedligeholdelsen af centrale registre mere forudsigelig.
+
+Ansvar og opgaver i hverdagen:
+* Ledte et tværfagligt leveranceteam bestående af forretningsanalytikere, interne specialister og to eksterne leverandører gennem otte kvartalsvise leverancer.
+* Havde budgetansvar på et tocifret millionbeløb, udarbejdede månedlige prognoser og fremlagde beslutningsoplæg for styregruppen.
+* Styrede planlægning og afvikling af opgraderinger på z/OS, databasestrukturændringer i DB2 og omlægning af kritiske natkørsler baseret på JCL.
+* Koordinerede forretningstest, parallelkørsler og fejlgennemgang sammen med sagsbehandlere og driftsenheden op til hver produktionssætning.
+* Var ansvarlig for risikolog, afhængighedsstyring mod tilstødende statslige registre og eskalering af leverandørafvigelser.
+* Stod for den samlede idriftsættelsesplan samt formel overdragelse af driftsdokumentation og beredskabsprocedurer.
+
+Resultat og overdragelse:
+Alle planlagte ændringer blev sat i drift inden for aftalt budget og tidsplan. Antallet af afbrudte natkørsler faldt markant i 2026, og driftsorganisationen overtog et fuldt dokumenteret miljø med faste arbejdsgange.
+
+------------------------------------------------------------------------
+
+2. Kommunalt it-fællesskab (Offentlig sektor)
+Periode: Januar 2024 til december 2024 (1 år)
+Rolle: IT-projektleder
+Teknologier i projektet: DB2, z/OS
+
+Forretningsmæssig baggrund:
+Et fælleskommunalt it-selskab skulle gennemføre en større teknisk opgradering og oprydning i et ældre sags- og ydelsesmiljø, som betjente en lang række kommuner. Systemet måtte højst have et kort, varslet servicevindue i weekender.
+
+Ansvar og opgaver i hverdagen:
+* Ledte projektet fra opstart og planlægning til gennemført produktionssætning og efterfølgende stabiliseringsperiode.
+* Styrede samarbejdet mellem kommunernes forretningsrepræsentanter, driftsleverandøren og interne arkitekter omkring opgraderinger på z/OS og omlægninger i DB2.
+* Koordinerede nedetidsvinduer, kommunikationsplaner til kommunale brugere og generalprøver forud for selve skiftet.
+* Var ansvarlig for kravsporing, ændringshåndtering og løbende fremdriftsrapportering til direktion og kommunale bestyrelsesmedlemmer.
+* Ledte ugentlige fejl- og risikomøder med fokus på ydeevne, svartider og datakonsistens efter migrering.
+
+Resultat og overdragelse:
+Opgraderingen blev gennemført i første forsøg inden for det varslede weekendvindue uden datatab. Driftsstabiliteten blev forbedret, og ansvaret blev overdraget til den faste systemforvaltning med opdaterede driftsaftaler.
+
+------------------------------------------------------------------------
+
+3. Central offentlig udbetalingsmyndighed (Offentlig sektor)
+Periode: I to år fra januar 2022 til december 2023
+Rolle: Projektleder
+Teknologier i projektet: DB2
+
+Forretningsmæssig baggrund:
+Myndigheden iværksatte et toårigt projekt for at forbedre datakvaliteten og rydde op i historiske uoverensstemmelser i borgerregistre, som dannede grundlag for årlige reguleringer og tilsyn.
+
+Ansvar og opgaver i hverdagen:
+* Ledte et projektteam på tolv personer fordelt på jurister, forretningseksperter, testansvarlige og databasespecialister med fokus på DB2.
+* Var ansvarlig for projektplan, milepæle, ressourceallokering og månedlig økonomiopfølgning over for programledelsen.
+* Styrede prioritering af oprydningsbølger, så de mest forretningskritiske uoverensstemmelser blev håndteret først.
+* Koordinerede brugeraccepttest og revisionsdokumentation, så alle datakorrektioner kunne spores og dokumenteres fuldt ud.
+* Faciliterede faste statusmøder på tværs af myndighedens afdelinger og sikrede klar ansvarsfordeling mellem projekt og linjedrift.
+
+Resultat og overdragelse:
+Datakvaliteten i hovedregistrene nåede de fastsatte måltal før årsreguleringen i 2023, og de nye kontrolrutiner blev forankret i forvaltningens faste årshjul.
+
+------------------------------------------------------------------------
+
+4. Regional sundheds- og driftsorganisation (Offentlig sektor)
+Periode: Sommeren 2020 til december 2021 (1,5 år)
+Rolle: Projektleder
+
+Forretningsmæssig baggrund:
+Efter en intern omorganisering skulle flere administrative arbejdsgange og støttesystemer samles under én fælles styringsmodel for at reducere dobbeltarbejde og sikre ensartet sagsbehandling på tværs af enheder.
+
+Ansvar og opgaver i hverdagen:
+* Ledte sammenlægningen af arbejdsgange, brugerstyring og leverandøraftaler på tværs af fire regionale afdelinger.
+* Koordinerede kravindsamling gennem workshops med ledere og nøglemedarbejdere og oversatte behov til en prioriteret leveranceplan.
+* Styrede eksterne konsulenter og leverandører mod faste kvalitetskriterier og godkendte delbetalinger ved opnåede milepæle.
+* Var ansvarlig for implementeringsplan, undervisning af superbrugerne og opfølgning på ibrugtagning i de første måneder efter skiftet.
+
+Resultat og overdragelse:
+Organisationen overgik samlet til de nye arbejdsgange uden driftsafbrydelser, og den løbende forvaltning blev overdraget til en nyoprettet systemejergruppe.
+
+------------------------------------------------------------------------
+
+5. Statsligt registerkontor (Offentlig sektor)
+Periode: Foråret 2019 til foråret 2020 (1 år)
+Rolle: IT-projektleder
+
+Forretningsmæssig baggrund:
+Kontoret stod over for genudbud og leverandørskifte på vedligeholdelsen af centrale offentlige registreringsløsninger og havde brug for stram projektstyring af overgangen.
+
+Ansvar og opgaver i hverdagen:
+* Ledte udbudsforberedelsen i samarbejde med indkøbsafdelingen, jurister og interne fagkonsulenter.
+* Koordinerede spørgsmål og svar i tilbudsfasen, strukturerede evalueringsarbejdet og udarbejdede indstilling til ledelsen.
+* Styrede transitionsplanen mellem afgående og tiltrædende leverandør med fokus på videndeling, dokumentation og driftskontinuitet.
+* Var ansvarlig for godkendelse af overtagelsesprøver og opstart af den nye samarbejdsmodel.
+
+Resultat og overdragelse:
+Leverandørskiftet blev gennemført til tiden uden påvirkning af den daglige borgerbetjening, og kontrakten overgik planmæssigt til kontraktstyringskontoret.
+
+------------------------------------------------------------------------
+
+6. Større dansk kommune (Offentlig sektor)
+Periode: Januar 2018 til foråret 2019 (1,5 år)
+Rolle: Projektleder
+
+Forretningsmæssig baggrund:
+Kommunen ønskede at digitalisere og forenkle interne godkendelses- og sagsbehandlingsforløb på tværs af borgerservice og økonomi for at nedbringe sagsbehandlingstiden.
+
+Ansvar og opgaver i hverdagen:
+* Ledte projektet fra foranalyse til fuld udrulning i fem forvaltningsområder.
+* Havde budgetansvar for projektets bevilling og rapporterede månedligt til kommunens digitaliseringsudvalg.
+* Styrede leverandørens leverancer, koordinerede brugertest og håndterede ændringsønsker fra forretningen.
+* Planlagde og gennemførte udrulningsforløb, informationsmøder og overlevering til lokal support.
+
+Resultat og overdragelse:
+Løsningen blev taget i brug i alle fem forvaltningsområder og skabte kortere gennemløbstider og færre manuelle fejl i sagsbehandlingen.
+
+========================================================================
+UDDANNELSE, KURSER OG CERTIFICERINGER
+========================================================================
+
+* Cand.merc. i organisation og projektledelse, dansk universitet (2017)
+* PRINCE2 Practitioner
+* Certificeret Scrum Master
+* ITIL Foundation
+* Kursus i offentlig it-kontraktstyring og leverandørledelse
+
+========================================================================
+SPROG OG SIKKERHEDSGODKENDELSE
+========================================================================
+
+* Sprog: Dansk (modersmål, flydende i skrift og tale).
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse til arbejde med fortrolige offentlige systemer og data.

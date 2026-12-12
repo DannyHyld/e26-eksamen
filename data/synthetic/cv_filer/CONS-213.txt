@@ -1,14 +1,122 @@
-Testkonsulent 213
-Mail: konsulent213@example.com | Telefon: +45 00 00 02 13 | Adresse: Testvej 213, 0000 Testby
+# Curriculum Vitae: Testkonsulent 213
 
-Testkonsulent 213 har gennem ti år fra 2016 til 2026 fungeret som løsnings- og cloud-arkitekt i detailhandlen. Arbejdet har været centreret om at fastlægge tekniske målbilleder for store butikskæder og handelsvirksomheder, hvor stabil drift i spidsbelastningsperioder skal gå hånd i hånd med kontrollerede driftsomkostninger. Dialogen med både forretningsledelse og tekniske leveranceteams har været en central del af hverdagen, struktureret gennem TOGAF, SAFe og løbende arkitekturråd.
+* **Navn:** Testkonsulent 213
+* **E-mail:** konsulent213@example.com
+* **Telefon:** +45 00 00 02 13
+* **Adresse:** Testvej 213, 0000 Testby
+* **Primær rolle:** Koncern- og løsningsarkitekt i detailhandlen
+* **Sprog:** Dansk
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse (aktiv pr. december 2026)
 
-Siden 2016 har konsulenten i alle ti år været arkitekt for løsninger på både Azure og AWS samt fastlagt standarder og referencearkitekturer for automatiseret miljøetablering med Terraform. Det har gjort detailvirksomhederne i stand til at rulle nye markeder og salgskanaler ud efter ensartede skabeloner med klar styring af sikkerhed, netværksopdeling og driftsansvar. Løsningerne blev tegnet med tydelige grænseflader til både indkøbs-, lager- og kassesystemer.
+## Faglig og personlig profil
 
-Fra 2020 til 2026 har Testkonsulent 213 desuden i seks år designet containerstrategier og applikationsmønstre baseret på Docker. Her blev ældre monopollignende butiksløsninger opdelt i mindre, udskiftelige tjenester, som leveranceteams kunne idriftsætte uafhængigt af hinanden efter ITIL-principper for ændringsstyring. Samarbejdet med forretningen fokuserede på at omsætte forretningsmål til konkrete arkitekturprincipper og beslutningsgrundlag.
+Testkonsulent 213 har ti års specialiseret erfaring som arkitekt for danske og skandinaviske detailvirksomheder. Opgaverne har spændt fra opbygning af fælles skymiljøer og styring af infrastruktur som kode til design af samlede handels-, lager- og butiksplatforme. Fælles for alle forløb er en praktisk tilgang, hvor arkitekturen skal give målbar forretningsværdi i form af stabil drift, overskuelige omkostninger og hurtigere tilpasning til ændringer i kundeadfærd.
 
-Faktaboks
-Rolle: Arkitekt (ti år i detailhandlen)
-Teknologier: Azure (ti år), Terraform (ti år), AWS (ti år), Docker (seks år)
-Sprog: Dansk
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt
+I samarbejdet er Testkonsulent 213 kendt for at stille præcise spørgsmål tidligt i forløbet, så skjulte afhængigheder mellem butiksdrift, logistik, økonomi og it bliver afklaret, før større investeringer sættes i gang. Kommunikation med direktion, butikschefer og tekniske ledere foregår i et ligefremt og konkret sprog uden unødige omveje. Når projekter møder stramme tidsfrister op mod højsæsoner eller kædesammenlægninger, fokuserer Testkonsulent 213 på klare prioriteringer, tydelige snitflader og en stram arkitekturstyring, der holder risikoen nede.
+
+Gennem de ti år i detailbranchen har arkitektarbejdet omfattet design på Azure i ti år, AWS i ti år og Terraform i ti år, suppleret med seks års erfaring med at designe containerbaserede løsninger på Docker. Testkonsulent 213 har en gyldig sikkerhedsgodkendelse og er vant til at arbejde med fortrolige forretningsdata, stramme adgangskrav og høj driftsstabilitet.
+
+## Arkitekturområder
+
+* **Skystrategi og flerskyarkitektur:** Design af sammenhængende drifts- og applikationsplatforme på tværs af Azure og AWS med tydelige principper for dataplacering, oppetid, beredskab og omkostningsstyring.
+* **Infrastruktur som kode og styring:** Fastlæggelse af fælles skabeloner, modulstrukturer og styringsregler i Terraform, så nye miljøer oprettes ensartet, sporbart og med færre manuelle fejl.
+* **Containerbaseret afvikling:** Arkitekturdesign for pakning, isolation og skalering af forretningstjenester i Docker på tværs af test- og driftsmiljøer.
+* **Arkitekturstyring i detailhandlen:** Etablering af arkitekturråd, beslutningsregistre, leverandørvurderinger og overdragelsesmodeller tilpasset kædedrift med fysiske butikker og nethandel.
+
+## Kronologisk projekterfaring
+
+### Landsdækkende sundheds- og apotekshandelskæde
+**Branche:** Detailhandel | **Rolle:** Koncern- og løsningsarkitekt | **Tidsrum:** Fra oktober 2025 til december 2026 | **Teknologier:** Azure, AWS, Terraform, Docker
+
+Kæden ønskede at styrke modstandskraften og driftssikkerheden i sin digitale bestillings- og udleveringsplatform, som binder mere end hundrede fysiske udsalgssteder sammen med centrallager og nethandel.
+
+* Tegnede målarkitekturen for kædens næste generation af handels- og udleveringstjenester på tværs af Azure og AWS.
+* Fastlagde en stram struktur for netværksadskillelse, logning og beredskabsplaner, så følsomme ordre- og kundeoplysninger håndteres efter høje sikkerhedskrav.
+* Designede fælles Terraform-moduler til opbygning og løbende opdatering af alle produktions- og testmiljøer på tværs af leverandører.
+* Var arkitekt for standardiseringen af tjenester i Docker, hvilket gjorde flytning mellem test- og driftsmiljøer mere forudsigelig.
+* Gennemførte tekniske gennemgange af leverandørernes løsningsforslag og sikrede, at beslutninger blev forankret i kædens arkitekturråd.
+
+**Leverance og effekt:** Kæden fik en godkendt koncernarkitektur og en ensartet driftsmodel, som reducerede fejl ved frigivelser og styrkede oppetiden i travle perioder.
+
+### Skandinavisk møbel- og interiørkoncern
+**Branche:** Detailhandel | **Rolle:** Sky- og platformsarkitekt | **Tidsrum:** I halvandet år fra foråret 2024 til efteråret 2025 | **Teknologier:** Azure, Terraform, Docker, AWS
+
+Koncernen udvidede med nye varehuse og et opdateret koncept for bestillingsvarer med direkte levering fra producenter, hvilket stillede nye krav til integration mellem netbutik, lager og varehuse.
+
+* Var arkitekt for den samlede platformsmodel, der forbandt kundevendte tjenester i AWS med interne planlægnings- og stamdatatjenester i Azure.
+* Designede opbygningen af miljøer i Terraform med tydelig opdeling mellem udvikling, test og produktion samt automatisk kontrol af standarder.
+* Fastlagde designprincipper for pakning og drift af centrale integrationskomponenter i Docker.
+* Udarbejdede beslutningsoplæg til it-direktionen om omkostningsfordeling, kapacitetsstyring og udfasning af ældre driftscentre.
+* Ledte arkitekturafklaringer mellem interne produktteams og tre eksterne leverandører gennem hele udrulningen.
+
+**Leverance og effekt:** Platformen blev taget i brug i samtlige varehuse efter planen, og etableringstiden for nye integrationer blev halveret.
+
+### Større dansk supermarkedskæde
+**Branche:** Detailhandel | **Rolle:** Løsningsarkitekt | **Tidsrum:** Fra foråret 2022 til foråret 2024 | **Teknologier:** AWS, Azure, Terraform, Docker
+
+Supermarkedskæden gennemførte en større modernisering af sit loyalitetsprogram, digitale tilbudsaviser og prismotor for at håndtere stigende trafik fra mobilkunder og hyppigere prisopdateringer.
+
+* Tegnede løsningen for den nye prismotor og kundeplatform med høj skalering i AWS og tilhørende analysegrundlag i Azure.
+* Fastlagde en fælles infrastrukturmodel i Terraform, så nye kampagne- og testmiljøer kunne oprettes og nedlægges uden ventetid.
+* Designede overgangen til ensartet applikationspakning i Docker for kædens centrale kundetjenester.
+* Vurderede kapacitetsbehov op til højtider og fastsatte krav til nødscenarier og genopretningstider i samarbejde med driftsledelsen.
+* Sparrede løbende med produktansvarlige om afvejning mellem tid til marked, driftsudgifter og langsigtet vedligeholdelse.
+
+**Leverance og effekt:** Kæden gennemførte store sæsonkampagner uden driftsforstyrrelser, og driftsomkostningerne pr. transaktion faldt som følge af bedre skalering.
+
+### Dansk kæde inden for køkkenudstyr og boligartikler
+**Branche:** Detailhandel | **Rolle:** Infrastrukturarkitekt | **Tidsrum:** 2021 til 2022 | **Teknologier:** Docker, Azure, Terraform, AWS
+
+Efter kraftig vækst i nethandlen havde kæden behov for at strømline sine udrulningsmiljøer og skabe bedre ensartethed mellem eksisterende butiksløsninger og nye digitale salgskanaler.
+
+* Designede en containerbaseret driftsarkitektur i Docker som første skridt mod hurtigere og mere pålidelige opdateringer.
+* Var arkitekt for sammenkoblingen mellem kædens skymiljøer i Azure og AWS med fokus på stabil forbindelse til butiksnettet.
+* Fastlagde regler og mappestrukturer for infrastrukturstyring i Terraform, så driftsgruppen fik fuldt overblik over ændringer.
+* Udarbejdede tekniske kravspecifikationer til eksterne udviklingspartnere og fulgte op på arkitekturefterlevelse ved hver leverance.
+* Planlagde overdragelsen til det interne it-team med tilhørende driftsvejledninger og arkitekturtegninger.
+
+**Leverance og effekt:** Antallet af fejl efter opdateringer faldt markant, og kæden kunne øge frekvensen af nye funktioner i netbutikken.
+
+### Regional byggemarkeds- og trælastkoncern
+**Branche:** Detailhandel | **Rolle:** Løsningsarkitekt | **Tidsrum:** I to år fra 2019 til 2020 | **Teknologier:** Azure, AWS, Terraform
+
+Koncernen ønskede at flytte udvalgte forretningskritiske løsninger for håndværkerkunder og varebestilling væk fra forældet lokalt udstyr til en mere skalerbar skydrift.
+
+* Tegnede migreringsarkitekturen for udflytning af kundeportal, ordrehåndtering og prisopslag til Azure og AWS.
+* Designede det grundlæggende skymiljø i Terraform, herunder kontoopdeling, netværk, rettighedsmodeller og sikkerhedszoner.
+* Fastlagde rækkefølgen for flytning af forretningssystemer, så dagligvare- og trælastsalget i afdelingerne ikke blev påvirket i åbningstiden.
+* Gennemførte risikovurderinger og afholdt faste arkitekturgennemgange med både forretningsledere og driftsleverandør.
+* Dokumenterede den færdige målløsning og sikrede fuld videnoverdragelse til koncernens driftsansvarlige.
+
+**Leverance og effekt:** Flytningen blev gennemført inden for den aftalte tidsramme og reducerede koncernens faste udgifter til driftscenter og nødstrømsanlæg.
+
+### Dansk kæde af bog- og papirhandler
+**Branche:** Detailhandel | **Rolle:** Platformsarkitekt | **Tidsrum:** 2018 til 2019 | **Teknologier:** AWS, Terraform, Azure
+
+Kæden skulle samle sin netbutik og sine fysiske boghandler omkring fælles lagervisning og hurtigere bestilling ved skolestart og julehandel.
+
+* Var arkitekt for den nye handels- og lagerplatform placeret i AWS med tilknyttede administrative tjenester i Azure.
+* Fastlagde en ensartet opsætning af alle skymiljøer gennem Terraform for at sikre hurtig opbygning af belastningstestmiljøer før julehandlen.
+* Designede integrationerne mellem butikkernes kassesystemer, centrallageret og netbutikkens ordremodtagelse.
+* Rådgav ledelsen om leverandørvalg, driftsaftaler og krav til oppetid i årets mest salgsintensive måneder.
+
+**Leverance og effekt:** Kæden kom igennem julehandlen uden nedbrud og oplevede færre udsolgt-fejl mellem netbutik og butikker.
+
+### Landsdækkende beklædnings- og skokoncern
+**Branche:** Detailhandel | **Rolle:** Teknisk arkitekt | **Tidsrum:** 2017 til 2018 | **Teknologier:** Azure, AWS, Terraform
+
+Koncernen havde flere selvstændige mærker med hver sin tekniske opsætning og ønskede et fælles arkitekturfundament for fremtidig digital vækst.
+
+* Designede det første fælles skyfundament for koncernens mærker på tværs af Azure og AWS.
+* Fastlagde standarder for opsætning og ændringsstyring i Terraform, så nye mærker kunne tilsluttes efter en fast skabelon.
+* Tegnede løsningen for fælles adgangsstyring, overvågning og omkostningsopfølgning på tværs af mærkerne.
+* Faciliterede samarbejdet mellem it-afdelingen og mærkernes kommercielle chefer om en fælles treårig arkitekturplan.
+
+**Leverance og effekt:** Koncernen fik et ensartet teknisk udgangspunkt, der reducerede dobbeltarbejde mellem mærkerne og sænkede omkostningerne ved nye lanceringer.
+
+## Uddannelse, certificeringer og baggrundsoplysninger
+
+* **Uddannelse:** Diplomingeniør i it-teknologi (afsluttet 2014) samt diplommodul i forretningsarkitektur og styring (2016).
+* **Certificeringer:** TOGAF Foundation og Certified, ITIL 4 Foundation, PRINCE2 Foundation samt kursus i agil skalering efter SAFe.
+* **Sprog:** Dansk på modersmålsniveau i skrift og tale.
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse, som er aktiv og kan dokumenteres ved opstart.

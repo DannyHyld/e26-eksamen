@@ -1,23 +1,98 @@
-Testkonsulent 288
-Mail: konsulent288@example.com
+KONSULENTPROFIL: TESTKONSULENT 288
+
+Stamdata
+Navn: Testkonsulent 288
+E-mail: konsulent288@example.com
 Telefon: +45 00 00 02 88
 Adresse: Testvej 288, 0000 Testby
-
-Faktaboks
-Rolle: Løsningsarkitekt (2 års erfaring, 2024 til 2026)
+Rolle: Løsningsarkitekt / It-arkitekt (2 års erfaring)
 Branche: Energi
 Sprog: Dansk og engelsk
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-Baggrund og arkitektfokus
-Testkonsulent 288 er en struktureret IT-arkitekt med fokus på forretningssystemer i energisektoren. Siden 2024 har konsulenten arbejdet tæt sammen med forretningsansvarlige, driftsleverandører og udviklingsteams om at tegne sammenhængende løsninger, der understøtter drift og økonomi i forsynings- og energivirksomheder.
+SAMARBEJDSFORM OG ARKITEKTURPRAKSIS
 
-Gennemførte arkitektopgaver
-Modernisering af ERP-landskab hos energiselskab (2024 til 2026)
-I to år var Testkonsulent 288 med til at designe målarkitektur og integrationsprincipper omkring SAP S/4HANA. Opgaven omfattede afklaring af forretningskrav, valg af standardprocesser og udarbejdelse af beslutningsoplæg til arkitekturrådet.
+Testkonsulent 288 er en struktureret og forretningsnær arkitekt med 2 års fokuseret erfaring fra energisektoren. Erfaringen dækker design af forretnings- og systemlandskaber inden for SAP S/4HANA, brugerfladearkitektur i Fiori samt teknisk platform- og driftsarkitektur i SAP Basis.
 
-Teknisk fundament og brugerfladedesign (2025 til 2026)
-Over det seneste år fastlagde konsulenten arkitekturkrav for drift, opgraderinger og miljøstruktur inden for SAP Basis. I samme periode designede konsulenten brugerrejsen og fladeopbygningen i Fiori for teknikere og planlæggere i energiselskabet, så arbejdsgangene blev mere ensartede.
+I samarbejdet med energiselskabers økonomi-, anlægs- og driftsorganisationer lægger Testkonsulent 288 vægt på tydelige arkitekturtegninger, ærlig risikovurdering og tæt forankring i forretningens faktiske arbejdsgange. Komplekse tekniske afhængigheder formidles i et klart og ligefremt sprog, så både styregrupper, fagspecialister og implementeringspartnere kan træffe oplyste beslutninger. Tilgangen er metodisk og jordnær: standardfunktionalitet prioriteres frem for tunge specialtilpasninger, så løsningen forbliver vedligeholdelsesvenlig på lang sigt.
 
-Uddannelse og metode
-Cand.it. i forretningsorienteret IT (2024) samt kursus i TOGAF og ITIL. Vant til at arbejde efter agile principper i tæt samspil med forretningsinteressenter.
+KERNEKOMPETENCER I ENERGISEKTOREN
+
+- Rolle: Arkitekt / Løsningsarkitekt (2 år inden for energi)
+- SAP S/4HANA: 2 års arkitekturerfaring
+- SAP Basis: 1 års arkitekturerfaring
+- Fiori: 1 års arkitekturerfaring
+- Fokusområder: Anlægsregnskab, vedligeholdelsesprocesser, måler- og forsyningsdrift, rollebaserede brugergrænseflader samt teknisk landskabs- og transportdesign
+
+ERFARING OG KUNDEOPGAVER
+
+Maj 2026 til december 2026 (8 måneder)
+Kunde: Regionalt energiselskab med elproduktion og netselskab (energi)
+Rolle: Løsningsarkitekt
+
+Baggrund:
+Energiselskabet gennemførte en opgradering og forenkling af sine centrale arbejdsgange for anlægsprojekter, teknisk vedligeholdelse og økonomisk opfølgning på elnettet. Formålet var at reducere antallet af manuelle bilagsgange og skabe en mere intuitiv hverdag for teknikere og projektledere.
+
+Arkitektens daglige arbejde:
+- Var arkitekt for det opdaterede målbillede for anlægs- og vedligeholdelsesprocesser i SAP S/4HANA på tværs af selskabets driftsenheder.
+- Designede en rollebaseret brugerfladearkitektur i Fiori, så projektledere, indkøbere og driftsplanlæggere fik samlede indgange til godkendelser og anlægsopfølgning.
+- Fastlagde principper for standardisering af stamdata og organisationsstrukturer i SAP S/4HANA, så specialtilpasninger fra tidligere år kunne afvikles.
+- Tegnede løsningen for sammenhængen mellem godkendelsesflows, rolleopdeling og brugerrettigheder i Fiori.
+- Gennemførte løbende designworkshops med forretningsansvarlige og udarbejdede arkitekturbeslutninger til projektets styregruppe.
+
+Resultater:
+Selskabet opnåede en markant enklere processtruktur med færre kundespecifikke tilretninger og en ensartet brugeroplevelse i Fiori, som gjorde oplæring af nye medarbejdere hurtigere.
+
+Anvendte teknologier: SAP S/4HANA, Fiori
+
+Januar 2026 til april 2026 (4 måneder)
+Kunde: Dansk fjernvarme- og forsyningsvirksomhed (energi)
+Rolle: It-arkitekt
+
+Baggrund:
+Forsyningsvirksomheden stod foran en modernisering af sine arbejdsgange for indkøb, fakturagodkendelse og udskiftning af ledningsnet og havde behov for et gennemarbejdet arkitekturoplæg før implementeringsfasen.
+
+Arkitektens daglige arbejde:
+- Tegnede løsningen for samspillet mellem økonomi-, projekt- og indkøbsmoduler i SAP S/4HANA ud fra forsyningens lovpligtige regnskabskrav.
+- Designede koncept og struktur for de kommende arbejdsflader i Fiori, herunder opdeling efter roller i drift, indkøb og økonomi.
+- Fastlagde krav til datamigrering, historiske anlægsdata og afskrivningsregler ved overgang til SAP S/4HANA.
+- Var arkitekt for vurderingen af standardfunktionalitet kontra nødvendige tilpasninger, så løsningens samlede kompleksitet blev holdt nede.
+- Præsenterede målbillede, etapeplan og risikobillede for virksomhedens ledelse og interne it-afdeling.
+
+Resultater:
+Virksomheden fik et godkendt arkitekturfundament og en realistisk gennemførelsesplan, som dannede direkte grundlag for leverandørvalg og implementeringsopstart.
+
+Anvendte teknologier: SAP S/4HANA, Fiori
+
+Januar 2025 til december 2025 (12 måneder)
+Kunde: Nordisk energikoncern inden for vedvarende energi og elhandel (energi)
+Rolle: Teknisk Løsningsarkitekt
+
+Baggrund:
+Energikoncernen konsoliderede flere selskaber på en fælles platform baseret på SAP S/4HANA og havde behov for en robust teknisk arkitektur til at sikre høj oppetid, stabil transportstyring og kontrolleret opbygning af udviklings-, test- og produktionsmiljøer.
+
+Arkitektens daglige arbejde:
+- Var arkitekt for systemlandskabet og miljøopdelingen i SAP Basis på tværs af udviklings-, kvalitetssikrings- og produktionssystemer.
+- Designede retningslinjer for transportstyring, frigivelsesvinduer og opdateringsplanlægning i SAP Basis for at minimere risikoen for driftsforstyrrelser.
+- Fastlagde arkitekturprincipper for brugeradministration, autorisationskoncept og teknisk overvågning af SAP S/4HANA.
+- Tegnede løsningen for sammenhængende snitflader mellem koncernens centrale SAP S/4HANA-kerne og tilstødende systemer til energihandel og anlægsdrift.
+- Koordinerede tekniske arkitekturafklaringer mellem koncernens driftsafdeling, sikkerhedsansvarlige og eksterne implementeringskonsulenter.
+
+Resultater:
+Koncernen etablerede et ensartet og driftsstabilt landskab med klare frigivelsesrutiner og høj tilgængelighed ved måneds- og årsafslutninger i alle selskaber.
+
+Anvendte teknologier: SAP S/4HANA, SAP Basis
+
+UDDANNELSE, KURSER OG METODECERTIFICERINGER
+
+- Cand.merc.dat., dansk handelshøjskole (2020 til 2024)
+- Certificering: TOGAF Foundation (2025)
+- Certificering: ITIL 4 Foundation (2025)
+- Certificering: PRINCE2 Foundation (2024)
+- Kursus: Forretningsprocesser og regulering i energisektoren (2025)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, flydende i skrift og tale
+- Engelsk: Flydende i skrift og tale, erfaring med internationale energikoncerner og skriftlig arkitekturdokumentation
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

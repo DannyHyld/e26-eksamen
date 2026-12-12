@@ -2,7 +2,8 @@
 
 import pytest
 
-from tests.api.conftest import BI_NOEGLE, SEARCHER_NOEGLE, bearer
+from api.app import create_app
+from tests.api.conftest import BI_NOEGLE, SEARCHER_NOEGLE, _test_bp, bearer
 
 
 def test_searcher_med_rigtig_noegle_faar_adgang(klient):
@@ -50,3 +51,16 @@ def test_svaret_viser_aldrig_noeglen(klient):
 
     assert SEARCHER_NOEGLE not in svar.get_data(as_text=True)
     assert "forkert-noegle" not in svar.get_data(as_text=True)
+
+
+def test_pladsholdernoeglen_fra_env_example_virker_ikke(monkeypatch):
+    monkeypatch.setenv("API_NOEGLE_SEARCHER", "skift-mig-searcher")
+    app = create_app()
+    app.config["AUDIT_AKTIV"] = False
+    app.register_blueprint(_test_bp)
+
+    svar = app.test_client().get(
+        "/test/kun-searcher", headers={"Authorization": "Bearer skift-mig-searcher"}
+    )
+
+    assert svar.status_code == 401

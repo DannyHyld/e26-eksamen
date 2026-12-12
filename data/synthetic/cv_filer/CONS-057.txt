@@ -1,21 +1,60 @@
-Testkonsulent 057
-Mail: konsulent057@example.com
-Telefon: +45 00 00 00 57
-Adresse: Testvej 57, 0000 Testby
+# Testkonsulent 057
+Senior systemudvikler med speciale i offentlige kerneplatforme
 
-Udvikler i den offentlige sektor (2017 til 2026)
-Testkonsulent 057 har ni års sammenhængende erfaring som systemudvikler i den offentlige sektor, hvor hverdagen består af nyudvikling, vedligeholdelse og fejlretning i store borger- og fagsystemer.
+Testvej 57, 0000 Testby | +45 00 00 00 57 | konsulent057@example.com
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Projektforløb, nyeste øverst
+## Om mig og min arbejdsform
 
-Offentlig myndighed, systemudvikler (2021 til 2026)
-I de seneste fem år har Testkonsulent 057 skrevet og vedligeholdt programkode i COBOL samt kodet og fejlrettet kørselsopsætninger i JCL til myndighedens kerneforretning. Samtidig indgik dagligt udviklingsarbejde i CICS til realtidsbehandling af sager og løbende vedligeholdelse af datahåndtering i DB2. Samarbejdet foregik i et tværfagligt Scrum-team med tæt kontakt til fagspecialister og testere.
+Jeg er en jordnær og grundig systemudvikler med ni års uafbrudt erfaring fra den offentlige sektor. Gennem hele min karriere har jeg arbejdet tæt på forretningskritiske løsninger, hvor fejl har direkte konsekvenser for borgernes udbetalinger, registreringer eller sagsbehandling. Det har formet min tilgang til udviklingsarbejdet: jeg foretrækker gennemtænkt, læsbar kode, grundig fejlfinding helt ned i detaljen og tæt afstemning med både forretningsspecialister og driftsfolk, før noget sættes i produktion.
 
-Offentlig styrelse, systemudvikler (2019 til 2021)
-Arbejdede to år med videreudvikling og fejlretning i CICS og DB2 i forbindelse med lovændringer og nye beregningsregler. Programmerede rettelser, udarbejdede enhedstests og bistod ved produktionssætninger.
+Når tidsfrister er korte, for eksempel op til nye lovikrafttrædelser eller årsskiftekørsler, bidrager jeg med ro, struktur og pragmatisk problemløsning. Jeg siger tydeligt til, hvis et krav rummer skjulte følgevirkninger i eksisterende datastrukturer eller batchkørsler, og jeg kommer altid med konkrete forslag til løsninger. I teamsamarbejdet tager Testkonsulent 057 gerne ansvar for kodegennemgang, oplæring af nyere kolleger og systematisk fejlretning på tværs af komplekse programkæder.
 
-Offentlig forvaltning, systemudvikler (2017 til 2019)
-Startede i 2017 som udvikler i et driftstæt team og kodede fra 2018 løsninger i CICS. Samlet set giver forløbet otte års praktisk kodning i CICS (2018 til 2026), syv år i DB2 (2019 til 2026), fem år i COBOL (2021 til 2026) og fem år i JCL (2021 til 2026).
+Teknisk har jeg opbygget otte års praktisk udviklingserfaring med CICS, syv år med DB2, fem år med COBOL og fem år med JCL. Jeg er vant til at indgå i både klassiske vandfaldsforløb og agile teams, hvor leverancerne skal dokumenteres grundigt og bestå stramme testkrav.
 
-Uddannelse, sprog og sikkerhed
-Videregående teknisk uddannelse samt kurser i Scrum og ITIL. Flydende dansk og engelsk. Ingen sikkerhedsgodkendelse.
+## Samlet erhvervs- og projekthistorik
+
+### Statslig pensions- og udbetalingsstyrelse (offentlig sektor)
+**Senior systemudvikler, fra efteråret 2024 til december 2026**
+
+I denne opgave har jeg indgået i et kerneteam med ansvar for løbende lovtilpasninger, ydeevneforbedringer og fejlretning i styrelsens centrale udbetalingssystem. Baggrunden var en række politiske ændringer i satser og reguleringsregler kombineret med et ønske om mere stabile månedlige udbetalingskørsler. I hverdagen programmerede jeg nye beregningsmoduler og udvidelser i COBOL i tæt samarbejde med styrelsens fagspecialister, og jeg kodede og tilpassede tilhørende onlinetransaktioner i CICS, så sagsbehandlerne kunne kontrollere og korrigere sager uden forsinkelser. Samtidig skrev og optimerede jeg datatilgange og udtræk mod DB2 for at reducere låsningstider i spidsbelastningsperioder, og jeg vedligeholdt og udbyggede natlige afstemnings- og udbetalingsjobs i JCL. En vigtig del af arbejdet bestod desuden i at fejlrette komplekse hændelser i produktion og gennemføre fulde regressionstests inden hver release. Resultatet blev to år med rettidige lovreleaser, nul forsinkede månedsudbetalinger og en mærkbar reduktion i driftskald om natten. Ved overdragelse af nye delområder skrev jeg detaljerede drifts- og fejlfindingsvejledninger til det faste vedligeholdelsesteam. Anvendte teknologier: DB2, CICS, COBOL og JCL.
+
+### Kommunalt it-fællesskab for borger- og skattedata (offentlig sektor)
+**Seniorudvikler, fra 2022 til efteråret 2024**
+
+Hos et større kommunalt it-fællesskab var jeg tilknyttet moderniseringen og den løbende videreudvikling af en fælles platform til behandling af kommunale borgerdata og afregninger. Organisationen oplevede voksende datamængder og et stigende antal driftsfejl i ældre batchkæder, som krævede en struktureret teknisk oprydning. Jeg udviklede ny forretningslogik og refaktorerede fejlbehæftede programmer i COBOL, mens jeg sideløbende programmerede nye skærm- og servicefunktioner i CICS til kommunernes sagsbehandlere. På datasiden skrev jeg nye forespørgsler, optimerede tunge opslag og vedligeholdt datastrukturer i DB2, så svartiderne på de mest benyttede borgeropslag faldt markant. Derudover kodede og vedligeholdt jeg jobstrømme, kontroltrin og genstartsrutiner i JCL, hvilket gjorde den natlige afvikling langt mere robust. Jeg deltog fast i sprintplanlægning, lavede kodegennemgange for kolleger og hjalp testteamet med at opbygge realistiske testdata. Ved afslutningen af kontrakten efterlod jeg et stabiliseret batchforløb med halveret afviklingstid og et opdateret sæt driftsprocedurer. Anvendte teknologier: DB2, CICS, COBOL og JCL.
+
+### Statslig arbejdsmarkedsstyrelse (offentlig sektor)
+**Systemudvikler, fra 2021 til 2022**
+
+I en etårig opgave for en statslig arbejdsmarkedsstyrelse arbejdede jeg med udbygning af den centrale motor til ydelses- og efterreguleringsberegning. En ny lovpakke gjorde det nødvendigt at indføre flere nye satstyper og automatiske kontroltjek på kort tid. Jeg skrev programændringer i COBOL fra bunden ud fra detaljerede forretningsspecifikationer, kodede opdaterede transaktionsforløb i CICS til manuel efterbehandling af afvigelsessager og udviklede dataudtræk samt opdateringsrutiner mod DB2. Jeg opsatte og fejlrettede desuden nye batchjobs i JCL til månedlig indberetning og intern revision. Under testfasen opsporede og fejlrettede jeg en række subtile afrundings- og datoafvigelser, som ellers ville have skabt manuelle efterreguleringer. Leverancen gik i drift til tiden og blev overdraget til styrelsens interne udviklere gennem fælles gennemgange og parprogrammering. Anvendte teknologier: DB2, CICS, COBOL og JCL.
+
+### Offentlig ejendoms- og matrikelmyndighed (offentlig sektor)
+**Systemudvikler, i to år fra 2019 til 2021**
+
+Myndigheden havde brug for ekstra udviklingskapacitet til at håndtere kraftigt øget trafik i sine centrale ejendomsregistre og til at nedbringe fejlraten ved samtidige opdateringer. Jeg udviklede og vedligeholdt onlinetransaktioner i CICS, som betjente både interne sagsbehandlere og tilkoblede offentlige registre, og jeg programmerede tilhørende dataopslag, opdateringsrutiner og ydeevneforbedringer i DB2. En stor del af min hverdag gik med systematisk fejlretning af låsekonflikter og dødlåsninger i databasen samt optimering af transaktioner, der tidligere gav lange ventetider midt på dagen. Jeg skrev desuden automatiserede testscripts til verificering af datakvalitet før idriftsættelse og deltog i tværgående fejlfindingsmøder med driftsleverandøren. Indsatsen medførte stabile svartider under spidsbelastning og færre afbrudte sagsbehandlinger, og Testkonsulent 057 modtog anerkendelse for at bringe to langvarige og komplekse driftsfejl endeligt ud af verden. Anvendte teknologier: DB2 og CICS.
+
+### Regional offentlig forvaltningsenhed (offentlig sektor)
+**Udvikler, fra 2018 til 2019**
+
+Her indgik jeg i et mindre udviklingsteam, der vedligeholdt og udbyggede en regional registrerings- og sagsplatform. Opgaven gik ud på at skabe hurtigere opslag og bedre validering i indtastningsbilleder for administrative medarbejdere. Jeg kodede nye transaktionsmoduler og hjælperutiner i CICS, fejlrettede kendte fejl i eksisterende skærmflow og vedligeholdt produktionsprogrammer i tæt dialog med superbrugerne. Jeg udarbejdede enhedstests for alle ændringer og bistod driftsafdelingen ved releases i weekender. Arbejdet gav mig et solidt fundament inden for transaktionsbehandling, fejlanalyse og struktureret releasehåndtering i offentlige driftsmiljøer. Anvendte teknologier: CICS.
+
+### Statslig statistik- og registerinstitution (offentlig sektor)
+**Udvikler, fra slutningen af 2017 til slutningen af 2018**
+
+Min første ansættelse i den offentlige sektor var i en statslig statistik- og registerinstitution, hvor jeg arbejdede med videreudvikling og vedligeholdelse af interne register- og kontrolrutiner. I hverdagen udviklede jeg mindre valideringsfunktioner, fejlrettede uoverensstemmelser i indkomne datasæt, udførte systematisk funktionstest og vedligeholdt teknisk dokumentation for eksisterende køreplaner. Mod slutningen af ansættelsen deltog jeg i mindre vedligeholdelsesopgaver og fejlretning omkring institutionens CICS-baserede opslagsfunktioner. Perioden lagde grundstenen til min disciplin omkring datakvalitet, revisionsspor og struktureret test i offentlige løsninger.
+
+## Uddannelse, kurser og certificeringer
+
+* **Professionsbachelor i softwareudvikling**, dansk erhvervsakademi (2017)
+* **Scrum Developer og agil leverance i praksis**, internt kursusforløb (2022)
+* **ITIL Foundation**, certificering i drifts- og ændringsstyring (2020)
+* **Kursus i systematisk test, fejlanalyse og kvalitetssikring i offentlige it-projekter** (2019)
+* **Løbende faglig opkvalificering** inden for ydeevneoptimering i DB2 og transaktionssikkerhed i CICS (2021 og 2024)
+
+## Praktiske oplysninger
+
+* **Status:** Aktiv freelancekonsulent, klar til nye opgaver i den offentlige sektor.
+* **Sprog:** Dansk på modersmålsniveau samt engelsk på forhandlings- og arbejdssprogsniveau i både skrift og tale.
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse på nuværende tidspunkt).

@@ -1,18 +1,148 @@
-Testkonsulent 258
-konsulent258@example.com
-+45 00 00 02 58
-Testvej 258, 0000 Testby
+# Testkonsulent 258
+Senior it-projektleder med 15 års erfaring i banksektoren
 
-Udvalgte projekter i banksektoren
+Kontakt: konsulent258@example.com | +45 00 00 02 58 | Testvej 258, 0000 Testby
+Sikkerhedsstatus: Ikke sikkerhedsgodkendt | Sprog: Dansk og engelsk | Status: Aktiv
 
-Projektleder, ledelsesrapportering i bank (2025 til 2026)
-I et år ledte Testkonsulent 258 etableringen af en ny rapporteringsløsning i Power BI for bankens finans- og kreditområde. Konsulenten styrede kravprioritering, leveranceplan, testforløb og udrulning til forretningsbrugere.
+## Ledelsesprofil
 
-Projektleder, kundevendte banktjenester (2021 til 2026)
-Var i fem år ansvarlig for projektledelse, budgetansvar og koordinering på en portefølje af digitale tjenester bygget på Flask. Siden 2022, i alt fire år, styrede konsulenten samtidig modernisering og datakvalitetsspor omkring MySQL. Fra 2024 til 2026, svarende til to år, ledte Testkonsulent 258 desuden en opgradering og leverandørovertagelse af forretningskritiske komponenter i Java.
+Testkonsulent 258 er en erfaren projektleder med 15 års sammenhængende baggrund i danske og nordiske banker, sparekasser og realkreditinstitutioner. Kernekompetencen ligger i at styre komplekse forandrings- og it-projekter fra første forretningsmæssige afklaring til stabil drift, ofte under stramme regulatoriske krav, mange interessenter og faste frister fra ledelse og myndigheder.
 
-Projektleder, kerneprocesser i bankbranchen (2011 til 2021)
-Gennem ti år styrede konsulenten større forretnings- og IT-projekter i banksektoren med fokus på myndighedskrav, procesændringer og stabil idriftsættelse.
+Stilen som projektleder er struktureret, tilstedeværende og ærlig. Når der opstår forsinkelser, uklare krav eller interessekonflikter mellem forretning og it, bliver de bragt frem i lyset tidligt sammen med konkrete handlemuligheder. Testkonsulent 258 er vant til at have det samlede budget-, tids- og leveranceansvar, facilitere styregruppemøder på direktionsniveau og samtidig holde tæt kontakt til de teams, der udfører det daglige arbejde.
 
-Profil, metoder og formelle forhold
-Testkonsulent 258 har samlet femten års erfaring som IT-projektleder i bankbranchen fra 2011 til 2026, herunder et etårigt specialspor som projektleder for en Power BI-leverance i banksektoren. Certificeret i PRINCE2, ITIL og Scrum. Taler og skriver dansk og engelsk flydende. Ikke sikkerhedsgodkendt.
+Gennem de seneste år har projektporteføljen omfattet både klassiske forretningsdrevne bankprojekter og tekniske platformsløft, herunder ledelse af projekter bygget omkring Flask (5 år), MySQL (4 år), Java (2 år) og senest Power BI (1 år). Fælles for alle opgaver er fokus på forretningsværdi, forankring hos bankens rådgivere og kontrolleret overdragelse til drift.
+
+## Overblik over erfaring og styringsområder
+
+Projektledelse i banksektoren: 15 år (december 2011 til december 2026).
+Ledelsesdiscipliner: Projekt- og programstyring, budget- og ressourceansvar, styregrupperapportering, leverandørstyring, risikostyring, gevinstrealisering, testkoordinering, forandringsledelse og driftsoverdragelse.
+Teknisk projekterfaring (som projektleder): Flask (5 år), MySQL (4 år), Java (2 år), Power BI (1 år).
+Bankdomæner: Detailbank, erhvervsbank, kreditvurdering, realkredit, hvidvask og kundekendskab, ledelsesrapportering, filialsammenlægninger og rådgiverplatforme.
+Metoder og certificeringer: PRINCE2 Practitioner, SAFe Agilist, Scrum og ITIL Foundation.
+
+## Projektportefølje i banksektoren
+
+### Større dansk detailbank (Bank)
+Januar 2026 til december 2026 | Senior projektleder
+
+Forretningsmæssig baggrund: Bankens ledelse ønskede et ensartet og opdateret beslutningsgrundlag på tværs af privat- og erhvervsfilialer, herunder daglig opfølgning på udlånsvækst, kundetilfredshed, sagspukler og risikonøgletal. De hidtidige manuelle opgørelser tog flere dage at samle og gav forskellige tal på tværs af afdelinger.
+
+Ledelsesansvar og dagligt arbejde:
+- Ledte hele projektet fra kravspecifikation og datakvalitetsafklaring til udrulning i samtlige filialområder.
+- Havde budgetansvar og styrede ressourcer på tværs af forretningsanalytikere, datarådgivere og it-leverancehold.
+- Koordinerede opbygningen af bankens nye ledelsesrapporter i Power BI samt datagrundlaget i MySQL med tydelige godkendelsesporte for datavalidering.
+- Styrede styregruppemøder med bankens finans- og detaildirektion og sikrede fælles definitioner af nøgletal på tværs af forretningsområder.
+- Planlagde og koordinerede undervisning af filialdirektører og afdelingsledere, så rapporterne blev en fast del af de ugentlige driftsmøder.
+- Håndterede risici omkring adgangsrettigheder og intern revision, så løsningen bestod bankens kontrolkrav uden anmærkninger.
+
+Resultat: Ledelsen fik dagligt opdaterede og ensartede nøgletal, og den manuelle rapporteringsbyrde i økonomi- og stabsfunktionerne blev nedbragt markant.
+Teknologier i projektet: Power BI, MySQL.
+
+### Nordisk erhvervs- og investeringsbank (Bank)
+Januar 2024 til december 2025 | It-projektleder
+
+Forretningsmæssig baggrund: Banken skulle modernisere sin interne kreditvurderings- og sagsportal for erhvervsrådgivere i Danmark og Norden for at forkorte behandlingstiden på komplekse erhvervsengagementer og skabe bedre sporbarhed over for intern revision.
+
+Ledelsesansvar og dagligt arbejde:
+- Var ansvarlig for den samlede leveranceplan, økonomi og fremdrift for et tværfagligt projekt på 18 deltagere fordelt på to lande.
+- Ledte koordineringen mellem kreditafdelingen, risikostyring, jura og de tekniske teams, der leverede den nye sagsportal baseret på Flask og MySQL.
+- Styrede eksterne underleverandører på klare milepæle, acceptkriterier og løbende kvalitetsopfølgning.
+- Faciliterede ugentlige prioriteringsmøder med forretningsejere for at balancere lovpligtige krav mod rådgivernes ønsker til arbejdsgange.
+- Koordinerede brugeraccepttest med repræsentanter fra erhvervscentrene og styrede fejlrettelsesforløbet frem mod produktionssætning.
+- Sikrede struktureret overdragelse til bankens drifts- og supportorganisation med klare aftaler om beredskab og opfølgning.
+
+Resultat: Sagsportalen blev taget i brug efter planen og inden for budgettet, og banken reducerede den gennemsnitlige gennemløbstid for erhvervskreditsager med næsten en tredjedel.
+Teknologier i projektet: Flask, MySQL.
+
+### Regional dansk sparekasse (Bank)
+Januar 2022 til december 2023 | Projektleder
+
+Forretningsmæssig baggrund: Sparekassen ønskede at udskifte en række ældre interne værktøjer med en samlet rådgiverplatform, der gav et bedre overblik over kundemøder, opfølgninger og produktanbefalinger i både filialer og kundeservice.
+
+Ledelsesansvar og dagligt arbejde:
+- Ledte projektets planlægning, risikostyring og løbende budgetopfølgning gennem hele toårsforløbet.
+- Koordinerede samarbejdet mellem interne it-folk og ekstern leverandør i leverancen af en løsning baseret på Java og Flask.
+- Styrede afklaringen af forretningsprocesser med rådgivere og kundeservicemedarbejdere for at sikre høj anvendelighed i hverdagen.
+- Havde ansvaret for udrulningsplanen på tværs af sparekassens afdelinger, herunder pilotdrift i tre udvalgte filialer før fuld ibrugtagning.
+- Rapporterede fremdrift, risici og økonomisk status til sparekassens direktion hver måned.
+- Ledte implementeringsforløbet med superbrugeruddannelse og opfølgning på faktisk ibrugtagning efter lancering.
+
+Resultat: Sparekassen samlede kundedialogen på én platform, hvilket gav færre fejl i kundeopfølgningen og kortere oplæringstid for nye rådgivere.
+Teknologier i projektet: Java, Flask.
+
+### Landsdækkende realkredit- og bankkoncern (Bank)
+Januar 2021 til december 2021 | Projektleder
+
+Forretningsmæssig baggrund: Koncernen oplevede høj aktivitet på boligmarkedet og havde behov for en mere effektiv digital indsamling og behandling af kundedokumenter i forbindelse med boliglån og omlægninger.
+
+Ledelsesansvar og dagligt arbejde:
+- Var ansvarlig for fremdrift, leverancekvalitet og koordinering af projektets delstrømme for forretning, it og kundekommunikation.
+- Styrede udviklings- og testforløbet for den nye dokument- og sagsløsning opbygget med Flask og MySQL.
+- Koordinerede tæt med bankens compliance- og sikkerhedsafdeling for at sikre overholdelse af regler for behandling af følsomme kundeoplysninger.
+- Planlagde og gennemførte en trinvis udrulning uden afbrydelse af den løbende sagsbehandling under en travl omlægningsbølge.
+- Håndterede eskaleringer og afhængigheder til koncernens øvrige digitaliseringsinitiativer.
+
+Resultat: Sagsbehandlerne brugte markant mindre tid på at rykke kunder for manglende bilag, og kundernes oplevede ventetid fra ansøgning til lånetilbud blev kortere.
+Teknologier i projektet: Flask, MySQL.
+
+### Fælles finansiel bankcentral (Bank)
+Januar 2018 til december 2020 | Program- og projektleder
+
+Forretningsmæssig baggrund: Bankcentralen skulle gennemføre et omfattende treårigt program for at styrke medlemsbankernes processer omkring kundekendskab, hvidvaskforebyggelse og lovpligtig indberetning til myndigheder.
+
+Ledelsesansvar og dagligt arbejde:
+- Ledte flere sammenhængende delprojekter på tværs af en række tilsluttede danske pengeinstitutter med forskellig størrelse og modenhed.
+- Havde budgetansvar for delprogrammet og styrede kapacitet, milepæle og afhængigheder mellem juridiske specialister, forretningsudviklere og driftsansvarlige.
+- Koordinerede høringsrunder og forankring hos pengeinstitutternes complianceansvarlige for at sikre fælles løsninger, der kunne anvendes bredt.
+- Styrede forberedelsen af brugervejledninger, kontrolprocedurer og revisionsspor forud for myndighedsfrister.
+- Etablerede en struktureret risikolog og håndterede løbende ændringer i lovkrav uden at miste overblikket over tidsplanen.
+
+Resultat: Samtlige tilsluttede pengeinstitutter kom i mål før de lovbestemte frister og fik ensartede, dokumenterbare arbejdsgange til løbende kundekontrol.
+
+### Mellemstor dansk erhvervsbank (Bank)
+Januar 2015 til december 2017 | Projektleder
+
+Forretningsmæssig baggrund: Efter en strategisk sammenlægning af flere regionale filialer og opkøb af en mindre kundeportefølje skulle banken ensarte sine forretningsgange, kundekonverteringer og interne godkendelsesveje.
+
+Ledelsesansvar og dagligt arbejde:
+- Ledte projektet for sammenlægning af filialstrukturer, overflytning af kundeengagementer og harmonisering af forretningsprocesser.
+- Koordinerede indsatsen mellem filialledelse, kreditkontor, kundeservice, markedsføring og eksterne samarbejdspartnere.
+- Styrede tidsplaner for kundekommunikation, datakontrol og gennemførelse af konverteringsweekender med stramme drejebøger.
+- Havde ansvaret for opfølgning efter overflytning, så eventuelle fejl i kontoforhold og aftaler blev løst hurtigt og kontrolleret.
+- Rapporterede ugentligt til bankens fusionsstyregruppe og sikrede stram styring af budget og bemanding.
+
+Resultat: Overflytningen af kunder og sammenlægningen af afdelinger blev gennemført uden væsentlige driftsforstyrrelser og med høj kundetilfredshed i de efterfølgende målinger.
+
+### Dansk detail- og privatbank (Bank)
+December 2011 til december 2014 | Projektleder og delprojektleder
+
+Forretningsmæssig baggrund: Banken gennemførte et flerårigt forandringsprogram med fokus på nye rådgivningskoncepter for privatkunder, bedre tidsstyring i filialerne og mere ensartet opfølgning på kundemøder.
+
+Ledelsesansvar og dagligt arbejde:
+- Var ansvarlig for planlægning og gennemførelse af en række delprojekter rettet mod bankens rådgivere og kundecenter.
+- Koordinerede workshops med filialmedarbejdere for at afdække flaskehalse i det daglige kundearbejde.
+- Styrede pilotforløb, evalueringer og tilpasninger før landsdækkende udrulning i bankens filialnet.
+- Udarbejdede ledelsesrapporter, gevinstopfølgning og undervisningsplaner til afdelingsledere.
+- Bidrog til bankens projektkontor med ensartede skabeloner til risiko- og interessentstyring.
+
+Resultat: Banken fik indført et ensartet rådgivningsforløb på tværs af landet og øgede antallet af planlagte opfølgningsmøder med eksisterende kunder.
+
+## Uddannelse, certificeringer og fakta
+
+Uddannelse:
+- Cand.merc. i finansiering og ledelse, Dansk Universitet (2009 til 2011)
+- HA almen erhvervsøkonomi, Dansk Universitet (2006 til 2009)
+
+Certificeringer og kurser:
+- PRINCE2 Practitioner
+- SAFe Agilist (Leading SAFe)
+- Scrum Master certificering
+- ITIL Foundation
+- Kursus i forandringsledelse og interessenthåndtering i finansielle virksomheder
+
+Sprog:
+- Dansk på modersmålsniveau i skrift og tale
+- Engelsk på forhandlingsniveau i skrift og tale, herunder ledelse af nordiske og internationale projektgrupper
+
+Sikkerhedsgodkendelse:
+- Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

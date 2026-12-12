@@ -1,13 +1,187 @@
-Testkonsulent 274
-Testvej 274, 0000 Testby | Telefon: +45 00 00 02 74 | Mail: konsulent274@example.com
+CURRICULUM VITAE
 
-Testkonsulent 274 har i fjorten år, fra 2012 til 2026, virket som enterprise- og løsningsarkitekt i banksektoren. Gennem hele karrieren har fokus været på at tegne langtidsholdbare målbilleder, fastlægge arkitekturprincipper og sikre høj driftsstabilitet i en stærkt reguleret finansiel virkelighed. Konsulenten rådgiver både direktion, programledelse og tekniske teams og har stor rutine i at skabe sammenhæng mellem forretningsstrategi og tekniske valg.
+Navn: Testkonsulent 274
+E-mail: konsulent274@example.com
+Telefon: +45 00 00 02 74
+Adresse: Testvej 274, 0000 Testby
+Rolle: Senior it-arkitekt og cloud-arkitekt
+Branchefokus: Bank og finans (14 år)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål, flydende i skrift og tale)
 
-Allerede fra 2012 og frem til 2026, i alt fjorten år, har konsulenten været arkitekt for bankens skymiljøer og designet løsninger på Azure. Fra 2014 til 2026, i tolv år, har vedkommende fastlagt arkitekturstandarder og modulstrukturer for infrastrukturdesign med Terraform, så nye banktjenester kan etableres ensartet og revisionssikkert. Siden 2015, gennem elleve år, har Testkonsulent 274 derudover tegnet løsninger på AWS samt udarbejdet den overordnede arkitektur for afviklingsplatforme baseret på Kubernetes.
+## Faglig profil og arbejdsform
 
-Ud over det tekniske designarbejde har konsulenten bidraget til arkitekturråd, leverandørvurderinger og metodeudvikling efter TOGAF, SAFe og ITIL. Uddannet cand.scient. i datalogi med certificering i TOGAF.
+Testkonsulent 274 har 14 års sammenhængende erfaring som arkitekt i den danske og nordiske banksektor. Gennem hele karrieren har fokus ligget på at designe holdbare, sporbare og skalerbare cloud- og infrastrukturarkitekturer, der kan bære forretningskritiske bankløsninger under strenge lovkrav og tilsynsmæssige rammer. Arbejdet handler om at koble forretningsstrategi, risikostyring og tekniske muligheder sammen i klare målbilleder, som udviklings- og driftsteams reelt kan bygge efter.
 
-Overblik over centrale forhold
-- Primære arkitekturområder: Azure (14 år), Terraform (12 år), AWS (11 år) og Kubernetes (11 år) i bankbranchen.
-- Arbejdssprog: Dansk i skrift og tale.
-- Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+I dagligdagen er hovedarbejdet arkitekturdesign: at tegne løsninger, fastlægge arkitekturprincipper, vurdere tekniske kompromiser, definere integrations- og sikkerhedsmønstre samt sikre sammenhæng på tværs af organisationens systemlandskab. Testkonsulent 274 skriver ikke selv produktionskode og fungerer ikke som projektleder, men samarbejder tæt med både projektledere, forretningsejere og tekniske teams. Som en fast del af de større programmer har konsulenten jævnligt deltaget i styregruppemøder, hvor arkitekturvalg, afhængigheder, teknisk gæld og risikobilleder er blevet præsenteret for ledelsen som grundlag for beslutninger.
+
+Samarbejdsformen er lyttende, struktureret og tydelig. Komplekse sammenhænge bliver gjort forståelige for både direktion, risikoafdelinger og tekniske specialister, og der lægges stor vægt på at skabe fælles ejerskab i de teams, der skal realisere arkitekturen.
+
+## Arkitekturkompetencer og nøgletal
+
+* Samlet erfaring som arkitekt i banksektoren: 14 år (2013 til 2026)
+* Azure: 14 år (2013 til 2026), løsnings- og cloud-arkitektur
+* Terraform: 12 år (2015 til 2026), arkitektur og standarder for infrastruktur som kode
+* Kubernetes: 11 år (2016 til 2026), container- og platformsarkitektur
+* AWS: 11 år (2016 til 2026), multi-cloud- og løsningsarkitektur
+* Styrings- og beslutningsfora: Deltaget i styregruppemøder, arkitekturråd og tekniske gennemgange
+
+## Udvalgte kundeopgaver i bank- og finanssektoren
+
+### 2025 til 2026: Nordisk finanskoncern (Bank)
+Rolle: Ledende cloud- og løsningsarkitekt (januar 2025 til december 2026)
+
+Baggrund og ramme:
+Koncernen stod over for en omfattende konsolidering af sine digitale kundekanaler og betalingsplatforme på tværs af flere forretningsenheder med skærpede krav til driftssikkerhed, beredskab og dokumenteret leverandøruafhængighed.
+
+Arkitektur og designansvar:
+* Designede det overordnede målbillede for en fælles multi-cloud-platform baseret på Azure og AWS med klare principper for placering af forretningskritiske tjenester.
+* Fastlagde en fælles platformsarkitektur i Kubernetes, så udviklingsteams på tværs af koncernen fik ensartede rammer for drift, sikkerhed og isolation.
+* Tegnede løsningen for styring og opdeling af infrastruktur som kode i Terraform, herunder modulstruktur, godkendelseskontrol og revisionsspor.
+* Udarbejdede beslutningsoplæg om beredskabsniveauer, krydsregional opdeling og afkobling mellem kundekanaler og kernebank.
+* Deltog i styregruppemøder hver måned for at fremlægge arkitekturmæssige risici, tidsmæssige konsekvenser af tekniske valg og fremdrift mod målbilledet.
+* Gennemførte arkitekturgennemgange med leveranceteams for at sikre, at den faktiske implementering fulgte de vedtagne designprincipper.
+
+Effekt og leverancer:
+Koncernen fik et godkendt og sporbart arkitekturfundament, som bestod intern revision uden anmærkninger og reducerede tiden til arkitekturgodkendelse af nye initiativer fra måneder til få uger.
+
+Teknologigrundlag: Azure, AWS, Kubernetes, Terraform.
+
+### 2023 til 2024: Større dansk detailbank (Bank)
+Rolle: Løsningsarkitekt (januar 2023 til december 2024)
+
+Baggrund og ramme:
+Detailbanken gennemførte en modernisering af sine rådgivnings- og boligfinansieringsløsninger for at erstatte ældre sammenkoblede komponenter med en mere fleksibel og modstandsdygtig arkitektur.
+
+Arkitektur og designansvar:
+* Var arkitekt for delingen af eksisterende forretningsfunktioner i tydeligt afgrænsede domæner og tegnede løsningen for deres placering i Azure og AWS.
+* Designede en skalerbar containerarkitektur i Kubernetes med klare krav til netværksadskillelse, tilgængelighed og sporbar logning.
+* Fastlagde retningslinjer og referencearkitektur for ensartet infrastrukturstyring med Terraform på tværs af seks udviklingsteams.
+* Udarbejdede løsningsbeskrivelser og konsekvensanalyser til bankens interne arkitekturråd og informationssikkerhedsafdeling.
+* Deltog i styregruppemøder sammen med programledelsen for at afstemme arkitekturafhængigheder og prioritering af tekniske fundamentopgaver.
+
+Effekt og leverancer:
+Moderniseringsprogrammet leverede de første fire forretningsdomæner efter det nye målbillede, og banken opnåede ensartede sikkerheds- og driftskrav på tværs af hele løsningsområdet.
+
+Teknologigrundlag: Azure, AWS, Kubernetes, Terraform.
+
+### 2021 til 2022: Dansk realkreditinstitut (Bank)
+Rolle: Cloud-arkitekt (januar 2021 til december 2022)
+
+Baggrund og ramme:
+Realkreditinstituttet ønskede at flytte udvalgte beregnings- og kundevendte løsninger til en moderne cloud-platform, der kunne håndtere spidsbelastninger ved rentetilpasninger og konverteringsbølger.
+
+Arkitektur og designansvar:
+* Designede den samlede cloud-arkitektur på Azure og AWS med fokus på kontrolleret skalering under sæsonbetonede spidsbelastninger.
+* Tegnede løsningen for klyngeopdeling og ressourceafgrænsning i Kubernetes, så kritiske beregninger ikke kunne påvirkes af øvrige tjenester.
+* Fastlagde standarder for gentagelig miljøopbygning og ændringskontrol i Terraform for udviklings-, test- og produktionsmiljøer.
+* Afholdt arbejdsseminarer med forretningsansvarlige, risikoeksperter og driftsfolk for at oversætte regulatoriske krav til konkrete arkitekturkrav.
+* Deltog i styregruppemøder i forbindelse med milepælsgodkendelser og præsenterede arkitekturvurderinger af leverandør- og driftsmodeller.
+
+Effekt og leverancer:
+Løsningen håndterede en stor konverteringsbølge med fuld stabilitet, og instituttet fik et genanvendeligt designgrundlag for fremtidige cloud-initiativer.
+
+Teknologigrundlag: Azure, AWS, Kubernetes, Terraform.
+
+### 2019 til 2020: Nordisk investeringsbank (Bank)
+Rolle: Arkitekt (januar 2019 til december 2020)
+
+Baggrund og ramme:
+Investeringsbanken havde behov for en mere sammenhængende og kontrollerbar platform til sine interne risikoberegninger og rapporteringsløsninger, hvor sporbarhed og adgangskontrol var afgørende.
+
+Arkitektur og designansvar:
+* Var arkitekt for platformsdesignet på tværs af Azure og AWS med stram adskillelse mellem fortrolige beregningsmiljøer og øvrige systemer.
+* Designede klyngestruktur og driftsmodel i Kubernetes med tydelig opdeling af ansvar mellem platformsteam og applikationsteams.
+* Fastlagde en struktureret skabelonarkitektur i Terraform, som gjorde det muligt at dokumentere alle miljøændringer til intern og ekstern kontrol.
+* Udarbejdede tekniske designspecifikationer og fulgte op gennem løbende designgennemgange med bankens udviklingsafdeling.
+* Deltog i styregruppemøder vedrørende godkendelse af sikkerhedsarkitektur og planlægning af overgangen fra gamle miljøer.
+
+Effekt og leverancer:
+Banken nedbragte gennemløbstiden for oprettelse af godkendte beregningsmiljøer markant og styrkede dokumentationen over for finansielle tilsynsmyndigheder.
+
+Teknologigrundlag: Azure, AWS, Kubernetes, Terraform.
+
+### 2017 til 2018: Dansk erhvervsbank (Bank)
+Rolle: Løsningsarkitekt (januar 2017 til december 2018)
+
+Baggrund og ramme:
+Erhvervsbanken lancerede en ny digital selvbetjeningsportal for mellemstore og store erhvervskunder og havde brug for en robust arkitektur, der kunne binde eksisterende kernefunktioner sammen med nye digitale tjenester.
+
+Arkitektur og designansvar:
+* Designede løsningsarkitekturen for erhvervsportalen med tjenester fordelt på Azure og AWS i overensstemmelse med bankens risikopolitik.
+* Tegnede afviklingsarkitekturen i Kubernetes med fokus på kontrollerede frigivelser og hurtig gendannelse ved fejl.
+* Fastlagde principper for opbygning og versionering af infrastrukturbeskrivelser i Terraform på tværs af projektets miljøer.
+* Koordinerede arkitekturafklaringer mellem sikkerhedsteam, netværksansvarlige og forretningsrepræsentanter.
+
+Effekt og leverancer:
+Portalen blev idriftsat til den planlagte termin og dannede reference for bankens efterfølgende digitale kundeprojekter.
+
+Teknologigrundlag: Azure, AWS, Kubernetes, Terraform.
+
+### 2016: Landsdækkende sparekasse (Bank)
+Rolle: Arkitekt (januar 2016 til december 2016)
+
+Baggrund og ramme:
+Sparekassen etablerede sit første samlede fundament for containerbaserede løsninger og kontrolleret brug af to skyleverandører i samspil med bankens eksisterende datacenter.
+
+Arkitektur og designansvar:
+* Designede grundarkitekturen for sparekassens anvendelse af Azure og AWS, herunder adgangsstyring, netværkszoner og opdeling af konti.
+* Tegnede den første referencearkitektur for kørsel af tjenester i Kubernetes i sparekassens regulerede miljø.
+* Fastlagde principper og navngivningsstandarder for infrastrukturdefinitioner i Terraform.
+* Udarbejdede beslutningsgrundlag for ledelsen om valg af driftsmodel og kompetenceopbygning.
+
+Effekt og leverancer:
+Sparekassen fik en gennemarbejdet referencearkitektur, som gjorde det muligt at igangsætte de første produktionsnære pilotprojekter sikkert og kontrolleret.
+
+Teknologigrundlag: Azure, AWS, Kubernetes, Terraform.
+
+### 2015: Regional pengeinstitutsammenslutning (Bank)
+Rolle: It-arkitekt (januar 2015 til december 2015)
+
+Baggrund og ramme:
+Sammenslutningen skulle modernisere sine delte rådgiver- og kundeserviceløsninger og ønskede større ensartethed i måden, hvorpå skymiljøer blev designet og dokumenteret.
+
+Arkitektur og designansvar:
+* Var arkitekt for udformningen af de nye skymiljøer i Azure med fokus på dataseparation mellem de tilknyttede pengeinstitutter.
+* Fastlagde et fælles designmønster for deklarativ infrastrukturstyring ved hjælp af Terraform.
+* Udarbejdede arkitekturdokumentation, sikkerhedsvurderinger og overgangsplaner i samarbejde med sammenslutningens driftschefer.
+* Gennemførte workshops med tekniske nøglepersoner for at forankre de nye arkitekturprincipper.
+
+Effekt og leverancer:
+Testkonsulent 274 sikrede en ensartet miljøstruktur på tværs af de deltagende institutter og reducerede risikoen for fejlkonfiguration ved nye leverancer.
+
+Teknologigrundlag: Azure, Terraform.
+
+### 2013 til 2014: Dansk forretningsbank (Bank)
+Rolle: It-arkitekt (januar 2013 til december 2014)
+
+Baggrund og ramme:
+Forretningsbanken tog sine første strukturerede skridt mod skymiljøer for interne analyseværktøjer og udvalgte kundevendte oplysningstjenester og havde behov for en arkitekt til at sætte rammerne.
+
+Arkitektur og designansvar:
+* Designede bankens første referencearkitektur for anvendelse af Azure inden for gældende regler for databeskyttelse og outsourcing i finanssektoren.
+* Tegnede integrationsmønstre og sikkerhedsgrænser mellem bankens eksisterende systemer og de nye løsninger i Azure.
+* Fastlagde krav til logning, nøglehåndtering, adgangsmodeller og driftsansvar i samarbejde med bankens juridiske og sikkerhedsmæssige rådgivere.
+* Præsenterede målbillede og risikovurdering for ledelsen som grundlag for godkendelse af de første produktionsløsninger.
+
+Effekt og leverancer:
+Banken fik et solidt og godkendt arkitekturfundament, som gjorde det muligt at tage Azure i brug kontrolleret og med fuld gennemsigtighed.
+
+Teknologigrundlag: Azure.
+
+## Formel uddannelse, metodecertificeringer og kurser
+
+Uddannelse:
+* Cand.scient. i datalogi, dansk universitet (afsluttet 2012)
+
+Metodecertificeringer og efteruddannelse:
+* TOGAF 9 Certified (2017)
+* SAFe for Architects (2021)
+* ITIL 4 Foundation (2020)
+* PRINCE2 Foundation (2016)
+* Efteruddannelse i finansiel regulering, operationel robusthed og it-risikostyring (2024)
+
+## Sprog og sikkerhedsgodkendelse
+
+* Sprog: Dansk (modersmål, flydende i både skrift og tale).
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

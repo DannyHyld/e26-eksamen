@@ -1,23 +1,200 @@
-Testkonsulent 128
-Mail: konsulent128@example.com | Tlf.: +45 00 00 01 28 | Testvej 128, 0000 Testby
+CURRICULUM VITAE: TESTKONSULENT 128
 
-TEKNISK PROFIL
-Testkonsulent 128 er en praktisk orienteret cloud-ingeniør med 14 års erfaring i medicinalbranchen fra 2012 til 2026. Gennem hele karrieren har fokus været på selv at udvikle, kode, automatisere og fejlrette driftsstabile skyplatforme, der opfylder kravene i regulerede pharma-miljøer.
+Kontaktdata
+Navn: Testkonsulent 128
+Mail: konsulent128@example.com
+Telefon: +45 00 00 01 28
+Adresse: Testvej 128, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
 
-TEKNOLOGIOVERSIGT
-Kubernetes: 14 års praktisk udviklings- og driftserfaring (2012 til 2026)
-Azure: 14 års erfaring med kodning og opsætning af skymiljøer (2012 til 2026)
-Terraform: 12 års erfaring med at skrive og vedligeholde infrastruktur som kode (siden 2014)
-AWS: 11 års erfaring med implementering og vedligeholdelse (siden 2015)
+------------------------------------------------------------------------
+1. PERSONLIG OG FAGLIG PROFIL
+------------------------------------------------------------------------
 
-UDVALGTE OPGAVER I PHARMA
-International medicinalvirksomhed (2018 til 2026)
-Skrev og vedligeholdt genanvendelige moduler i Terraform til opbygning af isolerede produktions- og testmiljøer på tværs af både Azure og AWS. Testkonsulent 128 kodede desuden opsætning, skalering og fejlrettelse af klynger i Kubernetes, så forsknings- og produktionsteams kunne udrulle applikationer sikkert og hurtigt.
+Testkonsulent 128 er en erfaren og praktisk orienteret cloud-ingeniør med 14 års sammenhængende erfaring fra 2013 til december 2026 udelukkende inden for medicinal-, biotek- og life science-branchen. Han har gennem hele sin karriere arbejdet tæt på produktions-, kvalitets- og forskningsmiljøer, hvor sporbarhed, valideringskrav og høj oppetid ikke er til forhandling.
 
-Biotek- og pharmavirksomhed (2012 til 2018)
-Udviklede og vedligeholdt skymiljøer i Azure og containerorkestrering i Kubernetes fra 2012. Fra 2014 programmerede konsulenten skabeloner i Terraform til automatiseret miljøetablering, og fra 2015 udvidede vedkommende platformen med produktionsmiljøer i AWS.
+Han er en udviklingsorienteret specialist, der trives bedst helt nede i koden, i konfigurationerne og i den daglige fejlfinding. I samarbejdet er han ligefrem, grundig og hjælpsom. Han tager ansvar for, at løsningerne ikke blot kører ved aflevering, men også er nemme at vedligeholde, teste og dokumentere for de faste teams bagefter. Når produktionskritiske systemer eller kliniske miljøer rammes af fejl, arbejder Testkonsulent 128 systematisk, holder relevante interessenter opdateret i et klart sprog og sikrer, at den grundlæggende årsag bliver rettet, ikke blot symptomet. Han har arbejdet i både danske og internationale teams med dansk og engelsk som daglige arbejdssprog.
 
-METODER, SPROG OG SIKKERHEDSGODKENDELSE
-Erfaring med Scrum, SAFe og ITIL samt samarbejde i internationale teams.
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+------------------------------------------------------------------------
+2. TEKNISK ERFARINGSOVERSIGT
+------------------------------------------------------------------------
+
+Rolle:
+- Cloud-ingeniør i medicinal- og pharma-branchen: 14 år (2013 til december 2026)
+
+Teknologier (praktisk udvikling, kodning, drift og fejlretning):
+- Kubernetes: 14 år (2013 til december 2026)
+- Azure: 14 år (2013 til december 2026)
+- Terraform: 12 år (2015 til december 2026)
+- AWS: 11 år (2016 til december 2026)
+
+Arbejdsform:
+- Håndværksmæssig udvikling og vedligeholdelse af infrastruktur som kode, containerplatforme, skymiljøer, opgraderinger og løbende fejlretning i regulerede pharma-miljøer.
+
+------------------------------------------------------------------------
+3. KUNDEPROJEKTER OG ANSÆTTELSER
+------------------------------------------------------------------------
+
+PROJEKT 1: International medicinalvirksomhed med global produktion
+Branche: Pharma (medicinalindustri)
+Periode: Siden foråret 2024 til december 2026
+Rolle: Senior cloud-ingeniør
+
+Forretningsbaggrund:
+Virksomheden driver produktionsanlæg og kvalitetslaboratorier på tværs af flere kontinenter og havde behov for at samle og standardisere driften af sine validerede forretningsapplikationer på to primære skyplatforme med streng ændringskontrol.
+
+Udført arbejde:
+- Udviklede og vedligeholdt produktions- og testklynger i Kubernetes til applikationer inden for kvalitetskontrol og produktionsplanlægning.
+- Skrev genanvendelige, testbare infrastrukturmoduler i Terraform til oprettelse af netværk, rettighedsgrænser og regnekapacitet i både Azure og AWS.
+- Programmerede automatiserede udrulningsmønstre og opgraderingsforløb, så sikkerhedsrettelser kunne rulles ud uden nedetid for globale brugere.
+- Fejlrettede komplekse driftsproblemer omkring klyngeskalering, netværksforbindelser og ressourceforbrug mellem Azure og AWS.
+- Vedligeholdt dokumentation til intern kvalitetsrevision og deltog i tekniske gennemgange på engelsk med internationale produktteams.
+
+Resultat og overdragelse:
+Tiden til at oprette nye validerede applikationsmiljøer blev forkortet fra flere uger til få dage, og driftsstabiliteten på tværs af klyngerne steg markant. Løsningerne blev løbende overdraget til virksomhedens globale platformsteam.
+Anvendt teknologi: Kubernetes, Azure, AWS, Terraform.
+
+------------------------------------------------------------------------
+
+PROJEKT 2: Nordisk biotekvirksomhed inden for klinisk forskning
+Branche: Pharma (biotek og kliniske studier)
+Periode: 2022 til foråret 2024
+Rolle: Cloud-ingeniør
+
+Forretningsbaggrund:
+Biotekvirksomheden udvidede antallet af kliniske studier og havde brug for stabile, reproducerbare skymiljøer til databehandling og forskningsapplikationer med skarp adskillelse mellem studier og lande.
+
+Udført arbejde:
+- Skrev komplette miljøskabeloner i Terraform, så nye studiemiljøer kunne oprettes ensartet og fuldt sporbart i AWS og Azure.
+- Udviklede opsætning og konfiguration af isolerede navnerum og driftsregler i Kubernetes til forskningsholdenes applikationer.
+- Vedligeholdt løbende opgraderinger af klynger og underliggende skymiljøer i både Azure og AWS efter faste vedligeholdelsesplaner.
+- Fejlrettede fejlslagne miljøopdateringer, kapacitetsflaskehalse og adgangsfejl tæt sammen med virksomhedens forskningsstøtte.
+- Programmerede oprydnings- og optimeringsrutiner, som holdt omkostningerne nede, når midlertidige beregningsmiljøer ikke længere var i brug.
+
+Resultat og overdragelse:
+Virksomheden fik fuld ensartethed på tværs af sine kliniske studiemiljøer og reducerede sine løbende skyomkostninger mærkbart. Alle moduler og driftsvejledninger blev overdraget til det interne it-team.
+Anvendt teknologi: Kubernetes, Azure, AWS, Terraform.
+
+------------------------------------------------------------------------
+
+PROJEKT 3: Europæisk lægemiddelproducent
+Branche: Pharma (lægemiddelproduktion)
+Periode: 2020 til 2022
+Rolle: Cloud-ingeniør
+
+Forretningsbaggrund:
+Producenten gennemførte et toårigt moderniseringsprogram, hvor ældre interne applikationer til forsyningskæde og kvalitetsstyring blev flyttet til skyen for at øge robustheden og lette internationale udvidelser.
+
+Udført arbejde:
+- Udviklede fundamentet for produktions- og kvalitetssikringsmiljøer i både Azure og AWS ved hjælp af modulær kode i Terraform.
+- Programmerede og tilpassede driftskonfigurationer i Kubernetes til applikationer med krav om høj tilgængelighed og kontrolleret genoprettelse.
+- Vedligeholdt fælles basismoduler og gennemgik kodeændringer fra kolleger for at sikre ensartet kvalitet og sporbarhed.
+- Fejlrettede driftsafbrydelser og fejl i miljøopsætningen under flytningen af centrale forsyningsapplikationer.
+- Samarbejdede tæt med kvalitets- og valideringsspecialister på engelsk om dokumentation af ændringer før produktionssætning.
+
+Resultat og overdragelse:
+Over tolv forretningsapplikationer blev flyttet stabilt til den nye platform inden for tidsplanen, og interne medarbejdere blev oplært til at overtage den daglige vedligeholdelse.
+Anvendt teknologi: Kubernetes, Azure, AWS, Terraform.
+
+------------------------------------------------------------------------
+
+PROJEKT 4: Dansk medicinalkoncern
+Branche: Pharma (medicinalindustri)
+Periode: I to år fra 2018 til 2020
+Rolle: Cloud-ingeniør
+
+Forretningsbaggrund:
+Koncernens forsknings- og udviklingsafdeling ønskede hurtigere adgang til skalerbare miljøer til beregninger og applikationsudvikling uden at gå på kompromis med koncernens sikkerheds- og kvalitetskrav.
+
+Udført arbejde:
+- Skrev standardiseret infrastrukturkode i Terraform til styring af konti, netværksopdeling og driftsmiljøer i Azure og AWS.
+- Udviklede nye applikationsklynger i Kubernetes og flyttede eksisterende tjenester over med minimal forstyrrelse for brugerne.
+- Fejlrettede ydeevneproblemer og uhensigtsmæssig ressourcefordeling i klynger under spidsbelastninger.
+- Vedligeholdt løbende opdateringer og patchning på tværs af udviklings-, test- og produktionsmiljøer.
+- Bidrog til intern videndeling gennem kodegennemgange og praktisk sidemandsoplæring i teamet.
+
+Resultat og overdragelse:
+Udviklingsteams kunne selv bestille godkendte miljøer med faste rammer, hvilket fjernede ventetid og nedbragte antallet af manuelle opsætningsfejl. Løsningen blev overdraget til den faste platformsgruppe.
+Anvendt teknologi: Kubernetes, Azure, AWS, Terraform.
+
+------------------------------------------------------------------------
+
+PROJEKT 5: Specialiseret medicinal- og diagnostikvirksomhed
+Branche: Pharma (medicinal og diagnostik)
+Periode: 2016 til 2018
+Rolle: Cloud-ingeniør
+
+Forretningsbaggrund:
+Virksomheden udvidede sit samarbejde med internationale laboratorier og besluttede at tage AWS i brug som supplement til sin eksisterende platform i Azure.
+
+Udført arbejde:
+- Udviklede de første produktionsklare skymiljøer i AWS parallelt med fortsat vedligeholdelse af miljøerne i Azure.
+- Skrev fælles infrastrukturkode i Terraform til opbygning af miljøer, så opsætningen kunne genskabes hurtigt ved fejl.
+- Programmerede udrulnings- og driftskonfigurationer i Kubernetes til nye diagnostiske støttesystemer.
+- Fejlrettede forbindelsesproblemer, kapacitetsfejl og opgraderingsudfordringer i den løbende drift.
+
+Resultat og overdragelse:
+Virksomheden fik en stabil to-sky-platform, der understøttede samarbejdet med eksterne laboratorier, og det interne driftsteam overtog driften uden afbrydelser.
+Anvendt teknologi: Kubernetes, Azure, AWS, Terraform.
+
+------------------------------------------------------------------------
+
+PROJEKT 6: Mellemstor dansk life science-virksomhed
+Branche: Pharma (life science)
+Periode: 2015 til 2016
+Rolle: Cloud-ingeniør
+
+Forretningsbaggrund:
+Virksomheden oplevede mange fejl ved manuel oprettelse af test- og produktionsmiljøer i Azure og ønskede en mere stabil og gentagelig metode til at styre sin infrastruktur.
+
+Udført arbejde:
+- Indførte kodebaseret infrastruktur ved at skrive de første samlede skabeloner i Terraform til virksomhedens miljøer i Azure.
+- Udviklede og vedligeholdt eksisterende applikationsklynger i Kubernetes til interne kvalitets- og dokumentationssystemer.
+- Fejlrettede forskelle mellem test- og produktionsmiljøer, så fejl blev fanget langt tidligere i udviklingsforløbet.
+- Dokumenterede arbejdsgange og trænede kolleger i at vedligeholde koden.
+
+Resultat og overdragelse:
+Forskellene mellem test og produktion forsvandt næsten helt, og fejlraten ved nye udgivelser faldt tydeligt. Ansvaret blev overdraget til den faste driftsgruppe.
+Anvendt teknologi: Kubernetes, Azure, Terraform.
+
+------------------------------------------------------------------------
+
+PROJEKT 7: Forskningstung medicinalvirksomhed
+Branche: Pharma (medicinalindustri)
+Periode: 2013 til 2015
+Rolle: Cloud-ingeniør
+
+Forretningsbaggrund:
+Virksomheden tog de første skridt fra traditionel lokal drift mod skybaserede miljøer til forskningsstøtte og interne udviklingshold.
+
+Udført arbejde:
+- Udviklede og opsatte de første test-, udviklings- og produktionsmiljøer i Azure til udvalgte forskningsapplikationer.
+- Programmerede og vedligeholdt tidlige containerklynger i Kubernetes for at give udviklingsteams en mere ensartet driftsplatform.
+- Fejlrettede opstartsproblemer, netværksopsætning og driftsforstyrrelser i tæt dialog med leverandører og interne brugere.
+- Vedligeholdt daglige driftsopgaver, opgraderinger og teknisk dokumentation for miljøerne.
+
+Resultat og overdragelse:
+Virksomheden fik etableret sine første stabile skymiljøer i drift, som dannede grundlag for den videre udbredelse i organisationen.
+Anvendt teknologi: Kubernetes, Azure.
+
+------------------------------------------------------------------------
+4. UDDANNELSE, CERTIFICERINGER OG PRAKTISKE FORHOLD
+------------------------------------------------------------------------
+
+Uddannelse:
+- Diplomingeniør i softwareteknologi, dansk ingeniøruddannelse (2012)
+
+Metodecertificeringer og kurser:
+- SAFe Practitioner
+- Scrum Developer
+- ITIL Foundation
+- Kursus i agil leverance og dokumentationskrav i reguleret medicinalproduktion
+
+Sprog:
+- Dansk: Modersmål, flydende i skrift og tale
+- Engelsk: Flydende i skrift og tale, vant til dagligt internationalt samarbejde
+
+Sikkerhedsgodkendelse:
+- Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

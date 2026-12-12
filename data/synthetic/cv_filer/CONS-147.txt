@@ -1,21 +1,79 @@
+CURRICULUM VITAE
 Testkonsulent 147
-Mail: konsulent147@example.com | Tlf: +45 00 00 01 47 | Adresse: Testvej 147, 0000 Testby
+Mail: konsulent147@example.com | Telefon: +45 00 00 01 47 | Adresse: Testvej 147, 0000 Testby
+Status: Aktiv konsulent | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse | Sprog: Dansk og engelsk
 
-PROFIL
-Testkonsulent 147 er sikkerhedsspecialist med tolv års erfaring i pharma og et års tidligere erfaring i banksektoren. Fokus er at designe sikkerhedsløsninger, tekniske principper og styringsrammer, som holder til revision og praktisk drift.
+PROFIL OG ARBEJDSTILGANG
+Testkonsulent 147 er en senior informationssikkerhedsspecialist og sikkerhedsarkitekt med 13 års samlet erfaring fra højt regulerede miljøer, fordelt på 12 år i medicinalbranchen og 1 år i banksektoren. Gennem hele karrieren har fokus ligget på arkitektur og design af sammenhængende sikkerhedsløsninger, der kan bære både teknisk granskning og skrappe myndigheds- og revisionskrav.
 
-KOMPETENCEOVERBLIK
-* SIEM: tolv år i pharma (2014 til 2026)
-* Zero Trust: elleve år i pharma (2015 til 2026)
-* NIS2: ti år i pharma (2016 til 2026)
-* ISO 27001: otte år i pharma (2018 til 2026)
-* JCL: et år i bank (2013 til 2014)
+I hverdagen fungerer Testkonsulent 147 som bindeled mellem ledelse, compliance-funktioner, produktionsansvarlige og tekniske driftsteams. Erfaringen fra medicinalindustrien har skabt en arbejdsform, hvor sikkerhed ikke præsenteres som abstrakte forbud, men som gennemtænkte designvalg med tydelig risikoreduktion og realistisk driftsbyrde. Når en organisation står midt i en revision, en produktionsudvidelse eller et skærpet myndighedskrav, bevarer konsulenten roen, afklarer afhængighederne mellem systemer og forretningsprocesser og tegner en klar arkitektur, som både forretning og teknikere kan gennemføre.
 
-ERFARING I PHARMA (2014 TIL 2026)
-Som sikkerhedsspecialist gennem tolv år i medicinalvirksomheder har Testkonsulent 147 tegnet løsninger for sikkerhedsovervågning og hændelseshåndtering omkring SIEM helt fra 2014. Siden 2015 designede konsulenten virksomhedens arkitektur for Zero Trust med tydelig opdeling mellem kontormiljøer og produktionsnetværk. Fra 2016 fastlagde konsulenten krav og tekniske kontroller rettet mod beredskab og leverandørsikkerhed inden for NIS2 rammen, og fra 2018 til 2026 var konsulenten arkitekt for sammenhængen mellem tekniske kontroller og ledelsessystemet under ISO 27001. Samarbejdet foregik løbende med driftsorganisationen, kvalitetssikring og interne revisorer.
+Fagligt omfatter arkitekturerfaringen 12 år med SIEM, 11 år med Zero Trust, 10 år med NIS2 og 8 år med ISO 27001 i medicinalbranchen, suppleret af 1 års tidligere erfaring med JCL inden for banksektoren. Testkonsulent 147 har en gyldig sikkerhedsgodkendelse og begår sig ubesværet på både dansk og engelsk i internationale koncerner.
 
-ERFARING I BANK (2013 TIL 2014)
-I et enkelt år før skiftet til pharma arbejdede konsulenten som sikkerhedsspecialist i en større bank. Her designede og fastlagde konsulenten sikkerhedskontroller og adgangsprincipper omkring batchkørsler baseret på JCL i samarbejde med bankens driftsgruppe.
+SAMMENFATNING AF KOMPETENCER
+Roller: Sikkerhedsspecialist og it-sikkerhedsarkitekt (12 år i pharma fra 2014 til 2026 samt 1 år i bank fra 2013 til 2014)
+Sikkerhedsarkitektur og standarder: SIEM (12 år), Zero Trust (11 år), NIS2 (10 år), ISO 27001 (8 år), JCL (1 år)
+Kernearbejdsform: Design af sikkerhedsarkitektur, udarbejdelse af målarkitektur og kontrolrammer, fastlæggelse af krav, principper og overvågningsmodeller
 
-UDDANNELSE OG FORMELLE FORHOLD
-Certificeret i TOGAF og ITIL. Sprog: dansk og engelsk. Konsulenten er sikkerhedsgodkendt.
+ERFARING OG KUNDEPROJEKTER
+
+Foråret 2024 til december 2026
+International medicinalvirksomhed (pharma) | Ledende sikkerhedsspecialist og sikkerhedsarkitekt
+Virksomheden opererer med globale forsknings-, laboratorie- og produktionssites og havde brug for at løfte sin samlede sikkerhedsarkitektur til at imødekomme nye europæiske krav og en større koncernomlægning. Testkonsulent 147 var arkitekt for den overordnede målarkitektur på tværs af koncernens kritiske forsyningskæde og produktionsnære it-miljøer.
+
+I det daglige designede konsulenten koncernens opdaterede styrings- og kontrolramme under NIS2, så risikostyring, hændelsesrapportering og leverandørkrav hang direkte sammen med ledelsens eksisterende kvalitetsstyring. Samtidig fastlagde konsulenten den nye referencearkitektur for Zero Trust på tværs af globale kontorer og produktionssteder med fokus på stram segmentering, løbende verifikation og mindste privilegium. Derudover tegnede løsningen for en moderniseret SIEM-overvågningsmodel, herunder krav til logkilder, korrelationsprincipper og eskalationsveje til beredskabet, og sikrede fuld sammenhæng til koncernens løbende ISO 27001-certificering. Arbejdet mundede ud i en godkendt treårig sikkerhedsarkitektur, som bestyrelsen og eksterne auditorer blåstemplede uden væsentlige anmærkninger, hvorefter designpakkerne blev overdraget til interne arkitekter og implementeringsteams.
+Teknologier og rammeværk i opgaven: NIS2, SIEM, Zero Trust, ISO 27001.
+
+2022 til foråret 2024
+Nordisk biotek- og lægemiddelkoncern (pharma) | Sikkerhedsspecialist
+Efter flere opkøb af mindre forskningsselskaber stod koncernen med uensartede sikkerhedsniveauer, fragmenteret logning og forskellig modenhed i forhold til informationssikkerhed. Der var behov for en fælles arkitektonisk linje, som kunne rulles ud uden at forsinke igangværende forskningsprojekter.
+
+Testkonsulent 147 designede en samlet sikkerhedsmodel for integration af nyopkøbte selskaber og fastlagde bindende arkitekturprincipper for Zero Trust på tværs af koncernens netværk og brugeradgange. Konsulenten var arkitekt for konsolideringen af koncernens SIEM-setup, hvor datakilder fra både laboratorier og administrative miljøer blev mappet ind i en fælles overvågningsstruktur med klare prioriteter for kritiske alarmer. Sideløbende designede konsulenten ledelsessystemets nye kontrolkatalog efter ISO 27001 og afstemte kravene med forberedelserne til NIS2, herunder krav til forsyningskædesikkerhed og forretningskontinuitet. Resultatet blev en ensartet integrationsskabelon, der nedbragte indfasningstiden for nye selskaber med flere måneder og gav koncernledelsen et retvisende overblik over sikkerhedsniveauet.
+Teknologier og rammeværk i opgaven: NIS2, SIEM, Zero Trust, ISO 27001.
+
+2020 til 2022
+Europæisk medicinalproducent med produktionsanlæg i Danmark (pharma) | Informationssikkerhedsspecialist
+Virksomheden udbyggede sine danske produktionslinjer og skulle sikre, at udvidelsen levede op til internationale sikkerhedsstandarder og skærpede krav til beskyttelse af kritisk infrastruktur.
+
+Som ansvarlig sikkerhedsarkitekt tegnede løsningen for adskillelsen mellem produktionsmiljøer og administrative systemer efter Zero Trust-principper, så kompromittering i én zone ikke kunne brede sig til fremstillingsprocessen. Konsulenten fastlagde desuden designet for den centrale SIEM-arkitektur med detaljerede specifikationer for logindsamling, opbevaringsperioder og detektionsscenarier målrettet både driftsafvigelser og sikkerhedshændelser. Endvidere designede konsulenten udbygningen af organisationens ISO 27001-rammeværk og kortlagde kommende forpligtelser under NIS2, så investeringer i kontroller og beredskabsplaner blev prioriteret efter reel forretningsrisiko. Opgaven sluttede med vellykket recertificering og overdragelse af samtlige arkitekturbilag til den faste sikkerhedsorganisation.
+Teknologier og rammeværk i opgaven: NIS2, SIEM, Zero Trust, ISO 27001.
+
+2018 til 2020
+Dansk lægemiddelvirksomhed med global forskning (pharma) | Sikkerhedsspecialist og arkitekt
+Virksomheden oplevede kraftig vækst i samarbejdet med eksterne forskningspartnere og kontraktsproducenter og havde brug for at formalisere sit informationssikkerhedsniveau gennem international certificering og mere moden overvågning.
+
+Testkonsulent 147 var arkitekt for opbygningen af virksomhedens ledelsessystem for informationssikkerhed baseret på ISO 27001, hvor konsulenten designede styringsstrukturen, risikovurderingsmetoden og de tekniske minimumskrav. Samtidig fastlagde konsulenten næste fase i virksomhedens Zero Trust-arkitektur med særligt fokus på sikker adgang for eksterne samarbejdspartnere og forskere. Inden for overvågning designede konsulenten nye korrelations- og rapporteringsmodeller i SIEM, og konsulenten udarbejdede en langsigtet tilpasningsplan for europæiske direktivkrav i spor med NIS2. Da forløbet blev afsluttet, opnåede virksomheden sin første ISO 27001-certificering inden for den planlagte tidsramme.
+Teknologier og rammeværk i opgaven: NIS2, SIEM, Zero Trust, ISO 27001.
+
+2016 til 2018
+Specialiseret medicinalselskab inden for kliniske studier (pharma) | Sikkerhedsspecialist
+Selskabet håndterede følsomme studiedata på tværs af flere lande og skulle styrke både det forebyggende forsvar og evnen til at opdage uregelmæssigheder i realtid.
+
+I løbet af de to år designede konsulenten sikkerhedsarkitekturen for beskyttelse af kliniske datamiljøer og fastlagde de overordnede principper for netværks- og adgangsafgrænsning ud fra Zero Trust. Konsulenten tegnede løsningen for et nyt SIEM-design, der samlede sikkerhedshændelser fra centrale systemer og gjorde det muligt at dokumentere sporbarhed ved eksterne inspektioner. Derudover udarbejdede og designede konsulenten kontrolrammer og hændelsesprocedurer tilpasset europæiske sektor- og NIS2-krav, så selskabet stod stærkt i dialogen med internationale medicinalkunder. Overdragelsen omfattede komplette designbeskrivelser og træningsmateriale til selskabets interne sikkerhedsansvarlige.
+Teknologier og rammeværk i opgaven: NIS2, SIEM, Zero Trust.
+
+2014 til 2016
+Nordisk medicinaldistributør og produktionsvirksomhed (pharma) | Sikkerhedsspecialist
+Virksomheden stod over for et skifte fra reaktiv sikkerhedshåndtering til systematisk, arkitekturdrevet overvågning og bedre beskyttelse af forretningskritiske systemer.
+
+Fra starten i 2014 var konsulenten arkitekt for designet af organisationens første fælles SIEM-løsning, hvor krav til datakilder, alarmkategorisering og dokumentation til intern revision blev fastlagt. Fra foråret 2015 tegnede løsningen for den indledende overgang til Zero Trust i koncernens centrale miljøer, hvor konsulenten designede tillidsgrænser, zoneopdeling og godkendelsesprincipper for kritisk adgang. Arbejdet skabte et stabilt fundament, som efterfølgende blev udbygget af virksomhedens eget arkitekturteam.
+Teknologier og rammeværk i opgaven: SIEM (2014 til 2016), Zero Trust (fra foråret 2015 til 2016).
+
+2013 til 2014
+Større dansk detailbank (bank) | Sikkerhedsspecialist
+Før skiftet til medicinalbranchen arbejdede Testkonsulent 147 et år i en større dansk detailbank i en specialiseret enhed for sikkerhed i kerneafvikling og natlige kørsler.
+
+I opgaven designede konsulenten kontrol- og adgangsstrukturer omkring bankens batchkørsler og fastlagde sikkerhedsprincipper for ændringshåndtering og funktionsadskillelse i JCL. Konsulenten var arkitekt for revisionsspor og godkendelsesgange for kritiske jobkæder i JCL, så fejl eller uautoriserede ændringer i natkørsler blev forebygget og tydeligt dokumenteret over for den interne revision. Arbejdet reducerede antallet af revisionsbemærkninger på området og blev overdraget til bankens faste sikkerhedsarkitekter.
+Teknologier og rammeværk i opgaven: JCL.
+
+UDDANNELSE, METODECERTIFICERINGER OG KURSER
+2008 til 2013: Cand.polyt. i it-sikkerhed og systemarkitektur, Dansk teknisk universitet
+2021: TOGAF-certificering i enterprise- og løsningsarkitektur
+2018: PRINCE2 Foundation med fokus på styring af komplekse compliance-programmer
+2015: ITIL Foundation, fokus på driftsprocesser, ændringsstyring og hændelseshåndtering
+Løbende efteruddannelse i risikostyring, sikkerhedsgovernance og myndighedsrevision i lægemiddelindustrien.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Dansk: Modersmål.
+Engelsk: Flydende på forhandlings- og ledelsesniveau i både skrift og tale.
+Sikkerhedsgodkendelse: Indehaver en gyldig sikkerhedsgodkendelse.

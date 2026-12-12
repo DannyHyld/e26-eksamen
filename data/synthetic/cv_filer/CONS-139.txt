@@ -1,16 +1,111 @@
 Testkonsulent 139
-Testvej 139, 0000 Testby | +45 00 00 01 39 | konsulent139@example.com
+konsulent139@example.com | +45 00 00 01 39 | Testvej 139, 0000 Testby
+Gyldig sikkerhedsgodkendelse | Dansk (modersmål)
 
-FJORTEN ÅRS PROJEKTLEDELSE I PHARMA
-Testkonsulent 139 har fjorten års erfaring som IT-projektleder i medicinalbranchen. Som projektleder har vedkommende ledt komplekse forandrings- og infrastrukturprogrammer i regulerede pharmamiljøer med fokus på tydelig styring, budgetansvar, tidsplaner og samarbejde med kvalitets- og forretningsenheder.
+---
 
-UDVALGTE FORLØB OG ANSVARSOMRÅDER
-* Skytransformation i medicinalproduktion: I fem år styrede og koordinerede Testkonsulent 139 flytning og konsolidering af forretningskritiske systemer i Azure, herunder leverandørstyring, risikohåndtering og løbende afrapportering til styregruppen.
-* Multi-cloud og containerinitiativer: Ledte gennem tre år tværgående projektspor omkring både AWS og Docker, hvor målet var hurtigere og mere ensartede leverancer mellem interne teams og eksterne partnere.
-* Plattformodernisering: Havde i to år projektledelsen og det samlede koordineringsansvar for et program, der indførte Kubernetes som fælles driftsplatform på tværs af flere pharmasites.
-* Tidligere pharmaprojekter: Gennem de øvrige år i medicinalindustrien ledte konsulenten forretningsnære it-projekter, udbud og organisatorisk implementering fra opstart til overdragelse i drift.
+### Kort om mig og min måde at arbejde på
 
-CERTIFICERINGER, SPROG OG SIKKERHED
-PRINCE2, SAFe og ITIL samt kurser i projektstyring i regulerede brancher.
-Sprog: Dansk i skrift og tale.
-Sikkerhedsgodkendelse: Testkonsulent 139 er sikkerhedsgodkendt.
+Jeg har arbejdet som projektleder i medicinal- og life science-branchen i 14 år. Det har jeg holdt fast i, fordi jeg trives godt i en sektor, hvor kvalitet, sporbarhed og orden i tingene ikke bare er noget, man taler om ved projektstart, men noget der rent faktisk bliver efterprøvet ved myndighedsinspektioner og interne gennemgange.
+
+Folk der har arbejdet sammen med mig plejer at sige, at jeg er direkte, struktureret og svær at slå ud af kurs. Når et projekt rammer uventede forsinkelser hos en leverandør, når kravene fra kvalitetssikring strammes midt i et forløb, eller når produktion og it taler forbi hinanden, så samler jeg trådene og får truffet de nødvendige beslutninger. Jeg er ikke typen, der gemmer udfordringer væk i et grønt statuslys. Hvis noget er gult eller rødt, siger jeg det højt i styregruppen sammen med et konkret forslag til, hvordan vi kommer videre.
+
+Gennem årene har Testkonsulent 139 både været fastansat og freelance projektleder på alt fra mindre afgrænsede leverancer til flerårige programmer på tværs af produktion, kvalitet, klinisk drift og it. Jeg skriver ikke kode og konfigurerer ikke selv servere eller platforme, men jeg forstår de tekniske sammenhænge godt nok til at udfordre tidsestimater, stille de rigtige spørgsmål til arkitekter og leverandører og sikre, at løsningen rent faktisk kan overtages af driften og bestå en inspektion bagefter.
+
+I stedet for en lang liste med stikord har jeg herunder beskrevet mine projekter og ansættelser i kronologisk rækkefølge med de nyeste først, så man kan se præcis hvad jeg har haft ansvar for, hvordan opgaverne blev grebet an, og hvilke tekniske rammer de enkelte forløb foregik inden for.
+
+---
+
+### Projekter og ansættelser i medicinalbranchen (2012 til 2026)
+
+#### Større dansk medicinalvirksomhed med omfattende eksportproduktion (pharma)
+*December 2024 til december 2026 (2 år) : Program- og seniorprojektleder*
+
+Virksomheden satte i slutningen af 2024 gang i et større fornyelsesprogram for at samle driften af en række produktionsnære og kvalitetsunderstøttende applikationer på en mere ensartet og fremtidssikret platform. Der var et stort pres fra både produktionsledelsen og kvalitetssikringsafdelingen, fordi ældre driftsmiljøer gav for mange manuelle fejlrettelser og besværlige godkendelsesforløb ved hver opdatering.
+
+Jeg blev hentet ind til at lede programmet og koordinere tre parallelle spor med i alt cirka tyve deltagere fra it, kvalitet, validering og eksterne leverandører. I hverdagen havde jeg det samlede budget-, tidsplans- og leveranceansvar. Jeg styrede planlægningen af de tekniske arbejdspakker, hvor de tekniske hold etablerede og flyttede løsningerne til nye miljøer i Azure med containerbaseret afvikling bygget på Docker og Kubernetes. Min opgave var at holde styr på afhængighederne mellem platformsetablering, kvalificering, ændringskontrol og produktionsstop, så vi ikke forstyrrede den løbende lægemiddelfremstilling. Jeg ledte ugentlige styremøder med leverandørerne, forberedte beslutningsoplæg til direktionsstyregruppen og sørgede for, at al valideringsdokumentation blev færdiggjort parallelt med de tekniske leverancer i stedet for i sidste øjeblik.
+
+Da hovedleverancerne gik i drift i efteråret 2026, skete det uden bemærkninger fra intern kvalitetsgennemgang og inden for den aftalte økonomiske ramme. Hele drifts- og forvaltningsansvaret blev derefter overdraget systematisk til virksomhedens egen driftsorganisation.
+
+---
+
+#### Dansk biofarmaceutisk virksomhed (pharma)
+*December 2023 til november 2024 (1 år) : It-projektleder*
+
+Her stod en hurtigt voksende biofarmaceutisk virksomhed over for at professionalisere sin it-leverance i takt med, at flere produkter nærmede sig kommerciel produktion. Særligt håndteringen af test-, kvalitets- og driftsmiljøer til virksomhedens laboratorie- og dokumentationssystemer var vokset skævt og tog for lang tid at vedligeholde.
+
+Jeg ledte et etårigt projekt med ansvar for økonomi, ressourceallokering og leverandørstyring. Hovedopgaven for de tekniske specialister var at etablere en standardiseret opsætning i Azure og pakke centrale applikationskomponenter med Docker, så nye miljøer kunne klargøres ensartet og sporbart.
+
+Hvad jeg konkret stod for i det daglige:
+* Planlagde hele projektforløbet fra foranalyse og risikovurdering til gennemførelse af accepttest og overdragelse til drift.
+* Koordinerede tæt mellem laboratoriechefer, kvalitetsansvarlige og det eksterne konsulenthold, så krav til dokumentation og sporbarhed blev tænkt ind fra start.
+* Håndterede kontraktuelle ændringsanmodninger, økonomi og milepælsgodkendelser over for leverandøren.
+* Drev faste risikogennemgange og ryddede blokeringer af vejen, når interne ressourcer blev trukket til akutte driftsopgaver.
+* Sikrede at driftsorganisationen fik opdaterede procedurer og sidemandsoplæring inden projektet blev lukket.
+
+Projektet blev afleveret til tiden i november 2024, og tiden til opsætning af nye test- og valideringsmiljøer blev skåret markant ned.
+
+---
+
+#### Nordisk lægemiddelproducent med dansk hovedsæde (pharma)
+*I to år fra december 2021 til november 2023 : Projektleder*
+
+Virksomheden ønskede at samle en række decentrale it-løsninger for forsyningskæde, lagerplanlægning og kvalitetsopfølgning på en fælles platform i Azure. Tidligere lå løsningerne spredt hos forskellige lokale driftsleverandører, hvilket gjorde både omkostningsstyring og adgangskontrol unødigt tung.
+
+Jeg var ansvarlig projektleder for hele overflytnings- og konsolideringsprojektet gennem to år. Jeg styrede både den indledende kortlægning af systemporteføljen, udarbejdelsen af flytteplanen og selve gennemførelsen i seks etaper ind i Azure. En stor del af mit arbejde handlede om interessenthåndtering, fordi lokale fabriks- og afdelingsledere naturligt var bekymrede for nedetid og tab af lokale tilpasninger. Jeg fastlagde en stram kommunikations- og beslutningsstruktur, holdt styr på budgettet på et større millionbeløb, styrede leverandørens konsulenter på faste milepæle og koordinerede alle godkendelser med virksomhedens kvalitetssikring.
+
+Alle seks etaper blev gennemført uden uplanlagte afbrydelser i forsyningskæden, og virksomheden opnåede både lavere løbende driftsudgifter og en mere overskuelig leverandørstruktur. Ved overdragelsen afleverede jeg en samlet forvaltningsmodel, som stadig bruges i virksomhedens it-afdeling.
+
+---
+
+#### Dansk afdeling af stor medicinalkoncern (pharma)
+*December 2019 til november 2021 (2 år) : Projektleder*
+
+I denne toårige opgave ledte jeg et fornyelsesprojekt for forsknings- og udviklingsområdet i den danske del af en større medicinalkoncern. Forskerne og de kliniske projektgrupper manglede hurtigere adgang til skalerbar regnekraft og bedre styring af dataleverancer mellem kliniske studier og interne analyseafdelinger.
+
+Projektets tekniske leverance byggede på etablering af nye drifts- og analysemiljøer i AWS, hvor en ekstern partner stod for den tekniske opbygning i samspil med interne specialister. Mit ansvar var at lede hele projektorganisationen, styre tidsplan og budget, koordinere sikkerheds- og kvalitetsgodkendelser samt sikre, at løsningen levede op til koncernens strenge krav til dataintegritet og adgangsstyring. Jeg afholdt månedlige styregruppemøder med ledelserne fra både forskning og it, styrede udbuds- og kontrakttillæg med partneren og håndterede forandringsledelsen over for de berørte forskningsgrupper.
+
+Løsningen blev taget i brug på tværs af flere udviklingsprojekter i løbet af 2021. Brugerne oplevede markant kortere ventetid på klargøring af nye arbejdsområder, og styregruppen fremhævede især den klare økonomistyring og det rolige forløb gennem godkendelsesfasen.
+
+---
+
+#### Mellemstor dansk life science- og medicinalvirksomhed (pharma)
+*December 2018 til november 2019 (1 år) : Projektleder*
+
+Virksomheden havde brug for at udskifte en ældre driftsopsætning til sine dokument- og registreringsprocesser i forbindelse med godkendelse af nye lægemidler. Løsningen skulle over på en mere stabil platform i AWS, uden at igangværende ansøgningsforløb over for lægemiddelmyndighederne blev forsinket.
+
+Her arbejdede jeg tæt sammen med den regulatoriske chef, kvalitetssikring og en mindre gruppe it-specialister. Jeg udarbejdede den samlede projekt- og testplan, styrede leverandørens opbygning af miljøet i AWS, fulgte op på afvigelser og fejlrettelser under testfasen og sørgede for fuld sporbarhed i alle godkendelsesdokumenter. Da en uventet myndighedsforespørgsel midt i projektet lagde beslag på nøglepersoner i forretningen, fik jeg hurtigt omlagt testplanen i etaper, så den overordnede slutdato stadig kunne holdes.
+
+Skiftet til det nye driftsmiljø gik planmæssigt i november 2019, og driften overtog løsningen med gennemtestede procedurer for ændringer og backup.
+
+---
+
+#### Specialiseret dansk lægemiddelvirksomhed (pharma)
+*Tre år fra december 2015 til november 2018 : Projektleder for regulatoriske og kliniske it-leverancer*
+
+I tre år havde jeg ansvaret for en stribe projekter tæt på den regulatoriske og kliniske hverdag. Det handlede blandt andet om indførelse af ensartede processer for dokumentstyring, håndtering af afvigelser og klargøring til myndighedsinspektioner.
+
+* Ledte tværfaglige projektgrupper på tværs af klinisk drift, kvalitetssikring og it.
+* Stod for kravindsamling, leverandørvalg, kontraktforhandling og opfølgning på eksterne leverancer.
+* Havde budget- og tidsplansansvar for op til tre samtidige projekter og rapporterede direkte til it- og kvalitetsdirektøren.
+* Koordinerede valideringsforløb, brugeraccepttest og træning af mere end hundrede medarbejdere inden idriftsættelse.
+* Medvirkede som projektansvarlig ved to større myndighedsinspektioner, hvor projekternes dokumentationspakker blev gennemgået uden kritiske anmærkninger.
+
+Perioden gav mig en meget solid ballast i at få tunge kvalitetskrav og praktisk fremdrift til at gå op i en højere enhed.
+
+---
+
+#### Dansk produktionsvirksomhed inden for lægemidler (pharma)
+*December 2012 til november 2015 (3 år) : Projektleder (fastansat)*
+
+Min karriere i medicinalbranchen begyndte i en produktionsorienteret lægemiddelvirksomhed, hvor jeg i tre år var ansat som projektleder med ansvar for produktionsnære it- og procesprojekter. Jeg styrede blandt andet indførelsen af nye arbejdsgange for batchdokumentation, ændringskontrol og planlægning af vedligehold på produktionslinjerne.
+
+I hverdagen stod jeg for projektplaner, økonomi, interessentmøder med både produktionsledere og operatører, opfølgning på eksterne systemleverandører samt planlægning af uddannelse og skift til ny drift. Det var her, jeg lærte værdien af at komme ud på fabriksgulvet og tale direkte med de mennesker, der skal bruge løsningerne i en travl hverdag. Testkonsulent 139 afsluttede ansættelsen efter vellykket udrulning på samtlige produktionsafsnit for derefter at fortsætte i nye projektlederroller i branchen.
+
+---
+
+### Baggrund, uddannelse, sprog og sikkerhedsgodkendelse
+
+Jeg er uddannet civilingeniør i produktion og ledelse (afsluttet i 2012). Siden har jeg taget certificeringer i PRINCE2, Scrum, agil projektledelse og ITIL samt løbende efteruddannelse i kvalitetsstyring, dokumentationskrav og valideringsledelse i medicinalbranchen.
+
+Jeg arbejder på dansk, som er mit modersmål, både mundtligt og skriftligt. Jeg har desuden en aktiv og gyldig sikkerhedsgodkendelse.

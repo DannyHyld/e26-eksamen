@@ -1,15 +1,141 @@
-Testkonsulent 024
-Adresse: Testvej 24, 0000 Testby | Telefon: +45 00 00 00 24 | Mail: konsulent024@example.com
+# Testkonsulent 024
+Senior systemudvikler med speciale i offentlige stormaskinesystemer
 
-PRÆSENTATION
-Testkonsulent 024 har 14 års erfaring som systemudvikler i den offentlige sektor. Gennem karrieren har arbejdet kombineret dyb teknisk vedligeholdelse med tæt dialog med forretning, sagsbehandlere og ledelse. Konsulenten har ofte fungeret som teknisk sparringspartner i forløb med mange interessenter og deltog i styregruppemøder for at afklare tekniske afhængigheder og tidsplaner, mens hovedopgaven i dagligdagen altid har været selve udviklingsarbejdet.
+Kontaktinformation: konsulent024@example.com | +45 00 00 00 24 | Testvej 24, 0000 Testby
+Status: Inaktiv (seneste opgave afsluttet i efteråret 2026)
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-UDVALGTE OPGAVER I DEN OFFENTLIGE SEKTOR
-Nationalt register og udbetalingssystem, otte år
-I et stort offentligt moderniserings- og driftsteam skrev, vedligeholdt og fejlrettede Testkonsulent 024 forretningskritisk kode i COBOL gennem hele perioden, som en del af sine samlede 14 års praktiske kodning i COBOL. På samme opgave programmerede konsulenten online-transaktioner i CICS og vedligeholdt databaselogik i DB2. Deltog løbende i styregruppemøder og koordinerede testforløb sammen med forretningsejere efter faste ITIL-processer.
+## Faglig profil og samarbejdsform
 
-Offentlig styrelse, seks år
-Udviklede nye beregningsmoduler og fejlrettede eksisterende batchprogrammer i COBOL gennem seks år. Arbejdede fire år med at programmere og optimere brugervendte transaktioner i CICS, hvilket samlet giver 12 års kodning med CICS, samt to år med at skrive og tilpasse dataadgang mod DB2, som sammen med den senere opgave giver 10 års praktisk udviklingserfaring med DB2.
+Testkonsulent 024 er en dybt rutineret og hænderne-i-koden systemudvikler med fjorten års sammenhængende erfaring fra kritiske offentlige løsninger i Danmark. Hele karrieren har været forankret i praktisk programmering, fejlretning og vedligeholdelse af samfundskritiske kerneprogrammer, hvor fejlmarginen er nul, og hvor lovændringer skal ramme skæringsdatoer på klokkeslæt. Profilen rummer fjorten års uafbrudt kodning i COBOL, tolv års udvikling af online transaktionsprogrammer i CICS og ti års praktisk programudvikling og datahåndtering mod DB2.
 
-KURSER OG PRAKTISKE OPLYSNINGER
-Kurser i agil leverance, Scrum og offentlig sagsbehandling. Behersker både dansk og engelsk i skrift og tale. Konsulenten er sikkerhedsgodkendt.
+Selvom den absolutte hovedopgave i hverdagen altid har været selvstændig kodning, fejlfinding og vedligeholdelse af produktionskode, bliver Testkonsulent 024 ofte brugt som teknisk sparringspartner opad i organisationen. På flere større offentlige programmer har konsulenten deltaget i styregruppemøder som udviklingsteamets faste faglige stemme for at redegøre for tekniske afhængigheder, teststatus og konsekvenser af sene lovændringer. Konsulenten har aldrig haft projektleder- eller budgetansvar, men sikrer gennem klar og ærlig teknisk rapportering, at beslutningstagere forstår de faktiske forhold i koden, inden der træffes beslutninger om frigivelser.
+
+I samarbejdet er konsulenten grundig, pålidelig og rolig under høj belastning. Når en kritisk natkørsel fejler, eller når en kompleks regelændring skal implementeres under tidspres, går konsulenten systematisk til værks i programkoden, dokumenterer rettelserne grundigt og sikrer, at kollegerne i vedligeholdelsesteamet kan overtage koden uden overraskelser.
+
+## Kronologisk projekt- og ansættelseshistorik
+
+### Statslig skatte- og afgiftsmyndighed
+Periode: Fra efteråret 2024 til efteråret 2026
+Branche: Offentlig sektor
+Rolle: Senior systemudvikler
+
+Baggrund: Myndigheden gennemførte en omfattende lovbestemt tilpasning af centrale opkrævnings- og beregningsprogrammer, som håndterer millioner af årlige borger- og virksomhedsposteringer.
+
+Dagligt arbejde og tekniske leverancer:
+* Programmerede og omsatte nye skatte- og afgiftsregler direkte i komplekse batchprogrammer skrevet i COBOL.
+* Udviklede, vedligeholdt og fejlrettede skærmbilleder og online sagsbehandlingstransaktioner i CICS med strenge krav til svartider.
+* Skrev og optimerede dataudtræk, indsættelser og opdateringsrutiner mod store tabeller i DB2 for at undgå låsekonflikter ved spidsbelastning.
+* Gennemførte dybdegående fejlfinding i produktionshændelser, rettede koden og skrev regressionskontroller før nødrettelser blev sat i drift.
+* Deltog fast i projektets styregruppemøder som senior udvikler for at oplyse om fremdrift i kodningen og tekniske bindinger mellem de berørte programmer, mens selve hovedarbejdet lå i daglig programudvikling.
+* Gennemgik kollegers programændringer ved kodegennemgang og hjalp nyere udviklere med fejlretning i komplekse beregningsforløb.
+
+Resultat og overdragelse: Alle lovændringer blev sat i produktion til den fastsatte frist uden driftsstop, og hele den ændrede programpakke blev overdraget med fuld kørsels- og kodebeskrivelse ved opgavens afslutning i efteråret 2026.
+Teknologier: COBOL, CICS, DB2.
+
+### Offentlig udbetalings- og ydelsesmyndighed
+Periode: 2022 til efteråret 2024
+Branche: Offentlig sektor
+Rolle: Systemudvikler
+
+Baggrund: Nye politiske aftaler om regulering af offentlige ydelser krævede omfattende ændringer i både månedlige udbetalingskørsler og sagsbehandlernes online opslagsværktøjer.
+
+Dagligt arbejde og tekniske leverancer:
+* Kodede nye beregnings- og modregningsmoduler i COBOL samt tilpassede eksisterende natkørsler til ændrede satser og skæringsdatoer.
+* Udviklede nye transaktionsforløb i CICS til sagsbehandleres håndtering af klagesager og efterreguleringer.
+* Programmerede nye tabelopslag og opdateringsprogrammer mod DB2 og rettede eksisterende forespørgsler, der gav lange gennemløbstider ved månedsskifte.
+* Deltog i styregruppemøder forud for større produktionssætninger for at give en teknisk vurdering af testdækning og åbne fejl i programkoden.
+* Vedligeholdt testdata, afviklede integrationstests og fejlrettede afvigelser indmeldt af faglige testere.
+
+Resultat og overdragelse: Månedlige udbetalinger forløb fejlfrit efter ikrafttrædelse, og gennemløbstiden på de tungeste beregningskørsler blev forbedret mærkbart gennem målrettet kodeoptimering.
+Teknologier: COBOL, CICS, DB2.
+
+### Statslig registermyndighed
+Periode: To år fra 2020 til 2022
+Branche: Offentlig sektor
+Rolle: Seniorudvikler
+
+Baggrund: Myndigheden drev landsdækkende grundregistre med stramme krav til datakonsistens og daglig videregivelse til andre offentlige myndigheder.
+
+Dagligt arbejde og tekniske leverancer:
+* Skrev og vedligeholdt kerneprogrammer i COBOL til validering, indlæsning og fordeling af daglige registeropdateringer.
+* Fejlrettede og videreudviklede eksisterende online transaktioner i CICS, som blev benyttet af flere hundrede samtidige sagsbehandlere.
+* Udviklede og tunede databasemoduler i DB2 for at håndtere stigende datamængder og nye historikkrav i registeret.
+* Udarbejdede rettelser til genkørselsrutiner, så afbrudte batchforløb kunne genoptages sikkert uden manuelle indgreb.
+* Bidrog løbende med tekniske estimater på nye ændringsønsker fra myndighedens forretningsenheder.
+
+Resultat og overdragelse: Stabiliteten i de daglige dataleverancer steg markant, og antallet af manuelle driftsindgreb faldt gennem hele perioden.
+Teknologier: COBOL, CICS, DB2.
+
+### Kommunalt it-fællesskab
+Periode: 2018 til 2020
+Branche: Offentlig sektor
+Rolle: Systemudvikler
+
+Baggrund: Fællesskabet vedligeholdt centrale opkrævnings- og inddrivelsessystemer på vegne af en større kreds af danske kommuner.
+
+Dagligt arbejde og tekniske leverancer:
+* Programmerede udvidelser og lovpligtige tilretninger i opkrævnings- og rykkerprogrammer i COBOL.
+* Kodede nye skærmfunktioner og fejlrettede eksisterende transaktioner i CICS i tæt dialog med kommunale superbrugere.
+* Skrev nye udtræks- og opdateringsprogrammer mod DB2 i forbindelse med ændrede afregningskrav mellem kommuner og stat.
+* Deltog lejlighedsvis i styregruppemøder sammen med udviklingsteamets repræsentanter for at svare på tekniske spørgsmål om kodekompleksitet og tidsforbrug ved lovtilpasninger.
+* Rettede produktionsfejl under driftsvagter og vedligeholdt dokumentation for centrale programkæder.
+
+Resultat og overdragelse: Kommunerne fik leveret samtlige planlagte ændringspakker til tiden, og koden blev efterladt veldokumenteret til intern drift.
+Teknologier: COBOL, CICS, DB2.
+
+### Statslig styrelse inden for erhverv og kontrol
+Periode: Fra 2016 til 2018
+Branche: Offentlig sektor
+Rolle: Systemudvikler
+
+Baggrund: Styrelsen samlede flere ældre kontrolregistre i en mere ensartet struktur og havde behov for erfarne udviklere til både nyudvikling og konvertering af data.
+
+Dagligt arbejde og tekniske leverancer:
+* Udviklede konverterings- og indlæsningsprogrammer i COBOL til flytning af historiske sagsdata med fuld kontroloptælling.
+* Vedligeholdt og tilpassede online opslagsprogrammer i CICS til brug for styrelsens sagsbehandlere og kontrollanter.
+* Påbegyndte omfattende praktisk kodning mod DB2 ved udvikling af nye datatilgangsmoduler, tabellæsninger og opdateringsrutiner.
+* Gennemførte systematisk fejlretning på tværs af testmiljøer forud for endelig overgang til den nye registerstruktur.
+
+Resultat og overdragelse: Datakonverteringen blev gennemført med dokumenteret fuldstændighed, og de nye programmoduler blev overdraget til stabil drift.
+Teknologier: COBOL, CICS, DB2.
+
+### Regional offentlig administrationsenhed
+Periode: 2014 til 2016
+Branche: Offentlig sektor
+Rolle: Udvikler
+
+Baggrund: Enheden drev administrative løn- og regnskabsprogrammer med høje krav til korrekt afregning og daglig tilgængelighed for sagsbehandlere.
+
+Dagligt arbejde og tekniske leverancer:
+* Kodede og vedligeholdt centrale lønberegnings- og konteringsprogrammer i COBOL ved årlige overenskomstændringer.
+* Udviklede og fejlrettede interaktive sagsbehandlingstransaktioner i CICS, herunder indtastningsvalidering og brugervenlige fejlmeddelelser.
+* Gennemførte fejlfinding ved driftsafvigelser og rettede produktionskode under faste godkendelsesprocedurer.
+* Skrev interne testcases og bistod forretningstestere ved verificering af nye overenskomstregler.
+
+Resultat og overdragelse: Samtlige overenskomstændringer blev indført uden forsinkede lønudbetalinger.
+Teknologier: COBOL, CICS.
+
+### Offentlig tilsyns- og registreringsinstans
+Periode: To år fra 2012 til 2014
+Branche: Offentlig sektor
+Rolle: Udvikler
+
+Baggrund: Instansen vedligeholdt centrale indberetnings- og kontrolprogrammer til årlige opgørelser og lovpligtige statistikudtræk.
+
+Dagligt arbejde og tekniske leverancer:
+* Skrev, testede og vedligeholdt batchprogrammer i COBOL til modtagelse, kontrol og sammentælling af indberettede data.
+* Fejlrettede eksisterende produktionsprogrammer og udarbejdede dokumentation for ældre programlogik, der manglede beskrivelser.
+* Afviklede modultests og hjalp med klargøring af årlige driftskørsler i samarbejde med driftsoperatører.
+
+Resultat og overdragelse: Skabte et mere stabilt driftsgrundlag for de årlige indberetningskørsler og nedbragte antallet af tilbagevendende batchfejl.
+Teknologier: COBOL.
+
+## Uddannelse, kurser og metode
+
+* Datamatiker, dansk erhvervsakademi (afsluttet 2012)
+* Kurser i struktureret programudvikling, systematisk fejlretning og ydeevneoptimering i stormaskinemiljøer
+* Kendskab til Scrum, ITIL og agil leverance i offentlige udviklingsprojekter
+
+Testkonsulent 024 arbejder ubesværet på både dansk og engelsk og opretholder gyldig sikkerhedsgodkendelse.

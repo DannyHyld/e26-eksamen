@@ -1,25 +1,148 @@
-Testkonsulent 041
-Mail: konsulent041@example.com
-Telefon: +45 00 00 00 41
-Adresse: Testvej 41, 0000 Testby
+# CURRICULUM VITAE
 
-Profil
-Testkonsulent 041 har arbejdet som cloud-ingeniør i banksektoren i 11 år fra 2015 til 2026. Fokus ligger på stabil drift, automatiseret udrulning og praktisk kodning af infrastruktur i regulerede finansielle miljøer. Samarbejdet foregår tæt sammen med driftsteams, forretningsenheder og compliance-ansvarlige efter faste arbejdsgange i Scrum og ITIL.
+**Navn:** Testkonsulent 041
+**Mail:** konsulent041@example.com
+**Telefon:** +45 00 00 00 41
+**Adresse:** Testvej 41, 0000 Testby
+**Status:** Aktiv konsulent
+**Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse
 
-Kernekompetencer
-* Docker: 10 års praktisk erfaring (2016 til 2026) med at bygge, skrive og vedligeholde containeropsætninger.
-* Azure: 8 års erfaring (2018 til 2026) med opsætning, udvikling og fejlretning af skymiljøer.
-* Terraform: 7 års erfaring (2019 til 2026) med at kode og vedligeholde infrastrukturmoduler.
+---
 
-Udvalgte opgaver
-Banksektoren, cloud-ingeniør (2019 til 2026)
-Testkonsulent 041 udviklede og vedligeholdt genanvendelige moduler i Terraform til nye finansielle driftsmiljøer i Azure. Derudover skrev og fejlrettede vedkommende opsætninger i Docker, så udrulninger på tværs af test og produktion kørte ensartet og hurtigt. Arbejdet omfattede løbende parprogrammering, kodegennemgang og koordinering i agil leverance.
+## Personlig og faglig profil
 
-Banksektoren, cloud-ingeniør (2015 til 2019)
-Startede i et centralt infrastrukturteam i en dansk bank og programmerede værktøjer til driftsautomatisering. Fra 2016 implementerede og vedligeholdt vedkommende containerbaserede driftsmiljøer i Docker, og fra 2018 indgik Azure i det daglige kodearbejde ved flytning af bankens kerneapplikationer.
+Testkonsulent 041 er en erfaren og driftsorienteret cloud-ingeniør med 11 års sammenhængende erfaring fra den danske og nordiske banksektor. Gennem hele karrieren har fokus ligget på praktisk kodning, automatisering og stabil drift af kritiske bankplatforme, hvor krav til sporbarhed, oppetid og intern revision sætter en høj barre for kvaliteten af hver eneste ændring.
 
-Kurser og metoder
-Certificeret i ITIL Foundation samt kurser i agil leverance, Scrum og samarbejde i større finansielle organisationer.
+I hverdagen arbejder Testkonsulent 041 tæt sammen med både udviklingsteams, driftsorganisationer og forretningsansvarlige. Styrken ligger i at oversætte stramme bankkrav til ren, gentagelig infrastrukturkode og robuste containeropsætninger uden unødig kompleksitet. Når der opstår tidspres før en regulatorisk frist eller en større produktionssætning, bevarer vedkommende roen, bryder fejlene systematisk ned og får løsningen bragt sikkert i drift med fuld dokumentation.
 
-Sprog og sikkerhedsgodkendelse
-Taler og skriver flydende dansk og engelsk. Ingen sikkerhedsgodkendelse.
+Samarbejdsformen er direkte, konstruktiv og forankret i konkrete leverancer. Testkonsulent 041 deler løbende viden gennem kodegennemgange, parprogrammering og skriftlige driftsvejledninger, så kundens egne medarbejdere hurtigt kan overtage ansvaret efter endt opgave.
+
+---
+
+## Kernekompetencer og erfaringsoverblik
+
+* **Rolle:** Cloud-ingeniør og platformsudvikler i banksektoren (11 år, januar 2016 til december 2026)
+* **Docker:** 10 års praktisk udvikling, optimering og fejlretning af containerbilleder og kørselsmiljøer (2017 til 2026)
+* **Azure:** 8 års praktisk kodning, konfiguration og drift af cloud-tjenester og netværksopsætninger i bankmiljøer (2019 til 2026)
+* **Terraform:** 7 års udvikling og vedligeholdelse af genanvendelige moduler til fuldautomatisk klargøring af infrastruktur (2020 til 2026)
+* **Branche:** Bank og finans (detailbanker, erhvervsbanker, sparekasser, realkredit- og investeringsbanker)
+* **Arbejdsform:** Hands-on kodning, fejlretning, automatisering og teknisk vedligeholdelse
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Større dansk detailbank (Bank)
+**Periode:** Marts 2025 til december 2026
+**Rolle:** Senior cloud-ingeniør
+**Forretningsmæssig baggrund:** Banken gennemførte en omfattende konsolidering af sine kundevendte digitale kerneplatforme for at nedbringe driftsomkostningerne og forkorte leveringstiden fra kodeændring til produktionssætning.
+**Udførte opgaver:**
+* Skrev og videreudviklede standardiserede infrastrukturmoduler i Terraform til automatisk oprettelse af isolerede drifts- og testmiljøer i Azure.
+* Programmerede og hærdede basisbilleder i Docker til bankens betalingstjenester, så alle hold byggede på ensartede og sporbare komponenter.
+* Fejlrettede komplekse opstartsproblemer og netværksbegrænsninger mellem bankens interne systemer og nye tjenester placeret i Azure.
+* Vedligeholdt og opgraderede eksisterende Terraform-konfigurationer på tværs af tolv produktionsteams med strenge krav til ændringslogning.
+* Udviklede automatiserede verificeringstrin, der kontrollerede nye Docker-pakker for fejlkonfiguration før godkendelse til produktion.
+* Deltagelse i daglige driftsgennemgange og hurtig fejlfinding ved kritiske hændelser i spidsbelastningsperioder omkring månedsskift.
+
+**Resultat og overdragelse:** Klargøringstiden for nye projektmiljøer i Azure faldt fra knap tre uger til under en arbejdsdag, og alle moduler i Terraform samt driftsvejledninger blev overdraget til bankens faste platformsteam gennem fælles arbejdssessioner.
+**Teknologier:** Docker, Azure, Terraform
+
+### Nordisk finanskoncern (Bank)
+**Periode:** September 2023 til februar 2025
+**Rolle:** Cloud-ingeniør
+**Forretningsmæssig baggrund:** Koncernen samlede flere nationale bankenheders risikorapportering på en fælles cloud-platform for at skabe ensartet datagrundlag og hurtigere kørsler til myndighedsrapportering.
+**Udførte opgaver:**
+* Udviklede og kodede modulære skabeloner i Terraform til udrulning af adskilte regnemiljøer og lagringsområder i Azure.
+* Skrev nye opsætningsfiler i Docker for at indkapsle tunge beregningsjob, så de kunne skaleres op under månedlige rapporteringsvinduer og lukkes ned bagefter.
+* Fejlrettede stabilitetsproblemer i eksisterende containerkørsler, hvor hukommelsesforbrug tidligere førte til afbrudte natkørsler.
+* Vedligeholdt adgangsregler, netværkszoner og logopsamling i Azure i tæt koordinering med bankens sikkerhedsafdeling.
+* Gennemførte tekniske gennemgange af kodebidrag fra fire nordiske udviklingsteams og hjalp med at rette fejl i deres Terraform-opsætning.
+
+**Resultat og overdragelse:** Beregningskørslerne blev stabile uden natlige driftsstop i de sidste ni måneder af forløbet, og de samlede driftsomkostninger i Azure blev reduceret mærkbart gennem automatisk nedskalering.
+**Teknologier:** Docker, Azure, Terraform
+
+### Dansk realkredit- og bankkoncern (Bank)
+**Periode:** Februar 2022 til august 2023
+**Rolle:** Cloud- og platformsingeniør
+**Forretningsmæssig baggrund:** Koncernen ønskede at flytte en række udlåns- og rådgivningsapplikationer fra ældre fysiske servermiljøer til en moderne cloud-platform med høj tilgængelighed og dokumenteret gendannelsesevne.
+**Udførte opgaver:**
+* Programmerede infrastrukturbeskrivelser i Terraform, der muliggjorde fuld genopbygning af koncernens test- og produktionsmiljøer i Azure fra bunden.
+* Udviklede og tilpassede Docker-containere til seks eksisterende bankapplikationer, så de kunne afvikles ensartet på tværs af udvikling, test og produktion.
+* Fejlrettede fejl i opbygningen af miljøspecifikke konfigurationsfiler og sikrede klar adskillelse mellem kunde- og testdata.
+* Vedligeholdt daglig drift af kørende tjenester i Azure og gennemførte planlagte gendannelsesøvelser for at dokumentere driftssikkerheden over for intern revision.
+* Skrev konkrete arbejdsgange og tjeklister til bankens interne ingeniører om opdatering af Docker-billeder og versionsopgraderinger i Terraform.
+
+**Resultat og overdragelse:** Alle seks applikationer blev flyttet til Azure uden uplanlagt nedetid for rådgiverne, og gendannelsesøvelserne blev godkendt uden anmærkninger fra revisionen.
+**Teknologier:** Docker, Azure, Terraform
+
+### Mellemstor dansk erhvervsbank (Bank)
+**Periode:** Fra januar 2020 til januar 2022
+**Rolle:** Cloud-ingeniør
+**Forretningsmæssig baggrund:** Banken igangsatte et flerårigt program for at automatisere driften af sine erhvervsportaler og fjerne manuelle serverændringer, som tidligere skabte uforudsigelige fejl ved opdateringer.
+**Udførte opgaver:**
+* Indførte og skrev bankens første samlede kodebase i Terraform til styring af ressourcer, netværk og sikkerhedsgrupper i Azure.
+* Udviklede standardiserede byggefiler i Docker til bankens digitale erhvervsløsninger og hjalp udviklerne med at få løsningerne til at køre stabilt lokalt og i skyen.
+* Fejlrettede forskelle mellem test- og produktionsopsætninger i Azure ved gradvist at flytte manuelt oprettede komponenter ind under styring med Terraform.
+* Vedligeholdt løbende opdateringer af containerbilleder i Docker og lukkede kendte sårbarheder efter faste månedlige rutiner.
+* Dokumenterede kodebasen og gennemførte praktisk oplæring af tre nyansatte driftsingeniører i brugen af Terraform og Docker.
+
+**Resultat og overdragelse:** Antallet af fejl relateret til manuelle konfigurationsændringer faldt markant, og bankens eget hold fortsatte videreudviklingen af kodebasen direkte efter overdragelsen.
+**Teknologier:** Docker, Azure, Terraform
+
+### Regional dansk sparekasse (Bank)
+**Periode:** Januar 2019 til december 2019
+**Rolle:** Cloud-ingeniør
+**Forretningsmæssig baggrund:** Sparekassen tog de første konkrete skridt mod at afvikle nye kundetjenester i skyen og havde brug for en erfaren tekniker til at opbygge driftsklare miljøer og sikre stabil containerafvikling.
+**Udførte opgaver:**
+* Opsatte og kodede de første driftsmiljøer i Azure med fokus på netværksadskillelse, sikker trafikstyring og central logopsamling.
+* Udviklede containeropsætninger i Docker til sparekassens nye digitale kundevendte services og interne støtteværktøjer.
+* Fejlrettede forbindelsesfejl og svartidsproblemer mellem tjenester i Azure og sparekassens eksisterende bankkerne.
+* Vedligeholdt de kørende Docker-miljøer, optimerede opstartstider og reducerede billedstørrelser for hurtigere udrulninger.
+* Udarbejdede håndgribelige driftsvejledninger og fejlfindingsguider til sparekassens lokale driftsgruppe.
+
+**Resultat og overdragelse:** Sparekassen fik sine første to produktionsløsninger sikkert i drift i Azure med stabil afvikling i Docker og et klart dokumenteret grundlag for efterfølgende projekter.
+**Teknologier:** Docker, Azure
+
+### Dansk kapitalforvaltningsbank (Bank)
+**Periode:** I to år fra januar 2017 til december 2018
+**Rolle:** Cloud- og platformsingeniør
+**Forretningsmæssig baggrund:** Banken ønskede at standardisere afviklingen af portefølje- og analyseapplikationer, så nye versioner kunne testes og leveres hurtigere uden konflikter mellem forskellige kørselsmiljøer.
+**Udførte opgaver:**
+* Skrev og vedligeholdt bankens første produktionsklare Docker-filer til indkapsling af interne beregnings- og rapporteringstjenester.
+* Udviklede ensartede opstartsmiljøer i Docker, så udviklingsteams kunne genskabe produktionsfejl direkte på egne maskiner.
+* Fejlrettede pakningsfejl, filrettigheder og afhængighedskonflikter i containeropsætninger under travle leveranceperioder.
+* Programmerede automatiserede bygge- og kontrolrutiner, som verificerede nye Docker-pakker før overførsel til testmiljøerne.
+* Støttede bankens udviklere i den daglige overgang til containerbaseret afvikling gennem løbende kodegennemgange.
+
+**Resultat og overdragelse:** Leveringstiden på nye versioner af bankens interne porteføljeværktøjer blev halveret, og driftsafdelingen overtog en gennemtestet pakke- og udrulningsmodel i Docker.
+**Teknologier:** Docker
+
+### Nordisk investeringsbank (Bank)
+**Periode:** Januar 2016 til december 2016
+**Rolle:** Junior cloud-ingeniør
+**Forretningsmæssig baggrund:** Banken igangsatte et moderniseringsinitiativ i sin it-driftsafdeling med fokus på automatisering af miljøopsætning og forberedelse til fremtidig cloud-baseret afvikling.
+**Udførte opgaver:**
+* Kodede og vedligeholdt automatiserede opsætningsrutiner til klargøring af ensartede test- og forproduktionsmiljøer for bankens udviklingsteams.
+* Fejlrettede fejl i daglige byggeforløb og hjalp med at kortlægge afhængigheder i bankens ældre applikationslandskab.
+* Udviklede strukturerede kontrolpunkter til verifikation af miljøopsætning efter planlagte opdateringer i weekender.
+* Dokumenterede eksisterende driftsgange og forberedte de tekniske forudsætninger for bankens senere skifte til containerbaseret drift.
+
+**Resultat og overdragelse:** Bankens driftsafdeling opnåede mere ensartede testmiljøer og et dokumenteret teknisk udgangspunkt for det efterfølgende moderniseringsarbejde.
+**Teknologier:** Cloud-platform og driftsautomatisering (forberedende fase uden specifikke navngivne værktøjer)
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Professionsbachelor i Softwareudvikling**, Dansk Erhvervsakademi, afsluttet 2015
+* **ITIL Foundation**, kursus og certificering i struktureret it-driftsstyring og ændringshåndtering
+* **Scrum og agil leverance i regulerede miljøer**, efteruddannelseskursus med fokus på tværfagligt teamsamarbejde
+* **Driftssikkerhed og revisionsspor i finansielle it-platforme**, branchekursus
+
+---
+
+## Sprog og formelle forhold
+
+* **Dansk:** Modersmål, flydende i skrift og tale
+* **Engelsk:** Forhandlings- og arbejdssprog på højt niveau i skrift og tale, vant til dagligt samarbejde i nordiske og internationale bankteams
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

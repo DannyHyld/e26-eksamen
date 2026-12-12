@@ -1,10 +1,212 @@
-Testkonsulent 297
-konsulent297@example.com | +45 00 00 02 97 | Testvej 297, 0000 Testby
+# CURRICULUM VITAE
 
-Testkonsulent 297 har i ti år fra 2016 til 2026 arbejdet som softwareudvikler i banksektoren. Gennem hele karrieren har fokus været på stabil backend- og applikationsudvikling til kernefunktioner som kunderegistrering, betalingsafvikling og intern sagsbehandling i tæt samspil med forretningsanalytikere og testspecialister.
+**Navn:** Testkonsulent 297
+**E-mail:** konsulent297@example.com
+**Telefon:** +45 00 00 02 97
+**Adresse:** Testvej 297, 0000 Testby
+**Rolle:** Senior softwareudvikler og systemudvikler
+**Status:** Aktiv freelancekonsulent
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
 
-De seneste ni år (2017 til 2026) har konsulenten skrevet, vedligeholdt og fejlrettet komplekse applikationer i Java samt udviklet og optimeret databaser og datamodeller i MySQL. Opgaverne har spændt fra nyudvikling af kundevendte komponenter til løbende fejlretning og opgradering af driftskritiske moduler med høje krav til oppetid og sporbarhed.
+---
 
-Siden 2018 har Testkonsulent 297 desuden opbygget otte års praktisk erfaring med at kode forretningstjenester i .NET og bygge letvægts webtjenester i Flask. Konsulenten har både skrevet nye integrationer fra bunden og ryddet op i eksisterende kodebaser i agile leveranceteams, hvor Scrum og faste kodegennemgange har været en del af hverdagen.
+## Personlig og faglig profil
 
-Det første år i branchen (2016 til 2017) arbejdede konsulenten med vedligeholdelse, enhedstest og fejlretning på bankens interne rådgiverværktøjer. Uddannelsesmæssigt har konsulenten en professionsbachelor i softwareudvikling fra 2016 og kurser i sikker kodning. Arbejdssprogene er dansk og engelsk, og der er ingen sikkerhedsgodkendelse.
+Testkonsulent 297 er en erfaren og driftsbevidst systemudvikler med 10 års sammenhængende erfaring fra den danske og nordiske banksektor. Gennem et årti i finansielle udviklingsafdelinger har jeg opbygget en grundig forståelse for de strenge krav til datakvalitet, revisionsspor, oppetid og regulatorisk efterlevelse, som kendetegner bankdrift. Jeg trives bedst helt tæt på koden, hvor forretningskrav omsættes til gennemtestede, stabile og vedligeholdelsesvenlige løsninger.
+
+I samarbejdet med forretningsejere, produktspecialister og driftsfolk lægger jeg vægt på klar og direkte kommunikation uden unødig teknisk indpakning. Når et krav er uklart eller gemmer på kanttilfælde i renteberegninger, udlånsregler eller bogføring, stiller jeg spørgsmålene tidligt, så misforståelser bliver løst før implementering. På udviklingsteamet bidrager jeg med konstruktive kodegennemgange, systematisk fejlfinding og en rolig tilgang, når produktionshændelser kræver hurtig handling.
+
+Jeg arbejder metodisk med opdeling af komplekse opgaver, grundige enhedstests og løbende oprydning i teknisk gæld. Gennem de seneste mange år har jeg leveret både nye forretningskritiske komponenter og modernisering af eksisterende kernesystemer, altid med fokus på høj gennemførselskraft og fuld sporbarhed i leverancerne.
+
+---
+
+## Kernekompetencer og teknisk overblik
+
+**Roller og brancheerfaring:**
+- Softwareudvikler og systemudvikler i banksektoren: 10 år (december 2016 til december 2026)
+
+**Teknologier:**
+- Java: 9 år (december 2017 til december 2026)
+- MySQL: 9 år (december 2017 til december 2026)
+- Flask: 8 år (december 2018 til december 2026)
+- .NET: 8 år (december 2018 til december 2026)
+
+**Fagområder i banksektoren:**
+- Kernebank, kontobevægelser, betalingsformidling og afstemning
+- Kreditvurdering, udlånsberegninger og rådgiverværktøjer
+- Regulatorisk indberetning, revisionsspor og transaktionskontrol
+- Datamigrering, ydelsesoptimering og fejlsøgning i højvolumensystemer
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Større dansk detailbank
+**Periode:** Januar 2025 til december 2026 (2 år)
+**Branche:** Bank
+**Rolle:** Senior systemudvikler (konsulent)
+
+**Forretningsmæssig baggrund:**
+Banken gennemførte en trinvis fornyelse af sin interne platform til kreditbehandling og løbende overvågning af privatkunders engagementer for at reducere sagsbehandlingstiden og skabe bedre datakonsistens på tværs af rådgiverkanaler.
+
+**Konkrete arbejdsopgaver:**
+- Udviklede forretningslogik og datatjenester i Java til beregning af rådighedsbeløb, gældsfaktor og risikoklassificering.
+- Programmerede letvægtsservicer i Flask til intern dataudveksling mellem kreditmotorer og sagsbehandlerskærme.
+- Skrev og optimerede komplekse databaseforespørgsler, tabeller og indekser i MySQL for at sikre hurtig opslagstid ved spidsbelastning.
+- Vedligeholdt og udbyggede eksisterende integrationskomponenter i .NET til indlæsning af eksterne indkomst- og ejendomsdata.
+- Fejlrettede periodiske låsekonflikter i MySQL under natlige porteføljekørsler og skrev automatiserede regressionstests til at indfange lignende fejl fremover.
+- Deltog aktivt i kodegennemgange med fastansatte udviklere og dokumenterede ændringer i forretningsreglerne til intern revision.
+
+**Resultater:**
+Sagsbehandlingstiden for standardiserede privatkreditter blev reduceret med knap en tredjedel, og antallet af manuelle datakorrektioner i kreditafdelingen faldt markant i løbet af 2026.
+
+**Teknologier:** Java, MySQL, Flask, .NET
+
+---
+
+### Nordisk erhvervsbank
+**Periode:** Juni 2023 til december 2024 (1 år og 7 måneder)
+**Branche:** Bank
+**Rolle:** Systemudvikler (konsulent)
+
+**Forretningsmæssig baggrund:**
+Erhvervsbanken havde behov for en ny løsning til daglig likviditetsafstemning og afvigelsesrapportering for mellemstore og store erhvervskunder med konti i flere valutaer.
+
+**Konkrete arbejdsopgaver:**
+- Programmerede kernetjenester i .NET til indlæsning, validering og normalisering af daglige transaktionsfiler fra korrespondentbanker.
+- Udviklede supplerende beregningsmoduler i Java til valutakursomregning og automatisk matching af modposter.
+- Skrev datamodeller, lagrede procedurer og arkiveringsrutiner i MySQL med fuld historik til syv års opbevaring.
+- Fejlrettede fejlhåndtering ved ufuldstændige filleverancer, så delvise kørsler kunne genstartes sikkert uden dubletter i bogføringen.
+- Vedligeholdt den eksisterende rapporteringskodebase og refaktorerede ældre moduler for at sænke kørselstiden før morgendagens åbning.
+
+**Resultater:**
+Andelen af automatisk afstemte erhvervsposteringer steg fra 78 procent til over 94 procent, og driftsvinduet for natkørsler blev afkortet med 40 minutter.
+
+**Teknologier:** .NET, Java, MySQL
+
+---
+
+### Dansk realkredit- og bankkoncern
+**Periode:** Januar 2022 til maj 2023 (1 år og 5 måneder)
+**Branche:** Bank
+**Rolle:** Softwareudvikler (konsulent)
+
+**Forretningsmæssig baggrund:**
+Koncernen samlede sine digitale selvbetjeningsfunktioner for boligfinansiering i en fælles serviceplatform, hvor kunder og rådgivere skulle se identiske låneberegninger og gebyroversigter i realtid.
+
+**Konkrete arbejdsopgaver:**
+- Udviklede beregningsservicer i Java til amortiseringsplaner, bidragssatser og indfrielsestilbud.
+- Skrev særskilte mikroservicer i Flask til opslag af historiske rentesatser og sammenligning af lånescenarier.
+- Vedligeholdt databaselaget i MySQL, herunder migreringsskripter ved ændringer i gebyrstrukturer og rentetabeller.
+- Fejlrettede afrundingsafvigelser mellem kundevisning og efterfølgende kontraktdannelse i samarbejde med produktspecialister.
+- Skrev omfattende testsuiter til verifikation af lovpligtige nøgletal før hver kvartalsvis produktionssætning.
+
+**Resultater:**
+Platformen håndterede uden nedetid overgangen til nye renteniveauer i 2022 og 2023, og afvigelser mellem vejledende beregninger og endelige lånedokumenter blev elimineret.
+
+**Teknologier:** Java, Flask, MySQL
+
+---
+
+### Regional dansk sparekasse
+**Periode:** Juli 2020 til december 2021 (1 år og 6 måneder)
+**Branche:** Bank
+**Rolle:** Systemudvikler (konsulent)
+
+**Forretningsmæssig baggrund:**
+Sparekassen skulle styrke den interne kontrol af kundekendskab og dokumentindsamling for at imødekomme skærpede tilsynskrav og undgå manuelle flaskehalse i filialnettet.
+
+**Konkrete arbejdsopgaver:**
+- Programmerede sagsbehandlingsfunktioner i .NET til registrering af kundedokumentation, frister og godkendelsesstatus.
+- Udviklede interne hjælpetjenester i Flask til automatisk kontrol af manglende stamdata og udsendelse af opfølgningsopgaver til rådgivere.
+- Skrev tabeller, visninger og udtræksforespørgsler i MySQL til brug for complianceafdelingens månedlige stikprøver.
+- Vedligeholdt og fejlrettede integrationen mod sparekassens dokumentarkiv, så tidsstempler og brugerhistorik blev gemt korrekt.
+- Optimerede langsomme søgefunktioner i sagsoversigten, efterhånden som datamængden voksede over flere hundrede tusinde dokumenter.
+
+**Resultater:**
+Sparekassen bestod efterfølgende inspektion uden anmærkninger på dokumentationssporet, og filialrådgiverne sparede betydelig tid på manuel opfølgning.
+
+**Teknologier:** .NET, Flask, MySQL
+
+---
+
+### Skandinavisk investeringsbank
+**Periode:** December 2018 til juni 2020 (1 år og 7 måneder)
+**Branche:** Bank
+**Rolle:** Udvikler (konsulent)
+
+**Forretningsmæssig baggrund:**
+Investeringsbanken udbyggede sit interne system til opgørelse af værdipapirbeholdninger, udbyttebetalinger og skatteindberetning for formuende privatkunder i Danmark og det øvrige Norden.
+
+**Konkrete arbejdsopgaver:**
+- Udviklede nye indberetningsmoduler i Java til samling og validering af årsopgørelsesdata på værdipapirer.
+- Programmerede en intern administrationsportal og tilhørende datatjenester i Flask til manuel gennemgang af afviste poster.
+- Skrev integrationskomponenter i .NET mod bankens eksisterende bogføringssystem for at sikre ensartet modregning af kildeskat.
+- Vedligeholdt MySQL-databasen for handels- og beholdningshistorik og rettede fejl i dataindlæsningen ved selskabshændelser som aktiesplit.
+- Fejlrettede skarpe produktionsfejl op mod årsafslutningen, hvor Testkonsulent 297 indgik i en fast vagtordning med driftsteamet.
+
+**Resultater:**
+Årsindberetningerne for både 2019 og 2020 blev afleveret til tiden med et historisk lavt antal efterreguleringer og færre kundehenvendelser til kundeservice.
+
+**Teknologier:** Java, Flask, .NET, MySQL
+
+---
+
+### Landsdækkende andelskasse og bank
+**Periode:** December 2017 til november 2018 (1 år)
+**Branche:** Bank
+**Rolle:** Systemudvikler (fastansat)
+
+**Forretningsmæssig baggrund:**
+Banken var i gang med at samle kundedata fra flere mindre opkøbte filialer i en fælles kundedatabase med ensartet validering og adgangsstyring.
+
+**Konkrete arbejdsopgaver:**
+- Programmerede datarensnings- og konverteringsprogrammer i Java til sammensmeltning af dublerede kunderegistreringer.
+- Skrev databasetabeller, kontrolforespørgsler og afstemningsudtræk i MySQL til verifikation af hver konverteringsbølge.
+- Vedligeholdt eksisterende Java-komponenter til daglig synkronisering mellem kunderegister og kontosystem.
+- Fejlrettede fejlbehæftede adresse- og skattekoder, der tidligere havde skabt manuelle fejludskrifter i backoffice.
+- Udarbejdede tekniske driftsvejledninger og testcases til forretningens brugergodkendelse før idriftsættelse.
+
+**Resultater:**
+Konverteringen af samtlige kunderegistre blev gennemført planmæssigt i weekender uden afbrydelse af den daglige netbank- og filialdrift.
+
+**Teknologier:** Java, MySQL
+
+---
+
+### Mindre dansk privatbank
+**Periode:** December 2016 til november 2017 (1 år)
+**Branche:** Bank
+**Rolle:** Junior softwareudvikler (fastansat)
+
+**Forretningsmæssig baggrund:**
+Privatbanken ønskede at styrke sit interne udviklingsteam med ekstra kapacitet til løbende fejlretning, mindre funktionsudvidelser og automatisering af manuelle backoffice-opgaver.
+
+**Konkrete arbejdsopgaver:**
+- Udviklede mindre beregnings- og rapporteringsfunktioner til støtte for bankens rådgivere og økonomiafdeling.
+- Vedligeholdt interne bankapplikationer, gennemførte struktureret fejlfinding og dokumenterede fundne programfejl.
+- Skrev testbeskrivelser og gennemførte funktionelle tests forud for månedlige systemopdateringer.
+- Bistod erfarne udviklere med dataverifikation og oprydning i ældre skabeloner til kundebreve og kontoudtog.
+
+**Resultater:**
+Bidrog til at nedbringe fejlophobningen i det interne sagsbehandlingssystem og opbyggede et solidt kendskab til bankfaglige begreber og driftsprocedurer.
+
+**Teknologier:** Bankinterne udviklings- og testværktøjer (introduktionsrolle forud for specialisering i Java, MySQL, Flask og .NET)
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+- **Professionsbachelor i Softwareudvikling**, Dansk erhvervsakademi, 2013 til 2016
+- **Certified Scrum Developer / Scrum Master (grundkursus)**, 2021
+- **ITIL 4 Foundation**, 2019
+- **Kursus i finansiel regulering og datakvalitet for it-udviklere**, 2023
+
+---
+
+## Sprog og praktiske oplysninger
+
+- **Dansk:** Modersmål (flydende i skrift og tale)
+- **Engelsk:** Professionelt arbejdsniveau i skrift og tale (erfaring fra nordiske og internationale bankteams)
+- **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
+- **Arbejdsform:** Selvstændig konsulent, tilgængelig for længerevarende udviklingsopgaver i hele Danmark

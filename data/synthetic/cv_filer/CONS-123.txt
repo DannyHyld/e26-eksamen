@@ -1,19 +1,87 @@
-Testkonsulent 123
-Testvej 123, 0000 Testby
-E-mail: konsulent123@example.com
-Telefon: +45 00 00 01 23
+# CV: Testkonsulent 123
 
-BAGGRUND
-Testkonsulent 123 er IT-sikkerhedsspecialist med to års erfaring i den offentlige sektor fra 2024 til 2026. Rollen har haft et tydeligt fokus på at designe sikkerhedsløsninger, opstille krav og fastlægge strukturer for adgang, data og overvågning i tæt samarbejde med offentlige myndigheder og forretningsansvarlige.
+| Felt | Oplysning |
+| :--- | :--- |
+| Navn | Testkonsulent 123 |
+| E-mail | konsulent123@example.com |
+| Telefon | +45 00 00 01 23 |
+| Adresse | Testvej 123, 0000 Testby |
+| Primær rolle | It-sikkerhedsspecialist |
+| Branche | Offentlig sektor |
+| Sprog | Dansk |
+| Sikkerhedsgodkendelse | Ikke sikkerhedsgodkendt |
 
-OPGAVER I DEN OFFENTLIGE SEKTOR
-Regional forvaltning (2025 til 2026)
-Som sikkerhedsspecialist designede Testkonsulent 123 rammerne for efterlevelse af NIS2 på tværs af udvalgte fagsystemer og udarbejdede designforslag til logning og hændelsesovervågning i SIEM. Det seneste år har opgaven også inddraget tilpasning af eksisterende adgangsmodeller i IAM samt løbende opdatering af designet omkring datatransformationer i dbt, så adgang til følsomme tabeller fulgte myndighedens retningslinjer.
+---
 
-Statslig institution (2024 til 2025)
-Tegnede løsningen for roller og rettigheder i IAM og fastlagde strukturen for sporbarhed og dokumentation i datamodeller bygget omkring dbt. Testkonsulent 123 udarbejdede desuden risikovurderinger og beslutningsoplæg til ledelsen, så forretning og drift kunne træffe oplyste valg under implementeringen.
+## Profil
 
-METODER OG FORMALIA
-Kurser i ITIL og agil leverance samt praktisk erfaring med tværfaglige arbejdsgrupper.
-Sprog: Dansk i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Testkonsulent 123 har 2 års fokuseret erfaring som it-sikkerhedsspecialist i den offentlige sektor, hvor opgaverne samler sig om at designe holdbare adgangsmodeller, styringsrammer og datamodeller til sikkerhedsovervågning og revision. Erfaringen dækker 2 år med IAM og dbt samt 1 år med NIS2 og SIEM, alt sammen udført i tæt samspil med offentlige myndigheder, forretningsenheder og driftsorganisationer.
+
+I samarbejdet er Testkonsulent 123 struktureret, lyttende og konkret. Offentlige arbejdsgange indeholder ofte særlige forvaltningsmæssige hensyn og komplekse organisationsstrukturer, og vedkommende lægger vægt på at forstå hverdagen hos sagsbehandlere og kontorchefer, før sikkerhedsdesignet lægges fast. Når myndigheder står over for stramme frister i forbindelse med tilsyn, revisionsbemærkninger eller ny regulering, holder vedkommende fokus på de væsentligste risici og leverer klare, dokumenterede designbeslutninger, som tekniske teams efterfølgende kan bygge og drifte efter.
+
+---
+
+## Fagligt tyngdepunkt
+
+* **It-sikkerhedsspecialist (2 år, offentlig sektor):** Sikkerhedsdesign, kontrolmodeller, risikokortlægning og tværgående sparring med ledelse og drift.
+* **IAM (2 år):** Design af brugerlivscyklus, rolle- og rettighedsmodeller samt godkendelsesgange for offentlige fagsystemer.
+* **dbt (2 år):** Design af datatransformationer og styringsmodeller, der samler rettigheds-, kontrol- og logdata til pålidelig sikkerheds- og revisionsrapportering.
+* **NIS2 (1 år):** Udformning af styringsrammer, gap-analyser, risikostyringsprocesser og hændelsesrapporteringsmodeller.
+* **SIEM (1 år):** Design af overvågningsarkitektur, valg af logkilder, korrelationsscenarier og eskaleringsveje.
+
+---
+
+## Kundeprojekter i den offentlige sektor
+
+### It-sikkerhedsspecialist, statslig infrastrukturmyndighed
+**Periode:** December 2025 til december 2026 (1 år)
+
+Myndigheden skulle løfte sin samlede modenhed inden for cyber- og informationssikkerhed for at imødekomme skærpede krav til kritisk offentlig forvaltning og skabe bedre synlighed over både brugeradgange og sikkerhedshændelser.
+
+* Fastlagde styringsramme, kontrolkatalog og risikostyringsmodel med udgangspunkt i kravene i NIS2, tilpasset myndighedens eksisterende forvaltningsstruktur.
+* Designede overvågningsmodellen omkring SIEM, herunder prioritering af kritiske logkilder, definition af varslingsscenarier og tydelig ansvarsfordeling mellem vagtordning og it-sikkerhed.
+* Var arkitekt for en revideret adgangs- og godkendelsesmodel i IAM, som reducerede antallet af brede administratorrettigheder og indførte faste kvartalsvise rettighedsgennemgange.
+* Tegnede datamodellen i dbt til konsolidering af log- og rettighedsdata, så sikkerhedsledelsen fik et ensartet og dokumenteret datagrundlag til månedlig ledelsesrapportering og tilsyn.
+* Faciliterede arbejdsgruppemøder med systemejere og driftsansvarlige for at sikre, at de nye kontroller kunne fungere i praksis uden at bremse daglig sagsbehandling.
+
+**Resultat og overdragelse:** Myndigheden fik en samlet og revisionsklar dokumentationspakke for NIS2 samt vedtagne designspecifikationer for SIEM, IAM og dbt, som blev overdraget til den faste sikkerhedsafdeling og eksterne implementeringspartnere.
+**Teknologier:** IAM, NIS2, SIEM, dbt.
+
+---
+
+### Sikkerhedsspecialist, kommunalt samarbejde om borgerdata
+**Periode:** Sommeren 2025 til november 2025
+
+Et samarbejde mellem fem kommuner ønskede at rydde op i historiske rettighedstildelinger på tværs af fælles borger- og velfærdssystemer efter gentagne bemærkninger fra den kommunale revision.
+
+* Kortlagde eksisterende roller og funktionsadskillelser på tværs af de fem kommuner og designede en ny, fælles rettighedsmodel i IAM.
+* Fastlagde faste livscyklusregler i IAM for oprettelse, stillingsskift og fratrædelse, så rettigheder blev trukket tilbage samme dag, en medarbejder skiftede opgaver.
+* Tegnede den logiske opbygning af kontrolmodeller i dbt, der sammenholdt personaleregistre med aktive systemadgange og synliggjorde afvigelser for de lokale sikkerhedskoordinatorer.
+* Udarbejdede beslutningsoplæg og overgangsplan til styregruppen med klar prioritering af de mest følsomme borgerregistre først.
+
+**Resultat og overdragelse:** Alle fem kommuner godkendte den fælles rettighedsmodel, og de tidligere revisionsbemærkninger om manglende kontrol med brugeradgange kunne lukkes ved det efterfølgende kontrolbesøg.
+**Teknologier:** IAM, dbt.
+
+---
+
+### It-sikkerhedsspecialist, offentlig uddannelses- og forvaltningsinstitution
+**Periode:** December 2024 til foråret 2025
+
+Institutionen gennemgik en sammenlægning af administrative afdelinger og havde brug for et samlet design til sikker adgangsstyring og bedre overblik over brugerrettigheder i studie- og økonomisystemer.
+
+* Designede en forenklet rolle- og adgangsstruktur i IAM med tydelig adskillelse mellem administrative roller, undervisere og eksterne samarbejdspartnere.
+* Fastlagde datastruktur og valideringsregler i dbt, så institutionen kunne producere ensartede oversigter over aktive rettigheder og godkendelser til brug ved årlig it-revision.
+* Udarbejdede designnotater og kravspecifikationer som grundlag for den efterfølgende tekniske opsætning.
+* Gennemførte afklarende interviews med lokale afdelingsledere for at afstemme praktiske behov mod sikkerhedskrav.
+
+**Resultat og overdragelse:** Testkonsulent 123 afleverede et færdigt sæt arkitektur- og designbeskrivelser for både IAM og dbt samt en konkret indførelsesplan, som institutionens egne it-medarbejdere tog videre i drift.
+**Teknologier:** IAM, dbt.
+
+---
+
+## Uddannelse, certificeringer og øvrige oplysninger
+
+* **Uddannelse:** Cand.it. med fokus på informationssikkerhed og dataforvaltning, dansk universitet (2024)
+* **Certificeringer og kurser:** ITIL Foundation, PRINCE2 Foundation samt kursus i agil leverance
+* **Sprog:** Dansk (modersmål, flydende i skrift og tale)
+* **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse

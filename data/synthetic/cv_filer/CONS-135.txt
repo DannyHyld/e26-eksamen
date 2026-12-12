@@ -1,18 +1,84 @@
+CURRICULUM VITAE
+
 Testkonsulent 135
-Adresse: Testvej 135, 0000 Testby
-E-mail: konsulent135@example.com
+Mail: konsulent135@example.com
 Telefon: +45 00 00 01 35
+Adresse: Testvej 135, 0000 Testby
+Status: Aktiv og tilgængelig for nye opdrag
+Sprog: Dansk og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-PROJEKTLEDELSE I BANKSEKTOREN (2023 TIL 2026)
-Testkonsulent 135 har tre års erfaring som IT-projektleder i bankbranchen. Konsulenten skriver ikke kode, men leder tværfaglige datateams, styrer leveranceplaner, håndterer risici og har budgetansvar over for bankens styregrupper.
+PROFIL
 
-Nordisk detailbank, projektleder for dataplatform (2024 til 2026)
-Ledte et program på tolv specialister, der leverede nye risikorapporter og lovpligtige indberetninger. Testkonsulent 135 styrede milepæle, afhængigheder og leverandøraftaler på tværs af fire tekniske spor: datatransformation i dbt, analysemoduler i Python, datavarehuslag i SQL og ledelsesrapportering i Power BI. Mens udviklerne byggede løsningerne i dbt, Python, SQL og Power BI, koordinerede Testkonsulent 135 forretningskrav, godkendelser i styregruppen, testplaner og overdragelse til drift.
+Testkonsulent 135 er en ambitiøs og velforberedt it-projektleder med 3 års koncentreret erfaring fra bank- og finanssektoren. Fokus i samtlige projekter har været ledelse og styring af dataplatform-, analyse- og rapporteringsleverancer, hvor udviklings- og analyseteams arbejder med dbt, Power BI, SQL og Python.
 
-Dansk erhvervsbank, projektleder for rapportering og data (2023 til 2024)
-Var ansvarlig for tidsplan, økonomi og interessenthåndtering i bankens modernisering af kundedata og nøgletal. Koordinerede ugentlige leverancer fra dataholdet, som arbejdede i SQL, dbt, Python og Power BI, og sikrede at forretningens prioriteringer blev omsat til klare arbejdspakker i et agilt setup efter Scrum og PRINCE2. Samlet giver forløbene tre års dokumenteret projektledererfaring med leverancer omkring dbt, Power BI, SQL og Python i banksektoren.
+I samarbejdet fungerer konsulenten som det samlende led mellem bankens forretningsområder, risiko- og økonomiafdelinger samt de tekniske datateams. Testkonsulent 135 koder og bygger ikke selv løsningerne, men forstår dataflow, kvalitetskrav og tekniske afhængigheder godt nok til at stille de rigtige spørgsmål, udfordre urealistiske estimater og skabe en tydelig plan. Styrken ligger i fast styring af omfang, økonomi, risici og interessenter kombineret med en rolig og ligefrem kommunikation på både dansk og engelsk.
 
-KURSER, SPROG OG SIKKERHED
-Certificeret i PRINCE2 og Scrum.
-Sprog: Dansk og engelsk i tale og skrift.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+I pressede forløb omkring lovpligtige indberetningsfrister eller kvartalsafslutninger holder konsulenten fokus på beslutningskraft, gennemsigtighed og tæt koordinering mellem leverandører, analytikere og forretningsejere.
+
+ERFARING OG KUNDEPROJEKTER I BANKSEKTOREN
+
+Større dansk detailbank (bank)
+Periode: Fra foråret 2026 til december 2026
+Rolle: It-projektleder
+
+Baggrund: Banken gennemførte en omlægning af sin interne ledelses- og filialrapportering for at give erhvervs- og privatkundedirektører et hurtigere og mere ensartet beslutningsgrundlag.
+Ansvar og aktiviteter:
+* Ledte et tværfagligt projektteam på otte specialister med fokus på leveranceplan, fremdrift og kvalitetssikring.
+* Havde budgetansvar for projektet og fulgte løbende op på ressourceforbrug, milepæle og leveranceafvigelser.
+* Koordinerede samarbejdet mellem forretningsejere og datateamet, som opbyggede datatransformationer i dbt, udtræk i SQL, beregningsscripts i Python og ledelsesrapporter i Power BI.
+* Styrede risikolog, ændringsanmodninger og faste styregruppemøder med bankens økonomi- og it-ledelse.
+* Var ansvarlig for planlægning af brugeraccepttest og kontrolleret overdragelse til bankens faste drift og support.
+Resultat: De første tre rapporteringsområder gik i drift til aftalt tid og inden for budgettet, og forretningen fik samlet tidligere spredte opgørelser i én løsning.
+Teknologisk projektområde: dbt, Power BI, SQL, Python.
+
+Nordisk finans- og bankkoncern (bank)
+Periode: Fra foråret 2025 til foråret 2026 (1 år)
+Rolle: Projektleder
+
+Baggrund: Koncernen igangsatte et tværgående projekt for at forbedre datagrundlaget bag kreditrisikoopfølgning og porteføljeanalyse på tværs af danske og nordiske enheder.
+Ansvar og aktiviteter:
+* Var ansvarlig for den daglige projektledelse og fremdriftsstyring i et internationalt projektmiljø med arbejdssprog på både dansk og engelsk.
+* Styrede tidsplan, budget og leveranceaftaler på tværs af risikostyring, dataingeniører og rapportudviklere.
+* Koordinerede leverancerne fra de tekniske specialister, der udviklede datapipelines og testregler i dbt, forespørgsler i SQL, risikoberegninger i Python samt visualiseringer i Power BI.
+* Faciliterede ugentlige afklaringsmøder ved uenighed om nøgletalsdefinitioner mellem landeenhederne.
+* Udarbejdede månedlige status- og beslutningsoplæg til programledelsen og håndterede kritiske afhængigheder til bankens kernesystemer.
+Resultat: Kreditrisikoteams fik et ensartet og dokumenteret datagrundlag på tværs af markederne, og projektet blev overdraget planmæssigt til koncernens faste analyseorganisation.
+Teknologisk projektområde: dbt, Power BI, SQL, Python.
+
+Dansk realkredit- og erhvervsbank (bank)
+Periode: Fra sommeren 2024 til foråret 2025 (9 måneder)
+Rolle: Leveranceprojektleder
+
+Baggrund: Nye krav til intern kontrol og myndighedsrapportering gjorde det nødvendigt at stramme op på datakvalitet, dokumentation og sporbarhed i bankens rapporteringskæde.
+Ansvar og aktiviteter:
+* Ledte leveranceforløbet fra kravspecifikation til godkendt produktionssættelse i tæt samarbejde med compliance- og økonomiafdelingen.
+* Koordinerede opgaverne for teamets udviklere og analytikere, som arbejdede med datamodeller i dbt, datakontrol i SQL, automatiserede kontrolkørsler i Python og afrapportering i Power BI.
+* Styrede testplanlægning, fejlprioritering og afstemning mellem nye tal og historiske regnskabsopgørelser.
+* Havde ansvar for leverandørkoordinering, risikostyring og rettidig eskalering af manglende dataafklaringer.
+Resultat: Banken overholdt den regulatoriske frist uden bemærkninger og opnåede bedre dokumentation af hele rapporteringskæden.
+Teknologisk projektområde: dbt, Power BI, SQL, Python.
+
+Regional dansk sparekasse og detailbank (bank)
+Periode: Fra slutningen af 2023 til sommeren 2024 (8 måneder)
+Rolle: Projektleder (fastansættelse)
+
+Baggrund: Sparekassen ønskede at samle kunde- og produktdata fra flere afdelinger for at give rådgivere og ledelse et bedre overblik over kundelønsomhed og porteføljeudvikling.
+Ansvar og aktiviteter:
+* Ledte projektets første fase fra foranalyse og prioritering til idriftsættelse af de første rapporter.
+* Styrede projektplan, interessentinddragelse og budgetopfølgning over for it-chefen og direktionen.
+* Koordinerede samarbejdet mellem interne datafolk og eksterne specialister omkring datamodellering i dbt, databaseudtræk i SQL, databerigelse i Python og opsætning af dashboards i Power BI.
+* Planlagde introduktion og overdragelse til nøglebrugere i rådgiver- og økonomiafdelingen.
+Resultat: Sparekassen fik etableret et fælles analytisk grundlag for videre rapportering og et tydeligt ejerskab i forretningen.
+Teknologisk projektområde: dbt, Power BI, SQL, Python.
+
+UDDANNELSE, CERTIFICERINGER OG FORMELLE FORHOLD
+
+* Cand.merc. i økonomisk styring og it, dansk handelshøjskole (2023)
+* PRINCE2 Foundation og Practitioner (2024)
+* Certified Scrum Master (2024)
+* Kursus i agil leverance og dataprojektledelse i finanssektoren (2025)
+
+* Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
+* Samlet projektledererfaring: 3 år i banksektoren med fokus på dbt, Power BI, SQL og Python

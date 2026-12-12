@@ -1,16 +1,108 @@
+KONSULENTPROFIL OG CV
+
 Testkonsulent 173
-E-mail: konsulent173@example.com
+Mail: konsulent173@example.com
 Telefon: +45 00 00 01 73
 Adresse: Testvej 173, 0000 Testby
+Status: Aktiv
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Profil
-Projektleder med fjorten års erfaring fra energisektoren og to års erfaring som projektleder i banksektoren. Testkonsulent 173 er vant til samfundskritisk infrastruktur, tunge styringsmodeller og tæt samarbejde med direktioner, leverandører og sikkerhedsudvalg.
+SAMMENFATNING
 
-Energisektoren (14 år, 2012 til 2026)
-Hos danske energiselskaber har konsulenten siden 2012 styret større drifts-, forsynings- og sikkerhedsprogrammer med fuldt budget- og leveranceansvar. Fra 2021 til 2026 har vedkommende gennem fem år ledet udrulningen af IAM på tværs af koncernselskaber. I fire år fra 2022 til 2026 har rollen omfattet projektledelse af ledelsessystem og revisioner efter ISO 27001. Desuden har Testkonsulent 173 i tre år fra 2023 til 2026 koordineret to sammenhængende sikkerhedsinitiativer omkring NIS2 og Zero Trust, herunder tidsplaner, interessenthåndtering og rapportering til bestyrelsens risikokomité. I årene 2012 til 2021 styrede konsulenten løbende opgraderinger af afregnings- og forsyningssystemer.
+Testkonsulent 173 er en senior projekt- og programleder med 16 års dokumenteret erfaring i at lede forretningskritiske it- og sikkerhedsprojekter. Heraf stammer 14 år fra energisektoren og 2 år fra banksektoren. Erfaringen spænder fra store systemudskiftninger og driftsmoderniseringer til regulatoriske sikkerhedsprogrammer inden for ISO 27001, IAM, NIS2 og Zero Trust samt dataprojekter baseret på Spark.
 
-Banksektoren (2 år, 2024 til 2026)
-Sideløbende har konsulenten gennem to år fra 2024 til 2026 været projektleder på et data- og analyseprogram i en nordisk bank med fokus på leverancer bygget omkring Spark. Ansvaret bestod i planlægning, bemanding, koordinering af forretningskrav og styring af eksterne konsulenter omkring Spark-platformen.
+Konsulenten trives i organisationer med høj kompleksitet, mange interessenter og strenge myndighedskrav. I hverdagen kombineres struktureret styring med praktisk forretningsforståelse, så både direktion, driftschefer og tekniske leverandører arbejder mod samme mål. Testkonsulent 173 er vant til at overtage projekter, der er kørt fast i uklare prioriteringer eller leverandørkonflikter, skabe ro om beslutningsprocesserne og bringe leverancerne tilbage på sporet. Arbejdet ligger konsekvent i projekt- og programledelsen med fokus på planlægning, budgetansvar, risikostyring, leverandørstyring og forankring i organisationen, uden selvstændigt teknisk kodearbejde.
 
-Projektledelsesmetoder og øvrige oplysninger
-Certificeret i PRINCE2, SAFe og ITIL. Arbejder ubesværet på dansk og engelsk i både skrift og tale. Har aktiv sikkerhedsgodkendelse.
+NØGLEKOMPETENCER OG ERFARINGSOVERBLIK
+
+Projekt- og programledelse i energisektoren: 14 år
+Projektledelse i banksektoren: 2 år
+Styring af sikkerheds- og complianceprojekter: IAM (5 år), ISO 27001 (4 år), NIS2 (3 år), Zero Trust (3 år)
+Ledelse af dataplatforms- og analyseprojekter: Spark (2 år)
+Budget- og kontraktstyring i flerårige programmer
+Styregrupperapportering, revisionsforberedelse og leverandørledelse
+Metoder og rammeværk: IPMA, PRINCE2, SAFe, ITIL og agil leverance
+
+PROJEKTERFARING
+
+Program- og projektleder, nationalt el- og forsyningsselskab (energisektoren)
+Periode: Januar 2024 til december 2026 (3 år)
+
+Kontekst: Som følge af nye europæiske og nationale krav til kritisk infrastruktur igangsatte selskabet et treårigt sikkerheds- og moderniseringsprogram på tværs af både forsyningskritiske systemer og administrative enheder. Programmet skulle samle efterlevelse af NIS2, fastholdelse og udvidelse af ISO 27001, indførelse af Zero Trust og modernisering af IAM i ét styret forløb.
+
+Opgaver og styring: Konsulenten ledte det samlede program med ansvar for fire delprojektledere, et årligt tocifret millionbudget og koordinering af tre eksterne leverandører. I den daglige styring blev tidsplaner, leveranceafhængigheder og risikobillede holdt samlet på tværs af forretningsområderne. Konsulenten koordinerede afklaringer mellem driftsledelsen, juridiske rådgivere og sikkerhedsansvarlige, styrede forberedelserne til eksterne auditforløb efter ISO 27001 og sikrede klar rapportering til koncernens direktion og styregruppe. Derudover var konsulenten ansvarlig for kontraktuelle milepæle, forandringskommunikation og overdragelse af nye sikkerhedsprocedurer til linjeorganisationen.
+
+Resultat: Programmet nåede alle regulatoriske milepæle inden udgangen af 2026. Organisationen gennemførte ekstern ISO 27001-revidering uden væsentlige anmærkninger, fik etableret ensartet IAM-styring og dokumenteret NIS2-parathed samt fastlagt styringsmodel for Zero Trust i den løbende drift.
+Teknologier og rammer i projektet: ISO 27001, IAM, NIS2, Zero Trust.
+
+Projektleder, regionalt energiselskab (energisektoren)
+Periode: Januar 2023 til december 2023 (1 år)
+
+Kontekst: Energiselskabet skulle forberede sin it- og driftsorganisation til en formel ISO 27001-certificering og samtidig rydde op i rettighedsstyringen for egne teknikere og eksterne servicepartnere gennem en samlet IAM-løsning.
+
+Opgaver og styring: Testkonsulent 173 var ansvarlig for at udarbejde den overordnede projektplan, lede arbejdsgrupper på tværs af forretning og it-drift samt koordinere indsatsen med eksterne rådgivere. Konsulenten styrede gap-analyser, prioriterede lukning af konstaterede mangler, fulgte op på leverandørleverancer og havde budgetansvar for hele forløbet. Gennem faste styregruppemøder blev ledelsen klædt på til at træffe beslutninger om risikotolerance og ressourcetildeling.
+
+Resultat: Selskabet opnåede den planlagte ISO 27001-certificering ved årets udgang og fik indført faste IAM-godkendelsesgange for alle eksterne adgange.
+Teknologier og rammer i projektet: ISO 27001, IAM.
+
+Projektleder, nordisk energihandelsvirksomhed (energisektoren)
+Periode: Januar 2022 til december 2022 (1 år)
+
+Kontekst: Virksomheden oplevede kraftig vækst i antallet af medarbejdere og eksterne konsulenter, hvilket skabte uoverskuelige rettigheder på tværs af handels- og afregningssystemer. Ledelsen ønskede en central IAM-styring med tydelige godkendelsesroller og revisionsspor.
+
+Opgaver og styring: Konsulenten ledte implementeringsprojektet fra leverandørvalg til fuld driftsidriftssættelse i Danmark og nabolandene. Opgaverne omfattede styring af projektteamet, koordinering med lokale afdelingsledere om adgangsroller, opfølgning på leverandørens leveranceplan samt planlægning af brugertest og overgangsaktiviteter. Konsulenten havde også ansvar for forretningsmæssig forankring, så nye ansættelses- og fratrædelsesgange blev fulgt i praksis.
+
+Resultat: Rettighedsstyringen blev samlet i én fælles IAM-proces med månedlige adgangskontroller, hvilket markant reducerede fejl og manuelle sagsgange i supporten.
+Teknologier og rammer i projektet: IAM.
+
+Projektleder, større dansk detailbank (banksektoren)
+Periode: Januar 2020 til december 2021 (2 år)
+
+Kontekst: Banken igangsatte et toårigt projekt for at modernisere sin databehandling til kreditrisiko- og transaktionsrapportering ved hjælp af en ny analyseplatform baseret på Spark. Projektet havde direkte betydning for rettidig myndighedsrapportering og interne risikomodeller.
+
+Opgaver og styring: Konsulenten styrede det tværfaglige leveranceforløb med deltagelse af forretningsanalytikere, risikocontrollere og et udviklingsteam hos en ekstern partner. Ansvarsområdet dækkede projektplanlægning, økonomistyring, leverandøropfølgning, koordinering af datakvalitetsafprøvning og styring af afhængigheder til bankens eksisterende kernesystemer. Konsulenten ledede desuden månedlige styregruppemøder på dansk og engelsk og sikrede løbende afstemning med bankens complianceafdeling frem mod endelig godkendelse og overdragelse til drift.
+
+Resultat: Den nye Spark-baserede rapporteringsplatform blev sat i produktion til tiden og reducerede behandlingstiden for de månedlige risikorapporter betydeligt, samtidig med at datakvaliteten blev mere ensartet.
+Teknologier og rammer i projektet: Spark.
+
+Projektleder, landsdækkende fjernvarme- og energikoncern (energisektoren)
+Periode: Januar 2017 til december 2019 (3 år)
+
+Kontekst: Koncernen skulle udskifte sit ældre kundeafregnings- og målerstyringssystem for over hundrede tusinde kunder for at forbedre faktureringskvaliteten og understøtte nye forbrugstariffer.
+
+Opgaver og styring: Konsulenten havde ansvaret for projektets samlede gennemførelse, herunder leverandørstyring, tids- og budgetstyring samt koordinering af seks delprojekter på tværs af kundeservice, økonomi og målerdrift. Der blev gennemført omfattende prøvekørsler af afregningsforløb, planlagt beredskab omkring overgangen og ledet et bredt uddannelsesprogram for kundeservicemedarbejdere.
+
+Resultat: Systemet blev idriftsat uden fejl i den første hovedfakturering, og antallet af fejlhenvendelser fra kunder faldt markant i løbet af det første driftsår.
+
+Projektleder, vind- og vedvarende energiselskab (energisektoren)
+Periode: Januar 2014 til december 2016 (3 år)
+
+Kontekst: Virksomheden havde behov for et fælles driftsplanlægnings- og vedligeholdelsessystem for produktionsanlæg i Danmark og Nordeuropa for at nedbringe uplanlagt stilstand og koordinere teknikere bedre.
+
+Opgaver og styring: Konsulenten ledte implementeringen i tæt samarbejde med driftsledere og internationale underleverandører. Arbejdet indebar kravstyring, kontrakt- og milepælsopfølgning, koordinering af pilotprojekter på udvalgte anlæg samt forankring af nye arbejdsgange hos vedligeholdelsesteams på tværs af landegrænser.
+
+Resultat: Alle planlagte anlæg kom over på den fælles løsning, hvilket gav bedre overblik over reservedele, serviceintervaller og udnyttelse af teknisk mandskab.
+
+Projektleder, kommunalt ejet forsynings- og energiselskab (energisektoren)
+Periode: Januar 2011 til december 2013 (3 år)
+
+Kontekst: Selskabet gennemførte en større digitalisering af arbejdsordrer, feltregistrering og leverandørkoordinering i netdriften for at erstatte papirbaserede processer.
+
+Opgaver og styring: Konsulenten planlagde og styrede projektet fra foranalyse til idriftsættelse, koordinerede krav og test med feltteknikere og driftsplanlæggere, havde ansvar for økonomi og tidsplan og sikrede struktureret overdragelse til driftsafdelingen.
+
+Resultat: Selskabet opnåede hurtigere sagsafslutning i marken, færre registreringsfejl og et langt bedre dokumentationsgrundlag ved vedligeholdelsesarbejde.
+
+UDDANNELSE OG CERTIFICERINGER
+
+2010: Cand.merc. i strategi, organisation og ledelse
+2008: HA, erhvervsøkonomi
+
+IPMA Level B, certificeret senior projektleder
+PRINCE2 Practitioner
+SAFe Program Consultant
+ITIL Foundation
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale, vant til styregrupper og leverandørsamarbejde på engelsk).
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse til kritiske og fortrolige opgaver.

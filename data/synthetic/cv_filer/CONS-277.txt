@@ -1,18 +1,103 @@
-Testkonsulent 277
-Mail: konsulent277@example.com
+CV: TESTKONSULENT 277
+Cloud Engineer med speciale i offentlig infrastruktur og driftssikre containerplatforme
+
+STAMDATA
+Navn: Testkonsulent 277
+E-mail: konsulent277@example.com
 Telefon: +45 00 00 02 77
 Adresse: Testvej 277, 0000 Testby
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse til arbejde i statslige og sikkerhedsklassificerede miljøer
+Status: Frameldt nye opgaver p.t.
 
-Testkonsulent 277 er cloudingeniør med fem års erfaring fra den offentlige sektor. Fokus ligger på praktisk kodning, stabil drift og systematisk fejlretning i digitale platforme, der understøtter borgervendte tjenester og myndighedsopgaver. Konsulenten indgår typisk direkte i tværfaglige leveranceteams sammen med produktansvarlige, testere og driftsfolk.
+FAGLIG OG PERSONLIG PROFIL
+Jeg er uddannet datamatiker og har arbejdet 5 år som Cloud Engineer udelukkende i den offentlige sektor. Min hverdag handler om at bygge, vedligeholde og fejlrette stabil infrastruktur som kode, så borgervendte fagsystemer og interne forvaltningsløsninger kører forudsigeligt hele døgnet. Jeg trives bedst med hænderne i konfigurationer, moduler og klynger, hvor fejl skal findes ved roden frem for at blive lappet midlertidigt.
 
-Erfaring og teknisk arbejde i det offentlige
-- Fem års samlet virke som cloudingeniør i offentlige styrelser med ansvar for opbygning og løbende vedligeholdelse af produktions- og testmiljøer.
-- Fire års praktisk erfaring med Kubernetes, hvor konsulenten har skrevet konfigurationer, vedligeholdt klynger og fejlrettet afviklingsmiljøer for centrale offentlige løsninger.
-- To års arbejde med Terraform, hvor Testkonsulent 277 har kodet og vedligeholdt infrastrukturmoduler til ensartet udrulning på tværs af miljøer.
-- To års praktisk udvikling og opsætning i AWS med fokus på netværksopsætning, driftsovervågning og fejlretning af skymiljøer.
-- Erfaring med arbejdsgange efter Scrum, Kanban og ITIL-baseret hændelseshåndtering.
+I samarbejdet er Testkonsulent 277 kendt for at stille afklarende spørgsmål tidligt i forløbet, så krav fra sikkerhedsafdelinger, driftsfolk og udviklingsteams bliver omsat til konkrete tekniske løsninger uden misforståelser. Jeg kommunikerer roligt og direkte, både når et driftsnedbrud skal analyseres under tidspres, og når komplekse infrastrukturændringer skal forklares til forretningsansvarlige og produktansvarlige. Jeg dokumenterer løbende det, jeg bygger, så myndighedens egne medarbejdere kan overtage driften uden personafhængighed.
 
-Uddannelse og øvrige oplysninger
-Professionsbachelor i IT-sikkerhed og netværk samt kurser i agil leverance og strukturering af teknisk dokumentation.
-Sprog: Dansk (modersmål) og engelsk på godt skriftligt og mundtligt niveau.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+OVERBLIK OVER ERFARING OG TEKNOLOGIER
+* Rolle: Cloud Engineer og Cloud-ingeniør i den offentlige sektor (5 år, december 2021 til december 2026)
+* Kubernetes: 4 års praktisk erfaring (januar 2023 til december 2026)
+* Terraform: 2 års praktisk erfaring (januar 2025 til december 2026)
+* AWS: 2 års praktisk erfaring (januar 2025 til december 2026)
+* Arbejdsform: Hands-on implementering, kodning af infrastruktur, løbende vedligeholdelse og fejlretning i produktionsmiljøer
+* Metode og samarbejde: Scrum, ITIL, parprogrammering, driftsoverdragelse og dokumentation under offentlige sikkerhedskrav
+
+PROJEKTHISTORIK I DEN OFFENTLIGE SEKTOR
+
+Statslig styrelse (Offentlig sektor)
+Periode: Januar 2026 til december 2026
+Rolle: Cloud Engineer
+Baggrund: Styrelsen samlede en række ældre fagsystemer på en ny fælles cloudplatform for at reducere driftstid ved idriftsættelse og opfylde skærpede krav til adskillelse mellem test, præproduktion og produktion.
+Udført arbejde:
+* Udviklede genanvendelige moduler i Terraform til oprettelse af netværk, adgangsroller og isolerede miljøer på tværs af flere AWS-konti.
+* Skrev og vedligeholdt konfigurationer til styrelsens Kubernetes-klynger, herunder ressourcelofter, netværksregler og automatisk skalering ved spidsbelastning.
+* Programmerede rutiner til automatiseret opdatering af klyngenoder, så sikkerhedsopdateringer kunne gennemføres uden planlagt nedetid.
+* Fejlrettede komplekse netværks- og rettighedsfejl mellem fagsystemer i Kubernetes og bagvedliggende ressourcer i AWS.
+* Vedligeholdt kørselsvejledninger og tekniske driftsmanualer, som blev overdraget til styrelsens faste driftsgruppe.
+* Deltog i løbende opgavestyring efter Scrum sammen med udviklingsteams og sikkerhedskoordinatorer.
+Resultater: Tiden til at oprette et nyt godkendt testmiljø faldt fra tre uger til under en halv arbejdsdag, og styrelsen opnåede ensartet konfiguration i alle tre produktionsklynger uden kritiske driftsafbrydelser.
+Teknologier: AWS, Terraform, Kubernetes.
+
+Offentlig forsynings- og datamyndighed (Offentlig sektor)
+Periode: Januar 2025 til december 2025
+Rolle: Cloud Engineer
+Baggrund: Myndigheden oplevede voksende datamængder fra landsdækkende indberetninger og havde behov for at flytte centrale beregnings- og udstillingsløsninger over på en mere skalerbar cloudopsætning.
+Udført arbejde:
+* Skrev fuldstændig infrastrukturkode i Terraform til opsætning af produktionsmiljøer og sikkerhedszoner i AWS.
+* Udviklede udrulningsmanifester i Kubernetes til seks nye tjenester, som skulle håndtere store indberetningsbølger ved kvartalsafslutninger.
+* Vedligeholdt eksisterende AWS-miljøer med fokus på oprydning i overflødige ressourcer og skærpelse af adgangsstyring.
+* Fejlrettede periodiske flaskehalse i hukommelsesforbrug og genstarter i Kubernetes-pods under belastningstest.
+* Programmerede automatiserede sundhedstjek og gendannelsesforløb, som blev afprøvet i kvartalsvise beredskabsøvelser.
+Resultater: Indberetningsplatformen håndterede årets største spidsbelastning uden nedetid, og de løbende driftsudgifter i AWS blev reduceret med cirka 18 procent gennem tilpasning af kapacitet.
+Teknologier: AWS, Terraform, Kubernetes.
+
+Regional it-organisation (Offentlig sektor)
+Periode: Januar 2024 til december 2024
+Rolle: Cloud-ingeniør
+Baggrund: Den regionale it-organisation skulle konsolidere driften af tolv interne administrative applikationer, som tidligere kørte på spredte og svære at vedligeholde serveropsætninger.
+Udført arbejde:
+* Udviklede standardiserede opsætninger i Kubernetes, så de tolv applikationer kunne afvikles på samme delte containerplatform med klar adskillelse mellem driftsenheder.
+* Skrev konfigurationer til rullende opdateringer og automatisk tilbagerulning, hvis en ny version fejlede ved opstart.
+* Vedligeholdt klyngernes certifikater, netværkssegmentering og ressourcetildeling gennem hele året.
+* Fejlrettede ustabile kommunikationsforbindelser og langsomme opstartstider for centrale sagsbehandlingstjenester i Kubernetes.
+* Udarbejdede tjeklister til produktionssætning i tæt samarbejde med it-organisationens ændringsstyring under ITIL.
+Resultater: Antallet af fejlslagne releases blev halveret i løbet af andet halvår, og driften fik én samlet måde at opdatere og overvåge de tolv systemer på.
+Teknologier: Kubernetes.
+
+Kommunalt it-fællesskab (Offentlig sektor)
+Periode: Januar 2023 til december 2023
+Rolle: Cloud-ingeniør
+Baggrund: Et tværkommunalt it-fællesskab indførte containerbaseret drift for at kunne udrulle fælles selvbetjeningsløsninger hurtigere på tværs af de tilsluttede kommuner.
+Udført arbejde:
+* Skrev grundlæggende og udvidede opsætningsfiler til Kubernetes-klynger i udviklings-, test- og produktionsmiljøer.
+* Udviklede strukturer for navnerum og adgangsbegrænsninger, så hver applikationsgruppe kun kunne tilgå egne ressourcer i Kubernetes.
+* Fejlrettede opstartsfejl, forkerte miljøvariabler og netværksspærringer i tæt samarbejde med applikationsudviklerne.
+* Vedligeholdt platformens opgraderingsplan og gennemførte tre større versionsopgraderinger af Kubernetes uden borgervendt nedetid.
+* Dokumenterede fejlfindingsprocedurer, så Testkonsulent 277 efter endt opgave kunne overlevere driften direkte til det interne driftsteam.
+Resultater: Fællesskabet fik fire nye selvbetjeningsløsninger i stabil drift i Kubernetes og halverede den gennemsnitlige tid fra godkendt test til produktionssætning.
+Teknologier: Kubernetes.
+
+Statsligt it-driftscenter (Offentlig sektor)
+Periode: December 2021 til december 2022
+Rolle: Cloud Engineer
+Baggrund: Driftscentret stod over for en bred teknisk modernisering af sine interne driftsplatforme med fokus på automatisering, ensartede servermiljøer og hurtigere fejlhåndtering for tilknyttede styrelser.
+Udført arbejde:
+* Udviklede og vedligeholdt automatiserede opsætningsrutiner til oprettelse og klargøring af nye test- og driftsmiljøer.
+* Skrev interne driftsscripts og overvågningstjek til tidlig opdagelse af disk-, netværks- og kapacitetsproblemer.
+* Fejlrettede driftsforstyrrelser i tæt samarbejde med første- og andenlinjesupport samt eksterne leverandører.
+* Programmerede mindre hjælpeværktøjer til opsamling af driftsdata og logoplysninger til brug ved månedlige statusgennemgange.
+* Bidrog til udarbejdelse af standarder for ændringshåndtering og sikkerhedskopiering på tværs af driftscentrets systemer.
+Resultater: Manuelt opsætningsarbejde ved klargøring af nye miljøer blev reduceret markant, og driftscentret opnåede hurtigere opklaring af gentagne driftsfejl.
+Teknologier: Cloud-infrastruktur og automatiserede driftsmiljøer (forud for specialisering i Kubernetes, Terraform og AWS).
+
+UDDANNELSE OG CERTIFICERINGER
+* Professionsbachelor i it-sikkerhed og systemudvikling, Dansk Erhvervsakademi, 2018 til 2021
+* ITIL 4 Foundation, certificeret 2023
+* Scrum Foundation, kursus og certificering 2022
+* Løbende interne kurser i offentlig informationssikkerhed og driftsberedskab, 2022 til 2025
+
+SPROG OG SIKKERHEDSGODKENDELSE
+* Dansk: Modersmål
+* Engelsk: Flydende i både skrift og tale, vant til teknisk dokumentation og samarbejde med internationale leverandører
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse (opdateret og aktiv)

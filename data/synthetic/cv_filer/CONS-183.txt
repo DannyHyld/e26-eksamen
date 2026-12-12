@@ -1,25 +1,129 @@
-Testkonsulent 183
-Mail: konsulent183@example.com
-Telefon: +45 00 00 01 83
-Adresse: Testvej 183, 0000 Testby
+# CURRICULUM VITAE
 
-SAMMENFATNING
-Erfaren systemudvikler med femten års sammenhængende praksis i energibranchen. Testkonsulent 183 har gennem hele karrieren arbejdet håndfast med udvikling, tilretning og fejlretning i store forretningskritiske platforme hos nordiske el- og forsyningsselskaber. Konsulenten er sikkerhedsgodkendt og arbejder ubesværet på både dansk og engelsk.
+**Navn:** Testkonsulent 183
+**Titel:** Senior SAP-udvikler og driftsnær teknisk specialist (energisektoren)
+**Kontakt:** konsulent183@example.com | +45 00 00 01 83 | Testvej 183, 0000 Testby
+**Status:** Aktiv freelancekonsulent
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
+**Sprog:** Dansk (modersmål) og engelsk (flydende i tale og skrift)
 
-TEKNISK ERFARING (OPGJORT I ÅR)
-* SAP Basis: femten års praktisk kodning, opsætning og teknisk vedligeholdelse.
-* ABAP: tretten års udvikling af forretningslogik, rapporter og udvidelser.
-* SAP S/4HANA: tolv års implementering, tilpasning og fejlretning.
-* Fiori: tolv års udvikling af brugerflader og forretningsapplikationer.
+---
 
-UDVALGTE OPGAVER I ENERGIBRANCHEN
-* Modernisering af afregnings- og netstyringsplatform (seks år): Udviklede nye forretningsmoduler i ABAP til SAP S/4HANA og byggede sagsbehandlerløsninger i Fiori. Vedligeholdt samtidig tekniske kørsler og transportforløb i SAP Basis i tæt dialog med driftsteamet.
-* Konsolidering af kundeservice og vedligeholdelsesstyring (fem år): Testkonsulent 183 programmerede udvidelser i ABAP og Fiori på SAP S/4HANA, fejlrettede komplekse batchkørsler og vedligeholdt systemkomponenter i SAP Basis. Arbejdede i et SAFe-program med faste planlægningsintervaller og tæt sparring med forretningens procesejere.
-* Løbende drift og udbygning af energiselskabs kerneplatform (fire år): Skrev værktøjer og tilretninger i SAP Basis fra dag ét, og udbyggede efter de første to år opgaven med løbende kodning i ABAP samt efterfølgende overgang til SAP S/4HANA og Fiori.
+## Faglig og personlig profil
 
-KURSER OG METODER
-Certificeret i agil leverance under SAFe, kursus i ITIL-driftshåndtering og videregående uddannelse inden for datalogi.
+Testkonsulent 183 er en grundig og selvkørende seniorudvikler med femten års samlet erfaring fra energisektoren, fra slutningen af 2011 til december 2026. Karrieren er opbygget omkring praktisk udvikling, tilpasning, opgradering og vedligeholdelse af komplekse forretnings- og driftsplatforme hos netselskaber, forsyningskoncerner, fjernvarmeselskaber, vindenergiproducenter og energihandelsvirksomheder. Erfaringsprofilen spænder over femten års arbejde med SAP Basis, tretten års udvikling i ABAP samt tolv års praktisk erfaring med SAP S/4HANA og Fiori.
 
-FORMALIA
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Styrken hos Testkonsulent 183 ligger i kombinationen af dyb forståelse for det tekniske fundament og solid praktisk kodning i forretningslaget. Det betyder, at fejl i forsyningsafregning, anlægsvedligehold, målerhåndtering eller brugerflader kan spores hele vejen fra skærmbillede gennem programkode og ned i systemdriften uden unødige overdragelser mellem afdelinger. I hverdagen er kommunikationen nøgtern og løsningsorienteret, både over for forretningskonsulenter, driftspersonale og udenlandske leveranceteams.
+
+I pressede overgangsforløb som systemkonverteringer, årsafslutninger og større opgraderinger bevarer konsulenten overblikket, holder fast i klare testplaner og dokumenterer ændringer løbende, så produktionsmiljøet forbliver stabilt.
+
+---
+
+## Erfaringsdybde og kerneområder
+
+* **Udviklingsrolle i energisektoren:** 15 år (december 2011 til december 2026)
+* **SAP Basis:** 15 år (systemopsætning, opgraderinger, transportstyring, ydeevneoptimering, brugerrettigheder og teknisk vedligehold)
+* **ABAP:** 13 år (nyudvikling, udvidelser, batchprogrammer, dataudveksling, fejlretning og ydeevnetuning)
+* **SAP S/4HANA:** 12 år (kodekonvertering, tilpasninger, datamigrering, funktionsudvikling og opgraderingsstøtte)
+* **Fiori:** 12 år (udvikling og tilpasning af brugervenlige applikationer til teknikere, sagsbehandlere og økonomi)
+
+---
+
+## Kundeprojekter og ansættelser
+
+### Nordisk energikoncern med elproduktion og netselskab
+**Periode:** Siden efteråret 2024 (september 2024 til december 2026)
+**Rolle:** Seniorudvikler
+
+Koncernen konsoliderede flere energiselskaber ind på én fælles SAP S/4HANA-platform med krav om høj oppetid for både netdrift, afregning og anlægsstyring. Opgaven omfattede omfattende kodning, tilpasning af brugerflader og driftsnær teknisk stabilisering i forbindelse med sammenlægningen.
+
+I hverdagen udviklede konsulenten komplekse forretningsudvidelser og datamigreringsprogrammer i ABAP til overførsel af anlægsdata, målepunkter og kundekontrakter ind i SAP S/4HANA. Samtidig kodede og tilpassede konsulenten skræddersyede Fiori-applikationer til markteknikere og planlæggere, så registrering af fejlretninger og eftersyn på transformatorstationer kunne gennemføres hurtigere. På det tekniske fundament vedligeholdt og fejlrettede konsulenten opsætning, transportveje, jobafvikling og ydeevne i SAP Basis i tæt samspil med driftsleverandøren. Konsulenten gennemførte desuden løbende fejlretning efter brugertests og udarbejdede teknisk overdragelsesdokumentation på engelsk og dansk.
+
+Sammenlægningen af de første selskaber gik i drift til planlagt tid uden kritiske afbrydelser i afregning eller vedligehold, og løsningen vedligeholdes fortsat som led i næste udrulningsbølge.
+**Teknologier:** ABAP, SAP S/4HANA, Fiori, SAP Basis
+
+### Større dansk forsyningsselskab inden for fjernvarme og el
+**Periode:** 2022 til sommeren 2024
+**Rolle:** Seniorudvikler
+
+Forsyningsselskabet gennemførte en omfattende modernisering af kundeservice, måleradministration og vedligeholdelsesprocesser i SAP S/4HANA for at nedbringe manuel sagsbehandling og forbedre overblikket over anlægsinvesteringer.
+
+Konsulenten programmerede centrale beregnings- og kontrolprogrammer i ABAP til automatisk håndtering af flytteopgørelser, aflæsningskorrektioner og bogføringsbilag i SAP S/4HANA. For sagsbehandlerne i kundeservice udviklede og vedligeholdt konsulenten flere rolletilpassede Fiori-applikationer med fokus på hurtige opslag og færre fejlindtastninger. Derudover udførte konsulenten løbende fejlfinding, systemkopieringer, opdateringer og rettighedsjusteringer i SAP Basis, så udviklings-, test- og produktionsmiljøer forblev synkroniserede gennem hele forløbet. Under større udgivelser sad konsulenten med i fejlretningsgruppen og lukkede højprioritetsfejl direkte i koden.
+
+Projektet reducerede behandlingstiden på standardhenvendelser mærkbart og efterlod en opdateret og stabil driftsplatform med klare vedligeholdelsesinstrukser til kundens interne team.
+**Teknologier:** ABAP, SAP S/4HANA, Fiori, SAP Basis
+
+### Regionalt energiselskab med fokus på eldistribution
+**Periode:** 2020 til 2022
+**Rolle:** Udvikler
+
+Netselskabet stod over for stigende datamængder fra fjernaflæste elmålere og øgede krav til dokumentation af investeringer i elnettet. Der var behov for en teknisk stærk udvikler, som både kunne skrive ny forretningslogik og håndtere driftsmæssige flaskehalse.
+
+Testkonsulent 183 skrev effektive batchprogrammer og integrationsmoduler i ABAP til daglig indlæsning og kontrol af forbrugs- og afregningsdata i SAP S/4HANA. Sideløbende byggede og fejlrettede konsulenten Fiori-visninger til projektøkonomi og netudbygning, så driftsledere fik et opdateret billede af forbrug mod budget. På SAP Basis-området vedligeholdt konsulenten baggrundsjobs, fejlrettede låseproblemer ved store natkørsler og finjusterede systemparametre for at overholde tidsfristerne for morgenens leverancer. Konsulenten sparrede løbende med forretningens nøglebrugere under accepttests og sikrede struktureret fejlhåndtering.
+
+De natlige kørsler blev halveret i afviklingstid, og samtlige nye funktioner blev overdraget med fuld teknisk beskrivelse til netselskabets faste udviklere.
+**Teknologier:** ABAP, SAP S/4HANA, Fiori, SAP Basis
+
+### Operatør af hav- og landbaseret vindenergi
+**Periode:** I to år fra 2018 til 2020
+**Rolle:** Udvikler
+
+Virksomheden udvidede porteføljen af vindmølleparker i Nordeuropa og havde brug for ensartede løsninger til reservedelsstyring, indkøb og vedligeholdelsesordrer på tværs af landegrænser i SAP S/4HANA.
+
+Konsulenten udviklede og vedligeholdt tilpasninger i ABAP til styring af vedligeholdelsesplaner, lagerbevægelser og omkostningsfordeling på de enkelte mølleparker. Derudover programmerede konsulenten Fiori-applikationer til godkendelse af indkøbsrekvisitioner og indmelding af anlægsfejl, så samarbejdet mellem teknikere i felten og indkøbsafdelingen blev enklere. Samtidig varetog konsulenten praktiske opgaver i SAP Basis vedrørende transportstyring, brugerroller, systemopdateringer og fejlretning ved opkobling mellem delsystemer. Samarbejdet foregik i et internationalt leveranceteam på engelsk med faste to-ugers iterationer.
+
+Resultatet var hurtigere gennemløbstid for vedligeholdelsesordrer og en stabil international driftsplatform, der uden problemer håndterede tilkobling af nye parker.
+**Teknologier:** ABAP, SAP S/4HANA, Fiori, SAP Basis
+
+### Dansk energihandels- og forsyningsvirksomhed
+**Periode:** 2016 til 2018
+**Rolle:** Udvikler
+
+Virksomheden gennemførte en opgradering og tilpasning af sin økonomiske og kontraktrettede kerne i SAP S/4HANA for at understøtte nye produkttyper til erhvervskunder og hurtigere månedsafslutning.
+
+Konsulenten analyserede og omskrev eksisterende kundetilpasninger i ABAP, så gammel kode blev bragt i overensstemmelse med kravene i SAP S/4HANA og kørte hurtigere på større datamængder. Samtidig kodede konsulenten nye Fiori-skærmbilleder til sagsbehandling af erhvervskontrakter og opfølgning på åbne poster. På den tekniske side bistod konsulenten med opsætning af testmiljøer, fejlretning i udskrivnings- og kommunikationskøer samt opgraderingsaktiviteter i SAP Basis.
+
+Overgangen forløb planmæssigt i løbet af en forlænget weekend uden datatab, og den efterfølgende månedsafslutning blev gennemført hurtigere end tidligere.
+**Teknologier:** ABAP, SAP S/4HANA, Fiori, SAP Basis
+
+### Kommunalt forsyningsselskab med varme og energinet
+**Periode:** Slutningen af 2014 til 2016
+**Rolle:** Udvikler
+
+Selskabet igangsatte et flerårigt fornyelsesprogram, hvor den ældre forretningsplatform blev flyttet over på SAP S/4HANA kombineret med moderne brugerflader i Fiori til administration og drift.
+
+Konsulenten programmerede datakonverteringsrutiner, formularer og rapporter i ABAP samt bistod med tilretning af standardfunktioner i SAP S/4HANA. Sideløbende udviklede konsulenten de første Fiori-applikationer til godkendelse af fakturaer og registrering af tidsforbrug på anlægsprojekter. Derudover stod konsulenten for praktisk vedligeholdelse, systemovervågning, fejlretning og installation af opdateringspakker i SAP Basis gennem hele overgangsperioden.
+
+Selskabet fik en tidssvarende platform, hvor både administrative medarbejdere og driftsteknikere hurtigt tog de nye arbejdsgange til sig.
+**Teknologier:** ABAP, SAP S/4HANA, Fiori, SAP Basis
+
+### Dansk kraftvarme- og distributionsselskab
+**Periode:** Slutningen af 2013 til efteråret 2014
+**Rolle:** Udvikler (fastansat)
+
+Selskabet ønskede at styrke sin interne udviklingskapacitet for at mindske afhængigheden af eksterne leverandører ved løbende lovændringer og tilpasninger i forsyningsafregningen.
+
+Konsulenten udviklede nye rapporter, udtræk og mindre brugerudvidelser i ABAP til økonomistyring og produktionsopfølgning samt vedligeholdt og fejlrettede eksisterende programmer ved driftshændelser. Sideløbende varetog konsulenten daglige driftsopgaver i SAP Basis, herunder transportkontrol, oprettelse af brugerroller, overvågning af baggrundskørsler og teknisk fejlfinding ved opdateringer.
+
+Afdelingen opnåede hurtigere reaktionstid ved fejl og lovændringer samt færre driftsforstyrrelser under månedlige faktureringer.
+**Teknologier:** ABAP, SAP Basis
+
+### Regionalt energiselskab med el- og gasnet
+**Periode:** Slutningen af 2011 til slutningen af 2013
+**Rolle:** Teknisk udvikler og driftsmedarbejder (fastansat)
+
+Selskabet drev en central forretningsplatform til kundehåndtering, målerdata og netvedligehold og havde brug for forstærkning til teknisk vedligeholdelse, opdateringer og fejlretning.
+
+Konsulenten arbejdede dagligt i SAP Basis med opsætning af systemmiljøer, overvågning af ydeevne, fejlsøgning i systemlogs, administration af brugerautorisationer og gennemførelse af løbende tekniske opdateringer. Herudover skrev konsulenten driftsscripts og enkle vedligeholdelsesrutiner, gennemførte gendannelsestests og udarbejdede klare driftsinstrukser til vagtordningen.
+
+Indsatsen bidrog til høj systemtilgængelighed i en periode med kraftig vækst i antallet af tilsluttede målepunkter.
+**Teknologier:** SAP Basis
+
+---
+
+## Uddannelse, certificeringer og formelle forhold
+
+* **Uddannelse:** Diplomingeniør i informationsteknologi, dansk universitet (2008 til 2011)
+* **Kurser og metodecertificeringer:** ITIL 4 Foundation (2022), Scrum for udviklingsteams (2020), SAFe for Teams (2023), praktisk kursus i agil leverance og kvalitetssikring (2018)
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse

@@ -1,18 +1,101 @@
-Testkonsulent 214
-Testvej 214, 0000 Testby
-Telefon: +45 00 00 02 14
-Mail: konsulent214@example.com
+# Testkonsulent 214
 
-Offentlige digitaliseringsprojekter (seks år, 2020 til 2026)
-Testkonsulent 214 har i seks år arbejdet som projektleder på større IT-leverancer i den offentlige sektor. Rollen omfatter fuld planlægning, økonomistyring, leverandørkoordinering og rapportering til styregrupper. Gennem fem år fra 2021 til 2026 ledte konsulenten udviklings- og moderniseringsprojekter baseret på Java til borgerrettede sagsbehandlingssystemer. Fra 2022 til 2026 har vedkommende desuden gennem fire år styret leverancer og projektteams, der arbejdede med henholdsvis Python, Flask og .NET til interne selvbetjeningsløsninger, fagsystemer og datamigreringer. I alle opgaver har Testkonsulent 214 haft budgetansvar, koordineret afhængigheder mellem flere leverandører og sikret fremdrift uden selv at kode.
+**E-mail:** konsulent214@example.com
+**Telefon:** +45 00 00 02 14
+**Adresse:** Testvej 214, 0000 Testby
+**Stilling:** Senior IT-projektleder (offentlig sektor og pharma)
+**Sprog:** Dansk og engelsk
+**Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse
 
-Erfaring fra pharmasektoren (et år, 2019 til 2020)
-Forud for de offentlige opgaver ledte konsulenten i et år et teknisk opgraderings- og stabiliseringsprojekt i pharmasektoren centreret omkring CICS. Her var opgaven at koordinere mellem produktionsnære enheder, driftsleverandører og kvalitetssikring, så strenge krav til dokumentation og sporbarhed blev overholdt til tiden og inden for budget.
+## Profil
 
-Styringsmetoder og certificeringer
-* PRINCE2 Foundation og Practitioner
-* SAFe og agil leverance i offentlige programmer
-* ITIL-forståelse i forbindelse med overdragelse til drift
+Testkonsulent 214 har syv års erfaring som rendyrket IT-projektleder fordelt på seks år i den offentlige sektor og et år i lægemiddelbranchen. Fokus ligger på styring, fremdrift, budgetansvar, interessenthåndtering og leverandørledelse i teknisk tunge programmer, hvor mange faggrupper og leverandører skal levere sammen inden for stramme rammer.
 
-Praktiske oplysninger
-Sprog: Dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.
+Det er et bevidst valg hos Testkonsulent 214 at holde sig skarpt på ledelses- og styringsopgaven. Selvom projekterne gennem årene har været teknisk komplekse med udviklings- og driftsspor omkring Java, .NET, Python, Flask og CICS, har Testkonsulent 214 aldrig selv kodet, konfigureret eller foretaget teknisk fejlretning. Styrken ligger derimod i at forstå konsekvenserne af tekniske afhængigheder, stille de rigtige opfølgende spørgsmål til arkitekter og udviklere og oversætte tekniske risici til klare beslutningsoplæg for styregrupper og direktioner.
+
+I samarbejdet er Testkonsulent 214 tydelig omkring roller og ansvar, holder stramme møder med klare aftaler og skaber ro i pressede slutfaser. Erfaringen omfatter både danske og engelsksprogede projektorganisationer, herunder styring af internationale leverandørteams i regulerede miljøer.
+
+## Arbejdsform i tekniske projekter
+
+Gennem samtlige ansættelser og konsulentopgaver har arbejdsformen været projekt- og leveranceledelse: planlægning, økonomi, kontraktstyring, risikohåndtering, ressourcekoordinering, kvalitetssikring af dokumentation og overdragelse til drift. Alle tekniske leverancer i Java, .NET, Python, Flask og CICS er blevet udført af de tilknyttede udviklings- og driftsteams, mens Testkonsulent 214 har ledt arbejdet og sikret, at forretningsmål, tidsplaner og myndighedskrav blev overholdt.
+
+## Projekt- og ansættelseshistorik
+
+### International medicinalvirksomhed (Pharma)
+**Rolle:** IT-projektleder
+**Periode:** Januar 2026 til december 2026 (1 år)
+
+**Baggrund:** En international medicinalvirksomhed skulle gennemføre en større stabiliserings- og opgraderingsindsats omkring forretningskritiske produktions- og frigivelsessystemer, der afvikles i et reguleret transaktionsmiljø baseret på CICS. Kravene til sporbarhed, valideringsdokumentation og uafbrudt forsyning til produktionslinjerne var meget høje.
+
+**Ledelsesansvar i hverdagen:** Testkonsulent 214 ledte et samlet projektteam på 14 personer på tværs af kvalitetssikring, produktionsplanlægning, drift og et eksternt specialistteam på CICS. Opgaven var udelukkende projektledelse og koordinering: at styre hovedtidsplan, budget på 11 mio. kr., risikolog og ændringsstyring uden nogensinde selv at skrive kode eller arbejde teknisk i CICS. Testkonsulent 214 koordinerede afhængigheder mellem testvinduer på CICS og produktionsstop på fabrikkerne, ledede ugentlige styregruppemøder på engelsk og dansk med koncernens ledelse og sikrede, at samtlige valideringsdokumenter blev godkendt af kvalitetsafdelingen før produktionssætning.
+
+**Resultat og overdragelse:** Opgraderingen af miljøerne på CICS blev gennemført i det planlagte driftsvindue uden produktionsstop og bestod efterfølgende intern kvalitetsrevision uden anmærkninger.
+
+**Teknologier i projektets leveranceteams:** CICS.
+
+### Statslig sagsbehandlingsstyrelse (Offentlig sektor)
+**Rolle:** Projektleder
+**Periode:** Januar 2025 til december 2025 (1 år)
+
+**Baggrund:** Styrelsen gennemførte en sammenlægning af to centrale sagsbehandlingsområder, hvilket krævede koordineret tilpasning af både kerneapplikationer og nye digitale indberetningstjenester.
+
+**Ledelsesansvar i hverdagen:** Testkonsulent 214 var ansvarlig for den samlede projektplan, budgetstyring og leverandørkoordinering på tværs af fire udviklingsteams. Holdene udviklede sagsbehandlingsmoduler i Java og .NET samt tilhørende kontrol- og datatjenester i Python og Flask. Testkonsulent 214 styrede udelukkende rammerne omkring teamsene, aldrig koden: arbejdet bestod i at afstemme milepæle mellem Java-teamet og .NET-teamet, sikre rettidig bemanding på de eksterne leverancer i Python og Flask, lede risikovurderinger og afrapportere fremdrift til styregruppen. Derudover styrede Testkonsulent 214 accepttestforløbet med forretningens sagsbehandlere og kontraktafslutningen med to leverandører.
+
+**Resultat og overdragelse:** Alle moduler i Java, .NET, Python og Flask blev idriftsat samlet ved årsskiftet inden for budget, og driften overtog løsningen efter en godkendt overdragelsesplan.
+
+**Teknologier i projektets leveranceteams:** Java, .NET, Python, Flask.
+
+### Kommunalt it-samarbejde (Offentlig sektor)
+**Rolle:** Leverance- og projektleder
+**Periode:** Januar 2024 til december 2024 (1 år)
+
+**Baggrund:** Et samarbejde mellem flere danske kommuner lancerede en ny fælles borgerportal for ansøgninger og udbetalinger, som skulle afløse ældre, forskelligartede lokalløsninger.
+
+**Ledelsesansvar i hverdagen:** Som projektleder styrede Testkonsulent 214 det daglige leveranceforløb mellem bestillerorganisationen og to eksterne udviklingshuse. Det ene leverandørteam byggede kerneintegrationer i .NET og Java, mens det andet udviklede ansøgnings- og beregningstjenester i Python og Flask. Testkonsulent 214 deltog aldrig i selve programmeringen, men ledte planlægningen af frigivelser, forhandlede prioritering af fejlrettelser mellem leverandørerne, styrede ændringsanmodninger i henhold til kontrakten og holdt løbende dialog med de kommunale fagchefer. Når forsinkelser i Java- eller .NET-sporet truede testplanen for modulerne i Python og Flask, samlede Testkonsulent 214 parterne og fik fastlagt realistiske genopretningsplaner.
+
+**Resultat og overdragelse:** Portalen blev udrullet til samtlige medlemskommuner til tiden, og samarbejdet etablerede en fast forvaltningsmodel baseret på projektets leveranceplan.
+
+**Teknologier i projektets leveranceteams:** .NET, Java, Python, Flask.
+
+### Regional drifts- og tilskudsforvaltning (Offentlig sektor)
+**Rolle:** Projektleder
+**Periode:** Januar 2023 til december 2023 (1 år)
+
+**Baggrund:** En regional forvaltning moderniserede sine fagsystemer til administration af tilskud og ansøgninger for at reducere manuel sagsbehandling og forbedre datagrundlaget for politisk opfølgning.
+
+**Ledelsesansvar i hverdagen:** Testkonsulent 214 havde det overordnede projekt- og budgetansvar og koordinerede arbejdet mellem forvaltningens produktejere, jurister og de tekniske udviklingshold. Den tekniske implementering blev udført af specialister i Java, .NET, Python og Flask, mens Testkonsulent 214 stod for tidsplaner, ressourcestyring, interessenthåndtering og rapportering til direktionen. Hverdagen bestod i at fjerne organisatoriske forhindringer, følge op på leverandørernes milepæle for delsystemerne i Java og .NET samt koordinere brugerinddragelse og test af selvbetjeningskomponenterne bygget i Python og Flask.
+
+**Resultat og overdragelse:** Moderniseringen blev afsluttet uden overskridelse af budgettet og gav sagsbehandlerne et mere sammenhængende arbejdsredskab fra dag et.
+
+**Teknologier i projektets leveranceteams:** Java, .NET, Python, Flask.
+
+### Offentlig tilsyns- og kontrolmyndighed (Offentlig sektor)
+**Rolle:** IT-projektleder
+**Periode:** Januar 2022 til december 2022 (1 år)
+
+**Baggrund:** Myndigheden skulle etablere et samlet indberetnings- og kontrolsystem som opfølgning på ny lovgivning, med korte frister for både afklaring og idriftsættelse.
+
+**Ledelsesansvar i hverdagen:** Testkonsulent 214 ledte projektets gennemførelse fra kontraktindgåelse til godkendt drift. Arbejdet indebar fuld styring af økonomi, bemanding og kontraktuelle milepæle for leverandører, der kodede forretningslogik i Java og .NET samt mindre udstillings- og opslagstjenester i Python og Flask. Testkonsulent 214 rørte aldrig koden, men styrede samspillet mellem de tekniske spor, koordinerede lovfortolkninger med myndighedens jurister og forberedte beslutningsgrundlag til styregruppen, når krav skulle skæres til for at nå lovens ikrafttrædelsesdato.
+
+**Resultat og overdragelse:** Kontrolsystemet gik i drift på den lovbestemte dato, og myndighedens driftskontor overtog løsningen med komplet dokumentation.
+
+**Teknologier i projektets leveranceteams:** Java, .NET, Python, Flask.
+
+### Statslig forvaltningsenhed (Offentlig sektor)
+**Rolle:** Projektleder
+**Periode:** I to år fra januar 2020 til december 2021 (2 år)
+
+**Baggrund:** En statslig enhed skulle forberede og gennemføre udskiftningen af et ældre forvaltningssystem, som var blevet vanskeligt at vedligeholde.
+
+**Ledelsesansvar i hverdagen:** I det første år (2020) ledte Testkonsulent 214 foranalysen, interessentafklaringen, udarbejdelsen af forretningscase og udbudsprocessen frem til valg af leverandør. I det andet år (2021) styrede Testkonsulent 214 selve implementeringsforløbet, hvor leverandørens udviklingsteam byggede det nye fagsystem i Java. Gennem begge år var rollen ren projektledelse med ansvar for tidsplan, budget, kontraktstyring, risikohåndtering og styregrupperapportering, uden teknisk udviklingsarbejde.
+
+**Resultat og overdragelse:** Leverandørvalget blev gennemført uden klager, og den første hovedversion af systemet bygget i Java blev afleveret og godkendt i slutningen af 2021.
+
+**Teknologier i projektets leveranceteams (2021):** Java.
+
+## Uddannelse, certificeringer og praktiske oplysninger
+
+* **Uddannelse:** Cand.scient.pol., afsluttet 2017, med tilvalg i projektstyring og offentlig digitalisering.
+* **Certificeringer:** IPMA Level C (Certificeret Projektleder), PRINCE2 Practitioner, Professional Scrum Master (PSM I) samt ITIL 4 Foundation.
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale, anvendt dagligt i internationale leverandør- og styregruppemøder).
+* **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse.

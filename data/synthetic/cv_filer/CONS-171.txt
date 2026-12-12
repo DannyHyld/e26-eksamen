@@ -1,19 +1,150 @@
+CURRICULUM VITAE
+
 Testkonsulent 171
-Adresse: Testvej 171, 0000 Testby
+Mail: konsulent171@example.com
 Telefon: +45 00 00 01 71
-E-mail: konsulent171@example.com
+Adresse: Testvej 171, 0000 Testby
+Status: Aktiv konsulent
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Baggrund
-IT-projektleder med tretten års sammenhængende erfaring fra den offentlige sektor i perioden 2013 til 2026. Testkonsulent 171 har bred praksis i at lede forvaltningsnære IT-projekter, hvor mange myndighedsinteresser, udbudsregler og stramme tidsplaner skal holdes på sporet.
+PROFIL
 
-Styring og projekterfaring
-Fra 2024 til 2026 har konsulenten gennem to år ledet et sammenhængende vedligeholdelses- og driftsstabiliseringsprojekt for en stor offentlig forvaltningsløsning. Opgaven indebar fuldt ansvar for planlægning, økonomi, leverandøropfølgning og risikostyring for teams, der arbejdede med databaser i DB2, batchafvikling i JCL og online transaktioner i CICS. Testkonsulent 171 fungerede som bindeled mellem styregruppe, driftsorganisation og tekniske specialister, koordinerede testforløb og sikrede dokumenteret overdragelse efter gældende godkendelseskrav.
+Testkonsulent 171 er en erfaren it-projektleder med 13 års sammenhængende erfaring fra offentlige myndigheder, kommunale fællesskaber og regionale organisationer. Gennem hele karrieren har fokus ligget på at planlægge, styre og gennemføre komplekse it-projekter, hvor mange faggrupper, lovkrav og eksterne leverandører skal spille sammen under faste tidsfrister og politisk bevågenhed.
 
-I perioden 2013 til 2024 styrede konsulenten en lang række offentlige digitaliserings- og driftsprojekter, herunder udskiftning af sagsbehandlingssystemer, sammenlægning af myndighedsopgaver og optimering af interne arbejdsgange. Rollen omfattede altid budgetansvar, interessenthåndtering, bemanding og løbende afrapportering til ledelsen.
+I det daglige samarbejde arbejder Testkonsulent 171 roligt, struktureret og direkte. Vedkommende skaber hurtigt overblik over afhængigheder, økonomi og risici og sørger for, at både forretningschefer, sagsbehandlere og tekniske specialister taler ud fra det samme beslutningsgrundlag. Når et forløb kommer under pres, samler projektlederen nøglepersonerne om klare prioriteringer, skærer uvæsentlige opgaver fra og holder styregruppen informeret uden omsvøb.
 
-Uddannelse og kurser
-Certificeret i PRINCE2 Practitioner og ITIL. Har desuden fulgt kurser i den fællesstatslige projektmodel, forhandlingsledelse og agil leverance i offentlige organisationer.
+De seneste to år har projektledelsen været rettet mod forretningskritiske udbetalings- og registersystemer baseret på DB2, JCL og CICS, hvor der har været høje krav til driftsstabilitet, ændringsstyring og planlagte overgange. Arbejdet har udelukkende omfattet projektstyring, koordinering, leverandørledelse og forretningsmæssig forankring, mens den tekniske udvikling og fejlretning har ligget hos specialister og leverandørteams.
 
-Sprog og sikkerhedsgodkendelse
-Arbejdssprog: Dansk i skrift og tale.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+KERNEKOMPETENCER
+
+Projekt- og programledelse i offentlig sektor (13 år)
+Budgetansvar, leverandørstyring og kontraktuel opfølgning
+Styregrupperapportering, gevinstrealisering og risikostyring
+Udbudsforberedelse, anskaffelse og overdragelse til drift
+Projektledelse af systemer med DB2 (2 år), JCL (2 år) og CICS (2 år)
+Forandringsledelse, brugerinddragelse og forankring i forvaltninger
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+December 2024 til december 2026 (2 år)
+Kunde: Statslig udbetalingsmyndighed (offentlig sektor)
+Rolle: Senior it-projektleder
+
+Baggrund: Myndigheden skulle stabilisere, opgradere og fremtidssikre sine centrale udbetalings- og registersystemer, der håndterer månedlige ydelser til flere hundrede tusinde borgere. Tidligere forsinkelser hos en ekstern driftsleverandør gjorde stram projektstyring og tæt risikohåndtering nødvendig.
+
+Ansvar og opgaver:
+- Ledte et tværgående projektteam på femten medarbejdere fordelt på forretningskonsulenter, testkoordinatorer og eksterne udviklere.
+- Havde det fulde budgetansvar og styrede løbende tidsplan, milepæle og ressourceforbrug mod aftalte leverancer.
+- Koordinerede planlægning af kørselsvinduer, ændringsanmodninger og produktionssættelser for systemkomponenter på DB2, JCL og CICS.
+- Gennemførte ugentlige leverandørmøder og håndterede eskaleringer omkring leverancekvalitet og dokumentationskrav.
+- Udarbejdede månedlige statusrapporter, risikolog og beslutningsoplæg til direktion og styregruppe.
+- Planlagde forretningstest og brugeraccept sammen med fagkontorerne før hver hovedudgivelse.
+
+Resultat: Alle planlagte opgraderinger blev gennemført inden for den fastlagte tidsramme uden afbrydelser i de månedlige udbetalinger. Driftsorganisationen overtog opdaterede procedurer og fuld overdragelsesdokumentation.
+Teknologier i projektet: DB2, JCL, CICS.
+
+Januar 2023 til november 2024 (knap 2 år)
+Kunde: Kommunalt it-fællesskab (offentlig sektor)
+Rolle: It-projektleder
+
+Baggrund: Seks samarbejdende kommuner skulle samle deres borgerrettede sagsbehandling på en fælles platform for at nedbringe driftsudgifter og sikre ensartet praksis på tværs af forvaltningerne.
+
+Ansvar og opgaver:
+- Styrede det fælles implementeringsprojekt på tværs af kommunernes projektledere, forvaltningschefer og systemleverandøren.
+- Koordinerede datakonverteringsplaner, oprydningsopgaver og testforløb i hver enkelt kommune.
+- Ledte workshops om arbejdsgange og beslutningskompetence for at sikre ensartet opsætning på tværs af enhederne.
+- Fulgte op på økonomi, ekstrabestillinger og kontraktuelle milepæle i samarbejde med udbudsjurister.
+- Etablerede en samlet plan for uddannelse af superbugere og overgang til lokal support.
+
+Resultat: Samtlige seks kommuner overgik planmæssigt til den fælles platform i to etaper, og sagsbehandlingstiden faldt mærkbart allerede i det første kvartal efter overgangen.
+
+Februar 2021 til december 2022 (knap 2 år)
+Kunde: Regional sundhedsforvaltning (offentlig sektor)
+Rolle: Projektleder
+
+Baggrund: Regionen havde behov for en fælles indkaldelses- og bookingløsning på tværs af flere hospitaler for at reducere udeblivelser og skabe bedre udnyttelse af klinisk kapacitet.
+
+Ansvar og opgaver:
+- Var ansvarlig for projektplan, bemanding og koordinering mellem hospitalsafdelinger, kliniske ressourcepersoner og den eksterne leverandør.
+- Ledte kravspecifikationsforløbet og styrede ændringsønsker, så projektets ramme og tidsplan blev fastholdt.
+- Koordinerede pilotafprøvning på to afdelinger og omsatte erfaringerne til en trinvis udrulningsplan for resten af regionen.
+- Sikrede løbende afstemning med informationssikkerhedsansvarlige og databeskyttelsesrådgivere omkring patientrettede processer.
+- Rapporterede månedligt til den regionale programledelse om fremdrift, økonomi og risici.
+
+Resultat: Løsningen blev taget i brug på alle planlagte ambulatorier, og administrationen af patientindkaldelser blev samlet i færre og mere gennemskuelige arbejdsgange.
+
+Marts 2019 til januar 2021 (knap 2 år)
+Kunde: Statslig erhvervsstyrelse (offentlig sektor)
+Rolle: It-projektleder
+
+Baggrund: Nye lovkrav betød, at virksomheder fremover skulle indberette årsdata gennem en opdateret digital selvbetjeningsløsning med skærpede kontrolregler og kortere sagsbehandlingstid.
+
+Ansvar og opgaver:
+- Ledte projektet fra foranalyse og udbudsforberedelse til idriftsættelse og overdragelse til forvaltningsorganisationen.
+- Koordinerede samarbejdet mellem jurister, forretningsanalytikere, testansvarlige og leverandørens udviklingsteam.
+- Styrede tidsplan og leveranceafprøvning frem mod den lovbestemte ikrafttrædelsesdato.
+- Tilrettelagde brugerinddragelse med repræsentanter fra erhvervslivet for at afprøve formularer og vejledningstekster tidligt i forløbet.
+- Havde ansvar for projektets økonomistyring og kvartalsvise revisioner med den interne controllerfunktion.
+
+Resultat: Selvbetjeningsløsningen gik i luften til lovens ikrafttræden, og antallet af fejlbehæftede indberetninger blev markant lavere end ved den tidligere ordning.
+
+April 2017 til februar 2019 (knap 2 år)
+Kunde: Offentlig indkøbs- og økonomienhed (offentlig sektor)
+Rolle: Projektleder
+
+Baggrund: Enheden ønskede at udskifte et ældre fakturerings- og økonomistyringssystem for at få bedre overblik over rammeaftaler og automatisere godkendelsesforløb.
+
+Ansvar og opgaver:
+- Ledte udbudsprocessen i samarbejde med indkøbsafdelingen og udarbejdede kravbilag samt tidsplan for evaluering.
+- Styrede implementeringsfasen efter kontraktindgåelse, herunder leverandørkoordinering og løbende fremdriftskontrol.
+- Koordinerede brugeraccepttest og oplæring af regnskabsmedarbejdere på tværs af ti underliggende institutioner.
+- Udarbejdede beredskabs- og overgangsplaner for skiftet mellem gammelt og nyt regnskabsår.
+- Overdrog systemansvar, driftsaftaler og forbedringsliste til den faste systemforvalter.
+
+Resultat: Systemskiftet blev gennemført ved regnskabsårets begyndelse uden forsinkede leverandørbetalinger, og godkendelsestiden for fakturaer blev halveret.
+
+Maj 2015 til marts 2017 (knap 2 år)
+Kunde: Større dansk kommune (offentlig sektor)
+Rolle: Projektleder
+
+Baggrund: Kommunen igangsatte et flerårigt initiativ for at digitalisere journalisering, sagsarkiver og aktindsigtsprocesser på tværs af fire forvaltninger.
+
+Ansvar og opgaver:
+- Ledte delprojekterne for kravindsamling, arbejdsgangsanalyse og organisatorisk implementering.
+- Koordinerede samarbejdet mellem arkivmedarbejdere, jurister, lokal it-drift og leverandørkonsulenter.
+- Fulgte tæt op på milepæle, fremdrift og håndtering af modstand mod nye arbejdsrutiner i afdelingerne.
+- Planlagde undervisningsforløb og løbende opfølgning i de første måneder efter ibrugtagning.
+
+Resultat: Alle fire forvaltninger overgik til digital journalisering med ensartede retningslinjer og hurtigere behandling af aktindsigtsanmodninger.
+
+November 2013 til april 2015 (1,5 år)
+Kunde: Statslig uddannelsesinstitution (offentlig sektor)
+Rolle: Projektleder
+
+Baggrund: Institutionen skulle udskifte sit studieadministrative system og samle registrering af studerende, eksamener og holdplanlægning i én sammenhængende løsning.
+
+Ansvar og opgaver:
+- Styrede det samlede implementeringsforløb med ansvar for tidsplan, opgavefordeling og interessenthåndtering.
+- Koordinerede datarensning og prøvekonverteringer med studieadministrationen før den endelige overgang.
+- Afholdt faste statusmøder med ledelsen og sikrede rettidige beslutninger ved afvigelser.
+- Planlagde hypercare-perioden omkring studiestart og sikrede struktureret fejlhåndtering mod leverandøren.
+
+Resultat: Systemet var klar til studiestart og understøttede både eksamensplanlægning og løbende studieadministration uden driftsstop.
+
+UDDANNELSE
+
+2011: Cand.scient.pol., offentlig forvaltning og organisationsstyring
+2009: Bachelor i statskundskab
+
+CERTIFICERINGER OG KURSER
+
+PRINCE2 Practitioner
+IPMA Level C, certificeret projektleder
+ITIL Foundation
+Scrum Master, grundkursus i agil projektledelse
+Kursus i offentlige it-kontrakter og leverandørstyring
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+Sprog: Dansk på modersmålsniveau i skrift og tale.
+Sikkerhedsgodkendelse: Testkonsulent 171 har en gyldig sikkerhedsgodkendelse til arbejde med fortrolige opgaver i den offentlige sektor.

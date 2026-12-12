@@ -1,21 +1,147 @@
-Testkonsulent 138
-Mail: konsulent138@example.com
-Telefon: +45 00 00 01 38
-Adresse: Testvej 138, 0000 Testby
+# CV: Testkonsulent 138
 
-SAMMENDRAG
-Testkonsulent 138 er IT-projektleder med otte års erfaring i den offentlige sektor fra 2018 til 2026. Konsulenten har speciale i at lede tekniske moderniseringsprojekter, styre tidsplaner og budgetter samt skabe overblik for styregrupper og offentlige forretningsområder.
+| Nøgledata | Oplysning |
+| :--- | :--- |
+| Navn | Testkonsulent 138 |
+| E-mail | konsulent138@example.com |
+| Telefon | +45 00 00 01 38 |
+| Adresse | Testvej 138, 0000 Testby |
+| Primær rolle | It-projektleder (8 år i den offentlige sektor) |
+| Sprog | Dansk (modersmål) og engelsk (flydende i skrift og tale) |
+| Sikkerhedsgodkendelse | Ingen aktiv sikkerhedsgodkendelse |
 
-LEVERANCEERFARING
-Offentlig digitaliseringsenhed, projektleder (2021 til 2026)
-Ledte gennem fem år overgangen til en fælles containerplatform, hvor Testkonsulent 138 koordinerede leverancer, risici og leverandørindsatser omkring både Docker og Kubernetes. Fra 2023 til 2026 havde konsulenten desuden det overordnede styrings- og budgetansvar for et treårigt program, der flyttede udvalgte offentlige fagsystemer til AWS og indførte ensartet miljøstyring med Terraform. I hele forløbet var rollen fokuseret på projektledelse, ressourcestyring og tæt dialog med både teknikere og direktion.
+---
 
-Kommunal it-organisation, projektleder (2018 til 2021)
-Var ansvarlig for planlægning, interessenthåndtering og fremdriftsrapportering på flere interne it-projekter i den offentlige forvaltning. Koordinerede udbud, testfaser og organisatorisk ibrugtagning på tværs af fagforvaltninger.
+## Ledelsesprofil
 
-METODER OG KURSER
-Certificeret i PRINCE2, Scrum og ITIL. Rutineret i offentlige projektmodeller og agil leverance.
+Jeg er it-projektleder med otte års sammenhængende erfaring fra den offentlige sektor, hvor jeg har ledet komplekse infrastruktur-, platforms- og digitaliseringsprojekter i både statslige styrelser, kommuner, kommunale fællesskaber, regioner og offentlige uddannelsesinstitutioner. Jeg kender vilkårene for offentlige projekter til bunds: stramme bevillingsrammer, udbudsregler, politisk bevågenhed, mange interessenter og høje krav til stabil drift.
 
-ØVRIGE OPLYSNINGER
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Min ledelsesstil er tydelig, rolig og pragmatisk. Jeg sikrer fra dag ét, at roller, beslutningsveje, succeskriterier og risici er aftalt i styregruppen og forstået i projektteamet. Når forudsætninger ændrer sig undervejs, eller leverandører ikke leverer som aftalt, tager jeg fat i problemerne tidligt med konkrete handlemuligheder og gennemsigtig rapportering til ledelsen. Testkonsulent 138 lægger vægt på at bygge bro mellem tekniske specialister, driftsansvarlige og forretningens chefer, så tekniske valg altid kobles til forretningsværdi, økonomi og realistisk overdragelse til drift.
+
+Jeg koder ikke selv, men jeg leder tekniske leveranceteams og leverandører sikkert gennem projekter med høj teknisk kompleksitet. Gennem de seneste fem år har jeg haft det overordnede projektledelsesansvar for programmer og leverancer bygget på moderne container- og platformsdrift, herunder fem års projektledelseserfaring med projekter der anvender Docker og Kubernetes samt tre års projektledelseserfaring med projekter baseret på AWS og Terraform.
+
+---
+
+## Ledelses- og erfaringsområder
+
+* **Offentlig projekt- og programledelse (8 år):** Styregruppebetjening, økonomi- og budgetstyring, tidsplaner, risikostyring, gevinstrealisering, udbudsforberedelse og kontrakt- og leverandørstyring.
+* **Teknologirammer i ledede projekter:** Docker (5 år), Kubernetes (5 år), AWS (3 år) og Terraform (3 år).
+* **Styringsmodeller og metoder:** PRINCE2, SAFe, Scrum, ITIL og Statens IT-projektmodel.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Statslig it-styrelse (offentlig sektor)
+**Periode:** December 2024 til december 2026 (2 år)
+**Rolle:** Senior it-projektleder
+**Teknologier i projektet:** Docker, Kubernetes, AWS, Terraform
+
+**Baggrund:** Styrelsen igangsatte et større moderniseringsprogram for at flytte en portefølje af borger- og virksomhedsrettede løsninger over på en ensartet, skalerbar driftsplatform med kortere frigivelsestider og tydeligere omkostningsstyring.
+
+**Ansvar og opgaver:**
+* Ledte et tværfagligt projektteam på 14 interne og eksterne medarbejdere gennem analyse, etablering og gradvis migrering af de omfattede løsninger.
+* Havde det samlede budget-, tidsplans- og risikoansvar samt forberedte og gennemførte månedlige styregruppemøder på direktionsniveau.
+* Styrede to eksterne leverandører i leverancen af den nye platformsopsætning baseret på AWS, Terraform, Docker og Kubernetes.
+* Koordinerede godkendelser med styrelsens arkitektur-, sikkerheds- og driftsenheder for at sikre overholdelse af offentlige krav til dokumentation og driftssikkerhed.
+* Planlagde og styrede overdragelsen fra projektorganisation til faste driftsteams, herunder bemanding, vagtplaner og uddannelsesforløb.
+
+**Resultat:** Første og anden bølge af løsninger blev sat i drift inden for det godkendte budget og uden uplanlagte driftsforstyrrelser, og styrelsen fik en veldokumenteret driftsmodel for det videre program.
+
+---
+
+### Kommunalt it-fællesskab (offentlig sektor)
+**Periode:** Et år fra december 2023 til november 2024
+**Rolle:** Projektleder
+**Teknologier i projektet:** Docker, Kubernetes, AWS, Terraform
+
+**Baggrund:** Et fællesskab af flere danske kommuner ønskede at samle driften af udvalgte fælleskommunale løsninger på en ny delt platform for at reducere dobbeltarbejde og opnå mere ensartet driftskvalitet.
+
+**Ansvar og opgaver:**
+* Var ansvarlig for den samlede projektplan, bemanding og økonomiopfølgning på tværs af de deltagende kommuners it-chefer.
+* Ledte samarbejdet mellem interne platformsfolk og ekstern leverandør under opbygningen af miljøer i AWS med infrastrukturstyring i Terraform og containerafvikling i Docker og Kubernetes.
+* Faciliterede løbende afklaringer mellem kommunale fagejere, driftsledere og tekniske arkitekter for at håndtere afhængigheder og lokale særkrav.
+* Etablerede faste milepælsgennemgange, risikolog og eskalationsspor, så forsinkelser hos underleverandører blev fanget i tide.
+* Styrede gennemførelsen af driftsprøver og formel overtagelsesforretning.
+
+**Resultat:** Den fælles platform blev idriftsat til den aftalte skæringsdato og overdraget til it-fællesskabets driftsorganisation med samtlige medlemskommuner tilkoblet.
+
+---
+
+### Regionalt it- og sundhedscenter (offentlig sektor)
+**Periode:** December 2022 til november 2023 (1 år)
+**Rolle:** Projektleder
+**Teknologier i projektet:** Docker, Kubernetes
+
+**Baggrund:** Regionen havde behov for at samle og standardisere afviklingen af en række administrative støttesystemer og interne brugerportaler, hvor forskelligartede driftsopsætninger skabte høje vedligeholdelsesomkostninger.
+
+**Ansvar og opgaver:**
+* Ledte omstillingsprojektet fra foranalyse til idriftsættelse med ansvar for tidsplan, ressourcestyring og leverancekvalitet.
+* Koordinerede indsatsen mellem applikationsejere, driftsafdeling og tekniske teams, der omlagde løsningerne til containerbaseret drift med Docker og Kubernetes.
+* Styrede ændringshåndtering og kommunikation til berørte afdelinger, så opdateringsvinduer ikke forstyrrede den daglige drift.
+* Ansvarlig for ugentlig fremdriftsrapportering til programledelsen og opfølgning på afhængigheder til øvrige regionale projekter.
+* Sikrede gennemførelse af beredskabs- og gendannelsesøvelser før endelig produktionssætning.
+
+**Resultat:** De udvalgte systemer blev omlagt til den standardiserede driftsmodel uden budgetoverskridelse, og antallet af driftsfejl ved opdateringer faldt mærkbart.
+
+---
+
+### Statslig forvaltningsmyndighed (offentlig sektor)
+**Periode:** December 2021 til november 2022 (1 år)
+**Rolle:** Projektleder
+**Teknologier i projektet:** Docker, Kubernetes
+
+**Baggrund:** Myndigheden stod over for at hjemtage driften af et centralt sags- og borgersystem fra en ekstern leverandør og samtidig forbedre stabiliteten i frigivelsesprocessen.
+
+**Ansvar og opgaver:**
+* Styrede hjemtagelsesplanen og havde ansvaret for samarbejdet mellem afgivende leverandør og myndighedens nyetablerede drifts- og udviklingsteam.
+* Koordinerede leverancerne omkring etablering af nye afviklingsmiljøer bygget med Docker og Kubernetes, herunder testplaner og acceptkriterier.
+* Ledte ugentlige status- og risikomøder på både dansk og engelsk med leverandørens internationale projektledelse.
+* Fulgt op på kontraktuelle milepæle, mangellister og overlevering af driftsdokumentation.
+* Sikrede ledelsesmæssig opbakning til den afsluttende overgangsweekend og den efterfølgende stabiliseringsperiode.
+
+**Resultat:** Hjemtagelsen blev gennemført inden kontraktudløb, og myndighedens eget team overtog driften med fuldt overblik over system og driftsrutiner.
+
+---
+
+### Større dansk kommune (offentlig sektor)
+**Periode:** December 2020 til november 2021 (1 år)
+**Rolle:** It-projektleder
+
+**Baggrund:** Kommunen skulle gennemføre leverandørskifte og fornyelse af samarbejds- og driftsaftaler på tværs af flere forvaltninger for at styrke styringen af leverancekvalitet og økonomi.
+
+**Ansvar og opgaver:**
+* Ledte projektet gennem kravspecifikation, udbudsstøtte, kontraktforhandling og implementering af ny samarbejdsmodel.
+* Koordinerede arbejdsgrupper på tværs af forvaltninger, økonomi og juridisk afdeling for at samle fælles behov.
+* Havde ansvar for projektets økonomi, risikostyring og afrapportering til kommunens it-styregruppe.
+* Styrede forankringen af nye serviceaftaler og målepunkter hos både interne systemejere og valgte leverandører.
+
+**Resultat:** Den nye leverandør- og driftsmodel blev indført planmæssigt og gav kommunen klarere opfølgning på servicemål og udgifter.
+
+---
+
+### Offentlig uddannelses- og forskningsinstitution (offentlig sektor)
+**Periode:** To år fra december 2018 til november 2020
+**Rolle:** Projektleder
+
+**Baggrund:** Institutionen gennemførte et toårigt digitaliseringsforløb for at ensrette studieadministrative arbejdsgange og styrke samarbejdet mellem lokale fakulteter og central administration.
+
+**Ansvar og opgaver:**
+* Ledte projektet fra indledende behovsafdækning til udrulning på tværs af institutionens afdelinger.
+* Koordinerede workshops med medarbejdere, ledere og eksterne konsulenter for at omsætte forretningsbehov til konkrete leverancer.
+* Udarbejdede tidsplaner, budgetopfølgning og beslutningsoplæg til direktion og styregruppe.
+* Planlagde og gennemførte brugerinddragelse, testforløb og undervisning forud for ibrugtagning.
+
+**Resultat:** De nye arbejdsgange blev taget i brug i alle enheder med høj brugertilfredshed og kortere sagsbehandlingstider. Testkonsulent 138 afsluttede forløbet med en systematisk gevinstopfølgning og overdragelse til linjeorganisationen.
+
+---
+
+## Uddannelse, certificeringer og sprog
+
+* **Cand.merc. i organisation og ledelse**, afsluttet 2018.
+* **PRINCE2 Practitioner**, 2020.
+* **SAFe Agilist**, 2022.
+* **ITIL Foundation**, 2019.
+* **Scrum Master**, 2021.
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale).
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt.

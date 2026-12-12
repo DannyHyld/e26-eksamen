@@ -909,7 +909,8 @@ def generer_konsulenter(seed: int = SEED) -> list[dict[str, object]]:
                 }
             )
 
-    assert len(raadata) == ANTAL_KONSULENTER, f"Forventede {ANTAL_KONSULENTER}, fik {len(raadata)}"
+    if len(raadata) != ANTAL_KONSULENTER:
+        raise ValueError(f"Forventede {ANTAL_KONSULENTER}, fik {len(raadata)}")
 
     # Bland rækkefølgen deterministisk før CONS-001..CONS-300 tildeles, så blok-bias fjernes.
     rng.shuffle(raadata)

@@ -1,16 +1,75 @@
-Testkonsulent 034
-Mail: konsulent034@example.com | Tlf.: +45 00 00 00 34 | Testvej 34, 0000 Testby
+# Testkonsulent 034
+Systemudvikler med fokus på energisektorens kernesystemer
 
-Testkonsulent 034 er systemudvikler med tre års erfaring i energisektoren, fra 2023 til 2026. Fokus ligger på stabil drift, grundig fejlretning og løbende videreudvikling af centrale afregnings- og forsyningssystemer i samarbejde med forretningsspecialister og erfarne kolleger.
+**Mail:** konsulent034@example.com
+**Telefon:** +45 00 00 00 34
+**Adresse:** Testvej 34, 0000 Testby
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse
 
-KONKRETE OPGAVER I ENERGISEKTOREN
-- JCL (tre år): Skrev, testede og vedligeholdt daglige og månedlige batchkørsler til indlæsning af forbrugsdata og kundeberegninger.
-- CICS (to år): Programmerede mindre udvidelser og fejlrettede eksisterende transaktioner brugt af kundeservice og afregningsmedarbejdere.
-- z/OS (to år): Udviklede og fejlrettede driftsnære komponenter på z/OS samt bidrog til oprydning i forældede jobkæder.
-- DB2 (et år): Skrev og tilpassede databaseforespørgsler og vedligeholdt tabelstrukturer i forbindelse med nye rapporteringskrav.
+---
 
-ARBEJDSFORM OG KURSER
-Testkonsulent 034 arbejder i et fast Scrum-team og kender til ITIL-processer for ændringshåndtering og fejlsporing. Har taget interne kurser i kvalitetssikring, testmetodik og energimarkedets forretningsprocesser.
+## Faglig og personlig profil
 
-SPROG OG GODKENDELSE
-Begår sig professionelt på både dansk og engelsk. Har ingen sikkerhedsgodkendelse.
+Testkonsulent 034 er en engageret og struktureret udvikler med tre års fuldtidserfaring i energibranchen fra januar 2024 til december 2026. Hovedarbejdet har hele vejen igennem været praktisk kodning, vedligeholdelse og fejlretning af driftskritiske batch- og transaktionsløsninger, fordelt på tre års erfaring med JCL, to års erfaring med CICS, to års erfaring med z/OS samt et års konkret udviklingserfaring mod DB2.
+
+Selvom konsulenten befinder sig i den tidligere del af karrieren, tager vedkommende et tydeligt ejerskab over sine opgaver fra første fejlbeskrivelse til gennemtestet leverance. Testkonsulent 034 arbejder metodisk med kodegennemgang, reproducerbare testdata og præcis dokumentation af ændringer. I de seneste to projekter har konsulenten også repræsenteret udviklingsteamet på udvalgte styregruppemøder for at give en nøgtern teknisk status på fejlrettelser og driftsstabilitet, men den altovervejende del af arbejdstiden har altid ligget ved tastaturet med konkret programmering, test og fejlfinding.
+
+Kolleger og forretningsrepræsentanter beskriver konsulenten som lærenem, grundig og behagelig at samarbejde med. Når driftsfejl opstår i natlige afregningskørsler eller i kundeopslag, går konsulenten roligt i gang med at isolere fejlen i loggen og rette koden i stedet for at gætte.
+
+---
+
+## Projekthistorik
+
+### Regionalt el- og varmeforsyningsselskab (energi)
+**Periode:** Januar 2026 til december 2026 (1 år)
+**Rolle:** Udvikler
+
+**Kunde og kontekst:**
+Selskabet udbyggede sit afregnings- og kundesystem for at håndtere hyppigere prisjusteringer på el og fjernvarme samt skærpede krav til sporing af historiske forbrugsdata.
+
+**Mit daglige arbejde:**
+Hovedparten af arbejdstiden bestod i direkte programmering, vedligeholdelse og fejlretning på platformen. Jeg udviklede og tilpassede online transaktionsprogrammer i CICS, så kundeservice kunne slå aktuelle og historiske afregningslinjer op uden ventetid. Derudover skrev og vedligeholdt jeg dataudtræk, tabelopdateringer og valideringslogik mod DB2 samt programmerede og fejlrettede batchjob i JCL på z/OS til nattens faktura- og afstemningskørsler. Ud over udviklingsarbejdet deltog jeg i månedlige styregruppemøder som teknisk repræsentant for teamet, hvor jeg kort gennemgik status på fejlretning og afviklingstider. Alle beslutninger om økonomi og tidsplan lå hos projektlederen, mens mit ansvar var selve programkoden, testene og driftsstabiliteten.
+
+**Resultat og teknisk miljø:**
+De nye pris- og historikfunktioner blev sat i produktion til aftalt tid, og fejlraten i de natlige fakturakørsler blev bragt ned. Koden og tilhørende testbeskrivelser blev overdraget til selskabets faste udviklingsgruppe. Anvendte teknologier: DB2, CICS, JCL, z/OS.
+
+---
+
+### Dansk elnetselskab (energi)
+**Periode:** Januar 2025 til december 2025 (1 år)
+**Rolle:** Systemudvikler
+
+**Kunde og kontekst:**
+Elnetselskabet havde behov for at stabilisere behandlingen af daglige målerdata og udbygge sine interne sagsbehandlingsskærme i forbindelse med stigende datamængder i elnettet.
+
+**Mit daglige arbejde:**
+Jeg arbejdede fuldtid som udvikler i et team på fem personer, hvor jeg kodede udvidelser til eksisterende transaktioner i CICS og vedligeholdt de tilhørende batchkørsler i JCL på z/OS. En stor del af hverdagen gik med at fejlrette afviste målerfiler, optimere kørselsrækkefølgen i batchstrømme og gennemføre enheds- og integrationstest før månedlige produktionssætninger. Ved enkelte milepælsafslutninger deltog jeg i styregruppemøder for at besvare tekniske spørgsmål om testdækning og fejlrettelser, men det daglige arbejde var rent praktisk udviklings- og fejlretningsarbejde i koden.
+
+**Resultat og teknisk miljø:**
+Indlæsningen af målerdata kørte stabilt gennem hele vinterens spidsbelastning, og sagsbehandlerne fik hurtigere adgang til fejlrettede målerposter. Samtlige rettelser blev godkendt ved kodegennemgang og overdraget til driftsorganisationen. Anvendte teknologier: CICS, JCL, z/OS.
+
+---
+
+### Landsdækkende energiselskab (energi)
+**Periode:** Januar 2024 til december 2024 (1 år)
+**Rolle:** Udvikler
+
+**Kunde og kontekst:**
+I det første år efter uddannelsen indgik Testkonsulent 034 i energiselskabets afregningsteam, der vedligeholdt de natlige kørsler for fakturering, rykkerbreve og kontrolrapporter.
+
+**Mit daglige arbejde:**
+Jeg skrev nye batchjob og vedligeholdt eksisterende kørselsstrømme i JCL til daglig og månedlig afvikling. Hverdagen bestod i at fejlrette afbrudte job, rette filparametre og sorteringsbetingelser, opbygge testkørsler med anonymiserede kontrolfiler samt opdatere kørselsvejledninger, når nye kontroltrin blev tilføjet. Samarbejdet foregik tæt med afdelingens erfarne udviklere og driftsoperatører, og dele af den tekniske dokumentation blev udarbejdet på engelsk til brug for nordiske samarbejdspartnere.
+
+**Resultat og teknisk miljø:**
+Leverede fejlrettelser og nye kontroljob til tiden gennem hele året og bidrog til færre manuelle genstarter i nattens fakturakørsel. Anvendte teknologier: JCL.
+
+---
+
+## Uddannelse, kurser og formelle forhold
+
+* **Datamatiker**, dansk erhvervsakademi, afsluttet januar 2024
+* **Scrum-grundkursus**, agil teamarbejdsform og sprintplanlægning, 2024
+* **ITIL 4 Foundation**, grundlæggende drifts- og ændringsprocesser, 2025
+* **Sprog:** Dansk (modersmål) og engelsk (stærkt arbejdssprog i både skrift og tale)
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt

@@ -1,9 +1,119 @@
-Testkonsulent 137 | konsulent137@example.com | +45 00 00 01 37 | Testvej 137, 0000 Testby
+# Testkonsulent 137
 
-Testkonsulent 137 har i fjorten år, fra 2012 til 2026, arbejdet som løsnings- og dataarkitekt i detailhandlen. Gennem hele perioden har hovedopgaven været at tegne målarkitektur, fastlægge designprincipper og skabe sammenhæng mellem forretningens behov i butiksdrift, lagerstyring, prissætning og e-handel på den ene side og virksomhedens tekniske dataplatforme på den anden.
+**Løsnings- og dataarkitekt med 14 års erfaring i detailbranchen**
+**Mail:** konsulent137@example.com
+**Telefon:** +45 00 00 01 37
+**Adresse:** Testvej 137, 0000 Testby
+**Sprog:** Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale)
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt
 
-I alle fjorten år har Testkonsulent 137 været arkitekt for løsninger baseret på Python, Spark og dbt. Konsulenten har designet skalerbare datastrømme i Spark til store transaktionsmængder fra detailkæder, fastlagt strukturen for transformationer og datakvalitet i dbt samt tegnet rammerne for analytiske tjenester og automatisering i Python. Siden 2016, altså gennem ti år, har ansvaret desuden omfattet design af ledelses- og butiksrapportering i Power BI, så kædeledelse og indkøbere har kunnet følge salg og kampagner på et fælles og konsistent datagrundlag.
+---
 
-Samarbejdet med kommercielle direktører, produktejere og udviklingsteams bygger på klare arkitekturbeslutninger og praktisk styring gennem metoder som TOGAF, SAFe og agil leverance. Konsulenten har desuden taget kurser i forretningsarkitektur og datastyring.
+## Profil og arbejdsform
 
-Testkonsulent 137 kommunikerer flydende på både dansk og engelsk. Der foreligger ingen godkendelse, da konsulenten er ikke sikkerhedsgodkendt.
+Gennem 14 år har jeg arbejdet som arkitekt for data-, analyse- og rapporteringsløsninger i detailhandlen. Jeg har rådgivet både direktioner, kommercielle afdelinger og tekniske leveranceorganisationer i alt fra dagligvarekæder og byggemarkeder til mode- og specialhandel. Min rolle har konsekvent været at designe sammenhængende og holdbare løsninger, der omsætter store mængder transaktions-, lager- og kundedata til brugbare beslutningsgrundlag for indkøb, prissætning, kampagner og butiksdrift.
+
+Som arkitekt lægger jeg vægt på klarhed og realisme. Testkonsulent 137 bruger hellere en time ekstra ved tavlen med indkøbschefen, økonomidirektøren og udviklingsteamet på at afklare begreber og snitflader end at efterlade en flot tegning, som ingen kan bygge efter. Når tidsplaner presses op mod højsæsoner som julehandel eller større kædesammenlægninger, er min opgave at skære løsningen rigtigt til, fastlægge tydelige arkitekturprincipper og sørge for, at kortsigtede valg ikke spænder ben for driften et år senere.
+
+Min tekniske arkitekturerfaring spænder over 14 år med design af dataplatforme og datastrømme i Python, Spark og dbt samt 10 år med arkitektur for ledelsesinformation, selvbetjeningsanalyse og forretningsrapportering i Power BI. Jeg arbejder metodisk med referencearkitekturer, datamodellering, arkitekturbeslutninger og styring af teknisk kvalitet på tværs af teams. Jeg skriver ikke selv produktionskode til daglig, men sætter retningen, tegner målbilledet, gennemfører arkitekturreviews og sikrer, at løsningerne hænger sammen fra kassesystem til direktionsrapport.
+
+---
+
+## Erfaring og udvalgte arkitekturforløb
+
+### Chefarkitekt for data og analyse, Landsdækkende dagligvarekoncern (detail)
+**Periode:** I to år fra november 2024 til november 2026
+
+Koncernen ønskede at samle sin kommercielle dataarkitektur på tværs af flere butikskæder for at give kategori-, indkøbs- og driftschefer bedre overblik over madspild, bruttomarginer og kampagneeffekt. Det eksisterende miljø bestod af flere historiske løsninger med modstridende nøgletal og lange opdateringstider, hvilket skabte mistillid til tallene på ugentlige salgsmøder.
+
+Jeg var ansvarlig for at tegne koncernens samlede målbillede for dataplatform og forretningsrapportering. Jeg designede en lagdelt dataarkitektur med tydelig ansvarsfordeling mellem rå dataindlæsning, datatransformation og præsentation. Konkret fastlagde jeg arkitekturmønstre for skalerbar databehandling i Spark, standardiserede orkestrerings- og datakvalitetsprincipper i Python samt designede et fælles transformations- og domænelag i dbt, så begreber som omsætning, svind og lagerdage blev defineret ét sted. På præsentationslaget designede jeg styringsmodellen og de semantiske datamodeller i Power BI, så både centrale analytikere og butikschefer kunne arbejde i ensartede og styrede rapporter. Undervejs ledede jeg ugentlige arkitekturreviews med de udførende teams og afstemte prioriteringer med koncernens kommercielle ledelse.
+
+Forløbet resulterede i en vedtaget referencearkitektur, som fire udviklingsteams arbejdede direkte ud fra, og i en markant reduktion i antallet af modstridende ledelsesrapporter. Ved afslutningen blev arkitekturdokumentation, designprincipper og beslutningslog overdraget til koncernens faste enterprisearkitekter.
+
+**Anvendte teknologier i arkitekturen:** Python, Spark, dbt, Power BI.
+
+---
+
+### Løsnings- og dataarkitekt, Nordisk bolig- og livsstilskæde (detail)
+**Periode:** November 2022 til oktober 2024 (2 år)
+
+Kæden befandt sig i en kraftig vækst inden for nethandel kombineret med et stort netværk af fysiske butikker i Norden. Ledelsen manglede et samlet billede af kunderejser, returneringer og lagerbinding på tværs af lande og salgskanaler, og de eksisterende udtræk kunne ikke følge med ved store kampagnedage.
+
+I rollen som løsnings- og dataarkitekt designede jeg en samlet nordisk data- og rapporteringsplatform, der kunne håndtere både daglige butikstransaktioner og digitale salgsdata i samme model. Jeg fastlagde arkitekturen for højvolumen-processering i Spark, tegnede strukturen for de modulære dataflows i Python og designede en domæneopdelt modelstruktur i dbt med klare navngivnings- og testkrav. Derudover var jeg arkitekt for koncernens rapporteringslag i Power BI, hvor jeg opstillede principper for adgangsstyring, genbrugelige datamodeller og ydeevne, så landechefer og sortimentsansvarlige kunne analysere salg og lager uden ventetid. Jeg fungerede som bindeled mellem danske og øvrige nordiske interessenter og afholdt jævnlige workshops på engelsk og dansk.
+
+Løsningen blev taget i brug i alle nordiske lande før højsæsonen i 2024 og gav indkøbsafdelingen et ensartet grundlag til lagerallokering mellem netbutik og fysiske butikker. Arkitekturen og vedligeholdelsesprincipperne blev forankret i en nyetableret intern arkitekturgruppe.
+
+**Anvendte teknologier i arkitekturen:** Python, Spark, dbt, Power BI.
+
+---
+
+### Enterprise- og dataarkitekt, Større dansk byggemarkedskæde (detail)
+**Periode:** 2020 til 2022 (november 2020 til oktober 2022)
+
+Byggemarkedskæden betjente både private kunder og professionelle håndværkere med komplekse rabataftaler, leverandørbonusser og lokale prisstrukturer. Der var et stort behov for en ny arkitektur, der kunne synliggøre den reelle dækningsgrad pr. kundesegment og varegruppe uden tunge manuelle regneark.
+
+Jeg var arkitekt for det samlede datafundament og fastlagde både forretnings- og løsningsarkitekturen i tæt samarbejde med økonomi, indkøb og it-ledelsen. Jeg designede datamodeller for transaktioner, rabatstrukturer og lagerbevægelser i dbt, fastlagde principperne for tunge beregnings- og sammenstillingskørsler i Spark og tegnede designet for de tilhørende styrings- og indlæsningskomponenter i Python. Til ledelses- og butiksopfølgning designede jeg en skalerbar løsning i Power BI, hvor salgsledere fik overblik over dækningsbidrag, kampagneafvigelser og leverandørvilkår. Jeg udarbejdede også kravene til datakvalitetsovervågning og godkendte løsningsdesign fra både interne udviklere og eksterne leverandører.
+
+Resultatet var en samlet arkitektur, der erstattede flere fragmenterede rapporteringsmiljøer og skabte gennemsigtighed i kædens rabat- og bonusøkonomi. Overdragelsen omfattede komplette arkitekturtegninger, modelbeskrivelser og oplæring af interne nøglepersoner.
+
+**Anvendte teknologier i arkitekturen:** Python, Spark, dbt, Power BI.
+
+---
+
+### Løsningsarkitekt for analyse og rapportering, Skandinavisk mode- og tekstilkoncern (detail)
+**Periode:** 2018 til 2020 (november 2018 til oktober 2020)
+
+Modekoncernen ønskede bedre styring af sæsonindkøb, størrelsesfordelinger og genopfyldning af butikker på tværs af flere brands. Beslutninger om nedskrivninger og flytning af varer mellem butikker blev truffet for sent, fordi datagrundlaget var ujævnt opdateret.
+
+Testkonsulent 137 designede en ny analysearkitektur, der samlede salgs-, lager- og sæsondata for samtlige brands i et fælles fundament. Jeg tegnede løsningen for de daglige beregningskørsler i Spark og fastlagde de tekniske rammer for prognoseforberedende datapipelines i Python. Samtidig designede jeg det analytiske transformationslag i dbt, så varehierarkier, sæsonkoder og størrelsesprofiler hang konsistent sammen på tværs af brands. På rapporteringssiden designede jeg en serie centrale datamodeller og styringsprincipper i Power BI til brug for både design-, indkøbs- og salgschefer. Jeg rådgav desuden styregruppen om faseopdeling af udrulningen, så de mest forretningskritiske brands kom på først.
+
+Koncernen fik et ensartet analysegrundlag, der gjorde det muligt at reagere tidligere på langsomt sælgende kollektioner og justere genopfyldningen løbende. Alle arkitekturartefakter blev overdraget til koncernens interne it-afdeling.
+
+**Anvendte teknologier i arkitekturen:** Python, Spark, dbt, Power BI.
+
+---
+
+### Dataarkitekt, Dansk specialhandelskæde med fysiske butikker og netbutik (detail)
+**Periode:** To år fra november 2016 til oktober 2018
+
+Specialhandelskæden stod over for at modernisere sin ledelsesrapportering og etablere et samlet datagrundlag for kundeloyalitet, sortimentsstyring og kampagneopfølgning. Hidtil havde forskellige afdelinger trukket egne lister ud uden fælles definitioner.
+
+Jeg var hovedarkitekt på etableringen af kædens første sammenhængende selvbetjenings- og rapporteringsplatform i Power BI oven på en ny dataplatform. Jeg fastlagde snitflader og datamodeller i dbt, designede behandlingslaget i Spark til sammenkobling af medlemsdata og kasseboner og specificerede de overordnede dataindsamlingsmønstre i Python. I tæt samspil med økonomi- og marketingledelsen udarbejdede jeg principper for masterdata, nøgletalsdefinitioner og styring af rapporter i Power BI, så forretningen kunne udvide med nye analyser uden at miste overblik eller datakvalitet.
+
+Med løsningen gik kæden fra månedlige statiske udtræk til dagligt opdaterede ledelses- og butiksoversigter. Ved projektets afslutning stod organisationen med klare retningslinjer for videre udbygning af platformen.
+
+**Anvendte teknologier i arkitekturen:** Python, Spark, dbt, Power BI.
+
+---
+
+### Teknisk arkitekt, Nordisk elektronik- og hvidevarekæde (detail)
+**Periode:** 2014 til 2016 (november 2014 til oktober 2016)
+
+Kæden havde behov for at håndtere kraftigt voksende datamængder fra både varehuse, netbutik og prissammenligninger i et konkurrencepræget marked med hyppige prisændringer og korte produktlivscyklusser.
+
+Jeg designede arkitekturen for en ny skalerbar databehandlingsplatform baseret på Spark, Python og dbt. Jeg fastlagde designet for indlæsning og normalisering af produktkataloger, prisopdateringer og ordrehændelser, tegnede strukturen for datatransformationer og historisering i dbt samt opstillede krav til fejltolerance og genkørsel i Python og Spark. Jeg sparrede løbende med de tekniske hold, reviewede løsningsforslag og sikrede, at datastrukturerne understøttede både prisovervågning og lagerstyring.
+
+Platformen gjorde kæden i stand til at behandle daglige pris- og transaktionsmængder markant hurtigere og mere stabilt end tidligere. Arkitekturen dannede efterfølgende grundlag for kædens videre digitale udbygning.
+
+**Anvendte teknologier i arkitekturen:** Python, Spark, dbt.
+
+---
+
+### Løsningsarkitekt, Større dansk supermarkedskæde (detail)
+**Periode:** 2012 til 2014 (november 2012 til oktober 2014)
+
+I mine første år som arkitekt i detailbranchen arbejdede jeg med at opbygge en fælles arkitektur for kassedata, vareflow og kampagneopfølgning på tværs af kædens butikker. Fokus var at samle data på bonniveau i en struktureret model, der kunne danne afsæt for bedre indkøbs- og kampagnebeslutninger.
+
+Jeg tegnede løsningsarkitekturen for den samlede databehandlingskæde, fastlagde principper for indlæsning og validering i Python, designede den distribuerede databehandling i Spark og opbyggede den logiske datamodel og transformationsstruktur i dbt. Jeg gennemførte løbende designafklaringer med forretningens analytikere og it-driften, så arkitekturen passede ind i kædens eksisterende planlægningsrytme og sikkerhedskrav.
+
+Arbejdet resulterede i en stabil dataplatform for butiks- og kampagnedata, som blev overdraget med fuld arkitekturdokumentation til kædens faste team.
+
+**Anvendte teknologier i arkitekturen:** Python, Spark, dbt.
+
+---
+
+## Uddannelse, certificeringer og metodebaggrund
+
+Jeg har en kandidatgrad som cand.scient. i datalogi, afsluttet i 2012, med speciale i datamodellering og distribuerede systemer. Derudover har jeg gennemført certificeringer i TOGAF (enterprisearkitektur), SAFe for Architects samt løbende efteruddannelse inden for agil leverance, interessenthåndtering og kommerciel styring i detailhandlen.
+
+Jeg behersker dansk som modersmål og engelsk på forhandlingsniveau i både skrift og tale. Jeg er ikke sikkerhedsgodkendt.

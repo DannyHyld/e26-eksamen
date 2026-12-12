@@ -1,15 +1,180 @@
-Testkonsulent 030
-Testvej 30, 0000 Testby | Telefon: +45 00 00 00 30 | Mail: konsulent030@example.com
+CURRICULUM VITAE
 
-LEVERANCEPROFIL
-Med 14 års erfaring som projektleder i den offentlige sektor, fra 2012 til 2026, skaber Testkonsulent 030 ro og overblik i komplekse it-projekter med mange myndighedsinteresser. Opgaven er at sikre klare beslutningsgange, realistiske tidsplaner og tæt styring af både interne ressourcer og eksterne leverandører.
+Navn: Testkonsulent 030
+Rolle: Senior it-projektleder med speciale i den offentlige sektor
+E-mail: konsulent030@example.com
+Telefon: +45 00 00 00 30
+Adresse: Testvej 30, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-UDVALGTE OFFENTLIGE PROJEKTER
-- Brugergrænsefladeprogram (fire år): Ledte udrulningen af nye brugervendte løsninger baseret på Fiori i en stor offentlig institution. Havde budgetansvar, styrede testfaser med superbrugere og koordinerede ændringsledelse på tværs af flere afdelinger.
-- Tilpasning og videreudvikling (to år): Var ansvarlig for planlægning, prioritering og leverancestyring af opgaver i et ABAP-team. Sørgede for tydelige acceptkriterier, fremdriftsrapportering og afklaring med forretningsejere.
-- Drifts- og opgraderingsprojekt (to år): Koordinerede tekniske opgraderingsvinduer og leverandørmilepæle i samarbejde med specialister inden for SAP Basis, herunder beredskabsplaner og godkendelse i styregruppen.
+PROFIL
 
-Gennem samtlige 14 år har Testkonsulent 030 arbejdet efter anerkendte styringsmodeller som PRINCE2, SAFe og ITIL og deltaget aktivt i udbuds- og kontraktstyring.
+Jeg har fjorten års sammenhængende erfaring som projektleder i den offentlige sektor, fordelt på statslige styrelser, ministerieområder, kommuner, regioner og offentlige forsyningsmyndigheder. Jeg er specialiseret i at lede komplekse digitaliserings-, udbuds- og implementeringsprojekter, hvor lovgivning, politiske tidsfrister, offentlig økonomi og mange interessenter skal spille sammen i en travl hverdag. De seneste fire år har jeg haft særligt fokus på projekter omkring brugergrænseflader i Fiori samt ledelse af spor med tilpasninger i ABAP og teknisk driftsforankring i SAP Basis.
 
-SPROG OG SIKKERHEDSSTATUS
-Kommunikerer ubesværet på både dansk og engelsk i skrift og tale. Er sikkerhedsgodkendt.
+I samarbejdet er jeg tydelig, velforberedt og rolig under pres. Jeg lægger vægt på at skabe et konstruktivt arbejdsmiljø, hvor både leverandører, interne it-afdelinger og forretningskontorer oplever, at beslutninger træffes på et gennemskueligt grundlag. Offentlige projekter rammes ofte af ændrede bekendtgørelser, snævre bevillingsrammer eller skiftende prioriteringer. Her hjælper Testkonsulent 030 styregrupper og projektejere med at bevare overblikket gennem skarpe beslutningsoplæg, realistiske tidsplaner og tidlig risikostyring. Jeg kommunikerer ubesværet på både dansk og engelsk, hvilket har været en fast fordel i samarbejdet med internationale leverandører og tekniske konsulenthuse.
+
+SAMMENDRAG AF ERFARING
+
+Rolle og sektor
+Projektleder i den offentlige sektor: 14 år (december 2012 til december 2026)
+
+Teknologisk ledelseserfaring
+Fiori: 4 år (2023 til 2026)
+ABAP: 2 år (2023 til 2024)
+SAP Basis: 2 år (2025 til 2026)
+
+Metoder og styringsområder
+Statens it-projektmodel, offentlige udbud og leverandørstyring, gevinstrealisering, styregrupperapportering, budget- og kontraktstyring, forandringsledelse, test- og udrulningsledelse, overdragelse til drift.
+
+PROJEKTOVERSIGT
+
+Januar 2025 til december 2026: Statslig styrelse, senior projektleder (Fiori, SAP Basis)
+Januar 2023 til december 2024: Kommunalt it-fællesskab, projektleder (Fiori, ABAP)
+Januar 2021 til december 2022: Regional forvaltning og sundhedsområde, projektleder
+Januar 2019 til december 2020: Ministerieområde og underliggende styrelser, projektleder
+Januar 2017 til december 2018: Større dansk kommune, projektleder
+Januar 2015 til december 2016: Offentlig forsynings- og infrastrukturmyndighed, projektleder
+December 2012 til december 2014: Statslig uddannelses- og administrationsenhed, projektleder
+
+DETALJEREDE PROJEKTBESKRIVELSER
+
+Statslig styrelse (Offentlig)
+Periode: Januar 2025 til december 2026 (2 år)
+Rolle: Senior projektleder
+
+Forretningsmæssig baggrund
+Styrelsen gennemførte en større fornyelse af sine interne sagsbehandlings- og godkendelsesflader for økonomi, indkøb og bevillingsstyring. Samtidig var der behov for at løfte driftsstabiliteten og gennemføre planlagte tekniske opgraderinger af den underliggende forretningsplatform uden afbrydelser i regnskabsafslutningerne.
+
+Ansvar og daglig ledelse
+- Ledte projektorganisationen bestående af interne forretningsrepræsentanter, driftsansvarlige og to eksterne leverandører med samlet budget- og fremdriftsansvar.
+- Styrede udrulningen af nye rollebaserede brugerflader bygget i Fiori til mere end otte hundrede sagsbehandlere og økonomimedarbejdere.
+- Koordinerede det tekniske opgraderings- og driftsforløb inden for SAP Basis, herunder systemkopier, transportstyring, nødprocedurer og planlægning af servicevinduer.
+- Udarbejdede månedlige statusrapporter, økonomioversigter og risikovurderinger til styregruppen efter statens it-projektmodel.
+- Gennemførte ugentlige leverandørmøder på både dansk og engelsk med fokus på milepælsgodkendelse, fejlafhjælpning og overholdelse af servicemål.
+- Tilrettelagde brugerinddragelse, accepttest og undervisning i samarbejde med styrelsens lokale superbrugerkorps.
+
+Resultat og overdragelse
+De nye Fiori-flader og opgraderingerne i SAP Basis blev sat i drift til den fastsatte dato og inden for bevillingsrammen. Brugertilfredsheden steg mærkbart, og driftsorganisationen overtog løsningen med fuld driftsdokumentation og opdaterede støtteaftaler.
+Teknologier i projektet: Fiori, SAP Basis.
+
+Kommunalt it-fællesskab (Offentlig)
+Periode: Januar 2023 til december 2024 (2 år)
+Rolle: Projektleder
+
+Forretningsmæssig baggrund
+Et kommunalt it-fællesskab på tværs af flere medlemskommuner ønskede at forenkle den daglige økonomi- og personaleadministration gennem mere tidssvarende brugergrænseflader og samtidig indarbejde ændrede overenskomst- og myndighedskrav i den centrale beregningslogik.
+
+Ansvar og daglig ledelse
+- Var ansvarlig for den samlede projektgennemførelse, budgetstyring og interessenthåndtering på tværs af medlemskommunernes forvaltninger.
+- Ledte design- og udrulningssporet for nye selvbetjenings- og godkendelsesløsninger i Fiori til ledere og administrative medarbejdere.
+- Koordinerede det sideløbende tilpasningsspor, hvor særlige kommunale forretningsregler og rapporteringskrav blev implementeret i ABAP af leverandørens udviklingsteam.
+- Styrede kravprioritering, ændringsanmodninger og kontraktopfølgning for at holde både tidsplan og økonomi på sporet.
+- Faciliterede fælles testforløb med repræsentanter fra medlemskommunerne og sikrede entydig fejlsporing og godkendelse før idriftsættelse.
+
+Resultat og overdragelse
+Samtlige medlemskommuner tog de nye brugerflader i brug i løbet af 2024, og overenskomsttilpasningerne i ABAP blev afviklet uden fejl i løn- og økonomikørslerne. Løsningen blev overdraget til fællesskabets faste forvaltningsorganisation.
+Teknologier i projektet: Fiori, ABAP.
+
+Regional forvaltning og sundhedsområde (Offentlig)
+Periode: Januar 2021 til december 2022 (2 år)
+Rolle: Projektleder
+
+Forretningsmæssig baggrund
+Regionen igangsatte et tværgående projekt for at ensarte tidsregistrering, vagtplanlægning og ledelsesopfølgning på tværs af flere enheder, så administrative opgaver tog mindre tid fra kerneopgaverne.
+
+Ansvar og daglig ledelse
+- Ledte projektet fra foranalyse til fuld udrulning i tæt samarbejde med HR, økonomi og driftsledere i de berørte enheder.
+- Styrede tidsplan, ressourceforbrug og risikolog samt rapporterede månedligt til den regionale styregruppe.
+- Koordinerede pilotafprøvning i to afdelinger, opsamlede erfaringer og justerede implementeringsplanen inden bred udrulning.
+- Havde ansvaret for leverandøropfølgning på aftalte milepæle og kvalitet i undervisningsmaterialet.
+- Inddrog faglige organisationer og lokale ledere løbende for at sikre opbakning til nye arbejdsgange.
+
+Resultat og overdragelse
+Projektet blev gennemført inden for budgettet og skabte et fælles datagrundlag for fremmøde og vagtplanlægning på tværs af enhederne. Drifts- og supportansvar blev overdraget til regionens interne administrative center.
+
+Ministerieområde og underliggende styrelser (Offentlig)
+Periode: Januar 2019 til december 2020 (2 år)
+Rolle: Projektleder
+
+Forretningsmæssig baggrund
+Ministerieområdet skulle gennemføre et offentligt udbud og efterfølgende etablere en ny, samlet drifts- og supportorganisation for digitale borger- og erhvervsrettede ydelser på tværs af tre styrelser.
+
+Ansvar og daglig ledelse
+- Ledte udbuds- og overgangsprojektet i samarbejde med udbudsjurister, indkøbskonsulenter og tekniske fageksperter.
+- Koordinerede kravindsamling fra de tre styrelser og sikrede fælles prioritering i udbudsmaterialet.
+- Styrede dialogmøder med tilbudsgivere, evalueringsprocessen og den efterfølgende kontraktindgåelse.
+- Ledte overgangsperioden fra tidligere til ny leverandør med fokus på videnoverdragelse, sikkerhedskrav og ubrudt borgerservice.
+- Etablerede faste opfølgningsmøder og servicemålinger for den nye driftsmodel.
+
+Resultat og overdragelse
+Kontrakten blev indgået uden klagesager, og overgangen til ny driftsleverandør forløb stabilt og til tiden. Testkonsulent 030 overdragede den løbende kontraktstyring til ministeriets koncernkontor.
+
+Større dansk kommune (Offentlig)
+Periode: Januar 2017 til december 2018 (2 år)
+Rolle: Projektleder
+
+Forretningsmæssig baggrund
+Kommunen ønskede at forbedre sine digitale selvbetjeningsgange for borgere og virksomheder og samtidig skabe mere ensartet sags- og dokumenthåndtering på tværs af teknik, miljø og borgerservice.
+
+Ansvar og daglig ledelse
+- Var ansvarlig for projektledelse, budgetopfølgning og koordinering på tværs af tre kommunale forvaltninger.
+- Ledte kortlægning af eksisterende arbejdsgange og opstilling af målbare mål for kortere sagsbehandlingstid.
+- Koordinerede leverancer fra eksterne leverandører med kommunens interne it-afdeling og kommunikationsteam.
+- Stod for planlægning af brugertest med borgere og sagsbehandlere samt udrulning af undervisningsforløb.
+
+Resultat og overdragelse
+De nye selvbetjeningsløsninger øgede andelen af digitalt indsendte sager og reducerede mængden af ufuldstændige ansøgninger. Kommunens egne systemejere overtog den videre forvaltning.
+
+Offentlig forsynings- og infrastrukturmyndighed (Offentlig)
+Periode: Januar 2015 til december 2016 (2 år)
+Rolle: Projektleder
+
+Forretningsmæssig baggrund
+Myndigheden havde behov for at konsolidere sagsbehandlingsprocesser, styrke datakvaliteten i sagsregistre og skabe et mere retvisende overblik over sagsbehandlingstider til ledelsen.
+
+Ansvar og daglig ledelse
+- Ledte projektgruppen og styrede fremdrift, risici og leverancer gennem hele projektets levetid.
+- Koordinerede datarensning og fastlæggelse af fælles registreringsregler på tværs af myndighedens kontorer.
+- Sikrede løbende forventningsafstemning med kontorchefer og direktion gennem månedlige styregruppemøder.
+- Planlagde implementering, opfølgende stikprøvekontroller og overdragelse til linjeorganisationen.
+
+Resultat og overdragelse
+Myndigheden opnåede et samlet og pålideligt overblik over sagsbeholdning og gennemløbstider, hvilket gav bedre styring af ressourcer i travle perioder.
+
+Statslig uddannelses- og administrationsenhed (Offentlig)
+Periode: December 2012 til december 2014 (2 år)
+Rolle: Projektleder
+
+Forretningsmæssig baggrund
+Enheden gennemgik en organisatorisk sammenlægning af flere regionale kontorer og skulle indføre fælles projektstyring, ensartet budgetopfølgning og nye administrative arbejdsværktøjer til medarbejdere i hele landet.
+
+Ansvar og daglig ledelse
+- Ledte udrulningen af en fælles projekt- og styringsmodel på tværs af organisationens administrative afdelinger.
+- Koordinerede planlægning, undervisning og lokal forankring for medarbejdere på seks geografiske lokationer.
+- Styrede projektets økonomi, tidsplan og leverandøraftaler samt udarbejdede løbende status til ledelsen.
+- Sikrede struktureret opsamling på brugerbehov efter idriftsættelse og prioritering af opfølgende forbedringer.
+
+Resultat og overdragelse
+Organisationen fik etableret fælles administrative arbejdsgange på tværs af alle lokationer, og ansvaret for videreudvikling blev forankret hos enhedens faste administrationschef.
+
+UDDANNELSE, CERTIFICERINGER OG FORMELLE FORHOLD
+
+Uddannelse
+2009 til 2012: Cand.scient.pol., dansk universitet
+2006 til 2009: Bachelor i statskundskab
+
+Certificeringer og kurser
+PRINCE2 Practitioner (recertificeret 2024)
+Certificering i statens it-projektmodel (2022)
+SAFe certificering i agil programledelse (2021)
+Scrum Master certificering (2019)
+ITIL Foundation i service- og driftsstyring (2016)
+Kursus i offentlig udbudsret og leverandørstyring (2018)
+
+Sprog
+Dansk på modersmålsniveau samt engelsk flydende i skrift og tale.
+
+Sikkerhedsgodkendelse
+Indehaver af gyldig sikkerhedsgodkendelse.

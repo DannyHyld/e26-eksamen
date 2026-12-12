@@ -1,18 +1,84 @@
-Testkonsulent 032
-Adresse: Testvej 32, 0000 Testby
-Mail: konsulent032@example.com
-Telefon: +45 00 00 00 32
+# Testkonsulent 032
+**It-projektleder med fokus på detailhandel og digitale platformsskift**
 
-KORT PROFIL
-Projektleder med otte års erfaring i detailbranchen siden 2018. Testkonsulent 032 har styret forretningsnære digitaliserings- og infrastrukturprojekter fra foranalyse til idriftsættelse, altid med skarpt blik for økonomi, risici og samarbejde mellem forretning og teknik.
+Mail: konsulent032@example.com | Telefon: +45 00 00 00 32 | Adresse: Testvej 32, 0000 Testby
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-PROJEKTLEDELSE I DETAILBRANCHEN
-- Platformsovergang i detailkæde (fire år): Ledte et flerstrenget program for flytning af forretningsapplikationer til Azure. Havde budgetansvar, styrede eksterne konsulenter og koordinerede frigivelsesplaner med butiksdriften.
-- Leveranceforbedring og standardisering (tre år): Var ansvarlig for tidsplan, interessenthåndtering og milepæle i et projekt omkring udrulning af Docker på tværs af flere udviklingsteams.
-- Udvidelse af e-handelskapacitet (to år): Koordinerede leverancer og leverandøraftaler i forbindelse med drift og skalering på AWS frem mod højsæsoner i detailhandlen.
+---
 
-CERTIFICERINGER OG ARBEJDSMETODER
-Testkonsulent 032 er certificeret i PRINCE2 og Scrum og anvender agil leverance kombineret med klassisk styregrupperapportering efter behov. Har desuden kursus i forandringsledelse og leverandørstyring.
+## Profil og arbejdsform
 
-ØVRIGE OPLYSNINGER
-Taler og skriver flydende dansk og engelsk. Ikke sikkerhedsgodkendt.
+Testkonsulent 032 har otte års erfaring som it-projektleder i detailhandlen, fra slutningen af 2018 til december 2026. Arbejdet har spændt fra opgradering af butiksnære kasse- og afregningsløsninger til store flytninger af webbutikker, loyalitetsplatforme og lagerstyring over på moderne cloudplatforme. Konsulenten har gennem de seneste fire år ledet leverancer og moderniseringsprogrammer baseret på Azure, har tre års projektledelseserfaring med containerbaserede leverancer i Docker samt to års erfaring som projektleder for løsninger bygget på AWS.
+
+Som projektleder fungerer Testkonsulent 032 som bindeleddet mellem kommercielle direktører, butiksdrift, leverandører og tekniske udviklingsteams. Styrken ligger i at skabe ro og fremdrift i forløb, hvor mange forretningsenheder er afhængige af samme tidsplan, og hvor detailhandlens højsæsoner ikke tillader udskydelser. Konsulenten skriver ikke selv kode og konfigurerer ikke tekniske miljøer, men stiller skarpe og vedholdende spørgsmål til arkitekter, udviklere og driftsfolk, så tekniske risici oversættes til konkrete beslutningsgrundlag for styregruppen.
+
+I pressede faser, eksempelvis op til julehandel eller større kampagneweekender, holder konsulenten fast i en stram risikolog, tydelige ansvarsgrænser og korte, ærlige statusopdateringer. Samarbejdspartnere fremhæver særligt evnen til at opdage skjulte afhængigheder tidligt og sikre, at både butikspersonale, kundeservice og it-drift er klædt på, inden nye løsninger sættes i drift.
+
+---
+
+## Projekt- og leverancehistorik
+
+### Nordisk dagligvare- og detailkoncern (detail)
+**Foråret 2025 til december 2026 | Rolle: It-projektleder**
+
+Koncernen ønskede at samle sine online indkøbsplatforme og sin ordrehåndtering på en fælles cloudplatform for at reducere driftsomkostninger og forkorte tiden fra kampagneidé til lancering. Projektet omfattede både forretningsenheder i Danmark og udlandet, hvilket betød, at en stor del af projektledelsen og leverandørkoordineringen foregik på engelsk.
+
+Testkonsulent 032 ledte det samlede leveranceforløb med fuldt ansvar for tidsplan, økonomi, risikostyring og ugentlig rapportering til direktionens styregruppe. Konsulenten koordinerede tre udviklingsteams samt en ekstern driftsleverandør, som stod for den tekniske opbygning og drift på Azure og udrulning af de nye tjenester via Docker. En central del af hverdagen bestod i at afstemme krav mellem indkøb, e-handel og logistik, prioritere fejlrettelser i samarbejde med produktejere samt styre den trinvise overgang fra den gamle til den nye platform op til højsæsonen. Derudover stod konsulenten for planlægning af belastningstest, beredskabsplaner og formel driftsgodkendelse.
+
+Platformen blev sat i produktion til den aftalte dato uden tab af ordrer under årets travleste salgsuger. Efter ibrugtagningen afleverede konsulenten en gennemført driftsmodel og en struktureret overdragelsesplan til koncernens interne forvaltningsorganisation. De bærende teknologier i det ledede leveranceforløb var Azure og Docker.
+
+---
+
+### Landsdækkende kæde inden for bolig- og livsstilsdetail (detail)
+**2024 til foråret 2025 | Rolle: Projektleder**
+
+Kæden drev en populær kundeklub med over en million medlemmer, men den ældre tekniske platform kunne ikke længere følge med ved store udsalgskampagner og personlige medlemstilbud. Bestyrelsen besluttede derfor et samlet løft af både medlemsportal, kampagnestyring og tilhørende bagvedliggende tjenester.
+
+Som projektleder havde konsulenten det overordnede budgetansvar og styrede både interne specialister og et eksternt konsulenthus gennem hele forløbet fra opstart til stabil drift. Konsulenten planlagde leverancebølgerne, ledede ugentlige fremdriftsmøder og håndterede kontraktuelle ændringsanmodninger, mens det tekniske hold byggede og klargjorde miljøerne i Azure og pakkede applikationerne i Docker. Når forretningen ønskede nye funktioner midt i forløbet, vurderede konsulenten konsekvenserne for økonomi og tidslinje og sikrede klare prioriteringer i styregruppen. Konsulenten koordinerede desuden brugeraccepttest med marketingafdelingen og butikschefer fra udvalgte flagskibsbutikker.
+
+Resultatet var en ny kundeklubplatform, der håndterede lanceringen under forårskampagnen uden nedbrud og med kortere ventetid ved kasserne. Ved projektets afslutning blev både restopgaver, leverandøraftaler og driftsansvar overdraget samlet til kædens faste it-afdeling. Projektet byggede på Azure og Docker.
+
+---
+
+### Større dansk detailhandelsvirksomhed med fysiske butikker og webshop (detail)
+**I løbet af 2023 (1 år) | Rolle: Projektleder**
+
+Virksomheden havde gennem flere år opbygget adskilte løsninger til prissætning, varekatalog og kampagnehåndtering i henholdsvis fysiske butikker og webshop. Det førte til prisforskelle, manuelt dobbeltarbejde og langsom opdatering ved prisændringer.
+
+Testkonsulent 032 var ansvarlig for at lede konsolideringsprojektet, som samlede pris- og produktdata i en ny fælles løsning på Azure. Konsulenten etablerede projektets styringsstruktur, udarbejdede milepælsplan og holdt løbende styr på risici, ressourcer og afhængigheder mod virksomhedens indkøbs- og økonomisystemer. I det daglige faciliterede konsulenten afklaringsworkshops mellem indkøbsafdelingen, kategorichefer og løsningsarkitekter, så forretningsreglerne for rabatter og kampagner blev entydigt fastlagt. Selve den tekniske opsætning og udvikling i Azure blev udført af et dedikeret udviklingsteam, som konsulenten styrede efter faste fjorten dages leveranceperioder.
+
+Løsningen blev rullet ud til samtlige butikker og webshoppen inden for den godkendte budgetramme. Antallet af manuelle prisrettelser i butikkerne blev halveret i det første kvartal efter skiftet, og forretningen overtog en fast vedligeholdelsesplan. Den anvendte platform i projektet var Azure.
+
+---
+
+### International detailkoncern inden for mode og beklædning, nordisk afdeling (detail)
+**Fra 2021 til 2022 (2 år) | Rolle: It-projektleder**
+
+Koncernen ønskede at binde lagerbeholdningen i sine nordiske butikker sammen med centrallageret, så online ordrer kunne pakkes og sendes fra nærmeste butik. Det krævede en ny fælles lager- og forsendelsesløsning samt tilpasning af arbejdsgange på tværs af fire lande.
+
+Som it-projektleder styrede konsulenten et tværfagligt projektteam med deltagere fra Danmark, Sverige og eksterne partnere, hvor arbejdssproget hovedsageligt var engelsk. Konsulenten havde ansvaret for projektplan, budgetopfølgning, interessentledelse og styregrupperapportering. Undervejs koordinerede konsulenten den tekniske leverance af den nye lager- og ordreplatform på AWS, sikrede klare grænsefladeaftaler mellem butikssystemer og transportører, og ledte pilottest i tolv udvalgte butikker før den brede udrulning. Konsulenten planlagde samtidig træningsmateriale og undervisningsforløb til butikspersonalet, så nye pakkerutiner fungerede fra første dag.
+
+Projektet blev gennemført over to år og gav kortere leveringstid til online kunder samt bedre udnyttelse af butikkernes sæsonvarer. Ved afslutningen blev styringsdokumenter, leverandørkontrakter og driftsprocedurer overdraget til koncernens nordiske driftsorganisation. Teknologigrundlaget for den leverede løsning var AWS.
+
+---
+
+### Landsdækkende dansk detailkæde (detail)
+**Slutningen af 2018 til udgangen af 2020 (2 år) | Rolle: Projektleder**
+
+Kæden gennemførte en udskiftning af sit eksisterende kasse- og butiksafregningssystem på tværs af mere end hundrede butikker samtidig med, at gavekort og returhåndtering skulle fungere ens på tværs af butik og webshop.
+
+Konsulenten blev ansat til at lede udrulningsprogrammet fra kravindsamling og leverandørvalg til fuld ibrugtagning i alle butikker. Hverdagen bestod i budgetstyring, kontraktforhandling med systemleverandøren, koordinering af butiksombygninger og planlægning af natlige omlægninger, så åbningstiderne ikke blev påvirket. Konsulenten stod i spidsen for en tværgående projektgruppe med repræsentanter fra økonomi, butiksdrift, kundeservice og it-support samt ledede ugentlige opfølgningsmøder med butiksregioncheferne.
+
+Samtlige butikker blev overført til det nye koncept inden for tidsplanen, og indkøringsperioden forløb med få driftsforstyrrelser takket være et tæt beredskab i de første uger efter hver butiksåbning. Erfaringerne blev samlet i en udrulningshåndbog til kædens interne projektkontor.
+
+---
+
+## Uddannelse, certificeringer og formelle forhold
+
+* **Cand.merc. i strategi, organisation og ledelse**, dansk handelshøjskole, 2015
+* **PRINCE2 Practitioner**, certificeret i projektstyring og leveranceledelse, 2019
+* **SAFe Agilist**, certificering i skaleret agil leverance og koordinering på tværs af teams, 2022
+* **Scrum Master-certificering**, 2020
+* **Sprog:** Dansk (modersmål) og engelsk på forhandlingsniveau i både skrift og tale
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt

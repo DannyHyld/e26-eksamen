@@ -1,9 +1,77 @@
-Testkonsulent 122 | konsulent122@example.com | +45 00 00 01 22 | Testvej 122, 0000 Testby
+# Testkonsulent 122
 
-Testkonsulent 122 har siden 2022 arbejdet som softwareudvikler i medicinalbranchen og har dermed fire års sammenhængende praktisk erfaring inden for pharma. Gennem alle fire år har arbejdet været koncentreret om praktisk udvikling, hvor konsulenten selv har skrevet kode, vedligeholdt eksisterende moduler og fejlrettet kritiske funktioner i tæt samarbejde med produktion, kvalitetssikring og interne it-teams.
+Systemudvikler med speciale i lægemiddelbranchen
+E-mail: konsulent122@example.com | Telefon: +45 00 00 01 22
+Adresse: Testvej 122, 0000 Testby
+Sprog: Dansk og engelsk | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-I det daglige udviklingsarbejde fra 2022 til 2026 har Testkonsulent 122 programmeret tilpasninger og udvidelser i ABAP på tværs af virksomhedens kerneprocesser i SAP S/4HANA. Samtidig har vedkommende udviklet brugerflader i Fiori, så medarbejdere på tværs af laboratorier og forsyningskæde fik en mere ensartet arbejdsgang. En væsentlig del af opgaverne har desuden omfattet teknisk opsætning, vedligeholdelse og fejlfinding i SAP Basis, som konsulenten ligeledes har haft fire års aktiv erfaring med i pharma-miljøet.
+---
 
-Arbejdet foregår i faste leverancerytmer efter Scrum med tydelig dokumentation, sporbarhed og løbende test før idriftsættelse. Testkonsulent 122 har gennemført kurser i agil leverance samt kvalitetssikring i regulerede produktionsmiljøer og samarbejder hjemmevant med både danske og internationale kolleger.
+## Personlig og faglig profil
 
-Konsulenten taler og skriver dansk og engelsk på forhandlingsniveau. Der foreligger en gyldig sikkerhedsgodkendelse, da Testkonsulent 122 er sikkerhedsgodkendt.
+Testkonsulent 122 er en grundig og løsningsorienteret udvikler med 4 års praktisk erfaring inden for lægemiddelbranchen. Gennem hele karrieren har vedkommende arbejdet i regulerede produktions- og kvalitetsmiljøer, hvor stabil kode, sporbarhed og præcis dokumentation er en helt naturlig del af hverdagen. Erfaringen dækker 4 års sammenhængende kodning og systemtilpasning i SAP S/4HANA, ABAP, Fiori og SAP Basis, altid tæt på de konkrete arbejdsgange i produktion, lager, kvalitetssikring og forsyningskæde.
+
+I det daglige samarbejde trives Testkonsulent 122 i tværfaglige teams, hvor forretningseksperter, kvalitetsspecialister og driftsfolk arbejder side om side. Vedkommende stiller opklarende spørgsmål, før den første linje kode bliver skrevet, så krav og kanttilfælde bliver afklaret tidligt i forløbet. Når tidsplaner spidser til op mod produktionsidriftsættelser eller eksterne inspektioner, bevarer vedkommende overblikket, prioriterer fejlrettelser nøgternt og melder klart ud om fremdrift og eventuelle blokeringer. Kommunikation foregår ubesværet på både dansk og engelsk med kolleger og eksterne partnere.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### International dansk medicinalvirksomhed, systemudvikler
+*Foråret 2025 til december 2026*
+
+Virksomheden stod over for en udvidelse af sin produktionskapacitet og skulle samtidig modernisere brugerflader og kontrolfunktioner til frigivelse af færdigvarer i overensstemmelse med branchens strenge kvalitetskrav.
+
+I dette forløb udviklede Testkonsulent 122 nye udvidelser og kontrolrapporter i ABAP direkte i SAP S/4HANA til understøttelse af batchfrigivelse og afvigelseshåndtering. Samtidig programmerede vedkommende tilpassede brugerflader i Fiori til operatører og kvalitetsmedarbejdere, så registreringer fra produktionsgulvet kunne gennemføres hurtigere og med færre tastefejl. En væsentlig del af opgaven omfattede desuden teknisk vedligeholdelse, opsætning af kørselsjob og håndtering af transporter gennem SAP Basis på tværs af udviklings-, test- og produktionsmiljøer. Vedkommende fejlrettede løbende i eksisterende tilretninger under valideringstestene, skrev enhedstest og opdaterede teknisk dokumentation, så hver ændring kunne spores ved efterfølgende kvalitetsgennemgange.
+
+Løsningen blev sat i drift på to produktionssteder uden afbrydelser af leverancerne, og fejlraten i de manuelle registreringer faldt mærkbart. Alle udviklede moduler og driftsvejledninger blev overdraget til virksomhedens faste udviklingsteam.
+
+Anvendte teknologier: SAP S/4HANA, Fiori, SAP Basis, ABAP.
+
+---
+
+### Nordisk biotek- og lægemiddelkoncern, udvikler
+*Foråret 2024 til foråret 2025*
+
+Koncernen gennemførte en harmonisering af indkøbs-, prøvetagnings- og laboratorieprocesser på tværs af sine nordiske enheder for at skabe ensartet sporbarhed fra råvaremodtagelse til færdigt produkt.
+
+Som udvikler i leveranceteamet skrev og tilpassede vedkommende forretningslogik i ABAP til styring af godkendelsesflows og automatiske kontroller i SAP S/4HANA. Derudover udviklede vedkommende rollebaserede oversigter i Fiori, hvor laboratoriekoordinatorer kunne følge status på indkommende råvarer og frigivne prøver i realtid. Vedkommende deltog også i den løbende fejlfinding og konfiguration af brugerroller, systemparametre og udskriftsopsætning i SAP Basis, så nye funktioner fungerede stabilt ved både planlagte og uplanlagte driftsopdateringer. Under testfaserne fejlrettede vedkommende fundne afvigelser i tæt dialog med forretningens superbrugere og bidrog til fælles kodegennemgange i teamet.
+
+Resultatet var en ensartet indkøbs- og kvalitetsproces på tværs af tre afdelinger samt hurtigere gennemløbstid ved modtagelse af kritiske råvarer. Løsningen blev dokumenteret og overdraget efter koncernens godkendelsesprocedure.
+
+Anvendte teknologier: SAP S/4HANA, Fiori, SAP Basis, ABAP.
+
+---
+
+### Specialiseret dansk medicinalproducent, softwareudvikler
+*Sommeren 2023 til foråret 2024*
+
+Producenten havde behov for bedre overblik over holdbarhedsdatoer, temperaturfølsomme lagre og hurtig tilbagetrækningssporbarhed som forberedelse til nye europæiske kundekrav.
+
+Her programmerede vedkommende skræddersyede udtræks- og sporbarhedsprogrammer i ABAP oven på SAP S/4HANA, så forsyningsafdelingen kunne kortlægge berørte varepartier på få minutter frem for timer. Vedkommende udviklede samtidig en enkel arbejdsflade i Fiori til lagermedarbejdernes daglige statusopfølgning og optællinger. I samarbejde med driftsleverandøren vedligeholdt vedkommende baggrundsjob, overvågede systemkørsler og gennemførte fejlrettelser i SAP Basis for at fjerne tilbagevendende flaskehalse under månedlige lagerafslutninger. Endelig skrev vedkommende testscripts og fejlrettede fejl fundet under brugeraccepttesten.
+
+Den nye sporbarhedsløsning bestod en planlagt simuleret tilbagekaldelse inden for den fastsatte tidsramme og blev taget i fast brug af hele logistikafdelingen.
+
+Anvendte teknologier: SAP S/4HANA, Fiori, SAP Basis, ABAP.
+
+---
+
+### Europæisk farmaceutisk virksomhed med dansk afdeling, udvikler
+*December 2022 til sommeren 2023*
+
+Den danske afdeling overgik til koncernens fælles forretningsplatform, hvilket krævede tilpasning af eksisterende lokale rutiner og migrering af stamdata uden at forstyrre den løbende distribution.
+
+I dette første større forløb udviklede og tilpassede vedkommende datakonverteringsprogrammer og afstemningsrapporter i ABAP til indlæsning i SAP S/4HANA. Vedkommende programmerede desuden mindre brugerfladetilpasninger i Fiori til ordre- og kundeservicemedarbejdere samt bistod med opsætning af transportveje, autorisationskontroller og fejlfinding i SAP Basis op til idriftsættelsen. I ugerne efter skiftet vedligeholdt og fejlrettede vedkommende dagligt indmeldte fejl i både kode og driftsjob, indtil driften var helt stabil.
+
+Overgangen forløb planmæssigt, og den danske afdeling kunne behandle kundeordrer fra første hverdag efter skiftet.
+
+Anvendte teknologier: SAP S/4HANA, Fiori, SAP Basis, ABAP.
+
+---
+
+## Uddannelse, kurser og praktiske oplysninger
+
+Professionsbachelor i softwareudvikling, dansk professionshøjskole (2022). Suppleret med certificering i Scrum samt efteruddannelseskurser i agil leverance og dokumentationskrav i reguleret lægemiddelproduktion.
+
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

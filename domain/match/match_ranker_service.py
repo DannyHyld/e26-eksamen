@@ -4,11 +4,22 @@ Rangeringen hører ikke til ét aggregat, fordi den ser på mange profiler på �
 Derfor er den en domain service (Khononov, 2021, kap. 6).
 """
 
-from collections.abc import Iterable
+from collections.abc import Iterable, Sequence
 
 from domain.katalog.value_objects import AnonymiseretProfil
-from domain.match.value_objects import MatchResultat, OpgaveKravprofil
+from domain.match.value_objects import (
+    MatchResultat,
+    MatchScore,
+    OpgaveKravprofil,
+    VurderetKandidat,
+)
 from domain.ports import MatchScorerPort
+
+# Trin 1: ML-modellen går fra alle aktive profiler til et forudvalg, som trin 2 vælger fra.
+FORUDVALG = 30
+# Kolonnen model_version i shortlist_kandidater er 80 tegn, så et fuldt modelnavn er plads.
+_MAKS_VERSION = 80
+_MAKS_BEGRUNDELSE = 200
 
 
 class MatchRankerService:
@@ -33,3 +44,34 @@ class MatchRankerService:
         # sorted er stabil, så kandidater med samme score beholder rækkefølgen. Det gør
         # resultatet ens fra kørsel til kørsel.
         return sorted(resultater, key=lambda r: r.match_score.score, reverse=True)
+
+    @staticmethod
+    def anvend_vurdering(
+        forudvalg: Sequence[MatchResultat],
+        vurderede: Sequence[VurderetKandidat],
+        antal: int,
+        vurderingens_version: str,
+    ) -> list[MatchResultat]:
+        """Trin 2 må kun vælge blandt ML-modellens forudvalg, hver kandidat én gang og højst
+        `antal`. Et ID, der ikke er i forudvalget, ignoreres, så et svar, der er manipuleret
+        gennem teksten i et CV, aldrig kan tilføje en kandidat. ML-scoren bevares, og
+        begrundelsen står først blandt årsagerne."""
+        efter_id = {r.profil.konsulent_id: r for r in forudvalg}
+        valgte: list[MatchResultat] = []
+        for vurderet in vurderede:
+            resultat = efter_id.pop(vurderet.konsulent_id, None)
+            if resultat is None:
+                continue
+            ml = resultat.match_score
+            begrundelse = vurderet.begrundelse.strip()[:_MAKS_BEGRUNDELSE]
+            aarsager = ((begrundelse,) if begrundelse else ()) + ml.aarsager
+            version = f"{ml.model_version}+{vurderingens_version}"[:_MAKS_VERSION]
+            valgte.append(
+                MatchResultat(
+                    profil=resultat.profil,
+                    match_score=MatchScore(ml.score, version, aarsager),
+                )
+            )
+            if len(valgte) == antal:
+                break
+        return valgte

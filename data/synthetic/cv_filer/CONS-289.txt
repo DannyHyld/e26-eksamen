@@ -1,18 +1,88 @@
-Testkonsulent 289
-E-mail: konsulent289@example.com
-Telefon: +45 00 00 02 89
+TESTKONSULENT 289
+Mail: konsulent289@example.com | Telefon: +45 00 00 02 89
 Adresse: Testvej 289, 0000 Testby
+Status: Aktiv freelancekonsulent | Gyldig sikkerhedsgodkendelse
 
-Introduktion
-Testkonsulent 289 har seks års samlet brancheerfaring fra banksektoren, fordelt på fire år som IT-arkitekt og to år som udvikler. Baggrunden fra både kode og arkitektur gør det let at bygge bro mellem forretningens ønsker og de tekniske rammer i finansielle virksomheder.
+OM MIG OG MIN ARBEJDSFORM
 
-IT-arkitekt i banksektoren (2022 til 2026)
-I de seneste fire år har Testkonsulent 289 designet dataplatforme og analytiske løsninger til risikostyring og kundebetjening. Gennem hele perioden på fire år har konsulenten været arkitekt for databehandling i Spark og fastlagt principper for skalerbarhed og datakvalitet. Over tre år (2023 til 2026) designede konsulenten datamodeller i SQL samt strukturerede transformationslag i dbt. I det seneste år (2025 til 2026) har arkitektrollen desuden omfattet løsningsdesign af beregnings- og analysekomponenter i Python.
+Jeg arbejder i krydsfeltet mellem forretning og datadrevne løsninger i banksektoren, hvor jeg gennem de seneste seks år først har bygget praktisk erfaring op som udvikler og derefter har fungeret som arkitekt i fire år. Når jeg træder ind i et projekt, bruger jeg den første tid på at lytte til både produktansvarlige, risikoanalytikere og udviklingsteams. Min erfaring er, at de bedste beslutninger opstår, når tekniske valg kan forklares i et helt almindeligt dansk sprog uden unødige fremmedord.
 
-Softwareudvikler i banksektoren (2020 til 2022)
-Forud for arkitektrollen arbejdede Testkonsulent 289 i to år som udvikler med fokus på brugergrænseflader til interne bankrådgivere. Konsulenten kodede, testede og vedligeholdt applikationer i Fiori og deltog i fejlretning samt løbende forbedringer i samarbejde med et agilt produktteam.
+Kolleger og kunder beskriver Testkonsulent 289 som rolig, nysgerrig og direkte i sin kommunikation. Jeg foretrækker enkle tegninger på en tavle frem for tunge dokumenter, der aldrig bliver læst, og jeg følger altid op på, om designbeslutninger faktisk holder i den daglige drift. Samtidig tager jeg ansvar for at sige fra i tide, hvis krav og tidsplaner ikke hænger sammen, så teamet undgår kostbare omveje sent i forløbet.
 
-Uddannelse, sprog og sikkerhed
-B.Sc. i softwareteknologi samt kurser i TOGAF og Scrum.
-Sprog: Dansk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+PROJEKTER OG ANSÆTTELSER (NYESTE ØVERST)
+
+Større dansk detailbank (Banksektoren)
+Januar 2025 til december 2026 (2 år) | Data- og løsningsarkitekt
+
+Baggrund: Banken ønskede at samle sine spredte rapporteringsstrømme for kreditrisiko, udlån og kundelønsomhed i én sammenhængende analyseplatform, så finansielle nøgletal kunne leveres hurtigere og med højere sporbarhed over for både direktion og tilsyn.
+
+Hvad jeg lavede i hverdagen:
+- Jeg var arkitekt for den samlede datamodellering på tværs af bankens kerneområder og fastlagde klare snitflader mellem rådata, forretningsregler og rapporteringslag.
+- Jeg designede skalerbare databehandlingsforløb i Spark, der kunne håndtere daglige kørsler af store transaktionsmængder inden for et stramt tidsvindue om natten.
+- Jeg tegnede løsningen for den løbende transformation og dokumentation af data ved hjælp af dbt, så analytikere og udviklere arbejdede ud fra fælles definitioner.
+- Jeg fastlagde standarder for datakvalitet, navngivning og forespørgselsmønstre i SQL, som sikrede ensartethed på tværs af fire udviklingsteams.
+- Fra januar 2026 til december 2026 (1 år) designede jeg modulære datavaliderings- og beregningskomponenter i Python, der supplerede de faste datastrømme ved komplekse kreditmodeller.
+- Jeg afholdt ugentlige arkitekturgennemgange med forretningsejere og teams for at sikre, at nye lovkrav blev tænkt ind uden at gøre løsningen tung at vedligeholde.
+
+Resultat: Kørselstiden for den månedlige risikorapportering blev halveret, og fejlraten fra manuelle afstemninger faldt markant allerede efter første kvartal i drift.
+Anvendte teknologier i opgaven: Spark, SQL, dbt, Python.
+
+Nordisk realkredit- og bankkoncern (Banksektoren)
+Januar 2024 til december 2024 (1 år) | Løsningsarkitekt
+
+Baggrund: Koncernen stod over for en konsolidering af kundedata på tværs af erhvervs- og privatsegmentet, hvor historiske data fra flere datterselskaber skulle forenes uden at afbryde den løbende rådgivning i filialerne.
+
+Hvad jeg lavede i hverdagen:
+- Jeg tegnede løsningen for et nyt fælles datagrundlag, der bandt eksisterende kunderegistre sammen i en overskuelig og gennemskuelig struktur.
+- Jeg designede datapipelines i Spark med fokus på robust fejlhåndtering, genkørsel og fuld sporbarhed på enkeltposter.
+- Jeg fastlagde strukturen for forretningstransformationer i dbt, herunder opsætning af automatiske datatests mellem lagene.
+- Jeg var arkitekt for datamarts og udtrækslag i SQL, så rådgiverværktøjer og ledelsesrapporter trak på nøjagtig de samme tal.
+- Jeg sparrede løbende med sikkerheds- og complianceafdelingen om adgangsmodeller og opbevaringsfrister for følsomme kundeoplysninger.
+
+Resultat: Koncernen fik én samlet kundekilde til rådgivning og rapportering, hvilket fjernede tre ældre delsystemer og reducerede driftsomkostningerne.
+Anvendte teknologier i opgaven: Spark, SQL, dbt.
+
+Regional dansk sparekasse (Banksektoren)
+Januar 2023 til december 2023 (1 år) | Arkitekt
+
+Baggrund: Sparekassen oplevede voksende mængder transaktionsdata fra kortbetalinger og netbank, og de hidtidige natkørsler begyndte at overskride den planlagte driftstid.
+
+Hvad jeg lavede i hverdagen:
+- Jeg var arkitekt for en ny paralleliseret behandlingsmodel baseret på Spark, der afløste de ældre sekventielle kørsler.
+- Jeg designede opdelingen af transaktionsdata efter dato og produktområde for at minimere unødige indlæsninger under nattens kørsler.
+- Jeg fastlagde principper for overvågning, logning og kapacitetsstyring i samarbejde med sparekassens interne driftsteam.
+- Jeg tegnede løsningen for en gradvis overgang fra gammelt til nyt miljø, så begge systemer kunne køre parallelt og sammenlignes før fuld skift.
+- Jeg gennemgik forretningskrav med kredit- og økonomiafdelingen og oversatte dem til konkrete arkitekturprincipper for udviklerne.
+
+Resultat: Alle natkørsler blev stabilt afviklet inden klokken fem om morgenen, og sparekassen fik plads til forventet datavækst flere år frem.
+Anvendte teknologier i opgaven: Spark.
+
+Landsdækkende dansk erhvervsbank (Banksektoren)
+Januar 2021 til december 2022 (2 år) | Udvikler
+
+Baggrund: Banken ville forenkle hverdagen for erhvervsrådgivere og backoffice-medarbejdere ved at samle daglige godkendelses- og sagsbehandlingsopgaver i moderne, ensartede brugerflader.
+
+Hvad jeg lavede i hverdagen:
+- Jeg udviklede nye brugervendte skærmbilleder og arbejdsgange i Fiori til oprettelse og gennemgang af erhvervskreditter.
+- Jeg skrev og programmerede genanvendelige komponenter i Fiori, så visning af kundestatus og dokumentation fulgte bankens designretningslinjer.
+- Jeg fejlrettede eksisterende applikationer i Fiori i tæt dialog med sagsbehandlere, der meldte ind om uhensigtsmæssigheder i daglig brug.
+- Jeg vedligeholdt løbende bankens samlede portefølje af Fiori-applikationer ved opdateringer af bagvedliggende forretningsregler.
+- Jeg deltog aktivt i afklaring af krav, gennemførelse af brugertests og fejlretning før hver planlagt udrulning.
+
+Resultat: Rådgivernes tidsforbrug ved standardgodkendelser blev reduceret mærkbart, og løsningen opnåede høj brugertilfredshed på tværs af bankens erhvervscentre.
+Anvendte teknologier i opgaven: Fiori.
+
+BAGGRUND, KURSER OG PRAKTISKE OPLYSNINGER
+
+Uddannelse:
+- Cand.scient. i datalogi, dansk universitet (afsluttet 2020)
+- Bachelor i datalogi, dansk universitet (afsluttet 2018)
+
+Kurser og metodecertificeringer:
+- TOGAF certificeret (2023)
+- Scrum Master certificering (2022)
+- Efteruddannelseskursus i datastyring og regulering i den finansielle sektor (2024)
+
+Sprog og sikkerhed:
+- Sprog: Dansk (flydende i skrift og tale).
+- Sikkerhedsgodkendelse: Testkonsulent 289 har gyldig sikkerhedsgodkendelse.

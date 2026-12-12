@@ -1,12 +1,100 @@
 Testkonsulent 129
-Testvej 129, 0000 Testby | +45 00 00 01 29 | konsulent129@example.com
+Udvikler med 11 års erfaring i den offentlige sektor
+Mail: konsulent129@example.com
+Telefon: +45 00 00 01 29
+Adresse: Testvej 129, 0000 Testby
+Sikkerhedsgodkendt: Ja, gyldig sikkerhedsgodkendelse
+Sprog: Dansk og engelsk
 
-Testkonsulent 129 har arbejdet som systemudvikler i den offentlige sektor i elleve år, fra 2015 til 2026. Arbejdsformen har hele vejen igennem været hænderne nede i koden, hvor opgaverne spænder fra nyudvikling og ændringsopgaver til dybdegående fejlretning og løbende vedligeholdelse af store offentlige kernesystemer.
+OM MIG
 
-Siden 2016 har Testkonsulent 129 haft ti års daglig kodnings- og vedligeholdelseserfaring med både DB2 og z/OS. Konsulenten har skrevet og optimeret databasekald og programlogik op mod DB2 samt programmeret og fejlrettet driftskritiske kørsler på z/OS for statslige og kommunale institutioner. Fra 2019 og frem til i dag er der desuden opbygget syv års praktisk erfaring med JCL, hvor vedkommende har skrevet, tilrettet og vedligeholdt omfattende batchjob og natlige kørselskæder med høje krav til præcision og rettidig leverance. I det første år fra 2015 til 2016 deltog konsulenten i vedligeholdelse og test i offentlige fagsystemer, inden ansvaret hurtigt blev udvidet til kerneplatformen.
+Jeg hedder Testkonsulent 129 og har arbejdet som udvikler på offentlige it-systemer siden begyndelsen af 2016, altså 11 år frem til december 2026. Jeg er den type udvikler, der bedst kan lide at få stukket en konkret opgave i hånden, læse den eksisterende kode ordentligt igennem og levere noget, der bare virker i drift. Store ord og lange præsentationer siger mig ikke så meget. Til gengæld bruger jeg gerne tid sammen med sagsbehandlere, jurister og driftsfolk på at forstå de reelle forretningsregler, før der skrives en eneste linje kode.
 
-Samarbejdet med sagsbehandlere, testspecialister og driftsfolk er en naturlig del af hverdagen, ofte organiseret efter Scrum og ITIL.
+Gennem årene har jeg siddet i både statslige styrelser, kommunale it-fællesskaber, offentlige udbetalingsmyndigheder og regionale forvaltninger. Det er miljøer med tunge registre, stramme lovfrister og mange års historik i koden. Her er min styrke, at jeg hurtigt finder rundt i store, komplekse systemer, tør rydde op uden at ødelægge noget andet og bevarer roen, når en månedskørsel eller årsregulering skal i mål inden en fast dato. Jeg arbejder ubesværet i blandede teams på både dansk og engelsk, og jeg lægger vægt på at aflevere kode, der er til at forstå for den næste udvikler.
 
-* Kurser: Agil leverance, Scrum og teknisk kvalitetssikring
-* Sprog: Dansk og engelsk på højt niveau
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt
+OPGAVER OG ANSÆTTELSER
+
+Statslig opkrævnings- og forvaltningsstyrelse (offentlig sektor)
+Fra foråret 2025 til december 2026
+Rolle: Seniorudvikler
+
+Styrelsen var midt i en større tilpasning af centrale opkrævnings- og registreringssystemer som følge af ny lovgivning, samtidig med at eksisterende natkørsler skulle gøres hurtigere og mere robuste. Der var stramme lovbestemte skæringsdatoer og nul tolerance for beregningsfejl.
+
+I det daglige udviklede og tilpassede jeg centrale forretningsprogrammer og databasestrukturer på z/OS med DB2 som underliggende database. Jeg skrev nye batchkæder og tilrettede eksisterende kørselsjob i JCL, så tunge måneds- og årskørsler kunne gennemføres inden for det tilladte natvindue. En stor del af arbejdet bestod også i at fejlrette sager fra produktion, analysere låsninger og langsomme opslag i DB2 samt vedligeholde grænseflader til andre offentlige registre. Jeg skrev gennemarbejdede testdata, deltog i kodegennemgange med kollegerne og fulgte alle ændringer helt ind i produktion sammen med driftsgruppen.
+
+Resultatet var, at lovændringerne gik i drift til tiden uden genkørsler, og afviklingstiden på de tungeste natkørsler blev skåret mærkbart ned. Ved afslutningen blev al kode og kørselsdokumentation overdraget til styrelsens faste forvaltningsteam.
+
+Kommunalt it-fællesskab (offentlig sektor)
+2023 til foråret 2025
+Rolle: Systemudvikler
+
+Fællesskabet driver fælles borger- og ydelsessystemer for en stor kreds af kommuner. Opgaven gik ud på at implementere løbende regelændringer, håndtere årlige takstreguleringer og rydde op i teknisk gæld i ældre moduler.
+
+Det jeg konkret lavede:
+- Programmerede nye beregningsregler og kontrolrutiner i hovedsystemet under z/OS.
+- Vedligeholdt og udvidede centrale tabeller, indekser og adgangsveje i DB2 for at holde svartiderne nede ved spidsbelastning.
+- Skrev og vedligeholdt jobstrømme i JCL til månedlige udbetalingskørsler, genstartsrutiner og automatiske kontroludtræk.
+- Fejlrettede indmeldte produktionsfejl fra kommunale sagsbehandlere og gennemførte datarettelser under stram ændringskontrol.
+- Dokumenterede tekniske ændringer og hjalp nye udviklere i teamet ind i systemets opbygning.
+
+Alle takstreguleringer og lovpakker i perioden blev sat i drift uden driftsstop, og antallet af manuelle driftsindgreb i månedskørslerne faldt tydeligt. Alt blev overdraget løbende gennem faste driftsmøder.
+
+Offentlig udbetalingsmyndighed (offentlig sektor)
+I to år fra 2021 til 2023
+Rolle: Udvikler
+
+Myndigheden skulle samle to ældre ydelsesordninger i én fælles teknisk løsning og samtidig opgradere kvaliteten i de udtræk, der leveres til revision og myndighedstilsyn.
+
+Her var Testkonsulent 129 en fast del af det udviklingshold, der bar den tekniske gennemførelse. Jeg udviklede datakonverteringsprogrammer og opdateringsrutiner mod DB2 på z/OS, så historiske sager fra begge ordninger kunne flyttes samlet uden tab af sporbarhed. Jeg programmerede nye sammenstillings- og kontroljobs i JCL til de store flytningskørsler og efterfølgende daglig drift. Under testfasen fejlrettede jeg afvigelser mellem gammelt og nyt beregningsgrundlag i tæt samarbejde med forretningstestere og jurister, og jeg vedligeholdt kørselsplaner helt frem til stabil produktionsdrift.
+
+Sammenlægningen blev gennemført efter planen i 2023, og revisionsudtrækkene bestod første kontrol uden anmærkninger. Systemet blev overdraget til den faste vedligeholdelsesafdeling med opdaterede driftsbeskrivelser.
+
+Statsligt centralregister (offentlig sektor)
+2020 til 2021
+Rolle: Systemudvikler
+
+Registeret modtager dagligt store mængder opdateringer fra kommuner og andre statslige enheder og havde behov for bedre fejlsikring i indlæsningen samt ny opbygning af nattens opdateringskørsler.
+
+Jeg trådte ind i et eksisterende udviklingsteam og påtog mig ansvaret for selve indlæsnings- og batchdelen. Jeg skrev nye kørselsstrømme i JCL med bedre fejltjek og klarere genstartspunkter, så en enkelt fejlbehæftet fil ikke bremsede hele nattens behandling. Samtidig udviklede jeg nye valideringsrutiner og opdaterede tabeller i DB2 på z/OS. I hverdagen fejlrettede jeg datakonflikter fra eksterne indberettere, optimerede tunge opdateringskørsler og vedligeholdt de interne udviklings- og testmiljøer sammen med kollegerne.
+
+Indlæsningen blev langt mere stabil, og driftspersonalet slap for natlige opkald ved kendte fejltyper. Alt arbejde blev dokumenteret og overdraget til registerets interne udviklere.
+
+Regional forvaltningsorganisation (offentlig sektor)
+2018 til 2020
+Rolle: Systemudvikler
+
+Organisationen skulle lægge flere ældre administrative registre sammen for at få et samlet overblik på tværs af enheder og fjerne dobbeltregistreringer.
+
+Opgaver i perioden:
+- Udviklede opdaterings- og oprydningsprogrammer mod centrale databasetabeller i DB2.
+- Programmerede og tilpassede forretningslogik i driftsmiljøet under z/OS, så eksisterende sagsbehandlingssystemer kunne køre uforstyrret under sammenlægningen.
+- Fejlrettede uoverensstemmelser i historiske dataposter i tæt dialog med datakyndige sagsbehandlere.
+- Vedligeholdt testdata og gennemførte gentagne prøvekørsler forud for selve overgangen.
+- Skrev tekniske overdragelsesnotater til intern drift og support.
+
+Sammenlægningen blev gennemført med færre fejl end budgetteret og gav forvaltningen ét samlet datagrundlag.
+
+Statslig tilsynsstyrelse (offentlig sektor)
+2017 til 2018
+Rolle: Udvikler
+
+Styrelsen havde brug for løbende videreudvikling og fejlretning på et centralt tilsyns- og registreringssystem, som var vokset over mange år og trængte til bedre ydeevne og mere overskuelig kode.
+
+Det var her, jeg for alvor byggede min erfaring op med stormaskineudvikling i den offentlige sektor. Jeg vedligeholdt eksisterende programmer på z/OS, udviklede mindre udvidelser til indberetnings- og kontrolmoduler og arbejdede dagligt med udtræk, tabelændringer og fejlretning i DB2. Derudover fejlrettede jeg gamle, indberettede fejl fra sagsbehandlerne, skrev enkle fejlfindingsvejledninger til teamet og deltog i ugentlige frigivelser.
+
+Resultatet var et tydeligt fald i antallet af åbne fejl i systemet og hurtigere svartider på de mest brugte opslag. Opgaverne blev overdraget til styrelsens interne udviklingsgruppe.
+
+Større dansk kommune (offentlig sektor)
+Januar 2016 til december 2016
+Rolle: Udvikler
+
+Min første fuldtidsrolle som udvikler i det offentlige, hvor kommunen ønskede at bygge en række interne kontrol- og opfølgningsværktøjer til sagsbehandlere i borgerservice og økonomi.
+
+I løbet af året programmerede jeg nye registrerings- og kontrolmoduler efter forretningens ønsker, vedligeholdt eksisterende interne støttesystemer og fejlrettede fejl indmeldt fra brugerne. Jeg lærte værdien af grundig test, tæt dialog med sagsbehandlerne og ordentlig ændringshåndtering i en offentlig forvaltning. Løsningerne blev sat i drift i løbet af efteråret 2016 og overdraget til kommunens faste it-afdeling.
+
+UDDANNELSE, KURSER OG PRAKTISKE OPLYSNINGER
+
+Uddannelse: Datamatiker, dansk erhvervsakademi (2015).
+Kurser og metodecertificeringer: Scrum Developer, ITIL Foundation og kurser i agil leverance og kvalitetssikring i offentlige it-projekter.
+Sprog: Dansk (modersmål, flydende i skrift og tale) og engelsk (godt behersket i skrift og tale, vant til teknisk dokumentation og internationale kolleger).
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse til arbejde med fortrolige offentlige systemer.

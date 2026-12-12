@@ -1,23 +1,102 @@
-Testkonsulent 212
-Testvej 212, 0000 Testby | +45 00 00 02 12 | konsulent212@example.com
+# Testkonsulent 212
 
-Arkitekturprofil
-Løsningsarkitekt med tolv års erfaring i detailhandlen fra 2014 til 2026. Testkonsulent 212 tegner skalerbare platforms- og skyarkitekturer til detailkæder med store sæsonudsving, høj belastning omkring udsalgsperioder og behov for hurtige udrulninger til både netbutikker og fysiske forretninger.
+**Kontakt:** konsulent212@example.com | +45 00 00 02 12
+**Adresse:** Testvej 212, 0000 Testby
+**Fagligt speciale:** Løsnings-, sky- og platformsarkitekt inden for detailhandel
+**Sprog:** Dansk og engelsk
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt
 
-Erfaringsoverblik
-* Rolle: IT-arkitekt i detailhandlen (tolv år, 2014 til 2026)
-* Docker: tolv år (2014 til 2026)
-* AWS: ti år (2016 til 2026)
-* Terraform: otte år (2018 til 2026)
-* Azure: otte år (2018 til 2026)
+## Personlig og faglig profil
 
-Udvalgte arkitekturbeslutninger
+Testkonsulent 212 er en erfaren løsnings- og platformsarkitekt med 12 års sammenhængende arbejde i detailhandlen. Karrieren har bevæget sig fra butiksnære platforme og kasseintegrationer til store nordiske handelskoncerner med høj belastning omkring kampagner, sæsonskift og spidsbelastningsdage i nethandlen. Kendetegnende for arbejdet er evnen til at omsætte forretningens krav til oppetid, skalering og driftsøkonomi til klare, gennemførbare arkitekturbeslutninger, som både udviklingsteams og driftsorganisationer kan arbejde videre med i praksis.
 
-Flerleverandør-skyplatform til nordisk detailkoncern (2018 til 2026)
-Var arkitekt for en samlet arkitektur på tværs af AWS og Azure, så koncernen kunne fordele forretningskritiske handels- og lagersystemer hensigtsmæssigt mellem de to platforme. Fastlagde fra 2018 fælles mønstre for infrastruktur som kode i Terraform, hvilket sikrede ensartet opsætning på tværs af udviklings-, test- og produktionsmiljøer gennem otte år. Tegnede desuden standardiserede kørselsmønstre for Docker på tværs af alle leveranceteams.
+I hverdagen arbejder Testkonsulent 212 tæt sammen med it-chefer, produktansvarlige, sikkerhedsansvarlige og tekniske hold. Kommunikationen er nøgtern og uden unødigt fagsprog over for forretningen, mens arkitekturtegninger, beslutningsnotater og referencemodeller er tilstrækkeligt præcise til at fjerne tvivl hos de teams, der skal bygge og drifte løsningerne. Når en handelskoncern står midt i en travl udrulning eller en uventet flaskehals i højsæsonen, bevarer Testkonsulent 212 overblikket, skærer ind til de reelle strukturelle årsager og sikrer, at midlertidige løsninger ikke sætter sig som permanent teknisk gæld.
 
-Overgang til sky og containere hos dagligvarekæde (2014 til 2018)
-Designede fra 2014 en containerbaseret applikationsarkitektur i Docker til butiksnære tjenester og lagerstyring. Fra 2016 var Testkonsulent 212 arkitekt for udflytningen af udvalgte handelsplatforme til AWS med fokus på oppetid, omkostningskontrol og sammenhæng med eksisterende driftsprocesser under ITIL og SAFe.
+Gennem de seneste 12 år har arbejdet som arkitekt omfattet design af containerbaserede platforme med Docker i samtlige 12 år, løsnings- og infrastrukturdesign på AWS i 10 år samt arkitekturarbejde på Azure og infrastruktur som kode med Terraform i 8 år. Alle opgaver har været forankret i detailbranchen på tværs af dagligvarer, byggemarkeder, elektronik, mode, sport og stormagasiner.
 
-Baggrund
-Cand.scient. i datalogi, certificeret i TOGAF. Taler og skriver dansk og engelsk. Ikke sikkerhedsgodkendt.
+## Erfaring og kundeopgaver
+
+### Nordisk dagligvarekoncern (Detailhandel)
+**Rolle:** Ledende løsnings- og platformsarkitekt | **Periode:** Siden april 2025 (april 2025 til december 2026)
+
+Koncernen gennemførte en større sammenlægning af sine digitale handels- og butiksplatforme på tværs af fire nordiske lande for at samle driftsomkostninger, skabe ensartede udrulningsmønstre og reducere afhængigheden af enkelte driftsleverandører. Opgaven krævede en samlet arkitektur for både eksisterende og nye forretningstjenester under stramme krav til stabilitet omkring ugentlige tilbudsrunder og højtidshandel.
+
+I dette forløb var Testkonsulent 212 arkitekt for den overordnede platformsstrategi på tværs af Azure og AWS. Arbejdet omfattede at tegne løsningen for den fælles netværks- og sikkerhedsstruktur, fastlægge principper for arbejdsfordelingen mellem de to skyplatforme og designe en modulær struktur i Terraform, som gjorde det muligt for flere landeteams at oprette ensartede miljøer uden manuel konfiguration. Derudover fastlagde arkitekturen fælles standarder for pakning og afvikling af tjenester i Docker samt tydelige grænseflader mellem butiksnære systemer og centrale tjenester. Testkonsulent 212 deltog fast i koncernens arkitekturråd, gennemgik løsningsforslag fra interne og eksterne teams og rådgav it-ledelsen om omkostningsstyring og udfasning af ældre miljøer.
+
+Forløbet resulterede i en godkendt målarkitektur for hele koncernen, markant hurtigere etablering af nye landemiljøer og en planlagt overdragelse af styringsprincipperne til koncernens interne arkitekturfunktion.
+
+*Teknologier i opgaven:* Azure, AWS, Terraform, Docker.
+
+### Landsdækkende bolig- og byggemarkedskæde (Detailhandel)
+**Rolle:** Sky- og infrastrukturarkitekt | **Periode:** Fra foråret 2023 til foråret 2025
+
+Kæden oplevede kraftig vækst i bestillinger fra både private kunder og erhvervskunder, herunder afhentning i varehuse samme dag. De eksisterende miljøer kunne ikke følge med spidsbelastninger i forårs- og sommersæsonen, og forretningen ønskede en mere ensartet driftsmodel på tværs af nethandel, lageropslag og prisberegning.
+
+Testkonsulent 212 designede den nye skyarkitektur med en klar opdeling mellem kundeorienterede tjenester i AWS og interne analyse- og administrationsmiljøer i Azure. Løsningen blev tegnet med fokus på høj tilgængelighed på tværs af zoner, automatisk skalering ved kampagnetryk og ensartet opsætning af alle miljøer via Terraform. Arkitekturen for applikationspakning og lokal testbarhed blev fastlagt omkring Docker, så udviklingsholdene kunne afprøve ændringer under ensartede vilkår før udrulning. Samtidig blev der udarbejdet en flerårig omkostnings- og kapacitetsmodel, så driftsledelsen kunne forudse udgifter ved kampagner og nye butiksåbninger, og Testkonsulent 212 forestod arkitekturgennemgang ved hver større leverance.
+
+Ved projektets afslutning kørte kædens centrale handelstjenester på den nye arkitektur gennem to højsæsoner uden nedetid, og det interne platformsteam overtog en fuldt dokumenteret referencemodel.
+
+*Teknologier i opgaven:* Azure, Terraform, Docker, AWS.
+
+### International mode- og livsstilsforhandler (Detailhandel)
+**Rolle:** Løsningsarkitekt | **Periode:** I to år fra 2021 til 2023
+
+Virksomheden drev både fysiske butikker og internationale netbutikker i mere end ti markeder og havde brug for at samle sin ordre- og lagerplatform efter opkøb af to mindre kæder. Forskellige tekniske platforme gav forsinkede lageropdateringer og fejl i leveringstider over for kunderne.
+
+Som løsningsarkitekt fastlagde Testkonsulent 212 målarkitekturen for den samlede ordre- og lagerstrøm og designede snitfladerne mellem de opkøbte kæders systemer og koncernens centrale handelsplatform. Den tekniske struktur blev tegnet med driftsmiljøer i både AWS og Azure, hvor alle infrastrukturkomponenter blev beskrevet og styret ensartet gennem Terraform for at sikre sporbarhed og hurtig genopretning ved fejl. Testkonsulent 212 fastlagde desuden arkitekturretningslinjerne for containerisering af centrale handelstjenester i Docker og ledede workshops med tekniske arkitekter i både Danmark og udlandet for at skabe enighed om standarder og ansvarsfordeling.
+
+Resultatet blev en samlet arkitektur, der bragte lageropdateringer tæt på realtid på tværs af alle markeder og gjorde det muligt at koble yderligere butikskæder på uden større ombygninger.
+
+*Teknologier i opgaven:* AWS, Azure, Terraform, Docker.
+
+### Dansk elektronikkæde med nordisk nethandel (Detailhandel)
+**Rolle:** Teknisk arkitekt | **Periode:** 2019 til 2021
+
+Elektronikkæden stod over for store krav til hastighed og stabilitet omkring årlige udsalgsdage, hvor besøgstallet i netbutikken mangedobles inden for få minutter. Ledelsen ønskede at flytte væk fra manuelle serveropsætninger og skabe et samlet grundlag for hurtigere lancering af nye kundetjenester.
+
+Testkonsulent 212 var arkitekt for overgangen til en skymodel, hvor kædens centrale integrationer og nye kundevendte moduler blev placeret i Azure og AWS ud fra krav til latenstid og tilknytning til eksisterende systemer. Her designede Testkonsulent 212 det første fælles modulbibliotek i Terraform, som satte rammen for gentagelig opbygning af test-, forproduktions- og produktionsmiljøer. Løsningsdesignet omfattede ligeledes en standardiseret pakning af applikationer i Docker, så fejlfinding og udrulning kunne gennemføres ensartet på tværs af holdene. Derudover udarbejdede Testkonsulent 212 arkitekturbeslutninger for overvågning, kapacitetsgrænser og nødberedskab før årets største udsalgsdage.
+
+Arkitekturen bestod prøven under to på hinanden følgende udsalgsuger med rekordhøj ordrevolumen og markant lavere driftsomkostninger i perioder med normal trafik.
+
+*Teknologier i opgaven:* Azure, Terraform, Docker, AWS.
+
+### Landsdækkende sports- og fritidskæde (Detailhandel)
+**Rolle:** Infrastrukturarkitekt | **Periode:** 2018 til 2019
+
+Kæden ønskede at modernisere sin digitale kundeklub og tilknyttede kampagnesystemer, som hidtil havde kørt i et lokalt driftscenter med lange leveringstider ved kapacitetsudvidelser. Forretningen havde brug for en mere fleksibel infrastruktur, der kunne understøtte sæsonbestemte kampagner og nye samarbejder med leverandører.
+
+Testkonsulent 212 tegnede løsningen for flytningen af kundeklub- og kampagneplatformen til AWS og fastlagde de grundlæggende principper for netværksopdeling, adgangsstyring og backup. Samtidig designede Testkonsulent 212 en ny afviklingsmodel baseret på Docker, så eksisterende og nyudviklede komponenter kunne flyttes trinvis uden at afbryde driften i butikkerne. Arbejdet indebar løbende sparring med forretningens kampagneansvarlige og leverandørens driftsteam samt udarbejdelse af migreringsplan og arkitekturdokumentation til overdragelse.
+
+Flytningen blev gennemført efter planen uden tab af kundedata, og kæden fik væsentligt kortere vej fra idé til lancering af nye medlemstilbud.
+
+*Teknologier i opgaven:* AWS, Docker.
+
+### Nordisk stormagasin- og varehuskoncern (Detailhandel)
+**Rolle:** Løsningsarkitekt | **Periode:** 2017 til 2018
+
+Stormagasinkoncernen stod over for en opdeling af sin ældre samlede handelsplatform i mindre, selvstændige forretningsområder for at give hurtigere tilpasning af sortiment, prissætning og gavekortsløsninger.
+
+I opgaven var Testkonsulent 212 arkitekt for den gradvise opsplitning af platformen og designede de første skymiljøer i AWS, som skulle bære de nye kunde- og sortimentstjenester. Der blev fastlagt klare arkitekturprincipper for afkobling mellem tjenesterne samt en fælles paknings- og driftsmodel baseret på Docker, så flere udviklingshold kunne arbejde parallelt uden at blokere hinanden ved frigivelser. Testkonsulent 212 stod desuden for dialogen med eksterne leverandører om snitflader og driftskrav samt godkendelse af løsningsdesign før hver milepæl.
+
+Omlægningen reducerede koordineringsbehovet mellem holdene og gav forretningen mulighed for at udgive opdateringer til gavekort og kampagner uafhængigt af større årslanceringer.
+
+*Teknologier i opgaven:* AWS, Docker.
+
+### Dansk dagligvare- og discountkæde (Detailhandel)
+**Rolle:** Platformsarkitekt | **Periode:** 2015 til 2017
+
+Kæden havde voksende udfordringer med forskelle mellem udviklings-, test- og driftsmiljøer for sine interne vare- og prisapplikationer, hvilket førte til gentagne fejl ved opdateringer i butiksnettet.
+
+Testkonsulent 212 tegnede og fastlagde en samlet platformsarkitektur for ensartet pakning og afvikling af kædens applikationer ved hjælp af Docker. Opgaven indebar at analysere de vigtigste fejlårsager ved udrulning, designe en ny struktur for miljøadskillelse og fastlægge standarder for, hvordan applikationer skulle bygges, testes og afleveres til drift. Testkonsulent 212 rådgav it-ledelsen om den organisatoriske overgang mellem udvikling og drift og gennemførte arkitekturgennemgange for alle centrale applikationer, før de blev optaget på den nye platform.
+
+Indførelsen af den nye arkitektur sænkede antallet af udrulningsrelaterede driftsfejl markant og skabte et fælles teknisk fundament, som kædens egne teams kunne videreudvikle på.
+
+*Teknologier i opgaven:* Docker.
+
+## Uddannelse, certificeringer og øvrige oplysninger
+
+Testkonsulent 212 er uddannet cand.scient. i datalogi fra et dansk universitet (afsluttet 2012) med forudgående bachelorgrad i datalogi (2010). Inden overgangen til rene arkitektroller fra 2015 arbejdede Testkonsulent 212 i et par år som teknisk konsulent i handelssektoren.
+
+Faglige certificeringer og kurser omfatter TOGAF Certified Enterprise Architect, SAFe Architect, ITIL 4 Foundation samt løbende efteruddannelse i skyøkonomi, agil leverancestyring og forretningsdrevet løsningsarkitektur.
+
+Sprogfærdigheder dækker dansk på modersmålsniveau og engelsk på flydende forretningsniveau i både skrift og tale, opbygget gennem flere års samarbejde med nordiske og internationale detailkoncerner. Testkonsulent 212 er ikke sikkerhedsgodkendt.

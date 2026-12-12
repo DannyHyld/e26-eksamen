@@ -1,17 +1,125 @@
 Testkonsulent 078
-Testvej 78, 0000 Testby | +45 00 00 00 78 | konsulent078@example.com
+Senior IT-arkitekt og løsningsarkitekt med speciale i offentlige kernesystemer
 
-Arkitekt med tolv års erfaring fra den offentlige sektor (2014 til 2026). Testkonsulent 078 har gennem hele perioden hjulpet styrelser og kommunale fællesskaber med at designe robuste løsninger, der forener gennemprøvede kernesystemer med moderne cloud-arkitektur.
+Kontaktoplysninger
+Navn: Testkonsulent 078
+Mail: konsulent078@example.com
+Telefon: +45 00 00 00 78
+Adresse: Testvej 78, 0000 Testby
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-KERNEPLATFORM OG TRANSAKTIONSARKITEKTUR
-Gennem størstedelen af karrieren i det offentlige har opgaven været at tegne løsninger og fastlægge arkitekturprincipper for samfundskritiske registre og udbetalingssystemer. Det dækker elleve års erfaring (2015 til 2026) som arkitekt for både CICS og DB2, hvor konsulenten udarbejdede transaktionsmønstre, datamodeller og driftsretningslinjer. Siden 2017, i alt ni år, har konsulenten desuden designet programstrukturer og snitflader omkring COBOL, og fra 2018 til 2026, svarende til otte år, fastlagt tekniske målarkitekturer på z/OS.
+Profil og arkitekturtilgang
+Testkonsulent 078 har 12 års erfaring som IT-arkitekt i den offentlige sektor fra 2014 til 2026. Fokus har gennem hele perioden været at tegne holdbare løsnings- og virksomhedsarkitekturer for store, samfundskritiske registre, beregningsmotorer og sagsbehandlingssystemer, hvor lovgivningsændringer, datakvalitet og uafbrudt drift stiller høje krav til hvert eneste designvalg.
 
-MODERNISERING OG HYBRID ARKITEKTUR
-I de seneste fire år fra 2022 til 2026 har Testkonsulent 078 været arkitekt for trinvis kobling mellem eksisterende offentlige kernesystemer og nye digitale tjenester i Azure. Arbejdet har sikret klare grænseflader, sikker adgangsstyring og realistiske overgangsplaner i dialog med forretning og ledelse.
+I samarbejdet med styrelser, kommunale fællesskaber og leverandører lægger Testkonsulent 078 vægt på klare snitflader, realistiske overgangsplaner og beslutningsgrundlag, som både ledelse og teknikere kan forholde sig til. Når store moderniseringsprogrammer rammes af ændrede politiske frister eller uventede afhængigheder i gamle registre, holder konsulenten fast i de vigtigste arkitekturprincipper og viser tydeligt konsekvenserne af genveje. Erfaringen kombinerer langvarigt arkitekturarbejde på klassiske offentlige kerneplatforme med de seneste fire års design af hybride løsninger i Azure.
 
-ARBEJDSFORM OG UDDANNELSE
-Certificeret i TOGAF og SAFe samt efteruddannelse i ITIL og offentlig it-styring.
+Sammendrag af faglig erfaring
+* 12 år som IT-arkitekt og løsningsarkitekt i den offentlige sektor (2014 til 2026)
+* CICS: 11 års arkitekturerfaring i offentlige løsninger
+* DB2: 11 års arkitekturerfaring med datamodeller og transaktionsdatabaser
+* COBOL: 9 års arkitekturerfaring omkring forretningslogik og kerneberegninger
+* z/OS: 8 års arkitekturerfaring på drifts- og afviklingsplatforme
+* Azure: 4 års arkitekturerfaring med skybaserede løsninger og hybrid samspilsarkitektur
 
-SPROG OG GODKENDELSE
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Projekt- og ansættelseshistorik
+
+2024 til 2026: Statslig skatte- og inddrivelsesmyndighed (Offentlig sektor)
+Rolle: Ledende løsningsarkitekt for hybrid platformsmodernisering
+Anvendte teknologier: Azure, CICS, DB2, z/OS
+
+Baggrund: Myndigheden skulle eksponere udvalgte borger- og virksomhedsdata fra sine eksisterende kerneplatforme til nye digitale selvbetjeningsløsninger, uden at flytte hele den juridiske beregningskerne på én gang.
+
+Arkitekturvalg og dagligt arbejde:
+Testkonsulent 078 var arkitekt for den samlede samspilsarkitektur mellem den eksisterende driftsplatform på z/OS og nye borgervendte lag i Azure. Jeg designede mønstre for afkobling af læsetunge opslag, så CICS og DB2 blev skånet under spidsbelastninger ved årsopgørelser og indberetningsfrister. Jeg fastlagde principper for synkronisering, fejltolerance og sporbarhed på tværs af miljøerne samt udarbejdede arkitekturbeslutninger til myndighedens arkitekturråd. Derudover gennemgik jeg leverandørers løsningsforslag og sikrede, at både sikkerhedskrav, svartider og driftsovervågning hang sammen på tværs af z/OS og Azure.
+
+Resultat: Myndigheden fik en godkendt og driftsafprøvet hybrid målarkitektur, som gjorde det muligt at lancere nye selvbetjeningsfunktioner i Azure i etaper uden at gå på kompromis med stabiliteten i CICS og DB2.
+
+2022 til 2024: Central statslig styrelse (Offentlig sektor)
+Rolle: Hovedarkitekt for udfasnings- og målarkitektur
+Anvendte teknologier: Azure, CICS, DB2, COBOL
+
+Baggrund: Styrelsen stod over for et flerårigt moderniseringsprogram, hvor ældre fagsystemer gradvist skulle omlægges til moderne tjenester, samtidig med at eksisterende lovbundne beregninger fortsat skulle køre sikkert.
+
+Arkitekturvalg og dagligt arbejde:
+* Designede den overordnede målarkitektur og en trinvis overgangsplan for adskillelse af præsentationslag i Azure og forretningslogik i COBOL og CICS.
+* Fastlagde domænegrænser og datarejser omkring styrelsens centrale DB2-databaser, så dublering af stamdata blev undgået i overgangsfasen.
+* Tegnede integrationsmønstre til nye sagsbehandlerflader i Azure med klare kontrakter og versionsstyring.
+* Gennemførte tekniske gennemgange med eksterne leverandører på både dansk og engelsk for at sikre efterlevelse af styrelsens arkitekturstandarder.
+* Udarbejdede løsningsbeskrivelser til udbudsmateriale og evaluerede indkomne tilbud ud fra arkitektonisk bæredygtighed og driftsrisiko.
+
+Resultat: Styrelsen fik en realistisk etapeplan, der reducerede risikoen i udfasningen og gjorde det muligt at flytte første bølge af borgervendte tjenester til Azure til planlagt tid.
+
+2020 til 2022: Offentlig udbetalings- og ydelsesinstitution (Offentlig sektor)
+Rolle: Løsningsarkitekt for højtilgængelighed og datamodellering
+Anvendte teknologier: CICS, DB2, z/OS, COBOL
+
+Baggrund: Institutionen udbetalte løbende ydelser til hundredtusindvis af borgere og havde brug for at fremtidssikre arkitekturen mod voksende datamængder og hyppigere lovændringer.
+
+Arkitekturvalg og dagligt arbejde:
+Jeg tegnede en ny opdeling mellem de mest ændringstunge regelmoduler i COBOL og den underliggende afvikling i CICS på z/OS. En central del af opgaven var at redesigne udvalgte tabeller og adgangsveje i DB2 for at fjerne låsekonflikter under månedlige masseudbetalinger. Jeg fastlagde samtidig standarder for afviklingsarkitektur, beredskab og genopstart ved afbrydelser samt sparrede løbende med programledelsen om tidsmæssige og økonomiske konsekvenser af nye politiske aftaler.
+
+Resultat: Arkitekturændringerne gav mere forudsigelige afviklingstider ved store udbetalinger og forkortede gennemløbstiden, når nye lovregler skulle indarbejdes.
+
+2018 til 2020: Landsdækkende kommunalt it-fællesskab (Offentlig sektor)
+Rolle: Teknisk arkitekt for fælles registre og transaktionsplatform
+Anvendte teknologier: CICS, DB2, z/OS, COBOL
+
+Baggrund: Fællesskabet leverede centrale grunddata og sagsbehandlingsfunktioner til hovedparten af landets kommuner og skulle stramme op på snitflader, kapacitet og ansvarsfordeling mellem moduler.
+
+Arkitekturvalg og dagligt arbejde:
+* Var arkitekt for en samlet gennemgang af afhængighederne på tværs af transaktioner i CICS og bagvedliggende programmer i COBOL.
+* Fastlagde ensartede principper for datatilgang til DB2 og udskilte fælles forretningsregler i veldefinerede komponenter.
+* Designede kapacitets- og opdelingsmodeller på z/OS, så tunge kommunale kørsler ikke påvirkede sagsbehandlernes svartider i dagtimerne.
+* Deltog i det tværkommunale arkitekturforum og rådgav kommunale it-chefer om teknisk retning og krav til leverandører.
+* Skrev arkitekturvejledninger, som blev brugt som grundlag ved nyudvikling og opgraderinger.
+
+Resultat: Antallet af tværgående fejl ved systemopdateringer faldt, og fællesskabet fik et klart landkort over sine kerneafhængigheder.
+
+2016 til 2018: Statslig registermyndighed (Offentlig sektor)
+Rolle: Systemarkitekt for registerkonsolidering
+Anvendte teknologier: CICS, DB2, z/OS, COBOL
+
+Baggrund: Flere historiske delregistre med overlappende oplysninger skulle samles i én autoritativ datamodel for at styrke datakvaliteten og lette udstillingen til andre offentlige myndigheder.
+
+Arkitekturvalg og dagligt arbejde:
+Jeg designede den logiske og fysiske målmodel i DB2 samt samspillet med eksisterende ajourføringsprogrammer i COBOL under CICS. Derudover fastlagde jeg arkitekturen for parallelkørsel og løbende afstemning i overgangsperioden på z/OS, så aftagende myndigheder ikke oplevede afbrydelser. Jeg ledede ugentlige arkitekturafklaringer med forretningsjurister og datamodellører for at sikre, at lovkrav om historik og sporbarhed blev indbygget fra starten.
+
+Resultat: Registrene blev samlet uden tab af historiske data, og myndigheden fik én ensartet kilde til borger- og erhvervsoplysninger.
+
+2015 til 2016: Regional offentlig forvaltningsenhed (Offentlig sektor)
+Rolle: Løsningsarkitekt
+Anvendte teknologier: CICS, DB2, COBOL
+
+Baggrund: Forvaltningsenheden ønskede at afdække teknisk gæld og klargøre sit ældre sagsbehandlingssystem til et kommende leverandørskifte.
+
+Arkitekturvalg og dagligt arbejde:
+* Tegnede en samlet beskrivelse af systemets nuværende arkitektur på tværs af COBOL-moduler, CICS-transaktioner og datastrukturer i DB2.
+* Fastlagde en prioritering af afkoblingspunkter, så kommende moduler kunne udskiftes stykvis i stedet for ved et risikabelt samlet skifte.
+* Udarbejdede krav til dokumentation, overdragelse og arkitekturstyring til brug i den kommende udbudsproces.
+* Præsenterede anbefalinger og risikovurderinger for enhedens direktion.
+
+Resultat: Ledelsen fik et gennemarbejdet beslutningsgrundlag, som dannede ramme for det efterfølgende udbud og et kontrolleret leverandørskifte.
+
+2014 til 2015: Statsligt driftscenter (Offentlig sektor)
+Rolle: Løsningsarkitekt for foranalyse og arkitekturramme
+Anvendte teknologier: Overordnet virksomheds- og kravarkitektur uden binding til specifikke teknologiprodukter
+
+Baggrund: Driftscentret havde behov for fælles arkitekturprincipper og en samlet køreplan for modernisering på tværs af flere offentlige myndigheders it-porteføljer.
+
+Arkitekturvalg og dagligt arbejde:
+Jeg var arkitekt for etableringen af en fælles skabelon til løsningsbeskrivelser, dataklassificering og snitfladekrav. I tæt dialog med myndighedernes forretningsansvarlige fastlagde jeg en metodik til at vurdere levetid, driftsrisiko og afhængigheder på tværs af porteføljen og samlede resultaterne i en flerårig moderniseringskøreplan.
+
+Resultat: Driftscentret fik et fælles sprog og en genanvendelig styringsmodel for fremtidige arkitekturbeslutninger.
+
+Uddannelse, certificeringer og rammeværk
+* Cand.scient. i Datalogi, dansk universitet (2012)
+* TOGAF Certified Enterprise Architect
+* ITIL Foundation
+* SAFe for Architects
+* Kurser i offentlig udbudsproces og fællesoffentlig arkitekturstyring
+
+Sprog og sikkerhedsgodkendelse
+* Dansk: Modersmål
+* Engelsk: Flydende i skrift og tale
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (har ikke aktuelt en sikkerhedsgodkendelse).

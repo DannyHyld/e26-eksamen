@@ -1,22 +1,137 @@
-Testkonsulent 127
-E-mail: konsulent127@example.com | Telefon: +45 00 00 01 27
-Adresse: Testvej 127, 0000 Testby
+KONSULENTPROFIL: TESTKONSULENT 127
 
-PROJEKTHISTORIK I ENERGISEKTOREN (NYESTE ØVERST)
+Stamdata:
+- Navn: Testkonsulent 127
+- Mail: konsulent127@example.com
+- Telefon: +45 00 00 01 27
+- Adresse: Testvej 127, 0000 Testby
+- Status: Aktiv konsulent
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+- Sprog: Dansk (modersmål) og engelsk (forhandlingsniveau)
 
-2021 til 2026: Energiselskab, senior sikkerhedsspecialist
-Fastlagde den samlede sikkerhedsarkitektur for selskabets produktions- og administrationsmiljøer. Testkonsulent 127 designede overvågningsmodeller i SIEM, tegnede løsningen for bruger- og maskinidentiteter i IAM og udarbejdede en langsigtet køreplan baseret på Zero Trust. Samarbejdede tæt med både driftsteams og forretningsledelse om prioritering af sikkerhedstiltag.
+RÅDGIVNINGSPROFIL
 
-2018 til 2021: Forsyningsvirksomhed inden for energi, sikkerhedsspecialist
-Var arkitekt for indførelsen af Zero Trust som gennemgående designprincip for fjerntilgang og netværkssegmentering. Designede samtidig logindsamling og alarmstrukturer i SIEM fra 2018 samt en central adgangsmodel i IAM fra 2019, som samlede rettighedsstyringen på tværs af afdelinger.
+Testkonsulent 127 er en specialiseret it-sikkerhedsspecialist og sikkerhedsarkitekt med 10 års fokuseret erfaring fra energisektoren. Gennem hele karrieren har konsulenten arbejdet med beskyttelse af forsyningskritiske selskaber, herunder transmissionsselskaber, elnetselskaber, fjernvarmeværker og aktører inden for vedvarende energi.
 
-2016 til 2018: Energikoncern, informationssikkerhedsspecialist
-Udarbejdede sikkerhedskrav, risikomodeller og overordnede designprincipper for kritiske forsyningssystemer i tæt samspil med interne projektteams.
+Styrken ligger i evnen til at omsætte strenge krav til forsyningssikkerhed og beredskab til konkrete, gennemførlige sikkerhedsdesigns. I energisektoren må sikkerhedstiltag aldrig skabe unødig friktion i den daglige drift af anlæg og forsyningsnet, og netop derfor lægger Testkonsulent 127 stor vægt på tæt samarbejde med både driftsansvarlige, kontrolrum, arkitekter og topledelse.
 
-SAMMENFATNING AF ERFARING
-Samlet set bringer Testkonsulent 127 ti års erfaring som sikkerhedsspecialist i energibranchen fra 2016 til 2026, herunder otte år med Zero Trust, otte år med SIEM og syv år med IAM.
+I projektarbejdet fremstår konsulenten rolig, metodisk og klar i sine anbefalinger. Når komplekse sikkerhedsrisici skal drøftes i en styregruppe, præsenterer konsulenten tydelige valgmuligheder med dokumenterede konsekvenser for drift, økonomi og risikoniveau. Testkonsulent 127 indehaver desuden en gyldig sikkerhedsgodkendelse og er vant til at arbejde med fortrolige anlægsoplysninger og skærpede myndighedskrav i kritisk infrastruktur.
 
-CERTIFICERINGER, SPROG OG SIKKERHED
-Kurser i TOGAF, ITIL og agil leverance.
-Sprog: Dansk og engelsk flydende.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+DOKUMENTERET ERFARINGSGRUNDLAG
+
+Rolle og sektor:
+- It-sikkerhedsspecialist og sikkerhedsarkitekt i energisektoren: 10 år (januar 2017 til december 2026).
+
+Tekniske designområder:
+- Zero Trust: 8 års erfaring med design af segmenteringsarkitektur, verifikationsprincipper og sikker fjernadgang til drifts- og forretningsmiljøer.
+- SIEM: 8 års erfaring med design af sikkerhedsovervågning, logarkitektur, detekteringsscenarier og hændelseshåndtering.
+- IAM: 7 års erfaring med design af identitetslivscyklus, rollemodeller, adgangsgodkendelse og styring af privilegerede konti.
+
+Arbejdsform:
+- Arkitektur, mål- og overgangsdesign, sikkerhedskrav, leverandørvurdering og teknisk rådgivning.
+
+KUNDEOPGAVER I ENERGISEKTOREN
+
+Senior it-sikkerhedsspecialist, Landsdækkende energi- og transmissionsselskab (energi)
+Periode: januar 2025 til december 2026 (2 år)
+Forretningsbaggrund: Selskabet driver kritisk dansk energiinfrastruktur og igangsatte et omfattende moderniseringsprogram for at stramme adgangskontrollen for både interne medarbejdere, feltteknikere og eksterne servicepartnere samt reducere angrebsfladen mellem administrative systemer og driftsnære miljøer.
+Designansvar og centrale leverancer:
+- Var arkitekt for selskabets opdaterede Zero Trust-målarkitektur med klar opdeling af zoner, adgangsveje og løbende verifikation af brugere og enheder.
+- Designede en ny koncernfælles løsning for IAM, der dækkede hele livscyklussen fra oprettelse og rolleskift til øjeblikkelig nedlæggelse af adgange for eksterne teknikere.
+- Fastlagde strenge designprincipper for tidsbegrænset og godkendt adgang til forsyningskritiske styrings- og planlægningssystemer.
+- Tegnede løsningen for samspillet mellem identitetsstyring i IAM og adgangspolitikker under Zero Trust på tværs af selskabets hovedafdelinger.
+- Udarbejdede tekniske kravspecifikationer til udbud og evaluerede leverandørernes løsningsdesign i tæt samarbejde med indkøb og it-drift.
+- Afrapporterede løbende risici, milepæle og arkitekturbeslutninger til programmets styregruppe.
+Dokumenterede resultater: Gennemløbstiden for tildeling og fjernelse af eksterne teknikeradgange blev reduceret fra flere dage til få timer, og selskabets eksterne sikkerhedsvurdering bekræftede et markant løft i adgangskontrollen.
+Teknologier og rammer: Zero Trust, IAM.
+
+Sikkerhedsarkitekt og specialist, Skandinavisk aktør inden for vedvarende energi (energi)
+Periode: januar 2024 til december 2024 (1 år)
+Forretningsbaggrund: Virksomheden udbyggede sin portefølje af vindmølle- og solcelleanlæg på tværs af flere nordiske markeder og havde brug for en samlet sikkerhedsarkitektur, som kunne skalere hurtigt ved opkøb og idriftsættelse af nye anlæg.
+Designansvar og centrale leverancer:
+- Designede en skalerbar referencearkitektur for Zero Trust til nye produktionssteder, så tilslutning af anlæg og servicepartnere fulgte ensartede sikkerhedsprincipper.
+- Tegnede løsningen for centraliseret sikkerhedsovervågning i SIEM med ensartede krav til logopsamling fra både administrative systemer og anlægsnære driftsmiljøer.
+- Fastlagde den overordnede rolle- og rettighedsmodel i IAM for driftsingeniører, eksterne vedligeholdelsesleverandører og analytikere.
+- Definerede sikkerhedsmæssige godkendelseskriterier, som hvert nyt energianlæg skulle bestå før endelig overdragelse til drift.
+- Ledte arkitekturgennemgange med tekniske specialister fra Danmark, Sverige og Norge.
+Dokumenterede resultater: Fire nyopførte energianlæg blev sat i drift efter den nye skabelon med halveret gennemløbstid for sikkerhedsgodkendelse og fuld synlighed i den centrale overvågning.
+Teknologier og rammer: Zero Trust, SIEM, IAM.
+
+Cybersikkerhedsspecialist, Regionalt energiselskab (energi)
+Periode: januar 2022 til december 2023 (2 år)
+Forretningsbaggrund: Efter en fusion mellem to regionale energiselskaber stod organisationen med forskelligartede adgangsmodeller, uensartet logning og et øget trusselsbillede mod forsyningssektoren. Der blev derfor etableret et toårigt konsolideringsprogram.
+Designansvar og centrale leverancer:
+- Var arkitekt for sammenlægningen af de to selskabers sikkerhedslandskaber til en fælles Zero Trust-arkitektur med klar adskillelse mellem kundeafregning, kontormiljø og forsyningsdrift.
+- Designede en ny fælles overvågningsarkitektur i SIEM, herunder prioritering af logkilder, korrelationsscenarier og varslingsniveauer for sikkerhedsdriften.
+- Fastlagde målarkitekturen for IAM, så funktionsadskillelse, årlig rettighedsgennemgang og automatisk ophør af brugeradgange blev ensartet i hele koncernen.
+- Tegnede løsningen for sammenhængen mellem identitetshændelser i IAM og alarmering i SIEM ved mistænkelig adfærd.
+- Sparrede med ledelsen om beredskabsøvelser og handlingsplaner ved alvorlige cyberhændelser.
+Dokumenterede resultater: Selskabet opnåede en samlet og revisionsklar sikkerhedsarkitektur et halvt år før planlagt frist, og antallet af uafklarede adgangsrettigheder faldt med over 70 procent.
+Teknologier og rammer: Zero Trust, SIEM, IAM.
+
+It-sikkerhedsspecialist, Nordisk el- og varmekoncern (energi)
+Periode: januar 2020 til december 2021 (2 år)
+Forretningsbaggrund: Koncernen ønskede at styrke modstandskraften i både kraftvarmeproduktion og kundevendte selvbetjeningsløsninger i takt med øgede myndighedskrav og mere digitaliseret fjernaflæsning af energidata.
+Designansvar og centrale leverancer:
+- Designede koncernens første samlede strategi og tekniske målarkitektur for Zero Trust med fokus på sikker ekstern adgang for leverandører og fjernarbejdspladser.
+- Tegnede løsningen for en gennemgribende udvidelse af overvågningen i SIEM, så afvigelser i netværkstrafik, brugerlogins og centrale målerdatasystemer blev fanget hurtigere.
+- Fastlagde designet for indførelse af en ny platform for IAM, herunder rolledefinitioner, godkendelsesgange og sporbarhed for kritiske forretningsroller.
+- Udarbejdede arkitekturstandarder og sikkerhedskrav til interne udviklingsprojekter og eksterne driftsleverandører.
+- Deltog i koncernens sikkerhedsudvalg med kvartalsvise risikovurderinger og anbefalinger.
+Dokumenterede resultater: Koncernen reducerede sin gennemsnitlige opdagelsestid for sikkerhedshændelser væsentligt og fik automatiseret hovedparten af sine brugeroprettelser og rettighedsændringer.
+Teknologier og rammer: Zero Trust, SIEM, IAM.
+
+Sikkerhedsspecialist, Sammenslutning af lokale elnetselskaber (energi)
+Periode: januar 2019 til december 2019 (1 år)
+Forretningsbaggrund: En kreds af lokale elnetselskaber gik sammen om at løfte sikkerhedsniveauet i deres fælles drifts- og overvågningsmiljø for at imødekomme nye branchekrav til forsyningssikkerhed på en omkostningseffektiv måde.
+Designansvar og centrale leverancer:
+- Var arkitekt for de indledende principper i en fælles Zero Trust-model til sikring af fjernadgang til transformatorstationer og fælles driftsplatforme.
+- Designede en fælles løsning for SIEM, så de mindre elnetselskaber kunne dele overvågningsregler, hændelsesanalyse og beredskabsprocedurer.
+- Fastlagde minimumskrav til logning, dataklassificering og adgangskontrol for alle tilknyttede netselskaber.
+- Tegnede løsningen for varsling og kommunikation til de lokale driftsledere ved kritiske sikkerhedsadvarsler.
+Dokumenterede resultater: Alle deltagende netselskaber kom på en fælles overvågningsstandard inden årets udgang til væsentligt lavere omkostninger end ved individuelle løsninger.
+Teknologier og rammer: Zero Trust, SIEM.
+
+Informationssikkerhedsspecialist, Kommunalt forsynings- og fjernvarmeselskab (energi)
+Periode: januar 2018 til december 2018 (1 år)
+Forretningsbaggrund: Forsyningsselskabet stod over for skærpede krav til dokumentation og detektering af sikkerhedshændelser i driften af varme- og forsyningsanlæg samt tilhørende afregningssystemer.
+Designansvar og centrale leverancer:
+- Designede selskabets log- og overvågningsarkitektur omkring SIEM med udgangspunkt i en konkret analyse af de mest forretningskritiske systemer.
+- Fastlagde krav til opbevaring, integritet og gennemgang af sikkerhedslogs til brug for både drift og ekstern revision.
+- Tegnede løsningen for arbejdsgange mellem it-afdelingen og driftsorganisationen ved modtagelse af sikkerhedsalarmer fra SIEM.
+- Udarbejdede beslutningsgrundlag for valg af overvågningsleverandør og tilhørende servicemål.
+Dokumenterede resultater: Selskabet fik etableret døgndækkende hændelsesovervågning og lukkede samtlige revisionsanmærkninger vedrørende manglende logsporbarhed.
+Teknologier og rammer: SIEM.
+
+It-sikkerhedsspecialist, Dansk energihandels- og distributionskoncern (energi)
+Periode: januar 2017 til december 2017 (1 år)
+Forretningsbaggrund: Koncernen oplevede vækst i sin energihandel og ønskede et mere struktureret design for sikkerhedsovervågning og hændelseshåndtering omkring både handelssystemer og distributionsdata.
+Designansvar og centrale leverancer:
+- Kortlagde centrale sikkerhedsrisici og designede de første sammenhængende overvågningsregler og alarmkategorier i SIEM.
+- Fastlagde tekniske krav til, hvilke systemhændelser og brugeraktiviteter der skulle indsamles til SIEM på tværs af koncernens nøglesystemer.
+- Tegnede løsningen for eskalering, dokumentation og opfølgning på sikkerhedshændelser i samarbejde med driftsledelsen.
+- Udarbejdede interne retningslinjer for sikkerhedsvurdering ved ændringer i forretningskritiske systemer.
+Dokumenterede resultater: Ledelsen fik for første gang et samlet månedligt risikobillede baseret på faktiske hændelsesdata, og antallet af uoverskuelige fejlalarmer blev nedbragt markant.
+Teknologier og rammer: SIEM.
+
+UDDANNELSE, METODECERTIFICERINGER OG KURSER
+
+Uddannelse:
+- Diplomingeniør i it og kommunikation, dansk teknisk universitet, afsluttet 2016.
+
+Metodecertificeringer:
+- TOGAF Certified Enterprise Architect, 2021.
+- ITIL Foundation, 2018.
+- PRINCE2 Foundation, 2019.
+- SAFe Agilist, 2022.
+
+Relevante kurser:
+- Videreuddannelse i sikkerhedsarkitektur for samfundskritisk infrastruktur, 2023.
+- Kursus i kriseledelse og beredskabsøvelser i forsyningssektoren, 2022.
+- Kursus i forretningsorienteret sikkerhedskommunikation til ledelse og bestyrelse, 2020.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, flydende i skrift og tale.
+- Engelsk: Forhandlingsniveau i skrift og tale, omfattende erfaring fra nordiske og internationale energiprojekter.
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse. Dokumentation fremvises ved opstart på opgave.

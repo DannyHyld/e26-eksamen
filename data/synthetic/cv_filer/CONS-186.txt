@@ -1,22 +1,132 @@
-Testkonsulent 186
-konsulent186@example.com
-+45 00 00 01 86
-Testvej 186, 0000 Testby
+CV: Testkonsulent 186
 
-NØGLETAL OG OVERBLIK
-* Rolle: Systemudvikler med 10 års erfaring i detailbranchen (2016 til 2026)
-* CICS: 9 års kodning og vedligeholdelse (2017 til 2026)
-* JCL: 9 års udvikling af batchkørsler (2017 til 2026)
-* DB2: 8 års databaseudvikling og optimering (2018 til 2026)
-* z/OS: 6 års udvikling og fejlretning på platformen (2020 til 2026)
-* Sprog: Dansk og engelsk
-* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
+Kontaktoplysninger
+Navn: Testkonsulent 186
+E-mail: konsulent186@example.com
+Telefon: +45 00 00 01 86
+Adresse: Testvej 186, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-TRANSAKTIONSSYSTEMER OG BATCHKØRSLER
-Testkonsulent 186 har siden 2016 udviklet driftskritiske løsninger til vareflow, prissætning og butiksafregning i detailhandlen. Fra 2017 har arbejdet i høj grad været rettet mod transaktionshåndtering i CICS samt opbygning og fejlretning af natlige batchforløb i JCL. Fra 2018 blev ansvaret udvidet til at skrive og optimere komplekse databasestrukturer i DB2, så store salgsmængder fra hundredvis af butikker kunne afvikles uden forsinkelser. Siden 2020 har Testkonsulent 186 desuden vedligeholdt og programmeret direkte op mod systemfunktioner under z/OS, herunder fejlfinding ved spidsbelastninger omkring udsalg og højtider.
+Personlig og faglig profil
+Testkonsulent 186 er en erfaren og driftssikker systemudvikler med ti års samlet erfaring fra detailbranchen. Gennem en lang række opdrag hos både dagligvarekæder, byggemarkeder og specialvarekoncerner har jeg opbygget indgående kendskab til de centrale transaktions- og batchsystemer, der holder vareflow, prisopdateringer, kampagner og kasseafregning i gang i tusindvis af butikker.
 
-SAMARBEJDE OG METODE
-Udviklingsarbejdet er udført i tværfaglige teams med forretningskonsulenter, testere og driftsansvarlige. Konsulenten har arbejdet struktureret efter ITIL-ændringsprocesser samt Kanban til løbende vedligeholdelse og fejlretning. Fokus har ligget på gennemskuelig kode, grundig dokumentation og stabil overlevering til drift.
+I samarbejdet er jeg rolig, grundig og direkte i min kommunikation. Når forretningen står over for en stram deadline op til højsæsoner som julehandel eller større priskampagner, trives jeg med at skabe overblik over fejlårsager og levere gennemtestet kode uden unødige omsvøb. Jeg foretrækker at tale i konkret forretningslogik med varechefer, driftskoordinatorer og produktejere, så tekniske begrænsninger og afhængigheder i natlige kørsler bliver tydelige tidligt i forløbet. Kolleger oplever mig som en sparringspartner, der hellere tager en ekstra gennemgang af dataafhængigheder og kørselsvinduer end at efterlade skjulte fejl til nattevagten.
 
-BAGGRUND
-Uddannet datamatiker med efteruddannelseskurser i systemtest, ITIL Foundation og agil teamorganisering. Har arbejdet i internationale detailkoncerner med både dansk og engelsk som dagligt samarbejdssprog. Har ingen sikkerhedsgodkendelse.
+Kompetenceoverblik
+Roller og branche: 10 års erfaring som systemudvikler i detailhandlen (2016 til december 2026).
+Kerneteknologier: CICS (9 år), JCL (9 år), DB2 (8 år) og z/OS (6 år).
+Arbejdsform: Praktisk udvikling, nykodning, vedligeholdelse, fejlretning, ydelsestuning og overdragelse til drift.
+Metoder og rammeværk: Scrum, ITIL, struktureret teststyring og agil leverance i større driftsteams.
+
+Projekt- og ansættelseshistorik
+
+Landsdækkende dagligvarekoncern (detail)
+Periode: Fra foråret 2025 til december 2026
+Rolle: Senior systemudvikler
+Baggrund: Koncernen skulle udskifte og strømline centrale pris- og kampagnemoduler på tværs af flere hundrede butikker for at sikre hurtigere opdatering af hyldepriser og mere stabile natkørsler.
+Arbejdsopgaver:
+* Udviklede og vedligeholdt nye online-transaktioner i CICS til løbende prisberegning og rabatstyring mod butikskasserne.
+* Skrev og tilpassede omfattende batchkæder i JCL til natlig afstemning af varebevægelser, svind og leverandørfakturaer.
+* Programmerede og optimerede adgang til store vare- og priskataloger i DB2, så låsekonflikter under spidsbelastning blev reduceret markant.
+* Fejlrettede komplekse afbrydelser i kørselsmiljøet på z/OS og gennemgik joblogs sammen med driftsvagten for at fjerne gentagne flaskehalse.
+* Gennemførte systematisk regressionstest og dokumenterede ændringer, så interne udviklere nemt kunne overtage vedligeholdelsen.
+Resultat: Natkørslerne blev forkortet med over 35 procent, og antallet af manuelle genstarter i kampagneuger faldt til et minimum.
+Teknologier: CICS, z/OS, JCL, DB2.
+
+Nordisk byggemarkedskæde (detail)
+Periode: 2023 til foråret 2025
+Rolle: Systemudvikler
+Baggrund: Efter sammenlægning af to varehusformater havde kæden behov for at samle ordrestyring, lagerreservation og fakturering på én fælles transaktionsplatform.
+Arbejdsopgaver:
+* Programmerede transaktionslogik i CICS til realtidsopslag på lagerbeholdning på tværs af centrallagre og lokale varehuse.
+* Udviklede nye tabeller, indeksændringer og forespørgsler mod DB2 for at understøtte samlede varenumre og kundeaftaler.
+* Skrev nye JCL-procedurer til periodisk datarengøring, arkivering og afstemning mellem salg og bogholderi.
+* Vedligeholdt og fejlrettede eksisterende driftspakker under z/OS i tæt samarbejde med kædens centrale driftsteam.
+* Deltog i daglige tavlemøder med forretningens varelogistikere for at afklare særtilfælde for skaffevareordrer.
+Resultat: Begge varehusformater kom sikkert over på den samlede løsning uden driftsstop i butikkernes åbningstid, og overdragelsen til internt team blev afsluttet til tiden.
+Teknologier: CICS, z/OS, JCL, DB2.
+
+Større dansk nonfood-detailkæde (detail)
+Periode: 2022 til 2023
+Rolle: Systemudvikler
+Baggrund: Kæden oplevede voksende svartider i det centrale ordresystem i forbindelse med udsalg og sæsonskift og havde brug for en erfaren udvikler til målrettet fejlsøgning og omkodning.
+Arbejdsopgaver:
+* Analyserede og fejlrettede tunge transaktioner i CICS, der forårsagede køer i ordrebehandlingen under udsalgsstarter.
+* Omskrev ineffektive databaseopslag i DB2 og ryddede op i forældede tabellåsninger, der blokerede sideløbende lageropdateringer.
+* Justerede afhængigheder og genstartspunkter i JCL-jobs, så fejlramte batchtrin kunne genkøres uden fuld genindlæsning.
+* Optimerede jobafvikling og ressourceforbrug i z/OS i dialog med driftsansvarlige.
+* Udarbejdede driftsvejledninger og fejlhåndteringslister til intern applikationsdrift.
+Resultat: Svartiderne på de mest belastede ordretransaktioner blev halveret, og kæden gennemførte både udsalg og julehandel uden systemudfald.
+Teknologier: CICS, z/OS, JCL, DB2.
+
+Dansk supermarkedskoncern (detail)
+Periode: Fra slutningen af 2020 til begyndelsen af 2022
+Rolle: Systemudvikler
+Baggrund: Koncernen moderniserede sine automatiske varebestillingsrutiner fra butik til centrallager for at mindske madspild og sikre højere leveringsgrad på ferskvarer.
+Arbejdsopgaver:
+* Udviklede nye programmoduler i CICS til håndtering af hasteordrer og daglige prognosejusteringer fra butikschefer.
+* Skrev og vedligeholdt JCL-kørsler, der samlede salgsdata fra dagens kasselukninger og genererede natlige pluklister.
+* Programmerede datavedligeholdelse og kontroludtræk i DB2 for at sikre ensartethed mellem stamdata og lagerstatus.
+* Indgik for første gang i dybdegående fejlretning og afviklingskontrol direkte i z/OS-miljøet i forbindelse med større systemopgraderinger.
+* Bidrog med kodegennemgange for yngre udviklere i teamet og sikrede overholdelse af koncernens navngivnings- og teststandarder.
+Resultat: Leveringspræcisionen på ferskvarer steg mærkbart, og de nye natlige bestillingskørsler kørte stabilt inden for det aftalte tidsrum.
+Teknologier: CICS, z/OS, JCL, DB2.
+
+Regional detailhandelskæde med egen distribution (detail)
+Periode: Fra foråret 2019 til efteråret 2020
+Rolle: Udvikler
+Baggrund: Kæden skulle indføre nyt kundeloyalitetsprogram med løbende pointsaldo og personlige rabatter, som skulle afregnes direkte gennem det centrale transaktionssystem.
+Arbejdsopgaver:
+* Programmerede nye transaktioner i CICS til opslag og opdatering af kundepoint ved hvert gennemført køb.
+* Udviklede datastrukturer og daglige opdateringsrutiner mod DB2 for at holde kundesaldi synkroniseret med økonomiafdelingen.
+* Skrev JCL-jobs til månedlig bonusafregning, udløb af forældede point og kontrolrapporter til forretningen.
+* Fejlrettede indrapporterede afvigelser fra pilotbutikker i tæt samarbejde med kædens butikssupport.
+Resultat: Loyalitetsprogrammet blev rullet ud til samtlige butikker i regionen uden tab af transaktionsdata.
+Teknologier: CICS, JCL, DB2.
+
+Specialiseret dansk detailvirksomhed inden for bolig og indretning (detail)
+Periode: 2018 til foråret 2019
+Rolle: Udvikler
+Baggrund: Virksomheden udvidede sit sortiment med flere tusinde nye varenumre og havde brug for udvidelse af stamdatahåndtering samt afstemning mod regnskab.
+Arbejdsopgaver:
+* Vedligeholdt og udbyggede centrale stamdata- og sortimentsprogrammer i CICS.
+* Skrev forespørgsler, opdateringsrutiner og afstemningsudtræk mod DB2 i samarbejde med virksomhedens regnskabsteam.
+* Oprettede og tilpassede JCL-jobs til indlæsning af leverandørkataloger og daglig prisvalidering.
+* Gennemførte systematisk fejlretning under brugeraccepttest og rettede uoverensstemmelser i moms- og rabatberegninger.
+Resultat: Indlæsning af nye leverandørkataloger gik fra manuel håndtering over flere dage til automatiserede natlige kørsler.
+Teknologier: CICS, JCL, DB2.
+
+Dansk indkøbs- og detailforening (detail)
+Periode: Efteråret 2017 til efteråret 2018
+Rolle: Udvikler
+Baggrund: Foreningen drev fælles vareindkøb og fakturafordeling for selvstændige butikker og skulle forbedre stabiliteten i de daglige afregningskørsler.
+Arbejdsopgaver:
+* Udviklede og vedligeholdt online-skærmbilleder og transaktionsflows i CICS til indkøbere og fakturakontrollører.
+* Skrev og rettede JCL-kørselsstrømme for daglig fordeling af vareleverancer og samlefakturaer til medlemsbutikkerne.
+* Fejlrettede fejlbehæftede kørsler og reducerede behovet for manuelle efterposteringer i bogholderiet.
+* Dokumenterede eksisterende batchafhængigheder som grundlag for løbende oprydning.
+Resultat: Testkonsulent 186 bidrog til at nedbringe antallet af afregningsfejl over for medlemsbutikkerne og skabte et klart overblik over forretningskritiske kørsler.
+Teknologier: CICS, JCL.
+
+Mindre dansk detailkæde (detail)
+Periode: Efteråret 2016 til efteråret 2017
+Rolle: Junior systemudvikler
+Baggrund: Fastansættelse i kædens interne it-afdeling med fokus på løbende vedligeholdelse og tilpasning af centrale butiks- og vareflowsystemer.
+Arbejdsopgaver:
+* Udviklede mindre funktionelle tilpasninger til varestyring, varemodtagelse og kampagneopfølgning efter specifikation fra forretningen.
+* Vedligeholdt eksisterende programmoduler og udførte løbende fejlretning af indmeldte hændelser fra butikkerne.
+* Deltog i opbygning af testdata, gennemførelse af enhedstest og opdatering af teknisk dokumentation.
+* Arbejdede tæt sammen med erfarne kolleger om kodegennemgange og overgang til mere komplekse transaktionsopgaver.
+Resultat: Solidt fundament inden for detailbranchens kerneprocesser, driftssikker kodning og tæt samarbejde med forretningens nøglebrugere.
+
+Uddannelse, kurser og certificeringer
+* Professionsbachelor i it-udvikling, dansk erhvervsakademi, 2013 til 2016.
+* ITIL Foundation, fokus på hændelses- og ændringsstyring i driftskritiske miljøer, 2021.
+* Scrum og agil leverance i store driftsteams, kursusforløb, 2020.
+* Interne efteruddannelsesforløb i transaktionsoptimering og driftssikker batchafvikling, 2018 til 2024.
+
+Sprog og sikkerhedsgodkendelse
+* Dansk: Modersmål, flydende i skrift og tale.
+* Engelsk: Flydende i skrift og tale, vant til internationale samarbejdspartnere og teknisk dokumentation.
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

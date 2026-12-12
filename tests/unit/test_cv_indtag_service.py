@@ -22,7 +22,9 @@ class CVKilderIHukommelsen:
     def find_konsulent(self, cv_hash: CVHash) -> UUID | None:
         return self.kilder.get(cv_hash.vaerdi)
 
-    def opret(self, profil: KonsulentProfil, cv_hash: CVHash, kilde_reference: str) -> None:
+    def opret(
+        self, profil: KonsulentProfil, cv_hash: CVHash, kilde_reference: str, renset_tekst=None
+    ) -> None:
         if cv_hash.vaerdi in self.kilder:
             raise CVFindesAllerede
         self.kilder[cv_hash.vaerdi] = profil.id
@@ -89,7 +91,7 @@ def test_kaploeb_mellem_to_ens_cv_giver_den_profil_der_vandt():
             self.opslag += 1
             return None if self.opslag == 1 else vinder
 
-        def opret(self, profil, cv_hash, kilde_reference) -> None:
+        def opret(self, profil, cv_hash, kilde_reference, renset_tekst=None) -> None:
             raise CVFindesAllerede
 
     resultat = service(KaploebsPort()).indlaes(lav_cv())

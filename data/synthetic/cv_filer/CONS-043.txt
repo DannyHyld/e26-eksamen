@@ -1,18 +1,119 @@
-Testkonsulent 043
-Mail: konsulent043@example.com
-Tlf.: +45 00 00 00 43
+# CURRICULUM VITAE
+
+**Testkonsulent 043**
+E-mail: konsulent043@example.com
+Telefon: +45 00 00 00 43
 Adresse: Testvej 43, 0000 Testby
+Status: Aktiv konsulent
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Kort præsentation
-Løsningsarkitekt med ni års erfaring fra banksektoren. Testkonsulent 043 har gennem hele sin karriere som arkitekt tegnet skalerbare skyløsninger og fastlagt tekniske principper for store finansielle organisationer, hvor driftssikkerhed, risikostyring og overholdelse af finansielle regler er afgørende.
+---
 
-Arkitekturerfaring uden faste årstal, opgjort i samlet praksis
-* Multi-cloud målarkitektur i banksektoren: Otte års erfaring med at designe løsninger på AWS samt syv års erfaring som arkitekt for platforme i Azure. Har udarbejdet sammenlignelige arkitekturmønstre, så bankens forretningsområder kan placere kritiske systemer ensartet på tværs af begge platforme.
-* Standardiseret infrastrukturdesign: Syv års erfaring med at fastlægge strukturer og retningslinjer for Terraform, herunder modulopbygning, miljøadskillelse og governance for udviklings- og driftsteams.
-* Tværgående forankring: Testkonsulent 043 har faciliteret arkitekturråd, afholdt workshops med produktejere og sparret med leverandører i store SAFe-programmer.
+## Profil og samarbejdsform
 
-Metoder og efteruddannelse
-Certificeret i TOGAF og SAFe samt gennemførte kurser i finansiel risikostyring, arkitekturstyring og ITIL. Har desuden undervist interne teams i dokumentation af løsningsdesign og tekniske beslutningslogge.
+Testkonsulent 043 er en erfaren cloud- og løsningsarkitekt med ni års målrettet arkitekturerfaring fra den danske og nordiske banksektor. Gennem otte år med AWS samt syv år med både Azure og Terraform har vedkommende designet skalerbare, gennemkontrollerede og revisionsklare cloud-platforme for detailbanker, erhvervsbanker, realkreditinstitutter og større finanskoncerner.
 
-Sprog og godkendelse
-Arbejder ubesværet på både dansk og engelsk i internationale bankmiljøer. Har en gyldig sikkerhedsgodkendelse.
+I samarbejdet med direktion, arkitekturråd og leveranceteams fungerer Testkonsulent 043 som bindeleddet mellem bankens forretningsstrategi, tilsynskrav og teknisk gennemførlighed. Styrken ligger i at skabe enkelhed i komplekse finansielle landskaber, træffe tydelige arkitekturvalg og begrunde dem i et sprog, som både forretningen, risikostyringen og teknikken kan tage stilling til. Når deadlines spidser til eller flere teams er uenige om retningen, skaber vedkommende fremdrift ved at stille skarpt på risici, afhængigheder og konkrete handlingsalternativer frem for lange teoretiske diskussioner.
+
+---
+
+## Arkitekturtilgang i finanssektoren
+
+Banksektoren stiller særlige krav til adskillelse af miljøer, sporbarhed, beredskab og leverandøruafhængighed. Testkonsulent 043 arbejder konsekvent med standardiserede landingszoner, tydelige styringsmodeller og infrastrukturbeskrivelser i Terraform som en del af selve arkitekturfundamentet. Vedkommende designer løsninger på både AWS og Azure med øje for ensartede driftsprincipper, kontrolleret omkostningsstyring og hurtig godkendelse gennem bankens interne risiko- og sikkerhedsprocesser.
+
+---
+
+## Udvalgt projekt- og ansættelseshistorik
+
+### Nordisk finanskoncern (Bank)
+**Periode:** Siden foråret 2025 (marts 2025 til december 2026)
+**Rolle:** Ledende cloud-arkitekt
+**Baggrund:** Koncernen ønskede en samlet multi-cloud-arkitektur på tværs af sine nordiske bankenheder for at mindske afhængigheden af en enkelt udbyder og ensarte styringskravene mod nye produktionstjenester.
+**Arkitekturansvar og opgaver:**
+* Fastlagde den overordnede multi-cloud-målarkitektur for bankens kernedomæner på tværs af AWS og Azure.
+* Designede fælles netværks-, identitets- og beredskabsmønstre, så kritiske banktjenester kunne opfylde skærpede krav til driftssikkerhed.
+* Tegnede den overordnede modulstruktur og styringsmodel for infrastrukturkode i Terraform, som alle nordiske platformsteams skulle efterleve.
+* Udarbejdede beslutningsoplæg til koncernens arkitektur- og risikokomité samt gennemførte løbende arkitekturgodkendelser af nye forretningsinitiativer.
+* Sparrede med produktansvarlige og leverandører om omkostningsmodeller og trinvis flytning af forretningskritiske applikationer.
+
+**Leverance og overdragelse:** Koncernen godkendte den nye fælles arkitekturramme, og de første fire forretningsområder blev overført til de standardiserede landingszoner på AWS og Azure. En fuld arkitekturhåndbog blev overdraget til det interne arkitektkontor.
+**Teknologier:** AWS, Azure, Terraform
+
+### Større dansk detailbank (Bank)
+**Periode:** Fra sensommeren 2023 til februar 2025
+**Rolle:** Løsningsarkitekt
+**Baggrund:** Banken moderniserede sin rådgivnings- og privatkundeplatform for at kunne lancere nye digitale produkter hurtigere og reducere driftsrisikoen på ældre platforme.
+**Arkitekturansvar og opgaver:**
+* Var arkitekt for overgangs- og målarkitekturen mellem bankens eksisterende kernesystemer og nye kundevendte løsninger i Azure og AWS.
+* Designede klare integrationsmønstre og sikkerhedszoner, der sikrede kontrol med adgang til følsomme kunde- og kontodata.
+* Fastlagde arkitekturprincipper for automatiseret miljøopbygning gennem Terraform, så alle leveranceteams fulgte samme godkendte standarder.
+* Kvalitetssikrede løsningsforslag fra seks udviklingsteams og hjalp med at løse arkitekturkonflikter på tværs af afdelinger.
+* Dokumenterede datastrømme, gendannelseskrav og afhængigheder til brug for bankens interne revision og tilsynsdialog.
+
+**Leverance og overdragelse:** Tre centrale rådgivningsløsninger blev sat i drift efter den godkendte arkitektur uden bemærkninger fra risikofunktionen, og bankens faste løsningsarkitekter overtog ejerskabet af referencearkitekturen.
+**Teknologier:** Azure, AWS, Terraform
+
+### Dansk realkredit- og bankkoncern (Bank)
+**Periode:** I knap to år fra januar 2022 til august 2023
+**Rolle:** Teknisk cloud-arkitekt
+**Baggrund:** Koncernen samlede sine analyse- og kreditvurderingssystemer på nye cloud-platforme for at opnå hurtigere sagsbehandling og bedre overblik over kreditrisici.
+**Arkitekturansvar og opgaver:**
+* Tegnede målarkitekturen for koncernens nye cloud-fundament fordelt mellem AWS til datatunge beregningsmiljøer og Azure til rådgivningsnære applikationer.
+* Designede en ensartet opsætnings- og kontrolmodel i Terraform, som gav sporbarhed over enhver ændring i miljøerne.
+* Fastlagde retningslinjer for adskillelse mellem udvikling, test og produktion samt håndtering af følsomme kreditdata.
+* Gennemførte strukturerede arkitekturreviews forud for hver større produktionssætning og afklarede tekniske risici med projektledelsen.
+* Udarbejdede principper for kapacitetsplanlægning og løbende opfølgning på cloud-forbrug for forretningsejerne.
+
+**Leverance og overdragelse:** Koncernen etablerede et skalerbart og revisionsgodkendt fundament på både AWS og Azure, hvilket reducerede opstartstiden for nye kreditprojekter betydeligt.
+**Teknologier:** AWS, Azure, Terraform
+
+### Mellemstor dansk erhvervsbank (Bank)
+**Periode:** To år fra januar 2020 til december 2021
+**Rolle:** Cloud-arkitekt
+**Baggrund:** Banken besluttede at afvikle sine egne fysiske serverrum over en flerårig periode og havde behov for en sammenhængende arkitektur for flytning af både kundeportaler og interne forretningssystemer.
+**Arkitekturansvar og opgaver:**
+* Designede bankens første samlede cloud-arkitektur på tværs af Azure og AWS med klar fordeling af systemtyper på de to platforme.
+* Fastlagde strukturen for bankens brug af Terraform, så genopbygning af miljøer og styring af sikkerhedspolitikker kunne dokumenteres entydigt.
+* Tegnede netværksforbindelser og adgangsveje mellem bankens hovedkontor, eksisterende dataleverandører og de nye cloud-miljøer.
+* Ledte arkitekturafklaringer med bankens it-ledelse, sikkerhedsansvarlige og eksterne implementeringspartnere.
+* Udarbejdede en trinvis udflytningsplan, der prioriterede systemer efter forretningskritikalitet og teknisk kompleksitet.
+
+**Leverance og overdragelse:** Den første bølge på otte forretningssystemer blev flyttet planmæssigt til Azure og AWS, og bankens nyetablerede arkitekturgruppe overtog styringsmodellen og referencearkitekturen.
+**Teknologier:** Azure, AWS, Terraform
+
+### Dansk kapitalforvaltningsbank (Bank)
+**Periode:** Gennem hele 2019 (januar 2019 til december 2019)
+**Rolle:** Løsningsarkitekt
+**Baggrund:** Banken ønskede at opbygge en ny digital rapporterings- og kundeplatform i skyen for at give erhvervs- og formuekunder hurtigere adgang til porteføljeoverblik.
+**Arkitekturansvar og opgaver:**
+* Var arkitekt for opbygningen af den nye kundeplatform i AWS med fokus på høj oppetid, datasegregering og sikker håndtering af kundeforhold.
+* Tegnede løsningsdesignet for dataudveksling mellem bankens eksisterende handelssystemer og den nye platform i AWS.
+* Fastlagde krav til logning, nøddriftsplan og overvågning i tæt samarbejde med bankens drifts- og sikkerhedsansvarlige.
+* Evaluerede arkitekturforslag fra eksterne udviklingsleverandører og sikrede sammenhæng med bankens øvrige it-landskab.
+
+**Leverance og overdragelse:** Platformen gik i produktion efter planen, og banken fik en veldokumenteret referencearkitektur i AWS til fremtidige kundeløsninger.
+**Teknologier:** AWS
+
+### Regional dansk sparekasse (Bank)
+**Periode:** I løbet af 2018 (januar 2018 til december 2018)
+**Rolle:** It-arkitekt
+**Baggrund:** Sparekassen stod foran en strategisk beslutning om sin fremtidige platformretning og havde brug for en uvildig arkitekt til at kortlægge muligheder, risici og overgangskrav.
+**Arkitekturansvar og opgaver:**
+* Kortlagde sparekassens eksisterende applikationslandskab, centrale afhængigheder og væsentligste driftsmæssige flaskehalse.
+* Designede et overordnet målbillede og en treårig overgangsplan til fremtidig modernisering af sparekassens digitale kundeløsninger.
+* Fastlagde vurderingskriterier til leverandør- og platformvalg med vægt på driftssikkerhed, omkostninger og overholdelse af finansielle tilsynskrav.
+* Præsenterede beslutningsoplæg og scenarier for it-ledelsen og bestyrelsens teknologiudvalg.
+
+**Leverance og overdragelse:** Ledelsen godkendte den samlede arkitekturstrategi og overgangsplan, som dannede grundlag for de efterfølgende års moderniseringsprojekter.
+**Teknologier:** Overordnet it- og virksomhedsarkitektur (strategi- og foranalysefase)
+
+---
+
+## Uddannelse, certificeringer og formelle forhold
+
+* **Cand.merc.(it.)**, Dansk handelshøjskole, afsluttet 2017
+* **TOGAF Certified**, enterprise- og løsningsarkitektur
+* **SAFe for Architects**, arkitekturstyring i skalerede agile organisationer
+* **ITIL Foundation**, it-driftsprocesser og risikostyring
+* **Sprog:** Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende arbejdssprog i skrift og tale)
+* **Sikkerhedsgodkendelse:** Har aktiv og gyldig sikkerhedsgodkendelse

@@ -1,17 +1,82 @@
-Testkonsulent 088
-konsulent088@example.com
-+45 00 00 00 88
-Testvej 88, 0000 Testby
+CV: Testkonsulent 088
 
-HVAD TESTKONSULENT 088 BYGGER
-Testkonsulent 088 er en pragmatisk applikationsudvikler med fire års erfaring fra energibranchen siden 2022. Hverdagen går med at skrive ren kode, rette fejl og levere stabile funktioner i tæt samarbejde med produktejere og driftspersonale i Scrum-teams.
+Persondata
+Navn: Testkonsulent 088
+Mail: konsulent088@example.com
+Telefon: +45 00 00 00 88
+Adresse: Testvej 88, 0000 Testby
+Status: Aktiv
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-ERFARING FRA ENERGISEKTOREN
-Gennem alle fire år (2022 til 2026) har Testkonsulent 088 udviklet, vedligeholdt og tilpasset forretningsløsninger på SAP S/4HANA til afregning og kundehåndtering hos energiselskaber. Fra 2023 til 2026, svarende til tre år, har konsulenten programmeret udvidelser, batchkørsler og rapporter i ABAP samt fejlrettet eksisterende kode ved kvartalsvise opdateringer.
+Profil
+Jeg er udvikler med 4 års fokuseret erfaring inden for energisektoren, hvor jeg har arbejdet med forretningskritiske løsninger til elnetselskaber, fjernvarmeværker og energihandelsvirksomheder. Siden slutningen af 2022 har jeg kodet, vedligeholdt og fejlrettet løsninger på tværs af afregning, målerstyring, anlægsvedligehold og teknisk systemdrift.
 
-I to af årene (2024 til 2026) har arbejdet desuden indebåret praktisk teknisk vedligeholdelse, fejlfinding og konfiguration i SAP Basis for at sikre stabil drift af udviklings- og testmiljøer. Det seneste år fra 2025 til 2026 har konsulenten udviklet brugervenlige selvbetjenings- og sagsbehandlingsvisninger i Fiori i tæt dialog med energiselskabets kundeservice.
+I projektteams bliver Testkonsulent 088 typisk brugt der, hvor der skal leveres ren og vedligeholdelsesvenlig kode i et højt tempo uden at gå på kompromis med test og sporbarhed. Jeg trives i tæt samarbejde med både forretningsanalytikere, funktionelle konsulenter og driftsmedarbejdere, og jeg spørger hellere en gang for meget om de underliggende forretningsregler end at bygge en forkert antagelse ind i koden. Når driften er under pres omkring årsafregninger eller tarifændringer, bevarer jeg overblikket, prioriterer fejlrettelserne skarpt og kommunikerer klart på både dansk og engelsk.
 
-BAGGRUND OG PRAKTISK INFO
-Uddannet professionsbachelor i web- og softwareudvikling med efterfølgende kurser i agil leverance og kvalitetssikring.
-Sprog: Dansk og engelsk ubesværet i både skrift og tale.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Teknisk profil
+- Udvikler i energisektoren: 4 år (december 2022 til december 2026)
+- SAP S/4HANA: 4 år
+- ABAP: 3 år
+- SAP Basis: 2 år
+- Fiori: 1 år
+
+Udvalgte projekter og ansættelser
+
+Regionalt elnetselskab og energiforsyning (energisektoren)
+Periode: December 2025 til december 2026
+Rolle: Systemudvikler
+Baggrund: Elnetselskabet ønskede at forenkle arbejdsgangene for planlæggere og teknikere, der håndterer tilslutningssager, netudbygning og vedligeholdelsesordrer i marken.
+Opgaver i hverdagen:
+- Udviklede og programmerede nye forretningsudvidelser og valideringsregler i ABAP i selskabets SAP S/4HANA-løsning.
+- Skrev og tilpassede rollebaserede brugerflader i Fiori til sagsbehandlere og driftskoordinatorer, så status på tilslutningssager kunne opdateres samlet.
+- Vedligeholdt eksisterende beregningsprogrammer til nettariffer og tilslutningsbidrag efter opdaterede branchekrav.
+- Fejlrettede indmeldte fejl fra test og produktion i tæt dialog med produktansvarlige og forretningstestere.
+- Dokumenterede tekniske ændringer og gennemførte enhedstest før hver overførsel til produktion.
+Resultat og overdragelse: Sagsbehandlingstiden for nye nettilslutninger faldt mærkbart, og brugerne fik et enkelt overblik i Fiori frem for manuelle lister. Løsningerne blev overdraget til det interne applikationsteam med tilhørende fejlfindingsnoter.
+Anvendte teknologier: SAP S/4HANA, ABAP, Fiori.
+
+Dansk fjernvarme- og energiselskab (energisektoren)
+Periode: December 2024 til november 2025
+Rolle: Applikationsudvikler
+Baggrund: Selskabet gennemførte en modernisering af afregnings- og forbrugsopfølgningen for private kunder og erhvervskunder med henblik på hurtigere fejlopsporing ved afvigende måleraflæsninger.
+Opgaver i hverdagen:
+- Programmerede nye kontrol- og rapporteringsprogrammer i ABAP til identifikation af manglende eller urealistiske varme- og målerdata i SAP S/4HANA.
+- Udviklede tilpasninger i fakturerings- og rykkerkørsler, så særlige aftalevilkår for større erhvervskunder blev håndteret automatisk.
+- Vedligeholdt snitflader mod selskabets målerindsamling og forbedrede kørselstiden på månedlige massekørsler.
+- Fejlrettede produktionssager under årsopgørelsen og bistod kundeservice med årsagsanalyse på komplekse sager.
+Resultat og overdragelse: Andelen af fakturaer, der krævede manuel efterbehandling, blev nedbragt betydeligt inden årsafregningen. Al kode blev gennemgået med det faste team og afleveret med opdateret dokumentation.
+Anvendte teknologier: SAP S/4HANA, ABAP.
+
+Nordisk energihandels- og forsyningsvirksomhed (energisektoren)
+Periode: December 2023 til november 2024
+Rolle: Udvikler
+Baggrund: Virksomheden udvidede sine aktiviteter i Norden og havde brug for at kombinere nyudvikling i forretningssystemet med stabil teknisk drift under en række systemopdateringer.
+Opgaver i hverdagen:
+- Skrev og udviklede nye tilpasninger og dataudtræk i ABAP i SAP S/4HANA til brug for daglig afstemning mellem handel og økonomi.
+- Vedligeholdt systemmiljøer, baggrundsjob og transportveje i SAP Basis i tæt samarbejde med driftsgruppen.
+- Fejlrettede driftsstop og ydeevneflaskehalse efter systemopgraderinger og ændringer i brugerautorisationer.
+- Deltog i internationale sprintmøder på engelsk og koordinerede testforløb med brugere i Danmark og nabolandene.
+Resultat og overdragelse: Afstemningsprocessen mellem handel og regnskab blev stabiliseret, og antallet af afbrudte natkørsler faldt til et minimum. Opgaverne blev overdraget struktureret til interne medarbejdere.
+Anvendte teknologier: SAP S/4HANA, ABAP, SAP Basis.
+
+Større dansk elselskab med kundeservice og afregning (energisektoren)
+Periode: December 2022 til november 2023
+Rolle: Juniorudvikler og teknisk udvikler
+Baggrund: Elselskabet var i gang med at stabilisere sit nye kundeservice- og afregningssystem efter overgangen til SAP S/4HANA og havde brug for ekstra hænder i det tekniske drift- og udviklingsteam.
+Opgaver i hverdagen:
+- Vedligeholdt udviklings-, test- og produktionsmiljøer i SAP Basis, herunder overvågning af kørsler, udskriftskøer og systemlogge.
+- Fejlrettede indmeldte tekniske sager fra kundeservice og økonomiafdelingen under spidsbelastninger.
+- Skrev mindre tekniske hjælperutiner og rettelser i tilknytning til SAP S/4HANA-driften efter anvisning fra seniorudviklerne.
+- Bistod ved systemkopier til testmiljøer og udarbejdede tjeklister for gentagne driftsopgaver.
+Resultat og overdragelse: Driftsteamet fik en mere ensartet sagsbehandling og hurtigere afklaring på daglige fejlmeldinger. Erfaringerne herfra gav Testkonsulent 088 en solid teknisk forståelse for samspillet mellem kode og drift.
+Anvendte teknologier: SAP S/4HANA, SAP Basis.
+
+Uddannelse og certificeringer
+- Bachelor i it og datalogi, dansk universitet, 2022.
+- Scrum Developer certificering og praktisk erfaring med agil leverance i tværfaglige teams.
+- ITIL Foundation kursus i drifts- og hændelseshåndtering.
+
+Sprog og sikkerhed
+- Sprog: Dansk (modersmål) samt engelsk (flydende i skrift og tale).
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

@@ -1,21 +1,99 @@
 Testkonsulent 165
-Adresse: Testvej 165, 0000 Testby
-Telefon: +45 00 00 01 65
-E-mail: konsulent165@example.com
+Løsnings- og enterprisearkitekt | Pharma og reguleret life science
 
-Hovedpunkter
-* Fjorten års erfaring som løsnings- og IT-arkitekt i pharmabranchen.
-* Tretten års arkitekturarbejde med Docker til skalerbare og reproducerbare miljøer.
-* Elleve års erfaring med at tegne platforme i Azure og elleve års erfaring med arkitektur i AWS.
-* Sikkerhedsgodkendt og vant til streng dokumentation og kvalitetssikring.
+Testvej 165, 0000 Testby
+Mail: konsulent165@example.com | Telefon: +45 00 00 01 65
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Arkitekturopgaver i pharmabranchen
-Testkonsulent 165 har gennem fjorten år været arkitekt for forretningskritiske platforme hos lægemiddelvirksomheder med høje krav til sporbarhed, oppetid og myndighedsrevision. Rollen har konsekvent handlet om at fastlægge målarkitektur, vurdere tekniske risici og tegne samspillet mellem globale forskningsenheder og produktionsmiljøer.
+ARKITEKTUR- OG SAMARBEJDSPROFIL
+Testkonsulent 165 har gennem 14 år arbejdet som it-arkitekt i medicinal- og life science-industrien med fokus på at designe gennemtænkte, sporbare og driftssikre platformsløsninger i regulerede miljøer. Erfaringen spænder over 13 år med arkitekturdesign omkring Docker samt 11 år med arkitektur på både Azure og AWS, altid forankret i pharmabranchens krav til dataintegritet, validering, ændringskontrol og stabil produktion.
 
-Over de seneste tretten år har konsulenten designet containerbaserede driftsmodeller omkring Docker, så applikationer kan valideres ensartet på tværs af test og produktion. I elleve år har Testkonsulent 165 desuden været hovedarkitekt på større skymigreringer i både Azure og AWS. Her fastlagde vedkommende referencearkitekturer, netværksopdeling, adgangsmodeller og krav til leverandører, så både Azure og AWS understøttede internationale produktions- og laboratorieprocesser uden brud på interne retningslinjer.
+I det daglige arbejde er Testkonsulent 165 vant til at bygge bro mellem forskningsledere, kvalitetssikring, it-ledelse og udførende udviklings- og driftsteams. Fokus ligger på at tegne klare målbilleder, udarbejde gennemarbejdede arkitekturbeslutninger og fastlægge principper, som rent faktisk kan efterleves i hverdagen. Frem for teoretiske skrivebordsmodeller lægger han vægt på enkelhed, tydelige snitflader og gennemsigtighed i de tekniske og økonomiske fravalg, så både ledelse og kvalitetssikring forstår konsekvenserne af hvert designvalg.
 
-Metoder og formelle rammer
-Arbejder struktureret med TOGAF, arkitekturråd, agil leverance og samarbejde med kvalitetssikringsafdelinger. Har løbende taget kurser i enterprisearkitektur og teknisk risikovurdering.
+Når programmer rammes af stramme tidsplaner op mod inspektioner, kliniske milepæle eller globale produktlanceringer, bidrager Testkonsulent 165 med roligt overblik og hurtige, veldokumenterede afklaringer. Han leder arkitekturgennemgange og forhandler løsningsmodeller på både dansk og engelsk med internationale interessenter, og han har gyldig sikkerhedsgodkendelse til følsomme forsknings- og produktionsmiljøer.
 
-Sprog og godkendelse
-Arbejder ubesværet på dansk og engelsk i både skrift og tale. Har aktiv sikkerhedsgodkendelse.
+ARKITEKTUR- OG PROJEKTHISTORIK
+
+International medicinalvirksomhed (pharma)
+Chefarkitekt og løsningsarkitekt | Siden foråret 2025 til december 2026 (knap 2 år)
+Virksomheden drev kliniske forskningsplatforme og produktionsnære applikationer på tværs af flere verdensdele og ønskede en samlet, sammenhængende flersky-arkitektur, som både understøttede hurtigere forskning og overholdt strenge dokumentations- og sporbarhedskrav.
+- Designede en koncernfælles flersky-referencearkitektur på tværs af Azure og AWS med klare kriterier for placering af arbejdsbelastninger, dataskel og beredskab.
+- Fastlagde standarder og designmønstre for applikationspakning og isolerede kørselsmiljøer i Docker til validerede systemer.
+- Tegnede løsningsmodeller for sikker dataudveksling mellem kliniske studiemiljøer i AWS og fælles forretnings- og rapportplatforme i Azure.
+- Udarbejdede dokumenterede arkitekturbeslutninger og risikovurderinger til godkendelse i det globale arkitekturråd og hos kvalitetssikring.
+- Sparrede løbende med produktteams på engelsk om efterlevelse af referencearkitekturen og gennemførte designgennemgange før idriftsættelse.
+Overdragelse og effekt: Referencearkitekturen blev vedtaget som bindende standard for tre globale forretningsområder og forkortede godkendelsestiden for nye applikationsdesigns betydeligt.
+Teknologier i arkitekturen: Azure, AWS, Docker.
+
+Nordisk biofarmaceutisk koncern (pharma)
+Sky- og løsningsarkitekt | Fra januar 2023 til februar 2025 (2 år)
+Koncernen udvidede sin produktionskapacitet på flere fabrikker og havde behov for en ny målarkitektur til global produktions-, afvigelses- og kvalitetsrapportering med høj tilgængelighed og fuld ændringssporbarhed.
+- Tegnede den samlede målarkitektur for globale produktions- og kvalitetsplatforme fordelt mellem Azure og AWS.
+- Var arkitekt for en ensartet containerbaseret applikationsmodel i Docker, så test-, validerings- og produktionsmiljøer forblev fuldt reproducerbare.
+- Fastlagde principper for netværksopdeling, miljøadskillelse og nøddrift på tværs af regioner i Azure og AWS.
+- Udarbejdede arkitekturbeskrivelser og valideringsgrundlag i tæt samarbejde med kvalitetssikringsafdelingen for at understøtte myndighedsinspektioner.
+- Ledte tekniske afklaringsworkshops med eksterne leverandører for at sikre, at deres leverancer passede ind i den fastlagte målarkitektur.
+Overdragelse og effekt: Målarkitekturen muliggjorde en ensartet udrulning på tværs af fire produktionssteder og blev overdraget til koncernens interne arkitekturafdeling med færdige designskabeloner.
+Teknologier i arkitekturen: Azure, AWS, Docker.
+
+Europæisk lægemiddelproducent med dansk udviklingsafdeling (pharma)
+Enterprise- og løsningsarkitekt | I to år fra januar 2021 til december 2022
+Producenten moderniserede sin forsyningskæde- og batchsporingsplatform for at give hurtigere indsigt i råvarebeholdning, kølekæde og frigivelse af færdigvarer på tværs af europæiske markeder.
+- Var arkitekt for sammenhængen mellem kerneplatforme placeret i AWS og udvalgte analyse- og planlægningstjenester i Azure.
+- Designede arkitekturmønstre for modulære applikationer pakket i Docker, som kunne opdateres kontrolleret uden at forstyrre løbende batchfrigivelser.
+- Definerede integrationskontrakter, dataejerskab og ansvarsgrænser mellem produktionssystemer, lagerstyring og eksterne distributionspartnere.
+- Udarbejdede beslutningsoplæg til it-ledelsen om totaløkonomi, leverandøruafhængighed og driftsrisici ved valg mellem Azure og AWS.
+- Gennemførte arkitekturgennemgange ved hver hovedmilepæl og sikrede sammenhæng mellem løsningsdesign og gældende kvalitetsprocedurer.
+Overdragelse og effekt: Den nye arkitektur reducerede gennemløbstiden i dokumentationskontrol ved batchfrigivelse og skabte et langt mere overskueligt integrationslandskab.
+Teknologier i arkitekturen: AWS, Azure, Docker.
+
+Dansk life science- og medicinalvirksomhed (pharma)
+Løsningsarkitekt | Fra januar 2019 til december 2020 (2 år)
+Virksomheden oplevede kraftig vækst i antallet af kliniske studier og skulle erstatte spredte, lokalt drevne værktøjer med en sammenhængende platform til håndtering af studiedokumentation og forskningsdata.
+- Designede en skalerbar platform- og dokumentationsarkitektur i Azure til globale kliniske projekter.
+- Tegnede arkitekturen for udvalgte dataintensive beregningsmiljøer i AWS, som sikkert udvekslede resultater med kerneplatformen i Azure.
+- Fastlagde standarder for applikationspakning i Docker, så forsknings- og analyseværktøjer kunne genskabes nøjagtigt ved senere genberegninger og myndighedsforespørgsler.
+- Samarbejdede tæt med kliniske projektledere og kvalitetsspecialister om krav til adgangskontrol, logning og langtidsarkivering.
+- Dokumenterede den endelige løsningsarkitektur og overleverede designgrundlaget til kundens interne arkitekter.
+Overdragelse og effekt: Løsningen blev taget i brug på tværs af flere igangværende kliniske programmer og bestod efterfølgende kvalitetsaudit uden væsentlige fund.
+Teknologier i arkitekturen: Azure, AWS, Docker.
+
+Større dansk lægemiddelvirksomhed (pharma)
+It-arkitekt | I tre år fra januar 2016 til december 2018
+Virksomheden tog i disse år skridtet fra klassiske lokale servermiljøer til en planlagt flersky-strategi og havde brug for en arkitekt, der kunne fastlægge de første bærende principper for både Azure, AWS og containerbaseret leverance.
+- Fastlagde koncernens første fælles arkitekturramme for kontrolleret anvendelse af Azure og AWS i både ikke-regulerede og regulerede forretningsområder.
+- Designede retningslinjer og referencebilleder for overgangen fra traditionelle applikationsservere til Docker-baserede applikationspakker.
+- Udarbejdede evalueringskriterier for, hvilke systemer der egnede sig til flytning til Azure eller AWS, og hvilke der midlertidigt burde forblive lokalt.
+- Rådgav programledere og systemejere om arkitekturmæssige konsekvenser, valideringsomfang og driftsmodeller.
+- Bidrog til opbygning af en fast arkitekturgennemgangsproces på tværs af it-organisationen.
+Overdragelse og effekt: Testkonsulent 165 lagde her grundstenen til virksomhedens moderne sky- og containerarkitektur, som dannede udgangspunkt for de efterfølgende års digitale modernisering.
+Teknologier i arkitekturen: Azure, AWS, Docker.
+
+Nordisk medicinal- og diagnostikvirksomhed (pharma)
+Løsningsarkitekt | Fra januar 2014 til december 2015 (2 år)
+Virksomheden udviklede interne laboratorie- og kvalitetsværktøjer og oplevede gentagne problemer med uensartede test- og produktionsmiljøer, som forsinkede godkendelser.
+- Tegnede en modulær applikationsarkitektur, hvor Docker blev indført som bærende designprincip for ensartede og sporbare miljøer fra udvikling til produktion.
+- Fastlagde klare grænseflader mellem laboratorieapplikationer, dokumentarkiv og interne rapporteringssystemer.
+- Udarbejdede tekniske designspecifikationer og kvalitetssikrede ændringsforslag i samarbejde med både laboratorieledere og driftsansvarlige.
+- Definerede principper for versionskontrol af hele applikationsmiljøer for at forenkle gentagne valideringstests.
+Overdragelse og effekt: Antallet af miljørelaterede testfejl faldt drastisk, og tiden til at klargøre nye godkendelsesmiljøer blev forkortet fra uger til dage.
+Teknologier i arkitekturen: Docker.
+
+Dansk farmaceutisk produktionsvirksomhed (pharma)
+It-arkitekt | Fra december 2012 til december 2013 (1 år)
+Virksomheden stod over for en udvidelse af sin pakke- og produktionslinje og manglede et samlet overblik over sammenhængen mellem produktionsplanlægning, lagerstyring og kvalitetskontrol.
+- Kortlagde det eksisterende applikationslandskab og tegnede et realistisk målbillede for bedre dataflow mellem produktion og kvalitetsafdeling.
+- Designede integrationsmønstre og kapacitetskrav for forretningskritiske produktionssystemer med høje krav til oppetid.
+- Udarbejdede beslutningsoplæg til ledelsen med sammenligning af arkitekturalternativer, risici og implementeringsrækkefølge.
+- Deltog i leverandørevalueringer og sikrede, at valgte løsninger levede op til virksomhedens langsigtede arkitekturprincipper.
+Overdragelse og effekt: Målbilledet blev godkendt af ledelsen og brugt som styrende grundlag for virksomhedens efterfølgende investeringsplan.
+
+UDDANNELSE, CERTIFICERINGER OG SPROG
+- Civilingeniør i software- og systemarkitektur, dansk teknisk universitet, afsluttet 2012
+- TOGAF certificeret enterprisearkitekt
+- SAFe certificeret arkitekt i agil leverance
+- ITIL grundlæggende certificering i it-serviceledelse
+- Efteruddannelse i validering og dataintegritet i regulerede medicinalmiljøer
+- Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale på internationalt ledelses- og arkitekturniveau)
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

@@ -3,7 +3,7 @@
 from datetime import UTC, datetime
 from uuid import UUID
 
-from flask import Blueprint, g, jsonify, request
+from flask import Blueprint, current_app, g, jsonify, request
 
 from api.db import db
 from api.sikkerhed import kraev_rolle
@@ -20,7 +20,9 @@ konsulenter_bp = Blueprint("konsulenter", __name__)
 @konsulenter_bp.post("/konsulenter")
 @kraev_rolle("searcher")
 def indlaes_cv():
-    resultat = CVIndtagService(MySQLCVKildeRepository(db())).indlaes(oversaet_cv(_json()))
+    ur = current_app.config["UR"]
+    cv = oversaet_cv(_json(), ur().date())
+    resultat = CVIndtagService(MySQLCVKildeRepository(db()), ur=ur).indlaes(cv)
     g.ressource = ("KonsulentProfil", resultat.konsulent_id)
     # I2: et CV, der allerede er indlæst, giver 200 med den eksisterende profil, ikke en fejl.
     # Så kan en klient trygt sende det samme CV igen efter en timeout.

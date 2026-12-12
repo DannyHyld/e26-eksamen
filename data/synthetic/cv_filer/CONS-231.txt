@@ -1,10 +1,139 @@
-Testkonsulent 231
-Mail: konsulent231@example.com | Telefon: +45 00 00 02 31 | Adresse: Testvej 231, 0000 Testby
+# CV: Testkonsulent 231
 
-Testkonsulent 231 har arbejdet som systemudvikler i banksektoren i syv år, fra 2019 til 2026. Hverdagen har været præget af forretningskritiske transaktionssystemer, hvor stabil kode, grundig fejlfinding og præcise leverancer i rette tid er helt afgørende.
+| Felt | Oplysning |
+|---|---|
+| **Navn** | Testkonsulent 231 |
+| **Rolle** | Kernebank- og systemudvikler |
+| **E-mail** | konsulent231@example.com |
+| **Telefon** | +45 00 00 02 31 |
+| **Adresse** | Testvej 231, 0000 Testby |
+| **Status** | Aktiv og tilgængelig for nye opgaver |
+| **Sprog** | Dansk (modersmål) |
+| **Sikkerhedsgodkendelse** | Ikke sikkerhedsgodkendt |
 
-Gennem alle syv år (2019 til 2026) har konsulenten udviklet, vedligeholdt og fejlrettet online-transaktioner i CICS til brug i kundevendte og interne bankfunktioner. Siden 2020, altså i seks år, har Testkonsulent 231 skrevet ny forretningslogik og vedligeholdt eksisterende kernemoduler i COBOL i forbindelse med renteændringer, bogføring og regulatoriske krav. Fra 2021 til 2026 har fem års praktisk erfaring omfattet programmering og fejlretning af batchafviklinger i JCL, så natkørsler og afstemninger afvikles stabilt. Endelig har de seneste tre år fra 2023 til 2026 indeholdt udvikling og vedligeholdelse af dataadgang og tabelstrukturer i DB2.
+---
 
-Samarbejdet er foregået i faste bankteams med forretningsanalytikere, testere og driftsfolk, hvor opgaverne blev planlagt i Scrum og leveret efter bankens ITIL-processer for ændringshåndtering. Konsulenten har en datamatikeruddannelse samt kurser i struktureret test og bankforståelse.
+## Kort om Testkonsulent 231
 
-Arbejdssproget er dansk i både skrift og tale. Testkonsulent 231 har ingen sikkerhedsgodkendelse.
+Testkonsulent 231 er en grundig og driftssikker softwareudvikler med 7 års sammenhængende erfaring fra banksektoren. Arbejdet har gennem hele perioden fokuseret på nyudvikling, videreudvikling, vedligeholdelse og fejlretning af forretningskritiske kernebanksystemer, hvor stabilitet, præcise beregninger og hurtige svartider er afgørende for bankens daglige drift.
+
+I hverdagen trives Testkonsulent 231 tæt på koden og i direkte samarbejde med forretningsanalytikere, testere og driftsfolk. Styrken ligger i at sætte sig hurtigt ind i komplekse eksisterende programmer, skrive læsbar og robust kode og afdække rodårsager ved svære produktionsfejl. I teamet bidrager konsulenten med strukturerede kodegennemgange, grundig dokumentation af ændringer og klar kommunikation om tekniske afhængigheder og testbehov.
+
+## Teknisk værktøjskasse
+
+- **Softwareudvikling i banksektoren:** 7 år (udviklede, programmerede, skrev, vedligeholdt og fejlrettede)
+- **CICS:** 7 år (online transaktionsprogrammering, fejlfinding og svartidsoptimering i bank)
+- **COBOL:** 6 år (forretningslogik, rente- og gebyrberegning, kontoføring og vedligeholdelse i bank)
+- **JCL:** 5 år (opsætning, tilpasning og fejlretning af natkørsler og batchafvikling i bank)
+- **DB2:** 3 år (dataadgang, tabeller, forespørgsler og ydeevneoptimering i bank)
+
+---
+
+## Erfaring og kundeopgaver
+
+### Senior kernebankudvikler, Større dansk detailbank (Bank)
+**Periode:** Januar 2025 til december 2026 (2 år)
+
+Detailbanken gennemførte en løbende modernisering og hastighedsoptimering af sin betalingsmotor og renteberegning for at håndtere stigende transaktionsmængder og hyppigere renteændringer.
+
+- Udviklede og programmerede nye beregnings- og bogføringsmoduler i COBOL til privat- og erhvervskonti.
+- Skrev og optimerede online transaktionsprogrammer i CICS for at sænke svartiderne ved kontoforespørgsler og betalinger.
+- Udviklede og tilpassede dataudtræk, opdateringsrutiner og forespørgsler mod DB2 for at fjerne låsekonflikter i spidsbelastningsperioder.
+- Vedligeholdt og fejlrettede eksisterende natkørsler i JCL, herunder afstemningsjob og automatisk genstart ved afbrudte kørsler.
+- Udførte grundig komponenttest, fejlretning i testmiljøer og sparring med forretningsanalytikere om præcise beregningsregler.
+
+**Opnåede resultater:** Svartiden på centrale betalingstransaktioner blev reduceret målbart, og natkørslen ved månedsafslutning blev gennemført uden overskridelse af afviklingsvinduet.
+**Anvendte teknologier:** COBOL, CICS, JCL, DB2
+
+---
+
+### Kernebankudvikler, Nordisk finanskoncern (Bank)
+**Periode:** Januar 2024 til december 2024 (1 år)
+
+Koncernen skulle tilpasse sine danske konto- og kortafregningssystemer til nye lovkrav om transaktionsrapportering og hurtigere bogføring af kortbetalinger.
+
+- Programmerede nye kontrol- og rapporteringsmoduler i COBOL efter krav fra koncernens finans- og complianceafdeling.
+- Skrev og ændrede transaktionshåndtering i CICS til løbende bogføring og statusopdatering af korttransaktioner.
+- Udviklede effektive adgangsrutiner mod tabeller i DB2 til lagring af udvidet transaktionshistorik og revisionsdata.
+- Tilpassede og fejlrettede batchkæder i JCL til daglig dannelse og afsendelse af myndighedsrapporter.
+- Deltog i fejlretning under brugeraccepttest og sikrede hurtig løsning af fundne afvigelser før idriftsættelse.
+
+**Opnåede resultater:** Alle lovpligtige ændringer blev sat i produktion før myndighedernes frist uden fejl i de første daglige indberetninger.
+**Anvendte teknologier:** COBOL, CICS, JCL, DB2
+
+---
+
+### Systemudvikler, Fælles it-central for pengeinstitutter (Bank)
+**Periode:** Januar 2023 til december 2023 (1 år)
+
+It-centralen drev fælles kontosystemer for flere pengeinstitutter og havde behov for at nedbringe fejlraten i natlige afstemninger samt fjerne teknisk gæld i ældre programmoduler.
+
+- Vedligeholdt og fejlrettede eksisterende programmer i COBOL, som håndterede faste overførsler, betalingsaftaler og kontobevægelser.
+- Programmerede forbedringer i CICS-transaktioner for at sikre bedre fejlbeskeder og mere stabil håndtering af samtidige opdateringer.
+- Skrev og omstrukturerede jobkæder i JCL, så afhængige natkørsler blev mere overskuelige og lettere at genkøre ved driftsfejl.
+- Gennemgik fejlhændelser fra produktion sammen med driftsorganisationen og rettede underliggende datalogiske fejl.
+- Dokumenterede rettelser og testtilfælde som led i it-centralens Scrum-arbejdsgange.
+
+**Opnåede resultater:** Antallet af manuelle driftsindgreb i de natlige betalingskørsler faldt mærkbart i løbet af året.
+**Anvendte teknologier:** COBOL, CICS, JCL
+
+---
+
+### Udvikler, Landsdækkende realkredit- og bankkoncern (Bank)
+**Periode:** Januar 2022 til december 2022 (1 år)
+
+Koncernen udvidede sine løsninger til automatisk opdatering af gebyrsatser og kundemeddelelser på tværs af boliglån og almindelige bankkonti.
+
+- Udviklede nye programmoduler i COBOL til beregning af differentierede gebyrer og automatisk dannelse af kontoudtog.
+- Programmerede og vedligeholdt online forespørgsler i CICS til brug for bankens rådgivningsmedarbejdere.
+- Skrev nye kørselsdefinitioner i JCL til månedlig masseudsendelse af gebyroversigter og kontrolister.
+- Fejlrettede eksisterende beregningsrutiner og gennemførte regressionstest før hver kvartalsvise release.
+
+**Opnåede resultater:** Manuel behandling af særlige gebyrsager blev nedbragt betydeligt, og ændringer i gebyrsatser kunne fremover udrulles hurtigere.
+**Anvendte teknologier:** COBOL, CICS, JCL
+
+---
+
+### Softwareudvikler, Regionalt pengeinstitut (Bank)
+**Periode:** Januar 2021 til december 2021 (1 år)
+
+Pengeinstituttet opgraderede sine interne moduler til pensionsopsparing og skatteindberetning for at skabe større nøjagtighed ved årsafslutning.
+
+- Skrev og vedligeholdt forretningslogik i COBOL til opgørelse af pensionsindbetalinger, afkast og årlige skatteoplysninger.
+- Udviklede og fejlrettede online opslags- og opdateringstransaktioner i CICS rettet mod pengeinstituttets rådgivere.
+- Gennemførte systematiske rettelser af konstaterede afrundingsfejl og gennemførte kontrolkørsler sammen med økonomiafdelingen.
+- Bidrog til løbende kodegennemgang og videndeling i et mindre udviklingsteam på seks personer.
+
+**Opnåede resultater:** Årsafslutning og skatteindberetning på pensionsområdet forløb uden genindberetninger og med færre fejlrettelser end tidligere år.
+**Anvendte teknologier:** COBOL, CICS
+
+---
+
+### Junior systemudvikler, Specialiseret erhvervsbank (Bank)
+**Periode:** Januar 2020 til december 2020 (1 år)
+
+Erhvervsbanken styrkede sit interne udviklingsteam for at øge stabiliteten og hastigheden på de centrale forespørgselstransaktioner til erhvervsrådgivere.
+
+- Programmerede mindre udvidelser og vedligeholdt eksisterende transaktionsprogrammer i CICS.
+- Fejlrettede produktionssager i tæt samarbejde med erfarne kolleger og bankens testansvarlige.
+- Udarbejdede strukturerede testscenarier, loganalyser og vedligeholdelsesnoter til eksisterende CICS-komponenter.
+- Deltog i daglige tavlemøder og sprintplanlægning i teamet.
+
+**Opnåede resultater:** Teamet fik afviklet en længerevarende pukkel af mindre fejlrettelser og forbedrede svartiderne på flere hyppigt anvendte kundebilleder.
+**Anvendte teknologier:** CICS
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+### Uddannelse
+- **2017 til 2019:** Datamatiker (erhvervsakademiuddannelse i softwareudvikling), dansk erhvervsakademi
+
+### Kurser og certificeringer
+- **Scrum Developer** (Agil softwareudvikling og teamarbejde)
+- **ITIL Foundation** (Forståelse for driftsstabilitet, hændelses- og ændringshåndtering)
+- Specialkurser i struktureret programmering i COBOL, transaktionsdesign i CICS, batchafvikling i JCL og databaseoptimering i DB2
+
+### Sprog og sikkerhedsgodkendelse
+- **Sprog:** Dansk (modersmål, flydende i skrift og tale)
+- **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

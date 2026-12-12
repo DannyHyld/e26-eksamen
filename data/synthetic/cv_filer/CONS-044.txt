@@ -1,17 +1,78 @@
-Testkonsulent 044
-Mail: konsulent044@example.com
+TESTKONSULENT 044
+Softwareudvikler og backendudvikler | Banksektoren
+
+Navn: Testkonsulent 044
+E-mail: konsulent044@example.com
 Telefon: +45 00 00 00 44
 Adresse: Testvej 44, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk (modersmål)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-Erfaringsforløb som systemudvikler i banksektoren
+OM KONSULENTEN
+Testkonsulent 044 er en struktureret og engageret softwareudvikler med 2 års målrettet erfaring fra banksektoren. Det daglige arbejde består i selv at udvikle, skrive, programmere, vedligeholde og fejlrette driftskritiske backendtjenester og databaselag i MySQL, Java, .NET og Flask.
 
-Testkonsulent 044 har arbejdet to år som udvikler i banksektoren i perioden 2024 til 2026. Rollen har kombineret daglig programmering i produktionsteams med tæt kontakt til forretningen, hvor vedkommende blandt andet deltog i styregruppemøder, leverede fremdriftsopdateringer til projektledelsen og bidrog i planlægningssessioner efter Scrum.
+Erfaringen fra pengeinstitutter har givet en god forståelse for præcision i beregninger, sporbarhed i transaktioner og grundig test før hver idriftsættelse. I hverdagen arbejder konsulenten tæt sammen med produktejere, rådgivere, testere og øvrige udviklere, hvor kommunikationen er ligefrem, ærlig og fokuseret på konkrete tekniske løsninger. Ud over det daglige udviklingsarbejde har konsulenten også deltaget i styregruppemøder for at give en klar status på tekniske opgaver, testdækning og fejlretning, mens den helt klare hovedopgave hele tiden har været selv at skrive og vedligeholde produktionskode. Konsulenten har ingen aktiv sikkerhedsgodkendelse.
 
-I hele den toårige periode fra 2024 til 2026 har arbejdet omfattet udvikling og vedligeholdelse af databaser i MySQL til bankens interne sagsbehandlings- og kundesystemer. Her skrev Testkonsulent 044 udtræk, fejlrettede datainkonsistenser og optimerede tabeller for at sikre hurtige svartider for rådgiverne.
+TEKNISK PROFIL OG UDDANNELSE
+Roller og teknologier:
+* Softwareudvikler / systemudvikler / backendudvikler: 2 år i banksektoren (december 2024 til december 2026)
+* MySQL: 2 år (december 2024 til december 2026)
+* Java: 1 år (december 2025 til december 2026)
+* .NET: 1 år (december 2024 til november 2025)
+* Flask: 1 år (december 2025 til december 2026)
 
-I det første år, fra 2024 til 2025, programmerede vedkommende forretningslogik i Java til et modul for kreditvurdering, hvor opgaverne bestod i at kode nye regler, skrive automatiserede tests og fejlrette hændelser fra produktion. I samme projekt deltog vedkommende i ugentlige styregruppemøder for at forklare tekniske afhængigheder til forretningsledelsen.
+Uddannelse og kurser:
+* Professionsbachelor i softwareudvikling, dansk erhvervsakademi (2024)
+* Scrum-certificering i agil softwareudvikling
+* Kursus i sikker kodning, relationsdatabaser og automatiseret test i finansielle systemer
 
-I det seneste år, fra 2025 til 2026, skiftede opgaverne til nyudvikling og vedligeholdelse i .NET samt mindre interne serviceløsninger skrevet i Flask. Her kodede vedkommende grænseflader mellem bankens rådgiverværktøjer og de underliggende MySQL-databaser og udbedrede fejl rapporteret fra driften.
+KRONOLOGISK PROJEKTERFARING
 
-Uddannelse, sprog og rammer
-Datamatikeruddannelse samt kursus i Scrum og agil leverance. Arbejdssproget er dansk i skrift og tale. Testkonsulent 044 er ikke sikkerhedsgodkendt.
+Projekt 1: Større dansk detailbank (Bank)
+Periode: December 2025 til december 2026
+Rolle: Backendudvikler
+Forretningskontekst:
+Detailbanken moderniserede sine interne sagsbehandlings- og kundeservicefunktioner for at nedbringe ekspeditionstiden ved låneansøgninger, kontoændringer og klagebehandling. Der var behov for stabile bagvedliggende tjenester og hurtige opslag i kundedata.
+Udviklingsarbejde i hverdagen:
+* Udviklede og programmerede forretningslogik og kernekomponenter i Java til behandling af kundehenvendelser og dokumentationskrav.
+* Skrev mindre interne webtjenester og sagsbehandlingsgrænseflader i Flask til brug for rådgivere og supportmedarbejdere.
+* Udviklede tabelstrukturer, indekser og optimerede forespørgsler i MySQL til hurtig søgning i kundesager og historiske hændelser.
+* Vedligeholdt eksisterende kodebaser i Java og Flask, skrev automatiserede enhedstest og fejlrettede fejl rapporteret fra både testmiljø og drift.
+* Deltog i styregruppemøder for at gennemgå teknisk fremdrift, udestående fejl og tidsplaner for kommende frigivelser, mens den daglige arbejdstid gik med kodning og fejlretning.
+Resultat:
+Sagsbehandlingssystemet opnåede hurtigere svartider ved opslag i historiske sager, færre manuelle fejl i kunderegistreringen og en mere stabil udrulning af nye funktioner hver måned.
+Anvendte teknologier: Java, Flask, MySQL
+
+Projekt 2: Regional dansk erhvervsbank (Bank)
+Periode: Juni 2025 til november 2025
+Rolle: Systemudvikler
+Forretningskontekst:
+Erhvervsbanken havde behov for at forbedre sit interne modul til opfølgning på erhvervskunders kreditrammer, dokumenter og årlige gennemgange. Løsningen skulle gøre det enklere for erhvervsrådgivere at få samlet overblik uden manuelle opslag på tværs af flere systemer.
+Udviklingsarbejde i hverdagen:
+* Programmerede og videreudviklede backendmoduler i .NET til håndtering af kreditoverblik, statusregler og automatiske påmindelser.
+* Skrev og vedligeholdt databaseforespørgsler, tabeller og datavalidering i MySQL til sikker lagring af kundedokumenter og hændelseslog.
+* Fejlrettede beregningsafvigelser og rettighedsfejl i .NET-kodebasen i tæt samarbejde med bankens testere og forretningsnøglebrugere.
+* Udviklede fejlhåndtering og bedre logning i eksisterende tjenester, så driftsfejl kunne identificeres hurtigere.
+* Har enkelte gange deltaget i styregruppemøder for at besvare tekniske spørgsmål om datamigrering og leverancestatus, mens hovedarbejdet lå i udvikling og vedligeholdelse af kode.
+Resultat:
+Rådgiverne fik et samlet og driftssikkert værktøj til opfølgning på erhvervskunder, hvilket reducerede tidsforbruget ved de årlige kreditgennemgange.
+Anvendte teknologier: .NET, MySQL
+
+Projekt 3: Nordisk pengeinstitut med dansk afdeling (Bank)
+Periode: December 2024 til maj 2025
+Rolle: Softwareudvikler
+Forretningskontekst:
+Pengeinstituttets danske afdeling gennemførte en teknisk oprydning og opdatering af interne administrations- og rapporteringsværktøjer med fokus på bedre datakvalitet og færre fejl i de daglige afstemninger.
+Udviklingsarbejde i hverdagen:
+* Udviklede mindre funktioner og tilpasninger i .NET til afstemning af daglige posteringer og fejlmeddelelser.
+* Skrev og vedligeholdt databasestrukturer, oprydningsforespørgsler og datakontrol i MySQL.
+* Fejlrettede kendte programfejl i eksisterende .NET-moduler og dokumenterede ændringerne klart for det øvrige udviklingsteam.
+* Vedligeholdt testdata og gennemførte grundige fejl- og regressionstest før hver overførsel til produktion.
+Resultat:
+Testkonsulent 044 bidrog til at nedbringe antallet af daglige afstemningsfejl og efterlod en bedre dokumenteret og lettere vedligeholdelig kodebase i .NET og MySQL.
+Anvendte teknologier: .NET, MySQL
+
+SPROG OG SIKKERHEDSGODKENDELSE
+* Sprog: Dansk (modersmål)
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

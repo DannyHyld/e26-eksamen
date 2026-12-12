@@ -73,7 +73,7 @@ def indlaes_syntetiske_konsulenter(
         try:
             # cv_kilder, konsulentprofiler (med endelig status), erfaringer og hændelser
             # skrives i én atomisk transaktion pr. profil.
-            cv_kilder.opret(profil, cv_hash, cv.kilde_reference)
+            cv_kilder.opret(profil, cv_hash, cv.kilde_reference, renset_tekst=cv.cv_tekst)
         except CVFindesAllerede:
             antal_eksisterende += 1
             continue

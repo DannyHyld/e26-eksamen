@@ -14,42 +14,16 @@ from datetime import UTC, date, datetime
 
 from application.indtag.cv_indtag_service import IndkommendeCV
 from domain.katalog.value_objects import KompetenceErfaring
-from infrastructure.acl.cv_udtraek import udtraek_cv
+from infrastructure.acl.cv_udtraek import kanonisk_teknologi, udtraek_cv
 from infrastructure.acl.rensning import rens_personoplysninger
-
-# Små bogstaver -> den skrivemåde, domænet bruger. Ukendte navne beholdes som de er.
-TEKNOLOGINAVNE = {
-    "cobol": "COBOL",
-    "z/os": "z/OS",
-    "zos": "z/OS",
-    "z os": "z/OS",
-    "cics": "CICS",
-    "db2": "DB2",
-    "ibm db2": "DB2",
-    "jcl": "JCL",
-    "azure": "Azure",
-    "microsoft azure": "Azure",
-    "aws": "AWS",
-    "kubernetes": "Kubernetes",
-    "k8s": "Kubernetes",
-    "python": "Python",
-    "sql": "SQL",
-    "power bi": "Power BI",
-    "powerbi": "Power BI",
-    "java": "Java",
-    ".net": ".NET",
-    "dotnet": ".NET",
-    "sap s/4hana": "SAP S/4HANA",
-    "s/4hana": "SAP S/4HANA",
-    "abap": "ABAP",
-}
 
 _ERFARINGSFELTER = ("rolle", "rolle_aar", "teknologi", "teknologi_aar", "branche", "arbejdsform")
 
 
 def ensret_teknologi(navn: str) -> str:
     renset = " ".join(navn.split())
-    return TEKNOLOGINAVNE.get(renset.lower(), renset)
+    # Teknologierne står ét sted, i cv_udtraek. Ukendte navne beholdes, som de er.
+    return kanonisk_teknologi(renset) or renset
 
 
 def oversaet_cv(data: dict, i_dag: date | None = None) -> IndkommendeCV:

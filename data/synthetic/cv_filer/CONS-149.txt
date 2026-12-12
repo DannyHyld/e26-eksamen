@@ -1,18 +1,71 @@
 Testkonsulent 149
-Mail: konsulent149@example.com
+E-mail: konsulent149@example.com
 Telefon: +45 00 00 01 49
 Adresse: Testvej 149, 0000 Testby
+Aktiv freelancekonsulent | Gyldig sikkerhedsgodkendelse | Dansk og engelsk
 
-Testkonsulent 149 har gennem femten år, fra 2011 til 2026, arbejdet som projektleder i pharma. Rollen har omfattet både klassisk vandfaldsstyring og agil leverance i store, regulerede organisationer, hvor tæt kontakt til produktion, forskning og ledelse er afgørende.
+HVEM JEG ER OG HVORDAN JEG ARBEJDER
+Mit navn er Testkonsulent 149, og jeg har gennem 15 år arbejdet som projektleder i medicinal- og biotekbranchen. Det meste af tiden har jeg stået midt i spændingsfeltet mellem stramme regulatoriske krav, ambitiøse forretningsmål og travle leveranceteams, der skal have plads til at levere uden at drukne i styring.
 
-Rapporteringsprogram og dataplatform i pharma (2021 til 2026)
-De seneste fem år ledte konsulenten et tværgående rapporteringsprogram med fokus på udrulning af Power BI til mere end ti afdelinger i virksomheden. Fra 2023 til 2026 havde Testkonsulent 149 samtidig styringsansvaret for et treårigt leverancespor omkring SQL datagrundlag, hvor tidsplan, leverandørkontrakter og accepttest blev koordineret på tværs af flere teams. I perioden 2024 til 2026 kom to nye delprojekter til, hvor konsulenten styrede tidsplaner og budgetter for analyseinitiativer baseret på Spark og Python. Alle fire spor blev ledet gennem faste styregruppemøder, risikologs og løbende interessenthåndtering uden at projektlederen selv stod for teknisk udvikling.
+Jeg arbejder bedst, når opgaven er uklar fra start og skal samles til en plan, folk faktisk tror på. Jeg stiller mange opklarende spørgsmål i de første uger, fordi dyre overraskelser næsten altid gemmer sig i uudtalte antagelser mellem kvalitetssikring, forretning og it. I styregrupper siger jeg tingene ligeud: hvis en tidsplan skrider, eller et krav skaber for høj risiko, ligger det på bordet med det samme sammen med to eller tre gennemarbejdede handlemuligheder.
 
-Forretningskritiske systemudrulninger i pharma (2016 til 2021)
-Var ansvarlig for en række flerårige IT-projekter inden for klinisk opfølgning og dokumentstyring. Ledte projektgrupper på op til tolv medarbejdere og sikrede rettidige overleveringer til driftsorganisationen.
+Kolleger og kunder beskriver typisk mit lederskab som roligt, vedholdende og jordnært. Når et projekt nærmer sig en vigtig myndighedsfrist eller en global lancering, sørger jeg for, at rollerne er skarpe, beslutninger bliver taget i rette tid, og ingen falder mellem to stole. Efter 15 år i pharma-verdenen kender jeg både tempoet i kliniske studier, kravene i produktionsmiljøer og den dokumentationsdisciplin, der skal til, før noget må tages i brug.
 
-Proces- og leveranceprojekter i pharma (2011 til 2016)
-Koordinerede de første fem år flere mindre og mellemstore opgraderinger i tæt samarbejde med kvalitetssikring og interne brugergrupper.
+OPGAVER OG ANSÆTTELSER GENNEM ÅRENE
 
-Certificeringer, sprog og sikkerhed
-PRINCE2 Practitioner, Scrum Master og ITIL kursus. Behersker dansk og engelsk i skrift og tale. Konsulenten er sikkerhedsgodkendt.
+Siden efteråret 2024 frem til december 2026: Global medicinalkoncern med hovedsæde i Norden (pharma)
+Rolle: Program- og projektleder for dataplatform og ledelsesrapportering
+Koncernen var i gang med at samle data fra globale produktionssteder, forsyningskæde og kvalitetssikring, fordi ledelsen manglede et samlet, pålideligt grundlag til kapacitetsbeslutninger. Tidligere forsøg var kørt fast i uenighed mellem landeorganisationerne og uklare grænser mellem forretning og teknik.
+
+Jeg ledte det tværgående projekt med godt 20 deltagere på tværs af Danmark og internationale sites. I hverdagen havde jeg budgetansvar for hele programsporet, styrede kontrakter og leverancer fra to eksterne konsulenthuse og koordinerede løbende afklaringer med kvalitetssikring og globale procesejere. Jeg var ansvarlig for fremdrift og leveranceplan for de tekniske spor, hvor dataingeniører og analytikere byggede tunge databehandlingsforløb i Spark, dataklargøring og automatisering i Python, centrale datamodeller i SQL samt koncernens ledelsesrapportering i Power BI. En stor del af min tid gik med at afstemme prioriteringen mellem nye forretningsønsker og stabil drift, styre formelle valideringsporte og sikre, at styregruppen traf rettidige beslutninger om omfang og ressourcer.
+
+Før jul 2026 er de første fire produktionsregioner i fuld drift med månedlig og ugentlig opfølgning i Power BI, og et styrket internt driftsteam overtager gradvist ansvaret for den videre udrulning.
+
+2023 til efteråret 2024: Internationalt biotek- og lægemiddelselskab (pharma)
+Rolle: Projektleder for datakvalitet og forretningsrapportering
+Selskabet stod over for en markant opskalering fra udviklingsfase til kommerciel drift og opdagede, at nøgletal for lager, batchfrigivelse og salgsprognoser ikke stemte overens mellem afdelingerne.
+
+I denne opgave var jeg ansvarlig for at samle økonomi, forsyningskæde og it om en fælles leveranceplan. Jeg styrede et kerneteam af analytikere og udviklere, der gennemgik og ensrettede datagrundlaget i SQL og byggede en ny generation af styringsrapporter i Power BI til direktion og afdelingsledere. Jeg koordinerede arbejdet med dataejerskab, hvor hver forretningsenhed fik tydeligt ansvar for egne definitioner og afstemninger, og jeg ledte den formelle test- og godkendelsesproces, så rapporteringen opfyldte selskabets interne kontrolkrav. Derudover havde jeg budgetansvar for konsulentforbrug og rapporterede hver tredje uge direkte til finansdirektøren og it-direktøren. Resultatet blev én fælles sandhed for månedlige nøgletal og markant færre timer brugt på manuel afstemning før ledelsesmøder.
+
+2021 til 2023: Nordisk lægemiddelproducent (pharma)
+Rolle: It-projektleder for ledelsesindsigt og driftsopfølgning
+Producenten havde tre produktionsfabrikker i Norden, der hver især fulgte op på udbytte, kassation og planlægningsafvigelser på helt forskellige måder. Ledelsen ønskede et ensartet beslutningsgrundlag på tværs af fabrikkerne uden at forstyrre den daglige produktion.
+
+Jeg ledte projektet fra indledende foranalyse til fuld udrulning på alle tre lokationer. Jeg koordinerede workshops med fabrikschefer, kvalitetsansvarlige og produktionsplanlæggere for at lande fælles nøgletalsdefinitioner, hvilket krævede tålmodig interessenthåndtering og tydelig mandatstyring. Jeg styrede leveranceplanen for udarbejdelsen af de nye drifts- og ledelsesdashboards i Power BI, fulgte tæt op på eksterne konsulenter og sikrede, at brugertræning og støtte i opstartsfasen var tænkt ind fra begyndelsen. Jeg var ansvarlig for projektets økonomi, risikostyring og formelle overdragelse til virksomhedens interne forvaltningsorganisation. Ved afslutningen anvendte over 180 ledere og planlæggere de nye visninger i Power BI som fast del af de ugentlige produktionsmøder.
+
+2019 til 2021: Specialiseret medicinalvirksomhed inden for klinisk udvikling (pharma)
+Rolle: Projektleder for studieadministration og datagovernance
+Virksomheden gennemførte stigende mængder internationale kliniske studier og havde brug for mere ensartede processer til opfølgning på studiepartnere, milepæle og dokumentationskrav.
+
+Her ledte jeg et tværorganisatorisk forløb, der samlede klinisk drift, jurister, kvalitetssikring og it. Jeg var ansvarlig for udarbejdelse af forretningsgrundlag, tidsplan og leverandørudvælgelse samt efterfølgende styring af implementeringspartneren. I hverdagen styrede jeg risikolog, forandringsledelse og koordinering af valideringsdokumentation, så nye arbejdsgange kunne gennemgå både intern audit og partnergennemgang uden anmærkninger. Jeg havde budgetansvar for hele implementeringsfasen og sikrede, at overdragelsen til de kliniske projektkoordinatorer inkluderede klare standardprocedurer og en fast supportmodel. Projektet blev afsluttet til tiden og gav ledelsen et langt bedre overblik over fremdrift og afvigelser i igangværende studier.
+
+2016 til 2019: Europæisk lægemiddelvirksomhed med produktion i Danmark (pharma)
+Rolle: Projektleder for produktionsplanlægning og kvalitetsprocesser
+I tre år fra 2016 til 2019 var jeg fast tilknyttet et større moderniseringsprogram på virksomhedens danske produktionssite. Formålet var at udskifte manuelle papirbaserede gennemgange med sammenhængende digitale arbejdsgange for planlægning, afvigelseshåndtering og frigivelse af varepartier.
+
+Jeg ledte tre sammenhængende leverancespor og koordinerede tæt med både produktionsledere, kvalitetsafdelingen og eksterne systemleverandører. Jeg styrede kravforhandlinger, ændringsanmodninger og den detaljerede plan for brugeraccepttest, hvor produktionsmedarbejdere fra alle skiftehold skulle inddrages uden at sænke leveringsevnen til markedet. Undervejs havde jeg ansvaret for budgetopfølgning og månedlig afrapportering til programledelsen, og jeg koordinerede de sidste måneders intense overgangsperiode med beredskabsvagter og daglige tavlemøder. Overdragelsen til driften forløb planmæssigt, og gennemløbstiden ved batchgennemgang blev reduceret mærkbart.
+
+2013 til 2016: Dansk biotekvirksomhed i vækst (pharma)
+Rolle: Projektleder for laboratorie- og dokumentationsforløb
+Virksomheden gik gennem en periode med stærk vækst i antallet af forskningsprojekter og ansatte, hvilket afslørede behov for strammere projektstyring omkring laboratorieudstyr, dokumentstyring og interne støttefunktioner.
+
+Som projektleder var jeg ansvarlig for at etablere en fælles projektmodel og lede udrulningen af nye system- og procesløsninger for forsknings- og udviklingsafdelingerne. Jeg styrede leverandørforhandlinger, tidsplaner og ressourceallokering på tværs af fem delprojekter og koordinerede den løbende dialog med kvalitetssikringsafdelingen omkring sporbarhed og godkendelseskrav. Når stramme tidsfrister fra internationale samarbejdspartnere skabte pres på laboratorierne, skabte Testkonsulent 149 ro gennem tydelig prioritering og faste ugentlige koordineringsmøder. Resultatet var færre forsinkelser i overgangen fra forskning til udvikling og en mere forudsigelig projektkultur.
+
+2011 til 2013: Nordisk medicinaldistributør (pharma)
+Rolle: Junior projektleder og forretningskoordinator
+Min start i medicinalbranchen foregik i en nordisk distributionsvirksomhed, hvor jeg arbejdede tæt sammen med logistik, kvalitet og kundeservice om forbedring af ordre- og leveringsprocesser til apoteker og hospitaler.
+
+Jeg koordinerede mindre forretnings- og it-projekter, styrede tidsplaner og opfølgningslister og ledte ugentlige statusmøder mellem interne afdelinger og eksterne transport- og systempartnere. Desuden var jeg ansvarlig for at gennemføre brugerafprøvninger, samle forbedringsforslag fra driften og sikre ordentlig dokumentation ved afslutning af hvert forløb. Det gav mig et solidt fundament i medicinalbranchens krav til nøjagtighed, leveringssikkerhed og klar ansvarsfordeling.
+
+BAGGRUND, KURSER OG DET PRAKTISKE
+Uddannelse: Cand.merc. i organisation og ledelse, Dansk handelshøjskole (afsluttet i 2011).
+
+Kurser og certificeringer:
+- PRINCE2 Practitioner (opdateret i 2020)
+- SAFe-certificering i agil program- og porteføljestyring (2022)
+- Scrum- og agil leveranceuddannelse (2017)
+- Løbende kurser i valideringsstyring, kvalitetssikring og interessenthåndtering i lægemiddelindustrien
+
+Sprog: Jeg arbejder flydende på både dansk og engelsk i tale og på skrift, herunder i internationale styregrupper og leverandørforhandlinger.
+Sikkerhedsgodkendelse: Jeg har en gyldig sikkerhedsgodkendelse.
+Status: Aktiv konsulent, åben for nye projekt- og programlederopgaver i medicinal- og bioteksektoren.

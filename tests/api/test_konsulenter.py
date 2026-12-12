@@ -1,5 +1,7 @@
 """API-tests af konsulent-endpoints mod en rigtig MySQL. Syntetiske data."""
 
+from datetime import UTC, datetime
+
 import pytest
 
 from tests.api.conftest import BI_NOEGLE, SEARCHER_NOEGLE, bearer
@@ -204,3 +206,16 @@ def test_samme_tekst_cv_to_gange_giver_201_og_saa_200(api, forbindelse):
 
     assert (foerste.status_code, anden.status_code) == (201, 200)
     assert foerste.get_json()["konsulent_id"] == anden.get_json()["konsulent_id"]
+
+
+def test_aar_i_et_tekst_cv_regnes_ud_fra_appens_ur(app, api, forbindelse):
+    app.config["UR"] = lambda: datetime(2026, 12, 11, 9, 0, tzinfo=UTC)
+    data = {"cv_tekst": "Udvikler. Har skrevet Java siden 2019.", "kilde_reference": "mappe/X.txt"}
+
+    api.post("/konsulenter", json=data, headers=SEARCHER)
+
+    with forbindelse.cursor() as cursor:
+        cursor.execute("SELECT teknologi_aar FROM kompetenceerfaringer")
+        aar = list(cursor.fetchall())
+    forbindelse.commit()
+    assert aar == [(7,)]

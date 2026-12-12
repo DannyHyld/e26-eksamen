@@ -1,19 +1,186 @@
-Testkonsulent 286
-Mail: konsulent286@example.com
+CV: TESTKONSULENT 286
+
+Kontaktoplysninger
+Navn: Testkonsulent 286
+E-mail: konsulent286@example.com
 Telefon: +45 00 00 02 86
 Adresse: Testvej 286, 0000 Testby
+Sikkerhedsforhold: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål)
 
-Rolleoversigt
-- IT-arkitekt i den offentlige sektor: 15 år (2011 til 2026)
-- Udvikler i den offentlige sektor: 1 år (2025 til 2026)
+NØGLEPROFIL OG ANSVARSOMRÅDER
 
-Arkitekturarbejde i det offentlige (2011 til 2026)
-Gennem 15 år har Testkonsulent 286 fungeret som løsningsarkitekt for styrelser og offentlige myndigheder. Hovedvægten har ligget på at fastlægge arkitektur for dataplatforme og ledelsesinformation på tværs af komplekse fagsystemer. Konsulenten har i alle 15 år tegnet datastrømme og løsningsmønstre med Python som centralt element. Siden 2012 (14 år) har arkitekturarbejdet omfattet design af transformationslag og datastruktur i dbt, og fra 2013 (13 år) har konsulenten været arkitekt for rapporteringsmodeller og styringsprincipper i Power BI. Derudover har Testkonsulent 286 gennem 11 år fra 2015 til 2026 designet skalerbare løsninger til behandling af store offentlige datasæt baseret på Spark.
+Erfaren it- og dataarkitekt med 15 års sammenhængende arkitekturerfaring i den offentlige sektor samt 1 års forudgående erfaring som systemudvikler med fokus på informationssikkerhed. Samlet erhvervserfaring på 16 år inden for statslige styrelser, ministerier, kommunale fællesskaber og regionale forvaltninger.
 
-Udviklingsopgave med efterlevelse (2025 til 2026)
-Som supplement til arkitektrollen arbejdede konsulenten i et år som udvikler i et offentligt sikkerhedsinitiativ. Her kodede, testede og vedligeholdt konsulenten tekniske kontrolrutiner og sporbarhedsfunktioner rettet mod dokumentation og efterlevelse af ISO 27001.
+Kernekompetencer i overblik:
+- Arkitekt i den offentlige sektor (15 år): målbilleder, dataplatformsarkitektur, modelleringsstandarder, ledelsesinformation og styring af komplekse myndighedsdata.
+- Udvikler i den offentlige sektor (1 år): implementering af kontrolmekanismer til efterlevelse af ISO 27001.
+- Teknologiprofil: Python (15 år), dbt (14 år), Power BI (13 år), Spark (11 år) samt ISO 27001 (1 år).
 
-Metoder, uddannelse og grunddata
-Cand.polyt. i informatik samt certificeret i TOGAF og SAFe. Vant til tæt dialog med både fagkontorer og driftsleverandører.
-Sprog: Dansk.
-Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse.
+FAGLIG PROFIL OG ARKITEKTURTILGANG
+
+Testkonsulent 286 har gennem mere end halvandet årti været arkitekt for dataplatforme og beslutningsstøtteløsninger i danske myndigheder. Styrken ligger i at binde lovgivningsmæssige krav, forvaltningspraksis og langsigtet teknisk sammenhæng sammen i en klar og holdbar arkitektur. I offentlige organisationer er der ofte mange interessenter med forskellige hensyn, fra kontorchefer og jurister til driftsansvarlige og udviklingsteams. Her formår Testkonsulent 286 at skabe et fælles sprog og omsætte komplekse krav til tydelige arkitekturbeslutninger, som kan forsvares både i styregrupper og i den daglige implementering.
+
+Arbejdsformen er analytisk, rolig og gennemsigtig. Arkitektur skabes ikke på afstand, men i tæt dialog med fagspecialister, sikkerhedsansvarlige og implementeringsteams. Der lægges stor vægt på sporbarhed i data, klare ansvarsgrænser mellem lag i løsningen, og realistiske overgangsplaner, så myndighederne kan forny deres løsninger uden at bringe den daglige borgerbetjening i fare.
+
+UDVALGTE HOVEDRESULTATER
+
+- Fastlagde referencearkitektur for data og ledelsesrapportering i en større statslig myndighed, hvilket samlede over tyve tidligere isolerede fagsystemudtræk i en fælles model.
+- Tegnede løsningen for en fælleskommunal dataplatform, der muliggjorde ensartede nøgletal på tværs af adskillige medlemskommuner med fuld sporbarhed.
+- Etablerede fælles retningslinjer for transformationslag, datakvalitet og adgangsstyring i både statslige og regionale dataprogrammer.
+
+KRONOLOGISK OPGAVEOVERSIGT
+
+Januar 2024 til december 2026 (3 år)
+Kunde: Statslig skatte- og afgiftsmyndighed (offentlig)
+Rolle: Ledende Dataarkitekt
+
+Forretningsmæssig ramme:
+Myndigheden gennemførte en omfattende modernisering af sit analyse- og kontrolgrundlag for at sikre ensartet behandling af store mængder indberetninger og skabe bedre gennemsigtighed i sagsbehandlingstider og kontroludvælgelse.
+
+Arkitekturopgaver i hverdagen:
+- Var arkitekt for det overordnede målbillede for dataplatformen og fastlagde lagdeling fra rå indberetningsdata til godkendte ledelses- og kontroldataprodukter.
+- Designede retningslinjer og arkitekturmønstre for databehandling i Spark med fokus på reproducerbarhed og håndtering af spidsbelastninger ved årsopgørelser.
+- Fastlagde struktur, navngivningskonventioner og teststandarder for det fælles transformationslag i dbt på tværs af fem udviklingsteams.
+- Tegnede løsningen for orkestrering og analytiske komponenter i Python, herunder klare snitflader mellem dataforberedelse og regelkontrol.
+- Designede den semantiske rapporteringsarkitektur og adgangsmodellen i Power BI, så fortrolige myndighedsdata kun kunne tilgås ud fra tjenstligt behov.
+- Varetog løbende arkitekturgennemgang og sparring i myndighedens arkitekturråd.
+
+Effekt og teknologier:
+Myndigheden opnåede en ensartet datamodel med dokumenteret oprindelse fra kilde til rapport, og gennemløbstiden for nye kontrolanalyser blev halveret.
+Teknologier: Python, dbt, Power BI, Spark
+
+Januar 2021 til december 2023 (3 år)
+Kunde: Fælleskommunalt it-fællesskab (offentlig)
+Rolle: Løsningsarkitekt
+
+Forretningsmæssig ramme:
+Et tværkommunalt samarbejde skulle etablere en fælles analyseplatform til økonomi, beskæftigelse og socialområde, hvor den enkelte kommune bevarede fuld adskillelse af egne borgerdata, men delte metode og datamodel.
+
+Arkitekturopgaver i hverdagen:
+- Designede flerbrugerarkitekturen for den fælles dataplatform, så hver kommune fik isolerede dataområder inden for samme overordnede skabelon.
+- Fastlagde principper for storskala dataprocessering i Spark med krav til historikbevaring og lovpligtig sletning.
+- Tegnede løsningen for den modulære opbygning af transformationsmodeller i dbt, så fælles lovændringer kunne udrulles samlet til alle deltagende kommuner.
+- Var arkitekt for standardiserede validerings- og indlæsningskomponenter baseret på Python.
+- Designede rapporteringsstrukturen og styringsmodellen for delte og lokale rapporter i Power BI.
+
+Effekt og teknologier:
+Fællesskabet fik en samlet løsning, som reducerede dobbeltarbejde mellem kommunerne og sikrede hurtigere tilpasning ved nye lovkrav og takstændringer.
+Teknologier: Python, dbt, Power BI, Spark
+
+Januar 2019 til december 2020 (2 år)
+Kunde: Regional sundhedsforvaltning (offentlig)
+Rolle: Dataarkitekt
+
+Forretningsmæssig ramme:
+Regionen ønskede et samlet datagrundlag for kapacitetsstyring, ventetider og behandlingsforløb på tværs af hospitaler og administrative enheder.
+
+Arkitekturopgaver i hverdagen:
+- Var arkitekt for samlingen af kliniske og administrative datastrømme i en fælles regional datamodel.
+- Designede procesarkitekturen i Spark til daglig sammenstilling af store mængder aktivitets- og belægningsdata.
+- Fastlagde modelleringsprincipper og datakvalitetsporte i dbt, så fejl i indberetninger blev opfanget, før data ramte ledelsesrapporterne.
+- Tegnede løsningen for analytiske beregningsmoduler i Python til prognoser for sengekapacitet og ambulant aktivitet.
+- Designede opbygningen af centrale styringsdashboards og rollebaseret datavisning i Power BI til hospitalsledelserne.
+
+Effekt og teknologier:
+Regionsledelsen og de enkelte afdelinger fik et fælles talgrundlag til månedlig kapacitetsplanlægning og færre drøftelser om uens opgørelsesmetoder.
+Teknologier: Python, dbt, Power BI, Spark
+
+Januar 2016 til december 2018 (3 år)
+Kunde: Statslig beskæftigelsesstyrelse (offentlig)
+Rolle: It-arkitekt
+
+Forretningsmæssig ramme:
+Styrelsen skulle modernisere sin centrale dataindsamling fra jobcentre og a-kasser for at understøtte politiske analyser og løbende tilsyn med ydelser.
+
+Arkitekturopgaver i hverdagen:
+- Designede den overordnede dataarkitektur til håndtering af landsdækkende indberetninger og historiske tidsserier.
+- Fastlagde rammerne for distribueret databehandling i Spark ved sammenstilling af flerårige forløbsdata.
+- Var arkitekt for strukturerede transformationslag og dokumentationskrav i dbt, så analytikere og revisorer kunne følge hver beregning.
+- Tegnede løsningen for automatiserede datakontrol- og berigelsesforløb i Python.
+- Designede selvbetjeningsmodeller og styringsrapporter i Power BI til kontorchefer og analytikere.
+
+Effekt og teknologier:
+Styrelsen forkortede produktionstiden for kvartalsvise effektmålinger markant og styrkede revisionssporet på de officielle nøgletal.
+Teknologier: Python, dbt, Power BI, Spark
+
+Januar 2014 til december 2015 (2 år)
+Kunde: Ministerielt departement (offentlig)
+Rolle: Dataarkitekt
+
+Forretningsmæssig ramme:
+Departementet havde behov for at samle økonomi-, bevillings- og aktivitetsdata fra underliggende styrelser til brug for finanslovsforberedelse og koncernstyring.
+
+Arkitekturopgaver i hverdagen:
+- Var arkitekt for koncernens fælles begrebs- og datamodel på tværs af departement og underliggende styrelser.
+- Designede transformationsstrukturen i dbt til ensretning af kontostrukturer og periodeafgrænsninger.
+- Fastlagde standarder for datavalidering og automatiserede kontrolkørsler i Python ved månedlige indberetninger.
+- Tegnede løsningen for ledelsesinformation og opfølgningsrapporter i Power BI til direktion og økonomichefer.
+
+Effekt og teknologier:
+Koncernens månedsopfølgning blev gjort ensartet på tværs af hele ministerområdet, og manuelt sammenskrivningsarbejde i økonomiafdelingen blev reduceret væsentligt.
+Teknologier: Python, dbt, Power BI
+
+Januar 2013 til december 2013 (1 år)
+Kunde: Statslig infrastrukturstyrelse (offentlig)
+Rolle: Løsningsarkitekt
+
+Forretningsmæssig ramme:
+Styrelsen ønskede at samle drifts- og vedligeholdelsesdata for nationale anlæg for at prioritere investeringer mere præcist over en tiårig horisont.
+
+Arkitekturopgaver i hverdagen:
+- Designede den logiske datamodel for anlægsregistre, tilstandsvurderinger og vedligeholdelseshistorik.
+- Fastlagde arkitekturen for strukturerede datatransformationer i dbt med klare krav til versionshistorik.
+- Tegnede løsningen for dataindhentning og kvalitetssikring i Python fra styrelsens fagsystemer.
+- Udarbejdede beslutningsoplæg og arkitekturbeskrivelser til styrelsens it-styregruppe.
+
+Effekt og teknologier:
+Anlægsplanlægningen fik et samlet datagrundlag, som gjorde det muligt at sammenligne vedligeholdelsesbehov på tværs af geografi og anlægstyper.
+Teknologier: Python, dbt
+
+Januar 2012 til december 2012 (1 år)
+Kunde: Større dansk kommune (offentlig)
+Rolle: It-arkitekt
+
+Forretningsmæssig ramme:
+Kommunen igangsatte et initiativ til at samle tværgående nøgletal fra børne-, ældre- og teknikområdet for at skabe bedre budgetopfølgning for forvaltningsdirektørerne.
+
+Arkitekturopgaver i hverdagen:
+- Var arkitekt for integrationen mellem kommunens centrale fagsystemer og den nye fælles datahub.
+- Designede struktur og forretningsregler for automatiseret dataforberedelse i Python.
+- Fastlagde principper for ejeransvar, datakvalitet og opdateringsfrekvenser på tværs af fire forvaltninger.
+- Tegnede løsningen for fremtidig udbygning, så nye fagsystemer kunne tilkobles efter en fast skabelon.
+
+Effekt og teknologier:
+Kommunen fik etableret sin første sammenhængende dataarkitektur på tværs af forvaltninger og et tydeligt ejerskab for centrale stamdata.
+Teknologier: Python
+
+Januar 2011 til december 2011 (1 år)
+Kunde: Statslig tilsynsmyndighed (offentlig)
+Rolle: Systemudvikler
+
+Forretningsmæssig ramme:
+Tilsynsmyndigheden skulle styrke den tekniske efterlevelse af kravene til informationssikkerhed i forbindelse med en planlagt revisionsgennemgang af interne fagsystemer.
+
+Daglige udviklingsopgaver:
+- Udviklede og programmerede interne kontrol- og logningsfunktioner til dokumentation af brugeradgange og ændringer i følsomme sagsdata i overensstemmelse med ISO 27001.
+- Skrev automatiserede kontrolrapporter til den sikkerhedsansvarlige om uregelmæssige opslag og manglende rettighedsgennemgange.
+- Vedligeholdt eksisterende adgangsstyringsmoduler og fejlrettede mangler, som blev afdækket ved interne sikkerhedstests under ISO 27001.
+- Udarbejdede teknisk drifts- og revisionsdokumentation til brug for den årlige sikkerhedsgennemgang.
+
+Effekt og teknologier:
+Myndigheden bestod den eksterne sikkerhedsgennemgang uden væsentlige anmærkninger og fik automatiseret tidligere manuelle stikprøvekontroller.
+Teknologier: ISO 27001
+
+UDDANNELSE, KURSER OG METODECERTIFICERINGER
+
+- Cand.scient. i datalogi, dansk universitet (2005 til 2010)
+- Certificering: TOGAF Certified Enterprise Architect (2018)
+- Certificering: PRINCE2 Practitioner (2015)
+- Certificering: ITIL Foundation (2013)
+- Kursus: Offentlig referencearkitektur og dataforvaltning (2022)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, flydende i skrift og tale på direktions-, styregruppe- og fagspecialistniveau
+- Sikkerhedsgodkendelse: Konsulenten har gyldig sikkerhedsgodkendelse til arbejde med fortrolige offentlige oplysninger

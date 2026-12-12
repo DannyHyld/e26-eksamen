@@ -1,21 +1,89 @@
-Testkonsulent 132
+CV: Testkonsulent 132
+
+Kontaktoplysninger
+Navn: Testkonsulent 132
 Mail: konsulent132@example.com
 Telefon: +45 00 00 01 32
 Adresse: Testvej 132, 0000 Testby
+Sprog: Dansk (modersmål, flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig dansk sikkerhedsgodkendelse
+Status: Pt. inaktiv (ikke ledig for nye opdrag)
 
-ERFARING I OVERBLIK
-* Rolle: IT-projektleder i den offentlige sektor i seks år (2020 til 2026)
-* Styring af CICS-forløb: Fem års erfaring (2021 til 2026)
-* Styring af z/OS-projekter: Fire års erfaring (2022 til 2026)
-* Styring af COBOL-leverancer: Fire års erfaring (2022 til 2026)
-* Styring af JCL-opgaver: To års erfaring (2024 til 2026)
+PROFIL
 
-LEVERANCE- OG PROJEKTLEDELSE
-Testkonsulent 132 har siden 2020 ledt og koordineret offentlige it-projekter med høje krav til stabilitet, overholdelse af tidsplaner og klar rapportering til styregrupper. I fem år fra 2021 til 2026 har konsulenten været ansvarlig for projektstyring, leverandørkoordinering og budgetopfølgning på vedligeholdelses- og moderniseringsinitiativer omkring CICS.
+Testkonsulent 132 er en struktureret og driftssikker it-projektleder med 6 års sammenhængende erfaring fra den offentlige sektor. Arbejdet har været samlet omkring store, samfundskritiske kernesystemer, hvor myndigheder og offentlige driftsfællesskaber skal vedligeholde, omlægge eller modernisere tunge produktionsplatforme uden at forstyrre daglige udbetalinger, indberetninger eller borgerbetjening.
 
-Fra 2022 til 2026 styrede Testkonsulent 132 i fire år tværgående projektspor med fokus på driftsomlægninger på z/OS og planlægning af større ændringspakker i COBOL. I de seneste to år fra 2024 til 2026 har porteføljen desuden omfattet projektledelse og risikostyring for tilpasninger af kørselsplaner i JCL. Rollen har gennem hele perioden været fokuseret på ledelse, prioritering og koordinering mellem offentlige sagsbehandlere, testansvarlige og tekniske hold.
+I samarbejdet er konsulenten kendt for sin rolige facon, sin respekt for fagligheden hos både driftsfolk og udviklere og sin evne til at omsætte komplekse tekniske afhængigheder til klare beslutningsoplæg for styregrupper og kontorchefer. Testkonsulent 132 koder og konfigurerer ikke selv, men sætter sig grundigt ind i, hvordan forretningsregler, batchafvikling og transaktionsbehandling hænger sammen, så tidsplaner, budgetter og risikobilleder afspejler virkeligheden i produktion.
 
-KURSER OG FORMALIA
-PRINCE2 Practitioner samt kurser i ITIL og agil projektledelse.
-Sprog: Dansk i skrift og tale.
-Sikkerhedsgodkendelse: Testkonsulent 132 er sikkerhedsgodkendt.
+Når et offentligt projekt rammes af stramme lovgivningsmæssige frister, leverandørskifte eller bemandingsflaskehalse, skaber konsulenten fremdrift gennem tydelig rollefordeling, faste ugentlige opfølgninger og ærlig rapportering om afvigelser, så ledelsen kan træffe valg i god tid.
+
+PROJEKTHISTORIK I DEN OFFENTLIGE SEKTOR
+
+Statslig styrelse på skatte- og afgiftsområdet (offentlig sektor)
+Periode: Fra efteråret 2024 til efteråret 2026 (2 år)
+Rolle: Senior it-projektleder
+
+Baggrunden for opgaven var en lovbestemt tilpasning af centrale opkrævnings- og reguleringssystemer, hvor både online transaktioner og tunge natlige batchkørsler skulle omlægges på samme tid under strenge krav til sporbarhed og oppetid.
+
+Som projektleder var Testkonsulent 132 ansvarlig for hele gennemførelsen fra afklaring til produktionssættelse. Det betød daglig ledelse af et tværfagligt projektteam bestående af eksterne leverandører, forretningsanalytikere, testere og interne driftsansvarlige. Konsulenten havde budgetansvar for projektets ramme, styrede milepæle og ændringsanmodninger, og koordinerede planlægningen omkring opdateringer i COBOL, ændringer i online afvikling under CICS, opgraderinger på z/OS samt tilretning af driftskæder i JCL. Der blev desuden udarbejdet faste statuspakker til styregruppen, håndteret afhængigheder til tilstødende statslige registre og styret gennemførelsen af forretningsmæssige accepttests og generalprøver forud for idriftsættelsen.
+
+Omlægningen gik i produktion til den lovbestemte frist uden kritiske driftsfejl i opkrævningen. Ved afslutningen blev samtlige driftsaftaler, risikologge og restpunktslister overdraget planmæssigt til styrelsens faste forvaltningsorganisation.
+Teknologisk projektområde: CICS, z/OS, COBOL, JCL.
+
+Fælleskommunal administrations- og udbetalingsenhed (offentlig sektor)
+Periode: Fra foråret 2023 til efteråret 2024 (1,5 år)
+Rolle: It-projektleder
+
+Enheden stod over for et omfattende vedligeholdelses- og stabiliseringsprogram på sine centrale udbetalingssystemer, hvor stigende sagsmængder og ændrede regler krævede bedre planlægning af releases og lavere fejlrate i de månedlige kørselsvinduer.
+
+Konsulenten ledte projektet i tæt samarbejde med systemejere og driftsleverandøren. I det daglige arbejde styrede konsulenten releaseplanen på tværs af flere forretningsområder, koordinerede arbejdet mellem interne sagsbehandlere og leverandørens udviklere inden for COBOL og CICS, og var ansvarlig for opfølgning på platformens driftsstabilitet under z/OS. Opgaven omfattede også styring af kontraktuelle leverancer, opfølgning på servicemål, udarbejdelse af risikoreducerende planer ved større regelændringer samt løbende budgetstyring og ressourceallokering.
+
+Programmet nedbragte antallet af hændelser i udbetalingsvinduerne markant og indførte en fast, forudsigelig frigivelsesrytme. Dokumentation, styringsværktøjer og mødestruktur blev overdraget til interne projektkoordinatorer.
+Teknologisk projektområde: CICS, z/OS, COBOL.
+
+Statslig registermyndighed (offentlig sektor)
+Periode: Fra foråret 2022 til foråret 2023 (1 år)
+Rolle: Leveranceprojektleder
+
+Myndigheden skulle gennemføre et planlagt teknisk løft af kernen i et landsdækkende borger- og erhvervsregister, samtidig med at nye lovændringer løbende skulle implementeres uden at forsinke den daglige sagsbehandling.
+
+I rollen som leveranceprojektleder styrede Testkonsulent 132 samspillet mellem myndighedens egne fagspecialister og to eksterne it-leverandører. Konsulenten var ansvarlig for at koordinere forberedelser, testmiljøer og produktionssættelser for opgraderingen på z/OS samt de tilhørende tilpasninger i applikationskoden i COBOL og transaktionsafviklingen i CICS. Hverdagen bestod i tidsplansstyring, opfølgning på fejlrettelser fra testrunderne, facilitering af afklaringsmøder ved tvivl om leverancegrænser samt forberedelse af beslutningsgrundlag til programledelsen.
+
+Platformsløftet blev gennemført inden for den aftalte weekendplan, og alle efterfølgende kontrolkørsler forløb uden afvigelser. Erfaringerne blev samlet i en drejebog til myndighedens kommende opgraderinger.
+Teknologisk projektområde: z/OS, COBOL, CICS.
+
+Regionalt offentligt it-driftsfællesskab (offentlig sektor)
+Periode: Fra foråret 2021 til foråret 2022 (1 år)
+Rolle: Teknisk projektleder
+
+Driftsfællesskabet servicerede flere offentlige institutioner med fælles adgang til kerneapplikationer og havde behov for at samle og forenkle styringen af tilgængelighed, svartider og planlagte servicevinduer på tværs af brugerorganisationerne.
+
+Konsulenten ledte omlægningen af samarbejdet mellem driftsleverandør og kundemyndigheder. Det indebar at koordinere planlægning og gennemførelse af tekniske forbedringsinitiativer omkring CICS, styre de løbende ændringsudvalg, sikre rettidig kommunikation til de tilsluttede institutioner og holde styr på budget og timeforbrug i projektet. Derudover var konsulenten ansvarlig for opbygning af en samlet test- og godkendelsesprocedure før større ændringer i transaktionsmiljøet.
+
+Samarbejdet mellem driftsfællesskab og brugermyndigheder blev mere gennemsigtigt, og antallet af uvarslede driftsforstyrrelser faldt tydeligt i perioden. Ansvaret blev overdraget til den faste driftschef ved projektets afslutning.
+Teknologisk projektområde: CICS.
+
+Større dansk kommune (offentlig sektor)
+Periode: Fra foråret 2020 til foråret 2021 (1 år)
+Rolle: Projektleder (fastansættelse)
+
+Kommunen gennemførte en bred konsolidering af sine administrative forretningssystemer og tilhørende arbejdsgange på tværs af borger- og økonomiforvaltningen med fokus på bedre styringspraksis og mere ensartet leverandøropfølgning.
+
+Her ledte konsulenten delprojekter inden for kravindsamling, leverandørkoordinering, teststyring og ibrugtagning. Arbejdet omfattede budgetopfølgning, udarbejdelse af tidsplaner, interessenthåndtering over for forvaltningschefer og medarbejderrepræsentanter samt styring af overlevering til lokal support.
+
+De planlagte delprojekter blev afsluttet til tiden og skabte et stabilt afsæt for kommunens videre digitaliseringsarbejde, inden konsulenten gik videre til mere komplekse, tværoffentlige systemprojekter.
+
+UDDANNELSE, CERTIFICERINGER OG FORMELLE FORHOLD
+
+Uddannelse:
+Cand.scient.pol., dansk universitet (2019)
+
+Certificeringer og metodekurser:
+PRINCE2 Practitioner (2020)
+ITIL Foundation (2021)
+SAFe Agilist (2023)
+Kursus i offentlig it-kontraktstyring og leverandørledelse (2022)
+
+Sprog: Dansk (modersmål, flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig dansk sikkerhedsgodkendelse
+Status: Inaktiv på konsulentmarkedet på nuværende tidspunkt

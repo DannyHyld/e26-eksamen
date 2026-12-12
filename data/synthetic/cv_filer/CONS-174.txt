@@ -1,21 +1,149 @@
+ARKITEKTURPROFIL OG CURRICULUM VITAE
+
 Testkonsulent 174
-konsulent174@example.com | +45 00 00 01 74 | Testvej 174, 0000 Testby
+Mail: konsulent174@example.com
+Telefon: +45 00 00 01 74
+Adresse: Testvej 174, 0000 Testby
+Status: Aktiv konsulent
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Kort profil
-Enterprise- og løsningsarkitekt med femten års erfaring i den offentlige sektor fra 2011 til 2026. Testkonsulent 174 har gennem hele perioden tegnet skalerbare platforme, fastlagt tekniske standarder og rådgivet offentlige styrelser om langsigtet arkitekturstyring.
+FAGLIG PROFIL
 
-Udvalgte projekter (nyeste først)
+Testkonsulent 174 er en erfaren it-arkitekt med 15 års sammenhængende erfaring fra den offentlige sektor. Gennem hele karrieren har hovedopgaven været at designe, fastlægge og kvalitetssikre skalerbare og driftssikre platforme og målarkitekturer i statslige styrelser, kommunale fællesskaber og regionale organisationer. Den tekniske kerne ligger i 15 års arkitekturarbejde med Kubernetes, 13 år med AWS og Docker samt 12 år med Terraform.
 
-Fællesoffentlig containerplatform, statslig styrelse (2020 til 2026)
-Var hovedarkitekt for målarkitekturen bag en ny driftsplatform til borgerrettede tjenester. Fastlagde sikkerhedszoner, udrulningsmønstre og krav til reproducerbar infrastruktur i samarbejde med arkitekturråd og leverandører.
-Anvendt i arkitekturen: Kubernetes, Terraform, AWS og Docker.
+I hverdagen arbejder arkitekten tæt sammen med udviklingsteams, driftsspecialister og forretningsansvarlige om at tegne klare arkitekturmønstre, udarbejde referencearkitekturer og fastlægge principper for infrastruktur, netværk, miljøopdeling og automatiseret udrulning. Samtidig indgår arkitekten ofte som teknisk rådgiver for ledelsen og har i flere større offentlige programmer deltaget i styregruppemøder for at fremlægge arkitekturbeslutninger, forklare tekniske afvejninger og belyse risici i et klart sprog. Ansvaret har hele vejen igennem været arkitektonisk design og teknisk retning, mens den formelle projektledelse og budgetstyring har ligget hos kundernes egne projektledere.
 
-Konsolidering af fagsystemer i kommunalt fællesskab (2014 til 2020)
-Designede en samlet platform for over tyve kommunale applikationer og tegnede overgangen til automatiseret infrastruktur og containerbaseret drift. Fra 2014 introducerede Testkonsulent 174 standarder for infrastrukturbeskrivelse med Terraform, som supplerede den eksisterende arkitektur på AWS, Docker og Kubernetes.
-Anvendt i arkitekturen: Kubernetes, Terraform, AWS og Docker.
+ARKITEKTURKOMPETENCER
 
-Tidlig platformsmodernisering, offentlig myndighed (2011 til 2014)
-Fastlagde fra 2011 de første containerorienterede arkitekturprincipper omkring Kubernetes for myndighedens nye selvbetjeningsløsninger. Fra 2013 udvidede konsulenten løsningsdesignet med skydrift på AWS og ensartet pakning med Docker. Samlet giver forløbet femten års arkitekturerfaring med Kubernetes, tretten år med AWS, tretten år med Docker og tolv år med Terraform.
+Målarkitektur, referencearkitektur og løsningsdesign i offentlig sektor (15 år)
+Container- og orkestreringsarkitektur med Kubernetes (15 år)
+Cloud- og infrastrukturarkitektur på AWS (13 år)
+Containerdesign, billedstandarder og kørselsmiljøer med Docker (13 år)
+Infrastruktur som kode, moduldesign og miljøskabeloner med Terraform (12 år)
+Arkitekturrådgivning, teknisk kvalitetssikring og fremlæggelse i arkitekturråd og styregrupper
 
-Certificeringer, sprog og sikkerhed
-TOGAF-certificeret samt kurser i SAFe og agil leverance. Behersker dansk og engelsk. Sikkerhedsgodkendt.
+UDVALGTE KUNDEPROJEKTER OG ARKITEKTUROPGAVER
+
+Statslig digitaliseringsmyndighed (offentlig sektor)
+Periode: Foråret 2024 til december 2026
+Rolle: Ledende løsnings- og cloudarkitekt
+
+Baggrund: Myndigheden skulle samle driften af en række centrale borger- og erhvervsrettede tjenester på én fælles platform med høje krav til oppetid, adskillelse mellem miljøer og sporbarhed i alle infrastrukturændringer.
+
+Arkitekturarbejde og leverancer:
+- Designede den overordnede målarkitektur for myndighedens nye containerplatform med Kubernetes som orkestreringslag på tværs af flere driftszoner.
+- Fastlagde standardiserede kontostrukturer, netværkssegmentering og driftszoner i AWS med tydelig adskillelse mellem udvikling, test og produktion.
+- Tegnede modulstrukturen for genanvendelige infrastrukturskabeloner i Terraform, så nye tjenester kunne oprettes ensartet og reproducerbart.
+- Definerede arkitekturkrav til containerpakning, basebilleder og opdateringsprincipper i Docker for alle leverandørteams.
+- Gennemførte løbende arkitekturreviews af leverandørernes løsningsforslag og godkendte tekniske designbeslutninger før implementering.
+- Deltog i styregruppemøder sammen med programledelsen for at gennemgå tekniske risici, arkitekturvalg og konsekvenser ved udskydelse af leverancer.
+
+Resultat: Myndigheden etablerede en samlet platformarkitektur, som halverede klargøringstiden for nye tjenester og skabte ensartede tekniske rammer for samtlige eksterne leverandører.
+Teknologier i arkitekturen: Kubernetes, Terraform, AWS, Docker.
+
+Kommunalt it-fællesskab (offentlig sektor)
+Periode: Januar 2022 til foråret 2024
+Rolle: Infrastruktur- og løsningsarkitekt
+
+Baggrund: Et fællesskab bestående af tolv kommuner ønskede at flytte fælles fagsystemer fra spredte enkeltinstallationer til en samlet cloudbaseret platform, der kunne skalere med nye kommunale brugere og svingende belastning.
+
+Arkitekturarbejde og leverancer:
+- Var arkitekt for overgangen fra klassisk serverdrift til en containerbaseret platform baseret på Kubernetes og Docker i AWS.
+- Designede infrastrukturmoduler og miljøopbygning i Terraform, herunder navnestandarder, tilstandshåndtering og opdeling mellem fælleskomponenter og kommunespecifikke miljøer.
+- Tegnede løsningen for høj tilgængelighed, automatisk skalering og genetablering efter nedbrud på tværs af zoner i AWS.
+- Udarbejdede arkitekturprincipper og tekniske vejledninger, som udviklingsteams hos tre forskellige leverandører byggede direkte efter.
+- Deltog i styregruppemøder med de deltagende kommuners it-chefer som teknisk rådgiver ved større arkitektoniske retningsvalg.
+
+Resultat: Alle tolv kommuner blev migreret til den fælles platform uden planlagt nedetid i dagtimerne, og driftsomkostningerne pr. tilsluttet kommune faldt mærkbart.
+Teknologier i arkitekturen: Kubernetes, Terraform, AWS, Docker.
+
+Regional sundhedsorganisation (offentlig sektor)
+Periode: Januar 2020 til december 2021
+Rolle: Løsningsarkitekt
+
+Baggrund: Regionen skulle etablere en fælles datadelings- og integrationsplatform til understøttelse af administrative og kliniske støttefunktioner med stramme krav til stabilitet og kontrollerede ændringer.
+
+Arkitekturarbejde og leverancer:
+- Designede klyngearkitektur, belastningsfordeling og opgraderingsstrategi i Kubernetes for platformens driftskritiske tjenester.
+- Fastlagde referencearkitektur for miljøoprettelse i AWS ved brug af Terraform, så test- og produktionsmiljøer altid fulgte samme tekniske skabelon.
+- Specificerede opbygning og livscyklusstyring for containere i Docker, herunder krav til minimal overflade og kontrolleret versionering.
+- Ledte tekniske designworkshops med interne udviklere og driftsspecialister for at afklare snitflader og fejltolerance.
+- Sikrede gennem dokumentation og overdragelsesworkshops, at regionens eget arkitektur- og driftsteam kunne videreføre designprincipperne.
+
+Resultat: Platformen kom stabilt i drift med markant færre fejl ved opdateringer og hurtigere fejlfinding på tværs af miljøerne.
+Teknologier i arkitekturen: Kubernetes, Terraform, AWS, Docker.
+
+Statslig styrelse under skatte- og afgiftsområdet (offentlig sektor)
+Periode: Januar 2018 til december 2019
+Rolle: Platformarkitekt
+
+Baggrund: Styrelsen igangsatte en etapevis modernisering af udvalgte beregnings- og indberetningstjenester for at opnå højere skalerbarhed i spidsbelastningsperioder omkring årsopgørelser og indberetningsfrister.
+
+Arkitekturarbejde og leverancer:
+- Tegnede målarkitekturen for skalerbare beregningstjenester i Kubernetes og fastlagde mønstre for isoleret afvikling og ressourcegrænser.
+- Designede den grundlæggende cloudinfrastruktur i AWS med fokus på netværksopdeling, logindsamling og kontrolleret adgang mellem zoner.
+- Fastlagde struktur og godkendelsesprincipper for infrastrukturændringer beskrevet i Terraform.
+- Specificerede standarder for pakning og fordeling af applikationer i Docker på tværs af leverandørteams.
+- Deltog i styregruppemøder ved faseovergange for at præsentere arkitektonisk modenhed og teknisk parathed før produktionssættelse.
+
+Resultat: De moderniserede tjenester håndterede spidsbelastningen ved årsindberetningen uden kapacitetsproblemer og med fuldt dokumenteret infrastrukturdesign.
+Teknologier i arkitekturen: Kubernetes, Terraform, AWS, Docker.
+
+Større dansk kommune (offentlig sektor)
+Periode: Januar 2016 til december 2017
+Rolle: It-arkitekt
+
+Baggrund: Kommunen ønskede at forenkle driften af sine borgerrettede selvbetjeningsløsninger og reducere afhængigheden af manuelle serveropsætninger.
+
+Arkitekturarbejde og leverancer:
+- Designede kommunens første samlede containerarkitektur med Docker og Kubernetes til selvbetjeningsløsninger og støttetjenester.
+- Fastlagde struktur for eksterne cloudmiljøer i AWS og udarbejdede de første standardmoduler i Terraform til automatiseret miljøopsætning.
+- Gennemførte tekniske afklaringsmøder med eksisterende applikationsleverandører for at tilpasse deres leverancer til containerdrift.
+- Udarbejdede beslutningsoplæg og arkitekturdiagrammer til kommunens arkitekturboard.
+
+Resultat: Kommunen reducerede tiden fra bestilling til klar testinstallation fra flere uger til få timer og fik et ensartet arkitekturgrundlag for nye løsninger.
+Teknologier i arkitekturen: Kubernetes, Terraform, AWS, Docker.
+
+Offentlig forsknings- og uddannelsesinstitution (offentlig sektor)
+Periode: Januar 2014 til december 2015
+Rolle: Infrastruktur- og løsningsarkitekt
+
+Baggrund: Institutionen havde brug for en fleksibel beregnings- og applikationsplatform til forskningsstøtte og studieadministrative tjenester, som kunne udvides efter behov.
+
+Arkitekturarbejde og leverancer:
+- Var arkitekt for etableringen af institutionens nye cloudmiljø i AWS med fokus på opdeling mellem forskningsprojekter og administrative systemer.
+- Designede kørselsmiljøer baseret på Docker og Kubernetes for at skabe ensartede vilkår på tværs af udviklings- og produktionsmiljøer.
+- Introducerede fra begyndelsen af 2015 infrastrukturdesign med Terraform for at erstatte manuelle miljøændringer med dokumenterede skabeloner.
+- Rådgav udviklingsteams om arkitekturvalg, skalerbarhed og overdragelse til drift.
+
+Resultat: Institutionen fik en samlet og veldokumenteret platformarkitektur, der understøttede hurtigere opstart af nye forskningsnære tjenester.
+Teknologier i arkitekturen: Kubernetes, AWS, Docker, Terraform (fra 2015).
+
+Statslig registermyndighed (offentlig sektor)
+Periode: Januar 2012 til december 2013
+Rolle: Teknisk arkitekt
+
+Baggrund: Myndigheden skulle omlægge en række interne register- og opslagstjenester til en mere modulær og sammenhængende driftsarkitektur med bedre udnyttelse af eksisterende kapacitet.
+
+Arkitekturarbejde og leverancer:
+- Designede de tidlige principper for containerbaseret tjenesteafvikling og orkestreringsmønstre med Kubernetes som central styringskomponent i myndighedens platform.
+- Udarbejdede arkitekturspecifikationer, komponentdiagrammer og retningslinjer for opdeling af større applikationer i mindre, selvstændige tjenester.
+- Evaluerede løsningsforslag fra eksterne konsulenter og sikrede overensstemmelse med myndighedens overordnede arkitekturrammer.
+- Samarbejdede tæt med driftsansvarlige om planlægning af overvågning, fejltolerance og opgraderingsvinduer.
+
+Resultat: Myndigheden fik et klart arkitektonisk fundament for den efterfølgende modernisering af sine registertjenester.
+Teknologier i arkitekturen: Kubernetes.
+
+UDDANNELSE OG CERTIFICERINGER
+
+2011: Cand.scient. i datalogi
+2009: Bachelor i datalogi
+
+TOGAF Certified
+SAFe Architect
+ITIL Foundation
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale, vant til teknisk dokumentation og internationale arkitekturdrøftelser).
+Sikkerhedsgodkendelse: Testkonsulent 174 har en gyldig sikkerhedsgodkendelse til arbejde i statslige og øvrige offentlige sikkerhedsklassificerede miljøer.

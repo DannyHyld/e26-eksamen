@@ -1,8 +1,119 @@
-Testkonsulent 159
-Testvej 159, 0000 Testby | +45 00 00 01 59 | konsulent159@example.com
+# Testkonsulent 159
 
-Testkonsulent 159 har arbejdet som dataingeniør i banksektoren i tretten år, fra 2013 til 2026. Gennem hele karrieren har arbejdet været forankret i daglig programmering, vedligeholdelse og fejlretning af bankens dataplatforme, så risikostyring, finansafdeling og kundevendte enheder har kunnet regne med rettidige og ensartede tal.
+Mail: konsulent159@example.com
+Telefon: +45 00 00 01 59
+Adresse: Testvej 159, 0000 Testby
+Status: Aktiv konsulent
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Helt fra begyndelsen i 2013 og frem til 2026 har dbt været en fast del af værktøjskassen, hvilket giver tretten års praktisk erfaring med at udvikle transformationsmodeller, opbygge test på datakvalitet og vedligeholde afhængigheder mellem datatabeller. Året efter, fra 2014 til 2026, kom Spark ind i opgaverne. Over de tolv år har Testkonsulent 159 programmeret og optimeret store datakørsler i Spark, der behandler daglige transaktionsmængder, samt fejlrettet flaskehalse ved måneds- og årsafslutninger. Fra 2016 til 2026, altså i ti år, har konsulenten samtidig udviklet og vedligeholdt datamodeller og rapporter i Power BI til både bankens ledelse og forretningsanalytikere.
+---
 
-Samarbejdet i banken har gennem årene foregået i tværfaglige Scrum teams sammen med produktejere, analytikere og driftsansvarlige. Konsulenten har taget kurser i Scrum, agil leverance og datastyring i finansielle virksomheder. Arbejdssprogene er dansk og engelsk i skrift og tale, og konsulenten er sikkerhedsgodkendt.
+## Kort om mig og hvordan jeg arbejder
+
+Jeg har arbejdet som dataingeniør og dataudvikler i banksektoren i 13 år, siden slutningen af 2013. Det har bragt mig forbi både store detailbanker, regionale sparekasser, realkreditmiljøer og nordiske erhvervsbanker. Fælles for alle steder har været det samme grundlæggende behov: data skal hænge sammen fra kildesystem til ledelsesrapport, tal må ikke afvige ved månedsafslutning, og datapipelines skal kunne køres igen uden at nogen skal sidde og redde dem manuelt kl. 06 om morgenen.
+
+Jeg foretrækker at arbejde tæt på selve koden og tæt på de mennesker, der faktisk skal bruge tallene bagefter. Det kan være kreditanalytikere, økonomipartnere, risikochefer eller folk i kundevendte enheder. Når der opstår uenighed om en definition af for eksempel udlånsbalance, kundelønsomhed eller afgang, sætter jeg mig gerne sammen med forretningen, kigger direkte i data og får regnereglerne skrevet rent ind i koden, så der kun findes én sandhed.
+
+I hverdagen er Testkonsulent 159 ukompliceret at samarbejde med. Jeg siger til i god tid, hvis datakvaliteten i et kildesystem halter, eller hvis en tidsplan ikke holder. Jeg er vant til høje krav til dokumentation, sporbarhed og kontrol i den finansielle sektor, og jeg afleverer ikke opgaver uden tests, klar struktur og en ordentlig overlevering til kundens eget hold.
+
+---
+
+## Erfaring og opgaver (nyeste først)
+
+### Større dansk detailbank (Bank)
+Efteråret 2024 til december 2026 (lidt over 2 år)
+Rolle: Senior dataingeniør
+
+Banken var midt i at rydde op i sine centrale datastrømme til privatkundeområdet, kreditopfølgning og månedlig finansiel styring. Flere ældre datamarts gav modstridende tal, hvilket skabte lange afstemningsrunder mellem økonomi og forretningsområderne.
+
+Det lavede jeg i hverdagen:
+Jeg skrev og omstrukturerede hele transformationslaget i dbt, så rådata fra konto-, kort- og udlånssystemer blev opbygget i tydelige, dokumenterede lag med automatiske datakvalitetstests på hver kørsel. Samtidig udviklede og optimerede jeg de tunge daglige indlæsnings- og sammenstillingsjob i Spark, hvor jeg fik skåret over halvdelen af kørselstiden af ved at fjerne overflødige gentagne gennemløb af historiske transaktioner. Oven på de rensede modeller byggede og vedligeholdt jeg centrale datamodeller og ledelsesrapporter i Power BI til kredit- og privatkundedirektionen. En fast del af min uge gik også med fejlretning på produktionskørsler, kodegennemgang for yngre udviklere og afstemning med økonomiafdelingen ved kvartalsafslutninger.
+
+Udbytte: Afstemningstiden ved månedsafslutning blev kortet ned med flere arbejdsdage, og bankens interne datahold overtog en samlet kodebase med fuld testdækning og ensartede navngivningsregler.
+
+---
+
+### Nordisk bankkoncern, erhverv og kapitalforvaltning (Bank)
+Slutningen af 2022 til efteråret 2024 (knap 2 år)
+Rolle: Dataingeniør
+
+Her trådte jeg ind i et tværnordisk datateam, der skulle samle rapporteringen på erhvervskunder, porteføljeudvikling og likviditetsnøgletal på tværs af flere lande. Udfordringen var store forskelle i lokale kildesystemer og hyppige brud i de natlige datakørsler.
+
+I projektet programmerede jeg nye datapipelines i Spark til daglig behandling af transaktions- og beholdningsdata fra de nordiske datterselskaber. Jeg kodede og vedligeholdt de fælles forretningsregler og beregningsmodeller i dbt, så porteføljeværdi, kundesegmenter og rentemarginaler blev beregnet ens på tværs af landegrænser. Derudover udviklede og fejlrettede jeg semantiske modeller og tilhørende rapporter i Power BI til både erhvervsrådgivere og koncernledelse. Jeg opsatte løbende kontroller for manglende kildedata og håndterede daglig fejlsøgning, når opstrømssystemer ændrede felter uden varsel.
+
+Resultatet blev en stabil fælles platform, hvor antallet af fejl i de natlige kørsler faldt markant, og hvor nye rapporter kunne bygges på eksisterende modeller i stedet for nye særudtræk.
+
+---
+
+### Dansk realkredit- og bankkoncern (Bank)
+Begyndelsen af 2021 til slutningen af 2022 (2 år)
+Rolle: Dataudvikler
+
+Koncernen igangsatte et større løft af sit datagrundlag til kreditrisiko, ejendomsvurderinger og myndighedsindberetning. Kravene til sporbarhed helt tilbage til rådata var stramme, og eksisterende batchkørsler ramte ofte loftet for natvinduet.
+
+Her kodede jeg skalerbare databehandlingsforløb i Spark, som samlede låne-, pant- og kundedata i én ensartet struktur med fuld historik. Jeg udviklede og testede en række nye datamodeller i dbt, herunder automatiske kontroller mod dubletter, manglende nøgler og uventede beløbsudsving. Parallelt vedligeholdt og udbyggede jeg opfølgningsdashboards i Power BI, som risikoteamet brugte i deres ugentlige porteføljegennemgange. Når interne revisorer bad om dokumentation af beregningskæder, hjalp jeg med at spore logikken direkte gennem vores modeller og rette de mindre uoverensstemmelser, der dukkede op.
+
+Ved afslutningen kørte alle risikokørsler stabilt inden for tidsrammen, og forretningen fik fuldt indblik i sammenhængen fra kildesystem til slutrapport.
+
+---
+
+### Regional dansk bank og sparekasse (Bank)
+2019 til begyndelsen af 2021 (2 år)
+Rolle: Dataingeniør
+
+Banken ønskede at gå væk fra spredte manuelle regneark i filialnettet og over til en centralt drevet dataplatform med dagligt opdaterede nøgletal for både privat- og erhvervsområdet.
+
+Jeg arbejdede tæt sammen med bankens to interne datafolk. Jeg byggede indlæsnings- og datarensningskørsler i Spark, som samlede data fra kundesystem, udlån og indlån hver nat. Derefter skrev jeg hele den logiske datamodel i dbt, så begreber som aktiv kunde, samlet forretningsomfang og rådgiverportefølje blev defineret ét sted. På toppen udviklede jeg interaktive rapporter i Power BI målrettet filialdirektører og kundechefer og rettede løbende fejl og ydeevneproblemer, efterhånden som brugerantallet voksede. Undervejs lavede jeg praktisk videndeling, så bankens faste medarbejdere selv kunne udbygge løsningen efter min fratrædelse.
+
+Løsningen erstattede snesevis af manuelle månedsudtræk og gav filialerne opdaterede tal hver morgen.
+
+---
+
+### Nordisk investerings- og erhvervsbank (Bank)
+Midten af 2016 til begyndelsen af 2019 (ca. 2,5 år)
+Rolle: Dataingeniør
+
+I denne ansættelse arbejdede jeg i et produktorienteret datateam med ansvar for data til handel, værdipapirer, gebyrindtægter og kundeopfølgning. Datamængderne voksede kraftigt, og forretningen efterspurgte hurtigere adgang til både detaljerede udtræk og overskuelige ledelsesvisninger.
+
+Jeg programmerede og vedligeholdt daglige batchjob i Spark til behandling af markeds-, handels- og beholdningsdata med fokus på høj gennemstrømning og stabil fejlhåndtering. Jeg skrev og udvidede transformationsmodeller i dbt for at samle data fra flere handelssystemer i ensartede tabeller til analyse og økonomi. Fra slutningen af 2016 tog jeg også del i at udvikle og vedligeholde koncernens første fælles rapporteringsløsninger i Power BI, hvor jeg byggede datamodeller, rettede afvigelser i talgrundlaget og optimerede opdateringstiderne.
+
+Holdet leverede en markant mere robust datakæde, og brugen af fælles selvbetjeningsrapporter bredte sig til flere forretningsområder i løbet af 2017 og 2018.
+
+---
+
+### Større dansk detailbank (Bank)
+Slutningen af 2014 til midten af 2016 (knap 2 år)
+Rolle: Dataplatformsudvikler
+
+Banken var i gang med at udskifte tunge, langsomme datakørsler omkring korttransaktioner, kundebevægelser og kampagneopfølgning for at kunne behandle større datamængder på kortere tid.
+
+Her var jeg med fra starten på at kode nye distribuerede databehandlingsjob i Spark og flytte tunge beregninger væk fra ældre afviklingsmiljøer. Samtidig skrev, fejlrettede og vedligeholdt jeg datamodeller og forretningsregler i dbt, så både marketing og økonomi kunne trække på et fælles og testet datagrundlag. Jeg brugte meget tid på fejlsøgning i datakvalitet, optimering af store sammenkoblinger og oprydning i forældede tabeller.
+
+Indsatsen halverede behandlingstiden på bankens daglige transaktionsdata og gjorde det muligt at få nye datakilder hurtigere ind i rapporteringen.
+
+---
+
+### Dansk privat- og erhvervsbank (Bank)
+December 2013 til slutningen af 2014 (1 år)
+Rolle: Dataudvikler
+
+Mit første større forløb i banksektoren handlede om at skabe orden og dokumentation i bankens interne datatransformationer til økonomi- og kundestyring.
+
+Jeg udviklede, strukturerede og vedligeholdt transformationskode i dbt til daglig opdatering af konto-, kunde- og produktdata. Jeg skrev datakvalitetstests for at fange manglende referenceværdier før levering til regnskabsafdelingen, fejlrettede eksisterende beregninger og dokumenterede sammenhængene mellem kildetabeller og rapporteringslag. Her lærte Testkonsulent 159 betydningen af stram revisionssporbarhed i finansielle data, en disciplin jeg har taget med ind i alle senere opgaver.
+
+Resultatet var færre manuelle rettelser ved månedsafslutning og en langt mere overskuelig datastruktur for det videre udviklingsarbejde.
+
+---
+
+## Uddannelse, kurser og metode
+
+* Cand.merc.(dat.), dansk handelshøjskole, afsluttet 2013
+* B.Sc. i erhvervsøkonomi og datalogi, afsluttet 2011
+* Certificeret Scrum Master og løbende praksis med agil leverance i bankteams (2017)
+* Kurser i datakvalitet, datamodellering og revisionssporbarhed i finansielle virksomheder (2015 og 2020)
+
+## Sprog og sikkerhed
+
+* **Dansk:** Modersmål, flydende i skrift og tale
+* **Engelsk:** Flydende i skrift og tale, vant til daglig kommunikation i nordiske og internationale bankteams
+* **Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse

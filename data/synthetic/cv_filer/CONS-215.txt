@@ -1,10 +1,93 @@
-Testkonsulent 215
-Mail: konsulent215@example.com | Telefon: +45 00 00 02 15 | Adresse: Testvej 215, 0000 Testby
+# Testkonsulent 215
 
-Testkonsulent 215 er en engageret og praktisk orienteret softwareudvikler med to års erhvervserfaring i detailhandlen fra 2024 til 2026. Efter en datalogisk uddannelse trådte vedkommende direkte ind i et mindre internt udviklingsteam hos en dansk detailkæde, hvor vejen fra idé til driftsat kode er kort.
+**E-mail:** konsulent215@example.com | **Telefon:** +45 00 00 02 15
+**Adresse:** Testvej 215, 0000 Testby
+**Rolle:** Udvikler i detailhandlen
+**Sprog:** Dansk
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-I hele den toårige periode fra 2024 til 2026 har arbejdet handlet om at opbygge og vedligeholde interne webtjenester til kampagnestyring, vareopslag og butikssupport. Her programmerede, udviklede og fejlrettede Testkonsulent 215 løbende moduler i Flask, så butikschefer og lagerpersonale fik et hurtigt redskab til daglige varebestillinger. Fordi teamet er lille, deltog vedkommende også fast i styregruppemøder med indkøbsdirektøren og produktledelsen for at præsentere tekniske løsningsforslag og status på leverancerne.
+## Profil
 
-Det seneste år, fra 2025 til 2026, blev ansvarsområdet udvidet med konkret kodning i Python til baggrundsjobs og lageropdateringer samt praktisk udvikling og vedligeholdelse af datastrukturer og forespørgsler i MySQL. Vedkommende skrev nye importscripts i Python, fejlrettede flaskehalse i MySQL under travle salgsperioder og gennemførte test i tæt samarbejde med forretningens superbrugere efter Scrum.
+Testkonsulent 215 er en struktureret og løsningsorienteret udvikler med to års praktisk erfaring fra detailbranchen. Arbejdet har fra starten været tæt på forretningens hverdag i både fysiske butikker og netbutikker, hvor hurtige fejlrettelser, overskuelig kode og stabile udgivelser betyder alt i travle salgsperioder.
 
-Testkonsulent 215 arbejder struktureret med dokumentation, kodereviews og agil leverance. Arbejdssproget er dansk, og konsulenten er sikkerhedsgodkendt.
+I et udviklingsteam bidrager Testkonsulent 215 med roligt overblik, grundig test af egne ændringer og en åben dialog med både andre udviklere og forretningsansvarlige. Når krav er uklare, eller fejl opstår tæt på en kampagnestart, undersøges problemet systematisk i koden og datagrundlaget frem for at gætte. Samtidig lægger Testkonsulent 215 vægt på at skrive læsbar og vedligeholdelsesvenlig kode, så andre på holdet nemt kan overtage og bygge videre på funktionerne.
+
+Den tekniske erfaring dækker to års dagligt udviklingsarbejde med Flask samt et års fokuseret arbejde med Python og MySQL, alt sammen udført for virksomheder i detailhandlen. Testkonsulent 215 har gyldig sikkerhedsgodkendelse.
+
+## Teknisk fokus
+
+* **Flask (2 år):** Udvikling, vedligeholdelse og fejlretning af webapplikationer, ruter, sidevisninger og interne forretningstjenester.
+* **Python (1 år):** Programmering af forretningslogik, databehandling, planlagte kørsler og enhedstest.
+* **MySQL (1 år):** Opbygning af tabeller, indekser, datamigreringer og fejlfinding på langsomme opslag.
+
+## Projekt- og ansættelseshistorik
+
+### Landsdækkende dagligvarekæde (Detailhandel)
+**Rolle:** Udvikler | **Periode:** Juli 2026 til december 2026
+
+**Forretningsmæssig baggrund:** Kæden ønskede et nyt internt værktøj til hurtigere opdatering af lokale kampagnepriser og vareinformation på tværs af butikkerne, da den tidligere manuelle proces gav fejl i prisskiltningen.
+
+**Udført arbejde i hverdagen:**
+* Udviklede nye funktioner og serviceendepunkter i Flask til indlæsning og godkendelse af kampagnepriser.
+* Skrev forretningslogik i Python til validering af prisregler, datogrænser og rabatkombinationer før udgivelse til butikkerne.
+* Programmerede og tilpassede tabeller, relationer og opslag i MySQL, så kædens indkøbere kunne søge hurtigt i hele varesortimentet.
+* Fejlrettede uoverensstemmelser mellem prislister og lagerstatus i tæt samarbejde med kædens driftsteam.
+* Vedligeholdt automatiserede test for centrale prisberegninger og deltog aktivt i faste kodegennemgange med teamets øvrige udviklere.
+
+**Resultat:** Værktøjet blev taget i daglig brug af indkøbsafdelingen, hvilket nedbragte antallet af forkerte kampagnepriser i butikkerne og sparede flere timers manuelt kontrolarbejde om ugen.
+
+**Anvendte teknologier:** Flask, Python, MySQL.
+
+### Dansk bolig- og møbelkæde (Detailhandel)
+**Rolle:** Udvikler | **Periode:** Januar 2026 til juni 2026
+
+**Forretningsmæssig baggrund:** Efter stigende salg af bestillingsvarer havde kæden brug for en mere præcis oversigt over leveringsdatoer og lagerbeholdninger på tværs af centrallager og lokale varehuse.
+
+**Udført arbejde i hverdagen:**
+* Programmerede et samlet opslags- og ordreoverblik i Flask rettet mod kundeservice og butikspersonale.
+* Skrev udtræks- og synkroniseringslogik i Python, der samlede lagerbevægelser fra centrallageret og opdaterede forventede afhentningstidspunkter.
+* Oprettede og optimerede databasestrukturer samt forespørgsler i MySQL for at fjerne ventetid ved samtidige opslag fra mange butikker.
+* Vedligeholdt eksisterende moduler i Flask og fejlrettede indmeldte brugerfejl i løbende ugentlige udgivelser.
+* Dokumenterede datamodeller og funktioner, så kædens faste udviklere nemt kunne overtage den videre drift efter projektets afslutning.
+
+**Resultat:** Kundeservice fik direkte adgang til opdaterede lager- og leveringsoplysninger i ét samlet skærmbillede, og svartiden over for kunderne blev mærkbart kortere.
+
+**Anvendte teknologier:** Flask, Python, MySQL.
+
+### Dansk sports- og fritidskæde (Detailhandel)
+**Rolle:** Udvikler | **Periode:** Juli 2025 til december 2025
+
+**Forretningsmæssig baggrund:** Kæden oplevede et stigende antal returneringer og ombytninger fra nethandlen og ønskede en enklere digital returportal for både kunder og lagermedarbejdere.
+
+**Udført arbejde i hverdagen:**
+* Udviklede nye sidevisninger, ruter og formularforløb i Flask til registrering af returpakker og ombytningsønsker.
+* Programmerede validering af ordrenumre og returårsager i Flask, så ugyldige registreringer blev fanget med det samme.
+* Fejlrettede fejl i eksisterende flask-baserede kundesider op til julehandlen og forbedrede fejlmeddelelserne over for brugerne.
+* Vedligeholdt og opryddede ældre moduler i Flask i samarbejde med en seniorudvikler på teamet.
+* Deltog i daglige tavlemøder og afprøvede nye funktioner sammen med lagermedarbejderne før produktionssætning.
+
+**Resultat:** Returportalen gik i drift inden julehandlen og gav lageret et mere overskueligt forløb ved modtagelse af returvarer.
+
+**Anvendte teknologier:** Flask.
+
+### Regional specialvarekæde (Detailhandel)
+**Rolle:** Udvikler | **Periode:** Januar 2025 til juni 2025
+
+**Forretningsmæssig baggrund:** En regional kæde af specialbutikker skulle opbygge et internt produktkatalog, så nye medarbejdere hurtigt kunne slå vareoplysninger, kampagner og butiksbeholdninger op.
+
+**Udført arbejde i hverdagen:**
+* Skrev og vedligeholdt de grundlæggende sider og søgevisninger i Flask til det interne produktkatalog.
+* Udviklede mindre administrationssider i Flask, hvor butikschefer kunne opdatere varebeskrivelser og sæsonnoter.
+* Fejlrettede visningsfejl og manglende inputtjek på baggrund af tilbagemeldinger fra pilotbutikkerne.
+* Deltog i testforløb og hjalp med at klargøre brugervejledning til overdragelse af løsningen til butiksnettet.
+
+**Resultat:** Produktkataloget blev rullet ud i samtlige kædens butikker og fungerede som fast opslagsværk for medarbejderne på gulvet.
+
+**Anvendte teknologier:** Flask.
+
+## Uddannelse, kurser og øvrige oplysninger
+
+* **Uddannelse:** Professionsbachelor i softwareudvikling, dansk erhvervsakademi, afsluttet 2024.
+* **Kurser og metoder:** Scrum Foundation samt internt kursus i testdrevet udvikling og agil leverance i teams.
+* **Sprog:** Dansk på modersmålsniveau i skrift og tale.
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse.

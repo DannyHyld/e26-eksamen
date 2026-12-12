@@ -1,15 +1,42 @@
-Testkonsulent 017
-konsulent017@example.com | +45 00 00 00 17 | Testvej 17, 0000 Testby
+CV: Testkonsulent 017
 
-Kort introduktion
-Testkonsulent 017 er it-projektleder med fire års erfaring i den offentlige sektor siden 2022. Konsulenten arbejder struktureret med tidsplaner, risikolog, budgetopfølgning og tæt dialog med både styregrupper og leveranceteams.
+Kontaktoplysninger
+Navn: Testkonsulent 017
+Mail: konsulent017@example.com
+Telefon: +45 00 00 00 17
+Adresse: Testvej 17, 0000 Testby
+Sprog: Dansk (modersmål)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-Projektoversigt i den offentlige sektor
-* 2022 til 2026 (4 år), Offentligt analyseprogram: Ledte leveranceforløb og havde budgetansvar for projekter, hvor udviklere byggede datakomponenter i Python. Testkonsulent 017 styrede sprintplanlægning, interessenthåndtering og leverandøraftaler.
-* 2023 til 2026 (3 år), Styringsinformation til ledelsen: Var ansvarlig for planlægning, kravafklaring og udrulning af ledelsesrapportering i Power BI på tværs af flere offentlige enheder. Koordinerede test og undervisning med forretningsbrugere.
-* 2024 til 2026 (2 år), Datamodelleringsinitiativ: Styrede og koordinerede et delprojekt om etablering af fælles datatransformationer i dbt, med særligt fokus på dokumentation, governance og overdragelse til den faste driftsorganisation.
+Nøglefakta
+Erfaring: 4 år som projektleder i den offentlige sektor (december 2022 til december 2026).
+Teknologisk ledelseserfaring: Python (4 år), Power BI (3 år) og dbt (2 år).
 
-Metode, sprog og sikkerhed
-Uddannet cand.scient.adm. og certificeret i PRINCE2 Foundation samt Scrum. Er vant til at kombinere klassisk offentlig projektstyring med agil leverance i tværgående teams.
-Arbejdssprog: Dansk (flydende i skrift og tale).
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Faglig og personlig profil
+Testkonsulent 017 er projektleder med fire års fokuseret erfaring fra statslige, regionale og kommunale organisationer. Arbejdet har gennem hele perioden handlet om at lede dataprojekter, hvor forretningens behov for valide tal, tilsyn og sagsstyring skal omsættes til stabile leverancer uden at drukne i projektadministration.
+
+I samarbejdet er Testkonsulent 017 kendt for at stille de enkle, nødvendige spørgsmål tidligt i forløbet: Hvem skal bruge løsningen, hvilke beslutninger skal den understøtte, og hvem ejer datakvaliteten bagefter? Den tilgang skaber ro i teams, hvor fagspecialister, kontorchefer og tekniske udviklere ofte taler forbi hinanden. I perioder med stramme politiske eller lovbestemte tidsfrister fastholder konsulenten en klar prioritering, så de vigtigste leverancer kommer sikkert i mål, og afvigelser håndteres åbent i styregruppen.
+
+Testkonsulent 017 styrer projektplaner, økonomi, interessenter og risici med en praktisk og samarbejdsorienteret stil. Der er særlig erfaring med at lede teams, der arbejder med databehandling i Python, datatransformation i dbt og ledelsesinformation i Power BI, og med at bygge bro mellem datateams og offentlige fagkontorer.
+
+Projekt- og ansættelseshistorik
+
+Siden januar 2025 til december 2026: Projektleder, statslig styrelse (Offentlig sektor)
+Hos en større statslig styrelse har Testkonsulent 017 i to år ledet et moderniseringsprojekt for styrelsens datagrundlag og ledelsesinformation på tilsynsområdet. Baggrunden var, at styrelsen havde brug for hurtigere opfølgning på sagsbehandlingstider og mere ensartede nøgletal på tværs af fire fagkontorer. I hverdagen har konsulenten ledet et tværfagligt team på fem medarbejdere og koordineret krav, prioritering og leverancer med kontorchefer og fageksperter. Konsulenten har haft ansvaret for projektplan, budgetopfølgning, styregruppemateriale og håndtering af afhængigheder til øvrige projekter i styrelsen. Leverancerne har omfattet opbygning af datatransformationer i dbt, automatiserede datakørsler i Python og nye ledelsesrapporter i Power BI. Undervejs har konsulenten planlagt brugeraccepttest med sagsbehandlere, koordineret kvalitetssikring af datadefinitioner og sikret en glidende overdragelse til styrelsens driftsenhed. Projektet har givet ledelsen adgang til ugentlige, kvalitetssikrede nøgletal og reduceret det manuelle oprydningsarbejde i fagkontorerne betydeligt.
+Anvendte teknologier i projektet: dbt, Python, Power BI.
+
+Fra januar 2024 til december 2024: Projektleder, kommunalt it-fællesskab (Offentlig sektor)
+I et års ansættelse som projektleder for et kommunalt it-fællesskab styrede konsulenten et tværkommunalt analyse- og rapporteringsprojekt på social- og beskæftigelsesområdet. Flere medlemskommuner efterspurgte et fælles overblik over indsatsforløb og udgiftsudvikling, så økonomistyringen kunne blive mere præcis. Konsulenten var ansvarlig for at samle krav fra seks kommuners fag- og økonomichefer, udarbejde fælles scope-afgrænsning og styre leveranceplanen måned for måned. I det daglige ledte konsulenten leveranceteamet gennem faste sprintplanlægninger, koordinerede datamodellering og klargøring med Python og fulgte tæt op på opbygningen af brugervenlige rapporter i Power BI. Derudover stod konsulenten for risikostyring, interessentkommunikation og afvikling af undervisningsdage for kommunernes analytikere. Ved projektets afslutning blev løsningen overdraget til fællesskabets faste vedligeholdelsesteam med fuld dokumentation og en fælles styringsmodel for fremtidige ændringsønsker.
+Anvendte teknologier i projektet: Python, Power BI.
+
+December 2022 til december 2023: Projektleder, regional forvaltning (Offentlig sektor)
+I sit første år som projektleder i en regional forvaltning ledte konsulenten et projekt om automatiseret dataindsamling og kvalitetskontrol af indberetninger fra lokale enheder. Baggrunden var et højt antal fejl i manuelle indberetninger, som skabte flaskehalse ved kvartalsvise opgørelser. Konsulenten stod for udarbejdelse af projektgrundlag, tidsplan og gevinstrealiseringsplan samt den løbende koordinering mellem forvaltningens sagsbehandlere og det tekniske team. I hverdagen styrede konsulenten leverancerne omkring databehandling og automatiske kontrolkørsler i Python, faciliterede ugentlige statusmøder og fjernede forhindringer i dataleverancerne fra de lokale enheder. Konsulenten havde også ansvaret for testkoordinering og løbende opfølgning over for afdelingschefen. Projektet blev afleveret til tiden og reducerede antallet af fejlbehæftede indberetninger markant allerede i første kvartal efter idriftsættelse.
+Anvendte teknologier i projektet: Python.
+
+Uddannelse, kurser og certificeringer
+Cand.scient.adm. fra dansk universitet med fokus på offentlig forvaltning, styring og datagrundlag.
+Bachelor i offentlig administration.
+Certificeringer og efteruddannelse: PRINCE2 Foundation, Scrum Master samt kurser i offentlig projektstyring, gevinstrealisering og facilitering af workshops.
+
+Sprog og sikkerhedsgodkendelse
+Dansk beherskes på modersmålsniveau i både skrift og tale. Testkonsulent 017 er ikke sikkerhedsgodkendt.

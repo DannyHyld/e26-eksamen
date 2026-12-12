@@ -1,16 +1,107 @@
+CURRICULUM VITAE
+
 Testkonsulent 090
-konsulent090@example.com | +45 00 00 00 90 | Testvej 90, 0000 Testby
+E-mail: konsulent090@example.com
+Telefon: +45 00 00 00 90
+Adresse: Testvej 90, 0000 Testby
+Status: Aktiv
+Sprog: Dansk
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-BAGGRUND
-Projektleder med otte års erfaring fra banksektoren fra 2018 til 2026. Testkonsulent 090 har specialiseret sig i at lede forretningskritiske projekter i finansielle institutioner, hvor krav fra tilsyn, sikkerhed og drift skal balanceres mod stramme tidsplaner og faste budgetter.
+Ledelses- og konsulentprofil
+Jeg er it-projektleder med 8 års dokumenteret erfaring fra bank- og finanssektoren, hvor jeg har stået i spidsen for forretningskritiske leverancer i danske detailbanker, erhvervsbanker, realkreditinstitutter og bankcentraler. Mit fokus ligger på at få komplekse projekter sikkert fra beslutning til stabil produktion, særligt når lovkrav, stramme tidsfrister og tunge kernebankssystemer skal spille sammen.
 
-LEDELSESOPGAVER I BANKSEKTOREN
-* Moderne transaktions- og kernebankprogram (2022 til 2026): Ledte et fireårigt opgraderings- og stabiliseringsprogram omkring CICS og COBOL. Havde fuldt budgetansvar, koordinerede fire udviklingsteams og rapporterede månedligt til bankens styregruppe.
-* Datamigrering og myndighedsrapportering (2020 til 2024): Styrede gennem fire år leverancer på DB2 med fokus på risikostyring, testplaner, leverandøropfølgning og godkendelse fra compliance og revision.
-* Batchoptimering og driftsplanlægning (2022 til 2024): Var ansvarlig for et toårigt initiativ omkring JCL, hvor Testkonsulent 090 koordinerede omlægning af natkørsler sammen med driftsafdelingen og sikrede gnidningsfri overdragelse uden nedetid.
-* Tværgående bankprojekter (2018 til 2020): Ledte mindre forretnings- og complianceprojekter, udarbejdede beslutningsoplæg og etablerede faste styringsmodeller.
+Som projektleder er Testkonsulent 090 kendetegnet ved roligt overblik, tydelig ansvarsfordeling og en direkte, ordentlig kommunikation. Jeg taler lige ubesværet med direktion, forretningsejere, risikochefer og tekniske specialister. Når et projekt rammes af uforudsete afhængigheder eller uenighed mellem leverandører og interne enheder, skærer jeg igennem med klare beslutningsoplæg, realistiske planer og opfølgning på de kritiske stier. Jeg lægger vægt på, at overdragelsen til drift og forretning tænkes ind fra projektets første uge, ikke først aftenen før idriftsættelse.
 
-METODER OG FORMELLE KRAV
-Certificeret i PRINCE2, SAFe og ITIL. Uddannet cand.merc.
-Sprog: Dansk på modersmålsniveau.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Centrale ansvarsområder og erfaringsoversigt
+Rolle: Projektleder og it-projektleder i banksektoren gennem 8 år (december 2018 til december 2026).
+Teknisk leveranceerfaring som projektleder:
+- Ledte projekter og leveranceteams på COBOL: 4 år
+- Ledte projekter og leveranceteams på CICS: 4 år
+- Ledte projekter og leveranceteams på DB2: 4 år
+- Ledte projekter og leveranceteams på JCL: 2 år
+Metoder og styring: Budget- og leverandørstyring, styregrupperapportering, risikohåndtering, test- og idriftsættelsesledelse samt organisatorisk forankring i banksektoren.
+
+Kronologisk projekt- og ansættelseshistorik
+
+Større dansk detailbank (banksektoren)
+Periode: December 2024 til december 2026
+Rolle: Senior it-projektleder
+Forretningsmæssig baggrund: Detailbanken gennemførte et større fornyelses- og risikominimeringsprogram i sin kernebank for at sikre højere stabilitet i kort- og betalingsafviklingen samt overholde skærpede myndighedskrav til dokumentation og sporbarhed.
+Ansvar og udførte opgaver:
+- Ledte et tværfagligt projekt på 18 deltagere fordelt på forretningsanalytikere, testere, driftsspecialister og kernebanksudviklere.
+- Var ansvarlig for planlægning, fremdrift og koordinering af ændringer i bankens centrale løsninger bygget på COBOL, CICS og DB2.
+- Havde budgetansvar for en samlet ramme på tværs af interne timer og eksterne specialister samt månedlig rapportering til programstyregruppen.
+- Styrede afhængigheder mod bankens øvrige kvartalsvise udgivelser, så fejlrettelser og nye funktioner ikke kolliderede i testmiljøerne.
+- Koordinerede brugeraccepttest, beredskabsplaner og generalprøver forud for tre større produktionssætninger.
+- Sikrede systematisk risikostyring og hurtig eskalering af leverandørflaskehalse til it-ledelsen.
+Resultat og overdragelse: Alle tre deludgivelser blev gennemført til tiden og inden for det aftalte budget uden driftsafbrydelser for bankens kunder. Driftsansvar, overvågningsrutiner og dokumentation blev overdraget planmæssigt til linjeorganisationen.
+Teknologier i projektets leverancer: COBOL, CICS, DB2.
+
+Dansk bankcentral for mellemstore pengeinstitutter (banksektoren)
+Periode: December 2023 til november 2024
+Rolle: It-projektleder
+Forretningsmæssig baggrund: Bankcentralen skulle gennemføre en række lovpligtige ændringer i betalings- og kontorapporteringen med en ufravigelig myndighedsfrist for samtlige tilsluttede danske pengeinstitutter.
+Ansvar og udførte opgaver:
+- Var ansvarlig for hele leveranceforløbet fra afklaring af myndighedskrav til idriftsættelse hos pengeinstitutterne.
+- Ledte samarbejdet mellem tre tekniske teams med ansvar for tilpasninger i COBOL, transaktionsafvikling i CICS og natlige afviklingskæder i JCL.
+- Koordinerede testforløb og godkendelser på tværs af repræsentanter fra medlemsbankerne, så både forretning og drift kunne skrive under før frigivelse.
+- Styrede projektets tidsplan, bemanding og budget og holdt ugentlige statusmøder med både tekniske ledere og forretningsansvarlige.
+- Etablerede en stram fejlhåndteringsproces i de sidste seks uger før idriftsættelse, så kritiske fejl blev prioriteret fra dag til dag.
+Resultat og overdragelse: Leverancen gik i produktion før myndighedsfristen uden afvigelser i den første natkørsel. Bankcentralens driftsorganisation overtog løsningen med fuld driftsdokumentation og opdaterede fejlhåndteringsprocedurer.
+Teknologier i projektets leverancer: COBOL, CICS, JCL.
+
+Landsdækkende dansk erhvervsbank (banksektoren)
+Periode: December 2022 til november 2023
+Rolle: Projektleder
+Forretningsmæssig baggrund: Erhvervsbanken oplevede gentagne forsinkelser i sine natlige afstemninger og ledelsesrapporter på erhvervsudlån, hvilket skabte merarbejde i økonomi- og risikoafdelingen hver morgen.
+Ansvar og udførte opgaver:
+- Ledte et målrettet stabiliserings- og oprydningsprojekt på tværs af økonomi, it-drift og eksterne driftsleverandører.
+- Styrede prioriteringen og afviklingen af tekniske forbedringspakker i bankens batchkørsler baseret på JCL samt databaselaget i DB2.
+- Havde budgetansvar for projektets eksterne konsulentforbrug og forhandlede leveranceaftaler med driftsleverandøren.
+- Koordinerede testkørsler med realistiske datamængder, så forbedringer blev målt og dokumenteret inden produktionssætning.
+- Rapporterede månedligt til bankens drifts- og risikokomité om fremdrift, kørselstider og resterende driftsrisici.
+Resultat og overdragelse: Morgenens rapporteringsgrundlag var derefter klar til tiden med en stabil margen, og antallet af manuelle genkørsler blev reduceret markant. Løbende opfølgning blev forankret i bankens faste driftsgruppe.
+Teknologier i projektets leverancer: DB2, JCL.
+
+Dansk realkreditinstitut (banksektoren)
+Periode: December 2021 til november 2022
+Rolle: It-projektleder
+Forretningsmæssig baggrund: Instituttet lancerede tilpassede vilkår og omlægningsmuligheder for låntagere og skulle opdatere sine centrale beregnings- og stamdatasystemer inden næste termin.
+Ansvar og udførte opgaver:
+- Var ansvarlig for projektplan, risikolog og koordinering mellem produktudvikling, jura, rådgivere og it-leveranceteam.
+- Ledte arbejdet omkring kravnedbrydning, estimering og leveranceopfølgning på ændringer i COBOL, CICS og DB2.
+- Styrede den samlede teststrategi, herunder afstemning af beregningseksempler sammen med produkt- og økonomiafdelingen.
+- Koordinerede udrulningsplanen og kommunikationsmaterialet til rådgivere og kundeservice forud for lanceringen.
+- Sikrede, at ændringsgodkendelser og revisionsdokumentation opfyldte instituttets interne kontrolkrav.
+Resultat og overdragelse: De nye lånevilkår blev sat i drift rettidigt inden terminsfristen uden beregningsfejl, og Testkonsulent 090 afsluttede projektet med en formel evaluering og overdragelse til forvaltningsteamet.
+Teknologier i projektets leverancer: COBOL, CICS, DB2.
+
+Regionalt pengeinstitut og sparekasse (banksektoren)
+Periode: I tre år fra december 2018 til november 2021
+Rolle: Projektleder
+Forretningsmæssig baggrund: Efter en sammenlægning af to regionale pengeinstitutter skulle forretningsgange, leverandøraftaler, sagsbehandling og it-understøttelse samles i en fælles og mere effektiv driftsmodel.
+Ansvar og udførte opgaver:
+- Ledte flere sammenhængende delprojekter inden for sammenlægning af interne processer, leverandørstyring og udrulning af fælles arbejdsgange i filialnet og hovedsæde.
+- Var ansvarlig for projektplaner, milepæle og interessenthåndtering på tværs af direktion, afdelingsledere og udvalgte superbrugere.
+- Havde budgetansvar for de tildelte delprojekter og fulgte op på både eksterne leverandører og internt tidsforbrug.
+- Koordinerede brugertræning, testforløb og løbende fejlopfølgning i overgangsperioden efter sammenlægningen.
+- Styrede etableringen af en fælles drifts- og supportstruktur, så henvendelser fra medarbejdere blev løst hurtigere og mere ensartet.
+Resultat og overdragelse: Sammenlægningens organisatoriske og driftsmæssige mål blev indfriet planmæssigt, og den nye driftsmodel blev overdraget til den faste ledelse med klare ansvarsområder og opfølgningsmål.
+
+Uddannelse, certificeringer og formelle forhold
+
+Uddannelse
+- Cand.merc. med speciale i projekt- og forandringsledelse, dansk handelshøjskole, 2015.
+
+Certificeringer og kurser
+- PRINCE2 Practitioner i projektledelse og styregruppearbejde.
+- SAFe Agilist i koordinering af større leverancetog og afhængigheder.
+- Scrum Master certificering i agil projektstyring.
+- ITIL Foundation inden for it-driftsstyring og ændringskontrol.
+
+Sprog
+- Dansk: modersmål, fuld beherskelse i skrift og tale.
+
+Sikkerhedsgodkendelse
+- Indehaver af gyldig sikkerhedsgodkendelse til følsomme opgaver i finanssektoren.

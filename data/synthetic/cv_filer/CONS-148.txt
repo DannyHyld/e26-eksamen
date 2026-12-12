@@ -1,16 +1,97 @@
-Testkonsulent 148
-Testvej 148, 0000 Testby
-konsulent148@example.com
-+45 00 00 01 48
+TESTKONSULENT 148
+It-projektleder | Offentlig sektor og energisektoren
 
-Testkonsulent 148 er en rolig og struktureret projektleder med ni års erfaring fra den offentlige sektor og to års tidligere erfaring fra energisektoren. I begge brancher har rollen handlet om at lede teams, holde styr på økonomi og tidsplaner samt skabe overblik for styregrupper og fagchefer.
+Kontakt: konsulent148@example.com | +45 00 00 01 48 | Testvej 148, 0000 Testby
+Aktuel status: Inaktiv (pt. ikke tilgængelig for nye konsulentopgaver)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
+Sprog: Dansk (modersmål)
 
-Udvalgte opdrag:
-* Offentlig infrastrukturplatform (2021 til 2026): Ledte i fem år to sammenhængende spor, hvor eksterne og interne specialister arbejdede med Kubernetes og Terraform. Konsulenten var ansvarlig for tidsplan, risikostyring og løbende afklaring med driftsledelsen.
-* Offentligt skyprogram (2022 til 2026): Styrede gennem fire år flytningen af centrale fagsystemer til Azure, herunder leverandørkoordinering, budgetopfølgning og overdragelse til drift efter ITIL.
-* Containerisering i statslig myndighed (2024 til 2026): Koordinerede et toårigt forløb omkring indførelse af Docker i udviklingsafdelingen med fokus på forandringsledelse, bemanding og milepæle.
-* Tværgående offentlige digitaliseringsprojekter (2017 til 2021): Havde projektledelsesansvar for udbud, kravspecifikation og implementering i tæt dialog med sagsbehandlere og ledelse.
-* Kundesystem i energiselskab (2015 til 2017): Før skiftet til det offentlige styrede Testkonsulent 148 i to år et leveranceprojekt i energisektoren baseret på .NET, hvor ansvaret omfattede økonomi, fremdrift og godkendelse af leverancer.
+PROFIL
+Testkonsulent 148 er en struktureret og forretningsorienteret it-projektleder med 11 års samlet erfaring, fordelt på 9 år i den offentlige sektor og 2 år i energisektoren. Fokus i samtlige opgaver har været sikker leverance af komplekse infrastruktur-, platform- og applikationsprojekter med tydelig styring af tidsplan, økonomi, risici og leverandører.
 
-Metoder, sprog og sikkerhed:
-Uddannet i PRINCE2 og SAFe. Arbejdssprog er udelukkende dansk. Ikke sikkerhedsgodkendt.
+Samarbejdsformen er pragmatisk og tillidsskabende. I projekter med mange politiske, driftsmæssige og tekniske hensyn sørger konsulenten for, at beslutningsgrundlag til styregrupper er skarpe og ærlige, så problemer løses tidligt frem for at blive skubbet frem mod idriftsættelse. Tekniske specialister får arbejdsro og klare rammer, mens forretningen får realistiske forventninger til leverancer, overdragelse og gevinstrealisering. Når et forløb kommer under pres på grund af lovfrister eller forsinkelser hos underleverandører, træder Testkonsulent 148 tydeligt i karakter med stram prioritering, hyppig risikostyring og fast opfølgning på tværs af teams.
+
+NØGLEKOMPETENCER OG ERFARINGSRAMME
+Rolle: It-projektleder (9 år i den offentlige sektor fra 2017 til 2026 samt 2 år i energisektoren fra 2015 til 2017)
+Teknologier i ledede projekter: Kubernetes (5 år), Terraform (5 år), Azure (4 år), Docker (2 år) i den offentlige sektor samt .NET (2 år) i energisektoren
+Styring og metoder: Budgetansvar, leverandørstyring, styregrupperapportering, risikohåndtering, udbudsopfølgning og overdragelse til drift
+
+KUNDEPROJEKTER OG ANSÆTTELSER
+
+Statslig digitaliseringsmyndighed (offentlig sektor) | 2024 til 2026
+Rolle: Senior it-projektleder
+Forretningsmæssig baggrund: Myndigheden skulle modernisere en central fællesoffentlig driftsplatform og flytte en række kritiske borger- og virksomhedstjenester over på en ny container- og skybaseret platform med stramme krav til oppetid og gennemsigtighed i driftsomkostningerne.
+Gennemførte opgaver:
+- Ledte et tværfagligt leveranceteam på 16 medarbejdere fordelt på driftsfolk, arkitekter og eksterne leverandører gennem analyse, opbygning og udrulning.
+- Havde budgetansvar for et tocifret millionbeløb, udarbejdede månedlige prognoser og sikrede løbende godkendelse af ændringsanmodninger i styregruppen.
+- Koordinerede afhængigheder mellem platformteamet og otte modtagende fagsystemer, der skulle pakkes og flyttes over på Azure, Kubernetes, Docker og Terraform.
+- Styrede overgangen til produktion med faste beslutningsporte, beredskabsplaner og formelle accepttests sammen med myndighedens driftsorganisation.
+- Etablerede en stram risikolog og afholdt ugentlige afklaringsmøder med både ledelsen og nøgleleverandører for at fjerne blokeringer før idriftsættelse.
+Resultat og overdragelse: Alle prioriterede tjenester blev flyttet inden for den vedtagne ramme og uden uplanlagt nedetid for borgerne. Driftsansvaret blev overdraget til den faste organisation med opdaterede driftsaftaler.
+Teknologier i projektet: Kubernetes, Azure, Docker, Terraform
+
+Tværkommunalt it-fællesskab (offentlig sektor) | 2022 til 2024
+Rolle: Projektleder
+Forretningsmæssig baggrund: Et fællesskab bestående af mere end ti danske kommuner besluttede at etablere en fælles drifts- og udrulningsplatform for at nedbringe driftsomkostninger og ensarte håndteringen af kommunale fagsystemer.
+Gennemførte opgaver:
+- Var ansvarlig for den samlede projektplan, milepælsstyring og rapportering til en styregruppe med it-chefer fra medlemskommunerne.
+- Styrede anskaffelse, onboarding og løbende leveranceopfølgning mod to eksterne infrastrukturleverandører.
+- Koordinerede opbygningen af miljøer i Azure, opsætningen af Kubernetes og den standardiserede infrastrukturstyring med Terraform i tæt samarbejde med teknisk lead.
+- Ledte afklaring af driftsmodel, servicemål og omkostningsfordeling mellem kommunerne før fuld ibrugtagning.
+- Havde budgetansvar og styrede afvigelser gennem tidlig omprioritering mellem delprojekter.
+Resultat og overdragelse: Platformen blev sat i drift til tiden og inden for budget, og de første syv kommunale løsninger blev migreret med dokumenteret besparelse på driftsarbejdet.
+Teknologier i projektet: Kubernetes, Azure, Terraform
+
+Regional it- og driftsorganisation (offentlig sektor) | 2021 til 2022
+Rolle: Teknisk projektleder
+Forretningsmæssig baggrund: Regionen ønskede at automatisere oprettelsen af test- og produktionsmiljøer for at forkorte leveringstiden fra bestilling til klarmelding for interne udviklingsteams.
+Gennemførte opgaver:
+- Ledte projektet fra opstart til driftsoverdragelse med ansvar for tidsplan, ressourceallokering og kvalitetssikring af leverancer.
+- Koordinerede arbejdet mellem interne driftsafdelinger og eksterne konsulenter omkring indførelse af Kubernetes og Terraform som fælles fundament.
+- Styrede interessenthåndtering på tværs af sikkerhed, netværksdrift og applikationsejere for at fjerne organisatoriske flaskehalse.
+- Var ansvarlig for pilotafprøvning, opsamling af driftskrav og formel godkendelse af overdragelseskriterier.
+Resultat og overdragelse: Gennemløbstiden for klargøring af nye miljøer blev reduceret fra flere uger til få dage, og projektet blev overdraget til regionens faste platformteam.
+Teknologier i projektet: Kubernetes, Terraform
+
+Statslig styrelse inden for erhverv og forvaltning (offentlig sektor) | 2019 til 2021
+Rolle: Projektleder
+Forretningsmæssig baggrund: Styrelsen skulle gennemføre en større opgradering og organisatorisk forankring af sine centrale sagsbehandlings- og tilskudsprocesser for at leve op til nye politiske krav om kortere sagsbehandlingstider.
+Gennemførte opgaver:
+- Var ansvarlig for planlægning, økonomistyring og månedlig statusrapportering til direktion og styregruppe.
+- Ledte samarbejdet mellem forretningskonsulenter, jurister, driftsansvarlige og hovedleverandør gennem kravspecifikation, test og udrulning.
+- Styrede brugeraccepttest med over 40 deltagere fra forvaltningen og koordinerede fejlprioritering frem mod lancering.
+- Koordinerede uddannelse af superbrugere og udarbejdelse af forankringsplan, så nye arbejdsgange blev taget i brug fra dag ét.
+Resultat og overdragelse: Løsningen blev idriftsat til den lovbestemte skæringsdato med høj brugertilfredshed og en fuldt bemandet intern supportfunktion.
+
+Større dansk kommune (offentlig sektor) | 2017 til 2019
+Rolle: Projektleder
+Forretningsmæssig baggrund: Kommunen gennemførte et flerårigt program for forenkling af borgerrettede selvbetjeningsforløb og bedre sammenhæng mellem borgerservice og bagvedliggende forvaltninger.
+Gennemførte opgaver:
+- Ledte tre sammenhængende delprojekter med fokus på tidsplan, gevinstopfølgning og tæt inddragelse af chefer i forvaltningerne.
+- Havde budgetansvar for konsulenttimer og eksterne leverancer samt ansvaret for opfølgning på aftalte leverancemilepæle.
+- Styrede forandringsledelse, kommunikation til medarbejdere og planlægning af pilotdrift i udvalgte afdelinger.
+- Koordinerede overdragelse til kommunens interne applikationsforvaltning med klare snitflader for drift og videreudvikling.
+Resultat og overdragelse: Antallet af manuelle papirgange og dobbeltindtastninger faldt betydeligt, og modellen for brugerinddragelse blev efterfølgende brugt i kommunens øvrige digitaliseringsprojekter.
+
+Regionalt energiselskab (energisektoren) | 2015 til 2017
+Rolle: Projektleder for applikationsleverancer
+Forretningsmæssig baggrund: Energiselskabet skulle udskifte et ældre kunde- og afregningssystem samt modernisere sine selvbetjeningsfunktioner for både privat- og erhvervskunder under nye markedsregler.
+Gennemførte opgaver:
+- Ledte et udviklings- og implementeringsteam, der byggede de nye forretningsapplikationer baseret på .NET.
+- Var ansvarlig for projektplan, risikostyring og løbende koordinering mellem forretningsafdelinger, kundeservice og it-afdeling.
+- Styrede samarbejdet med en ekstern udviklingsleverandør, herunder leverancegodkendelse, fejlopfølgning og kontraktopfølgning.
+- Havde budgetansvar for projektets delramme og rapporterede hver anden uge til selskabets ledelse om fremdrift og afhængigheder.
+- Koordinerede datamigrering, generalprøve og idriftsættelse hen over en planlagt weekendomlægning.
+Resultat og overdragelse: De nye kundeløsninger i .NET gik i drift uden afbrydelser i afregningen, og Testkonsulent 148 gennemførte en struktureret overdragelse til selskabets faste forvaltningsteam.
+Teknologier i projektet: .NET
+
+UDDANNELSE OG CERTIFICERINGER
+2010 til 2015: Cand.merc. i projektledelse og forretningsudvikling, Dansk handelshøjskole
+2022: SAFe-certificering med fokus på programkoordinering i større organisationer
+2018: PRINCE2 Practitioner
+2016: Scrum Master-kursus og praktisk anvendelse af agil leverance i offentlige projekter
+
+PRAKTISKE OPLYSNINGER
+Sprog: Dansk (modersmål).
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Tilgængelighed: Konsulenten står aktuelt som inaktiv og tager ikke nye opgaver ind på nuværende tidspunkt.

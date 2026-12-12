@@ -1,19 +1,114 @@
+CURRICULUM VITAE
 Testkonsulent 254
-konsulent254@example.com | +45 00 00 02 54 | Testvej 254, 0000 Testby
 
-Erfaring
-* Ni års erfaring som softwareudvikler i banksektoren fra 2017 til 2026.
-* Python: 8 års udviklingserfaring (2018 til 2026).
-* Java: 7 års udviklingserfaring (2019 til 2026).
-* .NET: 7 års udviklingserfaring (2019 til 2026).
+KONTAKTOPLYSNINGER
+Navn: Testkonsulent 254
+E-mail: konsulent254@example.com
+Telefon: +45 00 00 02 54
+Adresse: Testvej 254, 0000 Testby
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Projekter i banksektoren
-* Betalings- og afregningsløsninger (2019 til 2026): Testkonsulent 254 udviklede, vedligeholdt og fejlrettede forretningskritiske komponenter i Java og .NET for en større bank. Arbejdet indebar tæt samarbejde med produktejere, kodegennemgang og løbende fejlretning i produktionsnære miljøer.
-* Risiko- og beregningsværktøjer (2018 til 2026): Programmerede gennem otte år automatiserede beregningsmoduler, valideringsscripts og interne værktøjer i Python, som understøtter bankens risikorapportering og daglige kontroller.
-* Kundevendte bankfunktioner (2017 til 2019): Indledte karrieren i bankbranchen med vedligeholdelse, fejlretning og udvikling af interne bankmoduler i tæt samspil med forretningens fagspecialister.
+FAGLIG OG PERSONLIG PROFIL
+Testkonsulent 254 er en erfaren softwareudvikler med 9 års sammenhængende erfaring fra banksektoren. Arbejdet har hele vejen igennem været forankret i praktisk programmering, videreudvikling, vedligeholdelse og fejlretning af forretningskritiske bankløsninger. Konsulenten trives bedst helt tæt på koden og lægger vægt på gennemskuelige løsninger, høj testdækning og stabil drift i regulerede finansielle miljøer.
 
-Kurser og praktisk info
-* Metoder: Scrum, agil leverance og systematisk kvalitetssikring.
-* Efteruddannelse: Kurser i testdrevet udvikling og effektiv teamwork-praksis.
-* Sprog: Dansk og engelsk flydende i skrift og tale.
-* Sikkerhed: Testkonsulent 254 er sikkerhedsgodkendt.
+I samarbejdet er konsulenten rolig, direkte og grundig. Når forretningskrav skal omsættes til fungerende programkode, stiller vedkommende de nødvendige afklarende spørgsmål tidligt i forløbet, så misforståelser undgås før udviklingen går i gang. Kommunikationen tilpasses modtageren, både i daglig sparring med andre udviklere og i dialog med produktansvarlige, rådgivere og afdelingsledere. På flere projekter har konsulenten deltaget i styregruppemøder som teknisk repræsentant for udviklingsteamet for at give et nøgternt billede af fremdrift og tekniske afhængigheder, mens hovedopgaven i hverdagen hele tiden har været ren kodning og fejlretning.
+
+OVERBLIK OVER ROLLER OG TEKNOLOGIER
+Rolle: Udvikler / softwareudvikler i banksektoren (9 år, januar 2018 til december 2026)
+Teknologier:
+- Python: 8 års praktisk udviklingserfaring (2019 til 2026)
+- Java: 7 års praktisk udviklingserfaring (2018 til 2024)
+- .NET: 7 års praktisk udviklingserfaring (2019 til 2023 samt 2025 til 2026)
+Branchefokus: Banksektoren (detailbank, erhvervsbank, realkredit, sparekasse, investeringsbank og netbank)
+Arbejdsform: Udvikling, programmering, vedligeholdelse og fejlretning
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Januar 2025 til December 2026 (2 år)
+Kunde: Større dansk detailbank (Bank)
+Rolle: Senior softwareudvikler
+Baggrund: Banken ønskede at samle kreditvurdering og løbende tilsynsrapportering i en ny intern applikation for at reducere manuel sagsbehandling og mindske fejl ved lånebevillinger.
+Udført arbejde:
+- Udviklede og programmerede beregningsmoduler til kreditscoring i .NET efter bankens gældende forretningsregler og godkendelsesgrænser.
+- Skrev datavaliderings- og rapporteringsprogrammer i Python til automatisk kontrol af låneporteføljer før myndighedsindberetning.
+- Vedligeholdt og fejlrettede eksisterende integrationskomponenter i .NET i tæt samarbejde med bankens driftsfolk og testspecialister.
+- Skrev automatiserede enheds- og integrationstest i både .NET og Python for at sikre stabilitet ved løbende udgivelser.
+- Gennemførte kodegennemgange for yngre kolleger i teamet og bidrog til fælles kodestandarder i dagligdagen.
+- Deltog i månedlige styregruppemøder for at oplyse om teknisk fremdrift og afklare afhængigheder for ledelsen, mens hovedparten af arbejdsugen bestod af direkte kodning og fejlretning.
+Resultater: Nedbragte gennemløbstiden på standardiserede kreditsager mærkbart og fjernede gentagne manuelle indtastningsfejl i den månedlige rapportering.
+Teknologier: .NET, Python
+
+Januar 2024 til December 2024 (1 år)
+Kunde: Nordisk erhvervsbank (Bank)
+Rolle: Backend-udvikler
+Baggrund: Erhvervsbanken udbyggede sin betalingsmotor for større virksomhedskunder med skærpede krav til svartider, sporbarhed og daglig afstemning på tværs af nordiske markeder.
+Udført arbejde:
+- Programmerede nye behandlingstrin i betalingsmotoren i Java med fokus på stabil afvikling ved høje transaktionsmængder.
+- Udviklede kontrol- og afstemningsværktøjer i Python til daglig verifikation af indgående og udgående betalingsfiler.
+- Fejlrettede fejl i eksisterende Java-tjenester og optimerede langsomme beregningskørsler før månedsskiftet.
+- Vedligeholdt testdata og automatiske regressionsforløb i Python før hver ny produktionssætning.
+- Deltog i styregruppemøder ved projektets milepæle for at redegøre for tekniske risici og leverancestatus, mens det daglige arbejde udelukkende lå i kodebasen.
+Resultater: Sikrede stabil drift under spidsbelastning ved kvartalsafslutninger og reducerede tiden til fejlfinding på daglige afstemninger.
+Teknologier: Java, Python
+
+Januar 2022 til December 2023 (2 år)
+Kunde: Dansk realkredit- og bankkoncern (Bank)
+Rolle: Systemudvikler
+Baggrund: Koncernen moderniserede sine interne rådgivningssystemer til boligfinansiering og omlægning af lån for at samle tidligere adskilte beregningsværktøjer i én sammenhængende løsning.
+Udført arbejde:
+- Udviklede kernekomponenter til låneberegning, afdragsprofiler og rentesimulering i Java og .NET.
+- Skrev databehandlingsprogrammer i Python til klargøring, kontrol og oprydning af historiske lånedata før migrering.
+- Vedligeholdt og fejlrettede snitflader mellem rådgivningsmoduler i .NET og bagvedliggende bogføringstjenester i Java.
+- Programmerede nye funktioner til dokumentgenerering og automatiseret kontrol af rådgivningsgrundlag i .NET.
+- Sparrede dagligt med bankens forretningsanalytikere om beregningsregler og omsatte kravene direkte til testbar produktionskode.
+Resultater: Samlede tre ældre beregningsværktøjer i én stabil platform og løftede datakvaliteten i lånetilbud til bankens rådgivere.
+Teknologier: Java, .NET, Python
+
+Januar 2020 til December 2021 (2 år)
+Kunde: Regional sparekasse og bankforretning (Bank)
+Rolle: Softwareudvikler
+Baggrund: Sparekassen igangsatte et digitaliseringsforløb for at sikre hurtigere oprettelse af både privat- og erhvervskunder med færre manuelle arbejdsgange mellem filialer og hovedkontor.
+Udført arbejde:
+- Programmerede nye sagsbehandlingsmoduler i .NET til oprettelse, validering og opdatering af kundestamdata.
+- Udviklede integrationskomponenter i Java til sikker udveksling af kundedata mellem sparekassens interne applikationer.
+- Skrev automatiserede kontrolprogrammer i Python til daglig opsporing af mangelfulde eller modstridende kunderegistreringer.
+- Fejlrettede og vedligeholdt eksisterende Java- og .NET-kode samt udbyggede fejlhåndtering ved driftsafvigelser.
+- Deltog i udvalgte styregruppemøder for at besvare tekniske spørgsmål fra afdelingsledelsen, mens hverdagen foregik med praktisk kodning i udviklingsteamet.
+Resultater: Forkortede sagsbehandlingstiden ved kundeoprettelser og gav filialrådgiverne et mere ensartet og pålideligt datagrundlag.
+Teknologier: Java, .NET, Python
+
+Januar 2019 til December 2019 (1 år)
+Kunde: Nordisk investerings- og finansbank (Bank)
+Rolle: Udvikler
+Baggrund: Investeringsbanken havde brug for hurtigere daglige risikoberegninger og mere pålidelig rapportering til porteføljeforvaltere på tværs af investeringsområder.
+Udført arbejde:
+- Skrev og optimerede beregningsrutiner til daglige risikorapporter i Python.
+- Udviklede forretningslogik i Java til sammenstilling af markedsdata og kundebeholdninger.
+- Vedligeholdt interne indrapporteringsmoduler i .NET og fejlrettede fejl i natlige batchkørsler.
+- Skrev tekniske vejledninger til driftsteamet og bistod ved testforløb før planlagte udgivelser.
+Resultater: Forkortede afviklingstiden på natlige beregningskørsler, så opdaterede risikorapporter lå klar ved arbejdsdagens start.
+Teknologier: Java, .NET, Python
+
+Januar 2018 til December 2018 (1 år)
+Kunde: Dansk netbank og bankinstitut (Bank)
+Rolle: Udvikler
+Baggrund: Netbanken udvidede sin selvbetjeningsløsning for privatkunder med forbedret kontooverblik, automatiske kontobeskeder og hurtigere fejlhåndtering.
+Udført arbejde:
+- Programmerede nye funktioner til visning af kontobevægelser og kundebeskeder i Java.
+- Skrev enhedstest i Java for at sikre stabil adfærd ved hyppige opdateringer.
+- Fejlrettede indmeldte brugerfejl i tæt samarbejde med bankens kundesupport og interne testere.
+- Vedligeholdt eksisterende Java-moduler og ryddede op i forældet programkode.
+Resultater: Leverede stabile opdateringer til netbanken med færre fejlhenvendelser efter hver produktionssætning.
+Teknologier: Java
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+- Cand.scient. i datalogi, Dansk universitet (2012 til 2017)
+- Certificeret Scrum Developer (2020)
+- ITIL Foundation (2021)
+- Kursus i agil systemudvikling, testmetodik og kodekvalitet (2023)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+- Dansk: Modersmål, flydende i skrift og tale.
+- Engelsk: Professionelt arbejdssprog i skrift og tale fra nordiske og internationale bankprojekter.
+- Sikkerhedsgodkendelse: Testkonsulent 254 har en gyldig sikkerhedsgodkendelse.

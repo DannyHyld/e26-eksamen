@@ -1,14 +1,132 @@
-Testkonsulent 267
-Mail: konsulent267@example.com | Tlf.: +45 00 00 02 67 | Adresse: Testvej 267, 0000 Testby
+CURRICULUM VITAE: TESTKONSULENT 267
 
-Kort om konsulenten
-Testkonsulent 267 er en erfaren IT-projektleder med 14 års samlet ledelse af tekniske programmer: 13 år i den offentlige sektor og et år i medicinalbranchen (pharma). Konsulentens styrke ligger i sikker styring af tidsplaner, budgetter, risici og interessenter uden selv at kode eller tegne tekniske løsninger.
+STAMOPLYSNINGER
+Navn: Testkonsulent 267
+Rolle: Senior it-projektleder og sikkerhedsprojektleder
+E-mail: konsulent267@example.com
+Telefon: +45 00 00 02 67
+Adresse: Testvej 267, 0000 Testby
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk og engelsk
 
-Projektledelse i den offentlige sektor (2013 til 2026)
-Gennem tretten år hos statslige og kommunale myndigheder har Testkonsulent 267 ledet en lang række sikkerheds- og moderniseringsinitiativer. I fem år havde konsulenten projekt- og budgetansvaret for etablering og indfasning af SIEM-løsninger på tværs af flere styrelser. Derudover styrede vedkommende i fire år et tværgående program omkring Zero Trust samt i fire år arbejdet med at organisere og lede efterlevelsen af NIS2. Endelig koordinerede og ledte konsulenten i to år en udrulning af IAM med fokus på leverandørstyring, forretningsforankring og overdragelse til drift.
+LEDELSESPROFIL OG SAMARBEJDSSTIL
 
-Tidligere ledelsesopgave i pharma (2012 til 2013)
-Før skiftet til det offentlige fungerede konsulenten i et år som projektleder i pharma-branchen. Her styrede vedkommende et etårigt leveranceprojekt omkring Kubernetes med ansvar for milepæle, koordinering mellem forretning og eksterne leverandører samt afrapportering til styregruppen.
+Testkonsulent 267 har 14 års samlet erfaring som projektleder i komplekse og stærkt regulerede organisationer, heraf 13 år i den offentlige sektor og 1 år i medicinalbranchen. Kernen i profilen er styring af store sikkerheds-, infrastruktur- og digitaliseringsprojekter, hvor krav fra lovgivning, driftssikkerhed, udbud og mange interessenter skal bringes til at hænge sammen i en realistisk plan.
 
-Metoder og formelle oplysninger
-Certificeret i PRINCE2 og SAFe samt efteruddannet i forandringsledelse og offentlige udbud. Uddannet cand.merc.it. Taler og skriver både dansk og engelsk på højt niveau. Konsulenten er sikkerhedsgodkendt.
+I hverdagen arbejder Testkonsulent 267 tydeligt, gennemskueligt og beslutningsdygtigt. Fokus ligger på klar rollefordeling, stram opfølgning på risici og økonomi samt tæt dialog med både topledelse, leverandører og tekniske specialister. Når et projekt rammer modstand eller skiftende rammebetingelser, skabes der fremdrift gennem faktabaserede beslutningsoplæg, realistiske milepæle og en direkte, men respektfuld kommunikation. Erfaringen omfatter både styring af omfattende cybersikkerhedsprogrammer i offentlige myndigheder og målrettet implementering af moderne platformsløsninger under strenge kvalitetskrav i medicinalindustrien.
+
+ERFARINGSOVERSIGT
+
+- Offentlig sektor (13 år som projektleder): Styring af sikkerhedsprogrammer, lovgivningsdrevet efterlevelse, driftskonsolidering og udbud i styrelser, regioner og kommunale fællesskaber
+- Medicinalbranchen / Pharma (1 år som projektleder): Implementering af containerplatform under regulatoriske dokumentationskrav
+- Teknologisk og sikkerhedsfagligt projektledelsesområde: SIEM (5 år, offentlig), Zero Trust (4 år, offentlig), NIS2 (4 år, offentlig), IAM (2 år, offentlig), Kubernetes (1 år, pharma)
+- Ledelsesdiscipliner: Program- og projektledelse, budget- og gevinststyring, leverandørstyring, risikostyring, styregrupperapportering og forandringsledelse
+
+PROJEKT- OG ANSÆTTELSESFORLØB
+
+1. Statslig styrelse | Offentlig sektor
+Periode: Januar 2025 til december 2026 (2 år)
+Rolle: Senior projektleder
+Forretningsmæssig baggrund: Styrelsen skulle løfte sit samlede informationssikkerhedsniveau for at efterleve skærpede krav i NIS2 og modernisere adgangsstyringen for både interne sagsbehandlere og eksterne samarbejdspartnere.
+Ansvar og aktiviteter:
+- Ledte det tværgående program for efterlevelse af NIS2 på tværs af styrelsens forretningskontorer og it-drift.
+- Var ansvarlig for planlægning, risikostyring og løbende afrapportering til direktion og styregruppe.
+- Havde budgetansvar for et tocifret millionbeløb fordelt på eksterne konsulenter, licenser og interne ressourcer.
+- Styrede indførelsen af en ny IAM-løsning med ensartet rolle- og rettighedsstyring samt periodisk genbekræftelse af adgange.
+- Koordinerede den etapevise indførelse af Zero Trust-principper for adgang til centrale fagsystemer i samarbejde med sikkerhedsarkitekter og driftsleverandører.
+- Sikrede gennemførelse af beredskabsøvelser, dokumentation og ledelsesforankring op til eksterne tilsyn.
+Resultater: Styrelsen opfyldte sine centrale NIS2-milepæle til tiden, reducerede sagsbehandlingstiden ved brugeroprettelse markant og gennemførte uafhængig sikkerhedsvurdering uden kritiske bemærkninger.
+Teknologier og sikkerhedsområder: NIS2, Zero Trust, IAM
+
+2. Regional sundheds- og it-organisation | Offentlig sektor
+Periode: Januar 2023 til december 2024 (2 år)
+Rolle: Projektleder
+Forretningsmæssig baggrund: Organisationen skulle forberede sig på kommende NIS2-krav, styrke overvågningen af kritiske systemer og begrænse spredningsrisikoen i netværket gennem Zero Trust.
+Ansvar og aktiviteter:
+- Ledte projektet fra foranalyse og gevinstkortlægning til fuld produktionssætning på tværs af flere driftsenheder.
+- Styrede udrulningen og udbygningen af organisationens SIEM-platform med tilkobling af nye datakilder og fælles alarmhåndtering.
+- Var ansvarlig for koordinering af arbejdet med Zero Trust-adgangskontrol mellem netværksteam, applikationsansvarlige og kliniske driftspartnere.
+- Havde budgetansvar og fulgte tæt op på leverandørkontrakter, milepælsbetalinger og ændringsanmodninger.
+- Koordinerede kortlægning af lovkrav i NIS2 og oversatte kravene til konkrete arbejdspakker med tydelige ejere.
+Resultater: Detektionstiden ved mistænkelig aktivitet blev væsentligt forkortet gennem SIEM-konsolideringen, og organisationen stod med en gennemprøvet handlingsplan for NIS2 og Zero Trust.
+Teknologier og sikkerhedsområder: SIEM, Zero Trust, NIS2
+
+3. International medicinalvirksomhed | Pharma
+Periode: Januar 2022 til december 2022 (1 år)
+Rolle: IT-projektleder
+Forretningsmæssig baggrund: Virksomheden ønskede en mere ensartet og skalerbar afviklingsplatform til forsknings- og produktionsnære applikationer uden at gå på kompromis med sporbarhed og kvalitetskrav.
+Ansvar og aktiviteter:
+- Ledte etableringsprojektet for en ny intern applikationsplatform baseret på Kubernetes i tæt samspil med både udviklingsteams og kvalitetsafdelingen.
+- Var ansvarlig for projektplan, godkendelsesporte, testplaner og dokumentation efter virksomhedens formelle valideringsproces.
+- Styrede samarbejdet med eksterne platformsspecialister og interne driftsenheder om overdragelse til daglig drift.
+- Havde budgetansvar for projektets samlede leverancer og sikrede rettidig eskalering ved afhængigheder til øvrige initiativer.
+- Koordinerede oplæring af de første fire applikationsteams, som flyttede deres løsninger ind på Kubernetes-platformen.
+Resultater: Platformen blev godkendt af kvalitetsorganisationen og sat i drift inden for både tidsplan og budget, hvilket forkortede leveringstiden for nye applikationsopdateringer.
+Teknologier: Kubernetes
+
+4. Kommunalt it-fællesskab | Offentlig sektor
+Periode: Januar 2019 til december 2021 (3 år)
+Rolle: Projektleder
+Forretningsmæssig baggrund: Flere kommuner gik sammen om at etablere en fælles sikkerhedsovervågning for at øge modstandskraften mod cyberangreb og udnytte specialistkompetencer på tværs.
+Ansvar og aktiviteter:
+- Ledte det treårige implementerings- og udrulningsprojekt for fælles SIEM på tværs af medlemskommunerne.
+- Styrede udbudsforberedelse, kravspecificering, leverandørvalg og kontraktforhandlinger i samarbejde med jurister og indkøb.
+- Koordinerede tilslutning af kommunernes lokale driftsmiljøer til den fælles SIEM-løsning efter en fast bølgeplan.
+- Var ansvarlig for opbygning af fælles eskalationsveje, vagtprocedurer og månedlig ledelsesrapportering til de kommunale it-chefer.
+- Havde budgetansvar for projektets anlægs- og implementeringsmidler samt fordeling af omkostninger mellem parterne.
+Resultater: Alle deltagende kommuner blev tilsluttet den fælles SIEM-overvågning, hvilket gav et samlet trusselsbillede og ensartet håndtering af sikkerhedshændelser.
+Teknologier og sikkerhedsområder: SIEM
+
+5. Statslig forvaltningsmyndighed | Offentlig sektor
+Periode: Januar 2017 til december 2018 (2 år)
+Rolle: Projektleder
+Forretningsmæssig baggrund: Myndigheden skulle gennemføre en kontrolleret overdragelse af central applikationsdrift til en ny driftsleverandør samtidig med opdatering af centrale sagsbehandlingsforløb.
+Ansvar og aktiviteter:
+- Ledte transitionsprojektet mellem afgående og tiltrædende driftsleverandør uden afbrydelse af borgervendte tjenester.
+- Var ansvarlig for udarbejdelse af overdragelsesplaner, teststrategi og beredskabsplaner for selve overgangsweekenderne.
+- Styrede ugentlige leverandørmøder, fejlregistre og godkendelse af aftalte overtagelsesprøver.
+- Koordinerede involvering af forretningsenheder og driftsledelse i godkendelsen af nye servicemål.
+Resultater: Leverandørskiftet blev gennemført til planlagt dato med stabil drift fra første arbejdsdag efter overdragelsen.
+Metoder og styringsrammer: PRINCE2, ITIL
+
+6. Tværkommunalt samarbejde | Offentlig sektor
+Periode: Januar 2015 til december 2016 (2 år)
+Rolle: Projektleder
+Forretningsmæssig baggrund: En række kommuner ønskede at ensarte procedurer for ændringsstyring, hændelseshåndtering og leverandøropfølgning på tværs af fælles fagsystemer.
+Ansvar og aktiviteter:
+- Ledte projektet for indførelse af fælles drifts- og styringsprocesser på tværs af fem forvaltninger.
+- Koordinerede arbejdsgrupper med lokale it-koordinatorer og eksterne systemleverandører om fælles ansvarsmatricer.
+- Var ansvarlig for uddannelsesplan, kommunikation og opfølgning på indarbejdelse af nye arbejdsgange.
+- Styrede tidsplan, risikolog og statusrapportering til det fælles direktørforum.
+Resultater: Antallet af fejlslagne systemændringer faldt mærkbart, og sagsbehandlerne oplevede hurtigere afklaring ved driftsforstyrrelser.
+Metoder og styringsrammer: PRINCE2, ITIL
+
+7. Statslig uddannelses- og forvaltningsinstitution | Offentlig sektor
+Periode: Januar 2013 til december 2014 (2 år)
+Rolle: Projektleder
+Forretningsmæssig baggrund: Institutionen skulle erstatte papirbaserede ansøgningsgange med en samlet digital selvbetjeningsløsning for borgere og sagsbehandlere.
+Ansvar og aktiviteter:
+- Ledte udviklings- og udrulningsprojektet fra kravindsamling til landsdækkende idriftsættelse.
+- Styrede det daglige samarbejde mellem ekstern udviklingsleverandør, interne fageksperter og brugertestere.
+- Var ansvarlig for tidsplan, milepælsopfølgning, budgetkontrol og håndtering af ændringsønsker.
+- Koordinerede brugerinddragelse, pilottest og løbende kommunikation til sagsbehandlere før lancering.
+Resultater: Over 85 procent af ansøgningerne overgik til digital indsendelse inden for det første halve år efter lancering.
+Metoder og styringsrammer: PRINCE2, Scrum
+
+UDDANNELSE, METODECERTIFICERINGER OG KURSER
+
+Uddannelse:
+- Cand.merc. med speciale i strategi, organisation og it-styring, Dansk handelshøjskole (2007 til 2012)
+
+Certificeringer og kurser:
+- PRINCE2 Practitioner
+- ITIL 4 Foundation
+- SAFe Agilist
+- Scrum Master certificering
+- Videregående kurser i offentlig udbudsstyring, kontrakthåndtering og ledelse af cybersikkerhedsprogrammer
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, flydende i skrift og tale
+- Engelsk: Flydende i skrift og tale, vant til styregrupper, leverandørforhandlinger og dokumentation på engelsk
+- Sikkerhedsgodkendelse: Indehaver af gyldig sikkerhedsgodkendelse

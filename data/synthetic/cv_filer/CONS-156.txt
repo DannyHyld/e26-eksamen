@@ -1,19 +1,151 @@
-Testkonsulent 156
-Mail: konsulent156@example.com
-Telefon: +45 00 00 01 56
-Adresse: Testvej 156, 0000 Testby
+# Curriculum Vitae
 
-PROFIL
-Testkonsulent 156 har fem års erfaring som udvikler i detailbranchen, fra 2021 til 2026. Fokus ligger på stabil udvikling, fejlretning og vedligeholdelse af forretningsnære funktioner, der hjælper butikker, indkøb og lager med hurtige arbejdsgange.
+**Navn:** Testkonsulent 156
+**E-mail:** konsulent156@example.com
+**Telefon:** +45 00 00 01 56
+**Adresse:** Testvej 156, 0000 Testby
+**Status:** Aktiv konsulent
+**Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse
 
-UDVALGTE LEVERANCER I DETAILHANDLEN
-* SAP S/4HANA (fem år, 2021 til 2026): Udviklede og vedligeholdt forretningslogik og tilpasninger til varestyring, prissætning og ordreflow på tværs af detailkædens butikker. Deltog aktivt i fejlretning ved sæsonspidser og kampagner.
-* ABAP (to år, 2024 til 2026): Programmerede udvidelser, rapporter og datakontroller i ABAP samt rettede fejl i eksisterende kode efter opgraderinger og ændringer fra forretningen.
-* Fiori (et år, 2025 til 2026): Skrev og tilpassede brugergrænseflader i Fiori til lagerpersonale og butikschefer, så varemodtagelse og optælling kunne håndteres direkte på mobile enheder.
+---
 
-METODER OG EFTERUDDANNELSE
-Testkonsulent 156 er vant til at arbejde i faste Scrum teams med sprintplanlægning, kodegennemgang og tæt dialog med produktejere. Har gennemført kurser i agil leverance og kvalitetssikring af kode.
+## Personlig og faglig profil
 
-PRAKTISKE OPLYSNINGER
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Testkonsulent 156 er en stabil og grundig softwareudvikler med fem års samlet erfaring i detailbranchen. Gennem hele karrieren har arbejdet ligget tæt på forretningens kerneprocesser inden for vareflow, prissætning, kampagner, lagerstyring og butiksgenopfyldning. Det daglige arbejde består i at kode, videreudvikle og vedligeholde forretningskritiske løsninger i SAP S/4HANA samt bygge tilpasninger og brugerflader, der fungerer driftssikkert under spidsbelastninger som højsæson og større kampagnedage.
+
+I samarbejdet er Testkonsulent 156 rolig, direkte og nem at afstemme forventninger med. Når forretningen kommer med ændringsønsker fra indkøb, logistik eller butiksdrift, stiller konsulenten konkrete spørgsmål til data, undtagelser og arbejdsgange, før den første linje kode skrives. Det sparer både udviklingstid og fejlrettelser efter idriftsættelse. Under pressede udrulninger bevarer konsulenten overblikket, prioriterer de vigtigste fejl og melder hurtigt og ærligt ud om fremdrift og risici. Dokumentation af kode, testforløb og overdragelse til drift betragtes som en fast del af en færdig opgave.
+
+---
+
+## Kernekompetencer
+
+* **Rolle:** Udvikler og systemudvikler (5 års erfaring, 2021 til 2026)
+* **Branche:** Detailhandel, herunder dagligvarekæder, specialvarekæder og nordiske detailkoncerner
+* **Teknologier:**
+  * SAP S/4HANA (5 år)
+  * ABAP (2 år)
+  * Fiori (1 år)
+* **Arbejdsform:** Programmering, nyudvikling, kodetilpasning, fejlretning, ydeevneoptimering og vedligeholdelse af produktionskode
+* **Samarbejde og metode:** Agil leverance, Scrum, testdrevet kvalitetssikring og løbende overdragelse til interne driftsteams
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Landsdækkende dagligvarekoncern (Detail)
+**Periode:** December 2025 til december 2026 (1 år)
+**Rolle:** Udvikler
+
+**Forretningsmæssig baggrund:**
+Koncernen driver flere hundrede fysiske butikker og havde behov for at samle butikschefernes daglige arbejde med varebestilling, svindregistrering og kampagneopfølgning i en mere ensartet brugeroplevelse oven på koncernens SAP S/4HANA platform. Målet var at mindske manuelle tasteopgaver i baglokalet og skabe hurtigere reaktionstid ved udsolgte varer.
+
+**Udførte opgaver:**
+* Udviklede og programmerede nye brugerflader i Fiori målrettet butikspersonale og regionale driftschefer.
+* Skrev forretningslogik og dataudtræk i ABAP til understøttelse af prisændringer, sortimentsregler og daglig svindopgørelse.
+* Implementerede tilpasninger direkte i SAP S/4HANA for at koble automatiske genbestillingsforslag sammen med lokale lagertællinger.
+* Fejlrettede eksisterende rapporteringsprogrammer og optimerede kørselstider på natlige batchjob før butikkernes åbningstid.
+* Gennemførte enhedstest og fejlretning i tæt samarbejde med superbrugerne fra udvalgte pilotbutikker under udrulningen.
+* Vedligeholdt teknisk dokumentation og gennemgik kodebase med kundens fastansatte udviklere før overdragelse.
+
+**Resultat:**
+Løsningen blev taget i brug i hele butiksnettet uden driftsstop. Den gennemsnitlige tid til daglig varebestilling pr. butik faldt mærkbart, og antallet af manuelle rettelser ved fakturakontrol blev reduceret.
+
+**Teknologier:** SAP S/4HANA, ABAP, Fiori
+
+---
+
+### Nordisk detailkæde inden for bolig og indretning (Detail)
+**Periode:** December 2024 til november 2025 (1 år)
+**Rolle:** Systemudvikler
+
+**Forretningsmæssig baggrund:**
+Virksomheden udvidede sit butiksnet på tværs af Norden og stod over for stigende kompleksitet i kampagneafregning, leverandørbonusser og returvarehåndtering. Flere kundespecifikke udvidelser i virksomhedens SAP S/4HANA løsning krævede omskrivning for at kunne følge med ordrevolumen i fjerde kvartal.
+
+**Udførte opgaver:**
+* Programmerede nye moduler i ABAP til beregning af sæsonkampagner, mængderabatter og vareafregning mellem centrallager og butikker.
+* Vedligeholdt og fejlrettede forretningskritiske udvidelser i SAP S/4HANA med fokus på ordrebehandling og returstrømme.
+* Omskrev ældre programdele i ABAP for at fjerne flaskehalse ved bogføring af store varemængder under udsalgsperioder.
+* Udviklede kontrolrutiner i kode, der fangede manglende stamdata på nye varenumre, inden de ramte kasseafregningen.
+* Deltog i daglige standups og løste prioriterede produktionsfejl i perioder med høj belastning på centrallageret.
+
+**Resultat:**
+Kørselstiden for den daglige ordre- og returafregning blev halveret, og kæden kom igennem årets største udsalgsperiode uden kritiske fejl i vareflowet.
+
+**Teknologier:** SAP S/4HANA, ABAP
+
+---
+
+### Dansk specialvarekæde i detailbranchen (Detail)
+**Periode:** Januar 2024 til november 2024 (11 måneder)
+**Rolle:** Udvikler
+
+**Forretningsmæssig baggrund:**
+Specialvarekæden skulle ensarte håndteringen af gavekort, reklamationer og bytteservice på tværs af både fysiske forretninger og netbutik. Forretningen oplevede fejl i lagerstatus mellem butik og hovedlager, hvilket førte til annullerede kundeordrer.
+
+**Udførte opgaver:**
+* Udviklede tilpasninger og udvidelser i SAP S/4HANA til synkronisering af lagerbeholdning mellem fysiske butikker og centralt lager.
+* Skrev og testede programlogik til håndtering af reklamationssager og automatisk opdatering af varestatus ved returnering.
+* Fejlrettede uoverensstemmelser i stamdataoverførsler ved oprettelse af sæsonvarer og bundtede produktsæt.
+* Vedligeholdt eksisterende udtræk til økonomifunktionens månedsafslutning og hjalp med fejlsøgning ved afvigelser.
+* Udarbejdede testcases sammen med forretningsrepræsentanter og dokumenterede ændringer til det interne forvaltningsteam.
+
+**Resultat:**
+Antallet af lagerafvigelser ved onlineordrer med afhentning i butik faldt væsentligt, og kundeservice fik et mere retvisende overblik over returnerede varer.
+
+**Teknologier:** SAP S/4HANA
+
+---
+
+### Større nordisk detailvirksomhed med fysiske butikker og e-handel (Detail)
+**Periode:** Januar 2023 til december 2023 (1 år)
+**Rolle:** Udvikler
+
+**Forretningsmæssig baggrund:**
+Detailvirksomheden gennemførte en opgradering og konsolidering af sine forretningsprocesser inden for indkøb, varemodtagelse og fakturagodkendelse i SAP S/4HANA. Udviklingsteamet skulle tilpasse eksisterende funktionalitet og fjerne fejl før overgang til en ny version.
+
+**Udførte opgaver:**
+* Kodede tilpasninger i SAP S/4HANA til automatisk match mellem indkøbsordrer, varemodtagelser og leverandørfakturaer.
+* Fejlrettede eksisterende kundetilpasninger, der gav afvigelser under integrationstests forud for opgraderingen.
+* Udviklede hjælpeprogrammer til oprydning i forældede varenumre og leverandørkort før datamigrering.
+* Vedligeholdt kodebase og deltog i fejlsøgning under selve produktionssætningen samt i den efterfølgende stabiliseringsperiode.
+* Dokumenterede rettelser og gennemførte videndeling med virksomhedens driftsorganisation.
+
+**Resultat:**
+Opgraderingen gik i luften efter planen med færre opstartsfejl end forventet, og andelen af fakturaer, der gik automatisk igennem uden manuel behandling, steg tydeligt.
+
+**Teknologier:** SAP S/4HANA
+
+---
+
+### Regional detailhandelskoncern (Detail)
+**Periode:** December 2021 til december 2022 (1 år)
+**Rolle:** Udvikler
+
+**Forretningsmæssig baggrund:**
+Koncernen var i gang med at indføre SAP S/4HANA som fælles forretningsplatform for sine butikskæder. Der var brug for en udvikler, som kunne indgå i det daglige kodearbejde omkring vareoprettelse, indkøbslister og prisstyring.
+
+**Udførte opgaver:**
+* Udviklede og testede mindre moduler og udvidelser i SAP S/4HANA til prisopdatering og varevedligeholdelse.
+* Skrev valideringsregler i kode for at sikre ensartet formatering af varetekster, stregkoder og momssatser.
+* Fejlrettede mangler fundet under brugertest med medarbejdere fra indkøbsafdelingen og logistikcentret.
+* Vedligeholdt tekniske specifikationer og deltog i fejlretning under de første måneder i fuld drift.
+
+**Resultat:**
+Testkonsulent 156 bidrog til en stabil ibrugtagning af de centrale vare- og prisprocesser og opbyggede et solidt fundament for koncernens videre udvikling på platformen.
+
+**Teknologier:** SAP S/4HANA
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Professionsbachelor i softwareudvikling**, dansk erhvervsakademi, afsluttet 2021
+* **Datamatiker**, dansk erhvervsakademi, afsluttet 2019
+* **Certificeret Scrum Developer (agil leverance)**, 2023
+* **Kursus i ITIL grundlæggende drifts- og ændringsstyring**, 2022
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål, flydende i skrift og tale
+* **Engelsk:** Flydende i skrift og tale, vant til dagligt arbejde i internationale udviklingsteams
+* **Sikkerhedsgodkendelse:** Indehaver af gyldig sikkerhedsgodkendelse

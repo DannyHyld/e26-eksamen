@@ -1,18 +1,90 @@
-Testkonsulent 036
-Mail: konsulent036@example.com
-Telefon: +45 00 00 00 36
+# Testkonsulent 036
+**It-arkitekt med speciale i detailhandel**
+
 Adresse: Testvej 36, 0000 Testby
+Telefon: +45 00 00 00 36
+Mail: konsulent036@example.com
+Status: Aktiv freelancekonsulent
+Sprog: Dansk
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-SAMMENFATNING
-Løsningsarkitekt med to års målrettet erfaring i detailhandlen fra 2024 til 2026. Testkonsulent 036 omsætter forretningsbehov fra indkøb, logistik og økonomi til gennemarbejdede systemdesigns og klare arkitekturbeslutninger.
+---
 
-ARKITEKTUROPGAVER I DETAILHANDLEN (2024 TIL 2026)
-Hos en større dansk detailvirksomhed har Testkonsulent 036 i to år været arkitekt for moderniseringen af virksomhedens forretningssystemer omkring SAP S/4HANA. Arbejdet har omfattet at tegne løsningen for sammenhængende vareflow og økonomiprocesser i SAP S/4HANA, fastlægge designprincipper for brugervenlige arbejdsgange i Fiori gennem hele den toårige periode samt designe specifikationer og udvidelsesmodeller for tilpasninger i ABAP i to år.
+## Personlig og faglig profil
 
-I hverdagen har opgaven bestået i at afholde workshops med forretningsansvarlige, dokumentere integrations- og løsningsdesigns og gennemgå tekniske løsningsforslag med eksterne leverandører, så standardfunktionalitet prioriteres over unødige tilretninger.
+Testkonsulent 036 er en struktureret og forretningsnær it-arkitekt med 2 års målrettet erfaring fra større og mellemstore virksomheder i detailbranchen. Arbejdet har fra begyndelsen ligget i skæringspunktet mellem butiksdrift, varestyring, indkøb og de bærende forretningssystemer, hvor klare løsningsdesign og gennemskuelige beslutninger gør forskellen mellem stilstand og fremdrift.
 
-UDDANNELSE OG KURSER
-Cand.merc.(it) samt gennemførte kurser i TOGAF, Scrum og agil leverance.
+I det daglige samarbejde lægger jeg vægt på at tale et sprog, som både kategorichefer, lagerfolk, produktansvarlige og tekniske udviklere kan forholde sig til. Jeg tegner løsningerne op i konkrete modeller og gennemgår konsekvenserne, inden arbejdet sættes i gang, så dyre misforståelser undgås sent i forløbet. Når tidsplaner presses op mod sæsonskift eller store kampagneperioder i detailhandlen, bevarer jeg overblikket ved at skære opgaverne til, afklare afhængigheder tidligt og holde fast i aftalte arkitekturprincipper. Kolleger og kunder beskriver samarbejdet med Testkonsulent 036 som roligt, direkte og gennemarbejdet, med blik for både dagens butiksdrift og de krav, som næste fase stiller.
 
-SPROG OG GODKENDELSER
-Arbejdssprog er dansk i skrift og tale. Ikke sikkerhedsgodkendt.
+---
+
+## Arkitekturkompetencer
+
+* **Løsningsarkitektur i detailsektoren (2 år):** Udarbejdelse af målbilleder, procesunderstøttelse, datastrømme og integrationsdesign til indkøb, prisstyring, lager og butiksopfølgning.
+* **SAP S/4HANA (2 år):** Arkitekturdesign for kerneprocesser, oprydning i ældre tilpasninger og fastlæggelse af standardnære løsningsmønstre.
+* **Fiori (2 år):** Design af brugerfladearkitektur, rolleafgrænsning og enkle arbejdsgange til medarbejdere på hovedkontor og i butik.
+* **ABAP (2 år):** Fastlæggelse af udvidelsesarkitektur, kodeprincipper, opdeling mellem standard og kundetilpasninger samt gennemgang af tekniske specifikationer.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Maj 2026 til december 2026: Landsdækkende detailkoncern inden for dagligvarer
+**Rolle:** Løsningsarkitekt
+**Forretningsmæssig baggrund:** Koncernen stod foran en samling af varebestilling, kampagnestyring og salgsopfølgning på tværs af flere butikskæder, hvor manuelle regneark og uensartede arbejdsgange skabte fejl i varebeholdninger og forsinkede prisopdateringer.
+
+**Arbejdsopgaver:**
+* Designede den overordnede løsningsarkitektur for automatiseret varegenbestilling og kampagnepriser på SAP S/4HANA.
+* Tegnede løsningen for nye rollebaserede skærmbilleder i Fiori til butikschefer og indkøbskoordinatorer, så hverdagsopgaver kunne klares uden komplekse transaktionsskærme.
+* Fastlagde klare retningslinjer for, hvornår forretningslogik måtte udvides med ABAP, og hvornår standardfunktionalitet skulle vælges.
+* Udarbejdede løsningsbeskrivelser og gennemgik tekniske valg i tæt dialog med udviklingsteamet og forretningens procesejere.
+* Afklarede datastrømme mellem centrale lagre, hovedkontor og butikssystemer, så prisændringer slog igennem rettidigt.
+* Faciliteterede arkitekturgennemgange forud for hver release for at sikre ensartet kvalitet på tværs af delprojekter.
+
+**Resultater og overdragelse:** Designet blev godkendt i arkitekturrådet uden væsentlige forbehold, og første bølge af butikker tog den nye bestillingsproces i brug i efteråret 2026 med markant færre manuelle rettelser. Al arkitekturdokumentation og beslutningslog blev overdraget til koncernens interne arkitektteam.
+**Teknologier:** SAP S/4HANA, Fiori, ABAP.
+
+---
+
+### August 2025 til april 2026: Nordisk detailkæde inden for bolig og brugskunst
+**Rolle:** It-arkitekt
+**Forretningsmæssig baggrund:** Kæden gennemførte en modernisering af sine økonomiske og logistiske kerneprocesser for at understøtte både fysiske butikker og digital handel fra samme datagrundlag.
+
+**Arbejdsopgaver:**
+* Var arkitekt for delsporet for lagerstyring, varemodtagelse og returhåndtering på SAP S/4HANA.
+* Kortlagde eksisterende kundespecifikke tilretninger og designede en plan for, hvilke dele der skulle udfases, og hvilke der skulle omskrives i renere ABAP-struktur.
+* Designede brugerrejser og applikationsstruktur i Fiori til lagerpersonale og kundeservice med fokus på færre klik og tydelig fejlrapportering.
+* Fastlagde snitflader mellem varestamdata og økonomirapportering, så lagerværdier stemte løbende.
+* Sparrede ugentligt med projektledelse og nøglebrugere om prioritering af krav, når forretningens ønsker udfordrede standardopsætningen.
+
+**Resultater og overdragelse:** Antallet af planlagte specialtilpasninger blev reduceret med over en tredjedel inden udviklingsstart, hvilket holdt projektet inden for tidsplanen. Kædens egne forretningskonsulenter overtog de færdige løsningstegninger og testscenarier ved afslutningen.
+**Teknologier:** SAP S/4HANA, Fiori, ABAP.
+
+---
+
+### December 2024 til juli 2025: Dansk specialvarekæde i detailhandlen
+**Rolle:** Junior it-arkitekt
+**Forretningsmæssig baggrund:** Virksomheden ønskede bedre sammenhæng mellem indkøbsplanlægning, sortimentsstyring og butiksrapportering efter en periode med hurtig åbning af nye butikker.
+
+**Arbejdsopgaver:**
+* Bidrog til og tegnede delløsninger i målbilledet for vareflow og sortimentsstyring på SAP S/4HANA.
+* Fastlagde opbygningen af en række enkle opfølgningsvisninger i Fiori til distriktschefer og indkøbere.
+* Specificerede arkitekturkrav til udvalgte udvidelser og rapporter i ABAP og fulgte op på, at udviklernes løsninger overholdt de aftalte rammer.
+* Dokumenterede afhængigheder mellem stamdata, prislister og leverandøraftaler på tværs af organisationen.
+* Deltog i arbejdsgruppemøder med forretningen for at oversætte driftsproblemer til klare designbeslutninger.
+
+**Resultater og overdragelse:** Specialvarekæden fik et samlet arkitekturoverblik og en gennemprøvet skabelon for fremtidige tilføjelser i platformen, som efterfølgende blev overdraget til den faste it-afdeling.
+**Teknologier:** SAP S/4HANA, Fiori, ABAP.
+
+---
+
+## Uddannelse og certificeringer
+
+* **Cand.merc. i erhvervsøkonomi og informationssystemer**, dansk handelshøjskole, afsluttet 2024.
+* **TOGAF Foundation**, certificeret 2025.
+* **Scrum og agil leverance**, kursus gennemført 2025.
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Sprog:** Dansk på modersmålsniveau i skrift og tale.
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt.

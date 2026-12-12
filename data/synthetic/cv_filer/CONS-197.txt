@@ -1,17 +1,106 @@
+# Curriculum Vitae: Testkonsulent 197
+
+**Kontaktoplysninger**
 Testkonsulent 197
-konsulent197@example.com | +45 00 00 01 97 | Testvej 197, 0000 Testby
+Testvej 197, 0000 Testby
+Telefon: +45 00 00 01 97
+Mail: konsulent197@example.com
 
-FEM ÅR MED PROJEKTLEDELSE I MEDICINALBRANCHEN
-Testkonsulent 197 er it-projektleder med fem års erfaring fra pharmabranchen i perioden 2021 til 2026. Rollen har gennem hele forløbet omfattet projektstyring, budgetansvar, risikohåndtering og leverandørkoordinering i regulerede miljøer, hvor dokumentation og godkendelsesprocesser styrer fremdriften.
+**Profil:** IT-projektleder med 5 års erfaring i pharma- og medicinalindustrien
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse
 
-UDVALGTE MILEPÆLE (2021 TIL 2026)
-* 2024 til 2026: Ledte udrulningen af nye brugergrænseflader baseret på Fiori (to år) til produktions- og kvalitetsafdelinger i en medicinalvirksomhed. Koordinerede kravworkshops, brugeraccepttest og oplæring af nøglebrugere.
-* 2023 til 2026: Havde projekt- og budgetansvar for opgraderings- og driftsspor omkring SAP Basis (tre år). Styrede samarbejdet mellem interne systemejere og eksterne driftsleverandører for at sikre planlagte servicevinduer uden produktionsstop.
-* 2022 til 2026: Styrede gennem fire år et løbende porteføljespor af forretningstilpasninger i ABAP, hvor Testkonsulent 197 prioriterede opgaver med forretningen, fulgte op på tidsplaner og rapporterede til styregruppen.
-* 2021 til 2022: Indledte forløbet i pharmabranchen som projektleder for foranalyse, leverandørvalg og udrulningsplanlægning.
+---
 
-GOVERNANCE OG CERTIFICERINGER
-Certificeret i PRINCE2 samt kurser i GxP-projektstyring, ITIL og SAFe. Kandidatgrad i ledelse og it.
+## Personlig og faglig profil
 
-SPROG OG SIKKERHEDSFORHOLD
-Behersker dansk og engelsk i skrift og tale. Ikke sikkerhedsgodkendt.
+Testkonsulent 197 er en struktureret og pragmatisk IT-projektleder med 5 års samlet erfaring fra komplekse forandrings- og systemprojekter i pharma- og medicinalbranchen. Erfaringen dækker styring af både tekniske opgraderinger, brugerfladeprojekter og tværgående konsolideringsforløb, hvor produktionsstabilitet, dokumentationskrav og kvalitetssikring sætter stramme rammer for leverancen.
+
+I det daglige samarbejde skaber konsulenten ro og tydelighed omkring ansvar, milepæle og afhængigheder. Testkonsulent 197 er vant til at lede blandede projektgrupper med udviklere, forretningsrepræsentanter, kvalitetsspecialister og eksterne leverandører, hvor hver faggruppe har sit eget sprog og sine egne prioriteter. Kommunikationen mod styregrupper er nøgtern og retvisende: afvigelser på tid, budget eller kvalitet bliver bragt på bordet tidligt sammen med konkrete handlemuligheder. Under pressede validerings- og go-live-forløb fastholder konsulenten overblikket, prioriterer fejlrettelser benhårdt og sikrer, at organisationen først tager løsningen i brug, når både drift og dokumentation er klar.
+
+---
+
+## Fagligt overblik
+
+Gennem fem år i medicinalindustrien har Testkonsulent 197 ledet projekter med tyngde i virksomhedskritiske forretningssystemer. Erfaringen omfatter 5 år som projektleder i pharmasektoren, herunder 4 års ledelse af leverancer med ABAP, 3 års projektledelse omkring SAP Basis og 2 års erfaring med udrulning af løsninger i Fiori. Metodegrundlaget bygger på PRINCE2, ITIL og Scrum tilpasset de særlige dokumentations- og sporbarhedskrav i regulerede miljøer.
+
+---
+
+## Detaljeret projekthistorik
+
+### International medicinalvirksomhed
+**Periode:** Fra oktober 2025 til oktober 2026 (1 år)
+**Branche:** Pharma
+**Rolle:** Teknisk projektleder
+**Teknologier i projektet:** ABAP, Fiori, SAP Basis
+
+Virksomheden stod over for et omfattende moderniseringsforløb på sine europæiske produktionssteder, hvor både underliggende systemdrift, eksisterende kundetilpasninger og brugerflader til produktionsplanlæggere skulle løftes inden en planlagt myndighedsinspektion.
+
+Testkonsulent 197 ledte projektet fra opstart til fuld overdragelse med direkte budgetansvar og koordinering af tre tekniske leverancespor samt eksterne specialister. I hverdagen styrede konsulenten tidsplanen på tværs af ændringsønsker i ABAP, opgraderinger og systemkopier i SAP Basis samt design- og testrunder for nye brugergrænseflader i Fiori. Derudover koordinerede konsulenten tæt med kvalitetsafdelingen omkring testprotokoller, afvigelseshåndtering og godkendelsesporte, afholdt ugentlige statusmøder med fabrikschefer og rapporterede månedligt til koncernens styregruppe. Ved uforudsete flaskehalse i integrationstest omlagde konsulenten rækkefølgen af arbejdspakker og fik skåret ikke-kritiske ønsker ud i en senere fase.
+
+Projektet gik i drift til den fastsatte dato uden afbrydelser i produktionen og inden for det godkendte budget. Al projekt- og driftsdokumentation blev overdraget til den faste driftsorganisation, som overtog forvaltningen uden bemærkninger fra intern kvalitetssikring.
+
+---
+
+### Dansk biotekvirksomhed
+**Periode:** Fra oktober 2024 til oktober 2025 (1 år)
+**Branche:** Pharma
+**Rolle:** IT-projektleder
+**Teknologier i projektet:** ABAP, Fiori
+
+Biotekvirksomheden oplevede kraftig vækst i antallet af kliniske batches og havde brug for at forenkle godkendelses- og frigivelsesgange for laboratorie- og kvalitetsmedarbejdere, som tidligere brugte for meget tid på tunge skærmbilleder og manuelle opslag.
+
+Som projektleder var Testkonsulent 197 ansvarlig for hele leverancen fra kravspecifikation og leverandørstyring til brugertræning og ibrugtagning. Konsulenten styrede den løbende prioritering mellem forretningsønsker og teknisk gennemførlighed, koordinerede det tætte samarbejde mellem udviklingsteamet med ansvar for tilpasninger i ABAP og brugergrænsefladespecialisterne omkring Fiori, og planlagde gennemførelsen af brugeraccepttests i samarbejde med kvalitetsafdelingen. Derudover håndterede konsulenten risikolog, ændringsanmodninger og løbende budgetopfølgning over for IT-direktøren samt tilrettelagde superbrugerforløb for to lokationer.
+
+Resultatet blev seks nye rollebaserede brugerflader i produktion, kortere gennemløbstid på interne frigivelser og markant færre indtastningsfejl. Løsningen blev forankret hos interne systemejere med en klar plan for løbende vedligeholdelse.
+
+---
+
+### Nordisk lægemiddelproducent
+**Periode:** Fra oktober 2023 til oktober 2024 (1 år)
+**Branche:** Pharma
+**Rolle:** Projektleder
+**Teknologier i projektet:** ABAP, SAP Basis
+
+Efter opkøb af et produktionsanlæg skulle lægemiddelproducenten samle drift, rettighedsstrukturer og centrale forretningsprocesser på én fælles systemplatform for at nedbringe driftsomkostninger og skabe ensartet sporbarhed i forsyningskæden.
+
+Konsulenten ledte sammenlægningsprojektet på tværs af to lande og havde det overordnede ansvar for projektplan, risikostyring og koordinering af eksterne driftspartnere. I dagligdagen styrede konsulenten de tekniske afhængigheder mellem driftsforberedelse, systemtransport og performanceafprøvning i SAP Basis samt tilpasning og sanering af eksisterende egenudviklede programmer i ABAP. En central opgave var at lede afklaringer mellem økonomi, logistik og produktion, så nedetidsvinduer under selve overgangen blev minimeret. Konsulenten stod desuden for den detaljerede drejebog for go-live-weekenden og ledede krisestaben under de første to ugers stabilisering.
+
+Sammenlægningen blev gennemført i det planlagte weekendvindue uden tab af produktionsdata. Efter endt hypercare overtog producentens interne driftsteam ansvaret med fuldt opdaterede driftsprocedurer.
+
+---
+
+### Global medico- og farmakoncern
+**Periode:** Fra oktober 2022 til oktober 2023 (1 år)
+**Branche:** Pharma
+**Rolle:** IT-projektleder
+**Teknologier i projektet:** ABAP
+
+Koncernen havde gennem mange år opbygget en stor mængde kundetilpasset kode inden for lagerstyring, indkøb og batchsporing, hvilket gav stigende vedligeholdelsesomkostninger og ustabile natkørsler.
+
+Testkonsulent 197 var ansvarlig for et oprydnings- og optimeringsprojekt, der skulle gennemgå, kategorisere og enten sanere eller omskrive kritiske funktioner i ABAP uden at forstyrre den løbende forsyning til sygehuse og distributører. Konsulenten etablerede en fast leverancerytme med ugentlige planlægningsmøder, styrede leverandørens konsulenter op mod aftalte acceptkriterier, koordinerede regressionstests med forretningsnøglebrugere i tre tidszoner og førte stram kontrol med ændringsbudgettet. Samtidig sikrede konsulenten, at alle tilrettede programmer blev dokumenteret ensartet efter koncernens interne kvalitetsstandarder.
+
+Projektet fjernede en væsentlig andel forældede tilpasninger, forkortede køretiden på natlige forsyningskørsler og skabte et mere overskueligt kodegrundlag for fremtidige opgraderinger.
+
+---
+
+### Mellemstor dansk medicinalvirksomhed
+**Periode:** Fra oktober 2021 til oktober 2022 (1 år)
+**Branche:** Pharma
+**Rolle:** Projektleder
+**Teknologier i projektet:** SAP Basis
+
+Virksomheden stod over for et leverandørskifte på den tekniske drift af sine forretningssystemer og havde brug for en projektleder, der kunne sikre en kontrolleret overgang uden brud på forsyningssikkerhed eller myndighedskrav.
+
+Konsulenten ledte overdragelsesprojektet fra kontraktindgåelse til stabil drift hos den nye leverandør. Opgaverne omfattede styring af tekniske forberedelser, bruger- og adgangsgennemgang samt afprøvning af backup- og genetableringsplaner inden for SAP Basis. Konsulenten koordinerede tidsplaner mellem afgående og tiltrædende driftspartner, afholdt ugentlige risikogenemgange med virksomhedens IT-chef, havde ansvar for opfølgning på aftalte servicemål og sikrede komplet dokumentation til intern audit før endelig godkendelse af overdragelsen.
+
+Leverandørskiftet blev gennemført til tiden uden uplanlagte driftsstop, og virksomheden fik etableret en fast struktur for løbende driftsmøder og ændringshåndtering.
+
+---
+
+## Uddannelse, certificeringer og praktisk information
+
+* **Uddannelse:** Cand.merc. i strategi, organisation og ledelse, Dansk handelshøjskole, afsluttet 2021.
+* **Metodecertificeringer:** PRINCE2 Practitioner (2022), ITIL Foundation (2022), Scrum Master (2023).
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale, vant til internationale styregrupper og dokumentation).
+* **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse.

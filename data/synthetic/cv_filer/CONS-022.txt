@@ -1,8 +1,48 @@
 Testkonsulent 022
-konsulent022@example.com | +45 00 00 00 22 | Testvej 22, 0000 Testby
+Sikkerhedsspecialist i energisektoren
+E-mail: konsulent022@example.com | Telefon: +45 00 00 00 22 | Adresse: Testvej 22, 0000 Testby
+Status: Aktiv konsulent (opdateret december 2026) | Gyldig sikkerhedsgodkendelse
 
-Gennem de seneste tre år, siden 2023, har Testkonsulent 022 arbejdet som informationssikkerhedsspecialist i energisektoren. Fokus har hele vejen igennem været at designe robuste sikkerhedsløsninger og fastlægge klare rammer for kritisk infrastruktur i tæt dialog med forretningsansvarlige, driftsorganisationer og eksterne rådgivere. Arbejdet foregår typisk i iterative forløb inspireret af Scrum og ITIL, hvor risikovurderinger hurtigt bliver omsat til praksisnære arkitekturbeslutninger.
+Om profilen
 
-I alle tre år fra 2023 til 2026 har Testkonsulent 022 været arkitekt for arbejdet med ISO 27001 hos energiselskaber, herunder design af kontrolkataloger, klassificeringsmodeller og procedurer for løbende auditering. Siden 2024, svarende til to års erfaring, har opgaverne desuden omfattet Zero Trust, hvor konsulenten har tegnet løsningen for strengere adgangsstyring, identitetsverificering og opdeling af følsomme driftszoner. I det seneste år, fra 2025 til 2026, er fokus blevet udvidet til NIS2, hvor rollen har bestået i at fastlægge styringsmodeller, krav til beredskabsplaner og dokumentation over for myndigheder.
+Testkonsulent 022 er en målrettet og analytisk sikkerhedsspecialist med tre års fokuseret erfaring fra den danske og nordiske energisektor. Arbejdet er gennem hele perioden centreret om at designe robuste sikkerhedsløsninger, styringsmodeller og arkitekturprincipper for forsynings- og energivirksomheder, hvor forsyningssikkerhed og stabil drift altid vejer tungest. Profilen har tre års sammenhængende design- og arkitekturerfaring med ISO 27001, to års erfaring med at tegne sikkerhedsdesign efter Zero Trust og det seneste års dedikerede arbejde med målarkitektur og ledelsesforankring omkring NIS2.
 
-Testkonsulent 022 har gennemført efteruddannelse i risikostyring, TOGAF og agil projektstyring og er vant til at formidle komplekse sikkerhedskrav til både tekniske grupper og direktionsniveau. Begge arbejdssprog, dansk og engelsk, beherskes ubesværet i skrift og tale. Konsulenten er sikkerhedsgodkendt.
+I hverdagen kendetegnes Testkonsulent 022 ved en praktisk og samarbejdsorienteret tilgang. Energiselskaber har ofte en skarp opdeling mellem driftsingeniører på anlæggene og den administrative it-organisation, og profilens styrke ligger i at få de to verdener til at tale samme sprog. Under tidspres bevarer konsulenten overblikket ved at skille væsentlige risici fra støj og præsentere overskuelige designvalg, som ledelsen kan beslutte på et oplyst grundlag. Arbejdet er rent design- og arkitekturorienteret: konsulenten fastlægger målarkitekturer, kontrolstrukturer og sikkerhedsprincipper, som efterfølgende gennemføres af kundens egne driftsfolk og leverandører.
+
+Projekt- og ansættelseshistorik
+
+Landsdækkende dansk elnet- og energiselskab
+Fra december 2025 til december 2026 (aktiv opgave)
+Rolle: Sikkerhedsspecialist | Branche: Energi
+
+Selskabet står over for skærpede krav til beskyttelse af kritisk energiinfrastruktur og igangsatte derfor et samlet løft af både styring og sikkerhedsarkitektur. Testkonsulent 022 blev tilknyttet som arkitekt og rådgiver på den samlede krav- og designfase. I forløbet designede konsulenten virksomhedens styrings- og kontrolramme til efterlevelse af NIS2, herunder klare principper for risikostyring, hændelsesrapportering og krav til kritiske underleverandører. Sideløbende videreudviklede og tegnede konsulenten målbilledet for Zero Trust i snitfladen mellem selskabets driftsmiljøer og den administrative organisation, så adgang kun gives efter dokumenteret behov og verifikation. Alle nye tiltag blev forankret direkte i selskabets eksisterende ISO 27001 ramme, hvilket gav ledelsen et samlet overblik uden parallelle dokumentationsspor. Ved årsskiftet står organisationen med godkendte designspecifikationer, opdaterede politikker og en prioriteret gennemførelsesplan for de kommende kvartaler.
+Teknologier og rammeværk: NIS2, Zero Trust, ISO 27001.
+
+Nordisk producent af vedvarende energi
+Foråret 2025 til efteråret 2025
+Rolle: Informationssikkerhedsspecialist | Branche: Energi
+
+Virksomheden udbyggede sin portefølje af produktionsanlæg og havde behov for et mere modent sikkerhedsdesign til styring af eksterne servicepartnere og vedligeholdelsesadgange. Konsulenten var arkitekt for et nyt adgangs- og segmenteringsdesign bygget på principperne i Zero Trust, hvor eksterne teknikeres adgang blev adskilt pr. anlægsgruppe og begrænset i tid og omfang. Derudover designede konsulenten opdaterede risikovurderingsskabeloner og en årlig kontrolplan forankret i ISO 27001, som blev afstemt med både driftsledelsen og den juridiske funktion. Opgaven omfattede tæt dialog med projektledere og anlægsansvarlige for at sikre, at kravene fungerede ved både planlagt service og akutte fejlretninger. Resultatet var en entydig designstandard for leverandøradgang, som blev taget i brug ved selskabets nyeste anlæg og godkendt uden anmærkninger ved intern gennemgang.
+Teknologier og rammeværk: Zero Trust, ISO 27001.
+
+Regionalt energiselskab inden for varme og eldistribution
+Fra december 2024 til foråret 2025
+Rolle: Sikkerhedsspecialist | Branche: Energi
+
+Efter en større organisationsændring havde selskabet behov for at samle ansvaret for informationssikkerhed og indføre strammere adgangsprincipper på tværs af forsyningsområderne. Konsulenten tegnede selskabets første sammenhængende designudkast for Zero Trust med opdeling af interne zoner, klassificering af kritiske systemer og ensartede godkendelsesveje for rettigheder. Samtidig designede konsulenten en ny dokumentations- og revisionsstruktur under ISO 27001, så de enkelte forretningschefer fik tydelige og overskuelige årlige opgaver i stedet for tunge teksttunge bilag. Ved afslutningen blev det samlede design materiale overdraget på workshops til den interne driftsorganisation.
+Teknologier og rammeværk: Zero Trust, ISO 27001.
+
+Dansk energihandels- og forsyningsselskab
+Fra december 2023 til efteråret 2024
+Rolle: Sikkerhedsspecialist | Branche: Energi
+
+Selskabet ønskede at professionalisere sit arbejde med informationssikkerhed som led i øgede krav fra både erhvervskunder og samarbejdspartnere. Konsulenten designede grundstrukturen i et nyt ledelsessystem for informationssikkerhed efter ISO 27001. Arbejdet bestod i at fastlægge klassificeringsmodel for forretningsdata, udarbejde risikometodik og risikoregister, tegne processer for leverandørvurdering og opbygge et overskueligt kontrolkatalog tilpasset en mellemstor energivirksomhed. Konsulenten gennemførte desuden interviewrunder med nøglepersoner fra handel, økonomi og drift for at sikre ejerskab til de nye kontroller. Forløbet mundede ud i et fuldt dokumenteret designgrundlag klar til første certificeringsaudit.
+Teknologier og rammeværk: ISO 27001.
+
+Uddannelse, metode og baggrund
+
+Kandidatgrad i it-sikkerhed og forretningsudvikling fra dansk universitet (2023) samt bachelorgrad i erhvervsøkonomi og informationsteknologi (2021). Certificeret i ITIL Foundation samt efteruddannet i agil leverance, PRINCE2 grundprincipper og risikostyring for forsyningssektoren.
+
+Sprog og sikkerhedsgodkendelse
+
+Testkonsulent 022 kommunikerer flydende på både dansk og engelsk i skrift og tale, herunder i tekniske workshops, politikdokumenter og ledelsesrapportering. Konsulenten er i besiddelse af en gyldig sikkerhedsgodkendelse.

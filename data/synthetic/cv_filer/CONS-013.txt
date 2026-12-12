@@ -1,18 +1,104 @@
 Testkonsulent 013
-Mail: konsulent013@example.com | Telefon: +45 00 00 00 13 | Adresse: Testvej 13, 0000 Testby
+Dataingeniør med fokus på energisektoren
 
-Om profilen
-Dataingeniør med to års erfaring i energisektoren (2024 til 2026). Testkonsulent 013 trives i tæt samarbejde med forretningsanalytikere og driftsteams om at gøre måledata og forbrugsdata klar til daglig opfølgning.
+Kontaktoplysninger
+Mail: konsulent013@example.com
+Telefon: +45 00 00 00 13
+Adresse: Testvej 13, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Praktisk erfaring i energisektoren
-I det første år arbejdede konsulenten bredt med datakvalitet, kortlægning af datakilder og dokumentation i et agilt team under Scrum. I det seneste år, fra 2025 til 2026, har arbejdet været dybt teknisk og kodebaseret:
-* Skrev og vedligeholdt dataudtræk, tabeller og forespørgsler i SQL gennem et år til brug for månedlig afregning og driftsopfølgning.
-* Programmerede og fejlrettede datapipelines i Python (1 års erfaring) til automatisk indlæsning og validering af tidsseriedata.
-* Udviklede skalerbare databehandlingsjob i Spark gennem et år til behandling af store datamængder fra energinettet.
-* Udviklede, vedligeholdt og fejlrettede ledelsesrapporter og datamodeller i Power BI (1 års erfaring) i dialog med forretningen.
+Faglig og personlig profil
 
-Uddannelse og arbejdsform
-Cand.scient. i datalogi og databehandling. Har gennemført kurser i Scrum, datakvalitet og agil leverance.
+Testkonsulent 013 er en engageret og praktisk anlagt dataingeniør med 2 års fokuseret erfaring fra energisektoren (december 2024 til december 2026). Erfaringen dækker hele kæden fra rå måler- og driftsdata til brugbare datamodeller og ledelsesrapporter, med omkring 1 års praktisk udviklingserfaring i hver af teknologierne Python, Spark, Power BI og SQL.
 
-Sprog og sikkerhed
-Testkonsulent 013 taler og skriver dansk og engelsk flydende. Sikkerhedsgodkendt.
+I det daglige arbejde lægger Testkonsulent 013 vægt på ren, læsbar kode, klare datadefinitioner og tæt dialog med både driftsingeniører, analytikere og forretningsansvarlige. Konsulenten trives i agile teams, hvor man hurtigt afprøver antagelser mod virkelige data, opdager fejl tidligt og dokumenterer datastrømme, så kolleger nemt kan videreudvikle dem. Når dataleverancer rammes af uventede udsving fra målere eller eksterne datakilder, arbejder konsulenten roligt og systematisk med fejlsporing og kvalitetstjek, indtil tallene igen stemmer.
+
+Nøgleoverblik over erfaring
+* Rolle: Dataingeniør og dataudvikler (2 år, 2024 til 2026)
+* Branche: Energisektoren (regionale energiselskaber, fjernvarme og elnet)
+* Teknologier: Python (1 år), Spark (1 år), Power BI (1 år), SQL (1 år)
+* Arbejdsform: Hands-on kodning, datapipelines, datatransformation, fejlretning og rapporteringsudvikling
+
+Udvalgte kundeprojekter i energisektoren
+
+1. Regionalt energiselskab (energi)
+Periode: Juni 2026 til december 2026
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund
+Energiselskabet ønskede bedre overblik over timeløse og timebaserede elmålerdata for at kunne forudse spidsbelastninger i distributionsnettet og reducere fejl i afregningsgrundlaget.
+
+Dagligt udviklingsarbejde
+* Udviklede og programmerede datapipelines i Python til indlæsning, rensning og validering af daglige målerdata fra flere hundrede tusinde målepunkter.
+* Skrev distribuerede transformationsjobs i Spark til sammenstilling af forbrugsdata med vejr- og nettopologidata.
+* Vedligeholdt automatiserede datakvalitetstjek, der fangede manglende måleraflæsninger og dubletter før videre brug.
+* Fejlrettede ydeevneflaskehalse i tunge aggregeringer i Spark, så de natlige kørsler afsluttede stabilt før arbejdsdagens start.
+* Skrev klar teknisk dokumentation og deltog i kodereviews med resten af datateamet.
+
+Resultat og overdragelse
+Datagrundlaget til netplanlægning blev leveret hurtigere og med markant færre fejl end tidligere. Koden og kørselsbeskrivelserne er fuldt dokumenterede og klargjort til løbende drift i selskabets datateam.
+Anvendte teknologier: Python, Spark
+
+2. Dansk elnetselskab (energi)
+Periode: December 2025 til maj 2026
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund
+Elnetselskabet havde behov for at samle produktionsdata fra sol- og vindanlæg med belastningsmålinger fra transformerstationer i et fælles analytisk datagrundlag til netovervågning.
+
+Dagligt udviklingsarbejde
+* Kodede indlæsnings- og valideringsscripts i Python til håndtering af hyppige målerfiler fra tilsluttede produktionsanlæg.
+* Udviklede skalerbare databehandlingsforløb i Spark til beregning af time- og døgnprofiler på tværs af forsyningsområder.
+* Skrev komplekse forespørgsler, views og aggregeringslag i SQL til brug for både driftsplanlæggere og analytikere.
+* Fejlrettede uoverensstemmelser mellem rå måledata og historiske opgørelser ved skift mellem sommer- og vintertid.
+* Gennemførte systematisk test af nye datastrømme i tæt samarbejde med driftsingeniørerne.
+
+Resultat og overdragelse
+Netplanlæggerne fik adgang til et samlet og pålideligt datagrundlag på tværs af produktion og belastning. Alle scripts, Spark-jobs og SQL-forespørgsler blev overdraget til det interne datateam med vejledninger til fejlhåndtering.
+Anvendte teknologier: Python, Spark, SQL
+
+3. Fjernvarme- og forsyningskoncern (energi)
+Periode: Juni 2025 til november 2025
+Rolle: Dataudvikler
+
+Forretningsmæssig baggrund
+Forsyningskoncernen ville nedbringe varmetabet i ledningsnettet og forbedre opfølgningen på produktionsanlæggenes effektivitet gennem daglige, ensartede nøgletal.
+
+Dagligt udviklingsarbejde
+* Skrev og optimerede datamodeller og transformationer i SQL til samling af produktions-, temperatur- og forbrugsdata.
+* Udviklede interaktive rapporter og driftsoversigter i Power BI til både driftscentralen og forsyningsledelsen.
+* Fejlrettede langsomme forespørgsler og ensrettede beregningsregler i SQL, så nøgletal for varmetab var identiske på tværs af rapporter.
+* Vedligeholdt opdateringsflows i Power BI og gennemførte løbende afstemning af tal sammen med forretningscontrollere.
+
+Resultat og overdragelse
+Driftscentralen fik et dagligt opdateret overblik over afvigelser i nettet, hvilket gjorde det lettere at prioritere indsatsen mod varmetab. Løsningen blev overdraget med brugervejledning og datadefinitioner til koncernens analyseafdeling.
+Anvendte teknologier: Power BI, SQL
+
+4. Nordisk energiselskab (energi)
+Periode: December 2024 til maj 2025
+Rolle: Junior dataingeniør
+
+Forretningsmæssig baggrund
+Selskabet ønskede at samle manuelle månedlige opfølgninger om kundeforbrug, produktionsmængder og driftsafvigelser i en ensartet rapporteringsløsning.
+
+Dagligt udviklingsarbejde
+* Udviklede og vedligeholdt rapporteringsmodeller og visualiseringer i Power BI til kommercielle og driftsmæssige teams.
+* Byggede klare nøgletalsoverblik med fokus på datakvalitet, gennemsigtige filtre og enkel navigation for forretningsbrugerne.
+* Fejlrettede datarelationer og rettede afvigelser i eksisterende rapporter i tæt dialog med dataejere.
+* Dokumenterede rapportopbygning og opdateringsrutiner, så nye medarbejdere hurtigt kunne overtage vedligeholdelsen.
+
+Resultat og overdragelse
+En række manuelle månedsopgørelser blev afløst af opdaterede og ensartede rapporter i Power BI, og hele rapportpakken blev overdraget til selskabets interne analyseteam.
+Anvendte teknologier: Power BI
+
+Uddannelse, kurser og certificeringer
+* Kandidatgrad i datalogi med fokus på datahåndtering, dansk universitet, afsluttet 2024
+* Kursus i agil udvikling og Scrum i datateams, 2025
+* Internt kursus i datamodellering og kvalitetssikring af forsyningsdata, 2025
+
+Sprog og sikkerhedsgodkendelse
+* Dansk: Modersmål, stærk skriftlig og mundtlig formidling
+* Engelsk: Flydende i skrift og tale, vant til teknisk samarbejde på engelsk
+* Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse til opgaver inden for kritisk energiinfrastruktur

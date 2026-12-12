@@ -54,7 +54,13 @@ class CVFindesAllerede(Exception):
 class CVKildePort(Protocol):
     def find_konsulent(self, cv_hash: CVHash) -> UUID | None: ...
 
-    def opret(self, profil: KonsulentProfil, cv_hash: CVHash, kilde_reference: str) -> None:
+    def opret(
+        self,
+        profil: KonsulentProfil,
+        cv_hash: CVHash,
+        kilde_reference: str,
+        renset_tekst: str | None = None,
+    ) -> None:
         """Gemmer profil, erfaringer, hændelser og cv_kilder i én transaktion.
 
         Kaster CVFindesAllerede, hvis hashen allerede findes.
@@ -93,7 +99,8 @@ class CVIndtagService:
             tidspunkt=tidspunkt,
         )
         try:
-            self._cv_kilder.opret(profil, cv_hash, cv.kilde_reference)
+            # Teksten er allerede renset af ACL'en. LLM-trinnet læser den senere.
+            self._cv_kilder.opret(profil, cv_hash, cv.kilde_reference, renset_tekst=cv.cv_tekst)
         except CVFindesAllerede:
             # Et andet kald med samme CV nåede først, mellem opslaget og indsættelsen.
             # UNIQUE (cv_hash) i databasen fangede det, så vi svarer med den profil, der vandt.

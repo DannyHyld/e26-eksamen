@@ -1,13 +1,114 @@
-Testkonsulent 091
-E-mail: konsulent091@example.com
-Telefon: +45 00 00 00 91
-Adresse: Testvej 91, 0000 Testby
+# CV: Testkonsulent 091
 
-Testkonsulent 091 har arbejdet som dataingeniør i detailbranchen i syv år, fra 2019 til 2026, med et skarpt fokus på at bygge pålidelige datapipelines til vareflow, prissætning og kampagneopfølgning. Gennem alle syv år har konsulenten programmeret, vedligeholdt og fejlrettet databehandlingsløsninger i Python, fra indlæsning af kasse- og lagerdata til automatiseret kvalitetssikring for indkøbs- og marketingafdelinger.
+**Navn:** Testkonsulent 091  
+**Mail:** konsulent091@example.com  
+**Telefon:** +45 00 00 00 91  
+**Adresse:** Testvej 91, 0000 Testby  
+**Rolle:** Senior dataingeniør  
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)  
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse  
 
-I de seneste fire år (2022 til 2026) har Testkonsulent 091 udviklet og vedligeholdt strukturerede transformationsmodeller i dbt, så detailkædens analytikere arbejder på ensartede og dokumenterede nøgletal. Derudover har konsulenten gennem tre år (2023 til 2026) skrevet og optimeret distribuerede datakørsler i Spark til håndtering af store mængder salgs- og transaktionsdata i højsæsoner. Arbejdet udføres i tæt samarbejde med produktejere og forretningsanalytikere i agile Scrum-forløb med fast fokus på kodekvalitet og rettidige leverancer.
+---
 
-* Uddannelse: Cand.scient. i datalogi.
-* Kurser og metoder: Scrum, agil leverance og datakvalitetsstyring.
-* Sprog: Dansk og engelsk i skrift og tale.
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+## Personlig og faglig profil
+
+Testkonsulent 091 er en praktisk orienteret dataingeniør med syv års sammenhængende erfaring fra detailbranchen. Gennem hele sin karriere fra december 2019 til december 2026 har fokus ligget på at bygge, vedligeholde og fejlrette datastrømme og datamodeller, der understøtter daglig drift i fysiske butikker, lagerstyring, indkøb og nethandel.
+
+I hverdagen arbejder Testkonsulent 091 tæt sammen med både indkøbere, analytikere, forretningsansvarlige og øvrige udviklere. Styrken ligger i at omsætte forretningsmæssige spørgsmål om eksempelvis kassebonner, kampagneeffekter, varespild og lagerbeholdninger til gennemtestet og stabil programkode. Når datakørsler fejler midt i en travl salgsperiode som julehandel eller større kampagneuger, bevarer konsulenten overblikket, finder rodårsagen direkte i koden og retter fejlen uden unødig forsinkelse.
+
+Kommunikationen er ligefrem og konkret. Teknisk gæld, datakvalitetsfejl og afhængigheder i kildefiler bliver forklaret i almindeligt sprog, så forretningen kan træffe oplyste beslutninger om prioritering. Samtidig lægger konsulenten vægt på ryddelig kode, tydelig dokumentation og grundig overlevering, så kundens egne medarbejdere trygt kan overtage den løbende drift.
+
+## Kernekompetencer
+
+- **Rolle og erfaring:** 7 år som dataingeniør og dataudvikler med dagligt fokus på kodning, test, fejlretning og vedligeholdelse.
+- **Branche:** 7 års domæneerfaring fra detailhandlen, herunder dagligvarekæder, specialbutikker, boligkæder og nethandel.
+- **Teknologier:** Python (7 år), dbt (4 år), Spark (3 år).
+- **Arbejdsform:** Praktisk udvikling, kodegennemgang, optimering af tunge datakørsler, automatiserede datatests og produktionsfejlretning.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Maj 2025 til december 2026 | Landsdækkende dansk dagligvarekoncern (detail)
+**Rolle:** Senior dataingeniør  
+**Teknologier:** Python, dbt, Spark  
+
+Koncernen ønskede at samle salgsdata, kampagnedata og varebevægelser fra flere hundrede butikker i et fælles analysefundament, så indkøb og butiksdrift kunne reagere hurtigere på udsolgte varer og svind. De hidtidige natlige kørsler havde svært ved at nå i mål inden åbningstid.
+
+- Udviklede nye indlæsningsprogrammer i Python til behandling af daglige kassebonner, leverancer og prisændringer fra butiksnettet.
+- Skrev og vedligeholdt modulære transformationsmodeller i dbt med tilhørende automatiserede kvalitetstests på tværs af rådata og rapporteringstabeller.
+- Programmerede distribuerede databehandlingsjob i Spark til aggregering af historiske transaktionsmængder over flere år.
+- Fejlrettede periodiske uoverensstemmelser mellem lageroptællinger og bogførte varebevægelser ved at gennemgå og omskrive ældre beregningsrutiner.
+- Optimerede kørselstiden på natlige Spark-job, så morgenrapporterne lå klar to timer tidligere end før.
+- Gennemførte kodegennemgang med to fastansatte udviklere og dokumenterede hele kørselsforløbet til intern overtagelse.
+
+**Resultat:** Stabile morgenkørsler med færre produktionsfejl og dokumenteret kodebase overdraget til koncernens interne datateam.
+
+### December 2023 til april 2025 | Nordisk detailhandelskæde inden for bolig og livsstil (detail)
+**Rolle:** Dataingeniør  
+**Teknologier:** Python, dbt, Spark  
+
+Detailkæden var i gang med at harmonisere rapportering på tværs af fysiske butikker og netbutikker i flere lande. Udfordringen var uensartede varenumre, forskellige momssatser og lange behandlingstider ved månedsafslutning.
+
+- Programmerede datapipelines i Python til udtræk, validering og normalisering af produktdata og salgsordrer fra de enkelte lande.
+- Skrev nye beregningslag i dbt til opgørelse af bruttoavance, returprocenter og kampagnesalg på både butiks- og vareniveau.
+- Udviklede batchkørsler i Spark til håndtering af store mængder klik- og kundekurvsdata fra kædens netbutikker.
+- Vedligeholdt og fejlrettede eksisterende dbt-modeller i tæt samarbejde med regnskabsafdelingen for at sikre ens tal i ledelsesrapporteringen.
+- Implementerede automatiske kontroller i Python, der fangede manglende leverancer og dubletter, før data ramte forretningens nøgletal.
+
+**Resultat:** Ensartet salgs- og returdatagrundlag på tværs af markeder og en mærkbar reduktion i manuelle rettelser ved månedsafslutning.
+
+### December 2022 til november 2023 | Større dansk detailvirksomhed med fysiske butikker og nethandel (detail)
+**Rolle:** Dataingeniør og dataudvikler  
+**Teknologier:** Python, dbt  
+
+Virksomheden havde voksende problemer med uoverskuelige og fejlbehæftede datatransformationer, som gjorde det langsommeligt at indføre nye nøgletal til kategori- og kampagnechefer. Testkonsulent 091 blev hentet ind for at rydde op i eksisterende kode og indføre en mere ensartet udviklingspraksis.
+
+- Skrev hele transformationslaget om til velstrukturerede modeller i dbt med tydelig opdeling mellem rådata, mellemregninger og færdige tabeller.
+- Udviklede Python-scripts til automatisk indsamling og forbehandling af leverandørfiler, lagerstatus og prishistorik.
+- Opbyggede tests i dbt til løbende kontrol af nøgler, manglende værdier og sammenhæng mellem ordrelinjer og fakturaer.
+- Fejlrettede historiske beregningsfejl i rabat- og loyalitetsdata, som tidligere havde skævvredet kampagneevalueringer.
+- Afholdt praktiske gennemgange for teamets øvrige udviklere, så de selv kunne udvide dbt-projekterne efter endt opgave.
+
+**Resultat:** Overskuelig datamodel med automatisk fejlopdagelse og væsentligt kortere udviklingstid på nye ønsker fra detailforretningen.
+
+### I halvandet år fra juni 2021 til november 2022 | Specialiseret detailkæde med butikker i Danmark og udlandet (detail)
+**Rolle:** Dataudvikler  
+**Teknologier:** Python  
+
+Kæden ønskede bedre styring af sæsonvarer og genbestilling på tværs af hovedlager og butikker. Data lå spredt i mange forskellige eksportfiler med varierende formater og hyppige manuelle fejl.
+
+- Programmerede indlæsnings- og rensningsrutiner i Python til daglig samling af salgs-, lager- og bestillingsfiler.
+- Skrev genanvendelige Python-moduler til validering af varehierarkier, sæsonkoder og valutakurser.
+- Vedligeholdt daglige datakørsler og fejlrettede nedbrud ved formatændringer fra eksterne vareleverandører.
+- Udviklede automatiserede udtræk til indkøbsafdelingens genbestillingsrutiner, så manuelle regnearksopgaver blev erstattet af faste kørsler.
+- Dokumenterede fejlhåndtering, dataregler og genkørselsprocedurer til driftsgruppen.
+
+**Resultat:** Mere pålideligt beslutningsgrundlag for sæsonindkøb og færre manuelle fejl i den daglige lageropfølgning.
+
+### Fra december 2019 til maj 2021 | Regional dagligvare- og detailhandelsvirksomhed (detail)
+**Rolle:** Dataingeniør  
+**Teknologier:** Python  
+
+Virksomheden havde behov for at automatisere opfølgningen på butikkernes daglige omsætning, kasseafvigelser og leveringspræcision fra centrallageret.
+
+- Udviklede mindre og mellemstore databehandlingsprogrammer i Python til indlæsning og strukturering af daglige butiksfiler.
+- Skrev enhedstests og kvalitetstjek for at sikre, at mangelfulde filer blev opfanget med tydelige fejlbeskeder.
+- Fejlrettede eksisterende indlæsningsscripts ved ændringer i kassesystemernes eksportformat.
+- Vedligeholdt dokumentation for datastrømme og bistod forretningsanalytikere med at afklare uoverensstemmelser i salgsdata.
+
+**Resultat:** Automatiseret daglig dataopdatering fra samtlige butikker og færre forsinkelser i ugentlig butiksopfølgning.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+- **Cand.scient. i datalogi**, dansk universitet (afsluttet 2019).
+- **Certified Scrum Developer**, fokus på testdrevet arbejde og iterativ udvikling i tværfaglige teams.
+- **Kursus i agil leverance og datakvalitet**, praktisk efteruddannelse med fokus på kravspecifikation og overdragelse til drift.
+
+## Sprog og sikkerhedsgodkendelse
+
+- **Dansk:** Modersmål, vant til daglig dialog og teknisk dokumentation på dansk.
+- **Engelsk:** Flydende i skrift og tale, vant til samarbejde med internationale detailteams og engelsksproget dokumentation.
+- **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse.

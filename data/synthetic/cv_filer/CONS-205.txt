@@ -1,17 +1,147 @@
 Testkonsulent 205
-Mail: konsulent205@example.com | Telefon: +45 00 00 02 05 | Testvej 205, 0000 Testby
+Senior Sikkerhedsspecialist og Sikkerhedsarkitekt (Bank og Finans)
 
-Sikkerhedsspecialist med fokus på finansiel sektor
-Testkonsulent 205 har i elleve år fra 2015 til 2026 arbejdet som sikkerhedsspecialist i banksektoren. Arbejdet handler om at tegne og fastlægge holdbare sikkerhedsløsninger, som beskytter kundedata, betalingssystemer og interne arbejdsgange mod cybertrusler. Gennem hele karrieren har fokus været på design, arkitekturprincipper og tæt dialog med risikoafdelinger, compliance og IT-drift.
+Kontakt: konsulent205@example.com | +45 00 00 02 05 | Testvej 205, 0000 Testby
+Status: Aktiv konsulent | Gyldig sikkerhedsgodkendelse | Sprog: Dansk
 
-Overvågning og hændelsesdesign
-Siden 2015 har vedkommende gennem elleve år designet og fastlagt overvågningsmodeller og korrelationsprincipper for SIEM i større danske pengeinstitutter. Testkonsulent 205 var arkitekt for opbygningen af hændelseshåndtering, eskaleringsveje og krav til logindsamling på tværs af forretningskritiske banksystemer.
+RESUMÉ OG ARBEJDSSTIL
 
-Identitets- og adgangsstyring
-Gennem ti år fra 2016 til 2026 designede konsulenten løsninger og styringsmodeller inden for IAM. Opgaverne omfattede rollestrukturer, adgangsprincipper med mindst muligt privilegium, livscyklusprocesser for medarbejdere og eksterne samarbejdspartnere samt fastlæggelse af kontrolpunkter til intern revision.
+Testkonsulent 205 har 11 års specialiseret erfaring som IT-sikkerhedsspecialist og sikkerhedsarkitekt i bank- og finanssektoren. Arbejdet er centreret om at designe sammenhængende, revisionsklare og praktisk gennemførlige sikkerhedsløsninger, der beskytter kritiske finansielle forretningsprocesser uden at lamme forretningens udviklingstakt.
 
-Regulatorisk sikkerhedsdesign
-I syv år fra 2019 til 2026 har arbejdet i høj grad rettet sig mod NIS2, hvor konsulenten tegnede løsninger til risikostyring, leverandørkrav og beredskabsmodeller for bankens kerneområder. Løsningerne blev forankret i eksisterende governance efter ITIL og TOGAF.
+I samarbejdet med både tekniske teams, risikochefer og forretningsledelse fungerer Testkonsulent 205 som den strukturerede arkitekt, der omsætter komplekse lovkrav og trusselsbilleder til tydelige arkitekturtegninger, kontrolrammer og kravspecifikationer. Konsulenten værdsætter klare beslutninger, ordentlig dokumentation og et tæt samarbejde med de driftsteams, som efterfølgende skal drive løsningerne i hverdagen. Det sikrer, at et design ikke blot ser godt ud på papiret, men faktisk fungerer under højt driftspres og ved myndighedstilsyn.
 
-Rammer og formalia
-Uddannet datamatiker med efteruddannelse i risikostyring og TOGAF. Arbejdssprog er udelukkende dansk. Konsulenten er sikkerhedsgodkendt.
+SIKKERHEDSMÆSSIGE FOKUSOMRÅDER OG ERFARING
+
+- Sikkerhedsovervågning og hændelsesarkitektur (SIEM, 11 år, 2015 til 2026): Design af central logopsamling, korrelationslogik, klassificering af sikkerhedshændelser og eskalationsmodeller tilpasset finansielle kerneprocesser.
+- Identitets- og adgangsarkitektur (IAM, 10 år, 2017 til 2026): Design af rollemodeller, livscyklusprocesser, funktionsadskillelse, privilegeret adgangskontrol og periodisk rettighedsattestation.
+- Regulatorisk sikkerhedsarkitektur (NIS2, 7 år, 2019 til 2026): Kortlægning af krav, design af kontrolrammer, beredskabs- og rapporteringsarkitektur samt forankring af ledelsesansvar på tværs af pengeinstitutter.
+- Brancheerfaring: 11 år i banksektoren, herunder detailbanker, erhvervsbanker, realkredit- og bankkoncerner, investeringsbanker samt fælles bankcentraler.
+
+ENGAGEMENTER I BANK- OG FINANSSEKTOREN
+
+Større detailbank i Danmark (Bank)
+Tidsrum: Januar 2025 til december 2026 (2 år)
+Rolle: Lead sikkerhedsspecialist og sikkerhedsarkitekt
+
+Opgave og rammer: Pengeinstituttet gennemførte et omfattende program for at bringe hele sikkerhedsarkitekturen på niveau med skærpede tilsynskrav og samtidig modernisere adgangsstyring og sikkerhedsovervågning omkring kernebank- og betalingsplatforme.
+
+Arkitektur- og designansvar:
+- Designede bankens overordnede målarkitektur for efterlevelse af NIS2, herunder sammenhæng mellem risikostyring, hændelsesrapportering og leverandørkrav.
+- Var arkitekt for en ny lagdelt overvågningsarkitektur omkring SIEM med tydelige krav til logkilder, hændelseskorrelation og reaktionstider for betalingssystemer.
+- Tegnede en strammere rolle- og rettighedsmodel for IAM med klare principper for funktionsadskillelse mellem udvikling, godkendelse og drift.
+- Fastlagde arkitekturprincipper og kontrolkrav for nye projekter, så sikkerhed blev indtænkt fra foranalysefasen.
+- Udarbejdede beslutningsoplæg til sikkerhedsudvalg og risikokomité samt gennemførte arkitekturgennemgange med eksterne leverandører.
+
+Effekt: Banken opnåede et fuldt dokumenteret og sporbart sikkerhedsdesign, der bestod intern revision uden anmærkninger, og som gav tydelig ansvarsfordeling mellem forretning, risiko og IT-drift.
+Teknologier og rammeværk: NIS2, SIEM, IAM.
+
+Nordisk finanskoncern (Bank)
+Tidsrum: Marts 2023 til december 2024 (1 år og 10 måneder)
+Rolle: Senior IT-sikkerhedsspecialist
+
+Opgave og rammer: Efter sammenlægning af flere regionale enheder havde finanskoncernen uensartede løsninger til sikkerhedsovervågning og adgangsstyring, hvilket gjorde tilsynsrapportering tung og risikofyldt.
+
+Arkitektur- og designansvar:
+- Fastlagde fælles arkitekturkrav til NIS2 beredskab, hændelseshåndtering og tidsfrister for indberetning på tværs af koncernens bankenheder.
+- Designede en ny regel- og overvågningsstruktur i SIEM, der samlede sikkerhedshændelser fra både kundevendte kanaler og interne forretningssystemer.
+- Tegnede løsningen for harmoniseret IAM governance, herunder ensartede krav til godkendelse, udløb og genattestering af medarbejderadgange.
+- Specificerede sikkerhedskrav til privilegerede brugerkonti og fastlagde kontrolpunkter til løbende overvågning af usædvanlig adfærd.
+- Rådgav koncernens arkitekturråd om prioritering af indsatsområder i et toårigt sikkerhedsprogram.
+
+Effekt: Koncernen fik én fælles sikkerhedsarkitektur på tværs af enhederne, færre blinde vinkler i overvågningen og en væsentligt enklere proces ved halvårlig adgangskontrol.
+Teknologier og rammeværk: NIS2, SIEM, IAM.
+
+Regionalt pengeinstitut (Bank)
+Tidsrum: Januar 2021 til februar 2023 (2 år og 2 måneder)
+Rolle: Sikkerhedsspecialist og løsningsarkitekt
+
+Opgave og rammer: Pengeinstituttet ønskede at fremtidssikre sine sikkerhedskontroller i god tid inden kommende europæiske krav og samtidig fjerne manuelle fejl i tildelingen af brugerrettigheder i filialer og hovedsæde.
+
+Arkitektur- og designansvar:
+- Udarbejdede tidlige designoplæg og kontrolrammer rettet mod NIS2, herunder krav til forsyningskædesikkerhed og ledelsesmæssig opfølgning.
+- Tegnede en ny arkitektur for central logopsamling og alarmering i SIEM med skarpere prioritering, så driftsvagten modtog færre falske alarmer.
+- Designede komplette livscyklusprocesser for oprettelse, ændring og nedlæggelse af adgange i IAM i tæt samspil med personaleafdelingen.
+- Fastlagde krav til adskillelse af rettigheder i kreditbevillings- og udbetalingsprocesser.
+- Gennemførte workshops med forretningsansvarlige for at sikre, at sikkerhedsdesignet understøttede den daglige kundebetjening.
+
+Effekt: Andelen af fejlagtigt bevarede adgange ved stillingsskift blev nedbragt markant, og antallet af irrelevante sikkerhedsalarmer faldt med over en tredjedel.
+Teknologier og rammeværk: NIS2, SIEM, IAM.
+
+Erhvervsbank med fokus på selskabsfinansiering (Bank)
+Tidsrum: December 2019 til december 2020 (1 år og 1 måned)
+Rolle: IT-sikkerhedsspecialist
+
+Opgave og rammer: Banken udbyggede sine digitale selvbetjeningsløsninger til erhvervskunder og havde behov for et gennemarbejdet sikkerhedsdesign, der kunne matche stigende krav fra både kunder og tilsynsmyndigheder.
+
+Arkitektur- og designansvar:
+- Kortlagde kommende regulatoriske krav i forberedelsen mod NIS2 og omsatte dem til konkrete arkitekturprincipper for bankens IT-landskab.
+- Designede en skalerbar log- og overvågningsmodel i SIEM med fokus på tidlig opdagelse af mistænkelige transaktions- og adgangsmønstre.
+- Fastlagde principper for rettighedsattestering og funktionsadskillelse i IAM for rådgivere, analytikere og systemadministratorer.
+- Var arkitekt for samspillet mellem identitetsdata i IAM og sikkerhedsovervågningen i SIEM, så afvigelser i privilegerede adgange straks udløste kontrol.
+- Dokumenterede risikovurderinger og designbeslutninger til brug ved ekstern revision.
+
+Effekt: Banken lancerede sine nye erhvervsløsninger med et dokumenteret sikkerhedsfundament, som styrkede tilliden hos større erhvervskunder og revisionspartnere.
+Teknologier og rammeværk: NIS2, SIEM, IAM.
+
+Større bank- og realkreditinstitut (Bank)
+Tidsrum: April 2018 til november 2019 (1 år og 8 måneder)
+Rolle: Sikkerhedsspecialist
+
+Opgave og rammer: Instituttet ønskede at afløse spredte lokale adgangsregistre med en samlet arkitektur og samtidig styrke den centrale overvågning af forretningskritiske systemer.
+
+Arkitektur- og designansvar:
+- Designede en samlet sikkerhedsovervågningsarkitektur omkring SIEM med entydig klassificering af kritiske hændelser og faste responskrav.
+- Tegnede en centraliseret identitets- og rollemodel i IAM, der samlede brugerstyringen på tværs af realkredit- og bankforretningen.
+- Fastlagde standarder for godkendelse af midlertidige udvidede rettigheder samt krav til sporbarhed i logfiler.
+- Udarbejdede kravspecifikationer og evaluerede løsningsforslag fra eksterne sikkerhedsleverandører.
+- Indgik i tæt sparring med sikkerhedschef og driftsarkitekter under overgangen til implementering.
+
+Effekt: Instituttet opnåede et samlet overblik over medarbejderadgange på tværs af forretningsområder og en væsentligt hurtigere udredning ved sikkerhedsmæssige afvigelser.
+Teknologier og rammeværk: SIEM, IAM.
+
+Specialiseret investeringsbank (Bank)
+Tidsrum: Januar 2017 til marts 2018 (1 år og 3 måneder)
+Rolle: IT-sikkerhedsspecialist
+
+Opgave og rammer: Høje krav til fortrolighed og adskillelse mellem handels- og rådgivningsenheder gjorde det nødvendigt at gentænke både rettighedsstyring og logningsarkitektur.
+
+Arkitektur- og designansvar:
+- Var arkitekt for en ny struktur til rettighedsstyring og adgangskontrol i IAM med skarp afgrænsning mellem forretningsområder.
+- Fastlagde designprincipper for sikkerhedslogning mod SIEM, så adgang til følsomme kunde- og handelsoplysninger blev registreret konsekvent.
+- Tegnede kontrolprocesser for kvartalsvis gennemgang af højrisikoadgange sammen med bankens complianceafdeling.
+- Udarbejdede arkitekturtegninger og overleveringsdokumentation til de implementerende driftsfolk.
+
+Effekt: Investeringsbanken styrkede beskyttelsen mod uautoriseret adgang mellem enheder og opnåede fuld sporbarhed til brug ved interne og eksterne kontroller.
+Teknologier og rammeværk: SIEM, IAM.
+
+Fælles bankcentral for lokale pengeinstitutter (Bank)
+Tidsrum: December 2015 til december 2016 (1 år og 1 måned)
+Rolle: Sikkerhedsspecialist
+
+Opgave og rammer: Bankcentralen leverede fælles it-drift til en række lokale pengeinstitutter og ønskede en mere ensartet og skalerbar model for sikkerhedsovervågning på tværs af de tilknyttede banker.
+
+Arkitektur- og designansvar:
+- Designede den grundlæggende arkitektur for sikkerhedsovervågning og hændelseshåndtering i SIEM på tværs af fælles systemer.
+- Fastlagde krav til logkvalitet, tidsstempler og opbevaringsperioder, så revisionskrav fra de tilknyttede pengeinstitutter blev opfyldt.
+- Tegnede eskalationsveje og samarbejdsmodeller mellem central drift og lokale sikkerhedsansvarlige.
+- Rådgav driftsledelsen om prioritering af de vigtigste overvågningsregler i første udrulningsbølge.
+
+Effekt: De tilknyttede pengeinstitutter fik en mere ensartet og pålidelig sikkerhedsovervågning med tydelige aftaler om varsling og opfølgning.
+Teknologier og rammeværk: SIEM.
+
+FORMEL BAGGRUND
+
+Uddannelse:
+- Cand.it. med fokus på IT-sikkerhed og virksomhedsarkitektur, dansk universitet (afsluttet 2015).
+- Professionsbachelor i it-sikkerhed og systemudvikling, dansk erhvervsakademi (afsluttet 2013).
+
+Metodecertificeringer og kurser:
+- TOGAF certificeret enterprisearkitekt.
+- ITIL Foundation.
+- Kurser i risikostyring, tilsynspraksis og sikkerhedsarkitektur for finansielle virksomheder.
+
+Sprog:
+- Dansk: Modersmål, sikkert og præcist i både skrift og tale.
+
+Sikkerhedsgodkendelse:
+- Har gyldig sikkerhedsgodkendelse fra dansk myndighed.

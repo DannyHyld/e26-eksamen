@@ -1,24 +1,93 @@
-Testkonsulent 107
-Testvej 107, 0000 Testby | +45 00 00 01 07 | konsulent107@example.com
+# Testkonsulent 107
+**Senior systemudvikler i banksektoren**
 
-TEKNISK ERFARINGSOVERSIGT
-Samlet rolle: Systemudvikler i banksektoren i 16 år (2010 til 2026).
-JCL: 14 års praktisk udvikling og vedligeholdelse.
-CICS: 13 års programmering og fejlretning.
-DB2: 13 års arbejde med tabeller, forespørgsler og datamoduler.
-z/OS: 13 års driftstilpasning og systemnær udvikling.
+Mail: konsulent107@example.com | Telefon: +45 00 00 01 07 | Adresse: Testvej 107, 0000 Testby
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-PROFIL
-Testkonsulent 107 er en rutineret mainframe-udvikler, der gennem seksten år har bygget og vedligeholdt forretningskritiske løsninger i bankverdenen. Arbejdet kombinerer høj driftsstabilitet med grundig test og løbende dialog med forretningsejere og driftsorganisationer.
+---
 
-ANSÆTTELSER OG OPGAVER
-Seniorudvikler, betalingssystemer i bank (2013 til 2026)
-I tretten år udviklede, skrev og fejlrettede Testkonsulent 107 online-tjenester i CICS og tilhørende databaselogik i DB2 på z/OS. Samtidig vedligeholdt og udbyggede vedkommende daglige og månedlige batchkørsler i JCL. Opgaverne foregik i et stabilt Scrum-team med faste leverancekadencer, kodegennemgang og tæt samarbejde med testledere om lovpligtige ændringer.
+## Profil
 
-Systemudvikler, ind- og udlånssystemer i bank (2010 til 2013)
-Begyndte karrieren i en dansk bank med tre års udvikling af kernefunktioner til renteberegning og kontoadministration. Skrev og vedligeholdt JCL-jobs fra 2012 og deltog i fejlsøgning ved produktionssætninger samt opdatering af teknisk dokumentation.
+Med 16 års sammenhængende erfaring som udvikler i bank- og realkreditsektoren arbejder jeg dybt i de forretningskritiske kernesystemer, der hver dag holder kontoafvikling, korttransaktioner, renteberegninger og myndighedsindberetninger kørende uden ophold. Gennem årene har jeg specialiseret mig i at kode, vedligeholde og fejlrette store transaktions- og batchmiljøer på z/OS med CICS, DB2 og JCL. Jeg er typen, der trives med at sætte mig grundigt ind i både den tekniske kode og de bankfaglige regler bagved, så ændringer ikke blot løser en konkret fejl her og nu, men også kan holdes i live ti år frem i tiden.
 
-UDDANNELSE, KURSER OG FORMALIA
-Datamatiker samt kurser i ITIL og agil leverance.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+I det daglige samarbejde fungerer Testkonsulent 107 som en rolig og driftsbevidst sparringspartner for både produktansvarlige, forretningsanalytikere og driftsoperatører. Jeg har deltaget i utallige natlige produktionssætninger, årsskiftekørsler og akutte fejlretninger, hvor det vigtigste er at bevare køligheden, læse logfilerne ordentligt og kommunikere præcist om status til både team og ledelse. Jeg begår mig ubesværet i både dansksprogede og engelsksprogede udviklingsteams og hjælper ofte nyere udviklere med at forstå afhængighederne i ældre bankapplikationer gennem grundige kodegennemgange og fælles fejlfinding.
+
+## Fagligt overblik
+
+* **Erfaring som udvikler:** 16 år i banksektoren (2010 til december 2026)
+* **JCL:** 14 års praktisk erfaring (2012 til 2026)
+* **CICS:** 13 års praktisk erfaring (2013 til 2026)
+* **DB2:** 13 års praktisk erfaring (2013 til 2026)
+* **z/OS:** 13 års praktisk erfaring (2013 til 2026)
+* **Branche:** Bank, realkredit og fælles bankdatacentre
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Nordisk storbank
+**Periode:** Siden januar 2024 til december 2026 (3 år) | **Rolle:** Seniorudvikler | **Branche:** Bank
+**Anvendte teknologier:** CICS, DB2, JCL, z/OS
+
+Banken har i de seneste tre år gennemført en omfattende opstramning og modernisering af sine betalings- og kortclearingssystemer for at håndtere stigende transaktionsmængder og strammere tidsfrister for straksafvikling på tværs af de nordiske markeder. Arbejdet foregik i et internationalt leveranceteam med engelsk som fælles arbejdssprog på tværs af afdelingerne og dansk i den lokale kernegruppe.
+
+I hverdagen udviklede og vedligeholdt jeg højtbelastede onlinetransaktioner i CICS, hvor svartider på få millisekunder er afgørende for kundernes kortbetalinger. Jeg skrev og optimerede komplekse databaseopslag og opdateringsrutiner mod DB2 for at fjerne låsekonflikter i spidsbelastningsperioder ved månedsskifte og højtider. Sideløbende programmerede og justerede jeg store batchkæder i JCL under z/OS, som afstemmer dagens betalinger mod nationale clearingcentraler og klargør bogføringsgrundlaget til bankens hovedbog. Jeg stod også for løbende fejlretning af produktionshændelser, deltog i skiftevis vagtberedskab ved store udgivelser og gennemførte grundige enheds- og integrationstests før hver idriftsættelse. Ved udgangen af 2026 har løsningen reduceret antallet af batchforsinkelser mærkbart og forbedret gennemløbstiden på de mest kritiske DB2-tabeller, mens al ny kode er overdraget med opdaterede driftsvejledninger til bankens interne forvaltningsteam.
+
+### Dansk realkredit- og bankkoncern
+**Periode:** I tre år fra januar 2021 til december 2023 | **Rolle:** Systemudvikler | **Branche:** Bank
+**Anvendte teknologier:** CICS, DB2, JCL, z/OS
+
+Koncernen stod over for en større regelændring på boliglåns- og rentetilpasningsområdet, som krævede gennemgribende ændringer i både de daglige rådgiverskærme og de kvartalsvise rente- og terminskørsler. Systemerne håndterede hundredtusindvis af låneaftaler og havde nultolerance over for beregningsfejl.
+
+Jeg kodede nye forretningsregler og beregningsmoduler til låneomlægning og opsigelsesvarsler i det eksisterende z/OS-miljø og sikrede, at onlinetransaktionerne i CICS forblev stabile under spidsbelastningen omkring refinansieringsauktioner. En stor del af opgaven bestod i at udvide og omlægge datastrukturer i DB2, skrive migreringsprogrammer til historiske lånedata og validere datakvaliteten gennem gentagne prøvekørsler. Derudover skrev og vedligeholdt jeg omfattende JCL-jobs til de natlige rentetilskrivninger og til automatiseret dannelse af kundebreve og afstemningslister. Jeg arbejdede tæt sammen med bankens jurister og forretningsudviklere for at omsætte lovtekst til entydig programlogik og brugte en del tid på at fejlrette gamle specialtilfælde, der dukkede op under paralleltest. Terminskørslerne forløb efter planen uden korrektioner til kunderne, og Testkonsulent 107 afsluttede forløbet med en systematisk vidensoverdragelse til de fastansatte udviklere.
+
+### Fælles bankdatacenter for danske pengeinstitutter
+**Periode:** 2019 til 2021 (2 år) | **Rolle:** Applikationsudvikler | **Branche:** Bank
+**Anvendte teknologier:** CICS, DB2, JCL, z/OS
+
+Det fælles datacenter leverer kernebanksystemer til en lang række pengeinstitutter og skulle udbygge sin fælles motor til lovpligtig myndigheds- og skatteindberetning samt forbedre driftsstabiliteten under årsafslutningen.
+
+Som en del af udviklingsteamet programmerede jeg nye indberetningsudtræk og kontrolrutiner i batchmiljøet under z/OS med udstrakt brug af JCL til afhængighedsstyring, genstartspunkter og fejlhåndtering. Jeg udviklede og fejlrettede onlineservices i CICS, som de tilknyttede bankers sagsbehandlere brugte til at rette og genindberette kundedata, når kontroller fangede manglende oplysninger. På databasesiden vedligeholdt jeg tabeller, indekser og adgangsveje i DB2 og trimmet tunge årsafslutningskørsler, så de kunne gennemføres inden for det tilladte natvindue for alle deltagende banker. Jeg deltog desuden aktivt i gennemgangen af fejlrapporter fra prøvekørsler og opbyggede en mere ensartet struktur for testdata, så fejl kunne genskabes hurtigere. Projektet gjorde det muligt for de tilknyttede pengeinstitutter at overholde alle lovpligtige indberetningsfrister med markant færre manuelle efterbehandlinger.
+
+### Større dansk detailbank
+**Periode:** 2017 til 2019 (2 år) | **Rolle:** Systemudvikler | **Branche:** Bank
+**Anvendte teknologier:** CICS, DB2, JCL, z/OS
+
+Banken igangsatte et stabiliserings- og vedligeholdelsesprogram for sit centrale kontosystem efter flere perioder med overbelastning i natkørslen og tilbagevendende driftsstop ved lønudbetalinger.
+
+Min hovedopgave var at analysere eksisterende kildekode, fejlrette dybtliggende fejl og omskrive langsomme rutiner i både onlinedelen og batchafviklingen. Jeg kodede forbedringer i CICS-programmerne for at mindske ressourceforbruget per kundetransaktion og gennemgik tilhørende DB2-kald for at eliminere unødige gennemlæsninger af store transaktionstabeller. I JCL under z/OS ryddede jeg op i forældede jobkæder, fjernede overflødige mellemlagringer og indførte tydeligere returkodekontroller, så driftsoperatørerne straks kunne se, hvor en kørsel skulle genoptages ved fejl. Jeg dokumenterede alle rettelser grundigt og trænede driftsgruppen i nye fejlfindingsrutiner. Indsatsen nedbragte den samlede afviklingstid for natkørslen betydeligt og fjernede de gentagne driftsafbrydelser ved månedsskiftet.
+
+### Nordisk erhvervsbank
+**Periode:** 2015 til 2017 (2 år) | **Rolle:** Udvikler | **Branche:** Bank
+**Anvendte teknologier:** CICS, DB2, JCL, z/OS
+
+Erhvervsbanken udbyggede sin håndtering af internationale leverandørbetalinger og valutaafregning for større erhvervskunder med handel på tværs af Europa. Projektet omfattede tæt samarbejde med kolleger i flere lande på engelsk.
+
+Jeg udviklede nye forretningsmoduler til valutakursberegning, gebyrafregning og afstemning mellem interne valutakonti på z/OS-platformen. I CICS programmerede jeg skærmbilleder og transaktionsflow til bankens specialister i udlandsbetalinger, mens jeg i DB2 implementerede nye tabeller til kursoversigter og historisk sporing af afregninger. Jeg skrev og vedligeholdt desuden JCL-jobs til daglig indlæsning af valutakurser og automatisk afstemning mod eksterne betalingsfiler. Undervejs fejlrettede jeg en række afrundings- og tidszonefejl, der opstod i samspillet mellem forskellige markedspladser, og bidrog til afviklingen af brugertests sammen med forretningen. Løsningen blev taget i brug på tværs af bankens erhvervscentre og reducerede mængden af manuelle efterposteringer væsentligt.
+
+### Regional dansk bank
+**Periode:** Fra slutningen af 2013 til foråret 2015 | **Rolle:** Udvikler | **Branche:** Bank
+**Anvendte teknologier:** CICS, DB2, JCL, z/OS
+
+Banken havde behov for at samle kunderegister og kreditovervågning tættere sammen for at give rådgiverne et mere retvisende billede af kundernes samlede engagement og sikkerheder.
+
+Her arbejdede jeg for første gang i fuldt omfang med hele samspillet mellem CICS, DB2, JCL og z/OS. Jeg programmerede opdateringsrutiner til kundens engagementsoversigt i CICS, skrev forespørgsler og opdateringer mod DB2 til registrering af kautioner og pant, og vedligeholdt de daglige JCL-jobs, som dannede risikolister til kreditafdelingen. Jeg rettede også en række historiske datafejl og skrev hjælpeprogrammer til oprydning af dubletter i kunderegistret. Ved afslutningen af projektet var datagrundlaget stabiliseret, og kreditafdelingen fik et dagligt overblik uden tidligere forsinkelser.
+
+### Landsdækkende pengeinstitut
+**Periode:** Fra 2010 til efteråret 2013 (3 år) | **Rolle:** Junior- og systemudvikler | **Branche:** Bank
+**Anvendte teknologier:** JCL (fra 2012)
+
+Min karriere i banksektoren begyndte i pengeinstituttets centrale udviklingsafdeling for kontooversigter, posteringer og periodiske opgørelser.
+
+I de første to år udviklede, vedligeholdt og fejlrettede jeg mindre forretningsmoduler til kontoopgørelser, gebyrberegninger og interne afstemningslister samt deltog i klargøring af testcases og fejlreproduktion sammen med mere erfarne kolleger. Fra 2012 overtog jeg gradvist ansvaret for at skrive, tilrette og vedligeholde batchafviklingen i JCL til de natlige posterings- og opgørelseskørsler. Jeg lærte værdien af disciplineret ændringshåndtering, nøjagtig fejlfinding og tæt samarbejde med driftsafdelingen, hvilket har dannet fundamentet for resten af min karriere i bankverdenen.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Datamatiker**, dansk erhvervsakademi (2010)
+* **ITIL Foundation** (drifts- og hændelseshåndtering i finansielle miljøer)
+* **Scrum Developer og agil arbejdsform** (internt kursusforløb i banksektoren)
+* **Grundlæggende bank- og kreditforståelse for it-udviklere** (branchekursus, 2014)
+* **Løbende fagkurser i transaktionsoptimering, batchafvikling og datakvalitet i finansielle kernesystemer**

@@ -1,19 +1,108 @@
-Testkonsulent 166
-Testvej 166, 0000 Testby | +45 00 00 01 66 | konsulent166@example.com
+TESTKONSULENT 166
+IT-arkitekt med speciale i stormaskine og skyplatform i banksektoren
 
-Sammenfatning
-Systemarkitekt med seks års erfaring i banksektoren fra 2020 til 2026. Testkonsulent 166 bygger bro mellem klassiske bankplatforme og nyere skyløsninger ved at tegne robuste og overskuelige integrations- og driftsarkitekturer.
+KONTAKTDATA
+Navn: Testkonsulent 166
+Mail: konsulent166@example.com
+Telefon: +45 00 00 01 66
+Adresse: Testvej 166, 0000 Testby
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-Tidslinje for arkitekturarbejde
+FAGLIG PROFIL OG SAMARBEJDSFORM
+Jeg er it-arkitekt med 6 års sammenhængende erfaring fra banksektoren i Danmark og Norden. Mit speciale ligger i krydsfeltet mellem forretningskritiske kernebanksystemer på z/OS og moderne skyarkitektur i Azure, herunder målrettet modernisering af centrale løsninger baseret på COBOL og JCL.
 
-2020 til 2022: Platformsarkitektur i dansk storbank
-Startede som IT-arkitekt på bankens kerneplatform med ansvar for at fastlægge arkitekturprincipper omkring z/OS. Fra 2021 tegnede konsulenten løsninger til gradvis opdeling af ældre forretningsmoduler i COBOL, så nye digitale kanaler kunne tilgå kernefunktioner sikkert og stabilt.
+Som arkitekt lægger jeg vægt på løsninger, der kan drives sikkert og stabilt over mange år. I bankverdenen handler arkitektur ikke om at udskifte alt på en gang, men om at skabe velovervejede overgange, hvor transaktionssikkerhed, ydeevne og tilsynskrav respekteres fra dag et. Testkonsulent 166 er kendt i projekter for at skabe ro og klarhed i komplekse tekniske diskussioner, hvor både kernebanksspecialister, skyarkitekter og forretningsansvarlige skal nå frem til fælles beslutninger.
 
-2022 til 2024: Hybrid arkitektur for udlån og betalinger
-Designede fra 2022 en samlet hybrid målarkitektur, der forbandt eksisterende forretningslogik på z/OS og COBOL med nye komponenter i Azure. Fastlagde snitfladekrav, datastrømme og fejlhåndtering på tværs af hovedplatformen og Azure i tæt dialog med forretningsarkitekter og bankens arkitekturudvalg.
+Jeg udarbejder gennemarbejdede målbilleder, tydelige snitfladekontrakter og realistiske indfasningsplaner, og jeg følger arkitekturen helt ind i test- og driftsfasen, så designvalg holder i praksis.
 
-2024 til 2026: Videreudvikling af batch- og skyarkitektur
-I de seneste to år har Testkonsulent 166 udvidet arkitekturen med nye mønstre for planlægning og afvikling i JCL på z/OS, samtidig med at løsninger i COBOL og Azure er blevet konsolideret. Samlet erfaring udgør seks år med z/OS, fem år med COBOL, fire år med Azure og to år med JCL.
+TEKNISK FOKUS OG ERFARINGSOVERSIGT
+- Rolle: Arkitekt (platformarkitekt, løsningsarkitekt, teknisk arkitekt, kernebanksarkitekt, systemarkitekt) i 6 år (2021 til 2026)
+- Branche: Bank og finans i 6 år
+- z/OS: 6 års erfaring (system- og driftsarkitektur, transaktionsstabilitet, sikkerhed og kapacitetsdesign)
+- COBOL: 5 års erfaring (applikations- og moderniseringsarkitektur, afkobling og moduldesign i kernebank)
+- Azure: 4 års erfaring (hybridarkitektur, sikkerhedszoner, netværkskobling og udrulningsmønstre mellem sky og kernebank)
+- JCL: 2 års erfaring (design af batcharkitektur, jobafhængigheder, afviklingsvinduer og genstartsstrategier)
 
-Kurser, sprog og sikkerhed
-Kurser i TOGAF, SAFe og ITIL. Kommunikerer flydende på dansk og engelsk. Sikkerhedsgodkendt til opgaver med skærpede adgangskrav.
+PROJEKTERFARING (2021 til 2026)
+
+Juli 2025 til december 2026 (1,5 år)
+Kunde: Nordisk bankkoncern (bank)
+Rolle: Platformarkitekt
+Forretningsmæssig baggrund: Koncernen ønskede at udbygge sin hybride bankplatform, så nye kundevendte digitale tjenester kunne udvikles hurtigt i Azure, mens bogføring og kerneregistre forblev sikkert forankret på z/OS.
+Mit arkitekturarbejde:
+- Var arkitekt for koncernens hybride referencearkitektur mellem kernebankssystemerne på z/OS og forretningstjenester i Azure.
+- Designede arkitekturmønstre for indkapsling og gradvis afkobling af centrale forretningsfunktioner i COBOL, så nye digitale kanaler kunne tilgå kerndata sikkert og stabilt.
+- Fastlagde principper for netværkssegmentering, adgangskontrol og datakryptering på tværs af forbindelserne mellem z/OS og Azure.
+- Tegnede løsningen for fejlhåndtering, belastningsudjævning og gendannelse ved netværksudfald mellem skyplatform og stormaskine.
+- Udarbejdede arkitekturbeslutninger til koncernens arkitekturråd og gennemgik tekniske løsningsforslag med tværfaglige teams i Danmark og øvrige nordiske lande.
+Resultater: Referencearkitekturen blev vedtaget som koncernstandard, og de første fire nye rådgivnings- og kontooverblikstjenester gik i drift med stabil svartid og fuld efterlevelse af sikkerhedskrav.
+Teknologier: z/OS, Azure, COBOL.
+
+Januar 2024 til juni 2025 (1,5 år)
+Kunde: Større dansk detailbank (bank)
+Rolle: Løsningsarkitekt
+Forretningsmæssig baggrund: Detailbanken gennemførte en større opdatering af sine betalings- og kontofunktioner for at imødekomme nye krav til straksafvikling og bedre kundeoverblik på tværs af digitale kanaler.
+Mit arkitekturarbejde:
+- Designede målarkitekturen for samspillet mellem eksisterende kontoberegninger i COBOL på z/OS og nye kundeorienterede tjenester placeret i Azure.
+- Var arkitekt for opdelingen af forretningsansvar mellem kernebank og skyplatform for at undgå duplikeret forretningslogik og datainkonsistens.
+- Tegnede løsningen for tidstro opdatering af kontosaldi og hændelsesstrømme med dokumenterede krav til dataintegritet og revisionsspor.
+- Fastlagde retningslinjer for kapacitetstest, fejltolerance og overvågning på tværs af z/OS og Azure før produktionssætning.
+- Faciliterede afklaringer mellem forretning, risikostyring og udviklingsteams om overgangsfaser og nøddrift.
+Resultater: Banken lancerede opdaterede betalings- og kontofunktioner uden driftsafbrydelser og reducerede gennemløbstiden for nye kanaltilpasninger mærkbart.
+Teknologier: z/OS, Azure, COBOL.
+
+Januar 2023 til december 2023 (1 år)
+Kunde: Dansk erhvervs- og investeringsbank (bank)
+Rolle: Teknisk arkitekt
+Forretningsmæssig baggrund: Banken påbegyndte sin første større indfasning af Azure til rapportering og kundeanalyse og havde brug for en sikker og reviderbar tilkobling til kernebankssystemerne på z/OS.
+Mit arkitekturarbejde:
+- Var arkitekt for bankens første produktionsklare integrations- og sikkerhedsmodel mellem z/OS og Azure.
+- Designede arkitekturen for kontrolleret dataudtræk fra eksisterende kernebankmoduler i COBOL til analyse- og rapporteringsmiljøer i Azure.
+- Fastlagde sikkerhedszoner, rettighedsprincipper og logningskrav i Azure i overensstemmelse med finansielle tilsynsregler.
+- Tegnede løsningen for sporbare dataoverførsler med klare kontrolpunkter for fuldstændighed og datakvalitet.
+- Sparrede med interne driftsteams om ansvarsfordeling mellem stormaskinedrift og skydrift.
+Resultater: Testkonsulent 166 leverede en godkendt hybridarkitektur, som gjorde det muligt for banken at sætte de første skybaserede rapporteringsløsninger i sikker produktion inden årets udgang.
+Teknologier: z/OS, Azure, COBOL.
+
+Januar 2022 til december 2022 (1 år)
+Kunde: Fælles it-driftscenter for pengeinstitutter (bank)
+Rolle: Kernebanksarkitekt
+Forretningsmæssig baggrund: Driftscentret oplevede et stadig smallere natligt batchvindue som følge af stigende transaktionsmængder hos tilknyttede pengeinstitutter og iværksatte en omfattende arkitekturgennemgang.
+Mit arkitekturarbejde:
+- Designede en ny modul- og afhængighedsarkitektur for de natlige afregningskørsler styret via JCL på z/OS.
+- Var arkitekt for opdeling og parallelisering af tunge behandlingsforløb i COBOL for at fjerne kritiske flaskehalse.
+- Fastlagde ensartede principper for genstartbarhed, fejlaffangning og eskaleringspunkter i JCL-kæderne.
+- Tegnede løsningen for tydeligere adskillelse mellem fælles kernefunktioner og institutspecifikke beregninger på z/OS.
+- Udarbejdede målbillede og implementeringsvejledning til de involverede udviklings- og driftsgrupper.
+Resultater: Det natlige batchvindue blev forkortet med over 30 procent, og antallet af manuelle genstarter i natdriften faldt markant.
+Teknologier: z/OS, COBOL, JCL.
+
+Januar 2021 til december 2021 (1 år)
+Kunde: Regionalt pengeinstitut og bankkoncern (bank)
+Rolle: Systemarkitekt
+Forretningsmæssig baggrund: Pengeinstituttet skulle styrke driftsstabilitet, ændringskontrol og dokumentation i sit kernebankmiljø på z/OS for at leve op til skærpede krav fra intern revision og eksternt tilsyn.
+Mit arkitekturarbejde:
+- Var arkitekt for en samlet kortlægning og standardisering af batchstrukturer og jobafhængigheder i JCL på z/OS.
+- Designede nye retningslinjer for miljøadskillelse, planlægningsvinduer og kontrolleret udrulning på z/OS.
+- Fastlagde arkitekturprincipper for driftskontinuitet, sikkerhedskopiering og dokumenterede gendannelsesøvelser.
+- Tegnede løsningen for ensartet fejlklassificering og sporbare ændringsforløb på tværs af test- og produktionsmiljøer.
+Resultater: Samtlige revisionsbemærkninger omkring batchstyring og miljøadskillelse blev lukket, og driftsforudsigeligheden på z/OS blev styrket betydeligt.
+Teknologier: z/OS, JCL.
+
+UDDANNELSE, METODECERTIFICERINGER OG RAMMEFORHOLD
+Uddannelse:
+- Cand.merc.dat., dansk handelshøjskole (afsluttet 2020)
+
+Metodecertificeringer og kurser:
+- TOGAF Certified Enterprise Architect
+- SAFe Agilist (Scaled Agile Framework)
+- ITIL Foundation
+- Kurser i driftskontinuitet, finansiel regulering og modernisering af kernebanksystemer (2022 og 2024)
+
+Sprog:
+- Dansk: Modersmål, sikker formidler i både forretnings- og teknikfora
+- Engelsk: Flydende i skrift og tale, vant til samarbejde i nordiske og internationale bankprojekter
+
+Sikkerhedsgodkendelse:
+- Gyldig sikkerhedsgodkendelse (aktiv)

@@ -1,16 +1,113 @@
-Testkonsulent 226
-Mail: konsulent226@example.com | Tlf.: +45 00 00 02 26 | Testvej 226, 0000 Testby
+# CV: Testkonsulent 226
 
-RESUMÉ
-IT-projektleder med syv års erfaring i medicinalbranchen (pharma) fra 2019 til 2026. Testkonsulent 226 har specialiseret sig i at styre komplekse infrastruktur- og platformsprojekter i regulerede miljøer med fokus på budget, tidsplan, kvalitet og overholdelse af GxP-krav.
+**Kontaktoplysninger**
+Navn: Testkonsulent 226
+E-mail: konsulent226@example.com
+Telefon: +45 00 00 02 26
+Adresse: Testvej 226, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-PROJEKTLEDELSE I PHARMA (2019 TIL 2026)
-Gennem de seneste fire år, fra 2022 til 2026, har Testkonsulent 226 ledet flere parallelle udrulninger af platforme baseret på Azure og Kubernetes. Ansvaret dækkede projektplanlægning, bemanding, budgetansvar og koordinering mellem interne kvalitetssikringsteams, forretningsejere og eksterne konsulenthuse. Sideløbende har vedkommende haft ansvaret for styregrupperapportering og risikohåndtering på tværs af flere lokationer.
+## Personlig og faglig profil
 
-Fra 2024 til 2026, svarende til to års erfaring, styrede konsulenten indførelsen af standardiserede leveranceprocesser omkring Terraform, hvor hovedfokus var ændringsledelse, milepæle og overdragelse til drift. Tidligere i forløbet, fra 2020 til 2022 (to år), koordinerede vedkommende et migrationsprogram på AWS med tæt opfølgning på leverandøraftaler, compliance-dokumentation og godkendelsesporte.
+Jeg har syv års sammenhængende erfaring som it-projektleder i medicinalbranchen og arbejder i dag som selvstændig konsulent i regulerede pharma-miljøer. Gennem årene har jeg ledet tekniske leveranceprojekter, hvor krav til dokumentation, sporbarhed og driftssikkerhed skal hænge sammen med stramme tidsplaner og forretningskritiske milepæle.
 
-METODER OG PRAKTISKE FORHOLD
-* Certificeringer: PRINCE2 Practitioner, SAFe Agilist og ITIL 4 Foundation.
-* Uddannelse: Cand.merc. i projektledelse og forretningsudvikling.
-* Sprog: Dansk og engelsk flydende i både skrift og tale.
-* Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+I det daglige samarbejde skaber jeg ro og tydelig retning. Når der opstår uenighed mellem kvalitetsafdeling, drift og eksterne leverandører, sørger jeg for at få antagelser og risici lagt åbent på bordet, så styregruppen kan træffe beslutninger på et oplyst grundlag. Testkonsulent 226 er kendt af kunder og kolleger som en struktureret og jordnær projektleder, der holder fast i aftalte rammer uden at miste blikket for de mennesker, der skal levere arbejdet. Jeg kommunikerer lige så sikkert med tekniske specialister som med direktionsmedlemmer, og jeg følger op på fremdrift, økonomi og afhængigheder helt ned til de enkelte leverancepakker. Når et projekt kommer under tidspres op mod en frigivelse eller inspektion, prioriterer jeg skarpt, skærer uvæsentlige opgaver fra og holder teamet fokuseret på det, der skaber reel værdi for driften.
+
+## Kernekompetencer og teknologioverblik
+
+- Projektledelse i pharma: 7 års erfaring (2020 til 2026) med styring af budget, tidsplan, leverandører, risici, forandringsledelse og overdragelse til drift.
+- Ledelse af platforme og infrastruktur: 4 år med Azure, 4 år med Kubernetes, 2 år med Terraform og 2 år med AWS.
+- Arbejdsform: Leveranceledelse, koordinering af tværfaglige teams, styregrupperapportering, test- og valideringskoordinering samt leverandøropfølgning i GxP-regulerede organisationer.
+- Metoder: PRINCE2, Scrum, agil leverance og ITIL.
+
+## Projekt- og ansættelseshistorik
+
+### Teknisk it-projektleder, International medicinalvirksomhed (pharma)
+**Periode:** Januar 2025 til december 2026 (2 år)
+**Forretningsmæssig baggrund:** Virksomheden stod over for at samle flere decentrale produktionsnære miljøer på en ensartet koncernplatform for at sænke driftsomkostningerne og skabe hurtigere oprettelse af nye test- og valideringsmiljøer på tværs af europæiske produktionssteder.
+
+**Ansvar og opgaver:**
+- Ledte et tværfagligt projektteam på fjorten interne specialister og eksterne konsulenter gennem hele implementeringsforløbet.
+- Havde det fulde budgetansvar på et tocifret millionbeløb og rapporterede månedligt til koncernens styregruppe.
+- Styrede planlægning og gennemførelse af migrationsbølger til Azure og sikrede, at kvalitetsafdelingens krav til validering blev overholdt ved hver overgang.
+- Koordinerede udrulningen af standardiserede miljøskabeloner med Terraform, så nye miljøer kunne opbygges ensartet uden manuelle afvigelser.
+- Var ansvarlig for leveranceplanen omkring containerbaserede produktionsapplikationer i Kubernetes og håndterede kritiske afhængigheder mod det lokale driftsteam.
+- Stod for ugentlige risikogenemgange og eskalerede tekniske blokeringer i tide, før de ramte produktionsvinduerne.
+
+**Resultat og overdragelse:** Alle planlagte produktionssteder blev flyttet inden for den vedtagne tidsramme og under budget. Løsningen blev overdraget til den faste driftsorganisation med godkendte driftsvejledninger og fuld dokumentation.
+**Teknologier:** Azure, Terraform, Kubernetes.
+
+### It-projektleder, Nordisk lægemiddelproducent (pharma)
+**Periode:** Januar 2024 til december 2024 (1 år)
+**Forretningsmæssig baggrund:** Kunden havde behov for en mere stabil platform til håndtering af data fra kliniske studier og kvalitetssikring, fordi eksisterende miljøer oplevede hyppige driftsforstyrrelser ved spidsbelastninger.
+
+**Ansvar og opgaver:**
+- Ledte projektet fra opstart til afsluttet driftsoverdragelse i tæt samarbejde med forretningsejere i klinisk udvikling.
+- Koordinerede arbejdet mellem to eksterne leverandører og kundens interne it-afdeling på en fælles tidsplan.
+- Styrede opbygningen af nye driftsmiljøer på Azure samt opgradering af eksisterende applikationsklynger i Kubernetes.
+- Planlagde og ledede brugertest, kvalitetsgennemgange og go-live-øvelser op til skæringsdatoen.
+- Fulgte tæt op på kontraktlige milepæle og sikrede skriftlig godkendelse af hver delleverance.
+
+**Resultat og overdragelse:** Platformen gik i drift uden afbrydelse af igangværende kliniske studier, og antallet af driftsafvigelser faldt markant i første kvartal efter overdragelsen.
+**Teknologier:** Azure, Kubernetes.
+
+### Projektleder, Dansk biotek- og medicinalvirksomhed (pharma)
+**Periode:** Januar 2023 til december 2023 (1 år)
+**Forretningsmæssig baggrund:** Efter kraftig vækst i laboratorieaktiviteterne manglede virksomheden en samlet styringsmodel og en moderne teknisk base til sine interne analysesystemer.
+
+**Ansvar og opgaver:**
+- Var ansvarlig for udarbejdelse af projektcharter, detaljeret tidsplan og ressourceplan på tværs af it og laboratoriedrift.
+- Ledte etableringen af virksomhedens første produktionsklare opsætning på Azure med afvikling i Kubernetes.
+- Koordinerede kravindsamling fra forskningsafdelingerne og oversatte forretningsbehov til klare leverancepakker for teknikteamet.
+- Styrede leverandørmøder, ændringsanmodninger og løbende økonomiopfølgning over for it-direktøren.
+
+**Resultat og overdragelse:** Virksomheden fik en skalerbar platform klar til fremtidige laboratorieprojekter, og Testkonsulent 226 gennemførte en struktureret overlevering til kundens interne produktansvarlige.
+**Teknologier:** Azure, Kubernetes.
+
+### It-projektleder, Europæisk medicinalkoncern (pharma)
+**Periode:** Januar 2022 til december 2022 (1 år)
+**Forretningsmæssig baggrund:** Koncernen ønskede at afklare sin fremtidige driftsstrategi og gennemføre et udbud, før man igangsatte en større modernisering af de forretningskritiske systemer.
+
+**Ansvar og opgaver:**
+- Ledte foranalyse, interessentkortlægning og udarbejdelse af samlet business case til ledelsen.
+- Koordinerede udbudsprocessen over for fire prækvalificerede leverandører og styrede evalueringsworkshops med forretning og kvalitet.
+- Fastlagde sammen med indkøb og jura en realistisk implementeringsplan med tydelige succeskriterier og ansvarsfordeling.
+- Sikrede løbende forankring hos lokale afdelingsledere, så kommende forandringer i arbejdsgange blev planlagt i god tid.
+
+**Resultat og overdragelse:** Bestyrelsen godkendte business casen, og hovedleverandøren blev valgt til tiden med et gennemarbejdet kontraktgrundlag.
+**Teknologier:** Ingen specifikke platformsteknologier i dette foranalyse- og udbudsforløb.
+
+### Projektleder, Specialiseret lægemiddelvirksomhed (pharma)
+**Periode:** Gennem hele 2021 (1 år)
+**Forretningsmæssig baggrund:** Virksomheden skulle etablere en fælles rapporterings- og kvalitetsplatform på tværs af to nyopkøbte datterselskaber i medicinalbranchen.
+
+**Ansvar og opgaver:**
+- Ledte udrulningsprojektet for den nye kvalitetsplatform, som blev etableret på AWS.
+- Styrede tidsplan, risikolog og koordinering mellem kundens kvalitetsteam og en ekstern implementeringspartner.
+- Var ansvarlig for dokumentationspakker til intern audit samt planlægning af træning for nøglebrugere.
+- Holdt ugentlige statusmøder på både dansk og engelsk med projektdeltagere fra flere lande.
+
+**Resultat og overdragelse:** Begge datterselskaber tog platformen i brug som planlagt, og den efterfølgende interne audit blev gennemført uden kritiske anmærkninger.
+**Teknologier:** AWS.
+
+### Projektleder, Dansk medicinalproducent (pharma)
+**Periode:** Fra januar 2020 til december 2020 (1 år)
+**Forretningsmæssig baggrund:** Kunden ønskede at flytte udvalgte dokumentations- og støttesystemer væk fra ældre lokalt udstyr for at styrke tilgængelighed og vedligeholdelse.
+
+**Ansvar og opgaver:**
+- Ledte forprojekt og første driftsfase i samarbejde med kundens tekniske specialister omkring etablering på AWS.
+- Planlagde opgaver, afhængigheder og testforløb i tæt dialog med produktionsledelsen.
+- Havde ansvar for løbende fremdriftsrapportering, håndtering af afvigelser og koordinering af eksterne konsulenter.
+- Sikrede klar aftale om support og eskalering ved overgang til normal drift.
+
+**Resultat og overdragelse:** Systemerne kom stabilt i drift i fjerde kvartal 2020, og kunden opnåede et solidt udgangspunkt for de næste faser af sin it-plan.
+**Teknologier:** AWS.
+
+## Uddannelse, certificeringer og sprog
+
+- **Uddannelse:** Cand.merc. i it og forretningsudvikling (2019).
+- **Metodecertificeringer:** PRINCE2 Practitioner, Professional Scrum Master og ITIL Foundation.
+- **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale, vant til daglig projektledelse i internationale pharma-teams).
+- **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse.

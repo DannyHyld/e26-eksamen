@@ -1,15 +1,208 @@
-Testkonsulent 033
-konsulent033@example.com | +45 00 00 00 33 | Testvej 33, 0000 Testby
+# Curriculum Vitae: Testkonsulent 033
 
-ERFARINGSFORLØB I ENERGISEKTOREN (NYESTE FØRST)
-Energiselskab, 2016 til 2026 (Systemudvikler)
-Udviklede og vedligeholdt afregnings- og målerdataapplikationer i COBOL gennem alle ti år i denne ansættelse. Samtidig programmerede og fejlrettede Testkonsulent 033 transaktionsbilleder i CICS, skrev komplekse batchkørsler i JCL og arbejdede dagligt med udvikling og stabilisering på z/OS. Deltog i agile planlægningsmøder med forretningsejere for at sikre hurtig tilpasning til nye tariffer og markedsregler.
+**Kontaktoplysninger**
+Navn: Testkonsulent 033
+Mail: konsulent033@example.com
+Telefon: +45 00 00 00 33
+Adresse: Testvej 33, 0000 Testby
 
-Forsyningsvirksomhed, 2012 til 2016 (Systemudvikler)
-Begyndte i 2012 som udvikler på z/OS, hvilket samlet giver 14 års erfaring som udvikler og 14 år med z/OS frem til 2026. Skrev og vedligeholdt jobflows i JCL gennem tre år her (samlet 13 år med JCL) og arbejdede i et år med at programmere og fejlrette moduler i CICS (samlet 11 år med CICS).
+**Stilling:** Senior systemudvikler (energisektoren)
+**Sprog:** Dansk (modersmål), engelsk (flydende i tale og skrift)
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt
 
-PROFILOPSUMMERING
-Med 14 år som udvikler i energibranchen kender Testkonsulent 033 både den tekniske motor og de forretningsmæssige krav omkring forsyningssikkerhed og kundeafregning. Arbejder metodisk efter Scrum og ITIL.
+---
 
-UDDANNELSE, SPROG OG SIKKERHED
-Professionsbachelor i softwareudvikling samt kurser i agil leverance. Behersker dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.
+## Profil
+
+Testkonsulent 033 er en erfaren systemudvikler med fjorten års sammenhængende erfaring fra energisektoren, fra januar 2013 til december 2026. Hele karrieren har været centreret omkring udvikling, vedligeholdelse og fejlretning af produktionskritiske afregnings-, målerdata- og kundesystemer på stormaskineplatformen z/OS. Gennem årene har konsulenten opbygget fjorten års erfaring med z/OS, tretten års erfaring med JCL, elleve års erfaring med CICS og ti års erfaring med COBOL.
+
+I samarbejdet med kolleger og forretningsenheder er Testkonsulent 033 kendt som en stabil og direkte sparringspartner. Konsulenten trives bedst tæt på koden og de konkrete dataflows, hvor små fejl i en tarifberegning eller en natlig kørsel hurtigt kan få store økonomiske følger for tusindvis af energikunder. Der lægges vægt på overskuelig kode, grundig fejlhåndtering og ærlig kommunikation om, hvad en ændring faktisk kræver af tid og test.
+
+I travle perioder omkring nye energitariffer, reguleringsændringer eller fusioner mellem forsyningsselskaber går konsulenten systematisk til værks. Fejl spores roligt fra produktionslog til kildekode, rettelser gennemtestes med realistiske datamængder, og kolleger holdes løbende orienteret. Erfaringen fra både danske og nordiske energivirksomheder gør det lige så naturligt at arbejde i dansksprogede driftsteams som i internationale udviklingsgrupper på engelsk.
+
+---
+
+## Overblik over projekt- og ansættelseshistorik
+
+* **2025 til 2026:** Større dansk forsynings- og energikoncern (Seniorudvikler)
+* **2023 til 2024:** Regionalt elnetselskab (Senior systemudvikler)
+* **2021 til 2022:** Nordisk energihandels- og forsyningsselskab (Udvikler)
+* **2019 til 2020:** Landsdækkende fjernvarme- og energiselskab (Systemudvikler)
+* **2017 til 2018:** Regional energikoncern med el- og varmeforsyning (Udvikler)
+* **2016:** Dansk net- og forsyningsvirksomhed (Udvikler)
+* **2014 til 2015:** Kommunalt forsyningsselskab inden for varme og el (Udvikler)
+* **2013:** Dansk energikoncern (Systemudvikler, fastansættelse)
+
+---
+
+## Detaljeret projekterfaring
+
+### Større dansk forsynings- og energikoncern (energi)
+**Periode:** Januar 2025 til december 2026
+**Rolle:** Seniorudvikler
+
+Koncernen indførte nye tidsdifferentierede tariffer og udvidede sin afregningsmotor til at håndtere højere datamængder fra timeaflæste målere på tværs af både privat- og erhvervskunder.
+
+**Hvad jeg udførte:**
+* Udviklede nye beregningsprogrammer i COBOL til håndtering af tidsopdelte nettariffer og afgiftsmodeller.
+* Vedligeholdt og tilpassede online kundeservicetransaktioner i CICS, så kundeservice kunne se opdaterede forbrugstal og regningsdetaljer uden forsinkelse.
+* Skrev og optimerede natlige batchstrømme i JCL på z/OS for at sikre, at alle afregningskørsler nåede gennem batchvinduet.
+* Fejlrettede komplekse afvigelser i korrekturregninger og efterreguleringer ved at gennemgå programforløb og produktionsfiler i detaljen.
+* Udførte ydelsestest og fejlfinding i samarbejde med testmiljøansvarlige og forretningsspecialister.
+
+**Resultat:**
+De nye tarifmodeller gik i drift som planlagt, og natkørslerne holdt sig stabilt inden for driftsvinduet trods markant vækst i antallet af målerposter. Kildekode og driftsnoter blev overdraget til koncernens faste udviklingsteam.
+
+**Anvendte teknologier:** z/OS, JCL, CICS, COBOL
+
+---
+
+### Regionalt elnetselskab (energi)
+**Periode:** I to år fra januar 2023 til december 2024
+**Rolle:** Senior systemudvikler
+
+Elnetselskabet skulle tilpasse sine centrale målerdata- og netafregningssystemer til skærpede myndighedskrav omkring tidsfrister for indsendelse og korrektion af forbrugsdata.
+
+**Hvad jeg udførte:**
+* Programmerede nye validerings- og korrekturrutiner i COBOL for indkomne målerserier og leverandørskift.
+* Skrev nye JCL-kørsler og justerede afhængigheder i eksisterende jobnet på z/OS for at nedbringe ventetid mellem indlæsning og videreformidling.
+* Vedligeholdt online opslags- og vedligeholdelsestransaktioner i CICS for netdriftens sagsbehandlere.
+* Fejlrettede fejlbehæftede dataoverførsler og udarbejdede genkørselsprocedurer til brug ved netværksudfald.
+* Sparrede med juniorudviklere i teamet om kodekvalitet, fejlhåndtering og testdækning.
+
+**Resultat:**
+Overholdelsen af myndighedsfristerne for målerdata nåede et stabilt højt niveau, og antallet af manuelle genkørsler blev mærkbart reduceret. Alle tilpasninger blev dokumenteret og overdraget uden åbne driftsfejl.
+
+**Anvendte teknologier:** z/OS, JCL, CICS, COBOL
+
+---
+
+### Nordisk energihandels- og forsyningsselskab (energi)
+**Periode:** 2021 til 2022
+**Rolle:** Udvikler
+
+Selskabet opererede på tværs af flere nordiske energimarkeder og havde brug for udvidelser i sit centrale afregnings- og bogføringssystem for erhvervskunder med variable prisaftaler. Samarbejdet foregik på både dansk og engelsk med kolleger på tværs af Norden.
+
+**Hvad jeg udførte:**
+* Udviklede og vedligeholdt afregnings- og konteringsprogrammer i COBOL til håndtering af nye erhvervskontrakter.
+* Programmerede ændringer i CICS-transaktioner til hurtig søgning i kunders kontrakt- og fakturahistorik.
+* Skrev og vedligeholdt JCL-kørselsstrømme på z/OS til daglige bogføringsoverførsler og månedsafslutninger.
+* Fejlrettede prisafvigelser i fakturakørsler og verificerede rettelser mod historiske kontrolsæt.
+* Deltog i internationale afklaringsmøder på engelsk med forretningsanalytikere om nye afregningsregler.
+
+**Resultat:**
+Nye kontrakttyper blev understøttet uden at forlænge faktureringsforløbet, og fejlmeldinger ved månedsafslutning blev kraftigt begrænset. Ændringerne blev overdraget med fuld testdokumentation på engelsk og dansk.
+
+**Anvendte teknologier:** z/OS, JCL, CICS, COBOL
+
+---
+
+### Landsdækkende fjernvarme- og energiselskab (energi)
+**Periode:** Januar 2019 til december 2020
+**Rolle:** Systemudvikler
+
+Selskabet gennemførte en modernisering af sit årsopgørelses- og acontosystem for at gøre beregningerne mere gennemsigtige for kunderne og mindske mængden af fejlbehæftede fakturaer ved flytteopgørelser.
+
+**Hvad jeg udførte:**
+* Programmerede ny beregningslogik i COBOL til flytteopgørelser, sæsonjusterede acontorater og modregninger.
+* Tilpassede CICS-skærmbilleder og tilhørende transaktionsprogrammer, så rådgivere kunne simulere flytteopgørelser direkte under kundeopkald.
+* Vedligeholdt og fejlrettede tunge batchjob i JCL på z/OS i forbindelse med masseudsendelse af årsopgørelser.
+* Optimerede filbehandling og sorteringskørsler for at forkorte den samlede afviklingstid i årsopgørelsesweekenden.
+
+**Resultat:**
+Årsopgørelsen blev afviklet uden produktionsfejl begge år, og kundeservice oplevede færre henvendelser om uforklarlige flytteregninger. Løsningen blev afleveret til det interne vedligeholdelsesteam med opdaterede kørselsbeskrivelser.
+
+**Anvendte teknologier:** z/OS, JCL, CICS, COBOL
+
+---
+
+### Regional energikoncern med el- og varmeforsyning (energi)
+**Periode:** 2017 til 2018
+**Rolle:** Udvikler
+
+Efter en sammenlægning af to regionale energiselskaber skulle kunderegistre, målerhistorik og faktureringsflows samles i en fælles løsning på z/OS.
+
+**Hvad jeg udførte:**
+* Udviklede konverterings- og afstemningsprogrammer i COBOL til flytning af kunde- og forbrugsdata fra det overtagne selskab.
+* Skrev JCL-job til gennemførelse af prøvekonverteringer, fejludskrifter og endelig datamigrering på z/OS.
+* Vedligeholdt og tilpassede CICS-transaktioner, så de kunne håndtere både nye og overførte kundenummerserier.
+* Fejlrettede afvigelser konstateret under de gentagne generalprøver op til selve sammenlægningsweekenden.
+
+**Resultat:**
+Sammenlægningen af kundemassen blev gennemført over en enkelt weekend med fuld økonomisk afstemning, og faktureringen fortsatte uden forsinkelse mandag morgen.
+
+**Anvendte teknologier:** z/OS, JCL, CICS, COBOL
+
+---
+
+### Dansk net- og forsyningsvirksomhed (energi)
+**Periode:** Januar 2016 til december 2016
+**Rolle:** Udvikler
+
+Virksomheden havde behov for ekstra udviklingskapacitet til at nedbringe en pukkel af fejlrettelser og mindre forbedringsønsker i sine online kundeservicefunktioner og daglige målerindlæsninger.
+
+**Hvad jeg udførte:**
+* Vedligeholdt og fejlrettede eksisterende online transaktioner i CICS på z/OS.
+* Skrev og rettede batchjob i JCL til daglig indlæsning, kontrol og fordeling af måleraflæsninger.
+* Udarbejdede rettelser til fejlhåndtering ved manglende eller forsinkede aflæsningsfiler.
+* Gennemførte systematisk test i acceptmiljøet og koordinerede produktionssætning med driftsafdelingen.
+
+**Resultat:**
+Puklen af åbne fejlrettelser blev afviklet i løbet af året, og stabiliteten i de daglige målerindlæsninger blev forbedret.
+
+**Anvendte teknologier:** z/OS, JCL, CICS
+
+---
+
+### Kommunalt forsyningsselskab inden for varme og el (energi)
+**Periode:** 2014 til 2015
+**Rolle:** Udvikler
+
+Forsyningsselskabet skulle oprydde i sine natlige batchkørsler og etablere mere forudsigelige kørselsplaner for fakturering, rykkere og statistikudtræk.
+
+**Hvad jeg udførte:**
+* Skrev nye JCL-kørselsstrømme og vedligeholdt eksisterende batchjob på z/OS.
+* Fejlrettede afbrudte natkørsler og ryddede op i forældede jobafhængigheder og midlertidige filer.
+* Dokumenterede kørselsrækkefølge og genstartspunkter for kritiske faktura- og rykkerkørsler.
+* Støttede driftsafdelingen ved kvartals- og årsafslutninger.
+
+**Resultat:**
+Antallet af natlige driftsalarmer faldt mærkbart, og fejl i kørsler kunne genstartes hurtigt ud fra klare vejledninger.
+
+**Anvendte teknologier:** z/OS, JCL
+
+---
+
+### Dansk energikoncern (energi)
+**Periode:** Januar 2013 til december 2013
+**Rolle:** Systemudvikler (fastansættelse)
+
+Første ansættelse i energisektoren, hvor Testkonsulent 033 indgik i en større udviklings- og driftsnær gruppe med ansvar for selskabets stormaskineplatform.
+
+**Hvad jeg udførte:**
+* Vedligeholdt driftsnære hjælperutiner og filkontroller på z/OS.
+* Fejlrettede mindre produktionsafvigelser i tæt sparring med afdelingens seniorudviklere.
+* Udarbejdede testcases og deltog i afvikling af regressionstest før planlagte udgivelser.
+* Opbyggede dyb praktisk forståelse for energisektorens afregnings- og forbrugsdata.
+
+**Resultat:**
+Gennemførte oplæring og leverede stabile fejlrettelser i løbet af det første år som udvikler på platformen.
+
+**Anvendte teknologier:** z/OS
+
+---
+
+## Teknisk profil og erfaring i år
+
+* **z/OS:** 14 år (2013 til 2026), daglig udvikling, test og fejlretning i produktionsmiljøer
+* **JCL:** 13 år (2014 til 2026), opbygning, optimering og vedligeholdelse af batchkørsler
+* **CICS:** 11 år (2016 til 2026), udvikling og fejlretning af online transaktioner
+* **COBOL:** 10 år (2017 til 2026), programmering og vedligeholdelse af afregnings- og forretningslogik
+
+## Uddannelse, certificeringer og kurser
+
+* **Professionsbachelor i softwareudvikling**, dansk professionshøjskole, afsluttet 2012
+* **ITIL Foundation**, certificering i drift, ændringshåndtering og hændelsesstyring, 2018
+* **Agil udvikling og Scrum i praksis**, efteruddannelseskursus, 2021
+* **Sprog:** Dansk (modersmål) og engelsk på højt fagligt niveau i skrift og tale
+* **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse

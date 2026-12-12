@@ -1,10 +1,62 @@
-Testkonsulent 222
-konsulent222@example.com | +45 00 00 02 22 | Testvej 222, 0000 Testby
+TESTKONSULENT 222
+E-mail: konsulent222@example.com
+Telefon: +45 00 00 02 22
+Adresse: Testvej 222, 0000 Testby
 
-Testkonsulent 222 arbejder som dataingeniør og har brugt de seneste ni år på at opbygge, kode og vedligeholde datapipelines og rapporteringsløsninger. Fra 2020 til 2026, i alt seks år, har hovedvægten ligget i energisektoren, hvor dagligdagen har handlet om store måledatamængder, produktionsdata og løbende fejlretning sammen med analytikere og forretningsansvarlige. Før det arbejdede vedkommende tre år som dataingeniør i den offentlige sektor fra 2017 til 2020.
+OM TESTKONSULENT 222
 
-I energisektoren har Testkonsulent 222 kodet databehandlingsjobs i Spark i fem år (2021 til 2026) og skrevet samt vedligeholdt datatransformationer i dbt i fire år (2022 til 2026). Derudover har vedkommende gennem fire år fra 2022 til 2026 udviklet og tilpasset datamodeller og ledelsesrapporter i Power BI samt skrevet og optimeret udtræk i SQL i tre år (2023 til 2026). Arbejdet er gennemført i tværfaglige teams med Kanban og ugentlige prioriteringer sammen med forretningen.
+Dataingeniør og dataudvikler med ni års samlet erhvervserfaring, heraf seks år i energisektoren og tre år i den offentlige sektor. Fokus gennem hele karrieren har været at bygge pålidelige datastrømme, rydde op i komplekse kildedata og gøre tal brugbare for både drift, analyse og ledelse. I energisektoren har arbejdet i særlig grad handlet om store mængder måler-, produktions- og markedsdata, hvor koden skal køre stabilt hver dag og kunne forklares for forretningen, når tallene driller.
 
-Under de tre år i den offentlige sektor bestod opgaverne i at programmere dataindtag, rette fejl i eksisterende datastrømme og indføre faste testrutiner. I det sidste år af ansættelsen fra 2019 til 2020 kodede og vedligeholdt konsulenten datatjenester i AWS, svarende til et års praktisk erfaring på platformen.
+I hverdagen er Testkonsulent 222 rolig, nysgerrig og direkte i sin kommunikation. Når forretningen beder om et nyt nøgletal eller en ny datakilde, starter arbejdet altid med at forstå, hvordan tallene rent faktisk skal bruges i beslutninger, før første linje kode bliver skrevet. Under stramme frister omkring regulatoriske indberetninger eller skift i afregningsmodeller prioriterer vedkommende simple, testbare løsninger frem for unødvendig kompleksitet, og sørger for at efterlade tydelig dokumentation og ryddelig kode til kundens eget hold.
 
-Faglig baggrund omfatter en kandidatgrad i datalogi samt efteruddannelse i Scrum og datakvalitet. Konsulenten taler og skriver flydende dansk og engelsk. Ingen sikkerhedsgodkendelse.
+UDVALGTE OPGAVER OG ANSÆTTELSER
+
+Regionalt energiselskab (energisektoren)
+December 2023 til december 2026, senior dataingeniør
+
+Energiselskabet stod over for kraftigt voksende datamængder fra fjernaflæste elmålere og lokale produktionsanlæg, som skulle bruges til daglige belastningsprognoser og driftsoverblik. Selskabet havde brug for at samle flere ældre datakørsler i en mere ensartet platform, der kunne følge med uden daglige manuelle genkørsler.
+
+I denne opgave udviklede og optimerede Testkonsulent 222 daglige og timebaserede databehandlingsjob i Spark, så målerdata blev renset, sammenkoblet og gjort klar inden morgenens driftsmøder. Sideløbende skrev og vedligeholdt vedkommende en sammenhængende modelstruktur i dbt med faste datakvalitetstjek, sporbarhed mellem lag og tydelige navnekonventioner. Til driftsplanlæggere og ledelse programmerede og fejlrettede vedkommende datamodeller og interaktive rapporter i Power BI, så afvigelser i netbelastning og tab kunne ses direkte pr. område. Arbejdet indebar også løbende fejlretning af indlæsninger, optimering af kørselstider og tæt samarbejde med både forsyningsingeniører og interne analytikere. Ved afslutningen kørte samtlige hovedstrømme stabilt med markant kortere kørselstid, og det interne datateam overtog driften gennem faste overleveringssessioner. Anvendte teknologier i opgaven var Spark, dbt og Power BI.
+
+Nordisk energihandels- og produktionsselskab (energisektoren)
+December 2022 til november 2023, dataingeniør
+
+Selskabet handlede med strøm og drev flere produktionsenheder, hvor præcise afregningsdata og løbende indtjeningstal var afgørende for den daglige drift. Eksisterende regneark og spredte udtræk gav uoverensstemmelser mellem handelsafdelingen og regnskab.
+
+Her skrev vedkommende komplekse dataudtræk og afstemningslogik i SQL for at skabe et fælles og kontrolleret datagrundlag. Til selve den tunge databehandling udviklede og vedligeholdt konsulenten kørsler i Spark, der samlede priser, produktionsmængder og kontrakter fra flere interne systemer. Transformationslaget blev bygget og testet i dbt, så fejl i kildedata blev fanget før offentliggørelse, og resultaterne blev præsenteret i fælles rapporter og nøgletalsmodeller kodet i Power BI. Opgaven omfattede desuden løbende fejlretning ved ændringer i markedsformater og direkte sparring med controllerne om definitioner. Resultatet blev en samlet afregnings- og ledelsesrapportering, som reducerede den månedlige afstemningstid betydeligt. Teknologier brugt i opgaven var Spark, dbt, Power BI og SQL.
+
+Landsdækkende fjernvarme- og forsyningsselskab (energisektoren)
+December 2021 til november 2022, dataudvikler
+
+Forsyningsselskabet samlede driften fra flere lokale varmeværker og havde brug for et fælles datagrundlag til overvågning af varmetab, fremløbstemperaturer og kundeforbrug.
+
+Konsulenten programmerede datapipelines i Spark til løbende indlæsning og aggregering af historiske og daglige målerserier fra hele forsyningsnettet. Vedkommende skrev også forespørgsler, tabeller og datakontroller i SQL for at afsløre defekte målere og manglende aflæsninger tidligt i forløbet. En vigtig del af hverdagen bestod i at fejlrette uensartede tidsstempler og vedligeholde indlæsningsjob, når nye værker blev koblet på. Arbejdet mundede ud i et ensartet forbrugsdatasæt for alle tilsluttede områder og et godt grundlag for selskabets videre analysearbejde. I opgaven blev der arbejdet med Spark og SQL.
+
+Kommunalt ejet energiselskab (energisektoren)
+December 2020 til november 2021, dataingeniør
+
+I overgangen til en ny kundevendt afregnings- og forbrugsplatform skulle selskabet samle og kvalitetssikre kunde-, måler- og faktureringsdata fra flere gamle systemer.
+
+Her skrev, testede og vedligeholdt konsulenten datatransformationer, oprydningsregler og kontrolforespørgsler i SQL. Vedkommende fejlrettede uoverensstemmelser mellem stamdata og historiske aflæsninger, byggede faste tabelstrukturer til regnskab og kundeservice og dokumenterede samtlige forretningsregler tæt sammen med afregningsmedarbejderne. Indsatsen sikrede en ren overgang ved skiftet til den nye platform og færre kundehenvendelser om forkerte opgørelser. Den centrale teknologi i denne opgave var SQL.
+
+Statslig datastyrelse (offentlig sektor)
+December 2019 til november 2020, dataingeniør
+
+Styrelsen flyttede udvalgte offentlige dataudvekslinger og analyseopgaver til et nyt skymiljø for at opnå hurtigere klargøring af datasæt til sagsbehandling og statistik.
+
+I dette etårige forløb udviklede, kodede og vedligeholdt konsulenten indlæsningsflows, databehandlingsrutiner og lagringsstrukturer i AWS. Vedkommende fejlrettede kørsler, satte overvågning og fejlhåndtering op på de enkelte datastrømme i AWS og hjalp styrelsens faste medarbejdere med praktisk overdragelse og driftsvejledninger. Løsningen blev sat i drift efter planen og gjorde det hurtigere for styrelsen at modtage og validere eksterne indberetninger. I dette projekt var den centrale teknologi AWS.
+
+Kommunalt analyse- og datakontor (offentlig sektor)
+December 2017 til november 2019, dataudvikler
+
+Første faste ansættelse efter endt uddannelse, hvor kontoret leverede ledelsesinformation og datagrundlag til social-, skole- og teknikforvaltningerne i en større kommune.
+
+Her skrev og vedligeholdt konsulenten faste indlæsningsrutiner, datarensning og valideringskontroller til kommunens månedlige og kvartalsvise nøgletal. Arbejdet indebar løbende fejlretning ved fejlbehæftede indberetninger fra fagsystemerne, opbygning af klare datadefinitioner sammen med forvaltningernes økonomer og vedligeholdelse af dokumentation for samtlige faste udtræk. Gennem to år skabte indsatsen mere ensartede nøgletal på tværs af kommunens udvalg og færre manuelle rettelser ved budgetopfølgning.
+
+UDDANNELSE, KURSER OG FORMELLE FORHOLD
+
+Kandidatgrad i datalogi og dataanalyse, afsluttet 2017. Gennem årene suppleret med certificering som Scrum Master, kursus i datamodellering og kvalitetssikring samt kursus i agil opgaveleverance i tværfaglige teams.
+
+Sprog: Taler og skriver dansk på modersmålsniveau samt engelsk på højt forretningsmæssigt og teknisk niveau, vant til internationalt samarbejde i energihandel og teknisk dokumentation.
+
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

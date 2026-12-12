@@ -1,20 +1,75 @@
-Testkonsulent 070
-Mail: konsulent070@example.com | Tlf.: +45 00 00 00 70 | Adresse: Testvej 70, 0000 Testby
+CV | Testkonsulent 070
 
-ROLLEPROFIL
-Cloud-ingeniør med to års praktisk erfaring fra banksektoren i perioden 2024 til 2026. Testkonsulent 070 arbejder struktureret med at kode, opbygge og vedligeholde sikre driftsmiljøer i tæt samarbejde med bankens øvrige it-teams.
+Stamdata
+Navn: Testkonsulent 070
+Mail: konsulent070@example.com
+Telefon: +45 00 00 00 70
+Adresse: Testvej 70, 0000 Testby
+Sprog: Dansk
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-TEKNISK VÆRKTØJSKASSE (2 ÅRS ERFARING HVER)
-* AWS: Opsætning, vedligeholdelse og fejlretning af cloud-tjenester (2024 til 2026).
-* Terraform: Skrivning og opdatering af moduler til automatiseret klargøring af miljøer (2024 til 2026).
-* Kubernetes: Konfiguration, fejlfinding og løbende vedligeholdelse af containerklynger (2024 til 2026).
-* Azure: Implementering og vedligeholdelse af bankens kerneplatforme og testmiljøer (2024 til 2026).
+Kort profil
+Testkonsulent 070 er en målrettet og grundig cloud-ingeniør med to års fokuseret erfaring fra banksektoren. Siden januar 2025 har han arbejdet på tværs af danske og nordiske pengeinstitutter med opbygning, kodning og vedligeholdelse af driftsplatforme til både kundevendte løsninger og interne bankfunktioner. Han trives i regulerede miljøer, hvor sporbarhed, adskillelse af miljøer og dokumenterede ændringer er en fast del af hverdagen.
 
-PROJEKTER I BANKVERDENEN
-* Platformskonsolidering (2025 til 2026): Kodede infrastrukturdefinitioner i Terraform, vedligeholdt driftsmiljøer i både AWS og Azure samt fejlrettede udrulninger i Kubernetes for et internt bankteam.
-* Etablering af test- og udviklingsmiljøer (2024 til 2025): Udviklede automatiserede klargøringsforløb på tværs af Azure og AWS med Terraform og Kubernetes efter faste Scrum-ritualer.
+I samarbejdet med forretning, udviklingsteams og driftsorganisationer er Testkonsulent 070 lyttende, struktureret og hurtig til at omsætte driftskrav til konkret, testbar kode. Han er vant til at indgå i tværfaglige teams og formidle tekniske problemstillinger klart på dansk til både projektledere og driftsansvarlige. Når en udrulning eller fejlretning er tidskritisk, arbejder han roligt og metodisk, tjekker logik og ændringer grundigt og sikrer altid en ren overlevering til næste vagt eller driftsled.
 
-KURSER, SPROG OG SIKKERHED
-Har gennemført kurser i Scrum, ITIL og agil arbejdsform.
-Sprog: Dansk.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Fagligt fokus
+Rolle: Cloud-ingeniør i banksektoren (2 år, januar 2025 til december 2026)
+Teknologier: AWS (2 år), Azure (2 år), Terraform (2 år), Kubernetes (2 år)
+Arbejdsform: Infrastrukturkodning, platformsudvikling, fejlretning, vedligeholdelse og driftsklargøring
+
+Udvalgte kundeprojekter
+
+Større dansk forretningsbank
+Periode: April 2026 til december 2026 | Bank | Cloud-ingeniør
+
+Forretningsmæssig baggrund: Banken drev sine digitale kundetjenester og interne forretningsapplikationer på tværs af to skymiljøer og ønskede mere ensartede opsætninger, færre manuelle fejl og hurtigere klargøring af nye testmiljøer.
+
+Dagligt arbejde:
+- Skrev og vedligeholdt genbrugelige infrastrukturmoduler i Terraform til oprettelse af netværk, adgangsrammer og miljøer på tværs af AWS og Azure.
+- Programmerede konfigurationer og opdateringsforløb til bankens produktionsklynger i Kubernetes.
+- Fejlrettede drifts- og skaleringshændelser i både AWS og Azure i tæt samarbejde med applikationsteams.
+- Vedligeholdt eksisterende klynger i Kubernetes gennem planlagte versionsopgraderinger uden afbrydelser for bankens kunder.
+- Dokumenterede konfigurationer og testresultater som led i bankens interne godkendelsesproces.
+
+Resultat og overdragelse: Banken fik en ensartet skabelonpakke, som reducerede oprettelsestiden for nye miljøer markant. Moduler og driftsvejledninger blev overdraget til bankens faste platformsteam.
+Teknologier: AWS, Azure, Terraform, Kubernetes.
+
+Nordisk investerings- og erhvervsbank
+Periode: August 2025 til marts 2026 | Bank | Cloud-ingeniør
+
+Forretningsmæssig baggrund: Bankens erhvervsområde gennemførte en modernisering af betalings- og rådgivningsløsninger, som krævede stabil og gentagelig drift på tværs af test-, præproduktions- og produktionsmiljøer.
+
+Dagligt arbejde:
+- Kodede miljøopsætninger og standardiserede ændringsforløb i Terraform til både Azure og AWS.
+- Udviklede og vedligeholdt kørselskonfigurationer og ressourcegrænser i Kubernetes til bankens centrale tjenester.
+- Fejlrettede opstarts- og forbindelsesfejl mellem applikationer under indkøring af nye versioner.
+- Vedligeholdt daglig overvågning, rettede afvigelser i skymiljøerne og hjalp udviklingsteams med fejlfinding i Kubernetes.
+- Deltog i faste sprintplanlægninger, kodegennemgange og forberedelse af udrulningsvinduer.
+
+Resultat og overdragelse: Løsningerne blev sat i produktion til den aftalte dato med stabil drift gennem bankens årsafslutning. Alle ændringer blev afleveret som veldokumenteret kode med klare driftsinstrukser.
+Teknologier: AWS, Azure, Terraform, Kubernetes.
+
+Dansk lokal- og sparebank
+Periode: Januar 2025 til juli 2025 | Bank | Cloud-ingeniør
+
+Forretningsmæssig baggrund: Banken ønskede at opbygge en moderne skydriftsplatform som fundament for nye kunde- og sagsbehandlingstjenester samt reducere afhængigheden af manuel serveradministration.
+
+Dagligt arbejde:
+- Programmerede grundlæggende infrastruktur i Terraform til etablering af nye udviklings- og testmiljøer i AWS og Azure.
+- Opsatte og vedligeholdt bankens indledende containerklynger i Kubernetes til afvikling af interne tjenester.
+- Skrev og fejlrettede opsætningsfiler, så nye versioner kunne afprøves ensartet før idriftsættelse.
+- Vedligeholdt og dokumenterede driftsrutiner sammen med bankens interne it-medarbejdere.
+
+Resultat og overdragelse: Banken fik et driftsklart og dokumenteret grundlag, som gjorde det muligt for interne teams at bygge videre på platformen efter projektets afslutning.
+Teknologier: AWS, Azure, Terraform, Kubernetes.
+
+Uddannelse, kurser og certificeringer
+- Professionsbachelor i it-teknologi og systemudvikling, dansk erhvervsakademi (2024)
+- Certificering i Scrum og agil leverance (2025)
+- ITIL Foundation kursus i drifts- og ændringsstyring (2025)
+- Kurser i struktureret fejlfinding og drift i regulerede finansielle miljøer
+
+Sprog og sikkerhedsgodkendelse
+Sprog: Dansk (modersmål).
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

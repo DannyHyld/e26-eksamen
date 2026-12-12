@@ -1,19 +1,130 @@
+CURRICULUM VITAE
+
 Testkonsulent 026
-Mail: konsulent026@example.com | Tlf.: +45 00 00 00 26 | Adresse: Testvej 26, 0000 Testby
+Løsnings- og it-arkitekt med fokus på banksektoren
+E-mail: konsulent026@example.com
+Telefon: +45 00 00 00 26
+Adresse: Testvej 26, 0000 Testby
+Status: Aktiv og tilgængelig for nye opgaver
+Sprog: Dansk på modersmålsniveau i skrift og tale
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-PROFILKORT
-- Rolle: IT-arkitekt med fem års erfaring i banksektoren.
-- Hovedfokus: Design af sammenhængende løsninger mellem centrale banksystemer og nyere platforme.
-- Sprog: Dansk.
-- Sikkerhed: Sikkerhedsgodkendt.
+FAGLIG OG PERSONLIG PROFIL
 
-ERFARING I BANKSEKTOREN
-Testkonsulent 026 har i fem år arbejdet som arkitekt i finansielle virksomheder og har gennem hele perioden fastlagt løsningsdesigns på z/OS. Opgaverne har handlet om at sikre høj oppetid, tydelig dokumentation og gnidningsfri overlevering til drift og udviklingsteams.
+Jeg har fem års samlet erfaring som it-arkitekt og løsningsarkitekt i banksektoren. Min styrke ligger i at skabe sammenhæng mellem tunge kernebankplatforme og nyere skymiljøer, så forretningens behov kan gennemføres uden at sætte driftssikkerhed, sporbarhed eller regulatoriske krav over styr. Jeg trives i komplekse bankorganisationer, hvor mange interesser skal forenes, og hvor beslutninger skal kunne forsvares over for både direktion, risikofunktion og tekniske teams.
 
-Udvalgte indsatsområder uden faste årstal:
-- Kernesystemer (fem år): Var arkitekt for kapacitets- og integrationsdesign på z/OS i tæt samarbejde med driftsansvarlige og forretningsanalytikere.
-- Betalings- og kontoløsninger (tre år): Designede datastrukturer og adgangsmønstre omkring DB2 samt fastlagde grænseflader for eksisterende moduler baseret på COBOL.
-- Modernisering af bankplatform (tre år): Tegnede løsningen for samspillet mellem centrale funktioner og nye services på Azure, så banken kunne udrulle ændringer i mindre trin med lav driftsrisiko.
+I samarbejdet er Testkonsulent 026 rolig, direkte og systematisk. Jeg bruger tid på at forstå de bagvedliggende forretningsprocesser, før der tegnes kasser på tavlen, og jeg foretrækker klare arkitekturbeslutninger med tydelige konsekvenser frem for lange, teoretiske notater. Når tidsplaner strammer til, eller når uenigheder opstår mellem udviklingshold og driftsenheder, samler jeg parterne om et fælles faktuelt grundlag, får risici frem i lyset og sikrer fremdrift gennem realistiske delmål. Jeg kommunikerer ubesværet på tværs af produktejere, projektledere og tekniske specialister og sætter en ære i at aflevere dokumentation, som organisationen reelt kan arbejde videre på efter projektets afslutning.
 
-METODER OG KURSER
-Testkonsulent 026 arbejder struktureret efter TOGAF, ITIL og agil leverance. Har gennemført kurser i forretningsarkitektur og risikostyring i den finansielle sektor. Vant til at holde arkitekturgennemgange for både teknikere og ledelse på dansk.
+KERNEKOMPETENCER OG ERFARINGSOVERBLIK
+
+Rolle og branche
+It-arkitekt og løsningsarkitekt i banksektoren: 5 år (december 2021 til december 2026)
+
+Teknologisk arkitekturerfaring
+z/OS: 5 år
+DB2: 3 år
+COBOL: 3 år
+Azure: 3 år
+
+Arkitekturdiscipliner
+Målbilleder og løsningsdesign, datamodellering på konceptuelt og logisk niveau, moderniseringsstrategier for kernebank, snitfladedesign, arkitekturstyring, risikovurdering og teknisk beslutningsstøtte til styregrupper.
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Juli 2025 til december 2026
+Kunde og branche: Større dansk detailbank (Bank)
+Rolle: Løsningsarkitekt
+
+Baggrund: Banken ønskede at give rådgivere og privatkunder hurtigere indsigt i kontobevægelser, kreditrammer og reservationer uden at belaste de centrale transaktionssystemer yderligere i spidsbelastningsperioder. Opgaven krævede et samlet målbillede på tværs af kernebank og skyplatform.
+
+Ansvar og opgaver i hverdagen:
+- Designede den overordnede løsningsarkitektur for aflastning af forespørgsler mellem bankens kerne på z/OS og nye præsentationslag i Azure.
+- Fastlagde principper for datareplikering, opdateringsfrekvens og datakonsistens fra centrale tabeller i DB2 til læseoptimerede datastrukturer i Azure.
+- Tegnede løsningen for hændelsesbaseret udveksling og opstillede krav til svartider, fejlsikring og genkørsel ved udfald.
+- Gennemførte arkitekturgennemgange med bankens interne arkitekturråd, informationssikkerhed og driftsansvarlige for at sikre godkendelse inden opstart af udvikling.
+- Udarbejdede beslutningsoplæg til programejeren, der sammenlignede omkostninger, driftsrisici og vedligeholdelsesbyrde ved to forskellige integrationsmønstre.
+- Sparrede løbende med de tekniske teams om tolkning af designbeslutninger, så løsningen holdt sig inden for aftalte rammer.
+
+Resultat og overdragelse: Målbilledet blev godkendt uden forbehold, og første bølge af rådgiverfunktioner gik i produktion i efteråret 2026 med stabil belastning på kerneplatformen. Samtlige arkitekturtegninger og beslutningslogge blev overdraget til bankens faste domænearkitekter.
+Teknologier i projektet: z/OS, DB2, Azure.
+
+December 2024 til juni 2025
+Kunde og branche: Dansk erhvervs- og privatbank (Bank)
+Rolle: It-arkitekt
+
+Baggrund: Efter en organisatorisk sammenlægning af to erhvervsafdelinger manglede banken et ensartet grundlag for kundeoverblik og risikorapportering. Data lå spredt på tværs af centrale registre og nyere analytiske miljøer.
+
+Ansvar og opgaver i hverdagen:
+- Var arkitekt for sammenkædningen mellem centrale kunderegistre i DB2 på z/OS og rapporteringskomponenter i Azure.
+- Fastlagde ejerskab for stamdata og udarbejdede en fælles domænemodel, så kreditafdeling og finansafdeling arbejdede ud fra samme definitioner.
+- Designede adgangs- og segmenteringsmodeller på arkitekturniveau, så følsomme erhvervsdata blev adskilt efter gældende bankregler.
+- Faciliterede arbejdsseminarer mellem forretningsanalytikere og driftsansvarlige for at afdække afhængigheder før hvert leverancetrin.
+- Vedligeholdt projektets risikolog for tekniske afhængigheder og sikrede tidlig afklaring af kapacitetsbehov.
+
+Resultat og overdragelse: Banken fik et godkendt referencemønster for fremtidige dataleverancer fra kernebanken til skyen, hvilket reducerede forberedelsestiden på efterfølgende dataprojekter mærkbart. Løsningen blev afleveret med fuld sporbarhed til bankens arkitekturgruppe.
+Teknologier i projektet: z/OS, DB2, Azure.
+
+December 2023 til november 2024
+Kunde og branche: Nordisk finanskoncern (Bank)
+Rolle: Systemarkitekt
+
+Baggrund: Koncernen stod over for skærpede krav til gennemsigtighed i betalingsafvikling og ønskede samtidig at nedbringe kompleksiteten i en ældre kerneapplikation, som var vokset over flere årtier.
+
+Ansvar og opgaver i hverdagen:
+- Designede en trinvis moderniseringsplan, hvor forretningsregler i ældre COBOL-moduler på z/OS blev kortlagt og opdelt i velafgrænsede domænefunktioner.
+- Fastlagde ny logisk datastruktur i DB2, så betalingshistorik og afstemningsdata kunne tilgås mere ensartet uden dyre specialudtræk.
+- Tegnede målbilledet for udflytning af udvalgte kunde- og rapporteringstjenester til Azure, mens kerneafviklingen forblev på z/OS.
+- Udarbejdede grænsefladekontrakter og fejlhåndteringsprincipper på tværs af kerneplatformen og de nye skymoduler.
+- Deltog som arkitekt i styregruppemøder for at synliggøre konsekvenser ved omfangsændringer og sikre opbakning til nedlukning af forældede snitflader.
+
+Resultat og overdragelse: To centrale forretningsområder fik indført klare snitflader, og første del af rapporteringsløsningen blev flyttet til Azure efter planen. Dokumentation og overgangsplan blev overdraget til koncernens interne løsningsarkitekter.
+Teknologier i projektet: z/OS, DB2, COBOL, Azure.
+
+Januar 2023 til november 2023
+Kunde og branche: Landsdækkende bankfællesskab (Bank)
+Rolle: Teknisk arkitekt
+
+Baggrund: Bankfællesskabet skulle forberede sine centrale kontoførings- og afregningsløsninger til nye lovkrav om rapportering og kortere afviklingsvinduer på tværs af tilknyttede pengeinstitutter.
+
+Ansvar og opgaver i hverdagen:
+- Var arkitekt for opdeling af tunge kørselsforløb på z/OS, så lovpligtige opgørelser kunne gennemføres inden for snævrere tidsfrister.
+- Kortlagde kritiske afhængigheder på tværs af eksisterende COBOL-komponenter og designede en renere modulstruktur for beregningslogikken.
+- Fastlagde krav til logning, revisionsspor og kontrolpunkter, så både intern revision og pengeinstitutternes compliance-enheder kunne efterprøve afviklingen.
+- Samarbejdede tæt med testledelse og driftsplanlægning om at definere realistiske volumen- og belastningsscenarier i designfasen.
+- Gennemgik løsningsforslag fra eksterne underleverandører og sikrede overensstemmelse med fællesskabets arkitekturprincipper.
+
+Resultat og overdragelse: Afviklingsvinduet blev reduceret med god margin til myndighedsfristerne, og arkitekturen dannede efterfølgende skabelon for lignende regelændringer i fællesskabet.
+Teknologier i projektet: z/OS, COBOL.
+
+December 2021 til december 2022
+Kunde og branche: Regional sparekasse og bankkoncern (Bank)
+Rolle: Løsningsarkitekt
+
+Baggrund: I forbindelse med en opdatering af bankens kredit- og låneprocesser skulle eksisterende beregningskerner dokumenteres og tilpasses nye produktvarianter uden at forstyrre den daglige drift.
+
+Ansvar og opgaver i hverdagen:
+- Kortlagde den eksisterende løsningsarkitektur for låne- og renteberegning baseret på COBOL og z/OS.
+- Designede tilpasninger i snitflader mellem rådgiverflader og kerneberegninger, så nye lånetyper kunne oprettes med færre manuelle arbejdsgange.
+- Fastlagde principper for versionshåndtering af produktregler og sikrede tydelig adskillelse mellem forretningskonfiguration og programlogik.
+- Udarbejdede arkitekturbeskrivelser og konsekvensanalyser til brug for bankens ændringsråd og interne it-udvikling.
+- Støttede projektledelsen med nedbrydning af tekniske opgaver og vurdering af risici forud for produktionssætning.
+
+Resultat og overdragelse: Testkonsulent 026 afleverede et sammenhængende arkitekturgrundlag, som gjorde det muligt for banken at lancere tre nye låneprodukter til tiden og uden driftsforstyrrelser.
+Teknologier i projektet: z/OS, COBOL.
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+2018 til 2021: Cand.merc.it, dansk universitet med fokus på forretningsarkitektur og it-styring
+2015 til 2018: Erhvervsøkonomi og it, bacheloruddannelse
+
+Certificeringer og kurser
+TOGAF certificering i virksomhedsarkitektur (2024)
+SAFe certificering i agil skaleret leverance (2023)
+ITIL Foundation i drifts- og ændringsstyring (2022)
+Internt efteruddannelsesforløb i arkitekturstyring i finansielle virksomheder (2022)
+
+FORMELLE OPLYSNINGER
+
+Sprog: Dansk, flydende i skrift og tale.
+Sikkerhedsgodkendelse: Indehaver af gyldig sikkerhedsgodkendelse.
+Geografi: Fleksibel i forhold til både tilstedeværelse hos kunden og hybridt samarbejde.

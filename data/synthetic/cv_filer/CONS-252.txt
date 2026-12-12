@@ -1,17 +1,142 @@
-Testkonsulent 252
+TESTKONSULENT 252
+IT-projektleder i medicinalbranchen med fokus på informationssikkerhed og regulerede leverancer
+
 Mail: konsulent252@example.com
 Telefon: +45 00 00 02 52
 Adresse: Testvej 252, 0000 Testby
 
-Baggrund
-Testkonsulent 252 er IT-projektleder med otte års sammenhængende erfaring i pharmabranchen fra 2018 til 2026. Konsulenten styrer sikkerheds- og complianceprojekter fra opstart til overdragelse i drift med fast greb om tidsplan, økonomi, risikolog og ledelsesrapportering.
+KORT PROFIL
 
-Ledelseserfaring i pharma
-Gennem de seneste tre år fra 2023 til 2026 har Testkonsulent 252 ledet koncernens opbygning og vedligeholdelse af ledelsessystemet efter ISO 27001, herunder koordinering af interne audits, opfølgning på handleplaner og dialog med forretningsledelsen.
+Jeg er en struktureret og handlekraftig IT-projektleder med 8 års erfaring fra medicinal- og life science-branchen (december 2018 til december 2026). De første fem år ledte jeg bredt forankrede IT- og forretningsprojekter inden for produktions-IT, kvalitetsstyring, kliniske leverancer og driftsstabilitet. De seneste tre år har jeg specialiseret mig i at lede komplekse informationssikkerhedsprojekter i stærkt regulerede medicinalvirksomheder.
 
-Fra 2024 til 2026, i alt to år, har konsulenten samtidig været ansvarlig for tre centrale sikkerhedsinitiativer i pharmasektoren: et projekt om etablering af overvågning omkring SIEM, et tværgående projekt for indførelse af adgangsstyring gennem IAM samt et forandringsprogram med fokus på Zero Trust på tværs af forsknings- og produktionsenheder. I alle tre spor styrede Testkonsulent 252 leverandører, havde budgetansvar og koordinerede testforløb og kommunikation med berørte afdelinger.
+Som projektleder skaber Testkonsulent 252 ro, overblik og fremdrift i opgaver med mange afhængigheder mellem forretning, IT-drift, kvalitetssikring og eksterne leverandører. Jeg er vant til at have det fulde ansvar for tidsplan, økonomi, risikostyring og styregrupperapportering. Min tilgang er direkte og samarbejdsorienteret: jeg sørger for, at alle kender deres ansvar, at svære beslutninger løftes i tide, og at dokumentation og efterlevelse af myndighedskrav indgår som en naturlig del af planen fra første dag.
 
-Tidligere i perioden fra 2018 til 2023 ledte konsulenten generelle IT-leveranceprojekter i samme branche med fokus på procesoptimering, dokumentationskrav og overdragelse til drift.
+NØGLEOPLYSNINGER
 
-Metoder og rammevilkår
-Certificeret i PRINCE2, IPMA og SAFe. Stærkt vant til interessenthåndtering i regulerede miljøer. Behersker dansk og engelsk flydende i skrift og tale. Testkonsulent 252 er sikkerhedsgodkendt.
+- Rolle: IT-projektleder / senior projektleder (8 års erfaring)
+- Branche: Medicinal- og life science-industrien (pharma)
+- Sprog: Dansk (modersmål) og engelsk (flydende på forhandlingsniveau)
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+
+FAGLIGT FOKUS OG STYRING
+
+Sikkerhedsområder og rammeværk (ledelse af implementerings- og modenhedsprojekter):
+- ISO 27001: 3 år (2024 til 2026)
+- SIEM: 2 år (2025 til 2026)
+- Zero Trust: 2 år (2025 til 2026)
+- IAM: 2 år (2025 til 2026)
+
+Projektledelse og styringsmetoder:
+- PRINCE2, SAFe, Scrum og ITIL
+- Budgetansvar, leverandørstyring, styregrupperapportering, risikohåndtering og forankring i regulerede GxP-miljøer.
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Januar 2025 til december 2026 (2 år)
+International medicinalkoncern med produktion og forskning (pharma)
+Rolle: Senior IT-projektleder for sikkerhedsprogram
+
+Baggrund: Koncernen igangsatte et toårigt koncernprogram for at løfte modenheden inden for informationssikkerhed på tværs af forskningsafdelinger, produktionssteder og administrativ drift som svar på skærpede krav fra kunder og myndigheder.
+
+Ansvar og styring:
+- Ledte det samlede sikkerhedsprogram på tværs af fire delprojekter med direkte rapportering til CIO og koncernens sikkerhedsudvalg.
+- Havde budgetansvar for et tocifret millionbeløb samt kontrakt- og leveranceopfølgning over for tre eksterne rådgivnings- og implementeringspartnere.
+- Styrede udrulningen af et fælles ledelsessystem for informationssikkerhed efter ISO 27001 frem mod uafhængig ekstern certificering.
+- Koordinerede etablering og indkøring af en ny central overvågnings- og hændelsesplatform baseret på SIEM i tæt samarbejde med drifts- og sikkerhedsteamet.
+- Var ansvarlig for planlægning og trinvis indførelse af Zero Trust-principper for adgang til følsomme forsknings- og produktionssystemer.
+- Ledte projektet for ny samlet identitets- og adgangsstyring inden for IAM, herunder rolleoprydning, attesteringsgange og overdragelse til forretningens systemejere.
+
+Leverede resultater: Koncernen opnåede planmæssig certificering efter ISO 27001, satte ny SIEM-overvågning og styrket IAM i drift til tiden og gennemførte første fase af Zero Trust-udrulningen uden afbrydelser i produktionen.
+Fokusområder og teknologier: ISO 27001, SIEM, Zero Trust, IAM.
+
+Januar 2024 til december 2024 (1 år)
+Dansk biotek- og lægemiddelvirksomhed (pharma)
+Rolle: IT-projektleder for informationssikkerhed
+
+Baggrund: Efter vækst og indgåelse af nye internationale partnerskaber havde selskabet behov for at formalisere sine sikkerhedsprocesser og dokumentere styringen af følsomme forskningsdata.
+
+Ansvar og styring:
+- Ledte projektet for indførelse og forankring af informationssikkerhedsledelse efter ISO 27001 på tværs af IT, kvalitetssikring og forskning.
+- Var ansvarlig for afdækning af mangler, udarbejdelse af handlingsplan, milepælsplan og løbende risikorapportering til direktionen.
+- Koordinerede arbejdet mellem interne procesejere, jurister og eksterne revisorer under forberedelsen til den afsluttende certificeringsgennemgang.
+- Styrede udarbejdelsen af politikker, beredskabsplaner og faste årshjul for ledelsesevaluering og intern kontrol.
+- Havde budgetansvar for projektets eksterne bistand og undervisningsforløb for medarbejdere på både dansk og engelsk.
+
+Leverede resultater: Virksomheden gennemførte en vellykket certificering efter ISO 27001 inden for budget og fik etableret faste driftsrutiner for risikostyring og revision.
+Fokusområder og teknologier: ISO 27001.
+
+Maj 2022 til december 2023 (1 år og 8 måneder)
+Nordisk medicinalproducent (pharma)
+Rolle: IT-projektleder
+
+Baggrund: Virksomheden skulle ensarte arbejdsgange og systemunderstøttelse for kvalitetsdokumentation og afvigelseshåndtering på to produktionssteder i Danmark og Sverige.
+
+Ansvar og styring:
+- Ledte det tværgående projektteam med deltagere fra produktion, kvalitetssikring, IT og en ekstern systemleverandør.
+- Havde budgetansvar og styrede løbende ændringsanmodninger, afhængigheder og resurseallokering på tværs af de to produktionssteder.
+- Koordinerede den samlede valideringsplan, testafvikling og godkendelse af dokumentation i henhold til gældende medicinalkrav.
+- Var ansvarlig for månedlig styregrupperapportering samt håndtering af forretningsmæssige risici ved overgangen fra gamle arbejdsgange.
+- Planlagde og styrede undervisning af over 250 brugere samt overdragelse til intern support og drift.
+
+Leverede resultater: De to produktionssteder gik over til ensartede processer uden produktionsstop, og gennemløbstiden for lukning af kvalitetsafvigelser faldt mærkbart.
+
+Januar 2021 til april 2022 (1 år og 4 måneder)
+Europæisk life science-koncern med dansk udviklingsafdeling (pharma)
+Rolle: Projektleder for kliniske IT-leverancer
+
+Baggrund: Udviklingsafdelingen gennemførte en række sammenhængende opgraderinger af systemer til håndtering af kliniske studier og myndighedsindsendelser.
+
+Ansvar og styring:
+- Ledte tre sammenhængende leveranceprojekter i et internationalt miljø med daglig koordinering på engelsk.
+- Styrede tidsplaner, testvinduer og leverancer fra eksterne leverandører, så igangværende kliniske studier ikke blev forsinket.
+- Var ansvarlig for ændringsstyring, fejlprioritering og godkendelsesforløb med kvalitetssikring før hver produktionssætning.
+- Koordinerede ugentlige statusmøder mellem studieledere, IT-drift og leverandørernes projektledere.
+- Sikrede systematisk overdragelse af driftsvejledninger og brugerstøtte efter hver opgradering.
+
+Leverede resultater: Alle tre opgraderinger blev gennemført inden for de fastlagte godkendelsesvinduer og bestod efterfølgende intern kvalitetsgennemgang uden væsentlige bemærkninger.
+
+Oktober 2019 til december 2020 (1 år og 3 måneder)
+Mellemstor dansk lægemiddelvirksomhed (pharma)
+Rolle: IT-projektleder
+
+Baggrund: Virksomheden ønskede at styrke driftsstabilitet og beredskab for sine produktionsnære IT-systemer efter flere mindre driftsforstyrrelser.
+
+Ansvar og styring:
+- Ledte projektet for etablering af nye driftsaftaler, hændelsesgange og genoprettelsesøvelser på tværs af interne teams og eksterne driftsleverandører.
+- Var ansvarlig for kortlægning af kritiske systemafhængigheder sammen med produktionsledelsen og kvalitetssikring.
+- Styrede planlægning og gennemførelse af to fuldskala beredskabsøvelser med opfølgende forbedringsplaner.
+- Koordinerede udarbejdelsen af faste service- og rapporteringsmål samt månedlige driftsmøder med leverandørerne.
+
+Leverede resultater: Antallet af uplanlagte driftsafbrydelser blev reduceret væsentligt, og virksomheden fik dokumenterede og afprøvede beredskabsprocedurer.
+
+December 2018 til september 2019 (10 måneder)
+Dansk medicinalvirksomhed inden for speciallægemidler (pharma)
+Rolle: Junior projektleder / IT-projektleder (fastansat)
+
+Baggrund: I sin første stilling som projektleder varetog Testkonsulent 252 den daglige koordinering af mindre og mellemstore IT-forbedringsprojekter i tæt samspil med forretningsafdelingerne.
+
+Ansvar og styring:
+- Koordinerede tidsplaner, opgavelister og leverancer på tværs af interne IT-specialister og eksterne samarbejdspartnere.
+- Styrede ugentlige projektmøder, beslutningsreferater og opfølgning på risici og åbne punkter.
+- Var ansvarlig for brugerinddragelse, testkoordinering og løbende statusrapportering til IT-chefen.
+- Ledte selvstændigt afslutningen og overdragelsen af fire interne forbedringsprojekter til den faste driftsorganisation.
+
+Leverede resultater: Samtlige fire projekter blev afsluttet til tiden og skabte et solidt grundlag for skiftet til større og mere komplekse projektlederroller.
+
+CERTIFICERINGER, UDDANNELSE OG SPROG
+
+Uddannelse:
+- Cand.merc. i IT-ledelse og forretningsudvikling, dansk universitet (afsluttet 2018)
+
+Certificeringer:
+- PRINCE2 Practitioner
+- SAFe Agilist
+- Scrum Master
+- ITIL Foundation
+
+Sprog:
+- Dansk: Modersmål, flydende i skrift og tale.
+- Engelsk: Flydende i skrift og tale, dagligt arbejdssprog med internationale leverandører og styregrupper.
+
+Sikkerhedsgodkendelse:
+- Har gyldig sikkerhedsgodkendelse.

@@ -1,22 +1,135 @@
-Testkonsulent 157
-Adresse: Testvej 157, 0000 Testby
+# CV: Testkonsulent 157
+
+**Kontaktoplysninger**
+Navn: Testkonsulent 157
 Mail: konsulent157@example.com
 Telefon: +45 00 00 01 57
+Adresse: Testvej 157, 0000 Testby
+Status: Aktiv
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
 
-SAMMENDRAG
-Erfaren cloud-ingeniør med seksten års sammenhængende erfaring i pharmabranchen, fra 2010 til 2026. Testkonsulent 157 arbejder hands-on med kodning, automatisering, driftssikring og fejlretning af skymiljøer i tæt samarbejde med produktudvikling og kvalitetssikring.
+---
 
-TIDSLINJE OG TEKNISK ARBEJDE I PHARMA
-2010 til 2026 (seksten år): Cloud-ingeniør i medicinalvirksomheder
-Gennem hele perioden har arbejdet bestået i at bygge, vedligeholde og fejlrette infrastruktur og afviklingsplatforme til forskning og produktion.
+## Faglig profil og samarbejdsstil
 
-* Siden 2011 (femten år) med Azure: Udviklede og vedligeholdt skymiljøer, netværksopsætninger og automatiserede driftsrutiner i Azure på tværs af test- og produktionsmiljøer.
-* Siden 2012 (fjorten år) med Kubernetes og Terraform: Skrev genbrugelige moduler i Terraform til oprettelse af miljøer og programmerede samt vedligeholdt kørselskonfigurationer i Kubernetes til virksomhedens interne applikationer.
-* Siden 2014 (tolv år) med AWS: Programmerede infrastrukturkode, fejlrettede hændelser og vedligeholdt driftssetup i AWS til globale forskningsenheder med strenge krav til oppetid.
+Med 16 års sammenhængende erfaring som cloud-ingeniør i medicinal- og pharmaindustrien arbejder Testkonsulent 157 dybt nede i den praktiske opbygning, kodning og driftssikring af regulerede cloud-platforme. Erfaringen spænder over 15 år med Azure, 14 år med Kubernetes, 14 år med Terraform og 12 år med AWS, samlet gennem langvarige engagementer hos både globale medicinalkoncerner og specialiserede forsknings- og produktionsvirksomheder.
 
-SAMARBEJDE OG METODER
-Testkonsulent 157 har arbejdet efter SAFe, Scrum og ITIL i internationale teams og har gennemført løbende kurser i sikker driftspraksis og agil leverance.
+Hverdagen i pharmabranchen stiller klare krav til sporbarhed, reproducerbarhed og dokumenterede ændringer. Det passer godt til den måde, Testkonsulent 157 arbejder på. Løsninger bygges som kode fra starten, så hvert miljø kan genskabes ensartet, testes grundigt og dokumenteres uden manuelle genveje. Når forskningsafdelinger, kvalitetsfunktioner og produktionsteam har modsatrettede behov mellem hastighed og kontrol, fungerer konsulenten som det rolige bindeled, der oversætter kravene til konkret infrastrukturkode og robuste driftsmønstre.
 
-SPROG OG SIKKERHEDSGODKENDELSE
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+I pressede forløb, eksempelvis ved revisioner, platformsmigreringer eller ustabile produktionsmiljøer, træder Testkonsulent 157 til med systematisk fejlsøgning frem for gætterier. Kommunikation med både tekniske kolleger og forretningsansvarlige er nøgtern, konkret og uden unødigt fagsprog. Målet er altid at aflevere en løsning, som kundens egne folk forstår, kan videreudvikle på og trygt kan drive videre efter projektets afslutning.
+
+---
+
+## Teknisk erfaringsoversigt
+
+Samlet rolle: Cloud-ingeniør og senior cloud-udvikler i 16 år (december 2010 til december 2026), udelukkende inden for pharmabranchen.
+Anvendte platforme og værktøjer i praksis: Azure (15 år), Kubernetes (14 år), Terraform (14 år) og AWS (12 år).
+Arbejdsform: Praktisk kodning af infrastruktur, automatisering af platforme, klusteropsætning, vedligeholdelse, opgradering og fejlretning i produktionsnære og validerede miljøer.
+
+---
+
+## Erfaringshistorik og udvalgte kundeprojekter
+
+### Senior cloud-ingeniør hos international medicinalkoncern (Pharma)
+**Periode:** Foråret 2024 til december 2026 (knap 3 år)
+
+Koncernen ønskede at samle sine globale platforme til kliniske data og laboratorieunderstøttelse på en fælles teknisk bund på tværs af både Azure og AWS. Formålet var at reducere vedligeholdelsesomkostningerne og gøre det hurtigere for nye forskningsteams at få stillet godkendte, fuldt sporbare miljøer til rådighed.
+
+I dette forløb udviklede og skrev Testkonsulent 157 genanvendelige moduler i Terraform til standardiseret oprettelse af netværk, miljøadskillelse og skalerbare beregningsmiljøer i både Azure og AWS. Samtidig programmerede og vedligeholdt konsulenten opsætningen af Kubernetes på tværs af flere regioner, så applikationsteams kunne udrulle nye versioner uden nedetid. En stor del af arbejdet bestod i at fejlrette opgraderingsforløb i Kubernetes, fjerne manuelle konfigurationstrin og skrive automatiske kontroller, der sikrede, at produktionsmiljøerne ikke drev væk fra den godkendte kodebase. Derudover deltog konsulenten i tæt sparring med kvalitetsafdelingen omkring teknisk dokumentation af ændringer og overdragelse til det faste platformsteam.
+
+Ved udgangen af 2026 kørte mere end fyrre interne applikationer på den nye fælles platform. Tiden fra bestilling til godkendt testmiljø blev reduceret fra flere uger til få timer, og overdragelsen til internt personale blev gennemført med komplette driftsvejledninger.
+
+*Anvendte teknologier:* Azure, AWS, Kubernetes, Terraform
+
+---
+
+### Cloud-ingeniør hos dansk forskningsbaseret pharmavirksomhed (Pharma)
+**Periode:** Begyndelsen af 2022 til foråret 2024 (2 år)
+
+Virksomheden oplevede kraftig vækst i mængden af data fra prækliniske og kliniske forsøg og havde brug for en mere skalerbar cloud-platform. De eksisterende miljøer var vokset frem ad hoc og var tunge at opgradere og dokumentere forud for myndighedsinspektioner.
+
+Testkonsulent 157 skrev hele det nye fundament som infrastrukturkode i Terraform og flyttede gradvist arbejdsbyrder fra ældre opsætninger over på strukturerede miljøer i Azure og AWS. Konsulenten udviklede og vedligeholdt klusterkonfigurationer i Kubernetes til virksomhedens interne analysetjenester, implementerede ensartet skalering ved spidsbelastning og fejlrettede netværks- og rettighedsproblemer mellem adskilte zoner. Undervejs kodede konsulenten også forbedringer til opdateringsrutiner, så sikkerhedsopdateringer i Kubernetes og underliggende platformslag kunne rulles igennem i faste intervaller uden afbrydelse for forskerne.
+
+Projektet gav virksomheden et fuldt dokumenteret og reproducerbart miljø, som bestod ekstern kvalitetsgennemgang uden anmærkninger på den tekniske infrastruktur.
+
+*Anvendte teknologier:* Azure, AWS, Kubernetes, Terraform
+
+---
+
+### Cloud-ingeniør hos europæisk medicinalproducent med klinisk produktion (Pharma)
+**Periode:** 2020 til 2022 (2 år)
+
+Medicinalproducenten skulle modernisere understøttende it-platforme omkring batchfrigivelse, kvalitetsovervågning og sporbarhed i produktionen. Kravene til oppetid og nøjagtig ændringskontrol var høje, da driftsstop direkte forsinkede leverancer til hospitaler.
+
+I hverdagen programmerede og vedligeholdt konsulenten miljøskabeloner i Terraform til både AWS og Azure og stod for selve opbygningen og den løbende vedligeholdelse af driftskritiske Kubernetes klynger. Konsulenten udviklede automatiske genoprettelsesrutiner til katastrofeberedskab, fejlrettede ustabile udrulninger efter applikationsopdateringer og optimerede ressourceforbruget på tværs af klyngerne. En væsentlig opgave var at kode adskillelsen mellem udviklings-, test-, validerings- og produktionsmiljøer, så alle ændringer fulgte samme gennemprøvede sti.
+
+Resultatet var højere stabilitet i de produktionsnære it-tjenester, halveret gendannelsestid under årlige beredskabsøvelser og et internt team, der selv kunne vedligeholde Terraform modulerne efter overdragelsen.
+
+*Anvendte teknologier:* AWS, Azure, Kubernetes, Terraform
+
+---
+
+### Cloud-ingeniør hos nordisk biotek- og pharmavirksomhed (Pharma)
+**Periode:** 2018 til 2020 (2 år)
+
+Virksomheden havde overtaget flere mindre forskningsenheder og stod med uensartede løsninger på tværs af cloud-leverandører. Ledelsen igangsatte et konsolideringsprogram for at samle drift, omkostningsstyring og teknisk styring i en fælles platform.
+
+Her kodede konsulenten nye fælles grundmoduler i Terraform og etablerede standardiserede landingszoner i både Azure og AWS. Derudover udviklede og vedligeholdt konsulenten driftssikre platformstjenester i Kubernetes, fejlrettede kapacitetsproblemer under store beregningskørsler og udarbejdede konkrete arbejdsgange til opgradering af klyngerne. Konsulenten arbejdede tæt sammen med de enkelte produktteams for at få deres eksisterende tjenester tilpasset og flyttet uden tab af data.
+
+Ved afslutningen var de tilkøbte enheder fuldt integreret på den fælles platform, og virksomheden opnåede mærkbare besparelser gennem bedre udnyttelse af beregningskapaciteten.
+
+*Anvendte teknologier:* Azure, AWS, Kubernetes, Terraform
+
+---
+
+### Cloud-udvikler hos international medicinalvirksomhed med global distribution (Pharma)
+**Periode:** 2015 til 2018 (3 år)
+
+Virksomheden udbyggede sine globale logistik- og forsyningsplatforme til distribution af temperaturfølsomme lægemidler. Platformen skulle kunne håndtere lokal vækst i Europa, Nordamerika og Asien med kort responstid og høj pålidelighed.
+
+Testkonsulent 157 programmerede og videreudviklede infrastrukturkode i Terraform til opbygning af regionale miljøer i AWS og Azure. Konsulenten byggede og vedligeholdt produktionsklynger i Kubernetes, skrev automatiserede test- og opgraderingsforløb for platformslagene og fejlrettede driftsproblemer i tæt samarbejde med den globale vagtordning. Derudover hjalp konsulenten med at kode skaleringsregler, så nye distributionscentre hurtigt kunne kobles på uden manuelle særopsætninger.
+
+Platformen voksede fra få europæiske lokationer til global dækning med stabil drift og tydelig sporbarhed på alle tekniske ændringer.
+
+*Anvendte teknologier:* Azure, AWS, Kubernetes, Terraform
+
+---
+
+### Cloud-ingeniør hos større dansk medicinalvirksomhed (Pharma)
+**Periode:** Slutningen af 2012 til slutningen af 2015 (3 år)
+
+Virksomheden tog i denne periode skridtet fra klassisk central serverdrift over mod moderne cloud-platforme og automatiseret infrastruktur for at give sine digitale udviklingsteams kortere leveringstider.
+
+Konsulenten kodede virksomhedens første generation af infrastruktur som kode i Terraform og opbyggede tidlige driftsmiljøer i Kubernetes oven på Azure. Fra slutningen af 2014 udvidede konsulenten også platformen til AWS for udvalgte forsknings- og partnervendte tjenester. Arbejdet indebar løbende fejlretning, opbygning af genanvendelige miljøskabeloner, vedligeholdelse af opgraderingsstier og praktisk sidemandsoplæring af interne driftsspecialister.
+
+Engagementet lagde det tekniske fundament for virksomhedens moderne cloud-platform og reducerede afhængigheden af manuelle serverbestillinger.
+
+*Anvendte teknologier:* Azure, Kubernetes, Terraform, AWS (fra slutningen af 2014)
+
+---
+
+### Cloud- og infrastrukturudvikler hos specialiseret kontraktproducent i pharmabranchen (Pharma)
+**Periode:** December 2010 til slutningen af 2012 (2 år)
+
+Kontraktproducenten betjente internationale medicinalkunder og havde behov for at modernisere sin interne driftsplatform til dokumenthåndtering, kvalitetssystemer og kundeportaler.
+
+I det første år arbejdede konsulenten med at forberede applikationsmiljøer og automatisere opbygning og drift af standardiserede server- og netværksopsætninger, så virksomheden var klar til cloud-skiftet. Fra slutningen af 2011 udviklede, konfigurerede og vedligeholdt konsulenten de første produktionsnære miljøer i Azure, fejlrettede forbindelser til lokale systemer og sikrede dokumenterede driftsprocedurer i tråd med branchens kvalitetskrav.
+
+Projektet gav kontraktproducenten en mere fleksibel it-platform og skabte erfaring, som gjorde senere udvidelser langt enklere at gennemføre.
+
+*Anvendte teknologier:* Azure (fra slutningen af 2011)
+
+---
+
+## Uddannelse, kurser og metodecertificeringer
+
+* **Cand.scient. i datalogi**, dansk universitet, afsluttet 2010
+* **ITIL Foundation og løbende kurser i ændrings- og driftsstyring**, 2014
+* **SAFe for Teams og agil leverance i regulerede organisationer**, 2019
+* **Kurser i dokumentation og kvalitetssikring af it-systemer i pharmaindustrien**, 2013 og 2021
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål, flydende i skrift og tale
+* **Engelsk:** Flydende i skrift og tale, 16 års daglig erfaring med internationale medicinalteams og dokumentation på engelsk
+* **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse

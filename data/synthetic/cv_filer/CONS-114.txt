@@ -1,20 +1,72 @@
-Testkonsulent 114
-Mail: konsulent114@example.com | Telefon: +45 00 00 01 14 | Adresse: Testvej 114, 0000 Testby
+# Testkonsulent 114
+Løsnings- og softwarearkitekt | Energisektoren
+E-mail: konsulent114@example.com | Telefon: +45 00 00 01 14 | Adresse: Testvej 114, 0000 Testby
 
-ARKITEKTURPROFIL
-Løsningsarkitekt med syv års erfaring i energisektoren fra 2019 til 2026. Testkonsulent 114 er certificeret i TOGAF og arbejder tæt sammen med både forretningsledelse og udviklingsteams om at tegne langtidsholdbare applikationslandskaber.
+## Baggrund og arkitekturfokus
 
-ARKITEKTUROPGAER I ENERGISEKTOREN (7 ÅR)
-Datadrevet prognoseplatform for elnettet (2019 til 2026, 7 år)
-Var arkitekt for en central prognose- og beregningsplatform i en dansk energikoncern. Gennem alle syv år designede og fastlagde Testkonsulent 114 den overordnede løsningsarkitektur baseret på Python, herunder opdeling af moduler, datakontrakter og krav til driftsstabilitet.
+Testkonsulent 114 er en erfaren it- og løsningsarkitekt med syv års samlet erfaring fra energisektoren. Kerneområdet er at designe holdbare, overskuelige applikations- og integrationsarkitekturer, hvor forretningskritiske beregninger, datastrømme og webtjenester hænger sammen i drift over mange år. Gennem hele karrieren i energibranchen har Python været et fast omdrejningspunkt i arkitekturarbejdet (7 år), tæt suppleret af Java i store kerneplatforme (5 år) og Flask til letvægts webtjenester og forretningssnitflader (3 år).
 
-Afregnings- og kundesystemer (2020 til 2025, 5 år)
-Tegnede løsningen og fastlagde integrationsmønstre over fem år for forretningskritiske tjenester bygget på Java. Samarbejdede tæt med forretningsarkitekter og eksterne leverandører om at reducere koblinger mellem energiselskabets ældre systemer og nye kundevendte løsninger.
+I dagligdagen arbejder Testkonsulent 114 tæt sammen med både udviklingsteams og forretningsledelse. Hovedopgaven er altid arkitektur og løsningsdesign: at tegne målbilleder, fastlægge snitflader, afklare ikke-funktionelle krav og gennemgå designvalg med udviklerne, så systemerne forbliver til at vedligeholde. Samtidig har Testkonsulent 114 jævnligt deltaget i styregruppemøder som arkitektfaglig rådgiver for at fremlægge tekniske muligheder, synliggøre arkitektoniske risici og give ledelsen et klart beslutningsgrundlag, mens projektledelse, budgetstyring og daglig planlægning ligger hos kundens projektledere.
 
-Interne driftstjenester og sagsportaler (2023 til 2026, 3 år)
-Designede i tre år arkitekturen for letvægts webtjenester baseret på Flask til brug for driftspersonale og netplanlæggere. Fastlagde sikkerhedsprincipper, snitflader og overdragelseskrav til driften.
+## Projekterfaring
 
-METODER, UDDANNELSE OG FORMALIA
-Civilingeniør i softwareteknologi. Certificeret i TOGAF samt kurser i SAFe og agil leverance.
-Sprog: Dansk og engelsk på højt niveau.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+### Løsningsarkitekt for prognose- og produktionsplatform | Større dansk energiselskab (energi)
+Periode: Fra januar 2025 til december 2026 (2 år)
+
+Forretningsmæssig baggrund: Energiselskabet ønskede at samle sine prognosemodeller for vind- og solproduktion i en mere modulær platform, så nye markedsdata og styringsregler hurtigere kunne tages i brug uden at omskrive hele løsningen.
+
+Arkitektrolle og leverancer: Som ledende løsningsarkitekt designede Testkonsulent 114 den overordnede komponentstruktur og fastlagde snitfladerne mellem dataindtag, beregningsmoduler og brugerrettede tjenester i Python og Flask. Arbejdet bestod i at tegne løsningen på tværs af domæner, beskrive datakontrakter mellem interne tjenester samt fastlægge klare principper for fejlhåndtering, skalerbarhed og adskillelse mellem forretningslogik og præsentationslag i Flask. Derudover gennemførte arkitekten løbende designgennemgange med udviklingsteamene for at sikre, at implementeringen fulgte det fastlagte målbillede. Undervejs deltog arkitekten i styregruppemøder ved større milepæle for at redegøre for arkitekturbeslutninger, teknisk gæld og afhængigheder til øvrige systemer i selskabet.
+
+Resultat og overdragelse: Platformen gik i produktion med en klar opdeling mellem kerneberegninger i Python og letvægtstjenester i Flask, og selskabets interne arkitekter overtog en opdateret arkitekturdokumentation med begrundede designbeslutninger.
+Teknologier i løsningsdesignet: Python, Flask.
+
+### Softwarearkitekt for modernisering af afregnings- og webtjenester | Regionalt elnetselskab (energi)
+Periode: Gennem hele 2024 (1 år)
+
+Forretningsmæssig baggrund: Elnetselskabet skulle koble en eksisterende kerneplatform til afregning tættere sammen med nye digitale selvbetjenings- og overvågningstjenester for både erhvervskunder og interne netplanlæggere.
+
+Arkitektrolle og leverancer: Konsulenten var arkitekt for sammenhængen mellem den bestående afregningskerne i Java og nye specialiserede tjenester designet omkring Python og Flask. Hovedopgaven var at tegne integrationsmønstre, fastlægge ansvarsfordelingen mellem komponenterne i Java og de nye snitflader i Flask samt sikre entydig datavalidering på tværs af hele kæden. Arkitekten udarbejdede detaljerede løsningsbeskrivelser og sekvensdiagrammer til udviklingsteamene, vurderede alternative designforslag ved ydelsesmæssige flaskehalse og deltog i styregruppemøder for at formidle konsekvenserne af forskellige arkitekturvalg til direktionen. Ansvaret var rent arkitektfagligt og rådgivende uden personale- eller projektledelsesansvar.
+
+Resultat og overdragelse: Selskabet fik en sammenhængende målarkitektur, der forlængede levetiden for Java-kernen og samtidig gjorde det muligt at udgive nye tjenester i Python og Flask langt hurtigere end tidligere.
+Teknologier i løsningsdesignet: Java, Python, Flask.
+
+### IT-arkitekt for energi- og balancehandel | Nordisk energihandelsvirksomhed (energi)
+Periode: 2022 til 2023 (2 år)
+
+Forretningsmæssig baggrund: Hurtigere udsving i elpriser og kortere afregningsintervaller betød, at virksomhedens handels- og balanceplatform skulle gentænkes arkitektonisk for at opnå højere robusthed og bedre sporbarhed i alle transaktioner.
+
+Arkitektrolle og leverancer: Konsulenten designede den nye domæneopdeling og fastlagde samspillet mellem den transaktionstunge handelskerne i Java og de understøttende analyse- og risikokomponenter i Python. Arbejdet omfattede udarbejdelse af arkitekturprincipper, krav til svartider og fejltolerance samt design af klare integrationsgrænser, så ændringer i prissætningsmodellerne i Python kunne udrulles uafhængigt af de kritiske handelsstrømme i Java. Arkitekten fungerede som fast faglig sparringspartner for tre udviklingsteams, godkendte væsentlige løsningsændringer i arkitekturforum og deltog i styregruppemøder, når strategiske afvejninger mellem gennemførelsestid og teknisk holdbarhed skulle afklares.
+
+Resultat og overdragelse: Løsningen opfyldte de skærpede krav til stabilitet og sporbarhed i spidsbelastede handelsvinduer, og arkitekturbeskrivelserne blev indarbejdet i virksomhedens faste forvaltningsmodel.
+Teknologier i løsningsdesignet: Java, Python.
+
+### Løsningsarkitekt for forbrugs- og målerplatform | Kommunalt forsyningsselskab (energi)
+Periode: Fra januar 2021 til december 2021 (1 år)
+
+Forretningsmæssig baggrund: Forsyningsselskabet skulle samle data fra fjernvarme- og elmålere i en ny fælles platform, som både skulle understøtte kundeservice og give driftsafdelingen bedre overblik over nettab og spidsbelastning.
+
+Arkitektrolle og leverancer: Som løsningsarkitekt tegnede konsulenten hele den tekniske ramme for løsningen med centrale drifts- og integrationskomponenter i Java kombineret med specialiserede databehandlings- og prognosemoduler designet i Python. Opgaven indebar at kortlægge datastrømme fra indsamling til udstilling, fastlægge principper for datakvalitet og versionering af snitflader samt afstemme løsningsforslag med både driftsfolk og eksterne leverandører. Derudover udarbejdede arkitekten det tekniske beslutningsgrundlag til forretningens godkendelse og overdragede færdige arkitekturtegninger til de udførende udviklere.
+
+Resultat og overdragelse: Platformen gav forsyningsselskabet et samlet og udvidelsesvenligt fundament, der uden større arkitekturændringer kunne optage yderligere målerkilder efter idriftsættelsen.
+Teknologier i løsningsdesignet: Java, Python.
+
+### Arkitekt for driftsovervågning og netplanlægning | Dansk net- og kraftvarmeselskab (energi)
+Periode: Fra januar 2020 til december 2020 (1 år)
+
+Forretningsmæssig baggrund: Selskabet ønskede at udskifte en række spredte regnearksbaserede beregningsværktøjer med en sammenhængende applikationsarkitektur til planlægning af produktion og vedligehold.
+
+Arkitektrolle og leverancer: Konsulenten designede applikationsstrukturen og fastlagde samspillet mellem de centrale driftsapplikationer i Java og de matematiske beregningskomponenter i Python. Arbejdet omfattede kortlægning af eksisterende systemafhængigheder, fastlæggelse af fælles datamodeller for anlægs- og produktionsdata samt tæt sparring med udviklerne om modulopdeling og testbarhed. Ved projektets afslutning blev samtlige arkitekturbeslutninger og fremtidige udvidelsespunkter dokumenteret og gennemgået med selskabets egne systemansvarlige.
+
+Resultat og overdragelse: De tidligere manuelle planlægningsværktøjer blev afløst af en ensartet og driftssikker arkitektur, som gjorde det markant lettere at opdatere beregningsreglerne.
+Teknologier i løsningsdesignet: Java, Python.
+
+## Uddannelse, certificeringer og metoder
+
+* Cand.scient. i datalogi, dansk universitet (afsluttet 2019)
+* TOGAF certificeret it-arkitekt
+* SAFe for Architects og erfaring med Scrum og agil leverance
+
+## Sprog og sikkerhedsgodkendelse
+
+* Sprog: Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale, vant til engelsksprogede arkitekturfora og internationale leverandører).
+* Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse.

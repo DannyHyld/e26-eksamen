@@ -1,12 +1,76 @@
-Testkonsulent 152
-Adresse: Testvej 152, 0000 Testby
-Telefon: +45 00 00 01 52
-Mail: konsulent152@example.com
+# Testkonsulent 152
 
-BAGGRUND OG OPGAVER
-Testkonsulent 152 har gennem de seneste seks år, fra 2020 til 2026, arbejdet som IT-arkitekt i pharmabranchen. Gennem hele den seksårige periode har konsulenten været arkitekt for løsninger i Azure, hvor krav til dokumentation, sporbarhed og adskilte miljøer er høje. Fra 2021 kom AWS til som sekundær platform, hvilket har givet fem års erfaring med at tegne løsninger, der fungerer på tværs af begge miljøer og følger fælles principper for drift og omkostningsstyring. De sidste tre år, fra 2023 til 2026, fastlagde Testkonsulent 152 desuden virksomhedens overordnede arkitektur for infrastruktur som kode med Terraform og opstillede fælles retningslinjer for pakning og drift af applikationer med Docker. Arbejdet er udført i tæt samarbejde med udviklingsteams, kvalitetssikring og interne produktejere efter TOGAF og SAFe.
+**Mail:** konsulent152@example.com  
+**Telefon:** +45 00 00 01 52  
+**Adresse:** Testvej 152, 0000 Testby  
+**Sprog:** Dansk (modersmål)  
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt  
 
-Før skiftet til pharma arbejdede konsulenten tre år som udvikler i banksektoren, fra 2017 til 2020. Her bestod hverdagen af programmering, test og fejlretning i bankens interne kundesystemer. I det sidste år af ansættelsen, fra 2019 til 2020, udviklede og vedligeholdt konsulenten funktioner omkring adgangsroller og brugerstyring i bankens IAM løsning.
+## Profil
 
-ØVRIGE OPLYSNINGER
-Kurser i TOGAF, ITIL og agil leverance. Sprog: Dansk i skrift og tale. Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Testkonsulent 152 er en erfaren løsnings- og cloudarkitekt med seks års samlet arkitekterfaring fra medicinal- og biotekindustrien og tre års forudgående erfaring som udvikler i banksektoren. I de seneste seks år har arbejdet været koncentreret om at designe skalerbare og regulerede platforme på Azure og AWS, og gennem de seneste tre år også med standardiseret infrastrukturdesign i Terraform og containerbaserede løsninger i Docker.
+
+Som arkitekt arbejder Testkonsulent 152 praktisk og beslutningsorienteret. Han foretrækker enkle, veldokumenterede målarkitekturer frem for teoretiske skrivebordsmodeller, der ikke holder i mødet med drift og kvalitetssikring. Fra sin tidligere tid som udvikler i banksektoren har han en solid forståelse for, hvad arkitekturbeslutninger betyder for de teams, der skal bygge, teste og vedligeholde løsningerne bagefter. I medicinalindustrien er han vant til at arbejde tæt sammen med kvalitetsafdelinger, valideringsansvarlige og driftsorganisationer, så sporbarhed, adskillelse af miljøer og revisionsparathed bliver tænkt ind fra første tegning.
+
+I samarbejdet er han rolig, direkte og grundig. Når krav fra forretning, it-drift og kvalitetssikring trækker i forskellige retninger, samler han parterne omkring konkrete arkitekturdiagrammer, tydelige afvejninger og realistiske implementeringstrin. I pressede faser, eksempelvis ved myndighedsinspektioner eller stramme lanceringstidspunkter, holder han fast i klar prioritering og skriftlige beslutningslogge, så intet falder mellem to stole.
+
+## Erhvervs- og projekthistorik
+
+### Cloud- og løsningsarkitekt hos international medicinalvirksomhed med hovedsæde i Danmark
+*Foråret 2025 til december 2026 | Medicinalindustri (pharma)*
+
+Virksomheden havde behov for at samle sin globale forsknings- og produktionsrelaterede it-infrastruktur i en fælles målarkitektur på tværs af flere forretningsenheder, hvor både Azure og AWS indgik i det eksisterende landskab. Opgaven handlede om at skabe ensartede arkitekturprincipper, tydelig ansvarsfordeling mellem centrale platformsteams og lokale applikationsteams samt hurtigere og mere forudsigelig oprettelse af validerede miljøer.
+
+Testkonsulent 152 var arkitekt for målarkitekturen og fastlagde de overordnede designmønstre for netværksopdeling, miljøadskillelse og driftsklare landingszoner på både Azure og AWS. Han designede modulopbyggede skabeloner i Terraform, så nye test-, validerings- og produktionsmiljøer kunne opbygges ensartet uden manuelle afvigelser. Samtidig tegnede han arkitekturen for pakning og afvikling af interne analysetjenester i Docker, så applikationsteams fik klare retningslinjer for opbygning, konfiguration og versionsstyring. Han gennemførte arkitekturgennemgange med udviklingsteams og kvalitetsrepræsentanter og sikrede, at alle designvalg blev dokumenteret til efterfølgende validering. Resultatet var en samlet referencearkitektur, der gjorde det muligt for flere forretningsområder at idriftsætte nye løsninger med markant kortere gennemløbstid og færre godkendelsesrunder.
+
+*Anvendte teknologier i designet:* Azure, AWS, Terraform, Docker.
+
+### Løsningsarkitekt hos nordisk biotek- og lægemiddelproducent
+*Slutningen af 2023 til foråret 2025 | Medicinalindustri (pharma)*
+
+I forbindelse med udbygning af nye produktionslinjer og nye digitale løsninger til kvalitetsovervågning skulle virksomheden omlægge fra manuelt opsatte servermiljøer til en ensartet og reproducerbar platform. Kravet fra ledelsen og kvalitetssikringen var, at miljøer skulle kunne genopbygges dokumenterbart, og at leverancer fra eksterne leverandører skulle overholde faste arkitekturkrav.
+
+Her designede Testkonsulent 152 platformens målbillede på Azure og AWS, hvor han fastlagde standarder for fordeling af arbejdsbelastninger mellem de to skyplatforme. Han var arkitekt for indførelsen af infrastruktur som kode med Terraform, hvor han definerede modulstruktur, navngivningskonventioner og godkendelsesgange for ændringer i produktionsnære miljøer. Derudover designede han en fælles tilgang til containerisering med Docker for virksomhedens egenudviklede hjælpetjenester og integrationskomponenter. Han faciliterede tekniske afklaringer mellem eksterne leverandører, intern drift og kvalitetsorganisationen og leverede færdige arkitekturbeskrivelser og overdragelsespakker. Overdragelsen betød, at virksomhedens interne platformsteam efterfølgende selv kunne videreføre standarderne ved nye produktlanceringer.
+
+*Anvendte teknologier i designet:* Azure, AWS, Terraform, Docker.
+
+### Infrastruktur- og cloudarkitekt hos dansk medicinalkoncern inden for klinisk forskning
+*I to år fra slutningen af 2021 til slutningen af 2023 | Medicinalindustri (pharma)*
+
+Koncernen ønskede at modernisere it-understøttelsen af kliniske forsøg og dataudveksling med samarbejdspartnere. De eksisterende miljøer var vokset historisk og gav lange ventetider, når nye forskningsprojekter skulle have egne isolerede arbejdsrum.
+
+Som arkitekt tegnede han den samlede løsningsarkitektur for koncernens kliniske platform med anvendelse af både Azure og AWS. Han fastlagde principper for dataadskillelse mellem studier, adgangsmodeller, logning og backupstrategier, så kravene til dokumentation og efterprøvelse i regulerede studier blev opfyldt. Han udarbejdede løsningsforslag og beslutningsoplæg for arkitekturrådet, vurderede leverandørarkitekturer i forbindelse med udbud og rådgav udviklingsteams under realiseringen. Ved afslutningen af forløbet var de første store forskningsprogrammer flyttet over på den nye arkitektur, og ventetiden på oprettelse af projektmiljøer var nedbragt fra måneder til få uger.
+
+*Anvendte teknologier i designet:* Azure, AWS.
+
+### Cloudarkitekt hos specialiseret lægemiddel- og medicovirksomhed
+*Slutningen af 2020 til slutningen af 2021 | Medicinalindustri (pharma)*
+
+Virksomheden stod over for sin første større flytning af forretningsunderstøttende applikationer fra lokalt serverrum til skyen og manglede en erfaren arkitekt til at lægge de grundlæggende rammer, før migreringen gik i gang.
+
+Han designede den grundlæggende Azure-arkitektur, herunder opdeling i forvaltningsområder, netværksstruktur, driftsmodel og retningslinjer for adskillelse mellem udvikling, test og produktion. Han definerede krav til overvågning, gendannelse ved nedbrud og ændringshåndtering i tæt samspil med virksomhedens driftsansvarlige og kvalitetsafdeling. Desuden tegnede han migrationsvejen for de første prioriterede applikationer og sikrede tydelig ansvarsfordeling mellem virksomheden og den valgte driftsleverandør. Det første bølgeprogram blev gennemført uden driftsforstyrrelser, og virksomheden stod tilbage med et dokumenteret fundament i Azure til den videre udbygning.
+
+*Anvendte teknologier i designet:* Azure.
+
+### Systemudvikler hos større dansk detailbank
+*Tre år fra efteråret 2017 til efteråret 2020 | Bank og finans*
+
+Før skiftet til arkitektrollen arbejdede han i tre år som udvikler i en større dansk detailbank, hvor han indgik i faste leveranceteams tæt på bankens forretningsområder og interne kontrolfunktioner.
+
+I de første to år fra efteråret 2017 til efteråret 2019 udviklede, programmerede og vedligeholdt han forretningsmoduler og sagsbehandlingsfunktioner til bankens rådgivere samt interne validerings- og afstemningskørsler mellem kunderegistre og kontosystemer. Han fejlrettede løbende i produktionskoden, skrev automatiserede test og deltog i frigivelser i tæt samarbejde med forretningsspecialister og driftsvagter. I det sidste år fra efteråret 2019 til efteråret 2020 var han tilknyttet bankens identitets- og adgangsområde, hvor han kodede, fejlrettede og vedligeholdt integrationer, brugeroprettelsesflows og rettighedskontroller inden for IAM. Han implementerede ændringer til støtte for løbende gennemgang af medarbejderrettigheder og hjalp med at nedbringe manuelle oprettelsessager i brugeradministrationen, inden løsningen blev overdraget til det faste driftsteam.
+
+*Anvendt teknologi i udviklingsarbejdet:* IAM (1 år, fra efteråret 2019 til efteråret 2020).
+
+## Uddannelse, certificeringer og metode
+
+- **Diplomingeniør i it og kommunikation**, dansk ingeniørhøjskole, afsluttet 2017.
+- **TOGAF-certificering** i virksomheds- og løsningsarkitektur.
+- **SAFe-certificering** til arkitekturarbejde i større agile leverancetog.
+- **ITIL Foundation** med fokus på driftsmodeller og ændringsstyring i regulerede miljøer.
+- **Kurser i god dokumentationspraksis og validering** i lægemiddelindustrien.
+
+## Sprog og formelle oplysninger
+
+- **Sprog:** Dansk på modersmålsniveau i skrift og tale.
+- **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt.
+- **Status:** Aktiv konsulent, tilgængelig for nye arkitektopgaver efter aftale.

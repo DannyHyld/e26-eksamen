@@ -1,4 +1,77 @@
 Testkonsulent 015
-Mail: konsulent015@example.com | Telefon: +45 00 00 00 15 | Adresse: Testvej 15, 0000 Testby
+Ledende it-sikkerhedsspecialist og sikkerhedsarkitekt inden for medicinalbranchen
 
-Testkonsulent 015 har i ti år, fra 2016 til 2026, arbejdet som sikkerhedsspecialist i medicinalbranchen. Hverdagen foregår ofte i møder med projektledere, kvalitetsafdelinger og udviklingsteams, hvor konsulenten gennemgår ændringer og sparrer om risici, men selve kernen i rollen er teknisk sikkerhedsdesign. Gennem ni år, siden 2017, designede og fastlagde Testkonsulent 015 en sammenhængende Zero Trust-arkitektur på tværs af produktionssites, laboratorier og kontormiljøer. Fra 2018 til 2026, altså i otte år, var konsulenten arkitekt for og tegnede løsningen omkring virksomhedernes IAM, herunder adgangsprincipper, rettighedsmodeller og kontrolmekanismer for både interne brugere og eksterne partnere. I de samme otte år designede konsulenten desuden overvågningsopsætningen for SIEM med klare regler for logning, eskalering og samarbejde med driftsorganisationen. Siden 2020, gennem seks år, har Testkonsulent 015 fastlagt den tekniske og organisatoriske målarkitektur for efterlevelse af NIS2 i tæt koordinering med ledelse og intern revision. Arbejdet understøttes af kurser i ITIL, TOGAF og risikostyring i regulerede virksomheder samt en kandidatuddannelse i informationssikkerhed. Konsulenten arbejder udelukkende på dansk, som beherskes flydende i skrift og tale. Ingen sikkerhedsgodkendelse.
+Mail: konsulent015@example.com
+Telefon: +45 00 00 00 15
+Adresse: Testvej 15, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
+Sprog: Dansk (modersmål)
+
+FAGLIG OG PERSONLIG PROFIL
+
+Testkonsulent 015 er en erfaren it-sikkerhedsspecialist med 10 års sammenhængende erfaring fra medicinal- og life science-branchen (2016 til december 2026). Arbejdet har gennem hele karrieren haft tyngdepunkt i sikkerhedsdesign og sikkerhedsarkitektur i stærkt regulerede produktions-, forsknings- og distributionsmiljøer, hvor høj oppetid og beskyttelse af følsomme forsknings- og kvalitetsdata skal gå hånd i hånd. Den faglige portefølje rummer 9 års designerfaring med Zero Trust, 8 års erfaring med arkitektur og målbilleder for SIEM, 8 års erfaring med design af IAM-løsninger samt 6 års specialiseret arbejde med NIS2.
+
+Som sparringspartner og rådgiver arbejder Testkonsulent 015 tæt sammen med både direktion, kvalitetsansvarlige, produktionsledere og tekniske driftsteams. Styrken ligger i at oversætte komplekse regulatoriske krav og trusselsbilleder til praktiske, realistiske sikkerhedsdesign, som organisationen rent faktisk kan drive i hverdagen. Konsulenten stiller skarpe spørgsmål til antagelser, dokumenterer afvejninger mellem sikkerhed, drift og brugervenlighed tydeligt og holder roen, når tidsplaner strammer til op mod myndighedsinspektioner eller interne revisioner. Overdragelse tænkes ind fra dag et, så kundens egne sikkerhedsfolk og arkitekter står stærkere, når opdraget afsluttes.
+
+ERFARINGSHISTORIK FRA MEDICINALBRANCHEN
+
+Ledende it-sikkerhedsspecialist hos international medicinalkoncern (medicinalbranchen)
+Siden begyndelsen af 2025 til december 2026
+
+Koncernen stod over for at skulle løfte sit samlede sikkerhedsniveau på tværs af danske produktionssteder, laboratorier og hovedkontor, samtidig med at kravene fra NIS2 skulle forankres i både ledelsesprocesser og teknisk sikkerhedsarkitektur. Opgaven krævede en erfaren specialist til at samle trådene på tværs af netværk, identitet og overvågning.
+
+I opdraget var konsulenten hovedarkitekt for koncernens opdaterede sikkerhedsdesign. Konsulenten designede et samlet målbillede for NIS2-efterlevelse med tydelig kobling mellem risikostyring, hændelsesrapportering, leverandørsikkerhed og tekniske kontroller i produktionsmiljøerne. Samtidig fastlagde konsulenten en ny målarkitektur for Zero Trust på tværs af kontor- og fabriksnetværk, hvor zonering, mindst mulige rettigheder og løbende verifikation blev indbygget i designprincipperne. På overvågningsområdet tegnede konsulenten løsningen for udbygning af SIEM med klare krav til logkilder, korrelationsregler, opbevaringstider og varslingsveje til sikkerhedsdriften. Endelig designede konsulenten en harmoniseret IAM-arkitektur for både interne medarbejdere, laboratorieteknikere og eksterne servicepartnere med entydige godkendelses- og recertificeringsflows. Designet blev godkendt af koncernens sikkerhedskomité, dannede grundlag for de efterfølgende implementeringsprojekter og blev overdraget med fulde arkitekturbeskrivelser og kontrolmatricer. Anvendte fagområder og teknologier: SIEM, IAM, Zero Trust, NIS2.
+
+Sikkerhedsspecialist for dansk lægemiddelproducent (medicinalbranchen)
+I to år fra begyndelsen af 2023 til udgangen af 2024
+
+Lægemiddelproducenten udvidede sin produktionskapacitet med nye automatiserede pakke- og fremstillingslinjer og ønskede at sikre, at sikkerhedsarkitekturen kunne modstå målrettede angreb uden at skabe driftsforstyrrelser i produktionen.
+
+Testkonsulent 015 blev hentet ind for at designe den samlede sikkerhedsarkitektur for de nye og eksisterende miljøer. Konsulenten tegnede løsningen for netværks- og adgangssegmentering efter Zero Trust-principper, så produktionsudstyr, vedligeholdelsesadgange og administrative systemer blev adskilt med stram adgangskontrol. Konsulenten fastlagde krav og design til en fornyet IAM-model med klar rolleopdeling mellem driftsoperatører, kvalitetssikring og eksterne maskinleverandører. Derudover designede konsulenten en styrket lognings- og overvågningsarkitektur i SIEM, som gav sikkerhedsteamet tidlig synlighed ved unormal adgang eller uautoriserede ændringer i kritiske systemer. Parallelt udarbejdede konsulenten en fuld modenhedsvurdering og teknisk handlingsplan for NIS2, som afklarede ansvar og snitflader mellem it, produktion og ledelse. Ved afslutningen stod producenten med en gennemprøvet sikkerhedsarkitektur, væsentligt reduceret angrebsflade og et overdraget dokumentationsgrundlag klar til løbende tilsyn. Anvendte fagområder og teknologier: SIEM, IAM, Zero Trust, NIS2.
+
+Informationssikkerhedsspecialist i nordisk biotek- og medicinalvirksomhed (medicinalbranchen)
+I halvandet år fra sommeren 2021 til slutningen af 2022
+
+Virksomheden befandt sig i hastig vækst fra forskningsfase mod kommerciel lægemiddelproduktion, hvilket stillede markant højere krav til beskyttelse af forskningsresultater, adgangsstyring og beredskab.
+
+Konsulenten var ansvarlig for at fastlægge det tekniske sikkerhedsdesign på tværs af forskning, udvikling og produktion. Arkitekten designede en skalerbar Zero Trust-ramme for sikker adgang til forskningsdata og laboratoriemiljøer, så kun godkendte brugere og enheder kunne tilgå følsomme forsøgsdata. Konsulenten fastlagde desuden målbilledet for en samlet IAM-løsning, der automatiserede oprettelse, rolleændring og lukning af brugerkonti i takt med den hurtige medarbejdertilgang. Til overvågning af sikkerhedshændelser tegnede konsulenten arkitekturen for virksomhedens SIEM-opsætning med fokus på relevante detektionsscenarier for datatyveri og privilegerede konti. Samtidig forberedte konsulenten organisationens sikkerhedsdesign på de kommende myndighedskrav i NIS2 gennem kortlægning af kritiske aktiver, afhængigheder og beredskabsprocesser. Arbejdet gav virksomheden et sammenhængende sikkerhedsfundament, som nemt kunne skaleres i takt med væksten, og alt designmateriale blev overdraget til den nyoprettede interne sikkerhedsafdeling. Anvendte fagområder og teknologier: SIEM, IAM, Zero Trust, NIS2.
+
+It-sikkerhedsspecialist hos farmaceutisk produktionsvirksomhed (medicinalbranchen)
+Fra begyndelsen af 2020 til sommeren 2021
+
+Produktionsvirksomheden havde gennemgået en intern sikkerhedsgennemgang, der viste behov for mere sammenhængende styring af privilegerede adgange, bedre hændelsesovervågning og tydeligere forberedelse på skærpede europæiske regler for kritisk infrastruktur.
+
+Konsulenten designede en fornyet sikkerhedsarkitektur for virksomhedens centrale drifts- og produktionssystemer. Konsulenten fastlagde principper og løsningsdesign for IAM med særlig vægt på beskyttelse af administratorrettigheder, sporbare godkendelser og periodisk gennemgang af adgange. På overvågningssiden designede konsulenten udvidelser af virksomhedens SIEM-arkitektur, så sikkerhedshændelser fra både brugeradministration og centrale produktionssystemer blev samlet og prioriteret ud fra forretningskritikalitet. Konsulenten udarbejdede derudover en flerårig køreplan for Zero Trust, som opdelte overgangen i håndterbare etaper uden risiko for produktionsstop. Endvidere gennemførte konsulenten de første arkitektur- og gap-analyser rettet mod NIS2, så ledelsen kunne prioritere fremtidige sikkerhedsinvesteringer. Resultatet var en klar prioritering af indsatserne, færre ukontrollerede specialadgange og en gennemarbejdet overdragelse til it-sikkerhedschefen. Anvendte fagområder og teknologier: SIEM, IAM, Zero Trust, NIS2.
+
+Sikkerhedsspecialist i medicinal- og laboratoriekoncern (medicinalbranchen)
+I to år fra 2018 til 2020
+
+Koncernen ønskede at erstatte spredte, lokale sikkerhedsløsninger på sine laboratorier og produktionssteder med en fælles arkitektur for brugeradgang og sikkerhedsovervågning.
+
+Konsulenten var arkitekt for det fælles løsningsdesign og ledte de tekniske afklaringer med repræsentanter fra laboratorier, kvalitetssikring og it-drift. Konsulenten tegnede løsningen for en central IAM-model, der skabte ensartede roller og tydelig adskillelse mellem rettigheder i udviklings-, test- og produktionsmiljøer. Samtidig designede konsulenten den overordnede SIEM-arkitektur med klare krav til datakvalitet i sikkerhedslogs, hændelseskategorisering og eskaleringsprocedurer. Derudover udbyggede konsulenten koncernens Zero Trust-design med strengere krav til autentifikation og segmentering omkring laboratorieudstyr med lang levetid. Arbejdet lagde et solidt grundlag for koncernens efterfølgende implementeringsfase og blev overdraget med detaljerede designspecifikationer og risikovurderinger. Anvendte fagområder og teknologier: SIEM, IAM, Zero Trust.
+
+Sikkerhedsspecialist hos dansk life science- og lægemiddelvirksomhed (medicinalbranchen)
+Fra 2017 til 2018
+
+Virksomheden oplevede øget samarbejde med eksterne forskningspartnere og kontraktsproducenter og havde brug for en mere tidssvarende tilgang til beskyttelse af netværk og følsomme data.
+
+Konsulenten designede virksomhedens første sammenhængende arkitektur efter Zero Trust-principper, hvor tillid ikke længere blev baseret på placering i det interne netværk, men på løbende verifikation af bruger, enhed og kontekst. Konsulenten kortlagde kritiske datastrømme for kliniske og produktionsnære systemer, fastlagde segmenteringszoner og udarbejdede arkitekturprincipper for sikker fjernadgang for eksterne partnere. Derudover udarbejdede konsulenten beslutningsoplæg til it-ledelsen om rækkefølge og gevinster ved indførelsen. Det nye design skabte en klar ramme for fremtidige it-projekter og blev forankret i virksomhedens arkitekturråd før overdragelsen. Anvendte fagområder og teknologier: Zero Trust.
+
+It-sikkerhedsspecialist ved nordisk lægemiddeldistributør (medicinalbranchen)
+Fra 2016 til 2017
+
+Fastansættelse som it-sikkerhedsspecialist med ansvar for sikkerhedsdesign, risikovurderinger og beskyttelse af distributions- og lagersystemer underlagt stramme kvalitets- og forsyningskrav.
+
+Konsulenten udarbejdede tekniske sikkerhedsdesign ved indførelse af nye forretningsapplikationer, gennemførte strukturerede risikovurderinger af forsyningskritiske systemer og fastlagde retningslinjer for sikker systemkonfiguration, adgangskontrol og beredskab. Samtidig fungerede konsulenten som fast rådgiver for projektledere og driftsteams ved vurdering af leverandørers sikkerhedsniveau. Erfaringen gav et stærkt kendskab til medicinalbranchens særlige krav til forsyningssikkerhed, dokumentation og sporbarhed.
+
+UDDANNELSE, CERTIFICERINGER OG RAMMEVILKÅR
+
+* Cand.scient. i it-sikkerhed og datalogi, dansk universitet, afsluttet 2016
+* TOGAF Foundation, struktureret arkitekturmetode
+* PRINCE2 Foundation, projektstyring og leverancestyring
+* ITIL Foundation, it-service- og hændelsesstyring
+* Kursus i risikostyring og ledelsesrapportering inden for informationssikkerhed
+
+Sprog: Dansk (modersmål, stærk skriftlig og mundtlig formidling til både ledelse og teknikere).
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt. Konsulenten har ingen aktiv sikkerhedsgodkendelse.

@@ -1,17 +1,123 @@
+CURRICULUM VITAE
+
 Testkonsulent 236
 E-mail: konsulent236@example.com
 Telefon: +45 00 00 02 36
 Adresse: Testvej 236, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål), engelsk (flydende i skrift og tale)
 
-ROLLER OG FOKUSOMRÅDER
-* Enterprise- og løsningsarkitekt i pharmasektoren i 12 år (2014 til 2026)
-* Design af skalerbare og validerbare applikationslandskaber
-* Teknisk rådgivning over for produktledelse, kvalitetssikring og udviklingsteams
+FAGLIG OG PERSONLIG PROFIL
 
-TOLV ÅRS ARKITEKTARBEJDE I PHARMA
-Testkonsulent 236 har siden 2014 designet komplekse IT-løsninger i medicinalindustrien, hvor sporbarhed, stabilitet og tæt kobling til kliniske og produktionsmæssige processer er afgørende. Gennem ti år (2016 til 2026) har konsulenten været arkitekt for kerneapplikationer og integrationsmønstre baseret på Java, og ligeledes i ti år (2016 til 2026) fastlagt arkitekturstandarder og modulstrukturer for platforme i .NET. Fra 2018 til 2026, svarende til otte års erfaring, har Testkonsulent 236 desuden tegnet løsninger til dataanalyse og laboratorieautomatisering i Python.
+Jeg har arbejdet 12 år som it-arkitekt og løsningsarkitekt i medicinalindustrien, hvor krav til dokumentation, sporbarhed og driftsstabilitet sætter rammen for alle tekniske valg. Min rolle har gennem hele perioden ligget i at tegne sammenhængende løsninger, fastlægge arkitekturprincipper og sikre, at forretningens behov kan realiseres uden at skabe teknisk gæld i regulerede miljøer.
 
-I alle roller har hovedopgaven været at omsætte forretningskrav til klare målbilleder, gennemføre arkitekturreviews og sikre sammenhæng mellem nye initiativer og eksisterende systemer. Arbejdet er gennemført i internationale teams under SAFe og GxP-krav.
+I det daglige samarbejde fungerer Testkonsulent 236 som et roligt og struktureret bindeled mellem kvalitetsafdelinger, produktionsledelse, leverandører og udviklingsteams. Jeg omsætter komplekse regulatoriske krav og forretningsprocesser til konkrete snitflader, datamodeller og beslutningsoplæg, som både styregrupper og tekniske specialister kan tage stilling til. Når tidsplaner strammer til under revisioner eller produktlanceringer, holder jeg fokus på de valg, der faktisk flytter risikoen, frem for at udvide omfanget. Jeg trives i internationale organisationer, hvor dialogen foregår på både dansk og engelsk, og jeg lægger vægt på, at mine arkitekturbeskrivelser er til at overtage for den interne organisation efter endt opgave.
 
-UDDANNELSE, SPROG OG GODKENDELSE
-Kandidatgrad i datalogi samt certificeringer i TOGAF 9 og SAFe. Behersker både dansk og engelsk på højt niveau i skrift og tale. Testkonsulent 236 er sikkerhedsgodkendt.
+KERNEKOMPETENCER
+
+Roller: Løsningsarkitekt, it-arkitekt, enterprise-arkitekt (12 års erfaring fra 2014 til december 2026)
+Branche: Medicinalindustri, biotek og life science (pharma)
+Teknologier i arkitekturarbejdet: Java (10 år, 2016 til 2026), .NET (10 år, 2016 til 2026), Python (8 år, 2018 til 2026)
+Metoder og rammer: TOGAF, SAFe, ITIL, Scrum, agil leverance, valideringsdokumentation i regulerede produktionsmiljøer
+
+KRONOLOGISK PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Ledende løsningsarkitekt, International medicinalvirksomhed (pharma)
+Periode: Fra foråret 2025 til december 2026
+Forretningsmæssig baggrund: Virksomheden skulle samle sin globale frigivelsesproces for lægemiddelbatcher på tværs af produktionssteder i Europa og Nordamerika. Eksisterende løsninger var opbygget lokalt og skabte manuelle kontroller samt forsinkelser i kvalitetsgodkendelsen.
+Ansvar og daglige opgaver:
+- Fastlagde den overordnede målarkitektur for en ny fælles frigivelsesplatform med klar ansvarsfordeling mellem kerneapplikationer og lokale produktionssystemer.
+- Designede domænemodeller og udvekslingsformater mellem produktionsstyring, laboratorieregistrering og kvalitetssikring.
+- Var arkitekt for de centrale forretningstjenester baseret på Java og .NET samt for de analytiske og automatiserede kontrolkomponenter baseret på Python.
+- Udarbejdede arkitekturbeslutninger og tekniske kravspecifikationer til brug ved eksterne leverandørudbud og interne godkendelsesfora.
+- Gennemførte løbende arkitekturgennemgange med fire internationale udviklingsteams og sikrede overholdelse af koncernens dokumentationskrav.
+- Faciliterede tekniske afklaringer mellem kvalitetssikring, produktionsplanlægning og it-drift for at lukke uafklarede afhængigheder før pilotdrift.
+Resultat og overdragelse: Første fase blev sat i drift på to hovedfabrikker med dokumenteret reduktion i manuel efterkontrol. Samtlige arkitekturtegninger, snitfladekataloger og driftsvejledninger blev overdraget til koncernens interne arkitekturafdeling.
+Teknologier i løsningsdesignet: Java, .NET, Python.
+
+Løsningsarkitekt, Nordisk biotek- og lægemiddelkoncern (pharma)
+Periode: 2023 til begyndelsen af 2025
+Forretningsmæssig baggrund: Efter vækst i antallet af kliniske studier havde forskningsenhederne brug for en ensartet måde at indsamle, validere og dele forsøgsdata på uden at kompromittere dataintegritet og sporbarhed.
+Ansvar og daglige opgaver:
+- Tegnede løsningen for en ny forskningsdataplatform med adskillelse mellem rå laboratoriedata, validerede datasæt og rapporteringsudtræk.
+- Fastlagde tekniske standarder for datakvalitetskontroller og beregningskomponenter designet til Python samt integrationstjenester baseret på Java.
+- Definerede adgangsmodeller og revisionsspor i tæt samarbejde med biostatistikere og kvalitetsspecialister.
+- Vurderede konsekvenser ved udskiftning af ældre laboratorieudstyr og beskrev overgangsarkitekturer, så igangværende studier kunne fortsætte uforstyrret.
+- Rådgav programledelsen om tekniske risici, afhængigheder og rækkefølge i udrulningen på tværs af tre forskningslokationer.
+Resultat og overdragelse: Platformen samlede dataindberetningen fra seks afdelinger under én fælles arkitektur, og de interne projektarkitekter overtog det videre vedligehold på baggrund af en samlet referencearkitektur.
+Teknologier i løsningsdesignet: Python, Java.
+
+Enterprise- og løsningsarkitekt, Europæisk lægemiddelproducent med danske produktionssteder (pharma)
+Periode: 2021 til 2023
+Forretningsmæssig baggrund: Koncernen igangsatte et flerårigt moderniseringsprogram for produktionsplanlægning og sporbarhed i forsyningskæden efter skærpede myndighedskrav til dokumentation af råvarer og færdigvarer.
+Ansvar og daglige opgaver:
+- Var arkitekt for samspillet mellem centrale planlægningssystemer i .NET og distributions- samt sporbarhedstjenester i Java.
+- Fastlagde integrationsprincipper for hændelsesbaseret og planlagt dataudveksling mellem lager, produktion og forsendelse.
+- Designede fejltolerante kørselsmønstre, så lokale pakkelinjer kunne fortsætte produktionen ved kortvarige netværksafbrydelser.
+- Udarbejdede sammenlignende løsningsforslag med vurdering af driftsomkostninger, valideringsindsats og vedligeholdelsesbyrde.
+- Deltog i koncernens arkitekturråd, hvor Testkonsulent 236 godkendte løsningsdesign fra både interne og eksterne leverandører.
+Resultat og overdragelse: Sporbarhedsløsningen blev godkendt ved myndighedsinspektion uden anmærkninger, og arkitekturdokumentationen indgik direkte i koncernens faste kvalitetsmanual.
+Teknologier i løsningsdesignet: .NET, Java.
+
+It-arkitekt, Specialiseret medicinalvirksomhed inden for kliniske forsøg (pharma)
+Periode: 2019 til 2021
+Forretningsmæssig baggrund: Virksomheden oplevede lang gennemløbstid ved klargøring af datapakker til europæiske og amerikanske lægemiddelmyndigheder og ønskede en mere sammenhængende systemarkitektur.
+Ansvar og daglige opgaver:
+- Kortlagde det eksisterende applikationslandskab og identificerede flaskehalse i udvekslingen mellem kliniske databaser og dokumenthåndtering.
+- Designede en ny indberetnings- og kontrolarkitektur med forretningsapplikationer i .NET og specialiserede analyse- og valideringsmoduler i Python.
+- Fastlagde grænseflader, datakontrakter og krav til automatiseret sporbarhed ved hver versionering af myndighedspakker.
+- Udarbejdede løsningsbeskrivelser til brug for risikovurdering og testplanlægning i samarbejde med valideringsansvarlige.
+- Støttede to udviklingsteams gennem opstartsfasen med afklaring af grænsetilfælde og afvigelser fra målarkitekturen.
+Resultat og overdragelse: Klargøringstiden for nye indberetninger faldt mærkbart, og overdragelsen til den interne systemejer omfattede fuld systemoversigt samt opdaterede arkitekturprincipper.
+Teknologier i løsningsdesignet: Python, .NET.
+
+Løsningsarkitekt, Større dansk life science-virksomhed (pharma)
+Periode: Fra begyndelsen af 2018 til udgangen af 2019
+Forretningsmæssig baggrund: Efter flere års organisk vækst var integrationerne mellem kvalitetsstyring, afvigelseshåndtering og batchdokumentation blevet punkt-til-punkt og svære at ændre ved opgraderinger.
+Ansvar og daglige opgaver:
+- Tegnede en fælles integrationsarkitektur, der samlede forretningslogik og dataudveksling i velafgrænsede domænesnitflader.
+- Fastlagde arkitekturmønstre for eksisterende kernesystemer i Java og .NET samt for nye databehandlings- og kontrolfunktioner baseret på Python.
+- Beskrev krav til overvågning, fejlhåndtering og genkørsel af kritiske batchdata.
+- Indgik i løbende styregruppemøder med vurdering af teknisk fremdrift, afhængigheder og overgangsplaner.
+Resultat og overdragelse: Punkt-til-punkt-koblinger blev reduceret markant, og virksomheden fik en ensartet model for fremtidige systemintegrationer.
+Teknologier i løsningsdesignet: Java, .NET, Python.
+
+Systemarkitekt, International farmaceutisk virksomhed (pharma)
+Periode: 2016 til 2018
+Forretningsmæssig baggrund: Virksomheden havde opkøbt en nordisk konkurrent og skulle samle interne portaler, brugeradministration og dokumentstyring under en fælles teknisk platform.
+Ansvar og daglige opgaver:
+- Analyserede overlappende applikationer i begge selskaber og udarbejdede en konsolideringsplan over tre leverancebølger.
+- Var arkitekt for sammenlægningen af kunde- og medarbejderportaler baseret på .NET samt bagvedliggende dokument- og arkivtjenester i Java.
+- Fastlagde fælles principper for datamigrering, historikbevaring og nedlukning af udfasede systemer.
+- Koordinerede arkitekturkrav med eksterne implementeringspartnere og sikrede ensartet dokumentation til godkendelse.
+Resultat og overdragelse: Sammenlægningen blev gennemført til planlagt tid uden tab af historiske kvalitetsdokumenter, og løsningen blev overdraget til den fælles driftsorganisation.
+Teknologier i løsningsdesignet: Java, .NET.
+
+It-arkitekt, Dansk producent af medicinsk udstyr og lægemiddelkomponenter (pharma)
+Periode: 2014 til 2016
+Forretningsmæssig baggrund: Virksomheden stod foran en større udbygning af sine produktionsfaciliteter og havde behov for et samlet overblik over systemlandskabet samt klare retningslinjer før indkøb af nye kerneteknologier.
+Ansvar og daglige opgaver:
+- Kortlagde forretningsprocesser, applikationer og datastrømme på tværs af produktion, kvalitet og økonomi.
+- Designede virksomhedens første samlede målarkitektur og fastlagde standarder for snitflader og dokumentation ved fremtidige systemanskaffelser.
+- Udarbejdede beslutningsoplæg til ledelsen om valg af fremtidige applikationsplatforme og organisering af arkitekturstyring.
+- Bidrog til kravspecifikation og teknisk evaluering i to større udbud.
+Resultat og overdragelse: Ledelsen fik et gennemarbejdet grundlag for de efterfølgende års investeringer, og de vedtagne arkitekturprincipper dannede fundamentet for virksomhedens efterfølgende modernisering.
+
+UDDANNELSE
+
+Cand.scient. i datalogi, Dansk universitet (afsluttet 2014)
+Speciale i softwarearkitektur og forretningskritiske integrationsmønstre.
+
+CERTIFICERINGER OG KURSER
+
+- TOGAF 9 Certified
+- SAFe Architect
+- ITIL Foundation
+- Kursus i kvalitetssikring og it-validering i medicinalindustrien
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål
+- Engelsk: Flydende i tale og skrift, herunder teknisk dokumentation og præsentationer for internationale styregrupper
+- Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse

@@ -1,16 +1,86 @@
-Testkonsulent 150
-konsulent150@example.com
-+45 00 00 01 50
-Testvej 150, 0000 Testby
+CV FOR TESTKONSULENT 150
 
-ERFARING SOM ARKITEKT I BANK (2020 TIL 2026)
-Testkonsulent 150 har seks års erfaring som løsningsarkitekt i banksektoren. Arbejdet har samlet sig om at binde bankens kerneplatforme sammen med moderne driftsmiljøer, så forretningsregler og stabilitet bevares under forandring.
-* Fra 2021 til 2026 (fem år): Fastlagde arkitektur og kørselsmønstre omkring JCL i bankens nattelige afvikling og tegnede løsningen for bedre fejlisolering mellem batchjobs.
-* Fra 2022 til 2026 (fire år): Var arkitekt for samspillet mellem centrale funktioner på z/OS og nye forretningsløsninger i Azure, herunder integrationsprincipper, overvågning og overdragelse til drift.
-* Fra 2024 til 2026 (to år): Designede modulopdelinger og afgrænsninger i eksisterende COBOL løsninger, så udvalgte dele af kernebanken kunne opdateres uafhængigt af resten.
+Personlige data
+Navn: Testkonsulent 150
+E-mail: konsulent150@example.com
+Telefon: +45 00 00 01 50
+Adresse: Testvej 150, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-TIDLIGERE ERFARING SOM UDVIKLER I DEN OFFENTLIGE SEKTOR (2019 TIL 2020)
-Inden skiftet til bankverdenen arbejdede Testkonsulent 150 i et år som udvikler på et offentligt fagsystem. Her kodede og vedligeholdt konsulenten databaselogik og tabeller i MySQL samt fejlrettede udtræk til sagsbehandlere i tæt dialog med et mindre Scrum team.
+ARKITEKTURPROFIL OG SAMARBEJDSFORM
+Testkonsulent 150 er en løsnings- og teknisk arkitekt med 6 års sammenhængende arkitekterfaring fra banksektoren samt 1 års tidligere erfaring som softwareudvikler i den offentlige sektor. Kernen i profilen er evnen til at bygge bro mellem tunge, driftskritiske kernebankplatforme og moderne skybaserede løsninger, så banker kan modernisere trinvis uden at sætte afviklingssikkerhed, regnskab eller kundeforløb over styr.
 
-METODER, SPROG OG SIKKERHEDSGODKENDELSE
-Kurser i TOGAF, Scrum og arkitekturdokumentation. Taler og skriver både dansk og engelsk. Testkonsulent 150 er sikkerhedsgodkendt.
+I samarbejdet med både forretningsansvarlige, driftsorganisationer og udviklingsteams arbejder Testkonsulent 150 struktureret, lyttende og konkret. Arkitekturbeslutninger bliver altid koblet til driftsrisiko, økonomi og realistiske overgangsplaner frem for teoretiske idealbilleder. Under tidspres ved kritiske migreringer, myndighedsfrister eller fejl i komplekse grænseflader bidrager konsulenten med rolig analyse, klare snitfladebeskrivelser og tydelige beslutningsoplæg, der gør det let for ledelse og teknikere at vælge samme retning.
+
+FAGLIGT OVERBLIK
+Arkitekt i banksektoren: 6 år (2020 til december 2026)
+Udvikler i den offentlige sektor: 1 år (2019 til 2020)
+Teknologier som arkitekt (bank): JCL (5 år, 2021 til 2026), z/OS (4 år, 2022 til 2026), Azure (4 år, 2022 til 2026), COBOL (2 år, 2020 til 2022)
+Teknologi som udvikler (offentlig): MySQL (1 år, 2019 til 2020)
+Hovedkompetencer: Målarkitektur, hybrid platformintegration, modernisering af kernebank og batchafvikling, snitfladedesign, ikke-funktionelle krav og overdragelse til drift
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Siden foråret 2024 til december 2026
+Nordisk finanskoncern (bank) | Løsningsarkitekt for kernebank og hybrid platform
+Kontekst: Koncernen var i gang med at flytte kunde- og rådgivervendte tjenester ud i en ny skybaseret platform, mens selve kontoføringen og de natlige afviklingskørsler fortsat lå på hovedrammen. Der var behov for en gennemtænkt hybrid arkitektur, som sikrede lav fejlrate, høj ydeevne og sporbar datakonsistens på tværs af begge verdener.
+Opgaver og leverancer:
+Testkonsulent 150 var arkitekt for den samlede integrations- og driftsarkitektur mellem bankens kerne på z/OS og de nye forretningstjenester i Azure. Konsulenten designede mønstre for synkron og asynkron udveksling af kontodata, fastlagde principper for fejltolerance og genstartbarhed i de natlige jobkæder i JCL og tegnede løsningen for adskillelse af læse- og skrivebelastning ind mod kernen. I tæt samarbejde med sikkerheds- og driftsarkitekter fastlagde konsulenten krav til logning, kapacitetsstyring og beredskabsafvikling ved planlagte vedligeholdelsesvinduer. Desuden udarbejdede konsulenten arkitekturbeslutningsdokumenter til bankens arkitekturråd og gennemførte løbende designgennemgange med de implementerende teams.
+Effekt og teknologi: De første to forretningsområder gik i drift med stabil responstid og markant lavere belastning på kerneplatformen i spidsbelastningsperioder. Arkitekturpakken blev overdraget til koncernens interne løsningsarkitekter.
+Anvendte teknologier: JCL, z/OS, Azure.
+
+2022 til foråret 2024
+Større dansk detailbank (bank) | Teknisk arkitekt for betalingsafvikling og modernisering
+Kontekst: Detailbanken oplevede voksende transaktionsvolumener og længere afviklingsvinduer omkring månedsskifter og ønskede samtidig at åbne op for nyere digitale kundeløsninger uden at udskifte hele kernebanken på én gang.
+Opgaver og leverancer:
+- Designede en trindelt moderniseringsarkitektur, der forbandt bankens eksisterende betalings- og kontomiljø på z/OS med nye skalerbare tjenester i Azure.
+- Var arkitekt for omlægningen af kritiske natlige afviklingsforløb i JCL for at fjerne sekventielle flaskehalse og skabe bedre overvågning af afhængigheder.
+- Tegnede løsningen for overgangsperioden, så både gamle og nye kanaler kunne køre parallelt med fuld regnskabsmæssig afstemning.
+- Fastlagde tekniske krav til svartider, dataintegritet og tilbagefaldsprocedurer før hver produktionssætning.
+- Sparrede løbende med produkt- og projektledere om rækkefølgen i leverancerne, så forretningsværdi blev realiseret tidligt uden forhøjet driftsrisiko.
+Effekt og teknologi: Natkørslerne ved månedsskifter blev forkortet med over en time, og banken fik en genanvendelig arkitekturskabelon til kommende udflytninger mod Azure.
+Anvendte teknologier: JCL, z/OS, Azure.
+
+2021 til 2022
+Dansk erhvervs- og realkreditbank (bank) | It-arkitekt for batchafvikling og kerneintegration
+Kontekst: Banken skulle samle udlåns- og kreditopgørelser fra to tidligere selvstændige systemområder i én fælles afviklingsstruktur for at reducere driftskompleksitet og manuel fejlhåndtering.
+Opgaver og leverancer:
+- Var arkitekt for sammenlægningen af bankens centrale batchafvikling og fastlagde en fælles struktur for jobafhængigheder og fejlhåndtering i JCL.
+- Designede opdelingen mellem beregningsmoduler og dataudveksling i eksisterende kernekomponenter baseret på COBOL, så systemet blev lettere at vedligeholde.
+- Tegnede løsningen for afstemningskontroller mellem udlånskerne og regnskabsleverancer, hvilket fjernede flere manuelle mellemled.
+- Fastlagde standarder for dokumentation af grænseflader og gennemførte arkitekturgennemgang før overgang til systemtest.
+Effekt og teknologi: Antallet af driftsstop i natkørslerne faldt mærkbart efter idriftsættelse, og bankens forvaltningsteam overtog en langt mere overskuelig afviklingsstruktur.
+Anvendte teknologier: JCL, COBOL.
+
+2020 til 2021
+Regional dansk spare- og andelskasse (bank) | Systemarkitekt for kontokerne og regnskabsafslutning
+Kontekst: Pengeinstituttet havde brug for at dokumentere og nytegne centrale dele af sin forretningslogik for renteberegning og årsafslutning for at reducere nøglepersonafhængighed og forberede kommende regelændringer.
+Opgaver og leverancer:
+- Designede den overordnede komponent- og datastrømsarkitektur for eksisterende kernemoduler skrevet i COBOL.
+- Var arkitekt for indkapsling af udvalgte beregningsfunktioner, så lovpligtige satsændringer kunne gennemføres hurtigere og med lavere testomkostninger.
+- Tegnede løsningen for en tydeligere adskillelse mellem forretningsregler, bogføringsgrundlag og eksterne indberetningsfiler.
+- Fastlagde principper for ændringsvurdering og konsekvensanalyse på tværs af kernebankens delsystemer.
+Effekt og teknologi: Instituttet fik en gennemdokumenteret arkitektur for sit mest forretningskritiske område og gennemførte efterfølgende årsafslutningen uden fejlretninger i sidste øjeblik.
+Anvendte teknologier: COBOL.
+
+2019 til 2020
+Kommunalt forvaltnings- og borgersystem (offentlig sektor) | Softwareudvikler
+Kontekst: Fastansættelse i en offentlig udviklingsenhed, der vedligeholdt og videreudviklede et sagsbehandlings- og registreringssystem til brug for kommunale sagsbehandlere.
+Opgaver og leverancer:
+- Udviklede nye funktioner til sagsregistrering, søgning og arkivering med datapersistering i MySQL.
+- Skrev og optimerede tabeller, indekser og datamigreringsrutiner i MySQL for at forbedre svartiderne ved store sagsopslag.
+- Programmerede løbende udvidelser efter ønske fra forvaltningens superbrugere og deltog i teamets faste sprintleverancer.
+- Vedligeholdt eksisterende kodebase, skrev enhedstests og fejlrettede indmeldte fejl fra produktionsdriften i tæt dialog med supporten.
+Effekt og teknologi: Systemets svartider blev mærkbart hurtigere i travle perioder, og fejlbeholdningen blev nedbragt før overgangen til næste leverancefase.
+Anvendte teknologier: MySQL.
+
+UDDANNELSE, CERTIFICERINGER OG KURSER
+2014 til 2019: Cand.scient. i softwareudvikling og it-arkitektur, Dansk universitet
+2023: TOGAF-certificering i enterprise- og løsningsarkitektur
+2022: SAFe for Architects, fokus på arkitekturarbejde i større agile programmer
+2020: ITIL Foundation med vægt på ændringsstyring og stabil produktionsdrift
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Testkonsulent 150 kommunikerer flydende på både dansk og engelsk i både tekniske og forretningsmæssige fora. Konsulenten har en gyldig sikkerhedsgodkendelse og er vant til at arbejde med fortrolige finansielle og offentlige systemer under skrappe sikkerhedskrav.

@@ -1,28 +1,150 @@
-Testkonsulent 101
-Mail: konsulent101@example.com | Telefon: +45 00 00 01 01 | Adresse: Testvej 101, 0000 Testby
+# CV: Testkonsulent 101
 
-PROFIL
-Erfaren IT-projektleder med 15 års sammenhængende erfaring fra 2011 til 2026 i pharmabranchen. Testkonsulent 101 har specialiseret sig i at lede forretningskritiske leverancer i regulerede miljøer med tæt koordinering mellem kvalitetssikring, produktion og interne udviklingsteams. Fokus ligger på stram tidsplansstyring, budgetansvar og tydelig afrapportering til styregrupper.
+**Navn:** Testkonsulent 101
+**E-mail:** konsulent101@example.com
+**Telefon:** +45 00 00 01 01
+**Adresse:** Testvej 101, 0000 Testby
+**Sprog:** Dansk (modersmål, flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-KERNEOMRÅDER
-Projektledelse og programstyring i pharma (15 år).
-Leveranceledelse for applikationer bygget på Flask (4 år), .NET (5 år) og Java (5 år).
-Interessenthåndtering, risikostyring, kravkoordinering og leverandøropfølgning.
+---
 
-UDVALGTE PROJEKTER
-Projektleder, intern laboratorieportal i pharmavirksomhed (2022 til 2026)
-Var ansvarlig for planlægning, budgetansvar og leverancestyring i et fireårigt projekt baseret på Flask. Koordinerede tre tværfaglige teams og styrede overdragelse til drift efter gældende godkendelseskrav.
+## Personlig og faglig profil
 
-Projektleder, modernisering af produktionsplanlægning i pharma (2017 til 2022)
-Ledte et femårigt program omkring forretningssystemer på .NET. Testkonsulent 101 styrede eksterne leverandører, faciliterede ugentlige statusmøder og sikrede, at milepæle blev nået inden for aftalt økonomi.
+Testkonsulent 101 er en erfaren it-projektleder med 15 års sammenhængende erfaring fra medicinal- og pharmabranchen. Gennem hele karrieren har fokus ligget på at styre forretningskritiske software- og valideringsprojekter sikkert i mål i stærkt regulerede miljøer, hvor dokumentationskrav, sporbarhed og driftssikkerhed sætter rammen for hverdagen. Rollen har udelukkende været styrende og koordinerende med ansvar for økonomi, tidsplaner, leverandører, risikoopfølgning og forankring i forretningen, mens udvikling og teknisk opsætning er udført af specialiserede udviklingsteams.
 
-Projektleder, kvalitetssystem og dokumentstyring i pharma (2011 til 2016)
-Styrede implementering og udbygning af centrale pharma-applikationer baseret på Java over fem år. Koordinerede testforløb, forretningsaccept og udrulning på tværs af flere lokationer.
+I samarbejdet er Testkonsulent 101 rolig, tydelig og struktureret. Når tidsplaner spidser til op mod myndighedsinspektioner eller produktionssætninger, bevarer vedkommende overblikket, skærer ind til de afgørende beslutninger og sikrer, at både kvalitetssikring, forretningsejere og it-leverandører arbejder ud fra det samme billede. Kommunikationen tilpasses modtageren, så styregrupper får skarpe beslutningsoplæg uden unødig støj, og projektgrupper oplever klare prioriteringer, realistiske milepæle og hurtig fjernelse af forhindringer.
 
-UDDANNELSE OG CERTIFICERINGER
-Cand.merc. i projektledelse og organisation.
-PRINCE2 Practitioner, ITIL Foundation og kurser i agil leverance.
+## Kernekompetencer
 
-SPROG OG SIKKERHEDSGODKENDELSE
-Sprog: Dansk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+* **Rolle og branche:** 15 års erfaring som projektleder i pharmabranchen (2011 til december 2026) med styring af både interne leverancegrupper og eksterne leverandører.
+* **Teknologiske leveranceområder (ledelse og styring):** 4 års projektledelse af løsninger baseret på Flask, 5 års projektledelse af løsninger baseret på .NET og 5 års projektledelse af løsninger baseret på Java.
+* **Styring og regulering:** Budgetansvar, leverandørstyring, ændringshåndtering, risikostyring, valideringsforløb efter gældende kvalitetsstandarder i lægemiddelindustrien samt struktureret overdragelse til drift.
+* **Metoder:** PRINCE2, Scrum, SAFe og ITIL.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### It-projektleder, International medicinalvirksomhed (pharma)
+**Periode:** Foråret 2024 til december 2026 (2,5 år)
+**Teknologi i projektet:** Flask
+
+Virksomheden havde behov for en ny intern validerings- og dokumentationsportal til brug i lægemiddelproduktionen, hvor tidligere manuelle arbejdsgange skabte flaskehalse ved frigivelse af produktionsbatcher. Portalens løsning blev udviklet i Flask af et dedikeret udviklingsteam under ledelse af Testkonsulent 101.
+
+* Ledte hele projektforløbet fra indledende afklaring med kvalitetssikringen til fuld udrulning på tre produktionssteder i Danmark.
+* Havde det samlede budgetansvar samt ansvaret for tidsplan, ressourceallokering og månedlig statusrapportering til styregruppen.
+* Koordinerede samarbejdet mellem forretningsejere, kvalitetsafdeling, testansvarlige og udviklingsteamet, der byggede applikationen i Flask.
+* Fastlagde en trinvis leveranceplan, så de mest kritiske godkendelsesflows kom i drift først og kunne afprøves i praksis under kontrollerede forhold.
+* Styrede håndteringen af ændringsønsker, afvigelser fra testforløb og formelle godkendelsestrin før produktionssætning.
+* Sikrede planmæssig overdragelse til den interne driftsorganisation med opdaterede driftsprocedurer, brugervejledninger og aftalte svartider.
+
+**Resultat:** Løsningen blev taget i brug til tiden og inden for det vedtagne budget, og gennemløbstiden for dokumentationskontrol ved batchfrigivelse faldt mærkbart fra første kvartal efter idriftsættelse.
+
+### Senior projektleder, Nordisk bioteknologisk lægemiddelproducent (pharma)
+**Periode:** Efteråret 2022 til foråret 2024 (1,5 år)
+**Teknologi i projektet:** Flask
+
+Kunden skulle samle prøvebestilling, opfølgning og afvigelsesregistrering for sine kvalitetslaboratorier i en samlet webapplikation opbygget i Flask. Flere ældre regneark og isolerede værktøjer gjorde det svært at opretholde ensartet sporbarhed ved eksterne audits.
+
+* Var ansvarlig for projektets organisering, bemanding og kontraktstyring over for en ekstern udviklingsleverandør, der leverede løsningen i Flask.
+* Ledte ugentlige styringsmøder med laboratorieledere og kvalitetsrepræsentanter for at afklare krav, prioritere fejlrettelser og fastholde omfanget.
+* Udarbejdede beslutningsoplæg til direktionen om faseopdeling, risikoafdækning og tidsplan ved skærpede dokumentationskrav.
+* Koordinerede brugeraccepttest på tværs af fire laboratorieenheder og sikrede fuld dokumentation af samtlige testresultater.
+* Planlagde og styrede undervisning af superbrugere samt en glidende overgang fra de gamle manuelle procedurer.
+
+**Resultat:** Laboratorierne fik en ensartet og reviderbar arbejdsgang i Flask uden driftsstop i prøvebehandlingen, og efterfølgende kvalitetsaudit forløb uden bemærkninger til systemdokumentationen.
+
+### Program- og projektleder, Dansk farmaceutisk koncern (pharma)
+**Periode:** Foråret 2020 til efteråret 2022 (2,5 år)
+**Teknologi i projektet:** .NET
+
+Koncernen gennemførte et flerårigt moderniseringsforløb for sine forretningskritiske applikationer til produktionsplanlægning og batchdokumentation, som var opbygget på .NET. Formålet var at reducere teknisk gæld og forberede platformen på øgede volumenkrav.
+
+* Ledte et samlet leveranceforløb med tre delprojekter og havde det overordnede ansvar for tidsplan, afhængigheder og budget.
+* Koordinerede arbejdet mellem interne forretningsrepræsentanter, driftsafdelingen og eksterne udviklere med speciale i .NET.
+* Stod for løbende risikostyring, herunder planlægning af nødprocedurer ved skift mellem gammel og ny version i et døgnåbent produktionsmiljø.
+* Forhandlede milepælsplaner og ændringsaftaler med leverandøren, når nye lovkrav krævede justeringer midt i forløbet.
+* Etablerede faste opfølgningsmøder mellem testledelse og produktionsledelse, så fejl blev prioriteret efter driftsmæssig betydning.
+
+**Resultat:** Alle tre delprojekter på .NET blev sat i produktion efter planen uden uplanlagte driftsafbrydelser, og vedligeholdelsesomkostningerne på systemporteføljen blev nedbragt.
+
+### It-projektleder, Europæisk medicinalvirksomhed med produktion i Danmark (pharma)
+**Periode:** Efteråret 2017 til foråret 2020 (2,5 år)
+**Teknologi i projektet:** .NET
+
+Virksomheden ønskede en ny intern platform i .NET til styring af råvareleverandører, kvalitetsaftaler og opfølgning på opfølgningspunkter efter leverandøraudits. Det eksisterende setup manglede overblik på tværs af afdelingerne.
+
+* Var projektleder fra kravspecifikation og udbudsrunde til godkendt idriftsættelse og efterfølgende stabiliseringsperiode.
+* Ledte samarbejdet mellem indkøb, kvalitetssikring, juridisk afdeling og leverandørens udviklingsgruppe, som implementerede løsningen i .NET.
+* Styrede datakvalitetsarbejdet ved klargøring af stamdata om leverandører og kvalitetsaftaler før overførsel til den nye løsning.
+* Sikrede gennemførelse af valideringsaktiviteter, herunder godkendelse af kravsporbarhed og afsluttende valideringsrapport.
+* Rapporterede månedligt om økonomi, forbrug og risici til den danske ledelse.
+
+**Resultat:** Den nye .NET-platform samlede over 400 aktive leverandøraftaler i ét system og reducerede tidsforbruget til auditforberedelse betydeligt.
+
+### Projektleder, Specialiseret lægemiddelvirksomhed (pharma)
+**Periode:** Foråret 2015 til efteråret 2017 (2 år)
+**Teknologi i projektet:** Java
+
+Virksomheden havde brug for at udvide sit eksisterende registrerings- og sporbarhedssystem i Java for at imødekomme nye krav til mærkning og dokumentation af lægemiddelpakninger på tværs af produktionslinjer.
+
+* Ledte projektgruppen bestående af forretningsanalytikere, valideringskonsulenter og udviklere, som stod for ændringerne i Java.
+* Havde ansvar for detaljeret tidsplanlægning, koordinering af produktionsvinduer til test og opfølgning på eksterne leverancer.
+* Koordinerede afhængigheder til virksomhedens pakkelinjer og lagerprocesser, så løsningen i Java understøttede den faktiske varestrøm.
+* Styrede fejlhåndtering under systemtest og brugeraccepttest samt forankrede nye arbejdsgange i produktionsafdelingerne.
+
+**Resultat:** Sporbarhedsløsningen i Java blev godkendt og sat i drift inden skæringsdatoen for de nye myndighedskrav.
+
+### Projektleder, Klinisk forsknings- og pharmavirksomhed (pharma)
+**Periode:** Foråret 2013 til foråret 2015 (2 år)
+**Teknologi i projektet:** Java
+
+Forretningen skulle erstatte et ældre administrativt system til styring af kliniske forsøgsprotokoller og tilhørende dokumentpakker med en ny løsning udviklet i Java.
+
+* Ledte hele projektforløbet fra godkendelse af forretningsgrundlag til idriftsættelse og nedlukning af det tidligere system.
+* Koordinerede workshops med projektledere fra den kliniske afdeling for at fastlægge fremtidige arbejdsgange og godkendelsesroller.
+* Styrede leverandørens fremdrift, kvalitetssikrede delleverancer i Java og håndterede udeståender på faste statusmøder.
+* Planlagde migreringsforløbet for historiske studiedokumenter samt stikprøvekontrol sammen med kvalitetsafdelingen.
+
+**Resultat:** Den nye Java-løsning blev leveret med fuld historisk datadækning og gav de kliniske teams markant hurtigere adgang til godkendte dokumenter.
+
+### Projektleder, Dansk lægemiddeldistributør i pharmabranchen (pharma)
+**Periode:** Foråret 2012 til foråret 2013 (1 år)
+**Teknologi i projektet:** Java
+
+Distributøren skulle modernisere sit centrale ordre- og kvalitetsmodul, der understøttede håndtering af temperaturfølsomme lægemidler, gennem en ny applikation i Java.
+
+* Var ansvarlig for daglig projektledelse, bemanding, fremdriftskontrol og økonomisk opfølgning.
+* Koordinerede samarbejdet mellem lagerledelse, kvalitetsansvarlige og leverandørens udviklingsteam på Java-platformen.
+* Ledte testforberedelse, træning af driftspersonale og selve idriftsættelsen over en planlagt weekend.
+
+**Resultat:** Overgangen til det nye modul i Java forløb uden leveringsforsinkelser til apoteker og sygehuse.
+
+### Projektleder, Dansk produktionsselskab i lægemiddelindustrien (pharma)
+**Periode:** Slutningen af 2011 til foråret 2012 (ca. 0,5 år)
+**Teknologi i projektet:** Ingen specifik udviklingsplatform (forretnings- og procesprojekt)
+
+Virksomheden gennemførte en opdatering af sine procedurer for dokumentstyring, ændringskontrol og forretningskrav forud for en større systemudskiftning i produktionen.
+
+* Ledte arbejdsgruppen på tværs af produktion, kvalitetssikring og it-drift med fokus på at kortlægge arbejdsgange og udarbejde kravkatalog.
+* Koordinerede høringsrunder, risikovurderinger og ledelsesgodkendelse af det endelige beslutningsgrundlag.
+
+**Resultat:** Virksomheden stod med et godkendt krav- og procesgrundlag, som direkte kunne bruges som afsæt for det efterfølgende udbud.
+
+---
+
+## Uddannelse, certificeringer og kurser
+
+* **Cand.merc. i økonomi og virksomhedsledelse**, dansk universitet (afsluttet 2011).
+* **PRINCE2 Practitioner**, certificering i projektstyring.
+* **Certified Scrum Master**, kursus og certificering i agil leverancestyring.
+* **SAFe Agilist**, metodekursus i skaleret agil projekt- og programstyring.
+* **ITIL Foundation**, kursus i it-servicestyring og overdragelse til drift.
+* **Validering af it-systemer i lægemiddelindustrien**, efteruddannelseskursus i reguleret projektgennemførelse.
+
+## Rammevilkår
+
+* **Sprog:** Dansk (flydende i skrift og tale).
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse.
+* **Arbejdsform:** Erfaren projektleder med 15 års sammenhængende ansvar for styring, koordinering og leverance i pharmabranchen.

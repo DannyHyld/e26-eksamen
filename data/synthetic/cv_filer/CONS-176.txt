@@ -1,16 +1,165 @@
+CURRICULUM VITAE
+
 Testkonsulent 176
 Adresse: Testvej 176, 0000 Testby
-E-mail: konsulent176@example.com
 Telefon: +45 00 00 01 76
+E-mail: konsulent176@example.com
+Status: Aktiv freelancekonsulent
+Sprog: Dansk (modersmål)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Oversigt
-Testkonsulent 176 har i fjorten år, fra 2012 til 2026, arbejdet som IT- og løsningsarkitekt for offentlige myndigheder. Arbejdet tager udgangspunkt i enkle, dokumenterede målarkitekturer, der kan drives sikkert på lang sigt og tåler skiftende leverandører.
+FAGLIG OG PERSONLIG PROFIL
 
-Designprincipper og erfaring
-Konsulenten har gennem fjorten år fastlagt containerarkitektur omkring Kubernetes og i tretten år, siden 2013, tegnet skabeloner og styringsprincipper for automatiseret infrastruktur med Terraform. Fra 2015 til 2026, svarende til elleve års erfaring, har rollen desuden omfattet design af skymiljøer i Azure samt elleve års arkitekturarbejde med pakning og kørselsmiljøer baseret på Docker.
+Jeg har 14 års sammenhængende erfaring som arkitekt i den offentlige sektor, hvor jeg har hjulpet statslige styrelser, ministerier, regioner og kommunale fællesskaber med at designe stabile, dokumenterede og fremtidssikrede it-platforme. Mit arbejde har siden 2012 ligget i krydsfeltet mellem teknisk målbillede, forvaltningsmæssige krav og konkret driftsmodenhed. Jeg trives bedst, når jeg tidligt i et program eller projekt kan tegne løsningen sammen med både forretningens repræsentanter, driftsansvarlige og leverandører, så beslutninger om skalerbarhed, miljøadskillelse og omkostningsstyring bliver truffet på et oplyst grundlag.
 
-Større offentlige løsninger
-Hos en større offentlig forvaltning var Testkonsulent 176 hovedarkitekt for en flerårig modernisering af borgervendte fagsystemer. Her tegnede konsulenten overgangen fra lokale serverrum til skydrift i Azure, fastlagde fælles driftsstandarder med Kubernetes og Docker og definerede krav til miljøopbygning via Terraform. Tidligere opgaver i perioden 2012 til 2018 omfattede udarbejdelse af referencearkitekturer, teknisk rådgivning ved offentlige udbud samt deltagelse i tværgående arkitekturfora med forretning og drift.
+I hverdagen er Testkonsulent 176 kendt for en rolig, struktureret og direkte arbejdsstil. Offentlige it-projekter har ofte mange interessenter, stramme lovbestemte frister og stramme krav til sporbarhed i arkitekturbeslutninger. Her er min styrke at skabe overblik og skære igennem uklarheder, uden at forsimple tekniske afhængigheder. Jeg formulerer beslutningsoplæg i et klart dansk sprog, som både styregrupper og tekniske specialister kan handle på, og jeg holder fast i en tæt dialog med leverandører og interne driftsteams, så de tegnede principper rent faktisk bliver efterlevet i praksis.
 
-Kurser, sprog og sikkerhed
-Uddannet i TOGAF og løbende opdateret gennem kurser i ITIL og agil leverance. Arbejder på dansk i skrift og tale. Ingen sikkerhedsgodkendelse.
+Når tidsplaner er pressede, eller når komplekse migreringer støder på uventede flaskehalse, prioriterer jeg systematisk fejlafgrænsning, tydelige ansvarsgrænser og realistiske delmål frem for hurtige lappeløsninger. Gennem 14 år som arkitekt har jeg opbygget solid erfaring med Kubernetes (14 år), Terraform (13 år), Docker (11 år) og Azure (11 år), og jeg lægger vægt på, at hver løsning efterlades med gennemarbejdet arkitekturdokumentation og en god overdragelse til organisationens egne medarbejdere.
+
+KOMPETENCEOVERSIGT
+
+Rolle og domæne
+- Arkitekt (løsningsarkitekt, teknisk arkitekt og platformsarkitekt): 14 års erfaring (2012 til 2026)
+- Branche: Offentlig sektor (statslige styrelser, ministerier, regioner og kommunalt it-fællesskab)
+
+Teknologier og platforme
+- Kubernetes: 14 års erfaring (design af containerplatforme, netværkssegmentering, driftsmønstre og opgraderingsstrategier)
+- Terraform: 13 års erfaring (design af infrastruktur som kode, modulstrukturer, miljøstandarder og styring af ændringer)
+- Docker: 11 års erfaring (design af containerstandarder, pakkemønstre, basisbilleder og isolation mellem fagsystemer)
+- Azure: 11 års erfaring (design af cloudarkitektur, landingszoner, adgangsmodeller, netværksopbygning og driftskontinuitet)
+
+Metoder og styring
+- Arkitekturstyring, beslutningslogs, referencearkitekturer, offentlig udbudsstøtte, leverandørvurdering og overdragelse til drift
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Statslig styrelse inden for beskæftigelse og borgerservice
+Periode: Foråret 2024 til december 2026
+Branche: Offentlig sektor (statslig forvaltning)
+Rolle: Ledende platforms- og løsningsarkitekt
+
+Baggrund: Styrelsen skulle samle en række ældre fagsystemer og borgervendte selvbetjeningsløsninger på en ny fælles cloudplatform for at reducere driftsrisiko, forkorte leveringstiden på lovændringer og få bedre styring over driftsudgifterne.
+
+Opgaver og ansvar:
+- Designede hele målbilledet for styrelsens nye fælles platform i Azure med klar opdeling mellem produktions-, test- og udviklingsmiljøer.
+- Fastlagde standarder og modulopbygning for infrastrukturstyring i Terraform, så nye fagsystemer kunne etableres efter faste skabeloner.
+- Var arkitekt for klyngeopbygning, navnerumsadskillelse, ressourcegrænser og opgraderingsforløb i Kubernetes.
+- Tegnede løsningen for pakning, versionsstyring og sikkerhedsretningslinjer for applikationscontainere baseret på Docker.
+- Udarbejdede beslutningsoplæg til arkitekturråd og styregruppe om driftskontinuitet, nødplanlægning og leverandørgrænseflader.
+- Gennemførte løbende arkitekturgennemgange med tre eksterne leverandører for at sikre ensartet efterlevelse af platformskravene.
+
+Resultater og overdragelse: Platformen gik i stabil drift med fire centrale fagsystemer inden årets udgang. Den samlede arkitektur blev overdraget til styrelsens interne arkitektteam gennem en serie workshops og en komplet samling arkitekturbeslutningsnotater.
+Teknologier: Azure, Kubernetes, Terraform, Docker.
+
+Kommunalt it-fællesskab for større danske kommuner
+Periode: 2022 til foråret 2024
+Branche: Offentlig sektor (kommunalt samarbejde)
+Rolle: Cloud- og infrastrukturarkitekt
+
+Baggrund: Et tværkommunalt it-fællesskab ønskede at flytte fælles fagsystemer inden for økonomi, planlægning og borgerkontakt fra lokale serverrum til en fælles moderne platform, der kunne skalere på tværs af medlemskommunerne.
+
+Opgaver og ansvar:
+- Designede landingszoner, netværkszoner og opdeling mellem de enkelte medlemskommuners data og tjenester i Azure.
+- Tegnede løsningen for en fælles containerplatform i Kubernetes med fokus på høj tilgængelighed og forudsigelige driftsvinduer.
+- Fastlagde principper og godkendelsesgange for skabelonbaseret udrulning af infrastruktur ved hjælp af Terraform.
+- Var arkitekt for fælles retningslinjer for containerisering af både egenudviklede komponenter og tilpassede standardsystemer i Docker.
+- Rådgav programledelsen i udarbejdelsen af tekniske kravspecifikationer til udbud og evaluerede indkomne leverandørtilbud.
+
+Resultater og overdragelse: Fællesskabet opnåede en ensartet driftsplatform, der halverede oprettelsestiden for nye kommunale miljøer. Testkonsulent 176 afsluttede opgaven med en fuld overdragelse af driftsvejledninger og referencearkitekturer til fællesskabets interne driftsorganisation.
+Teknologier: Azure, Kubernetes, Terraform, Docker.
+
+Regional forvaltning inden for sundhedsadministration
+Periode: 2020 til 2022
+Branche: Offentlig sektor (regional forvaltning)
+Rolle: Teknisk arkitekt
+
+Baggrund: Regionen gennemførte en omfattende modernisering af sine administrative støttesystemer og portaler til samarbejde mellem hospitaler, administration og kommunale modtagere. Løsningen stillede høje krav til oppetid, logisk adskillelse og dokumenteret ændringsstyring.
+
+Opgaver og ansvar:
+- Designede den overordnede tekniske arkitektur for administrative portaler og bagvedliggende integrationskomponenter i Azure.
+- Var arkitekt for driftsmønstre, skalering og rullende opdateringer på tværs af flere klynger i Kubernetes.
+- Fastlagde retningslinjer for strukturering og genbrug af infrastrukturkode i Terraform på tværs af fire udviklingsteams.
+- Tegnede løsningen for en ensartet containerstruktur i Docker, der gjorde det muligt at køre samme applikationspakke gennem alle testtrin.
+- Deltog i regionens tekniske ændringsudvalg og gennemgik afhængigheder mellem nye løsninger og eksisterende infrastruktur.
+
+Resultater og overdragelse: Moderniseringen blev gennemført uden driftsafbrydelser for de administrative brugere, og regionen fik en klar model for fremtidige opgraderinger. Al dokumentation blev forankret i regionens arkitekturkatalog.
+Teknologier: Azure, Kubernetes, Terraform, Docker.
+
+Statslig myndighed inden for skat og afgifter
+Periode: 2018 til 2020
+Branche: Offentlig sektor (statslig myndighed)
+Rolle: Platformsarkitekt
+
+Baggrund: Som led i udskiftningen af ældre sagsbehandlingssystemer skulle myndigheden etablere en ny teknisk basisplatform med skarpe krav til sporbarhed, genoprettelse ved nedbrud og ensartet konfiguration på tværs af mange samtidige udviklingsleverancer.
+
+Opgaver og ansvar:
+- Designede kernearkitekturen for den nye afviklingsplatform i Kubernetes med tydelig adskillelse mellem forretningsområder.
+- Fastlagde standarder for versionsstyret og gentagelig opbygning af miljøer gennem Terraform.
+- Var arkitekt for cloudintegration, netværksafskærmning og ressourcepolitikker i Azure.
+- Tegnede løsningen for pakning og kvalitetstjek af containere baseret på Docker.
+- Sparrede løbende med programarkitekter og forretningsansvarlige om prioritering mellem hurtig leverance og langsigtet vedligeholdelse.
+
+Resultater og overdragelse: Platformen dannede grundlag for seks efterfølgende fagsystemprojekter og reducerede antallet af miljøfejl ved idriftsættelse mærkbart. Overdragelsen omfattede både tekniske tegninger og gennemgang med interne platformsarkitekter.
+Teknologier: Kubernetes, Terraform, Azure, Docker.
+
+Offentlig transport- og infrastrukturmyndighed
+Periode: I tre år fra 2015 til 2018
+Branche: Offentlig sektor (offentlig myndighed)
+Rolle: Løsningsarkitekt
+
+Baggrund: Myndigheden skulle samle planlægnings-, drifts- og informationssystemer for at kunne udveksle opdaterede driftsdata hurtigere mellem centrale enheder og regionale operatører. Her påbegyndte jeg desuden de første større cloud- og containerinitiativer i offentlig regi.
+
+Opgaver og ansvar:
+- Designede en ny samlet løsningsarkitektur for myndighedens centrale planlægnings- og informationsplatform i Azure.
+- Var arkitekt for indførelsen af containerbaseret afvikling med Docker og orkestrering via Kubernetes.
+- Fastlagde den første fælles model for deklarativ infrastrukturstyring ved hjælp af Terraform.
+- Tegnede løsningen for grænseflader, fejltolerance og overvågningskrav mellem eksisterende driftssystemer og nye moduler.
+- Faciliterede afklaringsmøder mellem forretningsenheder, projektledelse og eksterne leverandører under hele realiseringsfasen.
+
+Resultater og overdragelse: Løsningen blev sat i drift i etaper uden forstyrrelse af den daglige drift og skabte et fælles teknisk fundament for myndighedens videre digitalisering. Dokumentationen blev overleveret til myndighedens faste arkitekturkontor.
+Teknologier: Azure, Docker, Kubernetes, Terraform.
+
+Tværoffentlig digitaliseringsenhed
+Periode: 2013 til 2015
+Branche: Offentlig sektor (tværoffentlig myndighed)
+Rolle: Arkitekt for fælles driftsplatform
+
+Baggrund: Enheden havde til opgave at etablere fælles tekniske komponenter, som flere myndigheder kunne tilslutte sig for at undgå dobbeltudvikling og uensartede driftsopsætninger.
+
+Opgaver og ansvar:
+- Designede det tekniske målbillede for en delt afviklingsplatform baseret på Kubernetes.
+- Fastlagde fra 2013 principperne for automatiseret miljøetablering og konfigurationsstyring ved brug af Terraform.
+- Tegnede løsningen for adskillelse af tilsluttede myndigheders kørselsmiljøer og fælles logningskrav.
+- Udarbejdede arkitekturstandarder og tekniske vurderinger til brug for den tværoffentlige styregruppe.
+
+Resultater og overdragelse: Enheden fik en dokumenteret referencearkitektur, som de første tre myndigheder tog i brug i løbet af 2015.
+Teknologier: Kubernetes, Terraform.
+
+Dansk ministerium og underliggende styrelser
+Periode: 2012 til 2013
+Branche: Offentlig sektor (fastansættelse i staten)
+Rolle: Arkitekt
+
+Baggrund: I min første rolle som dedikeret arkitekt indgik jeg i et centralt arkitekturteam, der skulle standardisere afviklingsmiljøer og skabe bedre samarbejde mellem departement og styrelser.
+
+Opgaver og ansvar:
+- Var arkitekt for tidlige pilotprojekter og driftsmønstre baseret på Kubernetes til interne administrative applikationer.
+- Designede fælles principper for kapacitetsstyring, miljøopdeling og teknisk dokumentation på tværs af styrelserne.
+- Tegnede løsningen for overgangen fra enkeltstående serveropsætninger til mere standardiserede driftsenheder.
+- Bistod ved leverandørgennemgange og kvalitetssikring af tekniske løsningsbeskrivelser.
+
+Resultater og overdragelse: Arbejdet lagde grundstenen til et fælles arkitekturkatalog i koncernen og gav styrelserne et fælles sprog for tekniske krav.
+Teknologier: Kubernetes.
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+- Cand.scient. i datalogi, Dansk universitet (afsluttet 2012)
+- TOGAF certificeret enterprisearkitekt
+- ITIL Foundation (drifts- og servicestyring)
+- SAFe for Architects (agil arkitektur i større programmer)
+- PRINCE2 Foundation (projektstyring i offentlige programmer)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, flydende i skrift og tale
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (kan indgå i ansøgningsproces ved behov)

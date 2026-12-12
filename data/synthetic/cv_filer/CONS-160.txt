@@ -1,18 +1,167 @@
-Testkonsulent 160
-Mail: konsulent160@example.com
+# Curriculum Vitae
+
+**Testkonsulent 160**
+E-mail: konsulent160@example.com
 Telefon: +45 00 00 01 60
 Adresse: Testvej 160, 0000 Testby
+Status: Aktiv konsulent
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
 
-OVERBLIK
-IT-sikkerhedsspecialist med syv års erfaring i energisektoren (2019 til 2026). Testkonsulent 160 designer sikkerhedsarkitektur, adgangsmodeller og styringsrammer til kritisk infrastruktur og energiforsyning, hvor driftssikkerhed og klare ansvarsforhold er afgørende.
+---
 
-UDVALGTE OPGAVER I ENERGISEKTOREN
-* Arkitekt for Zero Trust i energiselskab (seks år, 2020 til 2026): Tegnede løsningen og fastlagde netværks- og sikkerhedsprincipper for Zero Trust på tværs af kontormiljøer og driftsnære anlæg.
-* Design af adgangsstyring med IAM (fem år, 2021 til 2026): Designede rollemodeller, godkendelsesgange og tekniske sikkerhedskrav for virksomhedens IAM platform i samarbejde med drift og forretningsenheder.
-* Sikkerhedsledelse og kontroller under ISO 27001 (tre år, 2023 til 2026): Var arkitekt for sammenhængen mellem tekniske sikkerhedskontroller og kravene i ISO 27001, herunder risikovurderinger og dokumentation til ekstern revision.
-* Grundlæggende sikkerhedsdesign i energiforsyning (2019 til 2020): Fastlagde i det første år sikkerhedskrav til nye leverandøraftaler og interne driftsprocedurer.
+## Konsulentprofil
 
-KURSER, SPROG OG SIKKERHEDSGODKENDELSE
-Testkonsulent 160 har gennemført kurser i TOGAF, ITIL og risikostyring i forsyningssektoren.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Testkonsulent 160 er en sikkerhedsspecialist med syv års samlet erfaring i energisektoren. Fra slutningen af 2019 til december 2026 har konsulenten fungeret som arkitekt og rådgiver på komplekse sikkerhedsinitiativer hos nordiske energikoncerner, elnetselskaber, forsyningsselskaber og energihandelsvirksomheder. Arbejdet handler om at tegne og fastlægge realistiske sikkerhedsløsninger, der beskytter kritisk infrastruktur og forretningskritiske systemer, uden at bremse den daglige drift.
+
+Kendetegnende for Testkonsulent 160 er evnen til at bygge bro mellem teknisk sikkerhedsarkitektur og forretningens praktiske virkelighed. Sikkerhedskrav giver kun effekt, når både ledelse, driftspersonale og udviklingsteams forstår, hvorfor rammerne findes, og hvordan de bruges i hverdagen. I forløb med stramme tidsfrister, eksterne revisioner eller skærpede sektorkrav bevarer konsulenten overblikket, prioriterer de væsentligste risici først og afleverer tydelige beslutningsoplæg, målarkitekturer og styrende designprincipper.
+
+---
+
+## Fagligt fokus og arkitekturkompetencer
+
+* **Rolle:** Sikkerhedsspecialist, it-sikkerhedsspecialist og sikkerhedsarkitekt (7 års erfaring, 2019 til 2026)
+* **Branche:** Energisektoren (elnet, produktion, vedvarende energi, fjernvarme, forsyning og energihandel)
+* **Kerneområder og rammeværk:**
+  * Zero Trust (6 års erfaring, 2020 til 2026): målarkitektur, tillidszoner, adskillelse af drifts- og kontornet samt løbende verifikation af brugere og enheder
+  * IAM (5 års erfaring, 2021 til 2026): design af identitetslivscyklus, rollemodeller, rettighedsstyring og adgang til privilegerede konti
+  * ISO 27001 (3 års erfaring, 2023 til 2026): design og opbygning af ledelsessystem for informationssikkerhed, kontrolrammer, risikometodik og revisionsparathed
+* **Arbejdsform:** Arkitekturdesign, løsningstegning, udarbejdelse af principper, kravspecifikation, risikovurdering og rådgivning til ledelse og implementeringsteams
+
+---
+
+## Kundeprojekter og opgaver i energisektoren
+
+### Nordisk energikoncern med produktion og handel (Energi)
+**Periode:** Foråret 2025 til december 2026 (knap 2 år)
+**Rolle:** Sikkerhedsspecialist
+
+**Baggrund:**
+Koncernen stod over for at samle sin sikkerhedsarkitektur på tværs af flere nordiske forretningsenheder med både energiproduktion og kommerciel handel. Der var behov for en fælles målarkitektur og en ensartet tilgang til styring af adgange og sikkerhedskontroller.
+
+**Arkitektur- og designleverancer:**
+* Designede koncernens fælles målarkitektur efter Zero Trust principper, herunder opdeling i tydelige tillidszoner mellem driftsmiljøer, handelssystemer og administrative arbejdspladser.
+* Var arkitekt for en ny fælles IAM model, der fastlagde ensartede principper for brugeroprettelse, rollefordeling, godkendelsesgange og periodisk rettighedsgennemgang.
+* Fastlagde strukturen for koncernens ledelsessystem og kontrolramme efter ISO 27001, så sikkerhedskrav kunne spores direkte ned i tekniske og organisatoriske kontroller.
+* Tegnede løsningsmodeller for sikker adgang for eksterne driftsleverandører og servicepartnere med tidsbegrænsede rettigheder.
+* Udarbejdede beslutningsoplæg til sikkerhedskomité og gennemførte designgennemgange med de implementerende teams før udrulning.
+
+**Overdragelse og effekt:**
+Målarkitekturen blev godkendt af koncernledelsen og danner nu fælles grundlag for alle nye it-projekter. De første forretningsenheder gennemførte en vellykket forhåndsaudit op mod ISO 27001.
+
+**Anvendte teknologier og rammeværk:** Zero Trust, IAM, ISO 27001
+
+---
+
+### Dansk elnetselskab (Energi)
+**Periode:** Slutningen af 2023 til foråret 2025 (ca. 1,5 år)
+**Rolle:** Informationssikkerhedsspecialist
+
+**Baggrund:**
+Som driftsansvarlig for kritisk elinfrastruktur ønskede selskabet at løfte sin modenhed inden for informationssikkerhed og etablere et formelt, dokumenteret styringssystem, samtidig med at adgangsstyring og netværksadskillelse blev strammet op.
+
+**Arkitektur- og designleverancer:**
+* Designede opbygningen af selskabets ledelsessystem for informationssikkerhed i overensstemmelse med ISO 27001, herunder risikostyringsmodel, politikstruktur og kontrolkatalog.
+* Fastlagde en langsigtet overgangsarkitektur baseret på Zero Trust for at fjerne implicit tillid på interne netværk og begrænse sideværts bevægelse ved hændelser.
+* Var arkitekt for re-designet af IAM processerne for både fastansatte og eksterne teknikere med adgang til følsomme drifts- og planlægningssystemer.
+* Specificerede arkitekturkrav til adskillelse af administrative konti fra almindelige brugerkonti og fastlagde principper for løbende kontrol af tildelte rettigheder.
+* Rådgav implementeringsteams og systemejere under omsætningen af designkravene til konkrete driftsprocedurer.
+
+**Overdragelse og effekt:**
+Selskabet opnåede et fuldt dokumenteret styringsgrundlag efter ISO 27001 og en klar, fasedelt plan for indførelse af Zero Trust og forstærket IAM.
+
+**Anvendte teknologier og rammeværk:** Zero Trust, IAM, ISO 27001
+
+---
+
+### Regionalt energi- og forsyningsselskab (Energi)
+**Periode:** Midten af 2022 til slutningen af 2023 (ca. 1,5 år)
+**Rolle:** It-sikkerhedsspecialist
+
+**Baggrund:**
+Efter udvidelse af selskabets digitale kundetjenester og øget brug af eksterne samarbejdspartnere opstod behovet for at gentænke identitetsstyring og adgangsarkitektur på tværs af selskabets forretningsområder.
+
+**Arkitektur- og designleverancer:**
+* Tegnede målarkitekturen for IAM med fokus på automatiseret sammenhæng mellem personaleændringer og tildeling eller nedlæggelse af systemadgange.
+* Designede en samlet rolle- og rettighedsmodel i samarbejde med afdelingsledere fra kundeservice, økonomi og teknisk drift.
+* Fastlagde Zero Trust designprincipper for fjernadgang, eksterne konsulenter og sikring af overgangen mellem kundeplatforme og interne kernefunktioner.
+* Udarbejdede sikkerhedskrav til udbudsmateriale ved indkøb af nye forretningssystemer.
+
+**Overdragelse og effekt:**
+Designet reducerede antallet af overflødige og forældede brugerrettigheder betragteligt og skabte ensartede krav ved leverandørvalg.
+
+**Anvendte teknologier og rammeværk:** Zero Trust, IAM
+
+---
+
+### Dansk energihandelsvirksomhed (Energi)
+**Periode:** Slutningen af 2021 til midten af 2022 (ca. 9 måneder)
+**Rolle:** Sikkerhedsspecialist
+
+**Baggrund:**
+Virksomheden voksede hurtigt på de europæiske kraftmarkeder og havde brug for en strammere adgangs- og sikkerhedsarkitektur omkring følsomme handels- og afregningssystemer.
+
+**Arkitektur- og designleverancer:**
+* Var arkitekt for en ny IAM struktur med tydelig funktionsadskillelse mellem handel, risikokontrol og afregning.
+* Designede adgangsmodeller for privilegerede brugere og fastlagde principper for godkendelse og logning af forhøjede rettigheder.
+* Videreudviklede virksomhedens sikkerhedsarkitektur efter Zero Trust principper med skærpet verifikation af enheder og sessioner ved adgang til handelsplatforme.
+* Gennemførte designworkshops med it-drift og forretningsledelse for at sikre fuld opbakning til de nye sikkerhedsrammer.
+
+**Overdragelse og effekt:**
+Løsningen lukkede væsentlige revisionsbemærkninger omkring funktionsadskillelse og gav ledelsen klar dokumentation af adgangsforholdene.
+
+**Anvendte teknologier og rammeværk:** Zero Trust, IAM
+
+---
+
+### Nordisk producent af vedvarende energi (Energi)
+**Periode:** Slutningen af 2020 til slutningen af 2021 (1 år)
+**Rolle:** It-sikkerhedsspecialist
+
+**Baggrund:**
+Virksomheden drev et stigende antal decentrale energianlæg og havde behov for at nytænke sikkerhedsmodellen for kommunikation mellem lokale anlæg, fjernarbejdspladser og centrale it-tjenester.
+
+**Arkitektur- og designleverancer:**
+* Designede virksomhedens første overordnede Zero Trust arkitektur som erstatning for en klassisk perimeterbaseret sikkerhedsmodel.
+* Fastlagde segmenteringsprincipper og tillidsgrænser for adgang til centrale overvågnings- og styringssystemer.
+* Tegnede referencearkitekturer til projektteams, så nye digitale initiativer fra begyndelsen indbyggede sikkerhedskrav i designet.
+* Rådgav it-ledelsen om rækkefølge, risici og afhængigheder i den flerårige indfasning af de nye principper.
+
+**Overdragelse og effekt:**
+Referencearkitekturen blev fast del af virksomhedens projektmodel og skabte en fælles retning for sikkerhedsarbejdet på tværs af lande.
+
+**Anvendte teknologier og rammeværk:** Zero Trust
+
+---
+
+### Kommunalt ejet energiselskab (Energi)
+**Periode:** Slutningen af 2019 til slutningen af 2020 (1 år)
+**Rolle:** Sikkerhedsspecialist
+
+**Baggrund:**
+Energiselskabet ønskede et samlet overblik over sikkerhedstilstanden i sine administrative og tekniske it-miljøer samt en plan for at hæve det grundlæggende sikkerhedsniveau.
+
+**Arkitektur- og designleverancer:**
+* Udarbejdede overordnede sikkerhedsprincipper og tegnede en forbedret opdeling mellem interne netværkszoner og eksterne forbindelser.
+* Fastlagde en struktureret metode til risikovurdering af nye systemer og større ændringer i eksisterende drift.
+* Specificerede sikkerhedskrav i aftaler med eksterne it-leverandører og driftsoperatører.
+* Afleverede en prioriteret handleplan, som Testkonsulent 160 gennemgik med både it-chef og forretningsledelse før overdragelse.
+
+**Overdragelse og effekt:**
+Selskabet fik et klart overblik over de væsentligste sårbarheder og et praktisk styringsværktøj til de efterfølgende års sikkerhedsinvesteringer.
+
+**Anvendte teknologier og rammeværk:** Generel sikkerhedsarkitektur og risikostyring
+
+---
+
+## Uddannelse og certificeringer
+
+* **Cand.scient. i it-sikkerhed og organisation**, dansk universitet, afsluttet 2019
+* **TOGAF Enterprise Architecture Foundation**, certificeret 2021
+* **ITIL Foundation i it-service- og risikostyring**, 2020
+* **Kursus i agil leverance og sikkerhed i arkitekturarbejde**, 2022
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål, flydende i skrift og tale
+* **Engelsk:** Flydende i skrift og tale, vant til arkitekturgennemgange og rådgivning i nordiske og internationale energivirksomheder
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

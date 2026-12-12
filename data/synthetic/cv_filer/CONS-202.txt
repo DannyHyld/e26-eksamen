@@ -1,11 +1,124 @@
-Testkonsulent 202
-Testvej 202, 0000 Testby
-+45 00 00 02 02 | konsulent202@example.com
+TESTKONSULENT 202
+Senior Data Engineer og Dataingeniør
 
-Gennem seks år fra 2020 til 2026 har Testkonsulent 202 arbejdet som dataudvikler i energisektoren. Fokus har hele tiden ligget på praktisk kodning af dataløsninger til forsyningsselskaber, netdrift og produktionsopfølgning, hvor præcise måledata er afgørende for den daglige drift. Samarbejdet har spændt fra driftsplanlæggere til økonomiafdelinger, ofte i agile forløb organiseret med Scrum og løbende brugerafprøvning.
+Mail: konsulent202@example.com
+Telefon: +45 00 00 02 02
+Adresse: Testvej 202, 0000 Testby
 
-De seneste fire år, fra 2022 til 2026, har Power BI været en fast del af det tekniske arbejde. Her udviklede og vedligeholdt Testkonsulent 202 datamodeller, beregningslogik og rapportpakker, som gjorde timebaserede forbrugsdata tilgængelige for driftsansvarlige på tværs af flere energiselskaber. Tidligere i perioden blev grundlaget lagt gennem løbende udvikling og fejlretning af indlæsningsrutiner til forsyningsdata.
+OVERBLIK
+- Primær rolle: Dataingeniør (Data Engineer) med 6 års sammenhængende erfaring (2020 til 2026)
+- Branchefokus: Energisektoren (elnet, fjernvarme, energihandel og vedvarende energi)
+- Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
 
-Fra 2024 til 2026 er porteføljen udvidet med to års målrettet kodning i SQL og dbt. I disse opgaver skrev og programmerede vedkommende transformationslag, testede datakvalitet ved natlige kørsler og fejlrettede afvigelser i afregningsgrundlaget. Kombinationen af dbt, SQL og Power BI gav kortere vej fra rå målerdata til færdige nøgletal uden manuelle mellemregninger.
+FAGLIG OG PERSONLIG PROFIL
 
-Arbejdsformen bygger på klar kravspecifikation, ITIL-orienteret driftsstabilitet og faste kvalitetsgennemgange med kolleger i leveranceteamet. Testkonsulent 202 behersker både dansk og engelsk flydende i skrift og tale. Konsulenten er ikke sikkerhedsgodkendt.
+Testkonsulent 202 er en grundig og løsningsorienteret dataingeniør med 6 års erfaring fra den danske energisektor. Hverdagen handler om at omsætte rå drifts-, måler- og markedsdata til stabile datamodeller og troværdige rapporter, som både driftsfolk, analytikere og ledelse kan træffe beslutninger ud fra. Konsulenten trives bedst helt nede i koden, hvor datakvalitet, gennemsigtig transformationslogik og hurtige svartider er i centrum.
+
+I samarbejdet med forretningen er Testkonsulent 202 kendt for at stille de enkle, men afgørende spørgsmål tidligt i forløbet: Hvad dækker et nøgletal egentlig over, hvor kommer tallene fra, og hvem ejer definitionen? På den måde undgår teamet misforståelser sent i udviklingsforløbet. Konsulenten arbejder struktureret med dokumentation, automatiserede datatests og tydelig fejlhåndtering, så kolleger let kan overtage og videreudvikle løsningerne.
+
+TEKNISK KOMPETENCEPROFIL
+
+- Power BI (4 år, 2023 til 2026): Opbygning, vedligeholdelse og optimering af semantiske modeller, beregningslag og interaktive drifts- og ledelsesrapporter.
+- SQL (2 år, 2025 til 2026): Skrivning og performanceoptimering af forespørgsler, tabeller, visninger og datavalidering.
+- dbt (2 år, 2025 til 2026): Udvikling af modulære transformationslag, versionerede datamodeller, kildeafhængigheder og automatiserede kvalitetstests.
+
+PROJEKTHISTORIK
+
+Regionalt energiselskab (Energi)
+Periode: Januar 2025 til december 2026 (2 år)
+Rolle: Senior dataingeniør
+
+Forretningsmæssig baggrund: Selskabet havde gennem flere år samlet målerdata, netdriftsdata og økonomital i særskilte datakilder, hvilket gav modstridende nøgletal mellem økonomi og drift. Ledelsen ønskede en fælles, gennemtestet dataplatform til løbende styring af el- og varmenettet.
+
+Konkrete opgaver i hverdagen:
+- Udviklede et samlet transformationslag i dbt med tydelig opdeling fra rå data til forretningsklare tabeller.
+- Skrev og optimerede komplekse forespørgsler i SQL til aggregering af timemålinger, nettab og belastningsprofiler.
+- Programmerede automatiserede datakvalitetstests i dbt for at fange manglende målepunkter, dubletter og afvigende perioder før offentliggørelse.
+- Byggede og vedligeholdt semantiske datamodeller samt drifts- og direktionsrapporter i Power BI.
+- Fejlrettede eksisterende beregninger, der tidligere gav skæve sammenligninger mellem budgetteret og realiseret forbrug.
+- Dokumenterede datadefinitioner og sparringsmøder tæt med forretningsanalytikere og driftsingeniører for at sikre ensartet brug af nøgletal.
+
+Resultater: Rapporteringstiden ved månedsafslutning blev reduceret fra fire dage til få timer, og alle drifts- og økonomirapporter trak fremover på ét fælles, kvalitetssikret datagrundlag.
+Teknologier: Power BI, SQL, dbt.
+
+Landsdækkende energihandelsvirksomhed (Energi)
+Periode: Januar 2024 til december 2024 (1 år)
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund: Svingende markedspriser stillede større krav til daglig opfølgning på porteføljer, afregningsgrundlag og marginer. Handelsafdelingen havde brug for hurtigere og mere pålidelige overblik end de hidtidige manuelle opgørelser.
+
+Konkrete opgaver i hverdagen:
+- Udviklede en ny serie af portefølje- og afregningsrapporter i Power BI målrettet handlere og risikocontrollere.
+- Vedligeholdt og forenklede eksisterende datamodeller i Power BI for at nedbringe opdateringstid og hukommelsesforbrug.
+- Fejlrettede historiske beregningsafvigelser i tidsserier for el- og gaskontrakter efter tæt gennemgang med afregningsteamet.
+- Byggede rollebaseret adgangsstyring i rapportlaget, så hver enhed kun så egne porteføljer og kundegrupper.
+- Gennemførte systematisk test mod afregningstal ved hver større justering, så fejl blev opdaget inden udrulning.
+
+Resultater: Handelsafdelingen fik opdaterede daglige visninger hver morgen før markedsåbning, og antallet af manuelle efterkontroller i afregningen faldt markant.
+Teknologier: Power BI.
+
+Kommunalt forsynings- og fjernvarmeselskab (Energi)
+Periode: Januar 2023 til december 2023 (1 år)
+Rolle: Dataingeniør og BI-udvikler
+
+Forretningsmæssig baggrund: Selskabet udrullede fjernaflæste varmemålere i hele forsyningsområdet og ønskede et overskueligt værktøj til at følge afkøling, varmetab og anlægsdrift i realtidslignende kadence.
+
+Konkrete opgaver i hverdagen:
+- Udviklede interaktive dashboards og driftsoversigter i Power BI til overvågning af nettab, frem- og returtemperaturer samt kundernes afkøling.
+- Vedligeholdt og udbyggede eksisterende rapportpakker til både driftsledelse og kundeservice.
+- Fejlrettede uoverensstemmelser i forbrugsopgørelser, når målere blev udskiftet eller genstartet i felten.
+- Optimerede datamodellen i Power BI, så filtrering på tværs af flere års historiske målinger forløb uden ventetid.
+- Afholdt korte gennemgange med driftsmedarbejdere for at tilpasse visninger og nøgletal til deres daglige arbejdsgange.
+
+Resultater: Driftsafdelingen kunne hurtigere udpege områder med dårlig afkøling og målrette teknisk opfølgning, hvilket reducerede det registrerede varmetab i ledningsnettet.
+Teknologier: Power BI.
+
+Producent af vedvarende energi (Energi)
+Periode: Januar 2022 til december 2022 (1 år)
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund: Virksomheden udvidede sin portefølje af vind- og solenergianlæg og havde behov for ensartet indlæsning, rensning og validering af produktions- og vejrdata på tværs af flere driftspartnere.
+
+Konkrete opgaver i hverdagen:
+- Udviklede regler for datarensning og standardisering af indkommende tidsserier fra vindmøller og solcelleparker.
+- Programmerede løbende valideringskontroller for at opdage sensorudfald, manglende intervaller og urealistiske produktionsspidser.
+- Vedligeholdt daglige dataflows, der leverede klargjorte produktionsserier til virksomhedens analyse- og vedligeholdelsesteams.
+- Fejlrettede dataleverancer ved ændringer i indberetningsformater fra eksterne driftspartnere.
+- Skrev klar teknisk dokumentation for datakilder, navngivningsstandarder og fejlkoder til intern vidensdeling.
+
+Resultater: Datakompletheden på tværs af produktionsporteføljen steg til over 99 procent, og analyseholdet brugte væsentligt mindre tid på manuel oprydning i rå data.
+Teknologier: Ingen yderligere platformspecifikke teknologier angivet i dette opdrag (fokus på generisk dataklargøring og datakvalitet).
+
+Større dansk elnetselskab (Energi)
+Periode: December 2020 til december 2021 (1 år)
+Rolle: Junior dataingeniør og dataudvikler
+
+Forretningsmæssig baggrund: Stigende belastning i distributionsnettet fra varmepumper og elbiler gjorde det nødvendigt at styrke kvaliteten i selskabets løbende forbrugs- og belastningsdata.
+
+Konkrete opgaver i hverdagen:
+- Udviklede og vedligeholdt faste dataudtræk til analyse af spidsbelastninger på udvalgte transformerstationer.
+- Programmerede grundlæggende kontroller mod dubletter og afvigende måleraflæsninger i daglige datakørsler.
+- Fejlrettede fejlbehæftede indlæsninger i samarbejde med driftsoperatører og forretningsanalytikere.
+- Bistod senior dataingeniører med test, oprydning i historiske datasæt og opdatering af interne datakataloger.
+- Deltog aktivt i ugentlige tavlemøder og kodegennemgange i udviklingsteamet.
+
+Resultater: Netplanlæggerne fik mere pålidelige historiske forbrugsserier til dimensionering af netudbygning, og de daglige kørsler blev mere stabile.
+Teknologier: Ingen yderligere platformspecifikke teknologier angivet i dette opdrag (fokus på grundlæggende dataudvikling og datarensning).
+
+UDDANNELSE, CERTIFICERINGER OG SPROG
+
+Uddannelse:
+- Cand.scient. i datalogi og databehandling, dansk universitet (2018 til 2020).
+- Bachelor i matematik og teknologi, dansk universitet (2015 til 2018).
+
+Metodecertificeringer og kurser:
+- Scrum Developer certificering.
+- Kurser i datamodellering, datakvalitet og agil teamudvikling.
+
+Sprog:
+- Dansk: Modersmål.
+- Engelsk: Flydende i skrift og tale.
+
+Sikkerhedsgodkendelse:
+- Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

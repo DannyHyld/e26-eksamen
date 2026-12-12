@@ -1,23 +1,89 @@
 Testkonsulent 109
-Mail: konsulent109@example.com | Telefon: +45 00 00 01 09 | Adresse: Testvej 109, 0000 Testby
+Mail: konsulent109@example.com | Telefon: +45 00 00 01 09
+Adresse: Testvej 109, 0000 Testby
+Status: Aktiv freelanceudvikler | Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-UDDANNELSE OG KURSER
-Professionsbachelor i softwareudvikling, afsluttet 2024.
-Kurser i Scrum, agil leverance og offentlig digitalisering.
+LIDT OM MIG OG HVORDAN JEG ARBEJDER
 
-KORT PROFIL
-Testkonsulent 109 er en engageret softwareudvikler med to års erfaring fra den offentlige sektor siden 2024 til 2026. Er vant til at indgå i tværfaglige udviklingsteams, hvor opgaverne spænder fra nyudvikling til fejlretning og vedligeholdelse af borgerrettede og interne fagsystemer.
+Jeg hedder Testkonsulent 109 og har arbejdet som udvikler i den offentlige sektor de seneste to år. Jeg trives bedst, når jeg sidder tæt på både fagspecialister og kolleger i udviklingsteamet, så misforståelser bliver fanget tidligt, før der bliver skrevet for meget kode i en forkert retning. I hverdagen går jeg direkte til opgaven, spørger ind til forretningsreglerne bag kravene og afleverer overskuelige ændringer, som andre i teamet nemt kan læse og vedligeholde bagefter.
 
-ERFARING SOM UDVIKLER I DET OFFENTLIGE (2 ÅR, 2024 TIL 2026)
-Sagsbehandlingsportal i kommunalt it-fællesskab (2024 til 2026)
-I to år har Testkonsulent 109 udviklet, skrevet og vedligeholdt webtjenester i Flask. Arbejdet omfatter daglig fejlretning, tilpasning af formularflows og tæt dialog med sagsbehandlere om nye funktioner. I det ene af årene, fra 2025 til 2026, programmerede vedkommende desuden hjælpescripts og databehandlingsrutiner i Python til løsningen.
+Jeg kan godt lide at rode med både nyudvikling og fejlretning i eksisterende fagsystemer. Når noget driller i driften, tager jeg det stille og roligt, genskaber fejlen, finder årsagen og skriver en rettelse, der holder. Kolleger og produktejere beskriver typisk Testkonsulent 109 som en pålidelig og nede på jorden udvikler, der siger til i god tid, hvis en opgave vokser eller mangler afklaring fra forretningen.
 
-Databaselag og integration til fagsystem (2025 til 2026)
-Har i et år skrevet forespørgsler, vedligeholdt skemaændringer og fejlrettet ydeevneproblemer i MySQL til den offentlige portal.
+OPGAVER OG ANSÆTTELSER
 
-Tilpasning af internt registreringsmodul (2024 til 2025)
-Udviklede og fejlrettede gennem et år mindre forretningskomponenter i .NET i samarbejde med seniorudviklere og forretningsejere.
+Softwareudvikler, Statslig styrelse (offentlig sektor)
+Periode: juni 2026 til december 2026 (6 måneder)
 
-SPROG OG SIKKERHEDSGODKENDELSE
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Styrelsen havde brug for at udbygge et internt sagsoverblik, hvor sagsbehandlere samler dokumentation fra flere myndighedsregistre og udsender afgørelser inden for faste lovfrister. Det eksisterende system led under langsomme opslag og manuelle mellemregninger, som skabte flaskehalse i spidsbelastningsperioder.
+
+Hvad jeg lavede i hverdagen:
+- Udviklede nye forretningsmoduler og bagvedliggende tjenester i .NET til automatisk validering af indsendte sagspapirer.
+- Skrev og vedligeholdt mindre støttetjenester i Flask, som hentede og klargjorde dataudtræk til sagsbehandlernes oversigter.
+- Programmerede enhedstest og integrationskontroller, så ændringer i beregningsreglerne blev tjekket før hver udsendelse til testmiljøet.
+- Fejlrettede fejlindberetninger fra driften i samarbejde med styrelsens supportteam og dokumenterede årsagerne i teamets fejloversigt.
+- Deltog i daglige tavlemøder og gennemgik kode sammen med to mere erfarne udviklere for at holde en ensartet kodestil.
+
+Resultater: Behandlingstiden på standardansøgninger faldt mærkbart, og antallet af manuelle datarettelser blev reduceret med omkring en tredjedel i løbet af efteråret.
+Anvendte teknologier i opgaven: .NET og Flask.
+
+Backendudvikler, Kommunalt it-fællesskab (offentlig sektor)
+Periode: december 2025 til maj 2026 (6 måneder)
+
+It-fællesskabet drifter fælles borgerrettede løsninger for en række kommuner og skulle samle indberetninger om tilskud og borgerhenvendelser på en ny fælles platform. Målet var at udfase regneark og spredte formularer, som gjorde det svært for kommunerne at følge op på sager på tværs af afdelinger.
+
+Hvad jeg lavede i hverdagen:
+- Programmerede kernetjenester i .NET til modtagelse, kontrol og videresendelse af borgerindberetninger mellem kommunale fagsystemer.
+- Vedligeholdt og udbyggede en eksisterende indberetningsportal i Flask, som stadig skulle køre stabilt i overgangsperioden.
+- Skrev datavalideringer, så ugyldige eller ufuldstændige skemaer blev afvist med klare fejlbeskeder til sagsbehandlerne.
+- Fejlrettede tidsfejl og dubletter i den natlige overførsel mellem indberetningsløsningen og kommunernes journalsystemer.
+- Deltog i løbende afklaringsmøder med kommunale forretningskonsulenter for at oversætte nye bekendtgørelser til konkret programlogik.
+
+Resultater: Seks tilknyttede kommuner kom over på den nye indberetningsløsning til tiden, og antallet af fejlede natkørsler faldt fra ugentlige nedbrud til nul i de sidste to måneder af opgaven.
+Anvendte teknologier i opgaven: .NET og Flask.
+
+Systemudvikler, Regional forvaltning (offentlig sektor)
+Periode: juni 2025 til november 2025 (6 måneder)
+
+Den regionale forvaltning manglede et stabilt værktøj til registrering og opfølgning på driftsopgaver, lokalebookinger og ressourceforbrug på tværs af flere regionale institutioner. Den tidligere løsning var svær at rette i og manglede ordentlig historik til ledelsesrapportering.
+
+Hvad jeg lavede i hverdagen:
+- Udviklede nye webtjenester og forretningslogik i Python og Flask til oprettelse, fordeling og afslutning af driftsopgaver.
+- Skrev og optimerede tabeller, opslag og udtræk i MySQL, så rapporter over månedsforbrug kunne hentes uden lange ventetider.
+- Programmerede importrutiner i Python, der flyttede historiske registreringer fra den gamle løsning over i den nye datastruktur uden datatab.
+- Fejlrettede rettighedsfejl og rettede langsomme databaseforespørgsler i MySQL, når flere afdelinger kørte månedslukning samtidigt.
+- Vedligeholdt eksisterende skærmbilleder og hjælpefunktioner i Flask ud fra løbende ønsker fra de lokale koordinatorer.
+
+Resultater: Alle regionale driftsenheder tog løsningen i brug i efteråret 2025, og månedlige opgørelser gik fra at tage flere timer manuelt til at blive genereret på få minutter.
+Anvendte teknologier i opgaven: Flask, Python og MySQL.
+
+Udvikler, Større dansk kommune (offentlig sektor)
+Periode: december 2024 til maj 2025 (6 måneder)
+
+Min første rolle som udvikler i den offentlige sektor var i en kommunal it-afdeling, som byggede og vedligeholdt interne støttesystemer til borgerservice og teknik og miljø. Afdelingen havde en lang liste med mindre forbedringer og fejlrettelser, som skulle ryddes af vejen for at lette hverdagen for sagsbehandlerne.
+
+Hvad jeg lavede i hverdagen:
+- Skrev nye funktioner og mindre sagsmoduler i Python og Flask til registrering af henvendelser og automatisk opgavefordeling.
+- Vedligeholdt databaser og udarbejdede udtræk i MySQL til brug for månedlig opfølgning på sagsbehandlingstider.
+- Fejlrettede eksisterende kode i Python og Flask, herunder fejl i datohåndtering, kvitteringstekster og filoverførsler.
+- Programmerede enkle kontrolscripts i Python til at finde uoverensstemmelser i stamdata på tværs af afdelingens tabeller i MySQL.
+- Afprøvede ændringer sammen med udvalgte sagsbehandlere, inden nye versioner blev lagt i drift.
+
+Resultater: Afdelingen fik afviklet hovedparten af sin fejl- og ønskeliste inden sommerferien, og borgerservice fik mere retvisende tal for ugentlige henvendelser.
+Anvendte teknologier i opgaven: Flask, Python og MySQL.
+
+UDDANNELSE, KURSER OG DET PRAKTISKE
+
+Uddannelse:
+- Datamatiker, dansk erhvervsakademi, afsluttet juni 2024. Fokus på systemudvikling, databasedesign og samarbejde i projekter.
+
+Kurser og certificeringer:
+- Scrum Foundation, 2025 (arbejde i to ugers sprint, forfining af opgaver og løbende leverancer).
+- ITIL Foundation, 2025 (forståelse for hændelseshåndtering, ændringsstyring og stabil drift).
+- Internt kursus i offentlig forvaltning og kravforståelse, 2025.
+
+Sprog og sikkerhedsgodkendelse:
+- Dansk: Modersmål, både mundtligt og skriftligt.
+- Engelsk: Godt arbejdsniveau i skrift og tale, vant til teknisk dokumentation og internationale kolleger.
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt).
+
+Testkonsulent 109 er klar til nye udviklingsopgaver i offentlige teams med kort opstartstid.

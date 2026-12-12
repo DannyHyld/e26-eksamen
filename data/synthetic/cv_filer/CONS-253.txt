@@ -1,13 +1,122 @@
-Testkonsulent 253
-Mail: konsulent253@example.com
+TESTKONSULENT 253
+Sikkerheds- og løsningsarkitekt til den offentlige sektor
+
+Kontaktinformation
+Navn: Testkonsulent 253
+E-mail: konsulent253@example.com
 Telefon: +45 00 00 02 53
 Adresse: Testvej 253, 0000 Testby
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Nuværende spor: Sikkerhedsarkitekt i den offentlige sektor (2019 til 2026)
-Testkonsulent 253 har gennem de seneste syv år arbejdet som arkitekt i den offentlige sektor med ansvar for at omsætte lovkrav og trusselsbilleder til konkrete sikkerhedsdesign. Siden 2019 har konsulenten i alle syv år designet principper, segmentering og adgangsmodeller ud fra Zero Trust på tværs af myndigheder og fagsystemer. Fra 2020 til 2026, i alt seks år, var Testkonsulent 253 arkitekt for opbygningen af tekniske og organisatoriske kontroller i overensstemmelse med ISO 27001. Over de seneste fem år fra 2021 til 2026 har konsulenten desuden fastlagt målarkitekturen og de tekniske efterlevelseskrav under NIS2 i tæt dialog med informationssikkerhedschefer og leverandører.
+PERSONLIG OG FAGLIG PROFIL
 
-Tidligere spor: Systemudvikler i detailbranchen (2017 til 2019)
-Inden overgangen til arkitekturrollen arbejdede Testkonsulent 253 i to år fra 2017 til 2019 som udvikler i detailhandlen. Her udviklede, programmerede og fejlrettede konsulenten kundetilpassede funktioner og integrationer i SAP S/4HANA som del af et agilt leveranceteam med tæt kontakt til indkøbs- og lagerafdelingen.
+Jeg er selvstændig it-arkitekt med 9 års samlet erhvervserfaring, heraf 7 år som sikkerheds- og løsningsarkitekt i den offentlige sektor samt 2 års forudgående erfaring som udvikler i detailbranchen. Min baggrund fra både udviklingsarbejde og arkitekturdesign gør, at jeg kan omsætte lovkrav og overordnede sikkerhedsprincipper til konkrete løsninger, som udviklingsteams og driftsorganisationer rent faktisk kan gennemføre i praksis.
 
-Uddannelse, kurser og formelle forhold
-Certificeret i TOGAF og ITIL Foundation samt efteruddannet i Scrum og agil leverance. Konsulenten taler og skriver dansk og engelsk på højt niveau. Testkonsulent 253 har aktiv sikkerhedsgodkendelse.
+I det daglige samarbejde lægger Testkonsulent 253 vægt på tydelig struktur, åben dialog og skriftlig klarhed. Jeg trives i krydsfeltet mellem ledelse, jura, drift og teknik, hvor min opgave typisk er at skabe et fælles sprog om risici, arkitekturvalg og prioriteringer. Jeg foretrækker at forankre arkitekturbeslutninger tæt på de mennesker, der skal drive systemerne efterfølgende, så dokumentation og principper ikke blot ender som papirarbejde. Når tidsplaner er stramme, holder jeg fokus på de væsentligste afhængigheder, skærer komplekse problemstillinger til i overskuelige beslutningsoplæg og følger op på aftalte milepæle sammen med projektets nøglepersoner.
+
+KOMPETENCEOVERSIGT
+
+Roller og brancheerfaring
+- Arkitekt (sikkerhedsarkitekt og løsningsarkitekt), offentlig sektor: 7 år (januar 2020 til december 2026)
+- Udvikler (systemudvikler), detailbranchen: 2 år (januar 2018 til december 2019)
+
+Teknologier og standarder
+- Zero Trust: 7 år (designede og fastlagde arkitektur i offentlig sektor)
+- ISO 27001: 6 år (designede ledelsessystemer og sikkerhedskontroller i offentlig sektor)
+- NIS2: 5 år (designede teknisk og organisatorisk efterlevelse i offentlig sektor)
+- SAP S/4HANA: 2 år (udviklede og vedligeholdt løsninger i detailbranchen)
+
+UDVALGTE KUNDEPROJEKTER
+
+1. Statslig styrelse (offentlig sektor)
+Periode: Marts 2025 til december 2026
+Rolle: Sikkerhedsarkitekt
+Baggrund: Styrelsen stod over for en større modernisering af sine centrale borger- og sagsbehandlingssystemer samtidig med skærpede krav til modstandskraft, leverandørstyring og hændelseshåndtering.
+Opgaver og leverancer:
+- Designede styrelsens målarkitektur efter Zero Trust med klare principper for identitet, segmentering og løbende verificering på tværs af kritiske systemer.
+- Fastlagde tekniske og organisatoriske sikkerhedskrav for hele systemporteføljen med afsæt i ISO 27001 og NIS2.
+- Tegnede løsningen for adgangsstyring, logning og beredskabsgange i tæt samarbejde med driftsansvarlige og leverandører.
+- Var arkitekt for styrelsens sikkerhedsgodkendelsesproces, så nye løsninger blev gennemgået efter faste arkitekturprincipper før idriftsættelse.
+- Udarbejdede risikovurderinger og beslutningsoplæg til direktionen om prioritering af sikkerhedstiltag og investeringer.
+Resultater: Styrelsen opnåede fuld sporbarhed mellem krav i NIS2 og kontroller i ISO 27001, reducerede antallet af uafklarede arkitekturafvigelser markant og fik godkendt den samlede målarkitektur til udrulning på tværs af fire afdelinger.
+Teknologier og standarder: Zero Trust, ISO 27001, NIS2.
+
+2. Kommunalt it-fællesskab (offentlig sektor)
+Periode: August 2023 til februar 2025
+Rolle: Løsningsarkitekt
+Baggrund: Flere medlemskommuner ønskede en fælles sikkerhedsarkitektur, der kunne styrke beskyttelsen af fælles driftsmiljøer og samtidig forberede organisationen på kommende tilsynskrav.
+Opgaver og leverancer:
+- Var arkitekt for den fælles referencearkitektur baseret på Zero Trust på tværs af kommunernes delte platforme og arbejdspladser.
+- Designede en samlet kontrolramme forankret i ISO 27001, der gjorde det muligt for medlemskommunerne at genbruge risikovurderinger og årshjul.
+- Fastlagde krav til leverandørkontrakter, hændelsesrapportering og kontinuitetsplaner i overensstemmelse med NIS2.
+- Tegnede løsningen for opdeling af netværkszoner og rettighedsmodeller, så administrativ adgang blev afgrænset efter mindste rettigheds princip.
+- Afholdt arkitekturgennemgange og arbejdsseminarer med tekniske repræsentanter fra medlemskommunerne for at sikre en ensartet fortolkning af kravene.
+Resultater: Fællesskabet fik etableret en genbrugelig sikkerhedsmodel, der halverede den tid hver kommune brugte på forberedelse til årlig revision og hævede modenheden på tværs af de mest kritiske fagsystemer.
+Teknologier og standarder: Zero Trust, ISO 27001, NIS2.
+
+3. Regional sundheds- og driftsorganisation (offentlig sektor)
+Periode: Januar 2022 til juli 2023
+Rolle: It-arkitekt med fokus på informationssikkerhed
+Baggrund: Regionen gennemførte et flerårigt program for at styrke beskyttelsen af vitale driftsmiljøer og skabe et samlet overblik over kritiske afhængigheder og sikkerhedsrisici.
+Opgaver og leverancer:
+- Designede overordnede arkitekturmønstre for Zero Trust til adskillelse af kliniske driftsmiljøer og administrative systemer.
+- Fastlagde strukturen for regionens ledelsessystem for informationssikkerhed efter ISO 27001 samt tilhørende ansvarsfordeling mellem systemejere og drift.
+- Tegnede løsningen for tidlig kortlægning af kritiske enheder og sikkerhedskrav i lyset af NIS2.
+- Var arkitekt for klassificeringsmodellen, som hjalp systemejerne med at vælge det rigtige beskyttelsesniveau til nye indkøb og opgraderinger.
+- Bidrog som faglig sparringspartner for programledelsen i dialogen med eksterne revisorer og tilsynsmyndigheder.
+Resultater: Regionen fik et samlet arkitekturkatalog, der blev indført som obligatorisk grundlag ved nye systemanskaffelser, og gennemførte den efterfølgende eksterne revision uden kritiske bemærkninger.
+Teknologier og standarder: Zero Trust, ISO 27001, NIS2.
+
+4. Offentlig tilsyns- og forsyningsmyndighed (offentlig sektor)
+Periode: Januar 2021 til december 2021
+Rolle: Sikkerhedsarkitekt
+Baggrund: Myndigheden skulle etablere en systematisk sikkerhedsindsats og dokumentere efterlevelse af statslige krav til informationssikkerhed i en periode med øget digital sagsbehandling.
+Opgaver og leverancer:
+- Designede myndighedens rammeværk for informationssikkerhed med direkte forankring i ISO 27001.
+- Tegnede løsningen for indførelse af Zero Trust i adgangen til myndighedens interne fagsystemer og eksterne selvbetjeningsløsninger.
+- Fastlagde arkitekturkrav til adgangskontrol, logopsamling og løbende gennemgang af brugerrettigheder.
+- Var arkitekt for en praktisk model til gennemførelse af risikovurderinger på systemniveau, som systemejerne selv kunne anvende i hverdagen.
+Resultater: Alle myndighedens 18 centrale fagsystemer blev kortlagt og risikovurderet inden for projektets tidsplan, og ledelsen fik et klart grundlag for årlig opfølgning.
+Teknologier og standarder: Zero Trust, ISO 27001.
+
+5. Tværkommunalt digitaliseringsprogram (offentlig sektor)
+Periode: Januar 2020 til december 2020
+Rolle: Løsningsarkitekt
+Baggrund: Programmet skulle skabe sikre adgangsveje til fælles digitale løsninger for medarbejdere på tværs af flere forvaltningsområder og eksterne samarbejdspartnere.
+Opgaver og leverancer:
+- Designede programmets indledende sikkerhedsarkitektur efter Zero Trust med fokus på stærk brugerverificering og tydelig adskillelse af roller.
+- Fastlagde tekniske krav til godkendelse af enheder og rettigheder, før brugere kunne tilgå følsomme sagsdata.
+- Tegnede løsningen for sammenhæng mellem lokale brugerregistre og programmets fælles adgangslag.
+- Var arkitekt for overdragelsen af arkitekturdokumentation til den blivende driftsorganisation ved programmets afslutning.
+Resultater: Programmet gik i drift til tiden med en gennemprøvet sikkerhedsmodel, som efterfølgende dannede grundlag for næste bølge af fælles offentlige løsninger.
+Teknologier og standarder: Zero Trust.
+
+6. Landsdækkende detailkoncern (detailbranchen)
+Periode: Januar 2018 til december 2019
+Rolle: Systemudvikler
+Baggrund: Detailkoncernen samlede sine processer for økonomi, varedisponering og vareflow i en ny fælles platform, hvor der var behov for tilpasninger til kædens butiks- og lagerstruktur.
+Opgaver og leverancer:
+- Udviklede kundespecifikke moduler og udvidelser i SAP S/4HANA til understøttelse af varebestilling, prisberegning og lageropfølgning.
+- Skrev og vedligeholdt programkode til automatisk udveksling af salgs- og leverancedata mellem centrallager og butikker.
+- Programmerede tilpasninger til rapportering af dækningsbidrag og varebeholdning i samarbejde med forretningens økonomikonsulenter.
+- Fejlrettede og optimerede eksisterende kørsler i SAP S/4HANA under spidsbelastninger ved kampagner og sæsonskift.
+- Gennemførte enhedstest og rettede fejl fundet under forretningens accepttest forud for udrulning i butiksnettet.
+Resultater: Løsningen blev rullet ud til samtlige butikker uden driftsstop, og behandlingen af daglige varebestillinger blev gjort mere stabil og hurtigere.
+Teknologier: SAP S/4HANA.
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+Uddannelse
+- Cand.merc.(it.), Handelshøjskolen (2015 til 2017)
+- Bachelor i erhvervsøkonomi og projektledelse (2012 til 2015)
+
+Certificeringer og kurser
+- TOGAF 9 Certified (2021)
+- ITIL 4 Foundation (2020)
+- PRINCE2 Foundation (2019)
+- Kursus i informationssikkerhed og risikostyring i den offentlige sektor (2022)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+Testkonsulent 253 taler og skriver dansk på modersmålsniveau samt engelsk på forhandlingsniveau, både i teknisk dokumentation og i samarbejde med internationale leverandører. Jeg har en gyldig sikkerhedsgodkendelse til arbejde med fortrolige offentlige opgaver.

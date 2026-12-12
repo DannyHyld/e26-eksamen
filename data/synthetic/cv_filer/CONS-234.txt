@@ -1,17 +1,120 @@
-Testkonsulent 234
-konsulent234@example.com | +45 00 00 02 34 | Testvej 234, 0000 Testby
+# Testkonsulent 234
+**Data- og løsningsarkitekt | Offentlig sektor**
 
-PROFIL
-Testkonsulent 234 er løsnings- og dataarkitekt med fire års erfaring i den offentlige sektor fra 2022 til 2026. Fokus ligger på at tegne overskuelige data- og rapporteringsløsninger, som understøtter ledelsesinformation og sagsbehandling på tværs af myndigheder.
+| Kontakt | Detaljer |
+|---|---|
+| E-mail | konsulent234@example.com |
+| Telefon | +45 00 00 02 34 |
+| Adresse | Testvej 234, 0000 Testby |
+| Sprog | Dansk (modersmål), Engelsk (flydende i skrift og tale) |
+| Sikkerhedsgodkendelse | Gyldig sikkerhedsgodkendelse |
 
-ARKITEKTURLEVERANCER I DEN OFFENTLIGE SEKTOR (2022 TIL 2026)
-* Power BI (3 år, 2023 til 2026): Designede virksomhedsdækkende rapporteringsarkitektur, navngivningsstandarder og adgangsmodeller for ledelsesrapportering i Power BI.
-* Spark (2 år, 2024 til 2026): Var arkitekt for skalerbar databehandling i Spark til sammenstilling af store offentlige registerdata.
-* SQL (2 år, 2024 til 2026): Fastlagde datamodelleringsprincipper og retningslinjer for struktureret dataudveksling baseret på SQL.
-* dbt (1 år, 2025 til 2026): Tegnede løsningen for lagdelt transformation, dokumentation og datakvalitet med dbt i det seneste år.
+---
 
-SAMARBEJDE OG METODER
-Testkonsulent 234 arbejder tæt sammen med forretningsanalytikere, dataansvarlige og udviklingsteams i agile forløb efter Scrum og Kanban. Er vant til at præsentere arkitekturbeslutninger for styregrupper og tekniske fora. Har en kandidatgrad i IT og forretningsudvikling samt kursus i TOGAF og offentlig dataforvaltning.
+## Faglig profil
 
-SPROG OG SIKKERHEDSGODKENDELSE
-Behersker dansk og engelsk i både skrift og tale. Har gyldig sikkerhedsgodkendelse.
+Testkonsulent 234 er data- og løsningsarkitekt med 4 års fokuseret erfaring fra den offentlige sektor. Opgaverne har omfattet statslige styrelser, kommunale it-fællesskaber og regionale forvaltninger, hvor krav til datakvalitet, gennemsigtighed, dokumentation og god forvaltningsskik er centrale i hverdagen.
+
+Hovedarbejdet for Testkonsulent 234 består i at designe holdbare data- og rapporteringsarkitekturer: fastlægge datamodeller, tegne sammenhængende løsninger fra datakilde til ledelsesinformation og sikre klare arkitekturprincipper, som udviklere og analytikere kan bygge videre på. I flere projekter har konsulenten også deltaget i styregruppemøder som arkitekturfaglig rådgiver for at præsentere løsningsvalg, konsekvenser og tekniske risici, mens selve projekt- og budgetstyringen har ligget hos kundens projektleder.
+
+I samarbejdet med forretningsejere, sagsbehandlere og datahold lægger konsulenten vægt på et klart sprog uden unødig fagsnak. Arkitekturskitser og beslutningsoplæg gøres konkrete, så både fagchefer og tekniske specialister kan tage stilling til datagrundlag, ejerskab og prioritering.
+
+---
+
+## Arkitektur- og teknologiprofil
+
+- **Rolle og branche:** Arkitekt i den offentlige sektor, 4 år (januar 2023 til december 2026)
+- **Power BI:** 3 års erfaring med design af semantiske modeller, rapporteringsarkitektur og adgangsstyring
+- **SQL:** 2 års erfaring med arkitekturdesign for relationsmodeller, datagrundlag og forespørgselslag
+- **Spark:** 2 års erfaring med arkitektur for distribueret databehandling og større datastrømme
+- **dbt:** 1 års erfaring med design af strukturerede transformationslag, datakvalitetstests og dokumentationsstandarder
+- **Metoder og rammeværk:** TOGAF, Scrum, offentlige fælleskommunale og statslige arkitekturprincipper
+
+---
+
+## Kundeprojekter i den offentlige sektor
+
+### Statslig styrelse inden for erhverv og tilsyn (Offentlig)
+**Periode:** Januar 2026 til december 2026 (1 år)
+**Rolle:** Data- og løsningsarkitekt
+
+**Kontekst:** Styrelsen ønskede at etablere en fælles dataplatform til risikobaseret tilsyn og ledelsesrapportering, fordi eksisterende udtræk var spredt på flere afdelinger med forskellig datadefinition.
+
+**Arkitekturarbejde og leverancer:**
+- Designede målarkitekturen for den samlede data- og rapporteringsløsning baseret på Spark, dbt og Power BI.
+- Fastlagde lagdelingen i transformationslaget med dbt, herunder navngivningskonventioner, datakvalitetskontroller og sporbarhed fra rådata til færdige nøgletal.
+- Tegnede løsningen for håndtering af store tilsyns- og registerdatasæt i Spark, så dataindlæsning kunne skalere ved spidsbelastninger.
+- Var arkitekt for det semantiske modeldesign i Power BI med rollebaseret adgang på tværs af styrelsens kontorer.
+- Deltaget i styregruppemøder for at fremlægge arkitekturvalg, vurdere tekniske risici og afklare afhængigheder til styrelsens øvrige fagsystemer.
+
+**Effekt:** Styrelsen opnåede ensartede nøgletal på tværs af tilsynsområderne og en dokumenteret arkitektur, som nye datakilder hurtigt kunne tilkobles.
+**Teknologier:** dbt, Power BI, Spark.
+
+---
+
+### Kommunalt it-fællesskab (Offentlig)
+**Periode:** Januar 2025 til december 2025 (1 år)
+**Rolle:** Dataarkitekt
+
+**Kontekst:** Et samarbejde mellem flere kommuner havde brug for en fælles arkitektur til tværkommunal analyse af drifts- og velfærdsdata med fokus på høj datakvalitet og klar ansvarsfordeling.
+
+**Arkitekturarbejde og leverancer:**
+- Var arkitekt for datamodellen og behandlingskæden, der forbandt indkommende kommunale fagsystemdata gennem Spark og SQL til ledelsesrapporter i Power BI.
+- Designede principper for adskillelse af personfølsomme oplysninger og aggregerede analysetabeller i SQL.
+- Fastlagde arkitekturkrav til batchbehandling og datavalidering i Spark, så fejl i kildedata blev fanget før offentliggørelse.
+- Tegnede løsningen for fælles rapporteringsskabeloner og styrede modelstandarder i Power BI.
+- Deltaget i styregruppemøder mellem de deltagende kommuner for at belyse konsekvenser ved ændrede datadefinitioner og fælles standarder.
+
+**Effekt:** Kommunerne fik et fælles og sammenligneligt datagrundlag med tydelig dokumentation af kilder, opdateringsfrekvenser og adgangsrettigheder.
+**Teknologier:** Spark, SQL, Power BI.
+
+---
+
+### Regional sundheds- og administrationsforvaltning (Offentlig)
+**Periode:** Januar 2024 til december 2024 (1 år)
+**Rolle:** It-arkitekt for ledelsesinformation
+
+**Kontekst:** Forvaltningen skulle samle økonomiske og kapacitetsmæssige nøgletal på tværs af flere driftsenheder i en mere overskuelig og vedligeholdelsesvenlig rapporteringsløsning.
+
+**Arkitekturarbejde og leverancer:**
+- Designede den logiske og fysiske datamodel i SQL til understøttelse af månedlig og daglig driftsopfølgning.
+- Var arkitekt for rapporteringslaget i Power BI med fokus på genbrug af centrale beregningsdefinitioner på tværs af enheder.
+- Fastlagde retningslinjer for ændringshåndtering, datakatalogisering og ansvarsfordeling mellem forretning og it.
+- Tegnede løsningen for sikker datadeling mellem centrale controllere og lokale afdelingsledere.
+- Gennemførte løbende designgennemgange med udviklere og analytikere for at fastholde en enkel og ensartet arkitektur.
+
+**Effekt:** Antallet af parallelle rapporter blev reduceret betydeligt, og ledelsen fik hurtigere adgang til afstemte nøgletal.
+**Teknologier:** SQL, Power BI.
+
+---
+
+### Statslig forvaltningsmyndighed (Offentlig)
+**Periode:** Januar 2023 til december 2023 (1 år)
+**Rolle:** Løsningsarkitekt
+
+**Kontekst:** Myndigheden igangsatte et moderniseringsinitiativ for at skabe bedre sammenhæng mellem sagsbehandling, begrebsmodeller og fremtidig ledelsesrapportering.
+
+**Arkitekturarbejde og leverancer:**
+- Designede myndighedens overordnede begrebs- og informationsarkitektur på tværs af tre centrale sagsområder.
+- Fastlagde arkitekturprincipper for datakvalitet, masterdataejerskab og dokumentation forud for kommende systemanskaffelser.
+- Tegnede løsningen for fremtidige datastrømme mellem sagsbehandlingssystemer og statistisk opfølgning.
+- Udarbejdede arkitekturoplæg og risikovurderinger til forretningens beslutningstagere.
+
+**Effekt:** Myndigheden fik et klart arkitekturfundament og fælles begrebsdefinitioner, der dannede grundlag for de efterfølgende it-projekter.
+**Fokusområde:** Informations- og løsningsarkitektur i den offentlige sektor.
+
+---
+
+## Uddannelse, certificeringer og kurser
+
+- **Cand.it. i Digital Innovation og Management**, Dansk universitet (afsluttet 2022)
+- **TOGAF Foundation**, certificeret i metodegrundlag for it-arkitektur
+- **Scrum Foundation**, kursus i agile arbejdsformer og tværfagligt teamsamarbejde
+- **Kursus i offentlig informationsarkitektur og datastyring**, praksisnær efteruddannelse i offentlige standarder
+
+---
+
+## Sprog og sikkerhedsgodkendelse
+
+- **Sprog:** Flydende dansk og engelsk i skrift og tale.
+- **Sikkerhedsgodkendelse:** Testkonsulent 234 har en gyldig sikkerhedsgodkendelse.

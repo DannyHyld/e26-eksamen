@@ -4,15 +4,24 @@ Hver funktion henter, kalder aggregatet og gemmer. Reglerne I3 til I6 står i Sh
 Opgave, ikke her. Et aggregat gemmes i én transaktion (rapportens afsnit 4.3).
 """
 
+import logging
 from datetime import datetime
 from uuid import UUID, uuid4
 
 from application.fejl import IkkeFundetFejl, IngenEgnedeKandidaterFejl
-from domain.match.match_ranker_service import MatchRankerService
+from domain.match.match_ranker_service import FORUDVALG, MatchRankerService
 from domain.match.opgave import Opgave
 from domain.match.shortlist import MAKS_KANDIDATER, Shortlist
-from domain.match.value_objects import OpgaveKravprofil
-from domain.ports import AktiveProfilerPort, OpgaveRepository, ShortlistRepository
+from domain.match.value_objects import MatchResultat, OpgaveKravprofil
+from domain.ports import (
+    AktiveProfilerPort,
+    KandidatVurderingPort,
+    OpgaveRepository,
+    ShortlistRepository,
+    VurderingFejl,
+)
+
+logger = logging.getLogger(__name__)
 
 
 def opret_opgave(
@@ -30,6 +39,7 @@ def koer_match(
     ranker: MatchRankerService,
     opgave_id: UUID,
     tidspunkt: datetime,
+    vurdering: KandidatVurderingPort | None = None,
 ) -> tuple[Shortlist, bool]:
     """Returnerer shortlisten, og om den er ny.
 
@@ -45,7 +55,8 @@ def koer_match(
 
     # Kun aktive profiler når frem til rangeringen (I1), og servicen frasorterer dem uden
     # skal-krav, før modellen kaldes (I4).
-    resultater = ranker.ranger(opgave.kravprofil, profiler.aktive_profiler())[:MAKS_KANDIDATER]
+    forudvalg = ranker.ranger(opgave.kravprofil, profiler.aktive_profiler())[:FORUDVALG]
+    resultater, model_version = _vaelg_endelige(ranker, vurdering, opgave.kravprofil, forudvalg)
     if not resultater:
         raise IngenEgnedeKandidaterFejl(
             f"Ingen aktive profiler opfylder skal-kravene i opgave {opgave_id}"
@@ -54,7 +65,7 @@ def koer_match(
     for resultat in resultater:
         # Aggregatet tjekker selv loftet på fem og skal-kravene igen (I3 og I4).
         shortlist.tilfoej_kandidat(resultat.profil, resultat.match_score, opgave.kravprofil)
-    shortlist.registrer_rangering(len(resultater), ranker.model_version, tidspunkt)
+    shortlist.registrer_rangering(len(resultater), model_version, tidspunkt)
     shortlister.gem(shortlist)
     return shortlist, True
 
@@ -93,3 +104,26 @@ def afvis_kandidat(
     shortlist.afvis_kandidat(konsulent_id, aarsag, tidspunkt)
     shortlister.gem(shortlist)
     return shortlist
+
+
+def _vaelg_endelige(
+    ranker: MatchRankerService,
+    vurdering: KandidatVurderingPort | None,
+    kravprofil: OpgaveKravprofil,
+    forudvalg: list[MatchResultat],
+) -> tuple[list[MatchResultat], str]:
+    """Trin 2 skærer forudvalget ned. Uden trin 2, eller hvis det fejler, bruges ML-rækkefølgen,
+    så searcheren altid får en shortlist."""
+    reserve = forudvalg[:MAKS_KANDIDATER], ranker.model_version
+    if vurdering is None or not forudvalg:
+        return reserve
+    try:
+        vurderede = vurdering.vurder(kravprofil, forudvalg, MAKS_KANDIDATER)
+    except VurderingFejl:
+        logger.warning("Trin 2 fejlede. Shortlisten bygges på ML-rækkefølgen.")
+        return reserve
+    valgte = ranker.anvend_vurdering(forudvalg, vurderede, MAKS_KANDIDATER, vurdering.model_version)
+    if not valgte:
+        logger.warning("Trin 2 valgte ingen kandidater. Shortlisten bygges på ML-rækkefølgen.")
+        return reserve
+    return valgte, valgte[0].match_score.model_version

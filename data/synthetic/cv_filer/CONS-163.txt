@@ -1,19 +1,120 @@
-Testkonsulent 163
+CURRICULUM VITAE: TESTKONSULENT 163
+Senior projektleder | Detailhandel og forretningskritiske platformsprogrammer
+
+STAMDATA
+Navn: Testkonsulent 163
 Mail: konsulent163@example.com
-Tlf.: +45 00 00 01 63
-Bopæl: Testvej 163, 0000 Testby
+Telefon: +45 00 00 01 63
+Adresse: Testvej 163, 0000 Testby
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Kort præsentation
-Som erfaren IT-projektleder med elleve års erfaring i detailbranchen har Testkonsulent 163 siden 2015 styret komplekse forretnings- og systemprojekter fra opstart til overdragelse. Opgaverne omfatter tidsplaner, budgetansvar, risikostyring og løbende rapportering til styregrupper, så forretningens mål nås uden unødige driftsforstyrrelser i butikker og lagre.
+LEDELSESPROFIL
+Testkonsulent 163 har gennem 11 år ledet komplekse it- og forretningsprojekter i detailbranchen, fra foranalyse og udbud til idriftsættelse og overdragelse til stabil drift. Erfaringen spænder over alt fra store platformsomlægninger til målrettede stabiliserings- og brugerfladeprojekter, hvor forretningens daglige vareflow, kasseafregning, indkøb og lagerstyring aldrig må gå i stå.
 
-Ledelsesopgaver i detailhandlen
-Gennem de seneste fem år, fra 2021 til 2026, har Testkonsulent 163 koordineret leverancer omkring specialtilpasninger og udviklingsteams i ABAP til indkøb, sortiment og lagerstyring. Fra 2023 til 2026 har rollen omfattet tre års projektledelse af opgraderinger og driftsstabilisering i SAP Basis samt tre års styring af brugerrettede udrulninger i Fiori, hvor fokus lå på accepttest, forandringsledelse og forretningsforankring.
+I rollen som projektleder er Testkonsulent 163 tydelig, struktureret og handlingsorienteret. Hverdagen handler om at skabe overblik over afhængigheder, økonomi, tidsplaner og risici, samtidig med at både butikschefer, indkøbsdirektører og tekniske konsulenter føler sig hørt og klædt på til at træffe beslutninger. I pressede faser op mod store kampagneperioder eller planlagte overgangsweekender holder Testkonsulent 163 roen, skærer ind til de reelle blokeringer og sikrer hurtige, dokumenterede beslutninger i styregruppen.
 
-Fra 2024 til 2026 har konsulenten desuden ledet et toårigt forberedelses- og migreringsprogram mod SAP S/4HANA. Her bestod ansvaret i leverandørstyring, milepælsopfølgning, ressourcestyring på tværs af forretningsenheder og tæt koordinering med økonomi- og logistikafdelingerne. I tidligere år fra 2015 til 2021 styrede konsulenten flere sammenlægninger af butikssystemer og procesforbedringer på tværs af kæder.
+Arbejdsformen er konsekvent ledende og styrende: Testkonsulent 163 har haft ansvar for budgetter, kontrakter, leverandørstyring, bemanding, milepæle og forandringsledelse i programmer med fokus på SAP S/4HANA (2 år), SAP Basis (3 år), ABAP (5 år) og Fiori (3 år). Erfaringen omfatter samarbejde på både dansk og engelsk i nordiske og internationale projektorganisationer, og han har gyldig sikkerhedsgodkendelse.
 
-Metoder og certificeringer
-Certificeret i PRINCE2 Practitioner, SAFe og ITIL Foundation. Erfaren i både klassisk fasedelt projektstyring og agil leverance i store organisationer.
+METODER OG STYRINGSVÆRKTØJER
+- Projekt- og programledelse: PRINCE2, SAFe, Scrum og agil leverance
+- Drifts- og leverandørstyring: ITIL, kontraktstyring, SLA-opfølgning og risikostyring
+- Teknologidomæner ledet som projektleder: SAP S/4HANA (2 år), SAP Basis (3 år), ABAP (5 år), Fiori (3 år)
+- Branchefokus: Detailhandel (11 år)
 
-Fakta
-Sprog: Dansk og engelsk på højt niveau i både skrift og tale.
-Sikkerhed: Gyldig sikkerhedsgodkendelse.
+UDVALGTE KUNDEPROJEKTER (KRONOLOGISK, NYESTE ØVERST)
+
+1. Nordisk detailkoncern (dagligvarer og byggemarkeder, detail)
+Rolle og periode: Senior projektleder, siden december 2024 til december 2026 (2 år)
+Baggrund: Koncernen iværksatte et flerårigt transformationsprogram for at udskifte en forældet kerneplatform og samle økonomi, vareflow og lagerstyring på SAP S/4HANA med nye rollebaserede brugerflader i Fiori til både hovedkontor og butiksansvarlige.
+Ansvar og leverancer:
+- Ledte den samlede udrulningsplan på tværs af to forretningsdivisioner og havde direkte budget- og fremdriftsansvar for et programteam på knap 35 interne og eksterne medarbejdere.
+- Styrede tidsplan, milepæle og leverandøraftaler omkring overgangen til SAP S/4HANA, herunder afklaring af afhængigheder mellem indkøb, logistik og økonomi.
+- Koordinerede kravprioritering, brugertests og træningsforløb for nye arbejdsgange i Fiori i tæt samarbejde med butikschefer og superbrugere.
+- Udarbejdede månedlige beslutningsoplæg, risikovurderinger og statusrapporter til koncernens styregruppe på både dansk og engelsk.
+- Planlagde og ledede generalprøver og den endelige overgangsweekend med skarpe beslutningspunkter og nødplaner.
+- Sikrede struktureret hypercare-opfølgning og formel overdragelse til den faste drifts- og forvaltningsorganisation.
+Resultat: Første og anden bølge gik i produktion til aftalt dato og inden for det godkendte budget uden forstyrrelser i vareleverancerne til butikkerne.
+Indgående teknologier: SAP S/4HANA, Fiori
+
+2. Landsdækkende dansk detailkæde (bolig og livsstil, detail)
+Rolle og periode: Projektleder, fra januar 2024 til november 2024 (knap 1 år)
+Baggrund: Detailkæden ønskede enklere daglige arbejdsgange for lager- og butiksmedarbejdere ved varemodtagelse og reklamationshåndtering samt tilpasning af eksisterende forretningslogik forud for senere platformsløft.
+Ansvar og leverancer:
+- Var ansvarlig for projektets samlede styring, økonomi, tidsplan og gevinstopfølgning fra opstart til afslutning.
+- Koordinerede samarbejdet mellem forretningsrepræsentanter og eksterne udviklingskonsulenter om nye brugerflader i Fiori.
+- Styrede scope, ændringsønsker og godkendelsesprocesser for tekniske tilpasninger i ABAP, så kun forretningskritiske udvidelser blev prioriteret.
+- Faciliterede ugentlige leverancemøder, risikogennemgange og accepttestforløb med repræsentanter fra udvalgte pilotbutikker.
+- Ledte utræning af butikspersonale og udarbejdede kommunikationsplan på tværs af kædens afdelinger.
+Resultat: De nye arbejdsgange blev taget i brug i samtlige butikker før efterårskampagnen, og tidsforbruget ved daglig varemodtagelse blev reduceret mærkbart.
+Indgående teknologier: Fiori, ABAP
+
+3. Større skandinavisk specialvarekæde (detail)
+Rolle og periode: Projektleder, i to år fra januar 2022 til december 2023
+Baggrund: Kæden oplevede ustabile driftstidspunkter og stigende vedligeholdelsesomkostninger på sin centrale forretningsplatform og igangsatte et teknisk opgraderings- og stabiliseringsprogram.
+Ansvar og leverancer:
+- Ledte programmet med ansvar for budget, ekstern leverandørstyring og koordinering mellem it-drift og forretningsenheder i tre lande.
+- Styrede planlægning og gennemførelse af omfattende platformsopgraderinger, miljøstyring og driftsstabilisering i SAP Basis.
+- Koordinerede fejlrettelsesbølger, tilpasningsgennemgange og testplaner for eksisterende tilretninger i ABAP forud for hver opgraderingsfase.
+- Indførte faste frigivelsesvinduer og tydelige ændringsprocedurer, så forretningens spidsbelastningsperioder blev friholdt for større tekniske indgreb.
+- Rapporterede løbende økonomi, fremdrift og driftsrisici til it-direktør og styregruppe.
+Resultat: Antallet af kritiske driftsstop faldt markant i løbet af projektperioden, og vedligeholdelsesvinduerne blev afkortet til fordel for både butikker og netbutik.
+Indgående teknologier: SAP Basis, ABAP
+
+4. Dansk detailhandelsvirksomhed med webshop og fysiske butikker (detail)
+Rolle og periode: Projektleder, fra januar 2021 til december 2021 (1 år)
+Baggrund: Kraftig vækst i onlineordrer skabte flaskehalse ved kampagnedage og sæsonudsalg, og ledelsen ønskede et målrettet drifts- og kapacitetsprojekt.
+Ansvar og leverancer:
+- Havde det overordnede ansvar for projektplan, risikostyring og løbende dialog med driftsleverandøren omkring SAP Basis.
+- Styrede planlægning og eksekvering af belastningstests, beredskabsøvelser og optimeringsrunder forud for årets største salgsdage.
+- Koordinerede prioritering af tekniske indsatsområder mellem driftsansvarlige, netbutiksledelse og kundeservice.
+- Etablerede faste eskalationsveje og klare beslutningsmandater for vagtholdet i kampagneperioder.
+- Forestod afsluttende evaluering og overdragelse af faste driftsrutiner til den interne driftsledelse.
+Resultat: Virksomheden kom igennem årets travleste salgsuger uden nedetid, og responstiderne forblev stabile under spidsbelastning.
+Indgående teknologier: SAP Basis
+
+5. International detailkoncern med nordisk hovedkontor (detail)
+Rolle og periode: It-projektleder, fra januar 2019 til december 2020 (2 år)
+Baggrund: Efter flere års hurtig vækst havde koncernen opbygget en stor mængde egenudviklede tilretninger, som gjorde opdateringer langsomme og dyre. Der blev derfor nedsat et oprydnings- og standardiseringsprojekt.
+Ansvar og leverancer:
+- Ledte et tværgående projektteam med forretningsanalytikere, testere og tekniske specialister med fokus på gennemgang og sanering af tilretninger i ABAP.
+- Havde budgetansvar og styrede prioriteringen mellem udfasning, standardisering og nødvendig omskrivning af centrale ABAP-komponenter.
+- Koordinerede godkendelsesprocesser med lokale landechefer i Norden for at sikre, at lovkrav og lokale kampagnebehov fortsat blev dækket.
+- Planlagde testforløb i etaper og styrede fejlhåndtering frem til endelig forretningsgodkendelse.
+- Dokumenterede nye styringsprincipper for fremtidige ændringsanmodninger, så ny teknisk gæld blev begrænset.
+Resultat: Projektet afviklede næsten en tredjedel af de forældede tilretninger og reducerede tiden til fremtidige opdateringstests væsentligt.
+Indgående teknologier: ABAP
+
+6. Landsdækkende kæde inden for dagligvare- og conveniencehandel (detail)
+Rolle og periode: Projektleder, fra januar 2017 til december 2018 (2 år)
+Baggrund: Kæden skulle harmonisere varenumre, leverandørpriser og kampagnestyring efter sammenlægning af to butiksformater, så indkøb og butiksdrift arbejdede på et fælles datagrundlag.
+Ansvar og leverancer:
+- Ledte det samlede forretnings- og it-projekt med ansvar for tidsplan, økonomi, ressourceallokering og leverandørkontrakter.
+- Koordinerede datavask, forretningsregler og arbejdsgange på tværs af indkøb, kategoriudvikling, logistik og økonomi.
+- Styrede pilotudrulninger i udvalgte regioner og opsamlede tilbagemeldinger til justering før fuld udrulning.
+- Afholdt ugentlige koordineringsmøder med ledelsesgruppen og håndterede modstridende prioriteter mellem afdelingerne.
+- Sikrede gennemførelse af undervisningsforløb og støtteberedskab ved overgangen til nye kampagneprocesser.
+Resultat: Sammenlægningen blev gennemført efter planen, hvilket gav mere præcis marginopfølgning og færre prisfel ved kasserne.
+
+7. Regional dansk detailvirksomhed (detail)
+Rolle og periode: Projektleder, fra december 2015 til december 2016 (1 år)
+Baggrund: Virksomheden ønskede at strømline genbestilling, lageroptælling og leverandørafregning på tværs af sine butikker for at nedbringe svind og manuelle tastefejl.
+Ansvar og leverancer:
+- Koordinerede hele projektforløbet fra kravindsamling og leverandørvalg til implementering og driftsoverdragelse.
+- Udarbejdede projektplan, interessentanalyse og løbende risikolog til ledelsen.
+- Styrede samarbejdet mellem interne lageransvarlige og eksterne konsulenter om test og tilretning af forretningsprocesser.
+- Ledte forandringsarbejdet i butikkerne gennem klare vejledninger og lokal forankring hos butikslederne.
+- Afsluttede projektet med gevinstopgørelse og overdragelse til drift.
+Resultat: Løsningen forbedrede lagerpræcisionen og forkortede tiden brugt på ugentlig varebestilling.
+
+UDDANNELSE OG CERTIFICERINGER
+- Cand.merc. i økonomistyring og projektledelse, dansk handelshøjskole, afsluttet 2014
+- PRINCE2 Practitioner certificering
+- SAFe certificeret agil program- og projektleder
+- Scrum Master certificering
+- ITIL grundlæggende certificering i it-serviceledelse
+
+SPROG OG SIKKERHEDSGODKENDELSE
+- Dansk: Modersmål
+- Engelsk: Flydende i skrift og tale på direktions- og styregruppeniveau
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

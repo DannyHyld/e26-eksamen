@@ -1,10 +1,91 @@
+CURRICULUM VITAE
+
 Testkonsulent 293
-E-mail: konsulent293@example.com | Telefon: +45 00 00 02 93 | Adresse: Testvej 293, 0000 Testby
+Adresse: Testvej 293, 0000 Testby
+Telefon: +45 00 00 02 93
+E-mail: konsulent293@example.com
+Status: Inaktiv (ikke aktivt søgende efter nye opgaver)
 
-Erfaring som projektleder i banksektoren
-Siden 2023 har Testkonsulent 293 arbejdet tre år som IT-projektleder i banksektoren med ansvar for planlægning, interessenthåndtering og leverancesikkerhed i datadrevne projekter. Rollen har gennem hele perioden været ren ledelse og koordination uden egen programmering, hvor fokus har været at skabe tydelige rammer for både forretning og tekniske specialister.
+PROFIL
 
-Fra 2023 til 2026 ledte konsulenten flere sammenhængende dataprojekter i en større bank, hvor leverancerne omfattede dataløsninger bygget omkring SQL, Spark og dbt. Testkonsulent 293 havde ansvaret for tidsplaner, risikolog, budgetopfølgning og ugentlig rapportering til styregruppen, så datateams og forretningsenheder ramte de aftalte milepæle til myndigheds- og ledelsesrapportering. I to af årene (2024 til 2026) styrede konsulenten desuden et delprojekt for udrulning af nye ledelsesrapporter i Power BI, hvor opgaven bestod i at koordinere brugertest, godkendelser og overlevering til bankens analyseafdeling.
+Testkonsulent 293 er projektleder med tre års sammenhængende erfaring fra banksektoren, hvor opgaverne har handlet om at styre komplekse dataprojekter fra første forretningsafklaring til stabil drift. Arbejdet foregår i krydsfeltet mellem forretning, risikostyring, økonomi og datateams, og styrken ligger i at skabe ro, tydelige prioriteringer og realistiske tidsplaner i projekter med mange interessenter og stramme regulatoriske frister.
 
-Baggrund og rammer
-Uddannet cand.merc. i projektledelse og forretningsudvikling (2023) med efterfølgende certificering i PRINCE2 og Scrum. Konsulenten taler og skriver flydende dansk og engelsk. Der er ingen sikkerhedsgodkendelse.
+I det daglige samarbejde lægger Testkonsulent 293 vægt på direkte kommunikation og klare aftaler. Tekniske afhængigheder bliver oversat til konkrete valg og konsekvenser for styregrupper og forretningsejere, mens forretningskrav nedbrydes i klare leverancepakker til udviklere og dataanalytikere. Fokus ligger konsekvent på ledelse, fremdrift, risikostyring og budgetkontrol, så de tekniske specialister får arbejdsro til at levere høj datakvalitet.
+
+KOMPETENCEOVERBLIK
+
+Rolle: Projektleder og it-projektleder (3 år)
+Branche: Banksektoren (detailbank, erhvervsbank og bankkoncerner)
+Teknologiområder i styrede projekter:
+- SQL (3 år, projektledelse og leverancestyring)
+- Spark (3 år, projektledelse og leverancestyring)
+- dbt (3 år, projektledelse og leverancestyring)
+- Power BI (2 år, projektledelse og leverancestyring)
+Metoder: PRINCE2, Scrum, interessentstyring, budgetstyring, risikostyring og gevinstrealisering
+
+PROJEKTERFARING
+
+Januar 2026 til november 2026
+Kunde: Større dansk detailbank (Bank)
+Rolle: Projektleder
+Baggrund: Banken ønskede at samle ledelsesrapportering og kundedata på en fælles dataplatform, så privatkundeområdet kunne følge indtjening, udlån og kundefrafald med ensartede nøgletal på tværs af filialer og digitale kanaler.
+Ansvar og opgaver:
+- Ledte et tværfagligt leveranceteam på ni medarbejdere fordelt på dataingeniører, rapportudviklere og forretningsspecialister.
+- Havde budgetansvar for projektets samlede ramme samt løbende opfølgning på timeforbrug, eksterne leverandører og milepæle.
+- Styrede tidsplan, scope og afhængigheder for nye datastrømme bygget med Spark og dbt samt strukturerede datagrundlag i SQL.
+- Koordinerede kravspecificering og brugertests mellem bankens økonomiafdeling og udviklingsteamet bag de nye rapporter i Power BI.
+- Rapporterede månedligt til styregruppen om fremdrift, bemanding, datakvalitetsrisici og overdragelse til forvaltning.
+- Var ansvarlig for implementeringsplan og forankring hos superbrugere før nedlukning af ældre rapporteringsløsninger.
+Resultater: Den fælles dataplatform og sytten centrale ledelsesrapporter gik i produktion inden for aftalt budget og to uger før den endelige frist.
+Teknologier i projektet: Power BI, SQL, Spark, dbt.
+
+December 2024 til december 2025
+Kunde: Nordisk erhvervsbank (Bank)
+Rolle: IT-projektleder
+Baggrund: Skærpede krav til kreditrisikovurdering og intern risikorapportering gjorde det nødvendigt at forny bankens databehandling af erhvervsengagementer og samle risikodata til både kreditafdeling og direktion.
+Ansvar og opgaver:
+- Styrede leveranceplanen på tværs af to parallelle arbejdsspor, som omfattede databehandling i Spark, transformationer i dbt og udtræk i SQL.
+- Ledte ugentlige afklaringsmøder mellem kreditchefer, risikomodellører og det tekniske team for at afklare datadefinitioner og beregningsregler.
+- Koordinerede opbygningen af nye risikodashboards i Power BI, herunder acceptkriterier, kvalitetssikring og brugeradgang.
+- Var ansvarlig for risikolog, ændringshåndtering og løbende justering af projektplanen, når nye myndighedskrav påvirkede rækkefølgen af leverancer.
+- Havde budgetansvar for konsulentallokering og gennemførte faste statusgennemgange med programledelsen.
+Resultater: Banken reducerede tiden fra månedsafslutning til færdig kreditrisikorapportering fra ti arbejdsdage til tre arbejdsdage med fuld sporbarhed i tallene.
+Teknologier i projektet: Power BI, SQL, Spark, dbt.
+
+April 2024 til november 2024
+Kunde: Dansk bankkoncern (Bank)
+Rolle: Projektleder
+Baggrund: Koncernen stod over for en omfattende oprydning i datakvaliteten bag de lovpligtige myndighedsindberetninger efter flere manuelle fejlrettelser i tidligere regnskabsperioder.
+Ansvar og opgaver:
+- Ledte projektet fra indledende afdækning af datamangler til produktionssætning af automatiserede kvalitetskontroller.
+- Koordinerede arbejdet mellem bankens indberetningsteam og de tekniske specialister, som omlagde datakørsler i Spark, SQL og dbt.
+- Styrede testforløb og parallelkørsler, hvor resultater fra de nye datastrømme blev afstemt op mod de eksisterende indberetninger.
+- Var ansvarlig for dokumentation af forretningsregler, godkendelsesprocesser og overlevering til bankens driftsorganisation.
+- Sikrede løbende forventningsafstemning med compliance og intern revision gennem faste statusmøder og skriftlige beslutningsoplæg.
+Resultater: Antallet af manuelle efterposteringer før myndighedsindberetning faldt med over 60 procent i første kvartal efter idriftsættelse.
+Teknologier i projektet: SQL, Spark, dbt.
+
+December 2023 til marts 2024
+Kunde: Regional dansk bank (Bank)
+Rolle: Delprojektleder
+Baggrund: Banken gennemførte en modernisering af sit datagrundlag for kundesegmentering for at give erhvervs- og privatrådgivere et mere retvisende billede af kundernes samlede forretningsomfang.
+Ansvar og opgaver:
+- Styrede delprojektets tidsplan, opgavefordeling og ugentlige leverancemøder i tæt samarbejde med den overordnede programleder.
+- Koordinerede leverancer fra dataingeniører, som etablerede nye datapipelines i Spark, datamodeller i dbt og opslag i SQL.
+- Var ansvarlig for løbende opfølgning på datakildeejere i bankens afdelinger, så nødvendige dataudtræk blev leveret til tiden.
+- Udarbejdede statusrapporter, risikovurderinger og overdragelsesplaner til bankens faste driftsteam.
+Resultater: Delprojektet leverede det opdaterede kundegrundlag til aftalt tid, hvilket gjorde det muligt for hovedprogrammet at gå videre til næste fase uden forsinkelse.
+Teknologier i projektet: SQL, Spark, dbt.
+
+UDDANNELSE OG CERTIFICERINGER
+
+- Cand.merc. i økonomistyring og it, dansk handelshøjskole (afsluttet 2022)
+- PRINCE2 Foundation (2024)
+- Certificeret Scrum Master (2024)
+- Kursus i forandringsledelse og interessentstyring i finansielle virksomheder (2025)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, flydende i skrift og tale
+- Engelsk: Flydende i skrift og tale på forretningsniveau
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse

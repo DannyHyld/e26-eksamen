@@ -1,16 +1,85 @@
-Testkonsulent 240
-konsulent240@example.com | +45 00 00 02 40 | Testvej 240, 0000 Testby
+CURRICULUM VITAE: TESTKONSULENT 240
 
-KORT OM PROFILEN
-Testkonsulent 240 er dataingeniør med syv års sammenhængende erfaring fra banksektoren i perioden 2019 til 2026. Dagligdagen handler om at kode pålidelige datapipelines, vedligeholde datamodeller og rette fejl i forretningskritiske dataflows til risikostyring og rapportering.
+Kontaktoplysninger og nøgledata
+Navn: Testkonsulent 240
+E-mail: konsulent240@example.com
+Telefon: +45 00 00 02 40
+Adresse: Testvej 240, 0000 Testby
+Rolle: Dataingeniør og dataplatformsudvikler (7 års erfaring, 2019 til december 2026)
+Branche: Bank og finans
+Sprog: Dansk (modersmål), engelsk (flydende i tale og skrift)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-SYV ÅR MED DATAPLATFORME I BANKSEKTOREN
-Fra 2019 til 2026 har Testkonsulent 240 programmeret og optimeret databehandling i Spark gennem alle syv år, så store daglige transaktionsmængder behandles inden for stramme tidsfrister. Siden 2020, i alt seks år, har konsulenten udviklet, testet og vedligeholdt transformationslag og datakvalitetstjek i dbt. De seneste fire år fra 2022 til 2026 har vedkommende desuden skrevet og fejlrettet integrations- og automatiseringskode i Python til indlæsning og validering af bankdata.
+PROFIL
 
-ARBEJDSMETODE OG SAMARBEJDE
-* Arbejder i agile produktteams efter Scrum og Kanban
-* Tæt løbende afstemning med forretningsanalytikere, risikostyring og driftsansvarlige
-* Fokus på sporbarhed, testdækning og enkel overdragelse til drift
+Jeg har 7 års erfaring som dataingeniør i banksektoren, hvor jeg udvikler, vedligeholder og fejlretter robuste dataflows til kreditrisiko, økonomi, kundedata og lovpligtig bankrapportering. I en bank må tallene aldrig svinge uden forklaring. Derfor bygger mit arbejde på gennemtestet kode, klare datakontrakter og automatiserede afstemninger, så fejl opdages i natkørslerne og ikke i en indberetning til myndigheder eller ledelse.
 
-FORMELLE OPLYSNINGER
-Kandidat i anvendt matematik og datalogi samt kurser i agil leverance og finansiel datastyring. Taler og skriver dansk og engelsk. Ingen sikkerhedsgodkendelse.
+I det daglige samarbejde fungerer Testkonsulent 240 som en ligefrem og løsningsorienteret sparringspartner for både analytikere, risikocontrollere og andre udviklere. Jeg bruger tid på at forstå den forretningsmæssige definition bag nøgletal og regnskabsposter, før jeg begynder at kode datatransformationerne. Når der er pres på omkring kvartalsafslutninger eller lovændringer, bevarer jeg overblikket, prioriterer stabilitet i driften og kommunikerer tydeligt om fremdrift og eventuelle afvigelser på både dansk og engelsk.
+
+TEKNISK PROFIL
+
+Gennem 7 år i banksektoren har jeg arbejdet hands-on med følgende teknologier:
+- Spark: 7 års erfaring (2019 til december 2026)
+- dbt: 6 års erfaring (2020 til december 2026)
+- Python: 4 års erfaring (2022 til december 2026)
+
+ERFARINGSHISTORIK
+
+Senior dataingeniør | Større dansk detailbank (bank)
+Periode: Siden foråret 2025 til december 2026
+Forretningsmæssig baggrund: Banken skulle samle datagrundlaget for udlånsopfølgning, kreditrisiko og myndighedsrapportering i en ny fælles dataplatform for at fjerne manuelle korrektioner mellem økonomi- og risikoafdelingen.
+Udført arbejde i hverdagen:
+Jeg udviklede og vedligeholdt tunge batchkørsler i Spark til daglig indlæsning og aggregering af transaktioner, engagementer og sikkerhedsstillelser fra bankens kernebanksystemer. Oven på de indlæste datasæt programmerede og strukturerede jeg genanvendelige datamodeller og afstemningstests i dbt, så hvert forretningsområde fik et entydigt og sporbart datagrundlag. Derudover skrev jeg valideringsrutiner, datakvalitetskontroller og styringsscripts i Python til automatisk overvågning af forsinkelser og uventede udsving i datamængder. Når der opstod afvigelser i de daglige afstemninger, fejlrettede jeg både transformationslogik og indlæsningsjob i tæt samarbejde med kreditanalytikerne. Jeg deltog desuden i kodegennemgange for teamets øvrige udviklere og udarbejdede dokumentation af dataafstamning til intern revision.
+Resultat og overdragelse: Rapporteringskørslerne blev stabiliseret med markant færre manuelle efterrettelser ved månedsafslutning, og modeller, tests og driftsvejledninger blev overdraget løbende til bankens faste datateam.
+Teknologier: Spark, dbt, Python.
+
+Dataingeniør | Nordisk bank- og finanskoncern (bank)
+Periode: 2023 til foråret 2025
+Forretningsmæssig baggrund: Koncernen drev en række særskilte produkt- og kontosystemer efter tidligere sammenlægninger og havde brug for et samlet kundedatagrundlag på tværs af privat- og erhvervskunder.
+Udført arbejde i hverdagen:
+- Udviklede skalerbare databehandlingsjob i Spark til sammenkobling af historiske kontobevægelser og kundeengagementer fra flere kildesystemer.
+- Skrev modulære transformationer, inkrementelle modeller og dokumentation i dbt, så nye dataprodukter kunne bygges uden at duplikere forretningslogik.
+- Programmerede testværktøjer, dataindlæsningskomponenter og automatiske fejlrapporter i Python til brug i den daglige drift.
+- Fejlrettede fejlbehæftede dubletter og tidszoneafvigelser i ældre transaktionsdata, som tidligere havde skabt uro i kundestatistikkerne.
+- Vedligeholdt kørselsplaner og optimerede hukommelsesforbrug i tunge natkørsler for at overholde bankens leveringsfrister før åbningstid.
+Resultat og overdragelse: Koncernen fik et samlet og afstemt kundedatagrundlag, der reducerede gennemløbstiden for nye rapporteringsønsker betydeligt, og hele kodebasen blev overdraget med fuld testdækning.
+Teknologier: Spark, dbt, Python.
+
+Dataplatformsudvikler og dataingeniør | Dansk erhvervsbank (bank)
+Periode: 2022 til 2023
+Forretningsmæssig baggrund: Bankens erhvervskreditområde oplevede lange ventetider ved månedlige risikoberegninger og manglede bedre automatisering af kontrol og datakvalitet før ledelsesrapportering.
+Udført arbejde i hverdagen:
+I denne opgave indførte jeg Python i mit daglige udviklingsarbejde fra 2022 og skrev automatiserede datavalideringer, hjælpeprogrammer til filhåndtering samt integrationskomponenter omkring dataplatformen. Samtidig videreudviklede og optimerede jeg bankens eksisterende beregningsjob i Spark, så tunge opgørelser af eksponering og sikkerheder kunne afvikles væsentligt hurtigere. I dbt programmerede jeg nye forretningsmodeller for erhvervskunder og vedligeholdt det samlede testbatteri mod uventede ændringer i kildedata. Ved fejl i natkørsler stod Testkonsulent 240 for fejlfinding, genkørsel og opdatering af dokumentation, så fejl ikke gentog sig i efterfølgende perioder.
+Resultat og overdragelse: Beregningstiden ved månedsafslutning blev mere end halveret, og kreditafdelingen overtog en dokumenteret og overskuelig datamodel med tydelige kvalitetsmålinger.
+Teknologier: Spark, dbt, Python.
+
+Dataingeniør | Regional dansk sparekasse og detailbank (bank)
+Periode: 2020 til 2022
+Forretningsmæssig baggrund: Bankens eksisterende datalager bestod af uoverskuelige og dårligt dokumenterede kørsler, hvilket gjorde det risikabelt at indføre nye krav fra økonomi og rådgivere.
+Udført arbejde i hverdagen:
+- Indførte fra 2020 struktureret datatransformation med dbt og omsatte ældre, uigennemskuelig forretningslogik til opdelte, testbare modeller.
+- Udviklede og vedligeholdt løbende databehandlingsjob i Spark til indlæsning af daglige banktransaktioner, renteberegninger og produktdata.
+- Programmerede automatiserede afstemningstests i dbt for at sikre, at summer på tværs af regnskabskonti stemte med kildesystemerne hver morgen.
+- Fejlrettede uoverensstemmelser i historiske beholdningsdata og dokumenterede beregningsregler i tæt dialog med økonomifunktionen.
+- Bidrog til oplæring af to interne udviklere i god modelleringspraksis og løbende vedligeholdelse af platformen.
+Resultat og overdragelse: Banken fik et stabilt og veldokumenteret datagrundlag med færre driftsafbrydelser, og det interne team kunne efterfølgende selv udvide med nye rapporteringsområder.
+Teknologier: Spark, dbt.
+
+Dataingeniør | Mellemstor dansk bank (bank)
+Periode: 2019 til 2020
+Forretningsmæssig baggrund: Banken havde brug for at øge hastigheden og sporbarheden i sine daglige transaktionsberegninger til både intern opfølgning og kontrol mod hvidvask.
+Udført arbejde i hverdagen:
+Jeg skrev og vedligeholdt databehandlingskode i Spark til daglig indlæsning, rensning og sammenstilling af store mængder betalings- og kontotransaktioner. Jeg fejlsøgte flaskehalse i eksisterende natkørsler, optimerede datadeling og beregningstrin og sikrede, at kørslerne afsluttede inden for bankens fastsatte driftsvindue. Derudover udarbejdede jeg tekniske beskrivelser af datastrømme og deltog i afstemning af resultater med bankens kontrolfunktion, før nye versioner blev sat i produktion.
+Resultat og overdragelse: Natkørslerne blev stabiliseret med forudsigelig afviklingstid, og koden blev overdraget med tilhørende drifts- og fejlfindingsvejledning.
+Teknologier: Spark.
+
+UDDANNELSE OG CERTIFICERINGER
+
+Cand.merc.(dat.), Dansk universitet (afsluttet 2019)
+Certificeret Scrum-deltager og kursus i agil leverance
+Videreuddannelseskursus i datamodellering og kvalitetssikring i finansielle virksomheder
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+Sprog: Dansk (modersmål) og engelsk (flydende i tale og skrift).
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse.

@@ -1,18 +1,168 @@
-Testkonsulent 257
-E-mail: konsulent257@example.com
+# Testkonsulent 257
+Senior it-arkitekt med 16 års erfaring fra detailhandlen
+
+Mail: konsulent257@example.com
 Telefon: +45 00 00 02 57
 Adresse: Testvej 257, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale)
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse
 
-Rolle og retning
-Med seksten års erfaring som IT-arkitekt i detailbranchen fra 2010 til 2026 bistår Testkonsulent 257 detailvirksomheder med at opbygge skalerbare og sammenhængende systemlandskaber. Konsulenten fokuserer på tydelige grænseflader mellem lager, indkøb, økonomi og kundevendte kanaler samt realistiske transitionsplaner.
+## Faglig og personlig profil
 
-Udvalgte arkitekturforløb
-* Service- og applikationsarkitektur i Flask: Gennem femten år fra 2011 til 2026 har Testkonsulent 257 været arkitekt for modulopbyggede tjenester i Flask, fastlagt snitfladestandarder og sikret ensartede principper på tværs af flere udviklingsteams i detailhandlen.
-* Kerneplatforme i Java og Python: I tolv år siden 2014 har konsulenten designet målarkitekturer for forretningskritiske komponenter baseret på Java og Python, herunder fordeling af ansvar mellem systemer og principper for fejltolerance og høj tilgængelighed.
-* Dataarkitektur i MySQL: Gennem tolv år fra 2014 til 2026 har konsulenten tegnet løsningen for datamodeller, skaleringsstrategier og arkiveringsprincipper i MySQL til understøttelse af store varekartoteker og salgsdata.
+Testkonsulent 257 er en erfaren løsnings- og it-arkitekt med 16 års sammenhængende erfaring fra dansk og nordisk detailhandel. Gennem karrieren har fokus ligget på at designe forretningskritiske systemlandskaber, der forbinder fysiske butikker, lagerstyring, indkøb, prissætning og digital handel i en samlet sammenhæng. Arbejdsformen er udpræget analytisk og pragmatisk. Målet er altid at tegne løsninger, der kan bygges, driftes og videreudvikles af kundens egne teams, længe efter konsulentopgaven er afsluttet.
 
-Fagligt fundament og kurser
-Certificeret i TOGAF og SAFe med løbende efteruddannelse i agil leverance og interessenthåndtering. Testkonsulent 257 arbejder vant i både arkitekturråd og tværfaglige workshops.
+I samarbejdet er Testkonsulent 257 rolig, tydelig og direkte i sin kommunikation. Komplekse tekniske afvejninger bliver oversat til konkrete konsekvenser for forretningens drift, vareflow og totaløkonomi, så både ledelse, forretningsejere og udviklere har et fælles beslutningsgrundlag. Konsulenten trives i krydsfeltet mellem kommercielle krav med stramme sæsonfrister og langsigtet arkitekturstyring, hvor teknisk gæld skal holdes nede uden at bremse den daglige forretning.
 
-Sprog og sikkerhedsgodkendelse
-Behersker dansk og engelsk i skrift og tale. Sikkerhedsgodkendt.
+Gennem de seneste 15 år har arkitekturarbejdet særligt omfattet løsninger baseret på Flask samt 12 års arkitekturerfaring med Python, Java og MySQL. Konsulenten er vant til at lede arkitekturgennemgange, udarbejde beslutningsoplæg til arkitekturråd og sikre, at flere sideløbende leverandører arbejder efter fælles principper for datakvalitet, ydeevne og oppetid i spidsbelastningsperioder som udsalg og julehandel.
+
+## Kernekompetencer og teknologier
+
+Arkitekturroller: Løsningsarkitektur, applikationsarkitektur, integrationsarkitektur, datamodellering, målbilleder og tekniske vurderinger (16 år i detailhandlen).
+Teknologier og platforme: Flask (15 år), Python (12 år), Java (12 år), MySQL (12 år).
+Domæner i detailhandlen: Varestamdata, sortimentsstyring, kampagne- og prisberegning, lager- og ordrestyring, butikssystemer, loyalitetsprogrammer og netbutik.
+Metoder og rammeværker: TOGAF, SAFe, ITIL og Scrum.
+
+## Udvalgte kundeprojekter og ansættelser
+
+### Landsdækkende dansk dagligvarekoncern (Detailhandel)
+Periode: Januar 2025 til december 2026
+Rolle: Senior løsningsarkitekt
+
+Baggrund: Koncernen skulle samle prissætning, kampagnestyring og daglig sortimentsopdatering på tværs af flere hundrede fysiske dagligvarebutikker og en voksende netbutik. Det eksisterende landskab bestod af adskilte løsninger med forsinkede opdateringer og manuelle rettelser.
+
+Opgaver i hverdagen:
+- Var arkitekt for det samlede målbillede for koncernens pris- og kampagneplatform på tværs af butik og netbutik.
+- Designede de centrale tjenester i Flask og Python, der beregner daglige tilbud, mængderabatter og medlemspriser.
+- Fastlagde den overordnede arkitektur for de centrale komponenter i Java, som håndterer høj volumen af ordrebekræftelser og butiksudsendelser.
+- Tegnede løsningen for datamodellering, replikering og adskillelse af læse- og skrivebelastning i MySQL.
+- Definerede integrationskontrakter og fejlhåndteringsmønstre mellem hovedkontorets indkøbssystemer og de lokale kassesystemer.
+- Gennemførte ugentlige arkitekturgennemgange med fire udviklingsteams og afstemte tekniske valg med forretningens produktejere.
+
+Resultat: Koncernen gik fra natlige batchkørsler til løbende opdateringer i løbet af dagen, reducerede prisfejl i butikkerne markant og kom sikkert gennem to store julehandler uden driftsafbrydelser.
+Anvendte teknologier: Flask, Python, Java, MySQL.
+
+### Nordisk byggemarkeds- og gør-det-selv-kæde (Detailhandel)
+Periode: Marts 2023 til december 2024
+Rolle: Ledende it-arkitekt
+
+Baggrund: Kæden ønskede en fælles ordre- og afhentningsløsning, hvor både privatkunder og erhvervskunder kunne bestille byggematerialer digitalt og afhente i nærmeste varehus inden for to timer.
+
+Opgaver i hverdagen:
+- Designede den gennemgående løsningsarkitektur for lagerreservation, ordrefordeling og afhentningsbeskeder i varehusene.
+- Fastlagde ansvarsfordelingen mellem ordrebehandling i Java og de letvægtsbaserede butikstjenester i Flask og Python.
+- Udarbejdede datastruktur, indekseringsstrategi og arkiveringsprincipper for transaktionsdata i MySQL.
+- Tegnede løsningen for håndtering af midlertidige netværksudfald i varehusene, så ekspeditionen kunne fortsætte uden tab af ordrer.
+- Udarbejdede beslutningsoplæg til arkitekturrådet om standardisering af logning, overvågning og adgangsstyring på tværs af landene.
+- Sparrede løbende med kædens driftsorganisation om kapacitetsbehov forud for forårets højsæson.
+
+Resultat: Løsningen blev taget i brug i alle kædens danske og nordiske varehuse og forkortede den gennemsnitlige ekspeditionstid for forudbestilte ordrer betydeligt.
+Anvendte teknologier: Java, MySQL, Flask, Python.
+
+### Skandinavisk bolig- og interiørkæde (Detailhandel)
+Periode: Januar 2021 til februar 2023
+Rolle: Integrations- og applikationsarkitekt
+
+Baggrund: Efter opkøb af en mindre kæde havde virksomheden behov for at samle kundeklub, gavekort og returhåndtering på én fælles platform, så kunderne oplevede samme service i alle butikker og på nettet.
+
+Opgaver i hverdagen:
+- Var arkitekt for sammenlægningen af to separate loyalitets- og kundeplatforme til én samlet løsning.
+- Designede snitflader og forretningsregler i Flask og Python til registrering af point, kvitteringsopslag og returneringer på tværs af kanaler.
+- Fastlagde databasemodellen i MySQL med fokus på entydig kundeidentifikation, historik og sletning af persondata efter gældende frister.
+- Tegnede overgangsarkitekturen, så de to kæder kunne flyttes butik for butik uden at lukke kundeklubben ned.
+- Afholdt arbejdsgrupper med butiksledere og kundeservice for at sikre, at løsningen understøttede faktiske arbejdsgange ved kassen.
+
+Resultat: Sammenlægningen blev gennemført efter tidsplanen, og kundeservice fik et samlet overblik over ordrer og reklamationer på tværs af alle salgskanaler.
+Anvendte teknologier: Flask, Python, MySQL.
+
+### International mode- og tekstildetailkoncern (Detailhandel)
+Periode: August 2018 til december 2020
+Rolle: Systemarkitekt
+
+Baggrund: Koncernen udvidede sit digitale salg til flere europæiske markeder og havde behov for en ny arkitektur for varestamdata, størrelsesvarianter, valutahåndtering og lagerfordeling mellem centrallager og butikker.
+
+Opgaver i hverdagen:
+- Designede stamdataarkitekturen for sæsonkollektioner, farve- og størrelsesvarianter samt sprogversionerede produkttekster.
+- Var arkitekt for kernetjenester i Java til synkronisering af lagerbeholdning mellem hovedlager og europæiske butikker.
+- Fastlagde arkitekturen for analyse- og prisopdateringstjenester bygget med Flask og Python.
+- Tegnede databaselaget i MySQL med opdeling efter salgsregioner for at sikre stabile svartider under store udsalgskampagner.
+- Dokumenterede tekniske grænseflader og sikkerhedskrav for eksterne logistikpartnere i et internationalt samarbejde på engelsk.
+
+Resultat: Koncernen fik en ensartet platform til lancering på nye markeder og halverede tiden fra oprettelse af en ny sæsonkollektion til den var klar til salg i netbutik og butikker.
+Anvendte teknologier: Java, MySQL, Flask, Python.
+
+### Dansk specialvare- og elektronikforhandler (Detailhandel)
+Periode: Januar 2016 til juli 2018
+Rolle: Løsningsarkitekt
+
+Baggrund: Virksomheden oplevede kraftig vækst i salg af komplekse pakkeløsninger og tilkøbsydelser som udvidet garanti og montering, hvilket de ældre butiks- og ordresystemer ikke kunne understøtte.
+
+Opgaver i hverdagen:
+- Tegnede løsningen for en ny ordre- og tilkøbsmotor, der samlede fysiske varer, serviceaftaler og leveringstidspunkter i samme kundekurv.
+- Designede tjenestelaget i Flask og Python til beregning af pakkepriser og tilgængelige leveringsdatoer.
+- Fastlagde integrationsarkitekturen mod eksisterende økonomisystemer og fragtbooking gennem bagvedliggende komponenter i Java.
+- Udarbejdede datamodeller og transaktionsprincipper i MySQL, så bogføring og lagertræk altid forblev i balance.
+- Gennemførte tekniske afklaringer med leverandører af kasseudstyr og fastlagde testkriterier for belastningstest.
+
+Resultat: Butikssælgere og kunder fik én samlet bestillingsproces for både varer og serviceydelser, og antallet af manuelle efterbehandlinger i kundeservice faldt væsentligt.
+Anvendte teknologier: Flask, Python, Java, MySQL.
+
+### Regional dagligvare- og kædevirksomhed (Detailhandel)
+Periode: Januar 2014 til december 2015
+Rolle: Applikationsarkitekt
+
+Baggrund: Kæden skulle udskifte en forældet løsning til automatisk varegenbestilling og svindopfølgning i butikkerne for at nedbringe madspild og sikre bedre varetilgængelighed.
+
+Opgaver i hverdagen:
+- Var arkitekt for en ny beregnings- og bestillingsplatform til daglig varegenopfyldning i butikkerne.
+- Designede dataflow og beregningskomponenter i Python og Flask, som omsatte salgstal og vejr- og sæsonmønstre til bestillingsforslag.
+- Fastlagde arkitekturen for modtagelse af daglige kassetransaktioner i Java samt lagring af salgs- og lagerhistorik i MySQL.
+- Tegnede brugerfladernes informationsarkitektur i tæt dialog med butikschefer, så bestillingsforslag let kunne godkendes eller justeres.
+- Sikrede klare retningslinjer for fejlovervågning og genkørsel af natlige beregninger.
+
+Resultat: Butikkerne opnåede færre udsolgtsituationer på basisvarer og et målbart lavere svind på ferskvarer allerede i første driftsår.
+Anvendte teknologier: Java, MySQL, Python, Flask.
+
+### Landsdækkende bog- og livsstilsforhandler (Detailhandel)
+Periode: Oktober 2011 til december 2013
+Rolle: It-arkitekt
+
+Baggrund: Forhandleren ønskede at binde sin nystartede netbutik tættere sammen med kædens fysiske butikker, så kunderne kunne se lokal lagerstatus og bestille til afhentning.
+
+Opgaver i hverdagen:
+- Designede den overordnede integrationsarkitektur mellem netbutik, hovedlager og lokale butikssystemer.
+- Fastlagde snitflader og tjenestestruktur i Flask til opslag af lokal varebeholdning og ordrestatus.
+- Tegnede løsningen for synkronisering af produktkatalog, priser og kampagneperioder på tværs af salgskanaler.
+- Udarbejdede arkitekturdokumentation og krav til svartider, som lå til grund for udviklingsteamets implementering.
+
+Resultat: Kæden fik lanceret klik-og-hent i samtlige butikker, hvilket hurtigt blev en væsentlig del af det digitale salg.
+Anvendte teknologier: Flask.
+
+### Dansk detailkæde inden for sport og fritid (Detailhandel)
+Periode: Oktober 2010 til september 2011
+Rolle: It-arkitekt (fastansat)
+
+Baggrund: Kæden gennemgik en større modernisering af sine interne processer for vareindkøb, sæsonplanlægning og butiksfordeling.
+
+Opgaver i hverdagen:
+- Kortlagde det eksisterende applikationslandskab og udarbejdede et sammenhængende målbillede for vareflowet fra leverandør til butik.
+- Fastlagde principper for ejerforhold til stamdata om varer, leverandører og butikker.
+- Designede nye arbejdsgange og systemgrænser i samarbejde med indkøbsafdelingen og it-ledelsen.
+- Udarbejdede tekniske kravspecifikationer til kommende indkøb af nye delsystemer.
+
+Resultat: Kæden fik et klart overblik over afhængigheder i systemporteføljen og et solidt grundlag for de efterfølgende års moderniseringsprojekter.
+
+## Uddannelse og certificeringer
+
+- Cand.merc.(dat.), Dansk Handelshøjskole (2008 til 2010)
+- HA(dat.), Dansk Handelshøjskole (2005 til 2008)
+- TOGAF certificeret enterprisearkitekt
+- SAFe for Architects certificering
+- ITIL Foundation certificering
+- Scrum Master kursus
+
+## Praktiske oplysninger
+
+Sprog: Dansk (flydende i skrift og tale) og engelsk (flydende i skrift og tale, vant til internationale projekter).
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.
+Status: Aktiv konsulent, tilgængelig efter nærmere aftale.

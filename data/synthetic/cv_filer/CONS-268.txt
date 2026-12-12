@@ -1,21 +1,108 @@
-Testkonsulent 268
-Testvej 268, 0000 Testby
-Telefon: +45 00 00 02 68
+TESTKONSULENT 268
+Løsningsarkitekt med speciale i bank- og finanssystemer
+
 Mail: konsulent268@example.com
+Telefon: +45 00 00 02 68
+Adresse: Testvej 268, 0000 Testby
 
-Faglig profil
-Testkonsulent 268 er løsningsarkitekt med fem års erfaring fra banksektoren fra 2021 til 2026. Fokus ligger på at omsætte komplekse forretningskrav til robuste målbilleder, tydelige snitflader og holdbare arkitekturprincipper i tæt samspil med produktansvarlige og udviklingsteams.
+ARKITEKTURFILOSOFI OG PERSONLIG PROFIL
 
-Arkitekturkompetencer
-- Flask: Fem års erfaring som arkitekt for tjenester og interne bankløsninger (2021 til 2026).
-- .NET: Fire års erfaring med at designe og fastlægge løsningsarkitektur på virksomhedens kerneplatforme (2022 til 2026).
-- Java: Tre års erfaring med at tegne løsninger og gennemføre arkitekturgennemgange for centrale forretningssystemer (2023 til 2026).
-- Rammeværk og metoder: TOGAF, agil leverance, Scrum og struktureret interessenthåndtering.
+Testkonsulent 268 er løsningsarkitekt med 5 års dedikeret erfaring fra banksektoren. Gennem projekter i både store detailbanker, finanskoncerner og specialiserede banker har fokus været at tegne robuste, overskuelige og revisionssikre arkitekturer, som kan leve op til finanssektorens krav til sporbarhed, stabilitet og høj datakvalitet.
 
-Opgavehistorik i banksektoren
-I perioden 2021 til 2026 har Testkonsulent 268 haft ansvar for arkitekturen på flere sammenhængende moderniseringsspor i banken. Siden 2021 tegnede konsulenten løsninger for interne beregnings- og sagsflows baseret på Flask. Fra 2022 til 2026 designede vedkommende udvidelser på bankens .NET-platforme, og fra 2023 til 2026 var konsulenten arkitekt for nye integrationslag og forretningskomponenter i Java. Rollen omfattede arkitekturbeslutninger, teknisk kvalitetssikring og sparring med leveranceledelsen.
+En central styrke hos Testkonsulent 268 er evnen til at bygge bro mellem forretningsfolk i kredit, betaling og risikostyring på den ene side og udviklingsteams på den anden. Arkitekturarbejdet tager altid udgangspunkt i det konkrete forretningsproblem og de eksisterende systemrammer, så nye løsninger kan tages i brug trinvis uden unødig risiko for den løbende bankdrift. Arbejdsformen er grundig og samarbejdsorienteret, med klar dokumentation af arkitekturbeslutninger, tydelige snitflader og fokus på langsigtet vedligeholdelse.
 
-Uddannelse, sprog og godkendelse
-Kandidat i softwarekonstruktion (2021) samt kursus i TOGAF og forretningsanalyse.
-Sprog: Dansk og engelsk i både skrift og tale.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+KOMPETENCEOVERSIGT
+
+Arkitektur og roller:
+- Løsningsarkitekt og systemarkitekt i banksektoren (5 år, januar 2022 til december 2026)
+- Design af kernebanknære tjenester, integrationslag, datastrømme, sikkerhedsarkitektur og målarkitektur
+
+Teknologier i arkitekturarbejdet:
+- Flask (5 år, 2022 til 2026)
+- .NET (4 år, 2023 til 2026)
+- Java (3 år, 2024 til 2026)
+
+Branche og rammebetingelser:
+- Bank og finans (5 år): Kreditvurdering, betalingsformidling, risikostyring, rådgiverportaler, myndighedsrapportering og kundeoprettelse
+- Metoder og rammeværk: TOGAF, SAFe, Scrum og ITIL
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+- Sprog: Dansk og engelsk
+
+UDVALGTE BANKPROJEKTER
+
+Større dansk detailbank (Bank) | Januar 2026 til december 2026 (1 år)
+Rolle: Løsningsarkitekt
+Forretningsmæssig baggrund: Banken skulle forny sin platform til kreditvurdering af privat- og erhvervskunder for at nedbringe sagsbehandlingstiden og sikre ensartet dokumentation af kreditbeslutninger.
+Hvad jeg udførte:
+- Var arkitekt for målarkitekturen for det nye kreditvurderingsforløb på tværs af rådgiverflader og centrale beregningstjenester.
+- Designede opdelingen mellem forretningslogik i .NET, kerneintegrationer i Java og letvægtstjenester til dataindsamling og dokumentudveksling i Flask.
+- Fastlagde principper for fuld revisionssporbarhed, godkendelsesflow og håndtering af følsomme kundeoplysninger.
+- Tegnede løsningen for trinvis overgang fra den eksisterende kreditplatform, så rådgivere kunne anvende systemet uden afbrydelser i travle perioder.
+- Gennemførte arkitekturgennemgange med udviklingsteams, risikofunktion og driftsansvarlige før produktionssætning.
+Resultater: Den gennemsnitlige behandlingstid for bolig- og erhvervssager blev reduceret med 25 procent, samtidig med at sporbarheden over for intern revision blev styrket.
+Teknologier: Flask, .NET, Java
+
+Nordisk finanskoncern (Bank) | Januar 2025 til december 2025 (1 år)
+Rolle: Systemarkitekt
+Forretningsmæssig baggrund: Koncernen skulle modernisere dele af sin betalingsformidling og transaktionsovervågning for at håndtere stigende transaktionsmængder og hurtigere afviklingstider.
+Hvad jeg udførte:
+- Designede en modulær tjenestearkitektur til validering, fordeling og statussporing af betalinger.
+- Tegnede løsningen for samspillet mellem centrale betalingskomponenter i Java, interne rådgiversystemer i .NET og overvågningstjenester baseret på Flask.
+- Fastlagde krav til fejlhåndtering, idempotens og genkørsel, så ingen betalinger kunne gå tabt eller blive behandlet dobbelt ved netværksudfald.
+- Var arkitekt for belastnings- og modstandstests i samarbejde med drifts- og testansvarlige.
+- Udarbejdede arkitekturbeskrivelser og beslutningsnotater til koncernens arkitekturråd.
+Resultater: Løsningen håndterede spidsbelastninger ved månedsskifter uden driftsforstyrrelser og gav hurtigere opklaring ved afvigende transaktioner.
+Teknologier: Flask, .NET, Java
+
+Dansk erhvervs- og investeringsbank (Bank) | Januar 2024 til december 2024 (1 år)
+Rolle: Løsningsarkitekt
+Forretningsmæssig baggrund: Skærpede krav til løbende risikostyring og myndighedsrapportering gjorde det nødvendigt at samle data fra flere interne handelssystemer i en mere kontrolleret integrationsarkitektur.
+Hvad jeg udførte:
+- Var arkitekt for en ny integrations- og konsolideringsarkitektur på tværs af bankens kerne- og porteføljesystemer.
+- Designede datastrømme og kontrolpunkter mellem centrale beregningssystemer i Java, forretningsapplikationer i .NET og rapporteringstjenester i Flask.
+- Fastlagde ensartede snitfladekontrakter, datakvalitetskontroller og afstemningsregler mellem kildesystemer og rapportoutput.
+- Tegnede løsningen for sikker opbevaring af historiske indberetninger til brug ved eksterne kontroller.
+- Sparrede med risikochefer og it-ledelse om prioritering af teknisk oprydning i ældre integrationer.
+Resultater: Manuel dataafstemning før kvartalsvise indberetninger blev reduceret betydeligt, og antallet af fejl i indberetningsgrundlaget faldt.
+Teknologier: Flask, .NET, Java
+
+Regional sparekasse og bankkoncern (Bank) | Januar 2023 til december 2023 (1 år)
+Rolle: Løsningsarkitekt
+Forretningsmæssig baggrund: Bankkoncernen ønskede at styrke den digitale dialog med kunderne gennem en ny rådgivningsportal med samlet overblik over møder, aftaler og dokumenter.
+Hvad jeg udførte:
+- Designede løsningsarkitekturen for den nye kunde- og rådgiverportal i tæt samarbejde med forretningsudviklere og sikkerhedsansvarlige.
+- Tegnede løsningen for sammenkobling af forretningstjenester i .NET og specialiserede dokument- og notifikationstjenester i Flask.
+- Fastlagde sikkerheds- og adgangsprincipper, så både kunder og bankrådgivere kun havde adgang til relevante sager.
+- Var arkitekt for integrationen til bankens eksisterende kunderegister og arkivløsning.
+- Dokumenterede løsningen og sikrede teknisk sammenhæng på tværs af to leveranceteams under hele gennemførelsen.
+Resultater: Portalen blev taget i brug på tværs af samtlige filialer og reducerede antallet af manuelle dokumentforsendelser mellem bank og kunder.
+Teknologier: Flask, .NET
+
+Digital specialbank inden for forbrugslån og opsparing (Bank) | Januar 2022 til december 2022 (1 år)
+Rolle: Junior løsningsarkitekt
+Forretningsmæssig baggrund: Banken oplevede stærk kundetilgang og havde behov for en mere skalerbar arkitektur til digital kundeoprettelse og selvbetjening.
+Hvad jeg udførte:
+- Var arkitekt for opdeling af kundeoprettelsesforløbet i klare og overskuelige tjenester baseret på Flask.
+- Designede forløbet fra kundens ansøgning og identitetskontrol til oprettelse af konto og udsendelse af aftaledokumenter.
+- Fastlagde struktur for logning, fejlmeldinger og overvågning af frafald i ansøgningsprocessen.
+- Tegnede løsningen for sammenkobling med eksterne dataudbydere til kredit- og identitetsverifikation.
+- Bidrog til udarbejdelse af arkitekturretningslinjer for bankens øvrige selvbetjeningsfunktioner.
+Resultater: Gennemførelsesgraden i den digitale kundeoprettelse steg, og svartiderne i ansøgningsforløbet blev mere stabile i kampagneperioder.
+Teknologier: Flask
+
+AKADEMISK BAGGRUND, METODECERTIFICERINGER OG KURSER
+
+Uddannelse:
+- Cand.polyt. i softwareteknologi, Dansk teknisk universitet (2016 til 2021)
+
+Metodecertificeringer og kurser:
+- TOGAF Foundation
+- SAFe for Architects
+- Scrum Master certificering
+- ITIL Foundation
+- Kurser i løsningsarkitektur i den finansielle sektor, datamodellering og sikkerhed i bankløsninger
+
+SPROGKUNDSKABER OG SIKKERHEDSFORHOLD
+
+- Sprog: Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale i både faglige og forretningsmæssige sammenhænge)
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

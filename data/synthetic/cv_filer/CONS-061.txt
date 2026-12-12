@@ -1,25 +1,167 @@
-Testkonsulent 061
-Mail: konsulent061@example.com | Telefon: +45 00 00 00 61 | Adresse: Testvej 61, 0000 Testby
+# CV: Testkonsulent 061
 
-PROFIL
-IT-sikkerhedsspecialist med tolv års sammenhængende erfaring fra pharmabranchen i perioden 2014 til 2026. Testkonsulent 061 har gennem hele karrieren arbejdet med at designe sikkerhedsarkitekturer og fastlægge strukturerede sikkerhedsmodeller i regulerede produktionsmiljøer. Samarbejdet har spændt fra kvalitetsafdelinger til internationale driftsteams under både ITIL og agile leverancemodeller.
+**Kontakt og stamdata**
+Navn: Testkonsulent 061
+E-mail: konsulent061@example.com
+Telefon: +45 00 00 00 61
+Adresse: Testvej 61, 0000 Testby
+Status: Inaktiv i øjeblikket (ikke tilgængelig for nye opgaver)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale)
 
-FAGLIGE FOKUSOMRÅDER
-* IAM: 12 års erfaring (2014 til 2026) med design af adgangsstyring og rollemodeller.
-* NIS2: 11 års erfaring (2015 til 2026) med at fastlægge krav, risikorammer og kontrolstrukturer målrettet NIS2.
-* SIEM: 10 års erfaring (2016 til 2026) med at tegne løsninger for central sikkerhedsovervågning og hændelseskorrelation.
-* ISO 27001: 8 års erfaring (2018 til 2026) med udformning af ledelsessystemer for informationssikkerhed.
+---
 
-UDVALGTE OPGAVER
-Sikkerhedsarkitektur til lægemiddelproduktion (2020 til 2026)
-Var arkitekt for en ny global adgangsmodel baseret på IAM og designede udvidelsen af eksisterende SIEM på tværs af flere fabrikker i pharmasektoren. Fastlagde samtidig styrende processer til efterlevelse af ISO 27001 og opdaterede virksomhedens beredskab mod NIS2 i tæt dialog med forretningsledelsen.
+## Personlig og faglig profil
 
-Etablering af sikkerhedsovervågning og styring (2014 til 2020)
-Testkonsulent 061 tegnede den overordnede løsning for IAM i en større pharmavirksomhed fra 2014, indarbejdede tidlige NIS2-rammer fra 2015, designede SIEM-opsætningen fra 2016 og fastlagde strukturen for ISO 27001 fra 2018.
+Testkonsulent 061 er en erfaren it-sikkerhedsspecialist med 12 års samlet erfaring fra medicinalbranchen. Siden efteråret 2014 har arbejdet været koncentreret om at designe sammenhængende sikkerhedsløsninger for lægemiddelproducenter, biotekvirksomheder og forskningsorganisationer, hvor krav til sporbarhed, kvalitet og dokumentation er høje. Fokus ligger i krydsfeltet mellem teknisk sikkerhedsdesign, regulatoriske krav og en hverdag i drifts- og produktionsmiljøer, hvor sikkerhed skal understøtte arbejdsgangene frem for at blokere dem.
 
-KURSER OG CERTIFICERINGER
-Certificeret i TOGAF og ITIL Foundation samt efteruddannelse i risikostyring til regulerede virksomheder.
+I samarbejdet er Testkonsulent 061 rolig, struktureret og direkte i sin kommunikation. Ved komplekse sikkerhedsprojekter i medicinalindustrien skal løsningsforslag ofte afklares på tværs af it-drift, kvalitetsafdelinger, produktionsledelse og eksterne revisorer. Her ligger en væsentlig styrke i at kunne omsætte tekniske sikkerhedsmekanismer inden for IAM, SIEM, ISO 27001 og NIS2 til tydelige beslutningsoplæg, som både forretning og teknikere kan forholde sig til. Når tidsplaner er stramme op mod myndighedsinspektioner eller interne revisioner, fastholdes overblikket ved at prioritere de væsentligste risici først og dokumentere hvert designvalg løbende.
 
-PRAKTISKE OPLYSNINGER
-Sprog: Dansk og engelsk på forhandlingsniveau.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Arbejdsformen er udpræget design- og arkitekturorienteret. I samtlige opgaver har rollen været at fastlægge målbilleder, tegne løsningsmodeller, definere principper for adgangsstyring og logovervågning samt udarbejde designspecifikationer, som interne driftsteams og implementeringspartnere efterfølgende kan bygge og drifte efter.
+
+---
+
+## Kernekompetencer og erfaringsår
+
+* **Rolle:** It-sikkerhedsspecialist / informationssikkerhedsspecialist (12 år, 2014 til 2026)
+* **Branche:** Medicinal- og pharmaindustrien (12 år)
+* **IAM:** 12 års erfaring med design af identitets- og adgangsstyringsmodeller (2014 til 2026)
+* **NIS2:** 11 års erfaring med design af efterlevelses- og sikkerhedsrammer rettet mod NIS2 (2015 til 2026)
+* **SIEM:** 10 års erfaring med design af logindsamlings- og overvågningsarkitektur i SIEM (2016 til 2026)
+* **ISO 27001:** 8 års erfaring med design af ledelsessystemer og tekniske kontroller efter ISO 27001 (2018 til 2026)
+
+---
+
+## Projekterfaring
+
+### Ledende it-sikkerhedsspecialist, Global dansk medicinalkoncern (pharma)
+**Periode:** Foråret 2025 til efteråret 2026
+
+**Forretningsmæssig baggrund:** Koncernen stod over for en samlet harmonisering af sikkerhedskrav på tværs af flere europæiske produktionssteder og centrale forskningsenheder. Formålet var at sikre fuld overensstemmelse med NIS2 samt en ensartet standard for brugeradgang og hændelsesovervågning på tværs af produktion og administration.
+
+**Udførte opgaver:**
+* Designede en fælles koncernmodel for IAM med tydelige livscyklusprocesser for medarbejdere, eksterne konsulenter og tekniske servicekonti.
+* Var arkitekt for udbygningen af koncernens centrale SIEM, herunder design af logkilder, korrelationsregler og eskaleringsspor mod beredskabsteamet.
+* Fastlagde kravsæt og tekniske kontrolmål, så koncernens eksisterende ISO 27001 rammeværk dækkede de skærpede forpligtelser under NIS2 uden dobbeltarbejde.
+* Tegnede løsningen for adskillelse mellem administrative netværk og produktionsnære miljøer med fokus på sikker adgangsgodkendelse i IAM.
+* Udarbejdede beslutningsgrundlag på både dansk og engelsk til koncernens sikkerhedskomité og gennemførte designgennemgange med lokale it-ansvarlige.
+
+**Resultat og overdragelse:** Målarkitekturen blev godkendt af koncernledelsen og overdraget til de interne implementeringsteams med fuld dokumentation, sporbarhedsmatricer og overdragelsesworkshops.
+
+**Teknologier:** IAM, NIS2, SIEM, ISO 27001
+
+---
+
+### Informationssikkerhedsspecialist, Nordisk lægemiddelproducent med steril produktion (pharma)
+**Periode:** 2023 til begyndelsen af 2025
+
+**Forretningsmæssig baggrund:** Virksomheden udvidede sin produktionskapacitet med to nye anlæg og havde brug for et opdateret sikkerhedsdesign, der kunne bestå ekstern certificering og understøtte kontinuerlig drift uden nedetid.
+
+**Udførte opgaver:**
+* Fastlagde overordnet sikkerhedsdesign for de nye anlæg med fokus på adgangsstyring i IAM og revisionsspor for kritiske produktionssystemer.
+* Designede nye overvågningsscenarier i SIEM til tidlig opdagelse af uautoriserede adgangsforsøg og unormale ændringer i rettigheder.
+* Var arkitekt for tilpasningen af virksomhedens risikostyringsmodel til ISO 27001 samt kortlægning af leverandørkrav i henhold til NIS2.
+* Tegnede løsningen for kvartalsvis rettighedsgennemgang på tværs af kvalitetssikring, laboratorier og produktionsstøtte.
+* Gennemførte tekniske gennemgange med kvalitetsafdelingen for at sikre, at alle sikkerhedskontroller kunne dokumenteres ved myndighedstilsyn.
+
+**Resultat og overdragelse:** Begge produktionsanlæg gik i drift med godkendt sikkerhedsdokumentation, og virksomheden fastholdt sin ISO 27001 certificering uden anmærkninger.
+
+**Teknologier:** IAM, NIS2, SIEM, ISO 27001
+
+---
+
+### Sikkerhedsspecialist, International biotekvirksomhed inden for kliniske forsøg (pharma)
+**Periode:** 2021 til 2023
+
+**Forretningsmæssig baggrund:** Hurtig vækst i antallet af kliniske studier og eksterne samarbejdspartnere gjorde virksomhedens daværende manuelle brugerstyring og decentraliserede logning uholdbar.
+
+**Udførte opgaver:**
+* Tegnede løsningen for rollebaseret adgangsstyring i IAM til både interne forskere og eksterne kliniske partnere med tidsbegrænsede rettigheder.
+* Designede strukturen for central logopsamling og alarmering i SIEM på tværs af forskningsdata og administrative systemer.
+* Fastlagde sikkerhedspolitikker, kontrolkatalog og hændelseshåndteringsdesign i overensstemmelse med ISO 27001 og kravene i NIS2.
+* Var arkitekt for en ensartet godkendelsesmodel for privilegerede konti, så adgang til følsomme studiedata altid krævede dokumenteret formål.
+* Sparrede løbende med de eksterne driftspartnere om designkrav og godkendte tekniske løsningsbeskrivelser før ibrugtagning.
+
+**Resultat og overdragelse:** Virksomheden fik et samlet, skalerbart sikkerhedsfundament, som halverede sagsbehandlingstiden for nye brugeradgange og gav fuldt overblik over sikkerhedshændelser.
+
+**Teknologier:** IAM, NIS2, SIEM, ISO 27001
+
+---
+
+### It-sikkerhedsspecialist, Europæisk medicinalvirksomhed med danske udviklingslaboratorier (pharma)
+**Periode:** I to år fra 2019 til 2021
+
+**Forretningsmæssig baggrund:** Efter en sammenlægning af to mindre pharmavirksomheder var der behov for at samle to forskelligartede sikkerhedsmiljøer i én fælles arkitektur.
+
+**Udførte opgaver:**
+* Var arkitekt for sammenlægningen af to eksisterende IAM miljøer til én samlet identitetsmodel med fælles navngivning og ansvarsfordeling.
+* Designede integrationen af logkilder fra begge organisationer ind i et fælles SIEM med ensartede alvorlighedsgrader og opbevaringsfrister.
+* Fastlagde en fælles kontrolramme baseret på ISO 27001 og kortlagde sikkerhedsgab i forhold til NIS2 for de samlede laboratorier.
+* Tegnede løsningen for adgangsattestering for laboratorieudstyr og forskningsapplikationer, så revisionskrav blev overholdt uden manuelt merarbejde.
+
+**Resultat og overdragelse:** Sammenlægningen blev gennemført efter planen, og driftsorganisationen overtog et konsolideret sikkerhedssetup med klare snitflader og opdaterede driftsvejledninger.
+
+**Teknologier:** IAM, NIS2, SIEM, ISO 27001
+
+---
+
+### Sikkerhedsspecialist, Specialiseret dansk lægemiddeldistributør og pharmavirksomhed (pharma)
+**Periode:** 2018 til 2019
+
+**Forretningsmæssig baggrund:** Virksomheden ønskede at etablere et formelt ledelsessystem for informationssikkerhed for at imødekomme krav fra internationale lægemiddelkunder og europæiske myndigheder.
+
+**Udførte opgaver:**
+* Designede strukturen for virksomhedens første ISO 27001 baserede ledelsessystem med tilhørende risikovurderingsmetode og årshjul.
+* Fastlagde tekniske krav til adgangskontrol i IAM for lagerstyring, temperaturkontrol og logistiksystemer i forsyningskæden.
+* Tegnede løsningen for udvidet overvågning i SIEM med fokus på sporbarhed ved ændringer i distributionsdata.
+* Var arkitekt for beredskabs- og rapporteringsprincipper rettet mod NIS2, herunder klassificering af væsentlige driftsforstyrrelser.
+
+**Resultat og overdragelse:** Ledelsessystemet blev implementeret i organisationen og dannede grundlag for en vellykket første certificeringsaudit.
+
+**Teknologier:** IAM, NIS2, SIEM, ISO 27001
+
+---
+
+### Sikkerhedsspecialist, Mellemstor dansk medicinalproducent (pharma)
+**Periode:** 2016 til 2018
+
+**Forretningsmæssig baggrund:** En stigning i målrettede sikkerhedstrusler mod produktionsvirksomheder fik ledelsen til at investere i central sikkerhedsovervågning og strammere styring af brugerrettigheder.
+
+**Udførte opgaver:**
+* Designede virksomhedens første samlede SIEM arkitektur med prioritering af kritiske logkilder fra både administration og produktionsstøtte.
+* Var arkitekt for en ny rollemodel i IAM, der reducerede antallet af overprivilegerede brugerkonti markant.
+* Fastlagde sikkerhedskrav og dokumentationsskabeloner, som understøttede tidlige forberedelser til skærpede netværks- og informationssikkerhedskrav under NIS2.
+* Tegnede løsningen for månedlig sikkerhedsrapportering til it-ledelsen baseret på nøgletal fra SIEM og IAM.
+
+**Resultat og overdragelse:** Overvågningsløsningen blev sat i stabil drift og overdraget til det interne sikkerhedsteam med klare procedurer for opfølgning på alarmer.
+
+**Teknologier:** IAM, NIS2, SIEM
+
+---
+
+### Sikkerhedsspecialist, Forskningsbaseret pharmaselskab (pharma)
+**Periode:** Efteråret 2014 til efteråret 2016
+
+**Forretningsmæssig baggrund:** Selskabet befandt sig i overgangen fra tidlig forskning til skaleret udvikling og havde behov for grundlæggende struktur omkring identitetsstyring og regulatorisk it-sikkerhed.
+
+**Udførte opgaver:**
+* Designede grundlæggende processer og rolledefinitioner i IAM til oprettelse, ændring og nedlæggelse af brugeradgange på tværs af forskningsafdelinger.
+* Fastlagde krav til adgangskontrol og dokumentation af brugerrettigheder til brug ved kvalitetsgennemgange.
+* Fra efteråret 2015 tegnede løsningen for selskabet til gradvis indarbejdelse af risikostyring og sikkerhedskrav rettet mod NIS2 i it-strategien.
+* Udarbejdede overskuelige retningslinjer for medarbejdere og systemejere om godkendelse af systemadgange.
+
+**Resultat og overdragelse:** Selskabet etablerede et robust fundament for identitetsstyring, som kunne bære den efterfølgende organisatoriske vækst.
+
+**Teknologier:** IAM, NIS2
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Cand.scient. i datalogi og informationssikkerhed**, Dansk universitet, afsluttet 2014
+* **TOGAF certificering** i virksomheds- og løsningsarkitektur
+* **ITIL Foundation** i struktureret it-driftsledelse og ændringsstyring
+* **PRINCE2 Foundation** i projektstyring og leverancestruktur
+* Løbende kurser i risikostyring, sikkerhedsarkitektur og revisionsmetodik i regulerede brancher
+
+**Sprog og sikkerhed:** Testkonsulent 061 taler og skriver flydende dansk og engelsk og har gyldig sikkerhedsgodkendelse.

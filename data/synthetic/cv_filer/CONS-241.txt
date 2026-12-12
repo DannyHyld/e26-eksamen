@@ -1,27 +1,159 @@
-Testkonsulent 241
-Mail: konsulent241@example.com
+# CV: Testkonsulent 241
+**IT-arkitekt og løsningsarkitekt med speciale i detailhandel**
+
+**Kontaktoplysninger**
+Navn: Testkonsulent 241
+E-mail: konsulent241@example.com
 Telefon: +45 00 00 02 41
 Adresse: Testvej 241, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Profil
-Testkonsulent 241 er en erfaren løsningsarkitekt med seks års erfaring i detailbranchen fra 2020 til 2026. Arbejdet fokuserer på at omsætte komplekse forretningsbehov inden for indkøb, lager og butiksdrift til sammenhængende arkitekturtegninger og klare tekniske beslutninger i tæt dialog med forretningsansvarlige og leveranceteams.
+---
 
-Kernekompetencer
-* SAP S/4HANA: 5 års erfaring som arkitekt (2021 til 2026)
-* Fiori: 5 års erfaring med design af brugerfladearkitektur (2021 til 2026)
-* SAP Basis: 4 års erfaring med arkitektur og driftsdesign (2022 til 2026)
-* ABAP: 3 års erfaring med arkitekturrammer for tilpasninger (2023 til 2026)
+## Faglig og personlig profil
 
-Udvalgte projekter
+Testkonsulent 241 er en erfaren IT-arkitekt med seks års sammenhængende arkitekturerfaring fra detailhandlen. Arbejdet spænder over dagligvarekoncerner, byggemarkedskæder, boligkæder og specialvarebutikker, hvor driftsstabilitet, vareflow, prissætning og brugervenlige butiksløsninger er afgørende for forretningen.
 
-Løsningsarkitekt, Nordisk detailkæde (2023 til 2026)
-Var arkitekt for koncernens forretningsplatform i detailsektoren. Testkonsulent 241 tegnede løsningen for udvidelser baseret på ABAP og fastlagde standarder for snitflader mellem kernesystemet i SAP S/4HANA og butiksnære arbejdsgange i Fiori. Deltog løbende i arkitekturråd og koordinerede afhængigheder på tværs af flere agile teams.
+I samarbejdet med kunder lægger Testkonsulent 241 vægt på at skabe fælles forståelse mellem forretningsansvarlige, kategoriindkøbere, logistikafdelinger og tekniske leveranceteams. Arkitekturbeslutninger bliver altid dokumenteret i et klart sprog, så både ledelse og udviklere kan se begrundelsen bag valget, konsekvenserne for drift og de afhængigheder, der skal håndteres i tidsplanen.
 
-Teknisk arkitekt, Dansk detailvirksomhed (2020 til 2023)
-Startede i 2020 som arkitekt på en større omlægning i detailhandlen. Fra 2021 designede konsulenten målarkitekturen på SAP S/4HANA samt rollebaserede skærmbilleder i Fiori. Fra 2022 fastlagde konsulenten desuden driftsmodellen og opgraderingsprincipperne omkring SAP Basis i samarbejde med driftsleverandøren.
+Tilgangen til opgaver er praktisk og struktureret. Fokus ligger på at tegne enkle og holdbare løsninger på tværs af SAP S/4HANA, Fiori, SAP Basis og ABAP, hvor unødvendige tilpasninger holdes nede, og hvor overgangen fra design til drift er tænkt ind fra første udkast. Testkonsulent 241 arbejder bedst i tæt dialog med de folk, der skal bruge og drifte løsningen i hverdagen, og tager gerne ansvaret for at afklare tekniske gråzoner tidligt i forløbet.
 
-Uddannelse og kurser
-Certificeret i TOGAF og ITIL Foundation. Gennemførte i 2022 kursus i Scrum og agil leverance i større organisationer.
+---
 
-Sprog og sikkerhedsgodkendelse
-Dansk og engelsk flydende i skrift og tale. Testkonsulent 241 er sikkerhedsgodkendt.
+## Kernekompetencer og teknologioverblik
+
+* **Rolle:** Arkitekt (løsningsarkitekt, teknisk arkitekt, systemarkitekt, applikationsarkitekt), 6 år
+* **Branche:** Detailhandel (dagligvarer, byggemarkeder, bolig og specialvarer), 6 år
+* **Arbejdsform:** Løsningsdesign, målarkitektur, teknisk specificering, arkitekturprincipper og grænsefladedesign
+* **SAP S/4HANA:** 5 år (arkitektur og design i detail)
+* **Fiori:** 5 år (design af brugerfladearkitektur og rollebaserede arbejdsgange i detail)
+* **SAP Basis:** 4 år (design af landskabsarkitektur, driftsmiljøer, adgangsstyring og opgraderingsforløb i detail)
+* **ABAP:** 3 år (arkitekturdesign for udvidelser, tilpasningsprincipper og tekniske specifikationer i detail)
+
+---
+
+## Udvalgte kundeopgaver
+
+### Løsningsarkitekt | Landsdækkende dansk dagligvarekoncern (Detail)
+**Periode:** Januar 2026 til december 2026
+
+**Forretningsmæssig baggrund:** Koncernen ønskede at samle vareoprettelse, kampagnestyring og butiksbestilling på en fælles platform på tværs af flere butikskæder for at nedbringe fejl i prisfiler og forkorte tiden fra kampagneplanlægning til gennemførelse i butikkerne.
+
+**Arbejdsopgaver:**
+* Designede den samlede løsningsarkitektur for vareoprettelse og kampagnestyring i SAP S/4HANA.
+* Tegnede målarkitekturen for brugerflader til butiksledere og indkøbere baseret på Fiori.
+* Fastlagde landskabsprincipper for udviklings-, test- og produktionsmiljøer i SAP Basis.
+* Udarbejdede beslutningsoplæg for datamodellering og adskillelse mellem fælles stamdata og kædespecifikke priser.
+* Specificerede krav til driftsovervågning, rettighedsmodeller og kørselsvinduer i tæt dialog med driftsleverandøren.
+* Gennemgik tekniske løsningsforslag med forretningsarkitekter og udviklingsteams for at sikre ensartet design på tværs af delprojekter.
+
+**Resultater:** Løsningen reducerede antallet af manuelle rettelser ved kampagneskift markant og gav koncernen en dokumenteret referencemodel til udrulning i de næste butikskæder.
+
+**Teknologier:** SAP S/4HANA, Fiori, SAP Basis
+
+---
+
+### Teknisk arkitekt | Nordisk detailkæde inden for bolig og indretning (Detail)
+**Periode:** Januar 2025 til december 2025
+
+**Forretningsmæssig baggrund:** Kæden stod over for vækst i antallet af butikker i Danmark og nabolandene og havde behov for et stabilt teknisk fundament, der kunne håndtere sæsonspidser uden nedetid i varemodtagelse og lagerstyring.
+
+**Arbejdsopgaver:**
+* Var arkitekt for omlægningen af drifts- og systemlandskabet omkring SAP Basis og SAP S/4HANA.
+* Designede en ny rollebaseret indgang i Fiori til lageransvarlige og indkøbskoordinatorer.
+* Fastlagde retningslinjer for kapacitetsplanlægning, systemkopiering og planlagte opgraderingsvinduer i SAP Basis.
+* Tegnede integrationsmønstre mellem kædens centrallagre og kerneprocesserne i SAP S/4HANA.
+* Ledte arkitekturgennemgange med interne teknikere for at afdække flaskehalse før højsæsonen.
+
+**Resultater:** Kæden gennemførte hele julehandlen uden kritiske driftsafbrydelser, og tiden til at klargøre testmiljøer blev halveret.
+
+**Teknologier:** SAP S/4HANA, Fiori, SAP Basis
+
+---
+
+### Systemarkitekt | Dansk byggemarkedskæde (Detail)
+**Periode:** Januar 2024 til december 2024
+
+**Forretningsmæssig baggrund:** Byggemarkedskæden havde gennem årene opbygget en lang række skræddersyede tilpasninger til rabataftaler for erhvervskunder, hvilket gjorde opgraderinger dyre og langsomme. Målet var at rydde op og etablere en renere udvidelsesmodel.
+
+**Arbejdsopgaver:**
+* Kortlagde eksisterende kundespecifikke udvidelser i ABAP og vurderede hvilke funktioner, der kunne erstattes af standardprocesser i SAP S/4HANA.
+* Designede en ny arkitektur for erhvervsrabatter og ordregodkendelse med Fiori som samlet brugerflade.
+* Fastlagde bindende designprincipper for fremtidige ABAP-udvidelser, så kernen i SAP S/4HANA forblev opgraderingsvenlig.
+* Udarbejdede tekniske specifikationer til udviklingsteamet og kvalitetssikrede deres designskitser før kodning.
+* Afholdt arbejdsgrupper med salgsansvarlige for at forenkle undtagelser i prisaftalerne.
+
+**Resultater:** Andelen af kundetilpassede objekter i ordre- og prisområdet blev reduceret med over en tredjedel, hvilket gjorde den efterfølgende releaseopgradering markant hurtigere at gennemføre.
+
+**Teknologier:** SAP S/4HANA, Fiori, ABAP
+
+---
+
+### Applikationsarkitekt | Skandinavisk detailkoncern inden for dagligvarer (Detail)
+**Periode:** Januar 2023 til december 2023
+
+**Forretningsmæssig baggrund:** Koncernen ønskede at ensarte arbejdsgangene for vareoptælling, svindregistrering og genbestilling på tværs af flere hundrede butikker, hvor medarbejderne tidligere arbejdede i uensartede skærmbilleder.
+
+**Arbejdsopgaver:**
+* Designede applikationsarkitekturen for butiksnære arbejdsgange i Fiori koblet op mod SAP S/4HANA.
+* Fastlagde autorisations- og rollekonceptet i samarbejde med sikkerhedsansvarlige og SAP Basis-specialister.
+* Tegnede datastrømme for daglige salgs- og lagerbevægelser, så natkørsler blev afsluttet før butiksåbning.
+* Specificerede tekniske krav til fejlhåndtering og genkørsel ved midlertidige netværksudfald i butikkerne.
+* Rådgav programledelsen om rækkefølgen for udrulning af moduler på tværs af butiksformater.
+
+**Resultater:** Testkonsulent 241 afleverede en samlet arkitekturpakke, der gjorde det muligt at udrulle ensartede Fiori-arbejdsgange til butikkerne med kortere oplæringstid for nye medarbejdere.
+
+**Teknologier:** SAP S/4HANA, Fiori, SAP Basis
+
+---
+
+### Løsningsarkitekt | Større dansk specialvarekæde (Detail)
+**Periode:** Januar 2022 til december 2022
+
+**Forretningsmæssig baggrund:** Specialvarekæden gennemførte en overgang fra et ældre forretningssystem til SAP S/4HANA for at samle økonomi, indkøb og vareforsyning på én platform.
+
+**Arbejdsopgaver:**
+* Var arkitekt for løsningsdesignet inden for vareforsyning, indkøbsordrer og leverandørstyring i SAP S/4HANA.
+* Designede brugergrænseflader og godkendelsesflows i Fiori til kædens indkøbsafdeling.
+* Specificerede nødvendige udvidelser i ABAP til håndtering af kædens særlige sæsonpakker og sortimentsregler.
+* Tegnede sammenhængen mellem stamdata, varehierarkier og rapporteringsbehov i forretningen.
+* Deltog i accepttest fra et arkitekturperspektiv for at sikre, at løsningen levede op til de fastlagte principper.
+
+**Resultater:** Overgangen til SAP S/4HANA gik i drift til planlagt tid uden stop i vareforsyningen til kædens butikker.
+
+**Teknologier:** SAP S/4HANA, Fiori, ABAP
+
+---
+
+### IT-arkitekt | Regional detail- og varehuskæde (Detail)
+**Periode:** Januar 2021 til december 2021
+
+**Forretningsmæssig baggrund:** Kæden havde udfordringer med ustabile natkørsler og langsomme svartider i varehusenes baglokalesystemer og ønskede en struktureret gennemgang og et nyt teknisk målbillede.
+
+**Arbejdsopgaver:**
+* Analyserede arkitekturen i det eksisterende driftsmiljø og kortlagde flaskehalse i SAP Basis.
+* Fastlagde arkitekturkrav til oprydning i gamle udvidelser og rapporter designet i ABAP.
+* Tegnede et opdateret drifts- og transportlandskab i SAP Basis med klar adskillelse mellem test og produktion.
+* Specificerede principper for overvågning af natlige batchkørsler og planlagt vedligeholdelse.
+
+**Resultater:** Antallet af fejlende natkørsler faldt mærkbart inden for seks måneder, og varehusene oplevede stabil svartid i myldretiden.
+
+**Teknologier:** SAP Basis, ABAP
+
+---
+
+## Uddannelse, kurser og metodecertificeringer
+
+* **Cand.merc.(it)**, erhvervsøkonomi og virksomhedskommunikation med speciale i it-arkitektur (2015 til 2020)
+* **TOGAF Certified**, metodecertificering i enterprisearkitektur
+* **ITIL Foundation**, certificering i it-serviceledelse og driftsprocesser
+* **SAFe**, kursus i skaleret agil arkitektur og tværgående planlægning
+
+---
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål, flydende i skrift og tale
+* **Engelsk:** Forhandlingsniveau, sikker i teknisk dokumentation, workshops og internationale møder
+* **Sikkerhedsgodkendelse:** Indehaver af gyldig sikkerhedsgodkendelse

@@ -1,10 +1,54 @@
 Testkonsulent 162
-konsulent162@example.com | +45 00 00 01 62 | Testvej 162, 0000 Testby
+Senior softwareudvikler | Offentlig sektor og detailhandel
 
-Testkonsulent 162 er softwareudvikler med femten års sammenhængende erfaring fra den offentlige sektor, fra 2011 til 2026, kombineret med tre års udviklingsopgaver i detailbranchen i perioden 2023 til 2026. Gennem hele karrieren har fokus ligget på at kode, vedligeholde og fejlrette driftstunge applikationer tæt på sagsbehandlere, forretningsejere og driftsteams.
+Kontakt: konsulent162@example.com | Telefon: +45 00 00 01 62 | Adresse: Testvej 162, 0000 Testby
+Sprog: Dansk og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-I den offentlige sektor har udviklingsarbejdet spændt bredt over både borgerrettede løsninger og interne forvaltningssystemer. Testkonsulent 162 har programmeret i Python i alle femten år siden 2011, blandt andet til databehandling, regelmotorer og integrationer mellem myndigheder. Fra 2012 til 2026, svarende til fjorten års praksis, har vedkommende udviklet databaselag, optimeret forespørgsler og fejlrettet datamodeller i MySQL. Derudover har konsulenten skrevet og vedligeholdt forretningslogik i .NET gennem tolv år fra 2014 til 2026 samt programmeret fagsystemer i Java i elleve år fra 2015 til 2026.
+Profil og arbejdsform
+Med 18 års samlet erfaring som aktivt kodende udvikler kombinerer Testkonsulent 162 en lang, dyb forankring i komplekse offentlige fagsystemer med tre års nyere erfaring fra den kommercielle detailbranche. Hovedvægten i karrieren ligger på 15 år som udvikler i den offentlige sektor, hvor det daglige arbejde har omfattet 15 år med Python, 14 år med MySQL, 12 år med .NET og 11 år med Java. De seneste tre år har Testkonsulent 162 arbejdet som udvikler i detailbranchen, herunder det seneste år med konkret kodning og tilpasning omkring SIEM.
 
-Sideløbende har konsulenten løst udviklingsopgaver i detailhandlen gennem tre år fra 2023 til 2026. Her har arbejdet bestået i at vedligeholde kasse- og ordrekomponenter samt i det seneste år, fra 2025 til 2026, at kode logopsamling, hændelsesregler og tilpasninger til virksomhedens SIEM-opsætning. Det praktiske samarbejde er sket i tværfaglige teams med Scrum, agil leverance og faste gennemgange af kodekvalitet og dokumentation efter ITIL.
+Som samarbejdspartner er Testkonsulent 162 pragmatisk, tydelig og jordnær. Fokus ligger på at skrive læsbar, vedligeholdelsesvenlig kode, som næste udvikler kan overtage uden gætterier. Når kravene fra forretningen er uklare eller ændrer sig undervejs, stiller Testkonsulent 162 de opklarende spørgsmål tidligt, bryder opgaverne ned i overskuelige leverancer og viser fungerende delløsninger frem, så fejlfortolkninger fanges før produktionssætning. I pressede perioder, for eksempel op til lovbundne idriftsættelser i staten eller julehandel i detailbranchen, bevarer han roen, prioriterer benhårdt sammen med teamet og holder fast i ordentlig test og fejlretning frem for hurtige lappeløsninger.
 
-Konsulenten har deltaget i løbende kurser inden for testdrevet udvikling og agil teamledelse. Arbejdssprog er både dansk og engelsk på forhandlingsniveau. Ikke sikkerhedsgodkendt.
+Kommunikationen foregår ubesværet på både dansk og engelsk, både over for sagsbehandlere, produktejere, sikkerhedsansvarlige og tekniske kolleger. Testkonsulent 162 trives bedst i udviklingsnære roller, hvor hovedparten af arbejdstiden går med at programmere, fejlrette, forbedre ydeevne og hjælpe kolleger gennem kodegennemgange og parprogrammering.
+
+Erfaringshistorik
+
+Nordisk detailhandelskæde (detail)
+Seniorudvikler, fra december 2025 til december 2026 (1 år)
+Kæden oplevede stigende krav til sporing af sikkerhedshændelser på tværs af butiksnet, centrallager og kundevendte løsninger og ønskede en mere præcis og automatiseret håndtering i sin overvågningsplatform. Testkonsulent 162 indgik som udvikler i sikkerheds- og driftsteamet med hovedansvar for at kode og vedligeholde tilpasninger i virksomhedens SIEM. I det daglige skrev han logindsamlingsmoduler og normaliseringsregler til SIEM, programmerede korrelationsregler til opdagelse af uregelmæssige login- og transaktionsmønstre, fejlrettede støjende alarmer samt vedligeholdt eksisterende regelpakker ved systemopdateringer. Derudover udviklede han automatiserede testforløb, der efterprøvede nye SIEM-regler mod historiske hændelsesdata, før de blev aktiveret i produktion, og dokumenterede opsætning og kodestruktur for driftskollegerne. Indsatsen sænkede mængden af falske alarmer markant og gav sikkerhedsteamet langt hurtigere reaktionstid på reelle hændelser. Teknologier i projektet: SIEM.
+
+Landsdækkende dansk detailkoncern (detail)
+Seniorudvikler, fra januar 2024 til november 2025 (2 år)
+Koncernen drev flere hundrede fysiske butikker og en voksende onlinehandel og havde behov for at samle og forenkle interne applikationer til prisberegning, kampagnestyring og lageropdatering. Testkonsulent 162 arbejdede i to år som udvikler i koncernens centrale handelsteam. Hverdagen bestod i at programmere nye forretningsmoduler til vareoprettelse og kampagnerabatter, fejlrette datatab i natlige synkroniseringer mellem centrallager og butikskasser, vedligeholde centrale integrationskomponenter til leverandørbestillinger samt skrive gentagelige integrationstests. Han samarbejdede tæt med indkøbere og butiksansvarlige om at afdække særregler for sæsonvarer og restpartier og indførte mere strukturerede kodegennemgange i teamet. Ved projektets afslutning kørte pris- og lageropdateringerne stabilt gennem to travle højsæsoner, og hele kodebasen blev overdraget til koncernens interne udviklere med opdaterede driftsmanualer.
+
+Statslig styrelse (offentlig)
+Seniorudvikler, i tre år fra januar 2021 til december 2023
+Styrelsen gennemførte en omfattende udbygning af sine digitale selvbetjenings- og sagsbehandlingsløsninger til borgere og virksomheder med skærpede krav til datakvalitet, tilgængelighed og sporbarhed. Testkonsulent 162 sad som kerneudvikler på tværs af flere leveranceteams og arbejdede dagligt med Java, .NET, Python og MySQL. Han udviklede nye sagsbehandlingskomponenter og forretningsregler i Java og .NET, skrev datakonverterings- og valideringsprogrammer i Python til indlæsning fra tilstødende registre, samt vedligeholdt og optimerede store databasetabeller og udtræk i MySQL. En væsentlig del af opgaven bestod desuden i at fejlrette komplekse sager fra produktion, nedbringe svartider på tunge sagsoversigter og deltage i teknisk afklaring med styrelsens fagspecialister. Systemet blev idriftsat i etaper uden afbrydelser for sagsbehandlerne, og de tekniske forbedringer halverede behandlingstiden på en række faste batchkørsler. Teknologier i projektet: Java, .NET, Python, MySQL.
+
+Kommunalt it-fællesskab (offentlig)
+Systemudvikler, fra januar 2018 til december 2020 (3 år)
+Et større fællesskab af danske kommuner udviklede fælles løsninger til borgerservice, tilskudsadministration og udveksling af oplysninger mellem forvaltninger. Testkonsulent 162 programmerede og vedligeholdt gennem tre år centrale komponenter på tværs af platformen. Han kodede integrationsmoduler i både .NET og Java, som udvekslede sagsdata mellem kommunale fagsystemer, skrev automatiserede kontrol- og oprydningsscripts i Python til sikring af datakvalitet samt byggede og tunede datastrukturer og forespørgsler i MySQL. Derudover stod han for fejlretning under store udrulningsbølger, hvor flere kommuner blev koblet på samtidig, og hjalp nyansatte udviklere ind i kodebasen. Resultatet var en stabil fællesplatform, som blev taget i brug i over tyve kommuner med høj oppetid og færre manuelle fejlsager. Teknologier i projektet: Java, .NET, Python, MySQL.
+
+Regional sundheds- og forvaltningsmyndighed (offentlig)
+Systemudvikler, fra januar 2015 til december 2017 (3 år)
+Myndigheden skulle konsolidere en række ældre indberetnings- og administrationsløsninger, som var blevet vanskelige at vedligeholde og langsomme i daglig drift. I dette treårige forløb udviklede Testkonsulent 162 nye kernekomponenter i Java og .NET, skrev migreringsprogrammer i Python til sikker overførsel af historiske journal- og forvaltningsdata samt vedligeholdt produktionsdatabaser i MySQL. Han fejlrettede løbende eksisterende systemer, mens brugerne gradvist overgik til den nye platform, optimerede databaseindeks for at afhjælpe flaskehalse i spidsbelastningstimerne og skrev enhedstests for alle kritiske beregningsregler. Overgangen forløb planmæssigt med fuld datakonsistens, og den samlede vedligeholdelsesbyrde faldt mærkbart efter udfasningen af de gamle moduler. Teknologier i projektet: Java, .NET, Python, MySQL.
+
+Offentlig uddannelses- og forskningsinstitution (offentlig)
+Udvikler, fra januar 2012 til december 2014 (3 år)
+Institutionen havde brug for at udvide sine administrative fagsystemer til håndtering af tilmeldinger, bevillingssager og årlig nøgletalsrapportering. Fra starten af 2012 programmerede Testkonsulent 162 administrationsmoduler i .NET og vedligeholdt underliggende databaser i MySQL samt rapport- og dataværktøjer i Python. Fra begyndelsen af 2013 indtrådte han tillige i et nyoprettet udviklingsspor i Java, hvor han udviklede nye servicemoduler til deling af data med eksterne samarbejdspartnere. I hverdagen omfattede arbejdet både nyudvikling, fejlretning, testautomatisering og tæt dialog med administrative sagsbehandlere om ændringsønsker. Løsningerne blev sat i drift før de store optagelses- og bevillingsrunder og kørte stabilt i hele perioden. Teknologier i projektet: .NET, Java (fra 2013), Python, MySQL.
+
+Statslig forvaltningsenhed (offentlig)
+Udvikler, fra januar 2009 til december 2011 (3 år)
+Enheden gennemførte en digitalisering af tidligere manuelle indberetningsskemaer og datakontroller fra kommuner og erhvervsdrivende. Testkonsulent 162 begyndte i 2009 med at skrive datavaliderings- og konverteringsprogrammer i Python, der opsamlede, rensede og kontrollerede indsendte filer. Fra begyndelsen af 2010 overtog han desuden udvikling og vedligeholdelse af datamodeller, tabeller og udtræk i MySQL, så sagsbehandlere hurtigt kunne søge i indberetningerne og danne kontroloversigter. Han rettede fejl i produktionskørsler, skrev klare bruger- og driftsvejledninger og deltog aktivt i teamets overgang til mere iterative arbejdsgange. Indsatsen skabte et solidt datagrundlag og nedbragte sagsbehandlingstiden ved årlige indberetningsfrister. Teknologier i projektet: Python, MySQL (fra 2010).
+
+Uddannelse, kurser og certificeringer
+Kandidatgrad i datalogi, dansk universitet, afsluttet 2008.
+Certificeret i Scrum og agil leverance, 2019.
+Kursus i ITIL grundlæggende driftsprocesser og ændringshåndtering, 2017.
+Efteruddannelse i sikker kodepraksis og hændelsesanalyse, 2025.
+
+Sprog og sikkerhedsgodkendelse
+Dansk: Modersmål, flydende i skrift og tale.
+Engelsk: Flydende i skrift og tale, rutineret i samarbejde med internationale teams og teknisk dokumentation.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

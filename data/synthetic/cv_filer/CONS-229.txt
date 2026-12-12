@@ -1,20 +1,46 @@
 Testkonsulent 229
-konsulent229@example.com | +45 00 00 02 29 | Testvej 229, 0000 Testby
+Mail: konsulent229@example.com
+Telefon: +45 00 00 02 29
+Adresse: Testvej 229, 0000 Testby
+Aktiv freelancer | Ikke sikkerhedsgodkendt | Sprog: Dansk og engelsk
 
-KORT INTRODUKTION
-Testkonsulent 229 er projektleder i energisektoren med to års målrettet erfaring fra 2024 til 2026. Fokus ligger på stram fremdriftsopfølgning, klar kommunikation med forretningsejere og sikker levering af både ERP-nære og datadrevne initiativer.
+Lidt om mig og hvordan jeg arbejder
 
-HVAD JEG BIDRAGER MED
-* Tydelig styring af tidsplaner, afhængigheder og budgetter i tværfaglige teams
-* Koordinering mellem drift, forretning og eksterne konsulenter
-* Erfaring med både Scrum, Kanban og klassisk milepælsstyring
+Jeg hedder Testkonsulent 229 og har i de seneste to år arbejdet som it-projektleder i energisektoren. Jeg kommer ikke med tyve års tung ledelsestitel, men jeg kommer med struktur, høj energi og en praktisk tilgang til at få projekter sikkert i mål. Energibranchen tiltaler mig, fordi it-systemerne direkte påvirker afregning, drift og forsyningssikkerhed i hverdagen, og fordi der sjældent er plads til halve løsninger.
 
-UDVALGTE OPGAVER I ENERGISEKTOREN
-Forretningsplatform og drift, projektleder (2024 til 2026, to år)
-Ledte og koordinerede gennem to år et forløb hos en dansk energivirksomhed, hvor nye processer blev samlet på SAP S/4HANA. Testkonsulent 229 havde det overordnede projekt- og koordineringsansvar for leverancer på tværs af SAP S/4HANA, SAP Basis og Fiori, herunder styring af tidsplan, brugertests, ændringsanmodninger og løbende afrapportering til styregruppen.
+Når jeg træder ind i et projekt, starter jeg altid med at skabe et simpelt og ærligt overblik over tidsplan, risici og hvem der har ansvaret for hvad. Jeg er god til at tale med både teknikere, driftsfolk og forretningsledere uden at gemme mig bag projektlingo. Hvis noget er uklart eller ved at skride, siger jeg det højt i stedet for at lade problemet vokse i stilhed. I travle faser op mod en idriftsættelse holder jeg hovedet koldt, følger tæt op på de enkelte leverancer og sørger for, at alle kender dagens vigtigste prioriteter. Jeg arbejder ubesværet på både dansk og engelsk, hvilket ofte er en fordel, når der sidder eksterne leverandører eller internationale specialister med ved bordet.
 
-Analyse- og automatiseringsinitiativ, projektleder (2025 til 2026, et år)
-Stod sideløbende i et år i spidsen for et mindre forretningsprojekt i energisektoren baseret på Python. Styrede scopet, prioriterede leverancer sammen med produktejeren og sikrede overdragelse til den modtagende afdeling.
+Hvad jeg har lavet af projekter (2025 til december 2026)
 
-FORMELLE OPLYSNINGER
-Bachelor i erhvervsøkonomi og IT samt certificering i PRINCE2 Foundation. Arbejder ubesværet på dansk og engelsk i både skrift og tale. Ikke sikkerhedsgodkendt.
+Regionalt energiselskab (energi) : It-projektleder
+Periode: Fra januar 2026 til december 2026 (et år)
+
+Et regionalt energiselskab var i gang med en større opgradering af sine kerneforretningssystemer for at samle økonomi, anlægsstyring og kundeafregning på en nyere platform og samtidig stramme op på datakvaliteten før skiftet.
+
+I dette forløb ledte jeg den daglige fremdrift for et blandet team på ni personer bestående af forretningsrepræsentanter, interne driftsspecialister og eksterne konsulenter. Jeg styrede tidsplan, milepæle og leverandørleverancer omkring overgangen til SAP S/4HANA og koordinerede den tekniske driftsforberedelse i SAP Basis med den faste driftsafdeling. Samtidig var jeg ansvarlig for at planlægge brugerinddragelse og test af nye sagsbehandlerflader i Fiori, så medarbejderne i kundeservice kunne tage løsningen i brug uden længere oplæring. En central del af året handlede også om datakontrol og afstemning af konverterede kundedata, hvor jeg koordinerede leverancerne fra datateamet, som kørte automatiserede kontroller og udtræk med Python. Jeg holdt ugentlige statusmøder med styregruppen, fulgte op på budgettet og sikrede, at fejl fra testrunderne blev prioriteret og lukket før produktionssætning.
+
+Resultatet blev en stabil produktionssætning i efteråret 2026 uden afbrydelse af den løbende afregning, efterfulgt af en måneds tæt opfølgning og fuld overdragelse til drift.
+
+Dansk forsynings- og energikoncern (energi) : Projektleder
+Periode: Andet halvår 2025 (juli 2025 til december 2025)
+
+Koncernen havde netop afsluttet en første del af sin systemfornyelse, men oplevede flaskehalse i hverdagen mellem teknisk drift, leverandør og kundeservice. Der var brug for en projektleder, der kunne skabe ro og få lukket de sidste udeståender.
+
+Her var Testkonsulent 229 ansvarlig for stabiliserings- og idriftsættelsesfasen. Jeg ledte daglige koordineringsmøder mellem forretning og teknik, styrede prioriteringen af rettelser i SAP S/4HANA og koordinerede opdateringer, fejlretninger og driftsrutiner omkring SAP Basis sammen med leverandørens teknikere. Derudover styrede jeg en fokuseret tilpasningsrunde for brugergrænsefladerne i Fiori, hvor vi fik rettet de mest tidskrævende arbejdsgange for sagsbehandlerne. Jeg udarbejdede en klar overdragelsesplan, fulgte op på åbne sager og sikrede, at alle aftalte servicemål var opfyldt, før projektorganisationen blev nedlagt.
+
+Ved årets udgang var sagskøen nedbragt til normalt niveau, driften kørte stabilt efter faste procedurer, og forretningen godkendte den endelige projektafslutning.
+
+Landsdækkende energiselskab (energi) : Projektleder
+Periode: Første halvår 2025 (januar 2025 til juni 2025)
+
+Energiselskabet skulle forberede sit kommende skifte fra ældre forretningssystemer og havde brug for en samlet plan, realistiske estimater og klar rollefordeling, før selve implementeringskontrakten blev sat i gang.
+
+Jeg ledte forprojektet og koordinerede workshops med økonomi, kundeservice og it-drift for at få afdækket krav og afhængigheder. Jeg var ansvarlig for at sammensætte hovedtidsplan, risikovurdering og leveranceplan for den kommende implementering på SAP S/4HANA. Sammen med driftsledelsen koordinerede jeg kravene til den fremtidige driftsmodel i SAP Basis, og jeg styrede afklaringen af brugerbehov og arbejdsgange, som skulle understøttes i Fiori. Undervejs stod jeg for leverandørdialog, referater og beslutningsoplæg til it-ledelsen.
+
+Forprojektet leverede et gennemarbejdet beslutningsgrundlag til tiden, så ledelsen kunne godkende budgettet og starte hovedprojektet uden forsinkelser.
+
+Baggrund, uddannelse og praktiske oplysninger
+
+Uddannet cand.merc. i projektledelse og forretningsudvikling i 2024. Under studiet havde jeg studiejob med planlægning og forretningsanalyse i en dansk energivirksomhed, hvilket gav mig kendskab til branchens regulering og forsyningsprocesser allerede inden min første projektlederrolle.
+
+Jeg har taget PRINCE2 Foundation samt kursus i Scrum og agil projektledelse. Jeg taler og skriver dansk på modersmålsniveau og engelsk på flydende forretningsniveau. Jeg er ikke sikkerhedsgodkendt.

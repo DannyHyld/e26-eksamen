@@ -1,22 +1,170 @@
-Testkonsulent 198
-E-mail: konsulent198@example.com
-Telefon: +45 00 00 01 98
-Adresse: Testvej 198, 0000 Testby
+# CV: Testkonsulent 198
 
-KARRIEREFORLØB I ENERGISEKTOREN
-Testkonsulent 198 er en erfaren it-projektleder med tolv års sammenhængende ledelseserfaring i energisektoren fra 2014 til 2026. Konsulenten har haft det overordnede ansvar for tidsplan, økonomi, leverandørstyring og forankring i forretningen på både store infrastrukturprogrammer og nyere datainitiativer.
+**Navn:** Testkonsulent 198
+**Mail:** konsulent198@example.com
+**Telefon:** +45 00 00 01 98
+**Adresse:** Testvej 198, 0000 Testby
 
-UDVALGTE PROJEKTER (SENESTE FØRST)
+**Nøgleoplysninger**
+* **Erfaring:** 12 års erfaring som projekt- og programleder i energisektoren (2014 til 2026)
+* **Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-Projektleder, koncernfælles rapporterings- og dataprogram (2021 til 2026)
-Ledte i fem år etablering og udvidelse af et datatransformationsspor baseret på dbt. Fra 2023 til 2026 styrede konsulenten desuden et treårigt datakonsolideringsspor omkring SQL, og fra 2024 til 2026 var Testkonsulent 198 ansvarlig for to års udrulning af nye ledelses- og driftsrapporter i Power BI til handel, produktion og økonomi. Arbejdet bestod udelukkende i projektledelse, budgetansvar, risikostyring og styregrupperapportering.
+---
 
-Projektleder, kunde- og driftsmodernisering i energiselskab (2014 til 2021)
-Styrede gennem syv år en række tværgående forretnings- og it-projekter omkring kundeservice, afregningsprocesser og leverandørskift i energibranchen. Koordinerede interne fagspecialister, indkøb og eksterne konsulenthuse gennem faste faseovergange.
+## Personlig og faglig profil
 
-LEDELSESMETODER
-PRINCE2 Practitioner, SAFe-certificering, ITIL Foundation og en kandidatgrad i erhvervsøkonomi.
+Testkonsulent 198 er en erfaren IT-projektleder med 12 års sammenhængende erfaring fra energisektoren, spændende over elproduktion, netselskaber, fjernvarme, energihandel og kommunal forsyning. Gennem årene har konsulenten ledet både forretningsnære dataplatformsprojekter, regulatoriske forandringsprogrammer, fusioner og komplekse drifts- og udrulningsprojekter i samfundskritisk infrastruktur.
 
-FORMELLE OPLYSNINGER
-Sprog: Dansk og engelsk på forhandlingsniveau.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+I samarbejdet er Testkonsulent 198 kendetegnet ved rolig autoritet, grundig forberedelse og en klar tone uden omsvøb. Konsulenten begår sig ubesværet mellem direktions- og styregruppemøder på den ene side og tekniske specialister, forretningsanalytikere og driftsansvarlige på den anden. Når rammebetingelser ændrer sig fra myndigheder eller energimarkeder, formår konsulenten at holde fokus på forretningsværdien, skære uklare krav til og sikre reelt ejerskab hos linjeorganisationen. En særlig styrke er evnen til at skabe fremdrift i projekter med mange eksterne leverandører, stramme tidsfrister og høje krav til forsyningssikkerhed og dokumentation.
+
+---
+
+## Kerneområder, teknologier og metode
+
+* **Projekt- og programledelse (12 år, energi):** Styregrupperapportering, budget- og kontraktstyring, leverandørstyring, risikostyring, gevinstrealisering og forandringsledelse i kritisk infrastruktur.
+* **Ledelse af data- og rapporteringsprojekter:** dbt (5 år), SQL (3 år), Power BI (2 år).
+* **Metoder og rammeværker:** PRINCE2, SAFe, Scrum og ITIL.
+
+---
+
+## Kronologisk projekt- og ansættelseshistorik
+
+### Større nordisk energiselskab
+**Periode:** Siden december 2024 til december 2026 (2 år)
+**Branche:** Energi
+**Rolle:** Program- og IT-projektleder
+
+**Baggrund:** Energiselskabet ønskede at samle ledelsesrapportering og driftsopfølgning på tværs af elproduktion og energihandel i én fælles, dokumenteret løsning, da lokale regneark og uensartede definitioner skabte tvivl om koncernens nøgletal.
+
+**Ansvar og opgaver:**
+* Ledte programmet fra foranalyse og business case til fuld udrulning på tværs af fire forretningsenheder i Danmark og Norden.
+* Havde det samlede budgetansvar samt ansvaret for månedlig styregrupperapportering til koncernens økonomi- og IT-direktion.
+* Styrede leveranceplan og afhængigheder for dataingeniører og forretningsanalytikere, der opbyggede fælles datatransformationer i dbt og ledelsesrapporter i Power BI.
+* Koordinerede fastlæggelsen af fælles nøgletalsdefinitioner med økonomi, produktion og handel for at fjerne uoverensstemmelser mellem afdelingerne.
+* Etablerede faste godkendelses- og testprocesser før idriftsættelse af nye rapporter og datamodeller.
+* Planlagde og gennemførte udrulnings- og træningsforløb for analytikere og afdelingsledere.
+
+**Resultat og overdragelse:** Koncernen fik én fælles sandhed for produktions- og handelsnøgletal med betydeligt kortere klargøringstid ved månedsafslutning. Løsningen og driftsmodellen er overdraget til et fast internt forvaltningsteam.
+**Teknologier i projektet:** dbt, Power BI.
+
+---
+
+### Regionalt forsynings- og netselskab
+**Periode:** I to år fra december 2022 til december 2024
+**Branche:** Energi
+**Rolle:** Senior IT-projektleder
+
+**Baggrund:** Som følge af vækst i decentral elproduktion og skærpede krav til måledata skulle netselskabet modernisere sit afregnings- og datagrundlag for at sikre hurtigere fejlfinding og højere datakvalitet.
+
+**Ansvar og opgaver:**
+* Var ansvarlig for planlægning, økonomistyring og leveranceopfølgning på moderniseringen af måledataplatformen.
+* Ledte et tværfagligt team af eksterne konsulenter og interne data- og driftsspecialister med fokus på datamodellering i dbt og kvalitetssikring af dataudtræk i SQL.
+* Koordinerede samarbejdet mellem afregningsafdelingen, netplanlægning og eksterne systemleverandører om datakontrakter og tidsfrister.
+* Håndterede løbende risici knyttet til datamigrering, historiske korrektioner og parallelkørsel mod eksisterende afregningsrutiner.
+* Stod for løbende forventningsafstemning med styregruppen og sikrede rettidige beslutninger ved scopeændringer.
+
+**Resultat og overdragelse:** Den moderniserede platform blev sat i stabil drift inden for den aftalte tidsramme og reducerede antallet af manuelle efterreguleringer markant. Dokumentation og driftsansvar blev overdraget til den interne dataorganisation.
+**Teknologier i projektet:** dbt, SQL.
+
+---
+
+### Dansk vind- og vedvarende energiproducent
+**Periode:** Fra december 2021 til december 2022 (1 år)
+**Branche:** Energi
+**Rolle:** IT-projektleder
+
+**Baggrund:** Energiproducenten havde brug for en mere struktureret behandling af drifts- og vedligeholdelsesdata fra sine vindmølleparker for at kunne planlægge servicebesøg bedre og sammenligne performance på tværs af anlæg.
+
+**Ansvar og opgaver:**
+* Ledte projektet fra opstart og leverandørvalg til første produktionssatte dataplatform.
+* Styrede arbejdet med kravindsamling hos driftsingeniører og planlæggere og omsatte behovene til en prioriteret leveranceplan i Scrum.
+* Koordinerede udviklingsteamets opbygning af datatransformationer i dbt og underliggende datamodeller og opslag i SQL.
+* Havde ansvar for tidsplan, milepælsopfølgning, budgetkontrol og håndtering af eksterne konsulentkontrakter.
+* Planlagde brugertest og sikrede, at driftsafdelingen kunne validere nøgletal direkte mod faktiske anlægsdata før godkendelse.
+
+**Resultat og overdragelse:** Driftsorganisationen fik et ensartet datagrundlag til planlægning af forebyggende vedligehold, og projektet blev afsluttet under budget med fuld overdragelse til interne ressourcer.
+**Teknologier i projektet:** dbt, SQL.
+
+---
+
+### Landsdækkende fjernvarme- og forsyningskoncern
+**Periode:** Fra december 2019 til december 2021 (2 år)
+**Branche:** Energi
+**Rolle:** IT-projektleder
+
+**Baggrund:** Koncernen skulle gennemføre en større omlægning af sine tarifmodeller, kundeforsyningsprocesser og interne arbejdsgange på tværs af flere forsyningsområder som led i ny regulering og et ønske om bedre selvbetjening.
+
+**Ansvar og opgaver:**
+* Var ansvarlig for den samlede projektstyring på tværs af forretning, kundeservice, økonomi og tre eksterne systemleverandører.
+* Ledte arbejdsgrupper for procesharmonisering og sikrede, at lokale særregler blev reduceret til et fælles sæt forretningsgange.
+* Styrede kontraktuelle milepæle, ændringsanmodninger og bodsbestemmelser over for hovedleverandøren.
+* Koordinerede omfattende brugeraccepttest, datakvalitetsgennemgang og beredskabsplaner for kundeservice op til overgangen.
+* Rapporterede direkte til direktionen om fremdrift, budgetafvigelser og organisatorisk parathed.
+
+**Resultat og overdragelse:** De nye tarifmodeller og kundeprocesser blev sat i drift ved årsskiftet uden forsinkelser i faktureringen. Organisationen overtog løsningen med opdaterede procesbeskrivelser og en etableret forvaltningsmodel.
+**Fokusområder:** Forretningsprocesser, leverandørstyring og organisatorisk implementering.
+
+---
+
+### Kommunalt forsyningsselskab inden for varme og el
+**Periode:** Fra december 2017 til december 2019 (2 år)
+**Branche:** Energi
+**Rolle:** Projektleder
+
+**Baggrund:** Efter en fusion mellem to lokale forsyningsselskaber skulle kundeservice, afregning, driftsplanlægning og leverandøraftaler samles på én fælles struktur for at skabe stordriftsfordele og ensartet kundebetjening.
+
+**Ansvar og opgaver:**
+* Ledte integrations- og overgangsprojektet i tæt samarbejde med den nye fælles ledelse og medarbejderrepræsentanter.
+* Koordinerede opsigelse, genforhandling og overdragelse af eksterne drifts- og servicekontrakter.
+* Styrede tidsplaner og afhængigheder mellem afvikling af gamle forretningsgange og indførelse af fælles kundehåndtering.
+* Havde ansvar for projektbudgettet, risikohåndtering og løbende kommunikation til organisationen gennem hele fusionsforløbet.
+* Planlagde opkvalificering af medarbejdere og støttede afdelingsledere i den første driftsperiode efter sammenlægningen.
+
+**Resultat og overdragelse:** Fusionens system- og processammenlægning blev gennemført til tiden og gav fra første driftsår de planlagte administrative besparelser.
+**Fokusområder:** Fusionsintegration, kontraktstyring og forandringsledelse.
+
+---
+
+### Dansk energihandelsvirksomhed
+**Periode:** Fra december 2016 til december 2017 (1 år)
+**Branche:** Energi
+**Rolle:** Projektleder
+
+**Baggrund:** Nye markedskrav på det europæiske engrosmarked for el og gas krævede hurtige ændringer i virksomhedens handelsprocesser, kontrolgange og daglige indberetninger.
+
+**Ansvar og opgaver:**
+* Var ansvarlig for at lede implementeringsprojektet op mod en ufravigelig regulatorisk skæringsdato.
+* Koordinerede kravspecifikation og test mellem handelsafdelingen, compliance, afregning og eksterne leverandører.
+* Styrede ugentlige fremdriftsmøder, afhængighedslister og eskaleringsveje ved forsinkelser i eksterne testmiljøer.
+* Sikrede dokumenterede kontrolprocedurer og fuld sporbarhed til brug for intern og ekstern revision.
+
+**Resultat og overdragelse:** Virksomheden opfyldte samtlige nye indberetningskrav ved ikrafttrædelsen uden sanktioner eller driftsafbrydelser.
+**Fokusområder:** Regulatorisk implementering, teststyring og complianceprocesser.
+
+---
+
+### Regionalt energiselskab
+**Periode:** Fra december 2014 til december 2016 (2 år)
+**Branche:** Energi
+**Rolle:** Delprojektleder og projektleder
+
+**Baggrund:** Energiselskabet gennemførte en storstilet udrulning af fjernaflæste elmålere hos private og erhvervskunder, hvilket stillede høje krav til logistik, kundekommunikation og koordinering mellem marken og kundeservice.
+
+**Ansvar og opgaver:**
+* Ledte delprojektet for sammenhængen mellem feltinstallationer, kundevarsling og opfølgning på fejlmeldinger.
+* Koordinerede ugentlige udrulningsplaner med installationspartnere, lager og intern kundeservice.
+* Styrede opfølgning på kvalitet, gennemførelsesrater og håndtering af særlige erhvervsinstallationer.
+* Udarbejdede faste statusrapporter til programledelsen med fokus på fremdrift, flaskehalse og kundetilfredshed.
+
+**Resultat og overdragelse:** Udrulningsetapen blev gennemført over målsætningen for fremdrift og med lav fejlrate ved idriftsættelse, og driftsrutinerne blev overdraget til den faste målerafdeling.
+**Fokusområder:** Feltudrulning, leverandørkoordinering og driftsforankring.
+
+---
+
+## Uddannelse, certificeringer og sikkerhedsgodkendelse
+
+* **Uddannelse:** Civilingeniør i energisystemer og projektledelse, Dansk teknisk universitet, afsluttet 2014.
+* **Certificeringer:** PRINCE2 Practitioner (2016), ITIL Foundation (2017), Scrum Master (2019), SAFe Agilist (2022).
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale).
+* **Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse.

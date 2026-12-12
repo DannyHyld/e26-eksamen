@@ -6,6 +6,7 @@ så KandidatMatch aldrig ser hele konsulentprofilen (rapportens afsnit 3.4).
 
 from dataclasses import dataclass
 from enum import Enum
+from uuid import UUID
 
 from domain.katalog.value_objects import AnonymiseretProfil
 
@@ -96,3 +97,11 @@ class MatchResultat:
 
     profil: AnonymiseretProfil
     match_score: MatchScore
+
+
+@dataclass(frozen=True)
+class VurderetKandidat:
+    """Trin 2's valg: en kandidat fra ML-modellens forudvalg og en kort begrundelse."""
+
+    konsulent_id: UUID
+    begrundelse: str

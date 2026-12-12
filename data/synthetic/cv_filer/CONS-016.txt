@@ -1,18 +1,171 @@
-Testkonsulent 016
-Testvej 16, 0000 Testby | +45 00 00 00 16 | konsulent016@example.com
+CURRICULUM VITAE
 
-Resume
-Projektleder med femten års erfaring fra energisektoren (2011 til 2026). Testkonsulent 016 har gennem en lang række dataprojekter og forretningsinitiativer stået for sikker styring af tid, økonomi, risici og interessenter.
+Navn: Testkonsulent 016
+Mail: konsulent016@example.com
+Telefon: +45 00 00 00 16
+Adresse: Testvej 16, 0000 Testby
+Status: Aktiv og tilgængelig for nye opgaver
+Sprog: Dansk (modersmål, flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Udvalgte projekter som projektleder i energisektoren
-* Ledelsesrapportering og forretningsindsigt (2022 til 2026): I fire år ledte og koordinerede Testkonsulent 016 et hold af specialister, der leverede nye styringsrapporter på Power BI. Konsulenten havde det fulde budgetansvar, styrede milepæle og sikrede forankring hos forretningens chefer.
-* Konsolidering af forbrugsdata (2021 til 2025): Gennem fire år var konsulenten ansvarlig for fremdrift, leverandørstyring og kravprioritering i et dataprojekt baseret på SQL. Fokus lå på styregrupperapportering, testkoordinering og rettidig overdragelse til drift.
-* Automatisering af prognosemodeller (2020 til 2023): I tre år styrede konsulenten et tværfagligt projekt, hvor udviklingsteamet byggede beregningsværktøjer i Python. Rollen omfattede planlægning, risikostyring og daglig koordinering mellem analytikere og forretning.
-* Tidligere projektledelse (2011 til 2020): Ledte en række it- og forretningsprojekter inden for kundeservice og drift i energibranchen.
+PROFIL
 
-Certificeringer og kurser
-Cand.merc. i organisation. Certificeret i PRINCE2, SAFe og ITIL.
+Testkonsulent 016 er en erfaren projektleder med 15 års sammenhængende erfaring fra energisektoren, hvor hovedvægten har ligget på it-understøttede forretningsprojekter, dataplatforme, afregning, netdrift og ledelsesrapportering. Gennem de seneste fire år har arbejdet især drejet sig om datadrevne leverancer med SQL og Power BI, og gennem de seneste tre år også om projekter, hvor Python indgår som central del af databehandling og prognosemodeller.
 
-Øvrige oplysninger
-Sprog: Dansk i skrift og tale.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+I samarbejdet med både forretning og tekniske specialister arbejder Testkonsulent 016 roligt, direkte og uden unødigt bureaukrati. Fokus ligger på at omsætte uklare ønsker fra driftsledere, økonomiafdelinger og handelsenheder til en konkret leveranceplan med klare prioriteter, realistiske estimater og tydeligt ejerskab. Når tidsplaner presses, eller når uforudsete afhængigheder mellem leverandører dukker op, skaber konsulenten overblik ved hurtigt at skære ind til de kritiske beslutninger og få styregruppen med på en tydelig retning.
+
+Styrken ligger i hverdagen mellem styregruppe og leveranceteam. Testkonsulent 016 styrer budgetter, kontrakter, risikologs og leverandørforpligtelser med fast hånd, samtidig med at dialogen med udviklere, datafolk og fageksperter holdes nede på jorden. Målet er altid en løsning, som organisationen rent faktisk kan overtage, drifte og bruge efter projektets afslutning.
+
+KERNEKOMPETENCER OG TEKNOLOGIER
+
+Projektledelse og leverancestyring:
+* 15 års erfaring som projektleder i energibranchen (elnet, fjernvarme, elhandel, kraftvarme og forsyningsdrift)
+* Styring af programspor, projektbudgetter, leverandørkontrakter og styregrupperapportering
+* Planlægning og gennemførelse af overdragelse til drift, brugeraccepttest og forankring i forretningen
+* Agil og klassisk projektledelse afhængigt af kundens modenhed og regulatoriske krav
+
+Teknologisk ledelseserfaring (projekter ledet med anvendelse af teknologierne):
+* SQL: 4 års erfaring som projektleder for leverancer baseret på SQL
+* Power BI: 4 års erfaring som projektleder for rapporterings- og analyseløsninger i Power BI
+* Python: 3 års erfaring som projektleder for datapipelines og prognoseløsninger med Python
+
+UDVALGTE PROJEKTER OG ANSÆTTELSER
+
+Januar 2025 til december 2026
+Regionalt energiselskab (Energi)
+Rolle: Senior projektleder
+
+Baggrund:
+Selskabet havde behov for at samle målerdata, markedspriser og produktionsdata i et fælles grundlag til støtte for elhandel og korttidsprognoser. Det tidligere setup var spredt på flere afdelinger, hvilket gav usikre nøgletal og lange ventetider ved månedsafslutning.
+
+Opgaver og ansvar:
+* Ledte et tværfagligt projektteam bestående af seks specialister samt repræsentanter fra elhandel og økonomi.
+* Havde det samlede budgetansvar og styrede løbende tidsplan, milepæle og afvigelser direkte over for direktionsstyregruppen.
+* Koordinerede datakvalitetskrav og definitioner af nøgletal mellem handelsafdelingen og tekniske leverandører.
+* Planlagde og gennemførte løbende leverancegennemgange for databehandling i Python, datamodeller i SQL og ledelsesrapporter i Power BI.
+* Stod for risikostyring ved omlægning af daglige datakørsler, så driften i elhandlen ikke blev forstyrret.
+* Sikrede struktureret brugeraccepttest, driftsdokumentation og fuld overdragelse til selskabets interne driftsorganisation.
+
+Resultat:
+Prognosegrundlaget blev samlet ét sted, og afslutningstiden for ugentlige og månedlige opgørelser faldt markant. Alle aftalte rapporter i Power BI blev sat i stabil drift inden for godkendt budget.
+Teknologier i projektet: Python, SQL, Power BI.
+
+Januar 2024 til december 2024
+Landsdækkende forsyningskoncern (Energi)
+Rolle: Projektleder
+
+Baggrund:
+Koncernen skulle etablere en fælles forbrugs- og tabsovervågning på tværs af fjernvarme og elnet for at reducere nettab og give driftsledelsen et bedre beslutningsgrundlag ved investeringer i netudbygning.
+
+Opgaver og ansvar:
+* Var ansvarlig for etablering af projektorganisation, interessentkortlægning og samarbejdsaftaler på tværs af tre forretningsenheder.
+* Styrede det daglige arbejde i leveranceteamet gennem faste sprintrytmer, tavlemøder og månedlige statusrapporter.
+* Koordinerede prioriteringen af beregningsmodeller i Python samt udtræk og strukturering i SQL med fageksperter fra netdriften.
+* Ledte workshops med områdechefer for at afklare behov og sikre ensartede visninger i Power BI.
+* Håndterede leverandørstyring, ændringsanmodninger og opfølgning på aftalte servicemål.
+
+Resultat:
+Løsningen blev taget i brug i alle tre forretningsenheder med fælles definitioner på nettab og kapacitetsudnyttelse.
+Teknologier i projektet: Python, SQL, Power BI.
+
+Januar 2023 til december 2023
+Kommunalt forsyningsselskab (Energi)
+Rolle: Projektleder
+
+Baggrund:
+Selskabet ønskede at udskifte manuelle regnearksopgørelser med en samlet ledelsesrapportering over økonomi, kundeforhold og driftsforstyrrelser.
+
+Opgaver og ansvar:
+* Ledte projektet fra foranalyse og kravspecificering til fuld idriftsættelse og forankring hos brugerne.
+* Koordinerede samarbejdet mellem økonomiafdelingen, kundeservice og det eksterne leverandørteam.
+* Styrede arbejdet med datagrundlag i SQL og opbygning af faste rapporter og dashboards i Power BI.
+* Var ansvarlig for testplanlægning, fejlopfølgning og undervisning af nøglebrugere i de berørte afdelinger.
+* Fulgte tæt op på budget og bemanding, så leverancen holdt sin fastsatte frist før årsafslutningen.
+
+Resultat:
+Ledelsen fik samlet adgang til opdaterede drifts- og økonomital, og tidsforbruget til månedlig rapportering blev kraftigt reduceret.
+Teknologier i projektet: SQL, Power BI.
+
+Marts 2020 til december 2022
+Regional elnetoperatør (Energi)
+Rolle: Projektleder
+
+Baggrund:
+Et flerårigt program skulle sikre fuld udrulning af fjernaflæste målere til private og erhvervskunder samt tilpasning af kundeservice og interne arbejdsgange til de nye timeværdier.
+
+Opgaver og ansvar:
+* Ledte to delprojekter med fokus på forretningsprocesser, kundeinformation og koordinering med installatører.
+* Havde ansvar for detaljerede udrulningsplaner, opfølgning på ugentlige installationsmål og håndtering af klagesager.
+* Styrede samarbejdet mellem kundeservice, driftsplanlægning og eksterne entreprenører.
+* Rapporterede fremdrift, økonomi og risici til programledelsen hver anden uge.
+* Sikrede at nye arbejdsgange for fejlrettelse på målerdata blev dokumenteret og forankret i driften.
+
+Resultat:
+Udrulningen nåede målet for dækningsgrad inden for den myndighedsfastsatte frist, og kundeservice fik tydelige arbejdsgange til håndtering af kundehenvendelser.
+
+August 2017 til februar 2020
+Nordisk energikoncern, dansk afdeling (Energi)
+Rolle: Projektleder
+
+Baggrund:
+Koncernen gennemførte en større omlægning af sine afregnings- og faktureringsprocesser som følge af nye markedsregler for engrosmodellen på elmarkedet.
+
+Opgaver og ansvar:
+* Ledte tilpasningen af forretningsgange på tværs af kundeservice, inkasso og afregningsafdelingen.
+* Koordinerede kravindsamling, lovgivningstjek og testforløb med interne fagspecialister og eksterne systemleverandører.
+* Styrede projektets tidsplan, leverancelister og budgetopfølgning gennem hele overgangsperioden.
+* Planlagde cutover-forløb, nødplaner og ekstra bemanding i kundeservice i ugerne efter idriftsættelse.
+* Gennemførte evaluering og overdragelse til linjeorganisationen efter stabiliseringsperioden.
+
+Resultat:
+Omlægningen gik i drift på den fastsatte skæringsdato uden afbrydelser i faktureringen til selskabets kunder.
+
+Maj 2014 til juli 2017
+Regionalt fjernvarmeselskab (Energi)
+Rolle: Projektleder
+
+Baggrund:
+Selskabet igangsatte et moderniseringsprojekt for at samle vedligeholdelsesplanlægning, fejlindberetninger og arbejdssedler for driftsfolk i marken.
+
+Opgaver og ansvar:
+* Var ansvarlig for udbudsmateriale, leverandørvurdering og kontraktforhandling sammen med indkøb og driftschef.
+* Ledte implementeringen i tæt dialog med værkførere, smede og driftsplanlæggere.
+* Koordinerede træningsforløb, pilotafprøvning i to driftsområder og gradvis udrulning til hele organisationen.
+* Styrede ændringshåndtering og sikrede hurtig opfølgning på fejl og brugerønsker fra marken.
+
+Resultat:
+Papirbaserede arbejdssedler blev afskaffet, og driftsledelsen fik bedre overblik over planlagt og akut vedligeholdelse.
+
+November 2011 til april 2014
+Dansk kraftvarme- og vindproducent (Energi)
+Rolle: Projektleder
+
+Baggrund:
+Virksomheden voksede gennem opkøb af lokale anlæg og manglede fælles projektmodel, driftsrapportering og leverandørstyring.
+
+Opgaver og ansvar:
+* Ledte indførelsen af en fælles projektmodel og faste beslutningsporte for tekniske og administrative projekter.
+* Koordinerede sammensmeltningen af driftsrapportering fra fire produktionssteder.
+* Styrede mindre leverandørprojekter omkring indkøb, lagerstyring og vedligeholdelsesaftaler.
+* Opbyggede faste statusskabeloner og risikostyring til den lokale ledelse.
+
+Resultat:
+Organisationen fik en ensartet arbejdsform for projektstyring, hvilket gav færre forsinkelser og bedre gennemsigtighed i projektøkonomien.
+
+UDDANNELSE
+
+2009: Cand.merc. i ledelse og organisation, dansk handelshøjskole
+2007: HA i erhvervsøkonomi, dansk handelshøjskole
+
+CERTIFICERINGER OG KURSER
+
+* PRINCE2 Practitioner
+* Certificeret Scrum Master
+* IPMA niveau C, projektledelse
+* ITIL Foundation
+* Kursus i forandringsledelse og forhandlingsteknik for projektledere
+
+SPROG OG SIKKERHED
+
+Sprog: Dansk, flydende i skrift og tale.
+Sikkerhedsgodkendelse: Testkonsulent 016 har ingen aktiv sikkerhedsgodkendelse.

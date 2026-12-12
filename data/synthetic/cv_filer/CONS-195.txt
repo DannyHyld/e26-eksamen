@@ -1,12 +1,88 @@
-Testkonsulent 195
+# Testkonsulent 195
+**Udvikler med erfaring fra energi- og medicinalbranchen**
+
 Mail: konsulent195@example.com
-Tlf.: +45 00 00 01 95
+Telefon: +45 00 00 01 95
 Adresse: Testvej 195, 0000 Testby
+Status: Aktiv konsulent
 
-Gennem seks års arbejde som softwareudvikler i først medicinalbranchen og derefter energisektoren har Testkonsulent 195 opbygget en bred og praktisk udviklingsprofil. Selvom konsulenten i perioder har været tæt på ledelseslaget, deltog i styregruppemøder og præsenterede tekniske statusvurderinger for programledelsen, har kerneopgaven i alle stillinger været selv at skrive, teste og vedligeholde produktionskode.
+## Profil
 
-De seneste fire år, fra 2022 til 2026, har Testkonsulent 195 arbejdet som udvikler hos en dansk energivirksomhed. I det første år lå vægten på indkøring, test og vedligeholdelse af eksisterende forretningsfunktioner, inden arbejdet fra 2023 til 2026 tog form omkring tre års kodning og fejlretning i .NET til afregnings- og kundesystemer. Fra 2024 til 2026 blev opgaven udvidet med to års udvikling og vedligeholdelse af databaselag i MySQL. I det seneste år, fra 2025 til 2026, har konsulenten desuden programmeret nye webtjenester i Flask og skrevet mindre integrationskomponenter i Java. På de større tværgående initiativer deltog konsulenten i styregruppemøder for at afklare tekniske risici, mens selve ugen gik med kodning, kodereviews og sprintleverancer under Scrum.
+Testkonsulent 195 er en alsidig og praktisk orienteret softwareudvikler med seks års samlet erhvervserfaring: fire år i energisektoren og to år i pharmabranchen. I hverdagen ligger styrken i at omsætte komplekse faglige krav til enkel, testbar og driftssikker kode, som andre udviklere let kan bygge videre på. Konsulenten har arbejdet i både mindre produktteams og større regulerede organisationer og er vant til direkte dialog med forretningsfolk, driftsansvarlige og fagspecialister.
 
-Før skiftet til energi arbejdede konsulenten to år som udvikler i pharmabranchen fra 2020 til 2022. Her udviklede, konfigurerede og vedligeholdt vedkommende driftstjenester og datastrømme i Azure under skrappe dokumentations- og kvalitetskrav.
+Tilgangen til opgaverne er rolig og systematisk. Når fejl opstår i afregningsmoduler, dataindtag eller integrationskørsler, graver Testkonsulent 195 sig ned i koden, finder årsagen og skriver test, så samme fejl ikke vender tilbage. Gennem årene har konsulenten kodet i .NET, MySQL, Flask, Java og Azure, og sætter sig hurtigt ind i eksisterende kodebaser og arbejdsgange uden at skabe uro i leverancetempoet.
 
-Baggrund: Bachelor i softwareteknologi samt kurser i Scrum og kvalitetssikring. Sprog: Dansk og engelsk. Ikke sikkerhedsgodkendt.
+## Projekter og erfaring
+
+### Regionalt energiselskab (Energisektoren)
+**Periode:** Siden slutningen af 2024 til december 2026
+**Rolle:** Udvikler
+
+Energiselskabet stod over for stigende datamængder fra fjernaflæste målere og havde behov for at udbygge og stabilisere sine moduler til forbrugsopgørelse, kundeservice og afregning.
+
+**Konkrete opgaver:**
+- Udviklede, programmerede og vedligeholdt forretningslogik og bagvedliggende tjenester i .NET til opgørelse af timeforbrug og kundetariffer.
+- Skrev, tilpassede og optimerede databasestrukturer, tabeller og forespørgsler i MySQL for at holde svartiderne lave under månedlige afregningskørsler.
+- Fejlrettede beregningsafvigelser ved takstskift, flytninger og korrektioner af tidligere måleraflæsninger.
+- Programmerede automatiserede test i .NET og gennemførte fejlretning sammen med forretningens afregningsspecialister.
+- Vedligeholdt driftskørsler og dokumenterede ændringer i datamodellen i MySQL til brug for teamets øvrige udviklere.
+
+**Resultat:** Selskabet fik hurtigere og mere pålidelige månedlige afregningskørsler med færre sager i kundeservice, og de nyudviklede komponenter kører stabilt i daglig drift.
+
+**Anvendte teknologier:** .NET, MySQL.
+
+### Dansk el- og forsyningsvirksomhed (Energisektoren)
+**Periode:** Slutningen af 2023 til slutningen af 2024
+**Rolle:** Softwareudvikler
+
+Forsyningsvirksomheden ønskede at samle indsamling af driftsmålinger og interne statusvisninger for netdriften, så teknikere og planlæggere hurtigere kunne opdage uregelmæssigheder i forsyningsnettet.
+
+**Konkrete opgaver:**
+- Udviklede og vedligeholdt centrale applikationskomponenter i .NET til behandling af indkomne måledata og alarmer.
+- Programmerede og fejlrettede letvægts webtjenester og indgangsmoduler i Flask, der tog imod driftsdata fra udvalgte målestationer.
+- Skrev fejlhåndtering, logning og valideringsregler i både .NET og Flask for at fange ufuldstændige datapakker tidligt.
+- Deltog i løbende kodegennemgange og afstemte nye funktioner direkte med netdriftens planlæggere.
+- Udarbejdede driftsvejledninger og sørgede for ordentlig overdragelse af modulerne til interne kolleger.
+
+**Resultat:** Netdriften fik et mere opdateret overblik over indkomne målinger og færre manuelle genindlæsninger. Begge komponenter blev afleveret til tiden og overtaget af virksomhedens faste udviklingsgruppe.
+
+**Anvendte teknologier:** .NET, Flask.
+
+### Nordisk energihandels- og netvirksomhed (Energisektoren)
+**Periode:** Slutningen af 2022 til slutningen af 2023
+**Rolle:** Udvikler
+
+Virksomheden havde behov for at opdatere og stabilisere sine beregnings- og udvekslingsmoduler til daglig indmelding af produktions- og forbrugsplaner på det nordiske energimarked.
+
+**Konkrete opgaver:**
+- Programmerede og vedligeholdt beregningskomponenter og planudvekslingsmoduler i Java.
+- Fejlrettede tidskritiske kørsler i Java, hvor ændrede markedsfrister og nye beskedformater tidligere havde givet afvisninger.
+- Skrev enhedstest og integrationstest i Java for at sikre korrekt håndtering af sommertidsskift og særlige helligdagsplaner.
+- Arbejdede tæt sammen med analytikere og driftsvagter om hurtig fejlfinding ved uventede afvigelser i indmeldinger.
+
+**Resultat:** Antallet af afviste daglige indmeldinger faldt mærkbart, og virksomheden fik en bedre testet kodebase i Java, som det faste team let kunne videreføre.
+
+**Anvendte teknologier:** Java.
+
+### International medicinalvirksomhed (Pharma)
+**Periode:** I to år fra slutningen af 2020 til slutningen af 2022
+**Rolle:** Udvikler
+
+Medicinalvirksomheden arbejdede på at samle udvalgte produktions- og kvalitetsdata på tværs af flere fabrikker i en fælles løsning, hvor sporbarhed, adgangskontrol og dokumenteret test var afgørende krav.
+
+**Konkrete opgaver:**
+- Udviklede, opsatte og vedligeholdt integrations- og databehandlingskomponenter i Azure til indsamling af produktions- og kvalitetsdata.
+- Fejlrettede datastrømme og kørsler i Azure og sikrede fuld logning og sporbarhed i overensstemmelse med virksomhedens kvalitetskrav.
+- Skrev tekniske testprotokoller og gennemførte formelle test sammen med kvalitetssikringsafdelingen før produktionssætning.
+- Deltog i løbende vedligeholdelse og fejlretning af eksisterende løsninger i Azure i tæt samarbejde med kolleger på tværs af landegrænser.
+
+**Resultat:** Kvalitets- og produktionsenhederne fik et mere ensartet og pålideligt datagrundlag i Azure, og Testkonsulent 195 afleverede gennemtestede komponenter og godkendt dokumentation til den interne it-organisation.
+
+**Anvendte teknologier:** Azure.
+
+## Uddannelse, kurser og praktiske oplysninger
+
+- **Uddannelse:** Bachelor i datalogi, dansk universitet (2017 til 2020)
+- **Certificeringer og kurser:** Scrum Developer, kursus i agil leverance og kvalitetssikret softwareudvikling
+- **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+- **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt

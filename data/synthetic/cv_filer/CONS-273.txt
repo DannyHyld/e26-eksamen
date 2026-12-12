@@ -1,25 +1,161 @@
-Testkonsulent 273
-Mail: konsulent273@example.com | Telefon: +45 00 00 02 73 | Testvej 273, 0000 Testby
+TESTKONSULENT 273
+Cloud-ingeniør med fokus på driftsikre platforme i banksektoren
 
-Om konsulenten
-Testkonsulent 273 er cloudingeniør med seks års erfaring fra banksektoren fra 2020 til 2026. Konsulenten bygger, koder og driver stabile platforms- og afviklingsmiljøer i tæt samarbejde med udviklingshold og driftsorganisation.
+Kontaktinformation
+Navn: Testkonsulent 273
+Mail: konsulent273@example.com
+Telefon: +45 00 00 02 73
+Adresse: Testvej 273, 0000 Testby
+Status: Aktiv og tilgængelig for opdrag
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
+Sprog: Dansk (flydende i skrift og tale) og engelsk (flydende i skrift og tale)
 
-Teknisk profil
-- Kubernetes: 6 års praktisk kodning og drift (2020 til 2026)
-- Azure: 5 års udvikling og vedligeholdelse (2021 til 2026)
-- AWS: 4 års opsætning, kodning og fejlretning (2022 til 2026)
-- Docker: 2 års arbejde med opbygning og vedligeholdelse (2020 til 2022)
+PERSONLIG OG FAGLIG PROFIL
 
-Erfaring i banksektoren
+Testkonsulent 273 er en praktisk orienteret cloud-ingeniør med 6 års sammenhængende erfaring fra danske og nordiske banker. Arbejdet tager altid afsæt i den daglige drift og de udviklingsteams, der skal levere ny funktionalitet sikkert og stabilt i en reguleret finansiel hverdag. Hvor mange stopper ved overordnede principper, trives Testkonsulent 273 bedst med selv at skrive konfigurationer, kode automatiseringer, bygge klynger og fejlrette i produktionsnære miljøer.
 
-Cloudingeniør, nordisk bank (2022 til 2026)
-* Skrev og vedligeholdt platformskonfiguration og automatisering til bankens driftskritiske miljøer på Kubernetes.
-* Udviklede, fejlrettede og optimerede opsætninger på tværs af både Azure og AWS i et flerplatforms-setup.
-* Samarbejdede dagligt med forretningsnære produkthold i Scrum og SAFe.
+I samarbejdet med forretning, produktchefer og driftsteams lægger konsulenten vægt på tydelig kommunikation uden unødig fagsprog. Tekniske risici, oppetidskrav og omkostninger bliver oversat til konkrete valgmuligheder, så interessenter kan træffe oplyste beslutninger. I tværfaglige teams bidrager konsulenten med roligt overblik under driftsforstyrrelser, grundig dokumentation af løsninger og aktiv videndeling gennem parprogrammering og kodegennemgange. Arbejdsformen er struktureret, nysgerrig og direkte: fejl findes ved roden, manuelle rutiner fjernes, og ændringer afprøves grundigt før de rammer produktion.
 
-Cloudingeniør, dansk pengeinstitut (2020 til 2022)
-* Programmerede og vedligeholdt pakning og afvikling af interne tjenester med Docker (to år) og Kubernetes.
-* Indførte fra 2021 løbende nye driftsmiljøer i Azure og stod for fejlfinding ved idriftsættelser.
+KOMPETENCEOVERSIGT
 
-Uddannelse, sprog og sikkerhed
-Testkonsulent 273 er uddannet diplomingeniør i softwareteknologi (2020) og har kurser i ITIL og Scrum. Arbejder ubesværet på dansk og engelsk. Ingen sikkerhedsgodkendelse.
+Rollerfaring: Cloud-ingeniør (6 år, 2021 til 2026)
+Brancheerfaring: Bank og finans (6 år)
+Primær arbejdsform: Udvikling, implementering, driftstilpasning og fejlretning i kode og konfiguration
+
+Teknologier og erfaring:
+* Kubernetes: 6 år (2021 til 2026)
+* Azure: 5 år (2022 til 2026)
+* AWS: 4 år (2023 til 2026)
+* Docker: 2 år (2021 til 2022)
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Januar 2026 til december 2026
+Kunde: Større dansk detailbank (Bank)
+Rolle: Cloud-ingeniør
+
+Forretningsmæssig baggrund:
+Banken ønskede at samle driften af kundevendte selvbetjeningsløsninger og interne rådgiverværktøjer på en mere ensartet og skalerbar cloud-platform på tværs af to skyleverandører for at reducere leverandørafhængighed og forkorte tiden fra kodeændring til produktion.
+
+Udførte opgaver i hverdagen:
+* Udviklede og vedligeholdt produktionsklynger i Kubernetes til bankens kerneapplikationer med fokus på høj oppetid og automatisk skalering.
+* Skrev og tilpassede klargørings- og netværkskonfigurationer i både Azure og AWS, så udviklingsteams kunne idriftsætte nye tjenester efter ensartede sikkerhedskrav.
+* Implementerede automatiserede kontroller for ressourceforbrug, rettighedsafgrænsning og opdatering af klyngekomponenter på tværs af test- og produktionsmiljøer.
+* Fejlrettede komplekse netværks- og opstartsproblemer i kørende tjenester i tæt samarbejde med applikationsudviklere og driftsansvarlige.
+* Programmerede interne hjælperutiner til udrulning og sundhedstjek, så gentagne driftsopgaver kunne afvikles uden manuelle indgreb.
+
+Resultater:
+Udrulningstiden for nye tjenester faldt markant, og antallet af driftsforstyrrelser ved opgraderinger blev nedbragt tydeligt. Tre udviklingsteams blev flyttet over på den fælles platform uden nedetid for bankens privatkunder.
+
+Anvendte teknologier: Azure, Kubernetes, AWS.
+
+Januar 2025 til december 2025
+Kunde: Nordisk finanskoncern (Bank)
+Rolle: Cloud-ingeniør
+
+Forretningsmæssig baggrund:
+Koncernen gennemførte et program for at styrke beredskab og genetablering af forretningskritiske betalingstjenester i tråd med skærpede tilsynskrav i finanssektoren.
+
+Udførte opgaver i hverdagen:
+* Byggede og konfigurerede isolerede kørselsmiljøer i Kubernetes for at sikre adskillelse mellem forretningsområder og hurtig genopstart ved udfald.
+* Udviklede opsætninger i Azure og AWS til sikker håndtering af hemmeligheder, certifikatfornyelse og løbende sikkerhedskopiering.
+* Skrev automatiserede testforløb til beredskabsøvelser, hvor fejlskifte mellem regioner blev afprøvet under realistisk belastning.
+* Vedligeholdt platformskomponenter og gennemførte løbende opgraderinger af klyngeversioner uden afbrydelse af den daglige forretning.
+* Fejlrettede flaskehalse i lastfordeling og hukommelsesstyring på højbelastede betalingstjenester.
+
+Resultater:
+Koncernen dokumenterede overholdelse af de nye beredskabskrav ved ekstern gennemgang, og genetableringstiden for prioriterede tjenester blev halveret.
+
+Anvendte teknologier: Azure, Kubernetes, AWS.
+
+Januar 2024 til december 2024
+Kunde: Dansk erhvervsbank (Bank)
+Rolle: Cloud-ingeniør
+
+Forretningsmæssig baggrund:
+Erhvervsbanken moderniserede sine platforme for kreditvurdering og erhvervsrådgivning for at kunne understøtte hyppigere opdateringer og hurtigere opstart af nye analytiske tjenester.
+
+Udførte opgaver i hverdagen:
+* Implementerede nye arbejdsmiljøer i Azure og AWS med klar opdeling mellem udvikling, godkendelsestest og produktion.
+* Programmerede og tilpassede udrulningsskabeloner til Kubernetes, så applikationsteams selv kunne vedligeholde deres daglige kørsler inden for faste rammer.
+* Vedligeholdt logopsamling og teknisk overvågning af klyngernes sundhedstilstand samt opsatte varslinger ved uregelmæssig belastning.
+* Fejlrettede fejl i tjenestekommunikation og adgangsregler under overgangen fra ældre driftsmiljøer.
+* Deltog dagligt i kodegennemgange med kolleger i platformsteamet for at sikre ensartet kvalitet og sporbarhed.
+
+Resultater:
+Bankens kreditplatform gik fra månedlige til ugentlige leverancer, og platformsteamet reducerede tidsforbruget på gentagne supporthenvendelser fra udviklerne.
+
+Anvendte teknologier: Azure, Kubernetes, AWS.
+
+Januar 2023 til december 2023
+Kunde: Landsdækkende sparekasse (Bank)
+Rolle: Cloud-ingeniør
+
+Forretningsmæssig baggrund:
+Sparekassen udvidede sin digitale kundevendte platform og havde brug for ekstra teknisk kapacitet til at opbygge et mere robust driftsfundament i skyen.
+
+Udførte opgaver i hverdagen:
+* Udviklede og vedligeholdt kørselsmiljøer i Kubernetes med fokus på kontrollerede udrulninger og nem tilbagerulning ved fejl.
+* Konfigurerede netværkssegmentering, adgangsstyring og omkostningsopfølgning i Azure og AWS.
+* Skrev dokumentation og driftsvejledninger for nye tjenester, som gjorde indkøring af nye udviklere hurtigere.
+* Fejlrettede ustabile baggrundskørsler og optimerede ressourcefordelingen i klyngerne for at undgå overkapacitet.
+* Implementerede automatiske opdateringsvinduer for sikkerhedsrettelser i de underliggende klyngemiljøer.
+
+Resultater:
+Sparekassen opnåede mærkbart lavere månedlige driftsudgifter i skyen og en mere forudsigelig udrulningsproces uden nattelige nødløsninger.
+
+Anvendte teknologier: Azure, Kubernetes, AWS.
+
+Januar 2022 til december 2022
+Kunde: Regional pengeinstitutsammenslutning (Bank)
+Rolle: Cloud-ingeniør
+
+Forretningsmæssig baggrund:
+Sammenslutningen skulle samle en række mindre kundeserviceapplikationer på en fælles containerplatform i skyen for at reducere kompleksitet og vedligeholdelsesomkostninger.
+
+Udførte opgaver i hverdagen:
+* Byggede containerbilleder i Docker og tilpassede eksisterende applikationer, så de kunne afvikles ensartet på tværs af udvikling og drift.
+* Implementerede og vedligeholdt klynger i Kubernetes på Azure til afvikling af de containeriserede tjenester.
+* Skrev opsætninger for helbredstjek, automatisk genstart og sikker håndtering af konfigurationsparametre.
+* Fejlrettede byggetrin og kørselsfejl i Docker under migreringen af ti eksisterende forretningstjenester.
+* Hjalp applikationsudviklere i hverdagen med at fejlfinde lokale containeropsætninger og sikre hurtigere feedback i udviklingsforløbet.
+
+Resultater:
+Alle ti planlagte tjenester blev flyttet i drift til tiden, og forskellene mellem test- og produktionsmiljøer blev fjernet.
+
+Anvendte teknologier: Azure, Kubernetes, Docker.
+
+Januar 2021 til december 2021
+Kunde: Dansk realkreditinstitut (Bank)
+Rolle: Cloud-ingeniør
+
+Forretningsmæssig baggrund:
+Realkreditinstituttet igangsatte en teknisk modernisering af udvalgte beregningsmoduler, hvor man ville bevæge sig væk fra manuel opsætning af servermiljøer mod standardiserede containere.
+
+Udførte opgaver i hverdagen:
+* Skrev containerdefinitioner i Docker til beregnings- og rapporteringsmoduler med fokus på små, sikre billeder og hurtig opstart.
+* Opsatte og vedligeholdt udrulninger i Kubernetes for udviklings- og testmiljøer til projektets udviklingsteam.
+* Fejlrettede afhængighedsproblemer, filrettigheder og opstartsfejl ved overgangen til containerbaseret afvikling.
+* Vedligeholdt daglige driftsopgaver i klyngen, herunder overvågning af kapacitet og oprydning i forældede containerbilleder.
+* Dokumenterede arbejdsgange for byg og udrulning, så hele teamet kunne arbejde efter samme standard.
+
+Resultater:
+Testkonsulent 273 bidrog til, at beregningsmodulerne kunne klargøres og afprøves på få minutter frem for flere dage, hvilket gav teamet et solidt afsæt for den videre modernisering.
+
+Anvendte teknologier: Kubernetes, Docker.
+
+UDDANNELSE, KURSER OG METODECERTIFICERINGER
+
+Uddannelse:
+* Professionsbachelor i softwareudvikling, dansk erhvervsakademi (afsluttet 2020)
+
+Kurser og metodecertificeringer:
+* ITIL 4 Foundation (2023)
+* Scrum Master grundkursus (2022)
+* Kursus i sikker drift og beredskab i finansielle it-miljøer (2024)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+* Dansk: Modersmål, flydende i skrift og tale.
+* Engelsk: Forhandlingsniveau, flydende i skrift og tale i både teknisk dokumentation og dagligt teamsamarbejde.
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

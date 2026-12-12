@@ -1,24 +1,148 @@
+CURRICULUM VITAE
+
 Testkonsulent 067
-Adresse: Testvej 67, 0000 Testby | Telefon: +45 00 00 00 67 | Mail: konsulent067@example.com
+Mail: konsulent067@example.com
+Telefon: +45 00 00 00 67
+Adresse: Testvej 67, 0000 Testby
+Sprog: Dansk
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse
 
-KERNEKOMPETENCER
-* SAP Basis: 10 års udviklings- og tilpasningserfaring i offentlig sektor (2016 til 2026)
-* ABAP: 10 års programmering, udvidelser og fejlretning i offentlig sektor (2016 til 2026)
-* Fiori: 7 års udvikling af brugerflader og forretningsapps i offentlig sektor (2019 til 2026)
-* Azure: 2 års udvikling og integrationserfaring i detailbranchen (2014 til 2016)
+Faglig og personlig profil
+Testkonsulent 067 er en erfaren systemudvikler med tolv års samlet erhvervserfaring, heraf ti år i den offentlige sektor og to år i detailhandlen. Gennem ti år i statslige styrelser, regioner og kommunale fællesskaber har han udviklet, vedligeholdt og fejlrettet kritiske forvaltningssystemer med fokus på stabil drift, korrekt sags- og økonomihåndtering samt brugervenlige arbejdsgange for sagsbehandlere. De seneste to år har han flyttet fokus til detailbranchen, hvor han har kodet integrations- og driftsløsninger til vareflow, lager og butiksdrift.
 
-PROFIL
-Testkonsulent 067 er en erfaren udvikler med ti år i det offentlige og to år i detailhandlen. Styrken ligger i at omsætte komplekse forretningskrav til stabil, veldokumenteret kode og samarbejde tæt med både fagspecialister, testansvarlige og driftsfolk.
+Som kollega og konsulent er Testkonsulent 067 pragmatisk, grundig og rolig. Han foretrækker at forstå forretningens konkrete arbejdsgang, før han skriver første linje kode, og han bruger gerne en halv time med en regnskabsmedarbejder eller butikskoordinator for at afklare undtagelsestilfælde. I perioder med høj belastning, eksempelvis ved årsafslutninger, store release-vinduer eller julehandel i detailsektoren, arbejder han systematisk gennem fejllister, prioriterer driftskritiske rettelser først og holder projektledelse og drift løbende orienteret i et klart dansk sprog uden unødig fagsnak.
 
-ANSÆTTELSER OG OPGAVER
+Overblik over erfaringsområder
+Udvikler i detailsektoren (2 år, 2025 til 2026): Azure (2 år)
+Udvikler i den offentlige sektor (10 år, 2015 til 2024): SAP Basis (10 år), ABAP (10 år), Fiori (7 år fra 2018 til 2024)
+Primær arbejdsform: Systemudvikling, programmering, teknisk fejlretning, vedligeholdelse, opgraderinger og driftsnær kvalitetssikring.
 
-Seniorudvikler, offentlig sektor (2016 til 2026)
-Gennem ti år har Testkonsulent 067 kodet, vedligeholdt og fejlrettet store offentlige økonomi- og forvaltningssystemer. Opgaverne har spændt fra tekniske opgraderinger og fejlretning i SAP Basis over nyudvikling af rapporter og snitflader i ABAP til opbygning af brugervenlige selvbetjeningsløsninger i Fiori fra 2019 til 2026. Leverancerne blev gennemført efter Scrum og ITIL med løbende afstemning i tværfaglige teams.
+Projekt- og ansættelseshistorik
 
-Udvikler, detailbranchen (2014 til 2016)
-I to år udviklede og vedligeholdt konsulenten mindre integrationsløsninger og digitale kundeværktøjer i Azure for en landsdækkende detailkæde.
+Landsdækkende dansk dagligvarekoncern
+Periode: Marts 2026 til december 2026
+Branche: Detail
+Rolle: Systemudvikler
 
-EFTERUDDANNELSE, SPROG OG SIKKERHED
-Kurser i Scrum, agil test og ITIL.
-Sprog: Dansk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Koncernen gennemførte en større opdatering af sine centrale tjenester til varegenopfyldning og lagerstatus på tværs af flere hundrede fysiske butikker. Tidligere kørsler havde svært ved at følge med i spidsbelastningsperioder, hvilket førte til forsinkede beholdningstal for butikscheferne.
+
+Testkonsulent 067 indgik i et fast udviklingsteam og arbejdede direkte med implementering og stabilisering af løsningen i Azure:
+- Udviklede nye integrationstjenester i Azure til løbende overførsel af salgs- og beholdningsdata fra butikker til centrallager.
+- Programmerede genkørselsmekanismer og fejlhåndtering i Azure, så afbrudte overførsler blev opsamlet automatisk uden tab af poster.
+- Fejlrettede ydeevneflaskehalse i eksisterende datastrømme i Azure op mod koncernens efterårs- og julekampagner.
+- Vedligeholdt kørende komponenter, rettede produktionshændelser og dokumenterede driftsprocedurer til vagtholdet.
+- Deltog i parprogrammering, kodegennemgange og forberedelse af ugentlige idriftsættelser.
+
+Løsningen leverede opdaterede lagertal inden for få minutter frem for natlige kørsler og stod sin prøve under høj sæsonbelastning. Hele kodebasen blev overdraget med ajourførte testforløb og driftsvejledninger.
+Anvendte teknologier: Azure.
+
+Nordisk detailhandelskæde inden for bolig og isenkram
+Periode: Januar 2025 til februar 2026
+Branche: Detail
+Rolle: Udvikler
+
+Kæden ønskede at samle ordrebehandling fra netbutik og fysiske varehuse på en fælles platform, så kunder kunne afhente varer på tværs af kanaler og personalet havde et samlet overblik over returvarer og restordrer.
+
+I løbet af det fjorten måneder lange forløb skrev og vedligeholdt han kernetjenester i Azure:
+- Programmerede ordreflow og statusopdateringer i Azure mellem kassesystemer, lagerstyring og kundebeskeder.
+- Udviklede beregnings- og afstemningsrutiner i Azure til daglig bogføring af omsætning og returbevægelser.
+- Skrev automatiserede testforløb og fejlrettede uoverensstemmelser i produktionsnære testmiljøer.
+- Vedligeholdt eksisterende komponenter i Azure og gennemførte løbende opdateringer af kørselsmiljøer uden nedetid for butikkerne.
+- Sparrede løbende med kædens interne produktansvarlige om prioritering af fejl og mindre forbedringer.
+
+Kæden kunne rulle den fælles ordrehåndtering ud til alle danske varehuse til tiden og med markant færre manuelle rettelser i bogholderiet.
+Anvendte teknologier: Azure.
+
+Statslig styrelse inden for økonomi og tilskud
+Periode: 2023 til 2024
+Branche: Offentlig
+Rolle: Seniorudvikler
+
+Styrelsen forvaltede store nationale tilskudsordninger og havde behov for både modernisering af sagsbehandlernes brugerflader og høj driftsstabilitet i den bagvedliggende systemplatform.
+
+Testkonsulent 067 arbejdede fuldtid i styrelsens udviklings- og driftsteam med bredt teknisk ansvar for kodning og vedligehold:
+- Udviklede og vedligeholdt komplekse forretningsprogrammer og udbetalingskørsler i ABAP med skarpe krav til sporbarhed og revisionsspor.
+- Programmerede nye sagsbehandlingsbilleder og tilpassede oversigtsvisninger i Fiori, så medarbejderne hurtigere kunne godkende og kontrollere ansøgninger.
+- Vedligeholdt og fejlrettede systemlandskabet i SAP Basis, herunder transportstyring, batchkørsler, rettighedstjek og systemopdateringer.
+- Optimerede tunge afregningskørsler i ABAP, som tidligere ramte natlige tidsvinduer.
+- Gennemførte teknisk fejlfinding ved produktionshændelser og dokumenterede ændringer i henhold til styrelsens ændringsstyring.
+
+Udbetalingskørslerne kørte uden afbrydelser gennem to hele regnskabsår, og sagsbehandlerne fik mærkbart hurtigere skærmbilleder i Fiori.
+Anvendte teknologier: SAP Basis, ABAP, Fiori.
+
+Kommunalt it-fællesskab for en større kreds af danske kommuner
+Periode: 2021 til 2022
+Branche: Offentlig
+Rolle: Udvikler
+
+Det kommunale it-fællesskab leverede fælles løsninger til økonomi, indkøb og fakturahåndtering for en række medlemskommuner. Fællesskabet var i gang med at udfase ældre skærmbilleder og reducere mængden af fejl i natlige snitflader.
+
+I to år udførte han udviklings- og vedligeholdelsesopgaver på tværs af løsningen:
+- Skrev nye udvidelser, rapporter og snitflader i ABAP til kommunernes bogføring og fakturagodkendelse.
+- Udviklede brugervendte applikationer i Fiori til attestering af bilag og hurtigt opslag på bevillinger.
+- Vedligeholdt, overvågede og fejlrettede drift og systemkonfiguration i SAP Basis på tværs af udviklings-, test- og produktionsmiljøer.
+- Fejlrettede eksisterende ABAP-kode efter lovændringer og nye kommunale konteringsregler.
+- Bidrog til opgraderinger af systemlandskabet og verificerede, at alle kundespecifikke tilretninger fungerede efter opdatering.
+
+Medlemskommunerne oplevede færre driftsforstyrrelser ved månedsskifter og en mere ensartet brugeroplevelse i de daglige godkendelsesflow.
+Anvendte teknologier: SAP Basis, ABAP, Fiori.
+
+Dansk region med fokus på indkøb og logistik
+Periode: 2019 til 2020
+Branche: Offentlig
+Rolle: Udvikler
+
+Regionen gennemførte en oprydning og videreudvikling af sine indkøbs- og varedistributionsprocesser til hospitaler og institutioner. Formålet var at mindske antallet af manuelle rettelser ved varemodtagelse og skabe bedre overblik for indkøbere.
+
+I det toårige opdrag arbejdede han tæt sammen med regionens superbrugere og driftsafdeling:
+- Programmerede nye kontrolrutiner og integrationer i ABAP til bestilling, varemodtagelse og afregning.
+- Udviklede og tilrettede enkle arbejdsflader i Fiori til registrering af varemodtagelse og opfølgning på restleverancer.
+- Udførte løbende teknisk vedligeholdelse, systemkopieringer, opdateringer og fejlretning i SAP Basis.
+- Fejlrettede ældre kodedele i ABAP, som skabte dobbelte bogføringer ved delvise leverancer.
+- Dokumenterede tekniske ændringer og trænede interne kolleger i fejlhåndtering.
+
+Regionen opnåede højere datakvalitet i varemodtagelsen og kortere gennemløbstid fra leverance til godkendt faktura.
+Anvendte teknologier: SAP Basis, ABAP, Fiori.
+
+Central statslig forvaltningsmyndighed
+Periode: 2018
+Branche: Offentlig
+Rolle: Udvikler
+
+Myndigheden skulle indføre moderne, webbaserede arbejdsgange for interne godkendelser af udlæg, rejser og mindre indkøb, samtidig med at kernesystemet blev holdt opdateret og sikkert.
+
+Han var en del af det tekniske gennemførelsesteam gennem hele 2018:
+- Implementerede og tilpassede myndighedens første bølge af brugervendte applikationer i Fiori.
+- Skrev de tilhørende forretningsregler, datakald og udtræk i ABAP.
+- Håndterede opsætning, transportveje, ydeevnetjek og løbende fejlretning i SAP Basis.
+- Deltog i brugerafprøvning med myndighedens medarbejdere og rettede fejl hurtigt under udrulningen.
+
+Udrulningen forløb planmæssigt og lagde det tekniske grundlag for myndighedens efterfølgende digitalisering af interne blanketter.
+Anvendte teknologier: SAP Basis, ABAP, Fiori.
+
+Større dansk kommune og tilhørende forsyningsforvaltning
+Periode: I tre år fra 2015 til 2017
+Branche: Offentlig
+Rolle: Systemudvikler
+
+Kommunens it-afdeling stod for drift og videreudvikling af økonomi- og forbrugsafregning samt en lang række specialtilpassede rapporter og integrationer til eksterne modtagere.
+
+Som en del af udviklingsteamet opbyggede han her sit fundament inden for offentlig systemudvikling og drift:
+- Skrev rapporter, blanketter, konverteringsprogrammer og dataindlæsninger i ABAP.
+- Vedligeholdt eksisterende programmer i ABAP og fejlrettede fejl indmeldt af økonomiafdelingen.
+- Arbejdede dagligt i SAP Basis med jobplanlægning, systemovervågning, transportstyring, brugerrettigheder og opdateringspakker.
+- Bidrog til gennemførelse af årlige tekniske opgraderinger og forberedelse af årsafslutningskørsler.
+- Beskrev arbejdsgange og fejlfindingsvejledninger til kommunens servicelinje.
+
+Arbejdet sikrede stabil drift gennem tre regnskabsår og reducerede antallet af tilbagevendende hændelser ved månedlige afregningskørsler.
+Anvendte teknologier: SAP Basis, ABAP.
+
+Uddannelse, kurser og certificeringer
+- Datamatiker, dansk erhvervsakademi (2014)
+- ITIL Foundation certificering i it-driftsstyring (2019)
+- Kursus i Scrum og agil leverance i offentlige it-projekter (2021)
+- Løbende efteruddannelse i udviklingsmetodik, test og teknisk driftsstabilitet
+
+Sprog og sikkerhedsgodkendelse
+Sprog: Dansk (modersmål).
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

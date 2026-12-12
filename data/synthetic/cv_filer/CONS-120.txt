@@ -1,18 +1,105 @@
 Testkonsulent 120
-konsulent120@example.com | +45 00 00 01 20 | Testvej 120, 0000 Testby
+Software- og backendudvikler | Pharma og Life Science
 
-OM PROFILEN
-Softwareudvikler med ni års ubrudt erfaring i pharmabranchen fra 2017 til 2026. Testkonsulent 120 bygger og vedligeholder forretningskritiske applikationer til forskning, kvalitetskontrol og produktionsstøtte, hvor dokumentation og fejlfri drift vægtes lige så højt som høj udviklingshastighed.
+Mail: konsulent120@example.com
+Telefon: +45 00 00 01 20
+Adresse: Testvej 120, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sprog: Dansk (modersmål), Engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-UDVIKLINGSOPGAVER I PHARMA (9 ÅR)
-Gennem alle ni år, fra 2017 til 2026, har vedkommende udviklet, skrevet og vedligeholdt interne webtjenester og værktøjer i Flask til laboratorie- og kvalitetsafdelinger. Arbejdet omfatter både nyudvikling, automatiserede tests og hurtig fejlretning ved ændrede myndighedskrav.
-Fra 2018 til 2026 har Testkonsulent 120 i otte år programmeret og fejlrettet større backend-moduler og integrationskomponenter i Java til pharmavirksomhedens produktions- og batchregistreringssystemer.
-Siden 2020 til 2026 har opgaverne desuden omfattet seks år med MySQL, hvor vedkommende har skrevet databaselag, optimeret forespørgsler og vedligeholdt skemamigreringer med fuld sporbarhed.
+PROFIL
+Testkonsulent 120 er en pragmatisk og grundig softwareudvikler med 9 års erfaring fra medicinal- og life science-sektoren (2017 til december 2026). Hendes styrke er praktisk kodeudvikling og vedligeholdelse af driftskritiske applikationer, datatjenester og interne værktøjer i regulerede miljøer, hvor sporbarhed, testbarhed og høj kvalitet er en selvfølge i hverdagen.
 
-ARBEJDSFORM OG METODE
-Vant til at indgå i tværfaglige Scrum-teams med fokus på agil leverance, peer reviews og tæt dialog med kvalitetssikring og forretningsbrugere. Har gennemført kurser i god dokumentationspraksis og ITIL Foundation.
+I projektteams arbejder hun tæt sammen med forskere, laboratorieteknikere, kvalitetsansvarlige og andre udviklere. Hun er god til at lytte sig ind på, hvordan brugerne faktisk løser deres opgaver i laboratoriet eller produktionen, og derefter skrive enkel og gennemtestet kode uden unødige omveje. Når releases nærmer sig, eller der opstår kritiske fejl i forbindelse med kliniske studier eller produktionskørsler, reagerer Testkonsulent 120 hurtigt og metodisk, dokumenterer årsagen klart og får rettelsen sikkert gennem test og godkendelse.
 
-FORMELLE OPLYSNINGER
-Bachelor i softwareteknologi.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+TEKNISK OVERBLIK
+* Rolle og branche: 9 år som softwareudvikler i pharmasektoren (2017 til 2026)
+* Flask: 9 år (2017 til 2026), udvikling af interne webapplikationer, tjenester, integrationer og værktøjer
+* Java: 8 år (2018 til 2026), udvikling og vedligeholdelse af forretningskritiske backendløsninger og dataservices
+* MySQL: 6 år (2020 til 2026), databasedesign, forespørgsler, ydelsesoptimering og datamigrering
+* Arbejdsform: Kodeudvikling, fejlretning, automatiseret test, refaktorering og teknisk dokumentation til validerede miljøer
+
+PROJEKTERFARING
+
+International dansk medicinalvirksomhed (Pharma)
+Periode: Foråret 2025 til december 2026
+Rolle: Senior softwareudvikler
+Opgave: Virksomheden udbyggede en intern platform til indsamling og kvalitetssikring af prøvedata fra flere produktions- og forskningslaboratorier i Danmark og udlandet.
+Eget bidrag:
+* Udviklede og vedligeholdt centrale datatjenester og interne brugerværktøjer i Flask til indlæsning og kontrol af laboratorieresultater.
+* Programmerede kernekomponenter i Java til regelvalidering, sporbarhedslogning og udveksling af batchdata med øvrige produktionssystemer.
+* Skrev og optimerede komplekse databaseforespørgsler, indekser og tabeller i MySQL for at sikre hurtige opslag ved store datamængder.
+* Fejlrettede kritiske produktionsfejl og udvidede den automatiserede testdækning, så ændringer kunne dokumenteres til kvalitetsafdelingen.
+* Deltog i daglig koordinering på engelsk med internationale laboratorieansvarlige og reviewede kode for yngre udviklere i teamet.
+Resultat og overdragelse: Platformen opnåede stabil drift på tværs af fire laboratorier med markant kortere behandlingstid per analyseserie, og hele kodebasen blev overdraget med opdateret drifts- og testdokumentation.
+Teknologier: Flask, Java, MySQL.
+
+Nordisk biotek- og lægemiddelproducent (Pharma)
+Periode: 2023 til foråret 2025
+Rolle: Softwareudvikler
+Opgave: Producenten ønskede at erstatte spredte manuelle registreringer i produktionsforberedelsen med en samlet, sporbar applikation til styring af råvarepartier og frigivelsesstatus.
+Eget bidrag:
+* Byggede og videreudviklede applikationens servicelag og interne grænseflader i Flask med fokus på enkel betjening og fuld ændringslog.
+* Udviklede bagvedliggende integrations- og beregningsmoduler i Java, som løbende synkroniserede råvare- og batchstatus på tværs af interne systemer.
+* Implementerede datamodel, migreringsscripts og datakontroller i MySQL ved overførsel af fem års historiske produktionsdata.
+* Vedligeholdt eksisterende moduler, rettede fejl indmeldt under brugeraccepttest og skrev klare tekniske noter til valideringspakken.
+Resultat og overdragelse: Den manuelle dobbeltindtastning bortfaldt, og løsningen bestod den interne kvalitetsgennemgang uden afvigelser før overdragelse til det faste udviklingsteam.
+Teknologier: Flask, Java, MySQL.
+
+Specialiseret pharmavirksomhed inden for kliniske forsøg (Pharma)
+Periode: 2021 til 2023
+Rolle: Backendudvikler
+Opgave: Virksomheden gennemførte flere parallelle kliniske studier og havde brug for et stabilt system til modtagelse, validering og klargøring af indberettede forsøgsdata.
+Eget bidrag:
+* Programmerede modtagelsestjenester og datavalideringsregler i Flask til hurtig tilbagemelding på mangelfulde indberetninger fra forsøgscentre.
+* Skrev og vedligeholdt forretningslogik i Java til sammenstilling af forsøgsdata og generering af faste udtræk til biostatistikere.
+* Udviklede og tunede databasetabeller og forespørgsler i MySQL, så store udtræk kunne køre uden at påvirke den daglige indtastning.
+* Fejlrettede afvigelser i datakørsler og samarbejdede tæt med datamanagere på både dansk og engelsk om præcise dataregler.
+Resultat og overdragelse: Antallet af fejlbehæftede indberetninger faldt væsentligt, og biostatistikerne fik hurtigere adgang til validerede datasæt.
+Teknologier: Flask, Java, MySQL.
+
+Dansk kontraktproducent i medicinalindustrien (Pharma)
+Periode: 2020 til 2021
+Rolle: Systemudvikler
+Opgave: Kontraktproducenten skulle etablere en fælles intern løsning til overblik over produktionsordrer, udstyrskalibrering og afvigelseshåndtering.
+Eget bidrag:
+* Udviklede applikationsmoduler i Flask til registrering af kalibreringsdatoer og automatisk varsling ved kommende udløb.
+* Programmerede integrationer og planlægningslogik i Java til opdatering af ordrestatus mellem produktionslinjer og lager.
+* Indførte og opbyggede en struktureret databaseløsning i MySQL til samlet lagring af udstyrs- og afvigelseshistorik.
+* Gennemførte fejlretning og kodeoprydning samt oplærte interne superbrugerne i daglig anvendelse.
+Resultat og overdragelse: Produktionsledelsen fik et samlet og pålideligt overblik over kalibreringsstatus, og systemet blev overtaget af den interne it-afdeling uden driftsforstyrrelser.
+Teknologier: Flask, Java, MySQL.
+
+Mellemstor medicinalvirksomhed med laboratoriedrift (Pharma)
+Periode: 2018 til 2020
+Rolle: Softwareudvikler
+Opgave: Laboratoriet havde behov for at samle dataindsamling fra prøveforløb og automatisere genereringen af interne analyserapporter.
+Eget bidrag:
+* Videreudviklede interne webværktøjer og små tjenester i Flask til registrering af prøver og kørselsstatus.
+* Udviklede og vedligeholdt dataprocesseringskomponenter i Java til beregning af kvalitetsindikatorer og kontrolgrænser.
+* Refaktorerede ældre kode, skrev systematiserede enhedstest og fejlrettede uoverensstemmelser i rapportudtræk.
+* Dokumenterede ændringer i henhold til virksomhedens interne kvalitetsprocedure.
+Resultat og overdragelse: Laboratoriet sparede flere timers manuel databehandling ugentligt, og stabiliteten i de daglige kørsler blev mærkbart forbedret.
+Teknologier: Flask, Java.
+
+Forskningsbaseret biotekselskab i pharmasektoren (Pharma)
+Periode: 2017 til 2018
+Rolle: Junior softwareudvikler (fastansættelse)
+Opgave: Selskabet ønskede en række målrettede interne værktøjer til forskningsgrupperne til registrering af forsøgsprotokoller og prøvebeholdning.
+Eget bidrag:
+* Udviklede og vedligeholdt selskabets første interne registreringsapplikationer og datatjenester i Flask i tæt dialog med forskerne.
+* Skrev løbende fejlrettelser, mindre funktionsudvidelser og automatiske kontroller for gyldige indtastninger.
+* Udarbejdede kort brugerdokumentation og deltog i ugentlige sprintgennemgange.
+Resultat og overdragelse: Forskningsgrupperne fik et fælles arbejdsredskab i stedet for lokale filer, og løsningen blev problemfrit overdraget til en kollega ved fratrædelse.
+Teknologier: Flask.
+
+UDDANNELSE, CERTIFICERINGER OG KURSER
+* Bachelor i softwareudvikling, Dansk it-universitet, 2017
+* Professional Scrum Master I (Scrum og agil udvikling), 2020
+* ITIL Foundation, 2019
+* Kurser i god udviklingspraksis og dokumentationskrav for validerede it-systemer i medicinalindustrien
+
+SPROG OG SIKKERHEDSGODKENDELSE
+* Sprog: Dansk (modersmål) og engelsk (flydende i tale og skrift, vant til internationale forsknings- og produktionsteams).
+* Sikkerhedsgodkendelse: Indehaver af gyldig sikkerhedsgodkendelse.

@@ -1,23 +1,126 @@
 Testkonsulent 269
-Persondata
-Adresse: Testvej 269, 0000 Testby
-Telefon: +45 00 00 02 69
-E-mail: konsulent269@example.com
+Testvej 269, 0000 Testby | +45 00 00 02 69 | konsulent269@example.com
+Status: Inaktiv (seneste kundeopgave afsluttet oktober 2026) | Gyldig sikkerhedsgodkendelse
 
-Resumé
-Testkonsulent 269 har elleve års erfaring som systemudvikler i den offentlige sektor fra 2015 til 2026. Gennem hele forløbet har arbejdet været centreret om praktisk programmering, fejlretning og løbende vedligeholdelse af tunge forretningssystemer med høje krav til stabilitet og oppetid.
+Om mig og min tilgang til udvikling i den offentlige sektor
 
-Erhvervserfaring
-Systemudvikler, offentlig styrelse (2018 til 2026)
-I otte år har konsulenten udviklet, vedligeholdt og fejlrettet centrale registre og udbetalingssystemer. Opgaverne omfattede dagligt arbejde med kodning op mod DB2 (otte års erfaring) samt opbygning, tilretning og fejlfinding af natkørsler med JCL (otte års erfaring). Siden 2019, i alt syv år, har Testkonsulent 269 desuden programmeret og vedligeholdt driftskritiske moduler direkte på z/OS. Leverancerne blev planlagt i tæt dialog med sagsbehandlere, testere og driftsteam.
+Jeg hedder Testkonsulent 269 og har siden november 2015 arbejdet fuldtid som systemudvikler og backendudvikler i den offentlige sektor. Det giver samlet 11 års praktisk erfaring med udvikling, vedligeholdelse og fejlretning i store, samfundskritiske myndighedsløsninger, hvor datakvalitet, lovmedholdelighed og stabil afvikling af natlige kørsler er helt afgørende. Jeg har bevidst valgt ikke at stille en separat teknologiliste op i toppen af dette CV, fordi værdien af mit arbejde bedst ses i sammenhængen fra de konkrete myndighedsopgaver nedenfor.
 
-Udvikler, offentlig forvaltning (2015 til 2018)
-I de første tre år som udvikler i det offentlige deltog konsulenten i vedligeholdelse, test af forretningsregler og dokumentation af eksisterende sagsbehandlingssystemer i et tværfagligt leveranceteam.
+I hverdagen trives jeg bedst helt tæt på koden og de forretningsregler, som lovgivning og sagsbehandlere stiller krav om. Jeg lægger vægt på at forstå selve sagsgangen, før jeg ændrer en eneste linje kode. Når forretningen kommer med en lovændring eller en fejlrapport fra produktionen, sætter jeg mig sammen med sagsbehandlere, forretningsanalytikere og driftsfolk for at få alle kanttilfælde på bordet. Kolleger og projektledere beskriver mig typisk som rolig under pres, grundig i dokumentationen og ligefrem i kommunikationen. Hvis en løsning er for skrøbelig til at gå i drift før en skæringsdato, siger jeg det højt i tide og peger på en sikker plan.
 
-Teknisk erfaringsgrundlag
-DB2 (8 år), JCL (8 år), z/OS (7 år).
+Jeg arbejder metodisk med ændringshåndtering, testdata, gennemgang af kørselslogge og trinvis fejlfinding. Gennem mine 11 år i statslige styrelser, regionale forvaltninger og kommunale fællesskaber har jeg opbygget et stærkt blik for de afhængigheder, der findes mellem borgerregistre, økonomisystemer og historiske arkiver. Testkonsulent 269 fungerer bedst i teams, hvor ansvarlighed og ordentligt håndværk vægtes højere end hurtige genveje.
 
-Kurser og formelle forhold
-Datamatiker (2015). Kurser i ITIL, Scrum og kvalitetssikring.
-Sprog: Dansk (skrift og tale).
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Opgaver og ansættelser i den offentlige sektor
+
+1. Statslig skatte- og afgiftsmyndighed (Offentlig sektor)
+Periode: Januar 2025 til oktober 2026
+Rolle: Seniorudvikler (konsulent)
+
+Forretningsmæssig baggrund: Myndigheden skulle tilpasse sine centrale opkrævnings- og reguleringskørsler til nye lovkrav for erhvervsafgifter samt reducere antallet af manuelle efterreguleringer i sagsbehandlingen. Systemet håndterede millioner af borger- og virksomhedsposter hver måned, og fejl i beregningerne havde direkte økonomisk konsekvens.
+Hvad jeg udførte i hverdagen:
+* Udviklede og programmerede nye beregningsmoduler og rettelser til myndighedens centrale afgiftskørsler under z/OS.
+* Skrev og tilpassede komplekse batchjob og afhængighedskæder i JCL, så månedlige og årlige afslutningskørsler afviklede i korrekt rækkefølge.
+* Vedligeholdt tabeller, datastrukturer og tunge udtræk i DB2, herunder optimering af langsomme forespørgsler der tidligere forsinkede natkørslen.
+* Fejlrettede driftskritiske hændelser i tæt dialog med produktionsvagten og udarbejdede gentagelige genkørselsprocedurer.
+* Gennemførte strukturerede kodegennemgange med teamets øvrige udviklere og hjalp nye medarbejdere ind i myndighedens kodestandarder.
+* Udarbejdede tekniske ændringsbeskrivelser og testbeviser, som indgik i den formelle godkendelse før idriftsættelse.
+Resultater: Gennemløbstiden på de månedlige afgiftskørsler blev reduceret med over en fjerdedel, og alle lovændringer blev sat i drift til tiden uden produktionsstop.
+Anvendte teknologier: z/OS, JCL, DB2.
+
+2. Statslig styrelse for borgerbetalinger og ydelser (Offentlig sektor)
+Periode: April 2023 til december 2024
+Rolle: Systemudvikler (konsulent)
+
+Forretningsmæssig baggrund: Styrelsen gennemførte en større oprydning og konsolidering af udbetalingsløsninger til sociale ydelser for at nedbringe driftsomkostninger og sikre sporbarhed ved revision. Der var behov for en erfaren udvikler, der kunne træde direkte ind i eksisterende produktionskode.
+Hvad jeg udførte i hverdagen:
+* Programmerede udvidelser til ydelsesberegning og automatisk modregning baseret på opdaterede bekendtgørelser.
+* Vedligeholdt og omskrivede eksisterende kørselsjobs i JCL, så fejlhåndtering og genstartspunkter blev mere robuste ved afbrydelser.
+* Udviklede datavalideringer, oprydningskørsler og nye udtræksrutiner mod DB2 for at fjerne uoverensstemmelser mellem udbetalings- og bogføringsposter.
+* Fejlrettede fejl i historiske kontoposter i tæt samarbejde med styrelsens fagspecialister på udbetalingsområdet.
+* Arbejdede dagligt i drifts- og udviklingsmiljøet på z/OS med overvågning af jobafvikling, ressourcestyring og loganalyse.
+* Bidrog til afvikling af store brugertestforløb ved at opbygge realistiske, anonymiserede testdatasæt.
+Resultater: Antallet af manuelle revisionsbemærkninger faldt markant ved årsafslutningen i 2024, og styrelsen fik en mere forudsigelig ugentlig udbetalingsproces.
+Anvendte teknologier: z/OS, DB2, JCL.
+
+3. Offentlig ejendoms- og registreringsmyndighed (Offentlig sektor)
+Periode: Oktober 2021 til marts 2023
+Rolle: Backendudvikler og systemudvikler (konsulent)
+
+Forretningsmæssig baggrund: Myndigheden skulle sikre sammenhæng mellem ældre grunddataregistre og nye opdateringskrav fra statslige og kommunale aftagere. Datamængderne var vokset kraftigt gennem årene, hvilket gav flaskehalse i de natlige opdateringer.
+Hvad jeg udførte i hverdagen:
+* Udviklede programmer til trinvis indlæsning og kontrol af ejendomsændringer samt tilbagemelding ved ugyldige poster.
+* Fejlrettede og trimme eksisterende adgangsmønstre i DB2, så låsekonflikter mellem natkørsler og daglige sagsopslag blev minimeret.
+* Skrev og vedligeholdt produktionsklare jobkæder i JCL til daglig synkronisering, sikkerhedskopiering og datakontrol.
+* Arbejdede med driftstilpasning og ændringshåndtering i z/OS i samarbejde med leverandørens driftsafdeling.
+* Gennemførte fejlfinding på afvigende registerposter og dokumenterede sammenhænge i de mest komplekse delsystemer.
+Resultater: Natkørslen kom stabilt inden for sit aftalte driftsvindue igen, og antallet af forsinkede registerleverancer til kommunerne blev reduceret til næsten nul.
+Anvendte teknologier: DB2, JCL, z/OS.
+
+4. Kommunalt it-fællesskab (Offentlig sektor)
+Periode: November 2019 til september 2021
+Rolle: Udvikler (konsulent)
+
+Forretningsmæssig baggrund: Et tværkommunalt it-fællesskab drev centrale løn-, økonomi- og borgersystemer for en række danske kommuner. Der var behov for stabil udviklingskapacitet til både lovpligtige årsopdateringer og løbende fejlretning.
+Hvad jeg udførte i hverdagen:
+* Programmerede opdateringer til satser, fradrag og indberetningsfiler i forbindelse med årlige finanslove og overenskomstændringer.
+* Skrev nye batchkørsler og ændrede eksisterende afviklingsplaner i JCL for at understøtte nye indberetningsfrister.
+* Udviklede og vedligeholdt dataudtræk, indekser og tabeller i DB2 til brug for kommunernes økonomistyring og ledelsesopfølgning.
+* Arbejdede fast på z/OS-platformen med opbygning af udviklings- og testkørsler, analyse af afbrudte job og verifikation af uddata.
+* Fejlrettede sagsbehandlerfejl indmeldt via fællesskabets servicedesk og deltog i ugentlige prioriteringer med kommunale produktansvarlige.
+Resultater: Alle årlige skift i satser og indberetningskrav blev leveret uden forsinkelser, og den gennemsnitlige retningstid på kritiske fejl blev næsten halveret.
+Anvendte teknologier: z/OS, DB2, JCL.
+
+5. Regional forvaltning for sundhedsadministration (Offentlig sektor)
+Periode: Oktober 2018 til oktober 2019
+Rolle: Udvikler (konsulent)
+
+Forretningsmæssig baggrund: Den regionale forvaltning stod over for en oprydning i sine administrative afregnings- og patientregistreringsdata, hvor flere års skiftende krav havde efterladt tunge og uoverskuelige datakørsler.
+Hvad jeg udførte i hverdagen:
+* Udviklede og vedligeholdt datakontroller og rettelsesprogrammer i DB2 til afstemning af afregningsgrundlag mellem regionens enheder.
+* Skrev og rettede batchjob i JCL for at automatisere manuelle filoverførsler og sikre tydelig logning ved datamangler.
+* Fejlrettede tilbagevendende afvigelser i de månedlige statistikudtræk til nationale myndigheder.
+* Udarbejdede afstemningsrapporter sammen med økonomimedarbejdere, så fejl i grunddata blev fanget før endelig indberetning.
+* Dokumenterede afhængigheder mellem tabeller og kørsler som grundlag for den efterfølgende driftskonsolidering.
+Resultater: Kvaliteten i de månedlige afregningsudtræk blev mærkbart forbedret, og forvaltningen sparede adskillige dages manuel kontrol hver måned.
+Anvendte teknologier: DB2, JCL.
+
+6. Statslig myndighed for erhvervsregistre (Offentlig sektor)
+Periode: Januar 2017 til september 2018
+Rolle: Systemudvikler (fastansat)
+
+Forretningsmæssig baggrund: Myndigheden drev et centralt offentligt erhvervsregister, der løbende skulle tilpasses ændringer i selskabslovgivning og indberetningspligt for danske virksomheder.
+Hvad jeg udførte i hverdagen:
+* Udviklede nye valideringsregler og opdateringer i myndighedens centrale sagsbehandlings- og registermoduler.
+* Programmerede datakonverteringsrutiner ved sammenlægning af ældre registerkoder og nye virksomhedsformer.
+* Vedligeholdt og fejlrettede eksisterende produktionskode på baggrund af fejlindberetninger fra sagsbehandlere og eksterne revisorer.
+* Skrev enhedstest og gennemførte systematisk regressionstest før hver kvartalsvis udgivelse.
+* Deltog i arbejdsgrupper med jurister for at omsætte lovtekster til præcise og testbare udviklingsopgaver.
+Resultater: Myndigheden opnåede mere ensartede registerdata og færre afviste indberetninger fra virksomhederne.
+
+7. Kommunal forvaltning for borgerservice (Offentlig sektor)
+Periode: November 2015 til december 2016
+Rolle: Juniorudvikler og systemudvikler (fastansat)
+
+Forretningsmæssig baggrund: Min første fuldtidsansættelse efter uddannelsen, hvor jeg indgik i et internt udviklingsteam med ansvar for drift, tilretning og videreudvikling af borgerrettede og administrative fagsystemer.
+Hvad jeg udførte i hverdagen:
+* Udviklede mindre funktionsudvidelser, udskriftskabeloner og regellogik til sagsbehandlere i borgerservice.
+* Vedligeholdt daglige dataudvekslinger mellem kommunens fagsystemer og centrale offentlige registre.
+* Fejlrettede driftsfejl og hjalp med at dokumentere eksisterende forretningsregler i ældre moduler.
+* Deltog i planlægning af mindre udgivelser og indsamling af ønsker fra brugerrepræsentanter i forvaltningen.
+Resultater: Opbyggede solid forståelse for offentlig forvaltning, sagsbehandling og kravene til stabil systemdrift.
+
+Uddannelse, metodekurser, sprog og sikkerhed
+
+Uddannelse:
+* Professionsbachelor i softwareudvikling, Dansk erhvervsakademi, afsluttet 2015.
+
+Kurser og metodecertificeringer:
+* ITIL Foundation (servicehåndtering, ændringsstyring og driftsprocesser), 2021.
+* Grundlæggende Scrum i offentlige udviklingsteams, 2019.
+* Kursus i struktureret fejlfinding og datakvalitet i store offentlige registre, 2017.
+
+Sprog:
+* Dansk: Modersmål (flydende i skrift og tale, herunder udarbejdelse af teknisk og forretningsnær dokumentation).
+
+Sikkerhedsgodkendelse:
+* Gyldig sikkerhedsgodkendelse. Sikkerhedsgodkendelsen er etableret og opretholdt gennem flere års arbejde i statslige styrelser og myndigheder.

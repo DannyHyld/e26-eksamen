@@ -1,16 +1,130 @@
-Testkonsulent 134
-Mail: konsulent134@example.com | Telefon: +45 00 00 01 34
-Adresse: Testvej 134, 0000 Testby
+# CV: Testkonsulent 134
 
-KARRIEREFORLØB (KRONOLOGISK)
+## Kontaktoplysninger og nøgledata
 
-2015 til 2018: Systemudvikler i den offentlige sektor
-Testkonsulent 134 startede i en offentlig it-organisation, hvor vedkommende i tre år udviklede, skrev og fejlrettede applikationskomponenter i tæt samarbejde med drifts- og forretningsteams. I det sidste år fra 2017 til 2018 programmerede og implementerede konsulenten konkrete sikkerhedsmekanismer og adgangskontroller efter principperne i Zero Trust, hvilket gav et års praktisk udviklererfaring med Zero Trust.
+- Navn: Testkonsulent 134
+- E-mail: konsulent134@example.com
+- Telefon: +45 00 00 01 34
+- Adresse: Testvej 134, 0000 Testby
+- Sprog: Dansk (modersmål i skrift og tale)
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
+- Samlet erfaring: 11 år i den offentlige sektor (8 år som arkitekt og 3 år som udvikler)
 
-2018 til 2026: Løsningsarkitekt i den offentlige sektor
-Fra 2018 skiftede Testkonsulent 134 til rollen som IT-arkitekt i den offentlige sektor, hvor konsulenten i otte år har tegnet løsninger, fastlagt tekniske standarder og designet skalerbare platforme. Siden 2018 har arbejdet omfattet otte års arkitekterfaring med Docker. Fra 2020 udvidede konsulenten ansvaret med seks års design og arkitektur for orkestrering i Kubernetes. I de seneste fem år fra 2021 til 2026 har Testkonsulent 134 været arkitekt for offentlige skyløsninger i AWS, og i fire år siden 2022 har vedkommende fastlagt arkitekturprincipper og modulstrukturer for infrastrukturstyring i Terraform.
+## Faglig og personlig profil
 
-METODER, SPROG OG SIKKERHEDSGODKENDELSE
-Kurser i TOGAF, ITIL og agil leverance. Vant til at formidle arkitekturvalg til både styregrupper og udviklingsteams.
-Sprog: Dansk flydende i skrift og tale.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Testkonsulent 134 er en erfaren it-arkitekt med baggrund som softwareudvikler og 11 års sammenhængende erfaring fra offentlige myndigheder, styrelser, regioner og kommunale it-fællesskaber. Gennem de seneste 8 år har hovedopgaven været at designe og fastlægge driftsstabile løsnings- og infrastrukturarkitekturer med særligt fokus på Docker, Kubernetes, AWS og Terraform. Forud for årene som arkitekt arbejdede konsulenten i 3 år som udvikler i en offentlig forvaltningsmyndighed, hvor det afsluttende år omfattede konkret kodning af adgangskomponenter efter principperne i Zero Trust.
+
+I samarbejdet er konsulenten rolig, analytisk og direkte i sin kommunikation. Tekniske afvejninger bliver præsenteret i et klart dansk sprog, så både driftsmedarbejdere, udviklingsteams og offentlige chefer kan træffe beslutninger på et oplyst grundlag. Under flere større offentlige leverancer har konsulenten deltaget i styregruppemøder for at fremlægge arkitekturoplæg og risikovurderinger, mens den daglige indsats fortsat har ligget i selve designarbejdet, tekniske tegninger og konkrete arkitekturbeslutninger.
+
+Konsulenten trives bedst i miljøer med høje krav til oppetid, sporbarhed, dokumentation og overholdelse af offentlige standarder. Opgaver gribes systematisk an med fokus på enkle, vedligeholdelsesvenlige løsninger frem for unødig kompleksitet.
+
+## Kernekompetencer og teknologier
+
+- Arkitekt (8 år, offentlig sektor): Fastlæggelse af målarkitektur, løsningsdesign, infrastrukturdesign, tekniske standarder og leverandørvurdering.
+- Udvikler (3 år, offentlig sektor): Kodning, fejlretning, vedligeholdelse og teknisk implementering af offentlige fagsystemer og sikkerhedskomponenter.
+- Docker (8 år, design og arkitektur): Design af containerarkitektur, pakningsstandarder og driftsmønstre til offentlige platforme.
+- Kubernetes (6 år, design og arkitektur): Arkitektur for orkestrering, klyngesegmentering, skalering og opgraderingsstrategier.
+- AWS (5 år, design og arkitektur): Skyarkitektur, kontostruktur, netværksopdeling og driftsmodeller i overensstemmelse med offentlige sikkerhedskrav.
+- Terraform (4 år, design og arkitektur): Design af modulopbygget infrastruktur som kode, miljøadskillelse og ensartet opbygning på tværs af test og drift.
+- Zero Trust (1 år, kodning og udvikling): Programmering og fejlretning af adgangsverifikation og sikkerhedskontroller i applikationslaget.
+
+## Udvalgte kundeprojekter
+
+### Løsnings- og infrastrukturarkitekt, Statslig styrelse (offentlig sektor)
+Periode: Januar 2025 til december 2026 (2 år)
+Teknologier: AWS, Kubernetes, Terraform, Docker
+
+Forretningsmæssig baggrund: Styrelsen skulle samle en række ældre borgerrettede og interne fagsystemer på en ny fælles skyplatform for at nedbringe driftsrisikoen og opnå kortere leveringstider ved lovændringer.
+
+Konsulentens konkrete arbejde:
+- Var arkitekt for styrelsens nye fælles platformsfundament i AWS med klar opdeling mellem udvikling, test og produktion.
+- Designede klyngestruktur og driftsmønstre i Kubernetes, så styrelsens fagsystemer kunne køre isoleret med høj tilgængelighed.
+- Fastlagde standarder for opbygning og modulering i Terraform, så nye miljøer kunne etableres ensartet og dokumenteret af drifts- og platformsteams.
+- Tegnede løsningen for containerisering af eksisterende applikationer i Docker med tydelige krav til afhængigheder og sikkerhedshærdning.
+- Deltog i styregruppemøder hver måned for at fremlægge tekniske beslutningsoplæg og afklare arkitekturmæssige konsekvenser over for ledelsen.
+- Udarbejdede løsningsbeskrivelser og gennemførte teknisk gennemgang med eksterne leverandører inden overdragelse til drift.
+
+Resultater: Styrelsen fik en dokumenteret og sammenhængende platformsarkitektur, der gjorde det muligt at flytte de første seks fagsystemer uden driftsafbrydelser og reducere oprettelsestiden for nye testmiljøer fra flere uger til få dage.
+
+### Platform- og skyarkitekt, Dansk region (offentlig sektor)
+Periode: Januar 2023 til december 2024 (2 år)
+Teknologier: AWS, Kubernetes, Terraform, Docker
+
+Forretningsmæssig baggrund: Regionen ønskede at modernisere sin fælles it-infrastruktur for administrative støttesystemer for at skabe bedre overblik over kapacitet, driftsomkostninger og genopretning ved nedbrud.
+
+Konsulentens konkrete arbejde:
+- Designede målarkitekturen for regionens overgang til skydrift i AWS med fokus på adskillelse af følsomme og ikke-følsomme arbejdsbyrder.
+- Var arkitekt for regionens Kubernetes-platform og fastlagde mønstre for skalerbarhed, netværksafgrænsning og opdateringsvinduer.
+- Fastlagde struktur og navngivningskonventioner i Terraform til styring af infrastruktur på tværs af regionens projekter.
+- Tegnede løsningen for standardiserede kørselsmiljøer baseret på Docker, så flere udviklingsleverandører kunne levere mod samme driftsplatform.
+- Deltog i styregruppemøder sammen med programledelsen for at redegøre for tekniske risici og afhængigheder mellem delprojekter.
+- Gennemførte arkitekturgennemgang af nye løsningsforslag i regionens arkitekturforum.
+
+Resultater: Regionen etablerede en ensartet skymodel med færre manuelle driftsfejl, tydelig dokumentation til brug for interne revisioner og bedre udnyttelse af serverkapaciteten.
+
+### Infrastrukturarkitekt, Kommunalt it-fællesskab (offentlig sektor)
+Periode: Januar 2022 til december 2022 (1 år)
+Teknologier: AWS, Kubernetes, Docker
+
+Forretningsmæssig baggrund: Et tværkommunalt it-fællesskab skulle konsolidere driften af fælles digitale selvbetjeningsløsninger for flere medlemskommuner og øge stabiliteten i spidsbelastningsperioder.
+
+Konsulentens konkrete arbejde:
+- Designede en ny skalerbar skyarkitektur i AWS til afvikling af de fælles kommunale løsninger.
+- Var arkitekt for opbygningen af Kubernetes som fælles orkestreringslag med fokus på oppetid og adskillelse mellem kommunernes datastrømme.
+- Fastlagde tekniske krav til pakning og versionsstyring af applikationer i Docker.
+- Tegnede løsningen for overvågning, fejlhåndtering og genopretning i samarbejde med fællesskabets driftsteam.
+- Udarbejdede beslutningsgrundlag til ledelsen om valg af driftsmodel og ansvarsdeling mellem it-fællesskabet og eksterne leverandører.
+
+Resultater: Selvbetjeningsløsningerne håndterede årsopgørelser og spidsbelastninger uden nedetid, og driftsteamet fik klare retningslinjer for fremtidige udvidelser.
+
+### Teknisk arkitekt, Offentlig tilsynsmyndighed (offentlig sektor)
+Periode: Januar 2021 til december 2021 (1 år)
+Teknologier: Kubernetes, Docker
+
+Forretningsmæssig baggrund: Myndigheden havde behov for at udskifte manuelle og sårbare udrulninger af interne sagsbehandlingsløsninger med en mere ensartet og kontrolleret platform.
+
+Konsulentens konkrete arbejde:
+- Designede platformens arkitektur baseret på Kubernetes til drift af myndighedens centrale sagsbehandlingskomponenter.
+- Tegnede løsningen for containeropbygning i Docker og fastlagde principper for adskillelse mellem applikationslag og konfiguration.
+- Fastlagde retningslinjer for teknisk dokumentation og godkendelse af nye moduler før produktionssætning.
+- Sparrede løbende med udviklingsteamet om arkitekturvalg og hjalp med at løse flaskehalse i testmiljøerne.
+
+Resultater: Antallet af fejlslagne opdateringer faldt markant, og myndigheden fik en stabil platform til løbende videreudvikling af tilsynssystemerne.
+
+### Løsningsarkitekt, Statsligt direktorat (offentlig sektor)
+Periode: Januar 2019 til december 2020 (2 år)
+Teknologier: Docker
+
+Forretningsmæssig baggrund: Direktoratet stod over for en gradvis modernisering af ældre fagsystemer og havde brug for en fælles teknisk linje, som kunne mindske forskelle mellem udviklings- og driftsmiljøer.
+
+Konsulentens konkrete arbejde:
+- Var arkitekt for indførelsen af Docker som fælles paknings- og kørselsformat for direktoratets moderniserede delsystemer.
+- Designede referencearkitektur og tekniske skabeloner, som Testkonsulent 134 gennemgik og forankrede i samarbejde med både interne udviklere og driftsfolk.
+- Fastlagde krav til sikkerhedsopdatering, logopsamling og miljøkonfiguration i de nye kørselsmiljøer.
+- Tegnede løsningen for trinvis udfasning af ældre driftsservere uden at forstyrre den daglige sagsbehandling.
+- Udarbejdede tekniske kravspecifikationer til direktoratets udbudsmateriale.
+
+Resultater: Direktoratet opnåede ensartede miljøer fra udvikling til drift og forkortede fejlfindingstiden ved nye udgivelser betydeligt.
+
+### Softwareudvikler, Offentlig forvaltningsmyndighed (offentlig sektor)
+Periode: Januar 2016 til december 2018 (3 år, heraf januar 2018 til december 2018 med fokus på Zero Trust)
+Teknologier: Zero Trust (1 år, 2018)
+
+Forretningsmæssig baggrund: Forvaltningsmyndigheden udviklede og vedligeholdt egne digitale sagsbehandlingssystemer til håndtering af ansøgninger, journalisering og sagsopfølgning med stigende krav til adgangskontrol.
+
+Konsulentens konkrete arbejde:
+- Udviklede og vedligeholdt centrale sagsbehandlingsmoduler og integrationskomponenter til myndighedens interne brugere i hele treårsperioden.
+- Skrev og fejlrettede forretningslogik i tæt samarbejde med sagsbehandlere, produktejer og interne testere.
+- Programmerede fra januar 2018 til december 2018 nye komponenter til løbende adgangsverifikation og tjenestekontrol baseret på principperne i Zero Trust.
+- Vedligeholdt og fejlrettede rettighedstjek mellem interne delsystemer, så alle kald blev valideret eksplicit i tråd med Zero Trust.
+- Skrev teknisk systemdokumentation og deltog i kodegennemgang for at sikre høj kodekvalitet i teamet.
+
+Resultater: Myndigheden fik mere pålidelige sagsbehandlingsforløb med færre driftsfejl, og de nye sikkerhedskomponenter efter Zero Trust styrkede kontrollen med adgangen til følsomme borgersager.
+
+## Uddannelse, certificeringer og kurser
+
+- Cand.scient. i datalogi, Dansk universitet (2015)
+- TOGAF certificeret virksomheds- og løsningsarkitekt
+- ITIL Foundation (servicedrift og ændringshåndtering)
+- Scrum (certificering i agil systemudvikling)
+- Efteruddannelseskurser i offentlig it-arkitektur, informationssikkerhed i staten og teknisk kravspecifikation ved offentlige udbud

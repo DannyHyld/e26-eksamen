@@ -1,22 +1,123 @@
-Testkonsulent 046
-Mail: konsulent046@example.com
+# CV: Testkonsulent 046
+
+**Kontaktoplysninger**
+Navn: Testkonsulent 046
+E-mail: konsulent046@example.com
 Telefon: +45 00 00 00 46
 Adresse: Testvej 46, 0000 Testby
+Status: Aktiv konsulent, tilgængelig efter aftale
 
-Resumé
-Testkonsulent 046 kombinerer otte års erfaring som systemarkitekt i energisektoren med en tidligere baggrund som udvikler i medicinalbranchen. Styrken ligger i at omsætte komplekse drifts- og forretningskrav til robuste arkitekturer, der kan bygges og driftes stabilt over mange år.
+---
 
-Erhvervserfaring
+## Personlig og faglig profil
 
-Systemarkitekt i energisektoren (2018 til 2026, otte år)
-I denne rolle har Testkonsulent 046 været arkitekt for centrale produktions- og afregningssystemer hos energiselskaber. Arbejdet har bestået i at tegne målarkitekturen, udarbejde tekniske principper og guide udviklingsteams i tæt samarbejde med forretningen.
-* Flask: Otte års arkitekturerfaring (2018 til 2026) med at designe letvægtstjenester og integrationslag.
-* Java: Syv års erfaring (2019 til 2026) med at fastlægge arkitektur for forretningskritiske kernemoduler.
-* MySQL: Fem års erfaring (2021 til 2026) med at designe datamodeller og databasestrukturer til høj belastning.
-* Python: Fire års erfaring (2022 til 2026) med at tegne analyse- og beregningskomponenter til energistyring.
+Testkonsulent 046 er it-arkitekt med otte års erfaring i energisektoren og en baggrund som softwareudvikler i medicinal- og pharmabranchen over to år. I samarbejdet med både forretningsfolk og udviklingsteams arbejder jeg roligt, struktureret og tæt på den daglige drift. Jeg foretrækker at tegne løsninger, som udviklerne rent faktisk kan bygge og vedligeholde uden tunge omskrivninger, og jeg tager ansvar for at afklare gråzoner tidligt i forløbet.
 
-Softwareudvikler i pharma (2016 til 2018, to år)
-Begyndte karrieren i to år som udvikler i medicinalbranchen, hvor opgaven var at kode og vedligeholde interne forretningsapplikationer. I et af disse år (2017 til 2018) programmerede og implementerede vedkommende tekniske sikkerhedsmekanismer efter principperne for Zero Trust i samarbejde med sikkerhedsteamet.
+Når tidsplaner spidser til, eller når lovkrav ændrer forudsætningerne midt i et leveranceforløb, holder jeg fokus på de beslutninger, der fjerner blokeringer for teamet. Jeg kommunikerer uden indforstået fagsprog over for styregrupper og produktejere, samtidig med at mine arkitekturskitser og principper er konkrete nok til, at udviklerne kan arbejde direkte ud fra dem. Gennem de seneste ti år har jeg vænnet mig til komplekse regulerede miljøer, hvor forsyningssikkerhed, sporbarhed og driftsstabilitet vejer tungt.
 
-Metoder, sprog og sikkerhed
-Erfaring med TOGAF, Scrum og agil leverance. Behersker dansk og engelsk flydende i skrift og tale. Har gyldig sikkerhedsgodkendelse.
+## Kompetenceoversigt
+
+Erfaring opgjort pr. december 2026:
+* It-arkitekt og løsningsarkitekt i energisektoren: 8 år (2018 til 2026)
+* Udvikler i pharma og medicinalbranchen: 2 år (2016 til 2018)
+* Arkitektur og løsningsdesign med Flask: 8 år
+* Arkitektur og løsningsdesign med Java: 7 år
+* Arkitektur og datamodellering med MySQL: 5 år
+* Arkitektur og løsningsdesign med Python: 4 år
+* Udvikling og kodning inden for Zero Trust: 1 år
+
+## Projekt- og ansættelseshistorik
+
+### Løsningsarkitekt, landsdækkende energiselskab (elhandel og forsyningsnet)
+Periode: Foråret 2024 til december 2026
+Branche: Energi
+
+Virksomheden havde behov for at samle måledata, afregningsregler og kundevendte selvbetjeningstjenester på en ny fælles applikationsplatform efter en fusion mellem to regionale forsyningsselskaber.
+* Var arkitekt for den overordnede opdeling i domænetjenester og fastlagde snitflader mellem afregning, målerdata og kundeportal.
+* Designede datamodellen og lagringsstrukturen i MySQL med fokus på hurtige opslag ved månedsskifte og fuld historik på tariffer.
+* Tegnede løsningen for de lettere kundevendte tjenester i Flask og fastlagde fælles mønstre for fejlhåndtering, logning og adgangskontrol.
+* Fastlagde den tekniske arkitektur for beregnings- og integrationskomponenter i Python samt de tunge kernemoduler til afregning i Java.
+* Deltog i ugentlige arkitekturgennemgange med fire leveranceteams og sparrede med produktledelsen om rækkefølgen i udfasningen af gamle systemer.
+* Udarbejdede beslutningsnotater og driftsvejledninger, så interne arkitekter overtog ejerskabet i efteråret 2026.
+
+Resultat: Sammenlægningen af de to kundedatabaser forløb uden nedetid ved overgangen, og afregningstiden ved kvartalsskifte faldt mærkbart.
+Anvendte teknologier: Flask, Java, MySQL, Python.
+
+### Systemarkitekt, regionalt fjernvarme- og forsyningsselskab
+Periode: 2022 til foråret 2024
+Branche: Energi
+
+Selskabet skulle modernisere sin platform til opsamling af forbrugsdata fra fjernvarmemålere og give driftspersonalet bedre overblik over nettab og spidsbelastninger.
+* Designede den samlede løsningsarkitektur på tværs af indsamling, databehandling og sagsbehandlergrænseflade.
+* Fastlagde strukturen for indlæsning og bearbejdning af forbrugsserier i Python fra begyndelsen af 2023 samt de eksisterende behandlingskomponenter i Java.
+* Tegnede løsningen for den interne administrationsportal i Flask, så driftsteknikere hurtigt kunne gennemgå afvigelser.
+* Var arkitekt for relationsdatabasen i MySQL og opstillede regler for arkivering, indeksering og sikkerhedskopiering.
+* Koordinerede snitflader mellem interne udviklere og to eksterne målerleverandører gennem løbende tekniske workshops.
+
+Resultat: Driftsafdelingen fik dagligt opdaterede forbrugstal i stedet for ugentlige kørsler, og antallet af manuelle rettelser faldt med over en tredjedel.
+Anvendte teknologier: Flask, Java, MySQL, Python.
+
+### Integrations- og løsningsarkitekt, nordisk vind- og elproduktionsselskab
+Periode: 2020 til 2022
+Branche: Energi
+
+Selskabet drev produktionsanlæg i flere nordiske lande og ønskede en ensartet måde at udveksle produktionsplaner, vedligeholdelsesvinduer og markedsmeldinger mellem lokale anlæg og det centrale handelskonsol.
+* Designede integrationsarkitekturen for udveksling af produktionsprognoser mellem anlægsstyring og handelssystemer.
+* Fastlagde komponentstrukturen i Java til de tidsfølsomme handelsmeddelelser med klare krav til gensendelse og idempotens.
+* Tegnede løsningen for en letvægts serviceportal i Flask til interne analytikere og samarbejdspartnere.
+* Udarbejdede referencearkitektur og godkendelseskriterier for nye leverandørintegrationer og gennemgik tekniske forslag for styregruppen.
+* Ledte tekniske afklaringsmøder på dansk og engelsk med driftsfolk i både Danmark og nabolandene.
+
+Resultat: Nye produktionsanlæg kunne kobles på platformen på få uger frem for flere måneder, og ansvarsfordelingen mellem drift og udvikling blev tydeligere.
+Anvendte teknologier: Flask, Java.
+
+### Teknisk arkitekt, dansk elnet- og distributionsselskab
+Periode: Efteråret 2018 til 2020
+Branche: Energi
+
+Selskabet stod over for skærpede krav til indberetning af netdrift og ønskede at udskifte en række spredte regneark og ældre specialprogrammer med sammenhængende webtjenester.
+* Var arkitekt for opbygningen af en ny tjenesteplatform til indberetning og fejlregistrering.
+* Tegnede løsningen for det første sæt interne sagsbehandlingstjenester i Flask og fastlagde opdeling mellem brugerflade, forretningsregler og datalag.
+* Designede fra foråret 2019 en samlet kerne i Java til validering af indberetninger mod myndighedskrav.
+* Bistod forretningen med at beskrive ikke-funktionelle krav til svartider, oppetid og adskillelse mellem test og produktion.
+
+Resultat: Indberetningsprocessen blev samlet i én løsning med klar sporbarhed, som senere dannede grundlag for selskabets videre digitalisering.
+Anvendte teknologier: Flask, Java.
+
+### Softwareudvikler, international medicinalvirksomhed
+Periode: 2017 til efteråret 2018
+Branche: Pharma
+
+Virksomheden gennemførte et større program for at skærpe adgangskontrollen på tværs af laboratorie- og produktionssystemer i et strengt reguleret miljø. Testkonsulent 046 indgik i et udviklingsteam med direkte ansvar for implementeringen i hverdagen.
+* Udviklede og kodede autentificerings- og autorisationskomponenter bygget efter principperne i Zero Trust.
+* Skrev automatiserede testforløb for rettighedstjek, sessionsudløb og afvisning af uautoriserede kald mellem interne tjenester.
+* Fejlrettede eksisterende adgangsmoduler og lukkede huller afdækket ved interne sikkerhedsaudits.
+* Vedligeholdt teknisk dokumentation, der opfyldte medicinalbranchens krav til ændringsstyring og sporbarhed.
+* Deltog i kodegennemgange med kolleger i internationale udviklingsteams på engelsk.
+
+Resultat: Samtlige prioriterede laboratorietjenester bestod den efterfølgende eksterne revision uden kritiske bemærkninger.
+Anvendte teknologier: Zero Trust.
+
+### Udvikler, dansk biotek- og medicinalproducent
+Periode: 2016 til 2017
+Branche: Pharma
+
+Som nyuddannet udvikler arbejdede jeg i et mindre internt udviklingsteam med fokus på interne hjælpeprogrammer til kvalitetsafdelingen og batchdokumentation.
+* Programmerede tilretninger og nye valideringsregler i virksomhedens interne kvalitetssystem.
+* Fejlrettede driftsfejl indmeldt fra laboratorier og produktionsplanlæggere og fulgte sagerne helt til produktionssætning.
+* Skrev brugernære testcases i samarbejde med kvalitetssikringsafdelingen og deltog i frigivelsestest.
+* Vedligeholdt integrationsrutiner til udtræk af produktionshistorik og batchrapporter.
+
+Resultat: Tiden brugt på manuel gennemgang af batchafvigelser blev reduceret, og teamet fik en mere forudsigelig frigivelsesrytme.
+
+## Uddannelse, kurser og certificeringer
+
+* Cand.scient. i datalogi, dansk universitet, afsluttet 2016
+* TOGAF 9 certificering i virksomheds- og løsningsarkitektur
+* Certified Scrum Master og erfaring med agil leverance i store programmer
+* ITIL Foundation kursus i driftsstyring og ændringshåndtering
+
+## Sprog og sikkerhedsgodkendelse
+
+* Sprog: Dansk på modersmålsniveau samt flydende engelsk i skrift og tale.
+* Sikkerhedsgodkendelse: Testkonsulent 046 har en gyldig sikkerhedsgodkendelse og er vant til at arbejde i miljøer med skærpede fortrolighedskrav.

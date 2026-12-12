@@ -27,15 +27,21 @@ class MySQLCVKildeRepository:
             raekke = cursor.fetchone()
         return None if raekke is None else UUID(raekke["konsulent_id"])
 
-    def opret(self, profil: KonsulentProfil, cv_hash: CVHash, kilde_reference: str) -> None:
+    def opret(
+        self,
+        profil: KonsulentProfil,
+        cv_hash: CVHash,
+        kilde_reference: str,
+        renset_tekst: str | None = None,
+    ) -> None:
         try:
             with transaktion(self._connection) as cursor:
                 # cv_kilder først: findes hashen allerede, fejler det med det samme, og
                 # transaktionen ruller profilen tilbage, så der aldrig ligger en forældreløs profil.
                 cursor.execute(
-                    "INSERT INTO cv_kilder (id, cv_hash, konsulent_id, kilde_reference)"
-                    " VALUES (%s, %s, %s, %s)",
-                    (str(uuid4()), cv_hash.vaerdi, str(profil.id), kilde_reference),
+                    "INSERT INTO cv_kilder (id, cv_hash, konsulent_id, kilde_reference,"
+                    " renset_tekst) VALUES (%s, %s, %s, %s, %s)",
+                    (str(uuid4()), cv_hash.vaerdi, str(profil.id), kilde_reference, renset_tekst),
                 )
                 ny_version = skriv_profil(cursor, profil)
         except pymysql.err.IntegrityError as fejl:

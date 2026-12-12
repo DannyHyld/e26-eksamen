@@ -1,22 +1,87 @@
-Testkonsulent 153
-Mail: konsulent153@example.com
+CV: Testkonsulent 153
+
+Kontaktoplysninger
+Navn: Testkonsulent 153
+E-mail: konsulent153@example.com
 Telefon: +45 00 00 01 53
 Adresse: Testvej 153, 0000 Testby
 
-OM KONSULENTEN
-Testkonsulent 153 er softwareudvikler med to års erhvervserfaring i medicinalbranchen (2024 til 2026). Konsulenten har primært arbejdet i faste Scrum teams med at skrive, teste og vedligeholde interne applikationer til produktion og kvalitetssikring.
+Nøgledata
+Rolle: Softwareudvikler (2 års samlet erhvervserfaring)
+Primær branche: Medicinal- og pharmaindustrien (2 år)
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
 
-PROJEKTER I PHARMA
-Udvikler, internt produktions- og prøvesystem (2024 til 2026)
-I to år programmerede Testkonsulent 153 nye funktioner og fejlrettede eksisterende moduler i både Java og .NET. Systemet understøttede daglig registrering fra produktionslinjer og lagrede alle data i MySQL, hvor konsulenten gennem begge år skrev databasestrukturer, vedligeholdt tabeller og rettede fejl i udtræk. Fra slutningen af 2025 til 2026 udviklede konsulenten desuden i et år mindre interne støtteværktøjer i Flask til hurtig opslag og validering i laboratoriet. Opgaverne omfattede kodegennemgang, teknisk dokumentation og løbende dialog med forretningsbrugere.
+Personlig og faglig profil
+Testkonsulent 153 er en grundig og struktureret softwareudvikler med 2 års fokuseret erfaring fra medicinalbranchen. Arbejdsformen er kendetegnet ved omhyggelig kodning, tydelig dokumentation og respekt for de skærpede krav til sporbarhed og dataintegritet, som præger regulerede pharmamiljøer. I det daglige samarbejde trives konsulenten i tætte udviklingsteams med både erfarne specialister, kvalitetssikring og forretningsrepræsentanter, hvor komplicerede krav omsættes til stabil og let vedligeholdelig programkode.
 
-VÆRKTØJSKASSE OG KURSER
-* Java: to år
-* .NET: to år
-* MySQL: to år
-* Flask: et år
-Kurser i Scrum, agil leverance og kvalitetssikring til regulerede miljøer.
+Kommunikationen er rolig, faktabaseret og ligefrem. Når fejl eller uafklarede kanttilfælde opstår i produktionsnære løsninger, tager konsulenten hurtigt ejerskab for fejlsøgning, afgrænsning og rettelse, så leverancer holder tidsplanen uden at gå på kompromis med kvaliteten. Samtidig bidrager vedkommende aktivt i kodegennemgange og daglige tavlemøder på både dansk og engelsk.
 
-SPROG OG SIKKERHED
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Tekniske kompetencer
+Java: 2 års erfaring (udvikling, vedligeholdelse og fejlretning i pharmaløsninger)
+.NET: 2 års erfaring (backendudvikling, forretningslogik og systemintegration)
+MySQL: 2 års erfaring (datamodellering, forespørgsler, indeksering og datamigrering)
+Flask: 1 års erfaring (udvikling af letvægts webtjenester og interne værktøjer)
+
+Projekt- og ansættelseshistorik
+
+Juli 2026 til december 2026 (6 måneder)
+Kunde: International medicinalvirksomhed (pharma)
+Rolle: Softwareudvikler
+Baggrund: Virksomheden havde behov for at samle produktions- og kvalitetsdata fra flere europæiske produktionssteder i en fælles intern løsning, så frigivelsesteams hurtigere kunne kontrollere batchdokumentation.
+Daglige opgaver:
+- Udviklede nye forretningsmoduler i Java til validering og samkøring af batchdata fra flere produktionslinjer.
+- Programmerede interne webtjenester i Flask, der gav kvalitetsafdelingen direkte opslag i kontrolrapporter.
+- Skrev og optimerede komplekse forespørgsler og tabeller i MySQL for at sikre hurtige svartider ved store datamængder.
+- Vedligeholdt og udvidede eksisterende integrationskomponenter i .NET mellem laboratorie- og frigivelsessystemer.
+- Skrev automatiserede enhedstest og integrationstest samt gennemførte systematisk fejlretning under brugeraccepttest.
+Resultater: Løsningen blev sat i drift til tiden og reducerede den manuelle gennemgangstid for batchdata med over 25 procent uden afvigelser ved intern kvalitetsaudit.
+Teknologier: Java, Flask, MySQL, .NET.
+
+Januar 2026 til juni 2026 (6 måneder)
+Kunde: Dansk lægemiddelproducent (pharma)
+Rolle: Backendudvikler
+Baggrund: Kunden ønskede at modernisere sit interne afvigelsessystem, så produktionsmedarbejdere kunne registrere og følge op på kvalitetsafvigelser med fuld ændringshistorik.
+Daglige opgaver:
+- Programmerede dataindsamlings- og rapporteringstjenester i Flask til registrering af afvigelser og opfølgende handlinger.
+- Udviklede kernetjenester i Java, der håndterede godkendelsesforløb og revisionsspor i tråd med interne kvalitetskrav.
+- Vedligeholdt og tilpassede tilstødende eksportmoduler i .NET, som leverede data videre til ledelsesrapportering.
+- Skrev datamigreringsrutiner og opdaterede skemastrukturer i MySQL for at samle historiske afvigelsessager.
+- Fejlrettede indmeldte problemer fra testmiljøet og dokumenterede alle kodeændringer grundigt for kvalitetssikringen.
+Resultater: Det nye afvigelsesflow fjernede dobbeltindtastninger på tværs af tre afdelinger og gav sporbar historik på samtlige sager.
+Teknologier: Flask, Java, MySQL, .NET.
+
+Juli 2025 til december 2025 (6 måneder)
+Kunde: Nordisk medicinalkoncern (pharma)
+Rolle: Systemudvikler
+Baggrund: Efter sammenlægning af to forskningsenheder skulle kunden ensarte håndteringen af prøveoversigter og udstyrsdata i et fælles backendmiljø.
+Daglige opgaver:
+- Udviklede nye funktioner i .NET til registrering af laboratorieprøver, holdbarhedsdatoer og opbevaringssteder.
+- Skrev og vedligeholdt synkroniseringskomponenter i Java, der løbende overførte opdateringer mellem delsystemer.
+- Programmerede lagrede rutiner, datatjek og oprydningsjobs i MySQL for at forhindre dubletter i stamdata.
+- Fejlrettede ældre kodefejl i beregningsmoduler og udarbejdede testcases til verifikation sammen med forretningsbrugere.
+- Deltog i ugentlige planlægningsmøder og leverede løbende teknisk dokumentation på engelsk til nordiske kolleger.
+Resultater: Datakvaliteten i stamregistret blev markant forbedret, og antallet af manuelle datarettelser faldt med knap 40 procent i det første kvartal efter idriftsættelse.
+Teknologier: .NET, Java, MySQL.
+
+Januar 2025 til juni 2025 (6 måneder)
+Kunde: Specialiseret pharma- og produktionsvirksomhed (pharma)
+Rolle: Udvikler
+Baggrund: Virksomheden udvidede sin produktionskapacitet og manglede bedre digital understøttelse af kalibreringsplaner og vedligeholdelseslogs for produktionsudstyr.
+Daglige opgaver:
+- Programmerede applikationslogik i Java til beregning af næste kalibreringsdato og udsendelse af påmindelser.
+- Udviklede brugervendte backendfunktioner i .NET til opslag i udstyrshistorik og godkendelsesstatus.
+- Oprettede tabeller, relationer og indekser i MySQL til sikker lagring af måle- og vedligeholdelsesdata.
+- Skrev testscripts og gennemførte fejlretning i tæt dialog med teknikere og kvalitetskoordinatorer.
+Resultater: Testkonsulent 153 leverede en stabil første version af kalibreringsmodulet, som erstattede manuelle regneark og gav fuldt overblik ved myndighedsinspektioner.
+Teknologier: Java, .NET, MySQL.
+
+Uddannelse, kurser og certificeringer
+- Professionsbachelor i softwareudvikling, dansk erhvervsakademi (afsluttet 2024)
+- Certificering: Professional Scrum Developer (Scrum)
+- Kurser: Kvalitetskrav og dokumentationspraksis i medicinalindustrien (2025), Struktureret test og fejlfinding i forretningskritiske systemer (2025)
+
+Sprog og sikkerhedsgodkendelse
+- Dansk: Modersmål, sikker i mundtlig og skriftlig fagkommunikation
+- Engelsk: Flydende i skrift og tale, vant til dagligt samarbejde i internationale teams
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

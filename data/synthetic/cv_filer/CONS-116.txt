@@ -1,16 +1,122 @@
-Testkonsulent 116
-Mail: konsulent116@example.com | Telefon: +45 00 00 01 16 | Adresse: Testvej 116, 0000 Testby
+CV: Testkonsulent 116
+Mail: konsulent116@example.com
+Telefon: +45 00 00 01 16
+Adresse: Testvej 116, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-UDVALGTE TEKNISKE LEVERANCER I BANKSEKTOREN (14 ÅR, 2012 TIL 2026)
-Datawarehouse og kerneforespørgsler (14 år): Har siden 2012 skrevet, optimeret og vedligeholdt forretningslogik og komplekse datatræk i SQL på tværs af regnskab, kredit og tilsynsindberetning.
-Transformationslag (13 år): Udviklede, vedligeholdt og fejlrettede fra 2013 til 2026 modulære datamodeller og tests i dbt, så bankens analytikere fik dokumenterede og ensartede datagrundlag.
-Ledelsesrapportering (13 år): Programmerede og vedligeholdt gennem tretten år semantiske modeller og rapporter i Power BI til direktion, økonomi og risikostyring.
-Storskala databehandling (10 år): Har i ti år, fra 2016 til 2026, udviklet og fejlrettet batch- og datapipelines i Spark til beregning af risikotal og kundeadfærd.
+PERSONLIG OG FAGLIG PROFIL
+Testkonsulent 116 er en erfaren dataingeniør med 14 års sammenhængende praksiserfaring fra den danske og nordiske banksektor fra 2012 til december 2026. Fokus ligger på håndværket i selve udviklingen: at skrive robust, læsbar og veltestet kode til dataplatforme, regnskabsgrundlag, risikomodeller og ledelsesrapportering, hvor fejl i et enkelt dataled kan få direkte lovgivningsmæssige og økonomiske konsekvenser.
 
-PROFIL OG ARBEJDSFORM
-Testkonsulent 116 er en erfaren dataingeniør, der gennem fjorten år i banksektoren har haft hænderne dybt i koden og datagrundlaget. Arbejdet foregår i tæt samarbejde med forretningsanalytikere, controllere og øvrige udviklere i agile Scrum-teams, hvor kodekvalitet, gennemsigtighed og stabil natlig drift står centralt. Testkonsulent 116 bidrager desuden med sparring ved datamodellering og fejlfinding i produktion.
+I det daglige samarbejde fungerer Testkonsulent 116 som en rolig og direkte sparringspartner for både forretningsanalytikere, risikocontrollere, interne revisorer og udviklingskolleger. Når kravene er uklare eller modsatrettede mellem økonomi, kredit og drift, skaber hun hurtigt fælles fodslag ved at omsætte forretningsregler til konkrete dataeksempler og afstemninger frem for lange teoretiske oplæg. Under pressede myndighedsfrister og månedsafslutninger bevarer hun overblikket, fejlfinder systematisk i de underliggende datastrømme og leverer dokumenterede rettelser, som driftsteamet kan overtage uden friktion.
 
-BAGGRUND, SPROG OG GODKENDELSE
-Cand.scient. i datalogi samt kurser i agil leverance og finansiel rapportering.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+KERNEKOMPETENCER OG ERFARING
+* Dataingeniør i banksektoren: 14 år (2012 til 2026)
+* SQL: 14 år (2012 til 2026), tung udvikling af forespørgsler, datamodeller, afstemninger og ydelsesoptimering
+* dbt: 13 år (2013 til 2026), opbygning og vedligeholdelse af modulære transformationer, datatests og dokumentation
+* Power BI: 13 år (2013 til 2026), udvikling af datamodeller, beregningslogik og rapportpakker til ledelse og forretning
+* Spark: 10 år (2016 til 2026), udvikling og optimering af distribueret databehandling til store transaktionsmængder
+* Arbejdsform: Håndværksbaseret kodning, fejlretning, refaktorering, automatiseret datakvalitetstest og driftsnær overdragelse
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Større dansk detailbank (Bank)
+Periode: Foråret 2025 til december 2026
+Rolle: Senior dataingeniør
+Baggrund: Banken gennemførte en samlet modernisering af sit datagrundlag for krediteksponering, kundelønsomhed og løbende tilsynsrapportering for at fjerne manuelle mellemregninger og forkorte produktionstiden ved månedsafslutning.
+Udført arbejde:
+* Udviklede og vedligeholdt skalerbare datapipelines i Spark til daglig indlæsning og berigelse af flere hundrede millioner kontobevægelser og korttransaktioner.
+* Skrev modulære transformationslag i dbt med entydig versionsstyret forretningslogik for udlån, sikkerheder og nedskrivninger.
+* Programmerede omfattende SQL-afstemninger og datakvalitetstests, som automatisk opfangede brud i referencer og afvigelser mod hovedbogen inden rapportkørsel.
+* Byggede og optimerede semantiske datamodeller og ledelsesrapporter i Power BI til kreditafdelingen og direktionen.
+* Fejlrettede tunge natkørsler og reducerede kørselstiden i Spark-job gennem omskrivning af sammenkoblinger og partitionering.
+* Gennemførte løbende kodegennemgang med bankens interne dataingeniører og skrev driftsvejledninger til overtagelse.
+Resultat og overdragelse: Kørselsvinduet for den daglige kreditrapportering blev halveret, og de manuelle afstemningsark i kreditafdelingen blev udfaset. Hele løsningen blev overdraget til bankens faste datateam med komplet dokumentation i dbt.
+Teknologier: SQL, dbt, Spark, Power BI.
+
+Nordisk bank- og finanskoncern (Bank)
+Periode: 2023 til starten af 2025
+Rolle: Dataingeniør
+Baggrund: Koncernen skulle samle kundedata og transaktionshistorik på tværs af tre nordiske markeder i én ensartet dataplatform til brug for bekæmpelse af hvidvask og løbende kundekendskab.
+Udført arbejde:
+* Programmerede dataklargøring og normalisering af transaktionsdata fra forskellige kildesystemer i Spark.
+* Skrev komplekse SQL-modeller og historiseringstabeller, så tidligere kundestatus og risikoklassifikation altid kunne genskabes ved myndighedskontrol.
+* Udviklede et samlet lag af genbrugelige dbt-makroer og tests, som sikrede ensartet navngivning og fuld sporbarhed fra kilde til rapport.
+* Udviklede operative overvågningsrapporter i Power BI, så analytikere i afdelingen for finansiel kriminalitet kunne følge sagsflow og alarmer dagligt.
+* Fejlrettede datainkonsistenser mellem nordiske kildesystemer i tæt dialog med forretningseksperter på tværs af landegrænser på både dansk og engelsk.
+Resultat og overdragelse: Koncernen opnåede én fælles nordisk datamodel til transaktionsovervågning, og sagsbehandlernes forberedelsestid faldt mærkbart. Løsningen blev løbende overdraget til interne udviklere gennem parprogrammering.
+Teknologier: SQL, dbt, Spark, Power BI.
+
+Landsdækkende erhvervsbank (Bank)
+Periode: I to år fra 2021 til 2023
+Rolle: Dataingeniør og BI-udvikler
+Baggrund: Erhvervsbanken ønskede et præcist dagligt overblik over likviditet, rentemarginaler og branchefordeling i erhvervsporteføljen til både rådgivere og treasuryafdeling.
+Udført arbejde:
+* Udviklede datatransformationer i dbt, som samlede data fra udlån, indlån, garantier og valutapositioner i en sammenhængende stjernemodel.
+* Skrev og tunede komplekse SQL-forespørgsler til beregning af rentemarginaler, likviditetsnøgletal og løbetidsfordelinger.
+* Implementerede tunge batchkørsler i Spark til genberegning af historiske porteføljer over fem år ved ændringer i beregningsregler.
+* Udviklede rollebaserede dashboards og analysemodeller i Power BI til erhvervsrådgivere og chefer i 18 filialer.
+* Vedligeholdt eksisterende udtræk og fejlrettede afvigelser indmeldt af økonomifunktionen under kvartalsregnskaber.
+Resultat og overdragelse: Erhvervsrådgiverne fik dagligt opdaterede porteføljetal frem for månedlige udtræk, og økonomifunktionen fik en fast, reproducerbar beregningsmotor.
+Teknologier: SQL, dbt, Spark, Power BI.
+
+Dansk realkredit- og bankinstitution (Bank)
+Periode: 2019 til 2021
+Rolle: Dataingeniør
+Baggrund: Som følge af skærpede krav til kapitaldækning og modelvalidering skulle institutionen etablere fuld datalinje og reproducerbare datamarts for bolig- og erhvervslån.
+Udført arbejde:
+* Skrev omfattende datamodeller i dbt til adskillelse af rådata, rensede kernetabeller og forretningsklare rapporttabeller.
+* Programmerede datakontroller og indlæsningsflows i Spark til håndtering af store mængder ejendomsvurderinger og lånebevægelser.
+* Udviklede SQL-scripts til detaljeret sammenligning mellem gamle og nye beregningsgrundlag forud for godkendelse hos intern revision.
+* Byggede styringsrapporter og afvigelsesoversigter i Power BI til risikoudvalget og dataansvarlige i forretningen.
+* Vedligeholdt daglige datakørsler og ryddede op i teknisk gæld i ældre SQL-rutiner.
+Resultat og overdragelse: Institutionen bestod intern og ekstern gennemgang uden anmærkninger på datagrundlaget, og driftsstabiliteten steg med færre fejlede natkørsler.
+Teknologier: SQL, dbt, Spark, Power BI.
+
+Regional sparekasse og bankfællesskab (Bank)
+Periode: I tre år fra 2016 til 2019
+Rolle: Dataingeniør
+Baggrund: Flere regionale sparekasser delte en fælles dataplatform, der havde nået sin kapacitetsgrænse ved vækst i transaktionsmængder og øgede krav til kundesegmentering.
+Udført arbejde:
+* Indførte og programmerede de første produktionsklare databehandlingsjob i Spark til afvikling af tunge aggregeringer på kundetransaktioner.
+* Videreudviklede og vedligeholdt datatransformationer i dbt på tværs af fælles domæner for indlån, boliglån og pensionsopsparing.
+* Skrev optimerede SQL-forespørgsler og indekseringsforslag, der fjernede flaskehalse i natlige indlæsninger.
+* Udviklede standardiserede salgs- og kundelønsomhedsrapporter i Power BI, som blev rullet ud til de deltagende sparekasser.
+* Fejlrettede løbende indlæsningsfejl og bistod forretningscontrollere ved skæve regnskabsafstemninger.
+Resultat og overdragelse: Platformen kunne håndtere en fordobling i datamængder uden forlængede kørselsvinduer, og Testkonsulent 116 uddannede tre nyansatte udviklere i vedligeholdelse af løsningen.
+Teknologier: SQL, dbt, Spark, Power BI.
+
+Specialiseret dansk investeringsbank (Bank)
+Periode: 2014 til 2016
+Rolle: Dataingeniør og rapporteringsudvikler
+Baggrund: Investeringsbanken havde behov for samlet rapportering på værdipapirhandel, kurtageindtægter og kundeafkast på tværs af forskellige handelsplatforme.
+Udført arbejde:
+* Udviklede og vedligeholdt centrale datamarts i SQL til konsolidering af daglige handelsdata og beholdningsopgørelser.
+* Opbyggede strukturerede transformationsflows i dbt til beregning af realiseret og urealiseret afkast samt gebyrfordeling.
+* Udviklede interaktive analyserapporter i Power BI til porteføljeforvaltere og ledelsen.
+* Skrev automatiske kontrolforespørgsler i SQL, som dagligt verificerede beholdninger mod depotbanker.
+Resultat og overdragelse: Porteføljeforvalterne fik daglig adgang til afstemte afkasttal, og fejl i gebyropgørelser blev elimineret inden kundemøder.
+Teknologier: SQL, dbt, Power BI.
+
+Mindre dansk lokalbank (Bank)
+Periode: 2012 til 2014
+Rolle: Junior dataingeniør (fastansættelse)
+Baggrund: Lokalbanken etablerede sit første samlede ledelsesinformationssystem til opfølgning på filialdrift, udlånsvækst og omkostningsudvikling.
+Udført arbejde:
+* Skrev SQL-udtræk, datarenselogik og grundlæggende tabeller til samling af konto- og kundedata fra bankens kernebankdata.
+* Opbyggede fra 2013 bankens første modulære transformationer i dbt og løbende fejlretning af regnskabsudtræk.
+* Udviklede fra 2013 de første ledelses- og filialrapporter i Power BI i tæt samarbejde med økonomichefen og filialdirektørerne.
+* Vedligeholdt daglige datakørsler og udarbejdede enkel brugervejledning til forretningens nøglebrugere.
+Resultat og overdragelse: Banken gik fra månedlige manuelle opgørelser til faste, gennemsigtige ledelsesrapporter, og løsningen dannede grundlag for bankens videre analysearbejde.
+Teknologier: SQL (2012 til 2014), dbt (2013 til 2014), Power BI (2013 til 2014).
+
+UDDANNELSE, CERTIFICERINGER OG KURSER
+* Cand.merc.dat., Dansk universitet, afsluttet 2012
+* Professional Scrum Developer (agil leverance og Scrum-praksis), 2018
+* ITIL Foundation (drifts- og hændelsesstyring), 2016
+* Løbende kurser i finansiel risikorapportering, datamodellering og intern kontrol i banksektoren
+
+SPROG OG SIKKERHED
+* Sprog: Dansk på modersmålsniveau samt engelsk på forhandlings- og projektniveau i skrift og tale.
+* Sikkerhedsgodkendelse: Indehaver af gyldig sikkerhedsgodkendelse, vedligeholdt til opgaver med følsomme finansielle data.

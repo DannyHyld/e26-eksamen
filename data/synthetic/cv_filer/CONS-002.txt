@@ -1,10 +1,50 @@
-Testkonsulent 002
-konsulent002@example.com | +45 00 00 00 02 | Testvej 2, 0000 Testby
+# Curriculum Vitae: Testkonsulent 002
 
-Testkonsulent 002 arbejder som it-arkitekt i banksektoren, hvor rollen har varet i to år fra 2024 til 2026. I hele denne toårige periode har konsulenten arbejdet tæt sammen med forretning, risikostyring og driftsafdelinger om at sikre strukturerede og sporbare sikkerhedsløsninger.
+Kontakt: konsulent002@example.com | Telefon: +45 00 00 00 02 | Adresse: Testvej 2, 0000 Testby
+Status: Aktiv freelancekonsulent | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Gennem de seneste to år designede Testkonsulent 002 kontrolrammer og tekniske retningslinjer baseret på ISO 27001, så bankens kerneprocesser kunne dokumenteres og efterprøves ved eksterne revisioner. Samtidig fastlagde konsulenten krav og målarkitektur for efterlevelse af NIS2 på tværs af flere forretningsenheder, hvor både risikovurderinger og hændelsesrapportering blev indarbejdet i den overordnede arkitektur.
+## Personlig og faglig profil
 
-En central del af arbejdet siden 2024 har været overvågningsarkitektur. Her var konsulenten arkitekt for og tegnede løsningen omkring bankens SIEM, herunder logindsamling, alarmeringsprincipper og sammenhæng mellem forretningskritiske systemer og sikkerhedsoperationer. Opgaverne blev gennemført i tæt dialog med arkitekturråd, driftsledere og leverandører med brug af TOGAF og ITIL som fælles reference.
+Testkonsulent 002 er en struktureret og forretningsnær it- og sikkerhedsarkitekt med 2 års koncentreret erfaring fra bank- og finanssektoren. Fokus ligger på at omsætte komplekse regulatoriske krav og risikobilleder til overskuelige, gennemførbare arkitekturrammer inden for ISO 27001, NIS2 og SIEM. Rollen er konsekvent som arkitekt: at analysere mangler, tegne målbilleder, fastlægge designprincipper og udarbejde klare beslutningsoplæg, som udviklings-, drifts- og sikkerhedsteams kan realisere uden tvivl om retningen.
 
-Før den nuværende konsulentrolle gennemførte Testkonsulent 002 en kandidatuddannelse i it og organisation samt kurser i TOGAF og risikostyring i finansielle virksomheder. Arbejdssprogene er dansk og engelsk, og begge beherskes flydende i både dokumentation og præsentationer. Testkonsulent 002 er sikkerhedsgodkendt.
+I det daglige samarbejde skaber konsulenten ro omkring vanskelige prioriteringer mellem forretningens tempo og den finansielle sektors dokumentationskrav. Testkonsulent 002 taler lige let med forretningsansvarlige, interne revisorer og tekniske specialister og lægger vægt på at fjerne uklarhed tidligt i forløbet. Når tidsplaner presses af tilsynsfrister eller revisionsbemærkninger, hjælper en nøgtern, prioriteret tilgang med at holde fokus på de kontroller og designvalg, der reelt sænker risikoen.
+
+## Projekt- og ansættelseshistorik
+
+### Sikkerheds- og løsningsarkitekt, større dansk detailbank (banksektoren)
+Fra foråret 2026 til december 2026 (9 måneder)
+
+Banken stod over for en samlet styrkelse af sin digitale modstandskraft og havde behov for et sammenhængende arkitekturgrundlag, der forenede eksisterende informationssikkerhedsprocesser med skærpede krav til overvågning og hændelsesrapportering. Som ansvarlig løsningsarkitekt på sporet bandt konsulenten forretningskritiske bankfunktioner sammen med bankens sikkerhedsledelse og overvågningsopsætning.
+
+I hverdagen tegnede Testkonsulent 002 målbilledet for en opdateret sikkerhedsarkitektur baseret på ISO 27001 og fastlagde konkrete arkitekturkrav til opfyldelse af NIS2 på tværs af bankens kundevendte og interne systemlandskab. Derudover designede konsulenten en ny overordnet log- og korrelationsmodel for bankens SIEM, så de vigtigste betalingssystemer og adgangsgrænser blev prioriteret ensartet efter forretningskritikalitet. Arbejdet omfattede løbende udarbejdelse af referencemodeller, grænsefladekrav til leverandører samt arkitekturgennemgange med bankens tekniske teams, så alle leverancer overholdt de fastlagte principper.
+
+Ved opgavens afslutning i december 2026 stod banken med en godkendt målarkitektur, en prioriteret implementeringsplan for NIS2 og et komplet designgrundlag for udbygningen af SIEM, som bankens interne sikkerhedsteam uden friktion kunne tage direkte ind i driften.
+*Anvendte standarder og teknologier:* ISO 27001, NIS2, SIEM.
+
+### It-arkitekt med fokus på sikkerhed og compliance, nordisk finans- og bankkoncern (banksektoren)
+Fra sommeren 2025 til foråret 2026 (9 måneder)
+
+Koncernen gennemførte et tværgående program for at harmonisere sikkerhedsstyring og hændelsesovervågning på tværs af flere forretningsenheder med forskellig modenhed. Udfordringen var at sikre fælles dokumentation og ensartet risikostyring uden at bremse den løbende forretningsudvikling i de enkelte landeenheder.
+
+Som it-arkitekt kortlagde og designede konsulenten en fælles kontrol- og styringsstruktur funderet i ISO 27001, som direkte adresserede oplysnings-, risikostyrings- og leverandørkrav under NIS2. Konsulenten var arkitekt for den overordnede datastrøm og hændelseskategorisering ind mod koncernens centrale SIEM, hvor fokus var at reducere støj og sikre sporbarhed ved mistænkelig aktivitet. I det daglige omfattede opgaven at afholde arkitekturworkshops med systemejere, fastlægge obligatoriske sikkerhedskrav ved ændringer i bankens kernefunktioner samt udarbejde beslutningsnotater til koncernens arkitekturudvalg.
+
+Resultatet var et ensartet arkitekturrammeværk, der lukkede flere gentagne revisionspunkter og gav forretningsenhederne klare, genanvendelige skabeloner til nye løsningsdesign. Alle arkitekturbeskrivelser og beslutningslogge blev overdraget til koncernens faste arkitekturafdeling.
+*Anvendte standarder og teknologier:* NIS2, ISO 27001, SIEM.
+
+### Løsningsarkitekt, regional dansk sparekasse og erhvervsbank (banksektoren)
+Fra december 2024 til sommeren 2025 (6 måneder)
+
+Sparekassen ønskede at løfte sit modenhedsniveau inden for informationssikkerhed og etablere et samlet arkitekturoverblik forud for en kommende ekstern gennemgang. Der manglede en rød tråd mellem ledelsens politikker, kravene til eksterne driftsleverandører og den faktiske hændelsesovervågning.
+
+I rollen som løsningsarkitekt gennemførte konsulenten en struktureret gapanalyse op mod ISO 27001 og kravene i NIS2 og tegnede derpå et realistisk målbillede tilpasset bankens størrelse. Konsulenten fastlagde arkitekturprincipper for logning, opbevaring og eskalering i SIEM, så væsentlige sikkerhedshændelser kunne dokumenteres og følges op systematisk. Der blev udarbejdet sammenhængende oversigter over kritiske forretningsprocesser, leverandørafhængigheder og sikkerhedskontroller, og konsulenten gennemgik løbende designforslag med både forretningsledelsen og de tekniske driftsansvarlige.
+
+Banken opnåede et gennemarbejdet og sporbart arkitekturgrundlag, der gjorde det muligt at igangsætte målrettede forbedringer i korrekt rækkefølge.
+*Anvendte standarder og teknologier:* ISO 27001, SIEM, NIS2.
+
+## Uddannelse, certificeringer og formelle forhold
+
+* **Cand.merc.(it.)**, dansk handelshøjskole (afsluttet 2024), med speciale i it-styring, risikohåndtering og arkitektur i finansielle virksomheder.
+* **TOGAF Foundation**, certificeret i struktureret virksomheds- og løsningsarkitektur.
+* **ITIL Foundation**, kursus i driftsprocesser og hændelsesstyring.
+* **Sprog:** Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale på forretnings- og fagligt niveau).
+* **Sikkerhedsgodkendelse:** Har en gyldig sikkerhedsgodkendelse.

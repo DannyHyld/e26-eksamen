@@ -1,14 +1,131 @@
-KONSULENTPROFIL: Testkonsulent 188
-Kontakt: konsulent188@example.com, +45 00 00 01 88
+CURRICULUM VITAE: Testkonsulent 188
+
+Stamdata
+Navn: Testkonsulent 188
+E-mail: konsulent188@example.com
+Telefon: +45 00 00 01 88
 Adresse: Testvej 188, 0000 Testby
+Status: Aktiv konsulent
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-HVAD TESTKONSULENT 188 BIDRAGER MED
-Tolv års samlet indsats i den offentlige sektor fordelt på ti år som løsningsarkitekt (2016 til 2026) og to tidligere år som systemudvikler (2014 til 2016). Styrken ligger i at omsætte lovkrav, økonomi- og borgerprocesser til klare tekniske designs, som eksterne leverandører og interne teams kan bygge efter uden misforståelser.
+Faglig og personlig profil
+Testkonsulent 188 er en struktureret og forretningsorienteret it-arkitekt med ti års erfaring fra den offentlige sektor og forudgående to års praktisk udviklererfaring i samme domæne. Mit tyngdepunkt ligger i udformning af sammenhængende løsningsarkitektur for økonomi, indkøb, sagsunderstøttelse og administration hos statslige styrelser, regioner og kommunale fællesskaber.
 
-OPGAVEHISTORIK I DEN OFFENTLIGE SEKTOR
-* 2020 til 2026, Løsningsarkitekt i statslig styrelse: Fastlagde løsningsdesign for en samlet økonomistyring og sagsunderstøttelse på SAP S/4HANA. Testkonsulent 188 designede brugergrænsefladekoncepter i Fiori (seks år, 2020 til 2026) og var arkitekt for udvidelsesprincipper i ABAP, så standardfunktionalitet og kundespecifikke tilpasninger forblev adskilt.
-* 2016 til 2020, Løsningsarkitekt i offentligt moderniseringsprogram: Tegnede fra 2017 overgangsarkitekturen mod SAP S/4HANA (i alt ni år frem til 2026) og definerede fra 2018 arkitekturretningslinjer for integrationer og udvidelser i ABAP (i alt otte år frem til 2026). Indledte rollen i 2016 med overordnet systemdesign og kravafklaring i tæt samspil med forretningsenheder.
-* 2014 til 2016, Udvikler i offentlig it-enhed: Skrev, vedligeholdt og fejlrettede infrastrukturkode i Terraform gennem to år for at automatisere test- og driftsmiljøer.
+I mit daglige arbejde lægger jeg vægt på ordentlighed, klare beslutningsoplæg og respekt for den offentlige forvaltnings rammer, herunder udbudsregler, bevillingsstyring og revisionskrav. Jeg er vant til at sidde midt mellem forretningsledere, leverandører og interne driftsteams og skabe en fælles forståelse af løsningens målbillede, snitflader og begrænsninger. Når et projekt rammes af ændrede politiske prioriteringer eller stramme tidsplaner, hjælper jeg styregrupper og projektledere med at skære skarpt i omfanget, så de væsentligste krav kommer sikkert i drift uden at undergrave løsningens langsigtede vedligeholdelsesgrundlag.
 
-KURSER OG VILKÅR
-Cand.merc.dat., kursus i TOGAF, PRINCE2 Foundation samt erfaring med Scrum og offentlige udbudsforløb. Arbejdssprog er udelukkende dansk i både mundtlig og skriftlig kommunikation. Ikke sikkerhedsgodkendt.
+Erfaringsoversigt
+* Roller og branche: 10 år som arkitekt i den offentlige sektor (foråret 2016 til december 2026) samt 2 år som udvikler i den offentlige sektor (foråret 2014 til foråret 2016).
+* Teknologier i arkitektroller: SAP S/4HANA (9 år), ABAP (8 år) og Fiori (6 år).
+* Teknologi i udviklerrolle: Terraform (2 år).
+* Primær arbejdsform: Arkitekturdesign, målbilleder, løsningsskitser, governance og kvalitetssikring af leverancer som arkitekt; kodning, vedligeholdelse og fejlretning som udvikler.
+
+Udvalgte kundeopgaver og ansættelser
+
+Opdrag 1: Statslig styrelse under ministerieområde (offentlig)
+Periode: Foråret 2024 til december 2026
+Rolle: Ledende løsningsarkitekt
+Baggrund: Styrelsen gennemførte en større opgradering og harmonisering af økonomi-, tilskuds- og indkøbsprocesser på tværs af flere underliggende enheder med fokus på enklere sagsgange og bedre ledelsesinformation.
+Udførte opgaver:
+* Var arkitekt for det samlede målbillede for forretningens kerneprocesser i SAP S/4HANA og fastlagde principper for standardnær indretning.
+* Designede rollebaserede brugergrænseflader og arbejdsgange i Fiori til både økonomimedarbejdere, godkendere og lokale projektledere.
+* Tegnede arkitekturen for udvalgte myndighedsspecifikke udvidelser i ABAP og fastlagde strenge rammer for, hvornår kundetilpasning måtte anvendes frem for standardfunktionalitet.
+* Gennemgik leverandørens tekniske løsningsbeskrivelser og sikrede sammenhæng med styrelsens overordnede arkitekturprincipper og revisionskrav.
+* Udarbejdede beslutningsoplæg til styregruppen ved større scopevalg og overleverede samlet arkitekturdokumentation til styrelsens interne arkitekter.
+Resultat: Første og anden hovedleverance gik i stabil drift til den planlagte termin med mærkbart færre specialtilpasninger end i styrelsens tidligere løsning.
+Teknologier: SAP S/4HANA, Fiori, ABAP.
+
+Opdrag 2: Større dansk region (offentlig)
+Periode: 2022 til foråret 2024
+Rolle: Forretnings- og løsningsarkitekt
+Baggrund: Regionen ønskede at forenkle indkøbs-, varebestillings- og fakturagodkendelsesforløb for hospitaler og administrative enheder samt forbedre brugervenligheden for decentrale bestillere.
+Udførte opgaver:
+* Fastlagde løsningsarkitekturen for det samlede indkøbs- og godkendelsesflow i SAP S/4HANA på tværs af regionens enheder.
+* Designede en samlet brugeroplevelses- og app-struktur i Fiori, så kliniske og administrative medarbejdere fik hurtig adgang til daglige bestillinger og bilagsgodkendelse.
+* Var arkitekt for de nødvendige tilpasninger og grænseflader i ABAP til samspil med regionens øvrige forvaltningssystemer.
+* Afholdt løbende arkitekturworkshops med både indkøbsafdeling, økonomikonsulenter og ekstern implementeringspartner.
+* Kvalitetssikrede teststrategi og driftsforberedelse frem mod udrulning på flere matrikler.
+Resultat: Regionen fik en ensartet indkøbs- og godkendelsesløsning med høj brugeradoption og kortere gennemløbstid på leverandørfakturaer.
+Teknologier: SAP S/4HANA, Fiori, ABAP.
+
+Opdrag 3: Kommunalt it-fællesskab for flere jyske kommuner (offentlig)
+Periode: 2020 til 2022
+Rolle: Løsningsarkitekt
+Baggrund: Flere samarbejdende kommuner skulle etablere en fælles model for økonomistyring, anlægsregnskab og selvbetjening for decentrale institutionsledere.
+Udførte opgaver:
+* Tegnede den fælles løsningsarkitektur i SAP S/4HANA med klar adskillelse mellem fælles kommunale standarder og lokale konteringsbehov.
+* Designede de første fælles brugergrænseflader i Fiori til budgetopfølgning og godkendelsesopgaver for institutionsledere.
+* Fastlagde designretningslinjer for specialudviklede rapporter og afstemningsrutiner i ABAP, så koden forblev overskuelig og opgraderingsvenlig.
+* Rådgav it-fællesskabets ledelse om faseopdeling af udrulningen og styring af afhængigheder mellem kommunerne.
+* Sikrede gennemarbejdet dokumentation og videnoverførsel til fællesskabets egne systemforvaltere.
+Resultat: De deltagende kommuner kom samlet på den nye model med færre driftsafvigelser og langt bedre mulighed for fælles vedligeholdelse.
+Teknologier: SAP S/4HANA, Fiori, ABAP.
+
+Opdrag 4: Statslig forvaltningsmyndighed (offentlig)
+Periode: Efteråret 2018 til udgangen af 2019
+Rolle: Løsningsarkitekt
+Baggrund: Myndigheden skulle omlægge sin opkrævnings- og bevillingsunderstøttelse for at imødekomme nye lovkrav og højere krav til sporbarhed i regnskabet.
+Udførte opgaver:
+* Var arkitekt for tilpasning af centrale økonomi- og opkrævningsflows i SAP S/4HANA.
+* Fastlagde strukturen for forretningsregler, valideringer og myndighedsudtræk i ABAP, som blev implementeret af myndighedens udviklingsteam.
+* Afklarede sammenhængen mellem lovgivningskrav, forretningsgange og tekniske begrænsninger i tæt dialog med jurister og kontorchefer.
+* Gennemførte løbende arkitekturgennemgange og afviste løsningsforslag, der ville skabe unødig teknisk gæld.
+Resultat: Myndigheden overholdt de lovbestemte frister ved årsskiftet med fuld revisionssporbarhed i alle centrale posteringer.
+Teknologier: SAP S/4HANA, ABAP.
+
+Opdrag 5: Offentlig uddannelses- og forskningsinstitution (offentlig)
+Periode: Foråret 2018 til efteråret 2018
+Rolle: Arkitekt
+Baggrund: Institutionen havde brug for arkitekturstøtte til at samle projektøkonomi og bevillingsstyring på tværs af fakulteter og forskningsprojekter.
+Udførte opgaver:
+* Designede samspillet mellem projektregnskab, time- og omkostningsfordeling samt periodisk rapportering i SAP S/4HANA.
+* Fastlagde arkitekturkrav og designspecifikationer til brugerdefinerede afstemnings- og konteringsfunktioner i ABAP.
+* Støttede projektledelsen i afklaring af krav og prioritering mellem ønsket funktionalitet og vedligeholdelsesomkostninger.
+* Udarbejdede overgangsplan og afleverede gennemarbejdede arkitekturtegninger til institutionens it-afdeling.
+Resultat: Institutionen opnåede ensartet økonomiopfølgning på tværs af bevillinger og et markant bedre beslutningsgrundlag for projektledere.
+Teknologier: SAP S/4HANA, ABAP.
+
+Opdrag 6: Regionalt indkøbs- og økonomifællesskab (offentlig)
+Periode: Foråret 2017 til foråret 2018
+Rolle: Arkitekt
+Baggrund: Fællesskabet iværksatte sit første hovedspor mod en ny fælles økonomistyringsplatform og havde behov for en arkitekt til at tegne fundamentet.
+Udførte opgaver:
+* Tegnede det overordnede løsningsdesign og datagrundlag for kerneprocesserne i SAP S/4HANA.
+* Udarbejdede løsningsbeskrivelser for stamdata, kontoplan og godkendelsesstruktur på tværs af de tilknyttede enheder.
+* Faciliterede faglige afklaringer mellem økonomi, indkøb og systemejere for at sikre en realistisk implementeringsplan.
+* Evaluerede leverandørløsningsforslag og opsatte klare acceptkriterier for arkitekturkvalitet.
+Resultat: Fællesskabet fik et gennemarbejdet og godkendt arkitekturfundament, som den efterfølgende implementering byggede direkte videre på.
+Teknologi: SAP S/4HANA.
+
+Opdrag 7: Større dansk kommune (offentlig)
+Periode: Foråret 2016 til foråret 2017
+Rolle: Arkitekt
+Baggrund: Kommunen forberedte en flerårig modernisering af sine centrale administrative og økonomiske forvaltningssystemer og havde brug for en arkitekt i foranalyse- og designfasen.
+Udførte opgaver:
+* Udarbejdede målbillede, forretningsarkitektur og overordnede principper for fremtidig samling af økonomi- og indkøbsprocesser.
+* Kortlagde afhængigheder mellem kommunens fagsystemer og identificerede risici ved datakonvertering og snitflader.
+* Bidrog med tekniske krav og løsningsrammer til udbudsmateriale og styregruppebeslutninger.
+* Opbyggede fælles begrebsmodel på tværs af forvaltningerne, så efterfølgende løsningsdesign fik et ensartet sprog.
+Resultat: Testkonsulent 188 leverede et beslutningsgrundlag, som kommunalbestyrelsen og direktionen brugte direkte til godkendelse af det efterfølgende moderniseringsprogram.
+
+Opdrag 8: Offentlig drifts- og infrastrukturorganisation (offentlig)
+Periode: Foråret 2014 til foråret 2016
+Rolle: Systemudvikler
+Baggrund: Organisationen leverede fælles it-driftsmiljøer til flere offentlige myndigheder og ønskede at gå fra manuel oprettelse af miljøer til reproducerbar, kodebaseret opsætning.
+Udførte opgaver:
+* Udviklede, skrev og programmerede genbrugelige infrastrukturmoduler i Terraform til oprettelse af test-, præproduktions- og driftsmiljøer.
+* Vedligeholdt og fejlrettede eksisterende konfigurationer i Terraform ved løbende miljøændringer og udvidelser.
+* Indførte faste kodestandarder og afprøvede ændringer i isolerede testmiljøer før udrulning til myndighederne.
+* Dokumenterede modulstruktur og driftsprocedurer og lærte interne driftsmedarbejdere op i daglig vedligeholdelse.
+Resultat: Tiden til oprettelse af nye testmiljøer blev reduceret fra flere uger til under én dag med færre konfigurationsfejl.
+Teknologi: Terraform.
+
+Uddannelse, kurser og certificeringer
+* Cand.merc.(it.), dansk handelshøjskole, 2009 til 2014.
+* TOGAF certificering i virksomheds- og løsningsarkitektur, 2018.
+* PRINCE2 Practitioner, projektstyring i offentlige it-projekter, 2017.
+* SAFe og agil leverance i større offentlige programmer, kursusforløb, 2022.
+* ITIL Foundation, 2015.
+
+Sprog og sikkerhedsgodkendelse
+* Sprog: Dansk på modersmålsniveau i skrift og tale. Alle opgaver, workshops og leverancer gennemføres på dansk.
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

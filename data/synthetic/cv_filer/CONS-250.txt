@@ -1,14 +1,148 @@
-Testkonsulent 250
-Mail: konsulent250@example.com
+CURRICULUM VITAE
+
+Navn: Testkonsulent 250
+E-mail: konsulent250@example.com
 Telefon: +45 00 00 02 50
 Adresse: Testvej 250, 0000 Testby
+Rolle: Senior mainframe- og systemudvikler
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål)
 
-Testkonsulent 250 har tretten års erfaring som softwareudvikler i detailbranchen, hvor arbejdet fra 2013 til 2026 har været koncentreret om forretningskritiske systemer til vareflow, prisberegning og lagerstyring. Fokus har gennem hele perioden været på stabil kode, grundig fejlfinding og et tæt samarbejde med forretningens driftsansvarlige.
+1. FAGLIG OG PERSONLIG PROFIL
 
-Fra 2014 til 2026, svarende til tolv år, har Testkonsulent 250 programmeret, udbygget og vedligeholdt centrale applikationer i COBOL, herunder kampagneberegninger, varedisponering og afstemning mellem centrallager og butikker. Siden 2015 har konsulenten i elleve år udviklet og fejlrettet online-transaktioner i CICS, så ekspeditioner og vareopslag afvikles hurtigt selv under spidsbelastning i højsæsoner.
+Jeg er en erfaren systemudvikler med 13 års sammenhængende erfaring fra detailbranchen, hvor jeg har arbejdet med forretningskritiske kernesystemer til vareflow, prissætning, lagerstyring, kampagner og kasseafregning. Siden november 2013 har jeg haft hænderne dybt nede i koden i store, transaktionstunge miljøer, hvor stabilitet, svartider og fejlfri afvikling er afgørende for hundredevis af butikker hver eneste dag.
 
-I ti år fra 2016 til 2026 har konsulenten desuden kodet og vedligeholdt programkomponenter i miljøer på z/OS, hvor stabilitet og planlagte udgivelser er afgørende for detailkædens daglige åbningstider. Siden 2017, i alt ni år, har konsulenten skrevet og optimeret dataudtræk samt programlogik op mod DB2, så lagerrapportering og ordrebehandling fungerer uden flaskehalse.
+I samarbejdet er Testkonsulent 250 kendt som en rolig, grundig og pålidelig udvikler, der tager ejerskab for hele forløbet fra afklaring af forretningskrav til kodning, test, idriftsættelse og fejlretning i produktion. Jeg foretrækker klare aftaler og direkte kommunikation med både forretningsfolk, produktejere og driftsansvarlige. Når et problem opstår i et kerneforløb, bevarer jeg overblikket, analyserer årsagen til bunds og retter koden ordenligt i stedet for at lave midlertidige lappeløsninger.
 
-Arbejdet er udført i både agile Scrum-teams og efter faste ændringsprocesser inspireret af ITIL. Konsulenten har løbende gennemført kurser i agil leverance, testteknik og kravhåndtering.
+Jeg trives godt i både faste udviklingsteams og mindre specialopgaver, hvor ældre kode skal gøres overskuelig, hurtigere og lettere at vedligeholde. En stor del af min styrke ligger i at kunne læse komplekse eksisterende programmer, forstå den forretningslogik der gemmer sig i dem, og omsætte nye ønsker fra detailforretningen til sikker og veltestet kode uden at forstyrre den daglige butiksdrift.
 
-Sprog: Dansk flydende i skrift og tale. Sikkerhedsgodkendelse: Testkonsulent 250 er sikkerhedsgodkendt.
+2. KERNEKOMPETENCER
+
+Rolle og branche:
+- Udvikler / senior systemudvikler: 13 år (2013 til 2026)
+- Detailhandel (dagligvarer, byggemarkeder, stormagasiner og specialistkæder): 13 år
+
+Teknologier:
+- COBOL: 12 år (2014 til 2026)
+- CICS: 11 år (2015 til 2026)
+- z/OS: 10 år (2016 til 2026)
+- DB2: 9 år (2017 til 2026)
+
+Metoder og arbejdsformer:
+- Scrum, ITIL, struktureret programtest, præstationsoptimering, fejlfinding i produktionsmiljøer og teknisk dokumentation.
+
+3. ERHVERVS- OG PROJEKTERFARING
+
+Periode: Januar 2025 til december 2026 (2 år)
+Kunde og branche: Landsdækkende dansk dagligvarekoncern (detail)
+Rolle: Senior mainframe-udvikler
+Baggrund: Koncernen gennemførte en omfattende omlægning af sin centrale pris- og kampagnemotor for at kunne opdatere priser, medlemsrabatter og tilbud hurtigere på tværs af flere hundrede butikker.
+Opgaver og ansvar:
+- Udviklede nye forretningsmoduler i COBOL til beregning af kombinerede kampagnerabatter og mængdetilbud i realtid.
+- Programmerede nye online-transaktioner i CICS, så butikkernes kassesystemer kunne hente opdaterede prisoplysninger uden ventetid.
+- Skrev og optimerede dataadgang, tabeller og forespørgsler mod DB2 for at mindske låsekonflikter under spidsbelastning fredag og lørdag.
+- Vedligeholdt og tilpassede centrale driftsforløb og natkørsler på z/OS i forbindelse med daglig prisudsendelse til butikkerne.
+- Fejlrettede komplekse afvigelser i eksisterende afregningsprogrammer under prøvekørsler og i de første uger efter idriftsættelse.
+- Deltog i daglige tavlemøder med forretningens prisansvarlige for at afklare særtilfælde i beregningsreglerne.
+Resultater: Svartiden på prisopslag faldt mærkbart i myldretiden, og kæden gik i drift med den nye kampagnemotor uden uplanlagte afbrydelser i butikkerne.
+Teknologier: COBOL, CICS, z/OS, DB2.
+
+Periode: Februar 2023 til december 2024 (1 år og 11 måneder)
+Kunde og branche: Nordisk detailhandelskæde inden for bolig og byggemarked (detail)
+Rolle: Senior systemudvikler
+Baggrund: Kæden skulle samle lagerstyring og genbestilling for både fysiske varehuse og netordrer i ét fælles kernesystem for at nedbringe fejlbeholdninger og forsinkede leveringer.
+Opgaver og ansvar:
+- Udviklede nye programmer i COBOL til samlet beholdningsopdatering ved varemodtagelse, salg og returnering.
+- Programmerede og vedligeholdt online-skærmbilleder og transaktionsforløb i CICS til brug for lager- og indkøbsmedarbejdere.
+- Skrev datamodelleringsændringer og effektive opslag i DB2 for at håndtere højere datamængder fra nye varehuse.
+- Vedligeholdt afviklingsforløb og overvågningsrutiner på z/OS for den natlige genbestillingskørsel.
+- Fejlrettede historiske fejl i lageroptællingsprogrammer, som tidligere havde skabt uoverensstemmelser mellem regnskab og fysisk lager.
+- Udarbejdede kørselsvejledninger og testcases sammen med forretningens superbugere før overdragelse til drift.
+Resultater: Antallet af manuelle lagerkorrektioner faldt med over en tredjedel, og natkørslen blev afviklet mere end 40 minutter hurtigere end tidligere.
+Teknologier: COBOL, CICS, z/OS, DB2.
+
+Periode: Marts 2021 til januar 2023 (1 år og 11 måneder)
+Kunde og branche: Større dansk detailkoncern med fysiske butikker og nethandel (detail)
+Rolle: Senior softwareudvikler
+Baggrund: Efter kraftig vækst i kundeantallet havde koncernens kundeklub- og pointafregningssystem ramt kapacitetsgrænsen, hvilket gav langsomme afregninger og forsinkelser i bonusudbetalinger.
+Opgaver og ansvar:
+- Programmerede omskrivning af de mest belastede beregningsmoduler i COBOL for at sænke ressourceforbruget.
+- Udviklede nye transaktioner i CICS til øjeblikkelig opskrivning og indløsning af optjente kundepoint ved kassen.
+- Optimerede eksisterende tabeller, nøgler og adgangsveje i DB2 efter systematisk måling af tunge kørsler.
+- Vedligeholdt og fejlrettede afviklingsmiljø og fejlhåndtering under z/OS i samarbejde med driftsafdelingen.
+- Skrev automatiserede testdata og gennemførte omfattende regressionstest før hver kvartalsvis leverance.
+Resultater: Systemet håndterede julehandlen med rekordhøj transaktionsvolumen uden driftsstop, og afregningstiden ved månedsskifte blev halveret.
+Teknologier: COBOL, CICS, z/OS, DB2.
+
+Periode: Maj 2019 til februar 2021 (1 år og 10 måneder)
+Kunde og branche: Dansk supermarkedskæde og logistikselskab i detailbranchen (detail)
+Rolle: Mainframe-udvikler
+Baggrund: Virksomheden indførte nye krav til sporbarhed på ferskvarer samt skærpet kontrol med udløbsdatoer mellem centrallager og butikker.
+Opgaver og ansvar:
+- Udviklede udvidelser i COBOL til sporing af varepartier fra leverandørmodtagelse til den enkelte butik.
+- Skrev nye dialogtransaktioner i CICS, så lagermedarbejdere hurtigt kunne slå partihistorik op ved tilbagetrækninger.
+- Programmerede opdateringsrutiner og udtræk i DB2 til daglig rapportering af svind og udløbsrisiko.
+- Vedligeholdt natlige datakørsler og oprydningsrutiner på z/OS for at sikre stabile driftsvinduer.
+- Fejlrettede fejl i eksisterende grænseflader mellem centrallagerets plukkesystem og hovedsystemet.
+Resultater: Tiden til at identificere berørte butikker ved en varetilbagetrækning blev reduceret fra flere timer til få minutter.
+Teknologier: COBOL, CICS, z/OS, DB2.
+
+Periode: August 2017 til april 2019 (1 år og 9 måneder)
+Kunde og branche: Regional detailhandelsgruppe med dagligvare- og discountbutikker (detail)
+Rolle: Systemudvikler
+Baggrund: Gruppen overtog et større antal nye butikker og skulle indlemme dem i det centrale kasseafregnings- og bogføringssystem uden at forstyrre den igangværende drift.
+Opgaver og ansvar:
+- Programmerede nye afregnings- og fordelingsregler i COBOL for de tilkøbte butikskæder.
+- Udviklede og tilpassede online-transaktioner i CICS til butikschefernes daglige kasseafstemning.
+- Skrev nye tabeller, indlæsningsprogrammer og forespørgsler i DB2 i takt med at data fra de gamle systemer blev samlet i hoveddatabasen.
+- Vedligeholdt driftskørsler og sikrede stabil afvikling under z/OS ved månedsluk og årsafslutning.
+- Fejlrettede uoverensstemmelser i moms- og kontoopdeling under parallelkørsel mellem det gamle og det nye system.
+Resultater: Samtlige tilkøbte butikker blev flyttet over på det centrale system til tiden og med fuld overensstemmelse i regnskabet fra første dag.
+Teknologier: COBOL, CICS, z/OS, DB2.
+
+Periode: Oktober 2015 til juli 2017 (1 år og 10 måneder)
+Kunde og branche: Landsdækkende specialistkæde i detailbranchen (detail)
+Rolle: Softwareudvikler
+Baggrund: Kæden ønskede at modernisere sin håndtering af leverandørfakturaer, varemodtagelser og prisafvigelser for at nedbringe det manuelle arbejde i økonomiafdelingen.
+Opgaver og ansvar:
+- Skrev nye kontrol- og afstemningsprogrammer i COBOL til automatisk sammenligning af indkøbsordrer og leverandørfakturaer.
+- Programmerede og vedligeholdt CICS-transaktioner til godkendelse og efterbehandling af afvigende fakturaer.
+- Arbejdede fra slutningen af 2016 direkte med driftsafvikling, filhåndtering og fejlsporing på z/OS i forbindelse med kædens plattformsløft.
+- Fejlrettede eksisterende rabatberegninger og vedligeholdt ældre hjælpeprogrammer i hovedsystemet.
+- Indgik i tæt dialog med bogholderi og indkøbsafdeling om test af nye kontrolregler.
+Resultater: Andelen af fakturaer, der gik direkte igennem uden manuel behandling, steg fra cirka halvdelen til over fire femtedele.
+Teknologier: COBOL, CICS, z/OS (fra slutningen af 2016).
+
+Periode: November 2013 til september 2015 (1 år og 11 måneder)
+Kunde og branche: Dansk indkøbs- og detailkæde (detail)
+Rolle: Udvikler (fastansat)
+Baggrund: Testkonsulent 250 startede sin karriere i detailbranchen i kædens interne udviklingsafdeling med ansvar for vedligeholdelse og løbende udvidelser af centrale vare- og prisprogrammer.
+Opgaver og ansvar:
+- Vedligeholdt og fejlrettede eksisterende vare-, pris- og sortimentsprogrammer i samarbejde med ældre udviklere.
+- Programmerede fra efteråret 2014 selvstændigt nye moduler og rettelser i COBOL til håndtering af sæsonvarer og prisændringer.
+- Udviklede fra efteråret 2015 sine første online-transaktioner i CICS til hurtigt vareopslag for indkøbskontoret.
+- Skrev teknisk dokumentation for eksisterende programmer, som tidligere manglede opdaterede beskrivelser.
+- Gennemførte enhedstest og systemtest før månedlige opdateringer til butiksnettet.
+Resultater: Nedbragte bunken af mindre fejlrettelser i varekartoteket markant og opbyggede et stærkt fagligt fundament inden for udvikling til detailhandlens kernesystemer.
+Teknologier: COBOL (fra 2014), CICS (fra 2015).
+
+4. UDDANNELSE, KURSER OG CERTIFICERINGER
+
+Uddannelse:
+- Datamatiker, dansk erhvervsakademi (afsluttet 2013)
+
+Certificeringer og kurser:
+- ITIL Foundation
+- Scrum Master certificering
+- Videregående kurser i programoptimering i COBOL, transaktionshåndtering i CICS samt data- og ydelsestuning i DB2 under z/OS.
+
+5. PRAKTISKE OPLYSNINGER
+
+Sprog:
+- Dansk: Modersmål, flydende i skrift og tale.
+
+Sikkerhedsgodkendelse:
+- Har gyldig sikkerhedsgodkendelse.
+
+Samlet profil:
+- 13 års erfaring som udvikler i detailbranchen med fokus på stabil og effektiv kode i COBOL, CICS, z/OS og DB2.

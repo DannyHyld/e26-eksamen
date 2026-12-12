@@ -1,18 +1,192 @@
-Testkonsulent 158
-Mail: konsulent158@example.com
+# Curriculum Vitae: Testkonsulent 158
+
+**Stamdata**
+Navn: Testkonsulent 158
+E-mail: konsulent158@example.com
 Telefon: +45 00 00 01 58
 Adresse: Testvej 158, 0000 Testby
+Status: Aktiv
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse haves
 
-HVEM ER KONSULENTEN?
-Testkonsulent 158 er projektleder med ti års erfaring i energisektoren (2016 til 2026). Gennem hele perioden har fokus været at styre komplekse leverancer fra opstart til stabil drift med tydelig opfølgning på budget, tidsplan og risici.
+---
 
-LEDELSESERFARING I ENERGISEKTOREN
-Fra 2016 til 2021 ledte konsulenten flere projekter omkring afregning, målerdata og samarbejde mellem forretningsafdelinger og eksterne leverandører. Fra 2021 flyttede ansvaret over på større tekniske moderniseringsprogrammer i energiselskaber, hvor koordinering af flere parallelle teams stod centralt.
+## Ledelses- og konsulentprofil
 
-STYRING AF TEKNISKE SPOR
-* Terraform (fem år, 2021 til 2026): Var ansvarlig for planlægning, budget og interessenthåndtering i et femårigt program, hvor infrastrukturteams indførte fælles arbejdsgange omkring Terraform.
-* Docker (tre år, 2023 til 2026): Ledte et treårigt leverancespor med fokus på overgang til pakning af energiselskabets applikationer i Docker, herunder leverandørstyring og godkendelsesporte.
-* AWS og Kubernetes (to år, 2024 til 2026): Koordinerede fra 2024 til 2026 de organisatoriske og tidsmæssige rammer for et program, hvor nye driftsplatforme i AWS og Kubernetes blev klargjort og overdraget til driftsorganisationen.
+Testkonsulent 158 er en erfaren it-projektleder med 10 års fokuseret erfaring fra energisektoren. Siden slutningen af 2016 har konsulenten ledet komplekse it- og platformsprojekter for både nordiske energikoncerner, regionale elnetselskaber, fjernvarmevirksomheder og forsyningsselskaber. De seneste fem år har tyngdepunktet ligget på styring af tekniske moderniserings- og cloud-forløb, hvor leverancerne har bygget på Terraform (5 år), Docker (3 år), AWS (2 år) og Kubernetes (2 år).
 
-CERTIFICERINGER OG RAMMER
-Testkonsulent 158 er certificeret i PRINCE2 og ITIL samt vant til SAFe. Taler og skriver dansk og engelsk. Konsulenten er sikkerhedsgodkendt.
+Styrken hos Testkonsulent 158 ligger i evnen til at skabe ro, retning og tydelig ansvarsfordeling mellem forretning, driftsorganisation, udviklingsteams og eksterne leverandører. I energisektoren er konsekvenserne af fejl eller forsinkelser ofte synlige for både forsyningssikkerhed, afregning og myndighedskrav. Derfor arbejder konsulenten disciplineret med realistiske tidsplaner, gennemsigtig budgetstyring, tidlig afdækning af afhængigheder og skarp styregrupperapportering.
+
+I hverdagen er Testkonsulent 158 synlig for holdet uden at blande sig i tekniske detaljer, der bedst løses af specialisterne selv. Konsulenten forstår de tekniske begreber og arkitektoniske valg godt nok til at stille de rigtige spørgsmål til estimater, risici og driftsmodenhed, samtidig med at kommunikationen op mod direktion og forretningsejere forbliver enkel og beslutningsklar. Når tidsplaner presses, samler konsulenten hurtigt parterne om få, klare prioriteringer og skærer opgaver til i stedet for at lade projektet skride.
+
+---
+
+## Erfaringsramme, metoder og teknologisk domæne
+
+* **Rolle:** Projektleder, it-projektleder og teknisk projektleder (10 års erfaring, december 2016 til december 2026)
+* **Branche:** Energisektoren (elnet, vedvarende energi, fjernvarme, energihandel og forsyning)
+* **Ledelsesområder:** Budgetansvar, tids- og milepælsstyring, leverandørledelse, risikostyring, styregrupperapportering, udbud og overdragelse til drift
+* **Teknologiske leveranceområder (ledelsesansvar):** Terraform (5 år), Docker (3 år), AWS (2 år), Kubernetes (2 år)
+* **Metoder og rammeværk:** PRINCE2, Scrum, SAFe og ITIL
+
+---
+
+## Projekt- og leverancehistorik
+
+### Nordisk energikoncern med produktion af vedvarende energi (Energi)
+**Periode:** December 2024 til december 2026 (2 år)
+**Rolle:** Teknisk projektleder
+
+**Forretningsramme:**
+Koncernen stod over for at modernisere sin fælles it-platform til overvågning af energiproduktion, prognoseberegninger og markedsrapportering på tværs af flere nordiske lande. Platformen skulle flyttes til en mere skalerbar cloud-opbygning, der kunne håndtere kraftigt voksende datamængder fra nye energianlæg uden at gå på kompromis med driftsstabiliteten.
+
+**Ledelsesansvar og leverance:**
+* Ledte et tværfagligt programspor med tyve interne specialister og eksterne konsulenter fordelt på to lande.
+* Havde det samlede budgetansvar og styrede løbende forbrug, bemanding og milepæle op mod koncernens it-styregruppe.
+* Koordinerede samarbejdet mellem plads- og platformsteam, driftsorganisation og forretningsenheder omkring flytning af løsninger til AWS og Kubernetes.
+* Var ansvarlig for fremdrift og leveranceplaner på standardiseringen af driftsmiljøer med Docker og infrastrukturstyring baseret på Terraform.
+* Styrede risikolog, afhængigheder til eksisterende produktionsanlæg og godkendelsesforløb forud for overgang til fuld drift.
+* Ledte overdragelsesforløbet til den permanente driftsorganisation, herunder bemandingsplaner og uddannelse af driftsmedarbejdere.
+
+**Resultat:**
+Programmet leverede til aftalt tid og inden for budgetrammen. De primære produktions- og prognosesystemer blev flyttet uden driftsforstyrrelser, og koncernen opnåede hurtigere opstart af nye energianlæg i platformen.
+
+**Teknologier i projektet:** AWS, Kubernetes, Docker, Terraform
+
+---
+
+### Regionalt energiselskab med elnet og handel (Energi)
+**Periode:** December 2023 til november 2024 (1 år)
+**Rolle:** It-projektleder
+
+**Forretningsramme:**
+Energiselskabet havde behov for at ensarte den måde, interne applikationer til netplanlægning og kundeafregning blev pakket, testet og sat i drift på. De hidtidige udrulninger var manuelle og førte ofte til planlagte driftsvinduer i weekenderne.
+
+**Ledelsesansvar og leverance:**
+* Var ansvarlig for planlægning, tidsplan og budget i et moderniseringsprojekt på tværs af tre applikationsteams og den centrale it-drift.
+* Ledte leverandørsamarbejdet og sikrede tydelige acceptkriterier for overgangen til containerbaseret afvikling med Docker og automatiserede miljøopsætninger i Terraform.
+* Koordinerede testforløb med forretningens nøglebrugere, så kritiske afregningskørsler blev verificeret før hver dellancering.
+* Styrede ugentlige statusmøder og håndterede eskaleringer omkring ressourcekonflikter mellem drift og projekt.
+* Gennemførte struktureret forandringsledelse over for driftsafdelingen, så nye arbejdsgange blev forankret fra første dag.
+
+**Resultat:**
+Antallet af fejlslagne udrulninger faldt markant, og selskabet kunne gå fra månedlige til ugentlige opdateringer inden for normal arbejdstid.
+
+**Teknologier i projektet:** Docker, Terraform
+
+---
+
+### Landsdækkende dansk energiselskab inden for el og varme (Energi)
+**Periode:** December 2021 til november 2023 (2 år)
+**Rolle:** Projektleder
+
+**Forretningsramme:**
+Efter en fusion mellem to energiselskaber var der brug for at samle it-infrastrukturen og etablere ensartede principper for opbygning og forvaltning af driftsmiljøer. Ledelsen ønskede hurtigere levering af test- og produktionsmiljøer og bedre overblik over omkostningerne.
+
+**Ledelsesansvar og leverance:**
+* Ledte konsolideringsprojektet fra indledende foranalyse og beslutningsoplæg til afsluttet implementering og gevinstrealisering.
+* Havde ansvar for projektbudget, leverandørkontrakter og rapportering til direktion og styregruppe.
+* Styrede arbejdsstrømmen omkring indførelse af standardiseret infrastrukturstyring med Terraform på tværs af selskabets centrale platforme.
+* Koordinerede prioriteringer mellem projektteamet og den daglige it-drift, så eksisterende kunderelaterede systemer ikke blev påvirket.
+* Fastlagde og fulgte op på milepæle for dokumentation, driftsmodenhed og overdragelse til forvaltning.
+
+**Resultat:**
+De to tidligere selskabers driftsmiljøer blev samlet i én fælles struktur, og gennemløbstiden på bestilling af nye miljøer blev reduceret væsentligt.
+
+**Teknologier i projektet:** Terraform
+
+---
+
+### Kommunalt ejet energi- og forsyningsselskab (Energi)
+**Periode:** Foråret 2020 til slutningen af 2021 (knap 2 år)
+**Rolle:** Projektleder
+
+**Forretningsramme:**
+Forsyningsselskabet skulle udskifte og samle løsningerne til indsamling og kvalitetssikring af forbrugsdata fra fjernaflæste målere. Kravene til datakvalitet og rettidig levering til både kunder og myndigheder var skærpet.
+
+**Ledelsesansvar og leverance:**
+* Ledte projektet med femten involverede medarbejdere fra kundeservice, målerafdeling, økonomi og ekstern it-leverandør.
+* Var ansvarlig for kontraktstyring, ændringshåndtering og løbende budgetopfølgning over for bestyrelsesnær styregruppe.
+* Koordinerede datakonvertering, brugeraccepttest og beredskabsplaner forud for skiftet mellem gammelt og nyt system.
+* Styrede afklaring af grænseflader til selskabets afregningssystem og eksterne dataknudepunkter i energibranchen.
+* Sikrede gennemarbejdet oplæring af kundeservice og sagsbehandlere før idriftsættelse.
+
+**Resultat:**
+Løsningen blev sat i drift uden forsinkelse i den efterfølgende årsafregning, og antallet af manuelle datakorrektioner faldt tydeligt.
+
+**Teknologier i projektet:** Ingen specifikke cloud- eller containerteknologier i dette forretnings- og dataprojekt
+
+---
+
+### Dansk fjernvarme- og energivirksomhed (Energi)
+**Periode:** Slutningen af 2018 til foråret 2020 (ca. 1,5 år)
+**Rolle:** It-projektleder
+
+**Forretningsramme:**
+Virksomheden ønskede at give både private og erhvervskunder bedre digital selvbetjening til forbrugsoversigt, flytteanmeldelser og acontoændringer for at aflaste kundecentret i spidsbelastningsperioder.
+
+**Ledelsesansvar og leverance:**
+* Ledte et agilt leveranceforløb med faste delmål i tæt samarbejde med produktejer og en ekstern udviklingspartner.
+* Var ansvarlig for tidsplan, økonomi, interessentinddragelse og godkendelse af delleverancer.
+* Koordinerede sikkerhedsgennemgang, brugertest med udvalgte kunder og forberedelse af kommunikationsmateriale sammen med forretningen.
+* Styrede fejlretning og stabilisering i de første tre måneder efter lancering, inden løsningen blev overdraget til fast forvaltning.
+
+**Resultat:**
+Selvbetjeningsgraden ved flytninger og acontojusteringer steg mærkbart allerede i det første kvartal efter lanceringen, og telefonkøerne ved årsopgørelsen blev kortere.
+
+**Teknologier i projektet:** Ingen specifikke cloud- eller containerteknologier i dette kunde- og selvbetjeningsprojekt
+
+---
+
+### Nordisk energihandelsselskab (Energi)
+**Periode:** Begyndelsen af 2018 til slutningen af 2018 (1 år)
+**Rolle:** Projektleder
+
+**Forretningsramme:**
+Selskabet havde voksende behov for mere præcis daglig drifts- og risikorapportering til ledelse og porteføljeforvaltere som følge af øget aktivitet på flere europæiske energimarkeder.
+
+**Ledelsesansvar og leverance:**
+* Ledte foranalyse, kravspecificering og gennemførelse af projektet i tæt samspil med handelschefer og økonomiafdeling.
+* Koordinerede leverancer fra både interne analytikere og eksterne konsulenter med stram styring af tidsplan og omfang.
+* Var ansvarlig for risikostyring, afhængigheder til eksisterende handelssystemer og godkendelse af slutleverancen i styregruppen.
+* Sikrede klar ansvarsfordeling mellem forretning og it ved overgangen til daglig drift.
+
+**Resultat:**
+Rapporteringen blev samlet i én fast daglig rutine, hvilket sparede flere timers manuelt kontrolarbejde hver morgen.
+
+**Teknologier i projektet:** Ingen specifikke cloud- eller containerteknologier i dette rapporterings- og procesprojekt
+
+---
+
+### Regionalt elnetselskab (Energi)
+**Periode:** December 2016 til begyndelsen af 2018 (ca. 1 år)
+**Rolle:** Projektleder
+
+**Forretningsramme:**
+Elnetselskabet skulle digitalisere og strømline sagsbehandlingen ved tilslutning af nye erhvervskunder, ladeinfrastruktur og solcelleanlæg for at nedbringe sagsbehandlingstiden.
+
+**Ledelsesansvar og leverance:**
+* Ledte udbudsprocessen, evalueringen af leverandører og den efterfølgende implementering af en ny sagsbehandlingsproces.
+* Havde ansvar for projektplan, mødefacilitering, budgetopfølgning og statusrapportering til ledelsen.
+* Koordinerede workshops mellem teknikere i marken, netplanlæggere og administrativt personale for at få fastlagt fælles arbejdsgange.
+* Stod for overdragelse til drift og evaluering af projektets effekter tre måneder efter idriftsættelse.
+
+**Resultat:**
+Gennemløbstiden på standardtilslutninger blev reduceret med over en tredjedel, og forretningen fik et samlet overblik over igangværende sager.
+
+**Teknologier i projektet:** Ingen specifikke cloud- eller containerteknologier i dette forretnings- og digitaliseringsprojekt
+
+---
+
+## Uddannelse og certificeringer
+
+* **Cand.merc. i projektledelse og forretningsudvikling**, dansk handelshøjskole, afsluttet 2016
+* **PRINCE2 Practitioner**, certificeret 2018 (genopfrisket 2023)
+* **SAFe Agilist (agil skalering og programledelse)**, certificeret 2022
+* **Certified Scrum Master**, certificeret 2019
+* **ITIL Foundation i it-serviceledelse**, 2017
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål, flydende i skrift og tale
+* **Engelsk:** Flydende i skrift og tale, vant til styregrupper, kontrakter og samarbejde på nordisk og internationalt niveau
+* **Sikkerhedsgodkendelse:** Testkonsulent 158 har gyldig sikkerhedsgodkendelse

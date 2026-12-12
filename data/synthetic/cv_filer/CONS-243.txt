@@ -1,12 +1,187 @@
-Testkonsulent 243
-Mail: konsulent243@example.com
-Telefon: +45 00 00 02 43
-Adresse: Testvej 243, 0000 Testby
+# Testkonsulent 243
+**Senior softwareudvikler | Energi og offentlig sektor**
 
-Testkonsulent 243 er en erfaren softwareudvikler med tolv års sammenhængende praksis i energisektoren fra 2014 til 2026 samt et tidligere år som udvikler i den offentlige sektor fra 2013 til 2014. Arbejdsformen er udpræget håndværksbaseret med fokus på stabil kode, systematisk fejlfinding og tæt samarbejde med domæneeksperter i tværfaglige teams.
+E-mail: konsulent243@example.com | Telefon: +45 00 00 02 43 | Adresse: Testvej 243, 0000 Testby
+Status: Aktiv freelancekonsulent | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Fra 2014 til 2026 har Testkonsulent 243 arbejdet som backendudvikler hos flere aktører i energibranchen. Gennem alle tolv år har konsulenten udviklet, programmeret og vedligeholdt forretningskritiske beregningsmoduler og dataindhentning i Python, kombineret med tolv års kodning af letvægtsservices og interne webkomponenter i Flask. Siden 2015, svarende til elleve år, har konsulenten samtidig skrevet, udvidet og fejlrettet afregningssystemer og integrationskomponenter i .NET. Opgaverne har omfattet løbende kodegennemgang, optimering af kørselstider samt fejlretning under skarpe leverancefrister i et miljø præget af Scrum, kanban og agil leverance.
+---
 
-Inden skiftet til energisektoren arbejdede Testkonsulent 243 i et år fra 2013 til 2014 som systemudvikler i en offentlig styrelse, hvor konsulenten vedligeholdt og fejlrettede rutiner på z/OS i samarbejde med driften.
+## Kort om konsulenten
 
-Konsulenten har deltaget i kurser inden for agil udvikling, Scrum og struktureret testarbejde. Sprogkundskaberne omfatter dansk og engelsk i både skrift og tale. Testkonsulent 243 har aktiv sikkerhedsgodkendelse.
+Testkonsulent 243 er en erfaren og hænderne-i-koden softwareudvikler med tretten års samlet udviklingserfaring, heraf tolv år i energisektoren og ét år i den offentlige sektor. Kernen i arbejdet har gennem hele karrieren været praktisk programmering, fejlfinding, driftssikker kode og løbende vedligeholdelse af forretningskritiske systemer i Python, Flask og .NET samt et etårigt udviklingsforløb på z/OS.
+
+I hverdagen arbejder Testkonsulent 243 tæt sammen med domæneeksperter som produktionsplanlæggere, måleransvarlige, energihandlere og driftsfolk. Styrken ligger i at omsætte komplekse regler om elmarkeder, varmeproduktion, forbrugsdata og afregning til overskuelig, veltestet kode, der er let for næste udvikler på holdet at overtage. Ved driftsfejl bevarer konsulenten roen, finder rodårsagen i koden og sikrer, at rettelsen følges op af faste tests, så fejlen ikke vender tilbage.
+
+Samarbejdsformen er direkte, uformel og pålidelig. Testkonsulent 243 giver tidligt besked, hvis en opgave viser sig større end antaget, bidrager aktivt i kodegennemgange og tager ejerskab for både nyudvikling og det nødvendige oprydningsarbejde i ældre kodebaser.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Senior softwareudvikler | Landsdækkende dansk energiselskab (Energi)
+**Periode:** Januar 2025 til december 2026
+
+**Forretningsmæssig baggrund:** Selskabet havde behov for at udbygge sin platform til indsamling og kvalitetssikring af time- og kvartersmålinger fra flere hundrede tusinde elmålere, så både kundefakturaer og markedsmeldinger kunne beregnes hurtigere og med færre manuelle korrektioner.
+
+**Udført udviklingsarbejde:**
+* Udviklede nye indlæsnings- og valideringsmoduler i Python til kontrol af store mængder målerdata i døgndrift.
+* Skrev interne tjenester i Flask til udstilling af forbrugsoversigter og fejllister til afregningsafdelingen.
+* Vedligeholdt og udbyggede kernekomponenter til faktureringsberegning og tariffastsættelse i .NET.
+* Fejlrettede ydeevneproblemer i natlige afregningskørsler ved at omskrive tunge beregningsløkker i Python og .NET.
+* Implementerede automatiserede enheds- og integrationstests, som fangede afvigelser ved skift mellem sommer- og vintertid.
+* Deltog dagligt i kodegennemgange og parprogrammering med nyere udviklere i teamet.
+
+**Resultater:** Behandlingstiden for månedens hovedafregning blev reduceret med over fyrre procent, og antallet af manuelle efterreguleringer faldt betydeligt.
+
+**Teknologier:** Python, Flask, .NET
+
+---
+
+### Systemudvikler | Nordisk el- og varmeproducent (Energi)
+**Periode:** Januar 2023 til december 2024
+
+**Forretningsmæssig baggrund:** Producenten ønskede mere præcise kortsigtede produktionsplaner for kraftvarmeværker ved at koble vejrudsigter, brændselspriser og anlægsbegrænsninger tættere sammen i et samlet planlægningsværktøj.
+
+**Udført udviklingsarbejde:**
+* Programmerede beregningsmotorer i Python til optimering af daglige produktionsplaner på tværs af flere varme- og elværker.
+* Udviklede en brugervendt tjeneste i Flask, hvor driftsplanlæggere kunne simulere scenarier og godkende nye driftsplaner.
+* Skrev integrationsmoduler i .NET, der udvekslede godkendte køreplaner med anlæggenes styringssystemer.
+* Vedligeholdt eksisterende kode til indberetning af produktionsdata til markedet i .NET og Python.
+* Fejlrettede uoverensstemmelser i historiske produktionsrapporter og styrkede logningen i applikationerne.
+
+**Resultater:** Planlægningsteamet kunne opdatere produktionsplaner hurtigere ved pludselige prisudsving på elmarkedet og fik et langt mere stabilt datagrundlag.
+
+**Teknologier:** Python, Flask, .NET
+
+---
+
+### Backendudvikler | Regionalt dansk netselskab (Energi)
+**Periode:** Januar 2021 til december 2022
+
+**Forretningsmæssig baggrund:** Netselskabet oplevede kraftig vækst i antallet af solcelleanlæg, varmepumper og ladestandere i distributionsnettet og havde brug for bedre overblik over belastningen på lokale transformerstationer.
+
+**Udført udviklingsarbejde:**
+* Skrev databehandlingsscripts og beregningsmoduler i Python til løbende beregning af spidsbelastning pr. netområde.
+* Udviklede interne fagtjenester i Flask til netplanlæggere, så overbelastede strækninger blev flaget automatisk.
+* Programmerede synkroniseringsjob i .NET mellem selskabets kunderegister og netberegningsmodulerne.
+* Fejlrettede fejlhåndtering ved manglende måleraflæsninger, så beregningerne fortsatte stabilt med dokumenterede estimater.
+* Omskrev ældre kode i .NET for at reducere hukommelsesforbrug under store kvartalskørsler.
+
+**Resultater:** Netplanlæggerne fik daglige advarsler om lokale flaskehalse i stedet for månedlige manuelle udtræk, hvilket forbedrede planlægningen af netudbygninger.
+
+**Teknologier:** Python, Flask, .NET
+
+---
+
+### Softwareudvikler | Dansk energihandelsvirksomhed (Energi)
+**Periode:** Januar 2019 til december 2020
+
+**Forretningsmæssig baggrund:** Virksomheden handlede med strøm og gas på nordiske og europæiske markeder og krævede hurtig opdatering af positioner, risikogrænser og daglige afregningsfiler.
+
+**Udført udviklingsarbejde:**
+* Udviklede handelsstøtteværktøjer og positionskontrol i Python til brug for virksomhedens handlere og risikoanalytikere.
+* Byggede interne webtjenester i Flask til overvågning af dagens handler og advarsler ved overskridelse af handelsgrænser.
+* Programmerede og vedligeholdt afregnings- og bogføringsmoduler i .NET, som håndterede daglige markedsafregninger.
+* Fejlrettede kritiske fejl i valutakurshåndtering og tidszoneomregning i både Python og .NET.
+* Skrev omfattende regressionstests, så ændringer i markedsregler kunne sættes i drift samme uge uden driftsstop.
+
+**Resultater:** Afstemningen af dagens handler blev afviklet inden for femten minutter efter markedslukning, hvor den tidligere krævede flere timers manuel kontrol.
+
+**Teknologier:** Python, Flask, .NET
+
+---
+
+### Udvikler | Kommunalt ejet forsynings- og energiselskab (Energi)
+**Periode:** Januar 2017 til december 2018
+
+**Forretningsmæssig baggrund:** Forsyningsselskabet samlede afregning og kundeservice for fjernvarme og el og havde behov for nye selvbetjeningsfunktioner og automatisk flytteopgørelse.
+
+**Udført udviklingsarbejde:**
+* Programmerede bagvedliggende forretningslogik i .NET til automatisk beregning af flytteopgørelser og acontorater.
+* Udviklede mindre specialtjenester i Python og Flask til forbrugsgrafer og advarsler om unormalt højt varmeforbrug.
+* Vedligeholdt eksisterende udtræksprogrammer til årlig kundeaflæsning i .NET.
+* Fejlrettede indberetningsfejl mellem kundeservice og afregningsmodulet i tæt dialog med sagsbehandlere.
+* Udarbejdede udviklerdokumentation og faste testdatasæt til teamets ugentlige leverancer.
+
+**Resultater:** Antallet af kundehenvendelser om manglende flytteopgørelser faldt mærkbart, og sagsbehandlingstiden blev forkortet fra uger til få dage.
+
+**Teknologier:** Python, Flask, .NET
+
+---
+
+### Systemudvikler | Statslig styrelse inden for forvaltning og borgerservice (Offentlig)
+**Periode:** Januar 2016 til december 2016
+
+**Forretningsmæssig baggrund:** Styrelsen havde brug for midlertidig forstærkning til vedligeholdelse, lovpligtige regelændringer og fejlrettelser i et centralt borger- og sagsregister, der afvikledes på z/OS.
+
+**Udført udviklingsarbejde:**
+* Vedligeholdt og tilpassede eksisterende batchprogrammer og driftskørsler på z/OS i forbindelse med årlige lovændringer.
+* Fejlrettede fejl i natlige dataudvekslinger mellem styrelsens registre og eksterne myndigheder på z/OS.
+* Skrev testforløb og kontrollerede kørselsresultater i testmiljøer før produktionssætning.
+* Optimerede udvalgte sorterings- og udtrækskørsler på z/OS, så driftsvinduet om natten blev overholdt.
+* Dokumenterede ændrede kørselsafhængigheder og overleverede opgaverne til styrelsens faste drifts- og udviklingsteam.
+
+**Resultater:** Samtlige lovpligtige ændringer for finansåret blev sat i drift til tiden uden afbrydelser i sagsbehandlingen.
+
+**Teknologier:** z/OS
+
+---
+
+### Udvikler | Dansk fjernvarme- og energiselskab (Energi)
+**Periode:** Januar 2015 til december 2015
+
+**Forretningsmæssig baggrund:** Selskabet indførte fjernaflæste varmemålere i hele forsyningsområdet og skulle bygge værktøjer til at opsamle daglige aflæsninger og opdage dårlig afkøling hos forbrugerne.
+
+**Udført udviklingsarbejde:**
+* Skrev indlæsningsprogrammer i Python til behandling af daglige målerfiler fra fjernaflæsningsnettet.
+* Udviklede en enkel intern oversigtsapplikation i Flask til serviceteknikere med visning af fejlmeldte målere.
+* Vedligeholdt og udbyggede beregningsmoduler til afregning af afkølingsbidrag i .NET.
+* Fejlrettede problemer med dubletter i målerdata og skrev automatiske kontroller ved indlæsning.
+
+**Resultater:** Teknikerne kunne opspore defekte varmemålere inden for få døgn i stedet for ved den årlige hovedaflæsning.
+
+**Teknologier:** Python, Flask, .NET
+
+---
+
+### Softwareudvikler | Regional vind- og energivirksomhed (Energi)
+**Periode:** Januar 2014 til december 2014
+
+**Forretningsmæssig baggrund:** Virksomheden drev en portefølje af landvindmøller og havde behov for et internt system til løbende opfølgning på produktion, driftsstop og serviceaftaler.
+
+**Udført udviklingsarbejde:**
+* Udviklede dataindsamlings- og rapporteringsscripts i Python, der sammenlignede faktisk elproduktion med forventet vindudbytte.
+* Skrev en letvægts webapplikation i Flask, hvor driftsansvarlige kunne registrere stopårsager og udskrive månedsrapporter.
+* Fejlrettede indlæsningsfejl fra møllernes logfiler og forbedrede stabiliteten i de daglige kørsler.
+* Testede og dokumenterede hele kodebasen, så Testkonsulent 243 efterlod en vedligeholdelsesvenlig løsning.
+
+**Resultater:** Virksomheden opnåede samlet overblik over stilstandstimer på tværs af mølleparken og sparede flere dages manuelt regnearbejde hver måned.
+
+**Teknologier:** Python, Flask
+
+---
+
+## Samlet teknisk kompetenceprofil
+
+* **Roller:** Softwareudvikler, senior softwareudvikler, systemudvikler og backendudvikler (12 år i energi, 1 år i offentlig sektor)
+* **Python:** 12 år i energisektoren (nyudvikling, databehandling, beregningsmotorer, fejlrettelse og vedligeholdelse)
+* **Flask:** 12 år i energisektoren (udvikling og drift af interne fagtjenester og webapplikationer)
+* **.NET:** 11 år i energisektoren (programmering og vedligeholdelse af afregnings-, integrations- og kernemoduler)
+* **z/OS:** 1 år i den offentlige sektor (vedligeholdelse, tilpasning og fejlrettelse af batchkørsler og registerprogrammer)
+
+---
+
+## Uddannelse, kurser og metodecertificeringer
+
+* **Professionsbachelor i softwareudvikling**, overbygning på datamatikeruddannelsen (2010 til 2013)
+* **Scrum Developer**, certificering i agil softwareudvikling
+* **ITIL Foundation**, kursus og certificering i it-drift og hændelseshåndtering
+* **Kurser:** Testdrevet udvikling, vedligeholdelse af større kodebaser og sikker programmering
+
+---
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål, flydende i skrift og tale
+* **Engelsk:** Flydende i skrift og tale, vant til dagligt samarbejde i nordiske og internationale udviklingsteams
+* **Sikkerhedsgodkendelse:** Indehaver af gyldig sikkerhedsgodkendelse

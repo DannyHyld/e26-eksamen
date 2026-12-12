@@ -1,18 +1,75 @@
-Testkonsulent 266
-E-mail: konsulent266@example.com
-Telefon: +45 00 00 02 66
-Adresse: Testvej 266, 0000 Testby
+TESTKONSULENT 266
+Cloud-ingeniør med speciale i driftsplatforme i energisektoren
 
-Nøgleoplysninger
-Rolle: Cloudingeniør (tre års erfaring, 2023 til 2026)
-Branche: Energisektoren
-Sprog: Dansk og engelsk (flydende i skrift og tale)
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt
+Kontakt: konsulent266@example.com | Telefon: +45 00 00 02 66 | Adresse: Testvej 266, 0000 Testby
+Status: Aktiv freelancekonsulent | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse | Sprog: Dansk og engelsk
 
-Teknisk arbejde i praksis
-Testkonsulent 266 har siden slutningen af 2023 arbejdet som cloudingeniør i energibranchen med fokus på driftsstabile platforme til forsynings- og produktionsdata. Det første år gik med at opbygge kendskab til driftsprocesser, overvågning og fejlretning i samarbejde med driften og udviklingsteams. Fra 2024 til 2026, i alt to år, har konsulenten dagligt skrevet, bygget og vedligeholdt løsninger baseret på Docker, så applikationer kan pakkes og idriftsættes ensartet på tværs af miljøer.
+PROFIL OG ARBEJDSMETODE
 
-I det seneste år, fra 2025 til 2026, har Testkonsulent 266 udvidet arbejdet med praktisk kodning i Terraform (ét års erfaring) til automatiseret oprettelse og vedligeholdelse af driftsmiljøer. I samme periode har konsulenten programmeret og fejlrettet opsætninger direkte i AWS (ét års erfaring) for at understøtte skalering og sikker afvikling i energivirksomhedens produktionsmiljøer.
+Testkonsulent 266 er en praktisk orienteret cloud-ingeniør med 3 års målrettet erfaring fra energisektoren. Fokus i hverdagen er stabil, reproducerbar og gennemtestet infrastruktur samt kørselsmiljøer, der understøtter forretningskritiske systemer inden for elnet, fjernvarme og vedvarende energi. Arbejdet foregår tæt på koden og driften, med en klar præference for gennemskuelige løsninger, tydelig dokumentation og tæt samarbejde med både applikationsudviklere og driftsansvarlige.
 
-Uddannelse og arbejdsform
-Professionsbachelor i IT-teknologi (2023). Har gennemført kurser i Scrum, Kanban og ITIL-driftsprocesser. Konsulenten arbejder struktureret i agile teams og lægger vægt på enkel dokumentation, systematisk fejlfinding og tæt dialog med både teknikere og forretning.
+I projektteams bidrager Testkonsulent 266 med roligt overblik, hurtig fejlfinding og vilje til at tage ansvar for, at leverancer ikke blot virker i test, men også kører driftssikkert i produktion. Erfaringen fra energibranchen har givet god forståelse for høje krav til oppetid, sporbarhed, skiftende belastningsmønstre og tydelige overdragelsesprocedurer mellem udvikling og drift.
+
+TEKNISK OVERBLIK OG NØGLEDATA
+
+- Primær rolle: Cloud-ingeniør (3 år, januar 2024 til december 2026)
+- Brancheerfaring: Energi, herunder energiproduktion, elnet og fjernvarme (3 år)
+- Teknologier: Docker (2 år), AWS (1 år), Terraform (1 år)
+- Arbejdsform: Hands-on implementering, kodning af infrastruktur, containeropsætning, vedligeholdelse og fejlretning
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+- Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+
+PROJEKTERFARING
+
+Januar 2026 til december 2026 (1 år)
+Større nordisk energikoncern | Branche: Energi | Rolle: Cloud-ingeniør
+Baggrund: Koncernen skulle etablere en samlet og reproducerbar cloud-platform til driftsapplikationer, der håndterer produktionsdata og driftsplaner fra vind- og solanlæg.
+Opgaver:
+- Skrev modulær infrastrukturkode i Terraform til opbygning af adskilte udviklings-, test- og produktionsmiljøer i AWS.
+- Udviklede standardiserede opsætninger for netværksadskillelse, rettighedsstyring og central logopsamling i AWS.
+- Programmerede genanvendelige Terraform-moduler, så applikationsteams selv kunne oprette ensartede ressourcer inden for fastlagte sikkerhedsrammer.
+- Vedligeholdt de kørende miljøer i AWS og opdaterede konfigurationer løbende i takt med nye krav fra drift og sikkerhed.
+- Fejlrettede rettighedsproblemer, udrulningsfejl og flaskehalse i kapaciteten i tæt samarbejde med koncernens platformsteam.
+Resultat: Tiden til oprettelse af nye applikationsmiljøer faldt fra flere uger til under en arbejdsdag, og fejl forårsaget af manuelle konfigurationsforskelle mellem test og produktion blev stort set elimineret.
+Teknologier: AWS, Terraform
+
+Januar 2025 til december 2025 (1 år)
+Regionalt forsynings- og netselskab | Branche: Energi | Rolle: Cloud-ingeniør
+Baggrund: Selskabet ønskede at flytte en række centrale applikationer til håndtering af målerdata og netovervågning over i en mere ensartet og letopdateret containeropsætning.
+Opgaver:
+- Udviklede containerdefinitioner i Docker til otte centrale driftstjenester, så de kunne bygges og afvikles identisk på tværs af miljøer.
+- Skrev opsætninger til lokal afvikling med Docker, hvilket gjorde fejlfinding og test langt hurtigere for udviklingsteamet.
+- Vedligeholdt eksisterende containerbilleder med fokus på regelmæssige sikkerhedsopdateringer og reduktion af billedstørrelser.
+- Fejlrettede hukommelseslækager, netværksproblemer og opstartsfejl i containeriserede tjenester under spidsbelastning ved månedlige måleraflæsninger.
+- Programmerede enkle hjælperutiner til automatisk sundhedstjek og kontrolleret genstart af containere ved driftsafvigelser.
+Resultat: Udrulning af nye versioner blev både hurtigere og mere forudsigelig, og antallet af miljørelaterede driftsfejl i produktion faldt markant i løbet af året.
+Teknologier: Docker
+
+Januar 2024 til december 2024 (1 år)
+Dansk elhandels- og fjernvarmeselskab | Branche: Energi | Rolle: Junior cloud-ingeniør
+Baggrund: Selskabet stod over for at modernisere sine interne beregnings- og rapporteringsværktøjer til varmeproduktion og kortsigtet elhandel, hvor afhængigheder mellem programmer ofte skabte driftsstop.
+Opgaver:
+- Skrev Docker-konfigurationer til pakning af interne beregningsmoduler og planlægningsværktøjer.
+- Udviklede en ensartet struktur for logning og konfigurationsparametre på tværs af de containeriserede applikationer.
+- Vedligeholdt test- og produktionsopsætninger baseret på Docker og dokumenterede arbejdsgange til fejlfinding for driftsvagten.
+- Fejlrettede fejlslagne nattelige kørsler og afhængighedskonflikter i samarbejde med selskabets forretningsanalytikere.
+- Deltog i sprintplanlægning og løbende forbedring af overleveringen fra udvikling til stabil drift.
+Resultat: De nattelige beregningskørsler opnåede højere stabilitet, og nye medarbejdere kunne få et fuldt fungerende udviklingsmiljø op at køre på under en time.
+Teknologier: Docker
+
+FORMELLE RAMMER: UDDANNELSE, KURSER, SPROG OG GODKENDELSER
+
+Uddannelse:
+- Professionsbachelor i softwareudvikling, Dansk erhvervsakademi (2020 til 2023)
+
+Kurser og metodecertificeringer:
+- ITIL Foundation
+- Scrum Developer certificering
+- Kurser i driftsstabilitet, ændringsstyring og sikkerhed i kritisk energiinfrastruktur
+
+Sprog:
+- Dansk: Modersmål, flydende i skrift og tale
+- Engelsk: Flydende i skrift og tale, vant til internationale projektteams og teknisk dokumentation
+
+Sikkerhedsgodkendelse:
+- Indehaver af gyldig sikkerhedsgodkendelse til arbejde med følsomme og samfundskritiske miljøer

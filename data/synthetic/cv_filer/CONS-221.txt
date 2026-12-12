@@ -1,27 +1,118 @@
-Testkonsulent 221
-Mail: konsulent221@example.com
+CURRICULUM VITAE
+
+Navn: Testkonsulent 221
+E-mail: konsulent221@example.com
 Telefon: +45 00 00 02 21
 Adresse: Testvej 221, 0000 Testby
 
 PROFIL
-Testkonsulent 221 er en erfaren systemudvikler med syv års sammenhængende arbejde i den offentlige sektor fra 2019 til 2026. Fokus ligger på stabil drift, nyudvikling og fejlretning i store statslige og kommunale forretningssystemer med tæt dialog til både sagsbehandlere og driftsteams.
 
-KERNEKOMPETENCER
-* ABAP: 7 års praktisk erfaring (2019 til 2026)
-* SAP Basis: 7 års praktisk erfaring (2019 til 2026)
-* SAP S/4HANA: 5 års praktisk erfaring (2021 til 2026)
-* Fiori: 5 års praktisk erfaring (2021 til 2026)
+Udvikler med syv års samlet erfaring fra den offentlige sektor, hvor hovedvægten ligger på forretningssystemer, økonomi og sagsbehandling. Arbejdet har gennem alle syv år spændt over udvikling og vedligeholdelse i ABAP samt teknisk systemarbejde i SAP Basis, og de seneste fem år har desuden omfattet løbende udvikling i SAP S/4HANA og brugerflader i Fiori.
 
-UDVALGTE PROJEKTER
-Offentlig styrelse, applikationsudvikler (2021 til 2026)
-Udviklede og vedligeholdt nye brugergrænseflader i Fiori samt forretningslogik i ABAP på SAP S/4HANA. Testkonsulent 221 programmerede tilpasninger ved lovændringer, fejlrettede produktionshændelser og vedligeholdt tekniske opsætninger i SAP Basis i et agilt team organiseret efter Scrum og ITIL.
+Testkonsulent 221 arbejder struktureret og direkte i koden, og foretrækker tæt dialog med sagsbehandlere, regnskabsfolk og driftsansvarlige, så fejl og uklarheder bliver afklaret tidligt. I pressede perioder omkring årsafslutninger, lovændringer og produktionssætninger holder vedkommende fokus på det væsentlige: få tingene testet grundigt, ret fejlene i den rigtige rækkefølge og dokumenter ændringerne, så næste udvikler kan tage over uden gætteri. Samarbejdet fungerer bedst i tværfaglige teams med klar ansvarsfordeling, hvor man kan sparre om tekniske løsninger og give ærlig besked, hvis en tidsplan skrider.
 
-Kommunalt fællesskab, udvikler (2019 til 2021)
-Skrev rapporter og integrationsmoduler i ABAP og fejlrettede driftskritiske kørsler. Vedligeholdt daglig teknisk overvågning og opdateringer i SAP Basis i tæt samarbejde med interne fagspecialister og eksterne leverandører.
+PROJEKT- OG ANSÆTTELSESHISTORIK
 
-UDDANNELSE OG KURSER
-Professionsbachelor i IT og systemudvikling. Kurser i ITIL 4 Foundation og agil leverance i offentlige udviklingsteams.
+Statslig forvaltningsmyndighed (offentlig sektor)
+Periode: Foråret 2025 til december 2026
+Rolle: Seniorudvikler
+
+Myndigheden skulle samle tilskudsadministration og regnskabsopfølgning på en fælles platform efter en større sammenlægning af to puljeordninger. Opgaven indebar både nyudvikling til ændrede bekendtgørelser og løbende fejlretning i et miljø med strenge krav til sporbarhed.
+
+- Udviklede nye forretningsprogrammer og udvidelser i ABAP til kontrol af ansøgninger, udbetalingskørsler og bogføringsbilag.
+- Programmerede og tilpassede sagsbehandlervisninger i Fiori, så medarbejdere kunne godkende og følge sager uden manuelle omveje.
+- Vedligeholdt og fejlrettede standardtilpasninger i SAP S/4HANA i forbindelse med halvårlige opdateringer.
+- Håndterede transportgange, brugerrettigheder, systemovervågning og fejlsporing i SAP Basis i samarbejde med driften.
+- Skrev tekniske overdragelsesnotater og gennemgik kode med myndighedens faste udviklere inden produktionssætning.
+
+Resultat: Samtlige tilskudsordninger gik i drift til fristen med færre manuelle rettelser ved første regnskabsafslutning. Løsningen blev overdraget med fuld dokumentation.
+Teknologier: ABAP, Fiori, SAP S/4HANA, SAP Basis.
+
+Kommunalt it-fællesskab (offentlig sektor)
+Periode: Efteråret 2023 til foråret 2025
+Rolle: Systemudvikler
+
+Et tværkommunalt it-fællesskab udbyggede sin fælles økonomi- og indkøbsplatform for en række medlemskommuner. Formålet var at ensarte fakturahåndtering og budgetopfølgning på tværs af forvaltningerne.
+
+- Skrev nye rapporter og snitflader i ABAP til udveksling af konteringsdata mellem kommunale delsystemer.
+- Udviklede brugervenlige godkendelsesflows og søgebilleder i Fiori til økonomimedarbejdere og institutionsledere.
+- Fejlrettede ydeevneproblemer og låsekonflikter i SAP S/4HANA under månedlige massekørsler.
+- Vedligeholdt kørselsplaner, baggrundsjob, opdateringspakker og systemparametre i SAP Basis.
+- Deltog i fejlfinding sammen med kommunernes nøglebrugere under brugeraccepttest.
+
+Resultat: Hurtigere fakturagodkendelse i medlemskommunerne og markant færre afbrudte natkørsler.
+Teknologier: ABAP, Fiori, SAP S/4HANA, SAP Basis.
+
+Regional sygehusadministration (offentlig sektor)
+Periode: Efteråret 2022 til efteråret 2023
+Rolle: Udvikler
+
+Regionsadministrationen moderniserede sin bestillings- og lagerstyring for hospitalsafdelinger for at mindske spild og skabe bedre overblik over varebeholdninger.
+
+- Programmerede bestillings- og varemodtagelsesfunktioner i ABAP tilknyttet regionens varekartotek.
+- Udviklede oversigtsbilleder i Fiori til afdelingsansvarlige med fokus på enkel registrering på travle afdelinger.
+- Vedligeholdt eksisterende udvidelser og tilpassede tilretninger ved overgang til nyere udgave af SAP S/4HANA.
+- Udførte teknisk fejlretning, loganalyse og flytning af ændringer mellem udviklings-, test- og driftsmiljø i SAP Basis.
+
+Resultat: Mere retvisende lagerstatus på de deltagende hospitaler og en stabil driftsstart uden kritiske fejl.
+Teknologier: ABAP, Fiori, SAP S/4HANA, SAP Basis.
+
+Statslig styrelse inden for infrastruktur (offentlig sektor)
+Periode: December 2021 til efteråret 2022
+Rolle: Udvikler
+
+Styrelsen gennemførte en trinvis overgang til SAP S/4HANA for sine projektregnskaber og anlægsaktiver. Testkonsulent 221 indgik i det tekniske konverteringsteam fra projektets opstart til stabil drift.
+
+- Udviklede konverterings- og oprydningsprogrammer i ABAP til flytning af historiske anlægs- og projektdata.
+- Byggede de første sags- og projektvisninger i Fiori som afløsning for ældre skærmbilleder.
+- Fejlrettede afvigelser efter prøvekørsler i SAP S/4HANA og rettede tilpasset kode, der ikke længere fungerede efter opgraderingen.
+- Støttede med systemkopier, transportstyring og kørselsovervågning i SAP Basis under flere generalprøver.
+
+Resultat: Data blev konverteret uden tab af bogføringshistorik, og den nye løsning gik i drift inden for det planlagte nedetidsvindue.
+Teknologier: ABAP, Fiori, SAP S/4HANA, SAP Basis.
+
+Selvejende offentlig uddannelsesinstitution (offentlig sektor)
+Periode: Foråret 2020 til november 2021
+Rolle: Udvikler
+
+Uddannelsesinstitutionen havde behov for løbende udvikling og stabilisering af sit økonomi- og bevillingssystem som følge af ændrede tilskudsregler og nye krav til ledelsesrapportering.
+
+- Skrev og vedligeholdt tilpassede udtræk, bogføringskontroller og formularer i ABAP.
+- Fejlrettede eksisterende programkode og ryddede op i forældede tilretninger, der skabte driftsstop.
+- Udførte løbende opdateringer, rettighedskontrol, systemovervågning og fejlsporing i SAP Basis.
+- Gennemførte enhedstest og hjalp regnskabsafdelingen med at genskabe og løse konkrete brugerfejl.
+
+Resultat: Færre driftsforstyrrelser omkring regnskabsafslutninger og kortere ventetid på faste økonomiske udtræk.
+Teknologier: ABAP, SAP Basis.
+
+Offentlig forsynings- og tilsynsmyndighed (offentlig sektor)
+Periode: December 2019 til foråret 2020
+Rolle: Udvikler
+
+Kortere konsulentopgave med fokus på oprydning i en større bunke ubehandlede fejlmeldinger og tekniske vedligeholdelsesopgaver i myndighedens økonomisystem.
+
+- Fejlrettede og vedligeholdt eksisterende programmer og udskriftsrutiner i ABAP.
+- Undersøgte systemfejl, afbrudte baggrundsjob og rettighedsproblemer i SAP Basis.
+- Dokumenterede rettelser og opdaterede driftsvejledninger før overdragelse til det faste driftsteam.
+
+Resultat: Fejlkøen blev nedbragt væsentligt, og de mest forstyrrende fejl i den daglige bogføring blev lukket.
+Teknologier: ABAP, SAP Basis.
+
+TEKNISK OVERBLIK
+
+- ABAP: 7 års praktisk erfaring (2019 til 2026) i offentlig sektor
+- SAP Basis: 7 års praktisk erfaring (2019 til 2026) i offentlig sektor
+- SAP S/4HANA: 5 års praktisk erfaring (2021 til 2026) i offentlig sektor
+- Fiori: 5 års praktisk erfaring (2021 til 2026) i offentlig sektor
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+- Professionsbachelor i it og økonomi, afsluttet 2019
+- Certificering i ITIL Foundation (service- og driftsstyring)
+- Kursus i agil leverance og Scrum-samarbejde i offentlige projekter
+- Efteruddannelseskurser i systemvedligeholdelse og fejlfinding i forretningssystemer
 
 SPROG OG SIKKERHEDSGODKENDELSE
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+
+- Sprog: Dansk (modersmål, skrift og tale) og engelsk (flydende i skrift og tale, vant til teknisk dokumentation og internationale leverandørmøder).
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

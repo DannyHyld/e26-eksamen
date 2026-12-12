@@ -57,19 +57,20 @@ _BRANCHER = {
     "pharma": r"\bpharma|medicinal|lægemiddel|life science|\bfarma",
 }
 
-# Navnene er de samme, som ACL'en og domænet bruger.
+# Den eneste liste over teknologier. Nøglen er domænets navn, og mønstret dækker stavemåderne.
+# ACL'en bruger den også til at ensrette navne i strukturerede CV'er.
 _TEKNOLOGIER = {
     "COBOL": r"cobol",
-    "z/OS": r"z/os|zos",
+    "z/OS": r"z/?os|z os",
     "CICS": r"cics",
-    "DB2": r"db2",
+    "DB2": r"(?:ibm )?db2",
     "JCL": r"jcl",
     "Java": r"java",
     ".NET": r"\.net|dotnet|c#",
     "Python": r"python",
     "SQL": r"sql",
     "MySQL": r"mysql",
-    "Azure": r"azure",
+    "Azure": r"(?:microsoft )?azure",
     "AWS": r"aws|amazon web services",
     "Kubernetes": r"kubernetes|k8s",
     "Docker": r"docker",
@@ -185,6 +186,14 @@ def udtraek_cv(tekst: str, i_dag: date) -> UdtrukketCV:
         sprog=frozenset(kode for kode, m in _SPROG_RE.items() if m.search(tekst)),
         sikkerhedsgodkendt=bool(_GODKENDT.search(tekst)) and not _IKKE_GODKENDT.search(tekst),
     )
+
+
+def kanonisk_teknologi(navn: str) -> str | None:
+    """Domænets navn for en teknologi, fx "k8s" til "Kubernetes". None, hvis den er ukendt."""
+    for kanonisk, moenster in _TEKNOLOGI_RE.items():
+        if moenster.fullmatch(navn):
+            return kanonisk
+    return None
 
 
 def naevner_teknologi(tekst: str) -> bool:

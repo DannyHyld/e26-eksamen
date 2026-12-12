@@ -1,18 +1,121 @@
-Testkonsulent 064
-E-mail: konsulent064@example.com | Tlf.: +45 00 00 00 64 | Testvej 64, 0000 Testby
+# Curriculum Vitae: Testkonsulent 064
 
-Testkonsulent 064 er en hands-on udvikler, der primært har arbejdet i banksektoren gennem seks år fra 2020 til 2026 efter en indledende etårig periode i detailbranchen fra 2019 til 2020. Undervejs har vedkommende ofte deltaget i styregruppemøder og koordineret leverancestatus med projektledere, men selve rollen har hele vejen været teknisk udvikling, programmering og fejlretning.
+**Navn:** Testkonsulent 064
+**Mail:** konsulent064@example.com
+**Telefon:** +45 00 00 00 64
+**Adresse:** Testvej 64, 0000 Testby
+**Status:** Aktiv
+**Sprog:** Dansk og engelsk
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt
 
-PROJEKTERFARING
+---
 
-Modernisering af betalingssystem i bank (2024 til 2026)
-I dette toårige forløb programmerede og vedligeholdt Testkonsulent 064 driftsnære komponenter på z/OS og udviklede online transaktionsprogrammer i CICS. Samtidig skrev vedkommende nye integrationskomponenter i Azure og vedligeholdt de tilhørende batchkørsler i JCL. Konsulenten deltog jævnligt i styregruppemøder for at gennemgå tekniske risici og afleveringsplaner sammen med forretningen, mens den daglige arbejdstid gik med kodning, fejlretning og enhedstest.
+## Kerneprofil
 
-Batchudvikling til kredit- og risikorapportering i bank (2020 til 2024)
-Gennem fire år skrev, testede og fejlrettede konsulenten daglige og månedlige batchforløb i JCL i et større dansk pengeinstitut, hvilket samlet giver seks års sammenhængende JCL-udvikling i banksektoren frem til 2026. Arbejdet foregik i tæt samarbejde med forretningsejere efter Scrum.
+Testkonsulent 064 er en engageret og praktisk orienteret systemudvikler med i alt 7 års erhvervserfaring, heraf 6 år i banksektoren og 1 år i detailbranchen. Hovedarbejdet er ren udvikling, kodning, vedligeholdelse og fejlretning i driftskritiske miljøer, særligt omkring JCL (6 år), kombineret med 2 års praktisk kodning i z/OS, 2 år i CICS, 2 år i Azure samt 1 års udviklingsarbejde med teknisk efterlevelse af ISO 27001 i detailsektoren.
 
-Teknisk kontrolmodul i detailhandlen (2019 til 2020)
-I et år som udvikler for en detailkæde programmerede og vedligeholdt konsulenten interne lognings- og kontrolfunktioner, der understøttede efterlevelse af ISO 27001.
+En særlig styrke i hverdagen er kombinationen af dybt teknisk håndværk og evnen til at forklare tekniske forhold tydeligt over for ikke-tekniske interessenter. Derfor har Testkonsulent 064 gennem flere bankprojekter også deltaget i styregruppemøder som udviklingsteamets tekniske stemme for at redegøre for kodefremdrift, afhængigheder og teststatus, uden dog at påtage sig en projektlederrolle. Omdrejningspunktet i samtlige opgaver har været selv at sidde i koden, skrive driftsstabile programmer og løse de konkrete fejl, der opstår i hverdagen.
 
-KURSER OG PRAKTISK INFO
-Kurser i Scrum og ITIL. Behersker både dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.
+I samarbejdet med kolleger og forretning er tilgangen rolig, hjælpsom og konkret. Når der opstår tidspres før en produktionssætning eller ved fejl i en natlig kørsel, bevares fokus på fakta, reproducerbare test og hurtig, gennemtænkt fejlretning. Al kommunikation og dokumentation varetages problemfrit på både dansk og engelsk.
+
+---
+
+## Projekterfaring
+
+### 1. Større dansk detailbank (bank)
+**Rolle:** Systemudvikler | **Periode:** December 2024 til december 2026 (2 år)
+
+**Baggrund:** Banken arbejdede på at binde sine eksisterende kernesystemer sammen med nyere skybaserede tjenester, så data fra daglige kontobevægelser hurtigere kunne stilles til rådighed for rådgivning og selvbetjening.
+
+**Udført udviklingsarbejde:**
+* Skrev og vedligeholdt komplekse batchjob i JCL til daglig udveksling og kontrol af transaktionsdata på tværs af bankens kørslers afhængigheder.
+* Udviklede, tilpassede og fejlrettede driftsnære komponenter og kørselsopsætninger direkte i z/OS miljøet.
+* Programmerede datamodtagelses- og integrationskomponenter i Azure, så filer fra de natlige bankkørsler blev valideret og videresendt automatisk.
+* Vedligeholdt kørende jobstrømme og fejlrettede afbrydelser i både test- og produktionsmiljøer ved ændringer i filformater.
+* Deltaget i styregruppemøder én gang om måneden som teknisk repræsentant for udviklingsteamet for at fremlægge fremdrift i kodningen og tekniske risici, mens selve arbejdstiden i det daglige gik med udvikling og fejlretning.
+
+**Leverance og teknologier:** Løsningen reducerede leveringstiden på opdaterede kundedata markant og blev overdraget med fuld kørselsdokumentation til bankens eget team. Anvendte teknologier: JCL, z/OS, Azure.
+
+---
+
+### 2. Nordisk finans- og bankkoncern (bank)
+**Rolle:** Softwareudvikler | **Periode:** December 2023 til december 2024 (1 år)
+
+**Baggrund:** Koncernen ønskede at forbedre svartider og stabilitet i de transaktionstunge systemer, der understøttede både danske og nordiske bankfilialer under høj belastning.
+
+**Udført udviklingsarbejde:**
+* Udviklede nye transaktionsmoduler og vedligeholdt eksisterende online-programmer i CICS til kontoforespørgsler og betalingsvalidering.
+* Skrev og optimerede JCL job til genopbygning af kørselsdata og natlige afstemninger mellem transaktionslog og bogføring.
+* Fejlrettede periodevise låsninger og afbrydelser i CICS transaktioner ved at gennemgå programkode og kørselsspor i detaljen.
+* Programmerede automatiske kontroljob i JCL, som fangede ufuldstændige dataudtræk, før de ramte efterfølgende kørsler.
+* Deltaget i styregruppemøder i forbindelse med større milepæle for at besvare tekniske spørgsmål om kodekvalitet og testdækning.
+
+**Leverance og teknologier:** Antallet af driftsforstyrrelser i dagtimerne faldt tydeligt, og kodeændringerne blev overdraget gennem parprogrammering med interne udviklere. Anvendte teknologier: JCL, CICS.
+
+---
+
+### 3. Dansk erhvervsbank (bank)
+**Rolle:** Systemudvikler | **Periode:** December 2022 til december 2023 (1 år)
+
+**Baggrund:** Erhvervsbanken udvidede sit produktsortiment til større erhvervskunder og havde behov for tilpasning af både online transaktionsbehandling og tilhørende natlige afregningskørsler.
+
+**Udført udviklingsarbejde:**
+* Programmerede nye skærm- og transaktionsfunktioner i CICS til håndtering af nye erhvervskontotyper og udvidede kreditrammer.
+* Udviklede og vedligeholdt JCL jobstrømme til daglig og månedlig rente- og gebyrafregning for erhvervsporteføljen.
+* Fejlrettede uoverensstemmelser mellem online-registreringer i CICS og efterfølgende batchafstemninger i JCL.
+* Skrev tekniske enheds- og integrationstestcases samt gennemførte gennemgang af kodeændringer med bankens øvrige udviklere.
+
+**Leverance og teknologier:** De nye erhvervsprodukter blev sat i drift til den planlagte lanceringsdato uden fejl i afregningen. Anvendte teknologier: JCL, CICS.
+
+---
+
+### 4. Landsdækkende sparekasse og bankfællesskab (bank)
+**Rolle:** Udvikler | **Periode:** Juni 2021 til december 2022 (1,5 år)
+
+**Baggrund:** Efter sammenlægning af flere lokale afdelinger skulle eksisterende natlige kørsler ensrettes og stabiliseres, så afstemningsfiler altid var klar før åbningstid.
+
+**Udført udviklingsarbejde:**
+* Skrev nye standardiserede JCL skabeloner og omskrivninger af ældre batchjob, der tidligere krævede hyppig manuel indgriben.
+* Vedligeholdt og fejlrettede eksisterende JCL jobkæder ved nye krav fra betalingscentraler og interne økonomiafdelinger.
+* Udviklede kontroltrin i JCL til tidlig opsporing af manglende eller tomme inddatafiler, så fejl blev standset kontrolleret.
+* Deltaget i enkelte styregruppemøder sammen med den tekniske arkitekt for at afklare tekniske forudsætninger for overgangen til de samlede kørsler.
+
+**Leverance og teknologier:** De natlige batchkørsler opnåede høj driftsstabilitet, og overdragelsen til driften omfattede opdaterede genstartsvejledninger. Anvendt teknologi: JCL.
+
+---
+
+### 5. Regional dansk forretningsbank (bank)
+**Rolle:** Udvikler | **Periode:** December 2020 til juni 2021 (0,5 år)
+
+**Baggrund:** Banken stod over for opdateringer i lovpligtige kundeindberetninger og havde behov for ekstra udviklingskapacitet til at klargøre og vedligeholde sine batchkørsler.
+
+**Udført udviklingsarbejde:**
+* Programmerede og tilpassede JCL job til udtræk og sortering af års- og kvartalsdata til ekstern indberetning.
+* Fejlrettede eksisterende JCL kørsler, der afbrød ved uventede specialtegn og ændrede postlængder.
+* Vedligeholdt testkørsler og verificerede uddata mod forretningens afstemningskrav før endelig godkendelse.
+
+**Leverance og teknologier:** Indberetningerne blev gennemført til fristen uden afvisninger og overdraget til bankens faste udviklingsteam. Anvendt teknologi: JCL.
+
+---
+
+### 6. Landsdækkende dansk detailkoncern (detail)
+**Rolle:** Junior systemudvikler | **Periode:** December 2019 til december 2020 (1 år)
+
+**Baggrund:** Detailkoncernen skulle lukke en række tekniske afvigelser i interne lager-, butiks- og administrationssystemer som led i arbejdet med at opfylde kravene i ISO 27001.
+
+**Udført udviklingsarbejde:**
+* Udviklede og tilpassede tekniske lognings- og revisionssporfunktioner i koncernens interne applikationer for at opfylde dokumentationskravene i ISO 27001.
+* Programmerede automatiserede kontrolrutiner, som dagligt tjekkede rettighedsafvigelser og inaktive brugerkonti på tværs af butikssystemerne.
+* Fejlrettede sikkerhedsrelaterede mangler i kode og konfigurationsfiler udpeget ved interne gennemgange efter ISO 27001.
+* Vedligeholdt de tekniske testmiljøer og deltaget i styregruppemøder som udvikler for at afrapportere status på de lukkede kodefejl.
+
+**Leverance og teknologier:** De tekniske afvigelser blev lukket inden opfølgningsrevisionen, og koden blev overdraget til detailkoncernens interne it-afdeling. Anvendt teknologi: ISO 27001.
+
+---
+
+## Uddannelse, metoder og praktiske oplysninger
+
+* **Professionsbachelor i softwareudvikling**, Dansk erhvervsakademi, afsluttet 2019
+* **Scrum Developer certificering** samt kurser i agil udvikling og struktureret fejlfinding
+* **Sprog:** Flydende dansk og engelsk i skrift og tale
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt

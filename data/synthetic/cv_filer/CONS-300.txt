@@ -1,16 +1,212 @@
-Testkonsulent 300
-konsulent300@example.com
-+45 00 00 03 00
-Testvej 300, 0000 Testby
+# ARKITEKTPROFIL OG CURRICULUM VITAE
 
-Senior IT-arkitekt med 15 års sammenhængende erfaring fra banksektoren (2011 til 2026). Testkonsulent 300 har specialiseret sig i at designe robuste løsninger til centrale bankplatforme, hvor kravene til oppetid, dataintegritet og rettidig afvikling er blandt de strengeste i branchen.
+**Testkonsulent 300**
+Senior IT-arkitekt og hovedarkitekt, banksektoren
+**E-mail:** konsulent300@example.com | **Telefon:** +45 00 00 03 00 | **Adresse:** Testvej 300, 0000 Testby
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse | **Sprog:** Dansk | **Status:** Aktiv freelancekonsulent
 
-Arkitektur og design i bankverdenen
-Siden 2011 har Testkonsulent 300 tegnet overordnede løsningsdesigns, udarbejdet beslutningsgrundlag for arkitekturråd og fastlagt tekniske standarder på tværs af betalings-, konto- og bogføringssystemer. Gennem 13 år (2013 til 2026) har konsulenten været arkitekt for drifts- og platformsløsninger på z/OS med fokus på kapacitetsplanlægning, robusthed og sikker overgang ved større opgraderinger.
+---
 
-Over 12 år (2014 til 2026) designede konsulenten strukturer og køreplaner for natlige batchforløb baseret på JCL, så komplekse afhængigheder mellem afregningskørsler kunne afvikles forudsigeligt og dokumenterbart. Derudover har Testkonsulent 300 i 11 år (2015 til 2026) designet transaktionsarkitektur og integrationsmønstre i CICS, så både interne rådgiversystemer og kundevendte kanaler får hurtige og stabile svar.
+## Arkitektprofil
 
-Metoder og praktiske oplysninger
-Arbejdet hviler på velafprøvede metoder fra TOGAF, ITIL og agil leverance, suppleret med en kandidatgrad i datalogi fra 2011. Konsulenten samarbejder dagligt med både forretningsarkitekter, driftschefer og udviklingsteams.
-Sprog: Dansk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Testkonsulent 300 er en rutineret it-arkitekt med 15 års sammenhængende erfaring fra den danske og nordiske banksektor. Gennem hele karrieren har jeg arbejdet med forretningskritiske kernebankplatforme, hvor høje krav til oppetid, dataintegritet, transaktionssikkerhed og forudsigelig driftsøkonomi afgør, om en løsning lykkes i produktion.
+
+Min tilgang til arkitektur bygger på praksisnærhed og tydelige valg. Jeg udarbejder ikke arkitekturdokumenter for skuffens skyld, men tegner konkrete målbilleder, integrationsprincipper og overgangsplaner, som udviklingsteams, driftsorganisationer og forretningsejere kan arbejde direkte efter. I mødet med direktion, produktejer og tekniske specialister formidler jeg komplekse afhængigheder i et klart og nøgternt dansk sprog, så risici og gevinster kan vurderes på et oplyst grundlag.
+
+Når banker moderniserer omkring eksisterende stormaskineplatforme, opstår de største udfordringer sjældent i de nye brugerflader, men i samspillet mellem realtidstransaktioner, natlige batchafviklinger og regulatorisk dokumentation. Det er netop i dette krydsfelt, jeg skaber størst værdi: ved at fastlægge robuste arkitekturmønstre, som gør gradvis fornyelse mulig uden at sætte den daglige bankdrift over styr.
+
+---
+
+## Overblik over arkitektur- og platformserfaring
+
+- **IT-arkitekt, løsningsarkitekt og hovedarkitekt i banksektoren:** 15 år (januar 2012 til december 2026)
+- **z/OS:** 13 år (januar 2014 til december 2026)
+- **JCL:** 12 år (januar 2015 til december 2026)
+- **CICS:** 11 år (januar 2016 til december 2026)
+
+---
+
+## Dokumenterede arkitekturopgaver i banksektoren
+
+### Større dansk detailbank
+**Periode:** Januar 2025 til december 2026 (2 år)
+**Branche:** Bank
+**Rolle:** Hovedarkitekt (konsulent)
+
+**Forretningskontekst:**
+Banken gennemførte en strategisk omstilling af sin kerneplatform for straksbetalinger og realtidskontoføring for at imødekomme døgnåben betalingsafvikling uden natlige spærrevinduer.
+
+**Arkitekturomfang og designbidrag:**
+- Var arkitekt for det overordnede målbillede på z/OS for samtidig afvikling af døgnåbne realtidstransaktioner og løbende bogføringsopdateringer.
+- Designede nye transaktionsmønstre og isoleringsgrænser i CICS, så spidsbelastninger i betalingsstrømmen ikke påvirkede rådgiver- og kundekanaler.
+- Tegnede løsningen for opdeling og omlægning af bankens natlige kørselsafhængigheder i JCL, så tunge afstemningsjob kunne afvikles i mindre, genstartbare trin.
+- Fastlagde principper for fejlhåndtering, nødgenopretning og kapacitetsstyring på tværs af centrale platformsteams.
+- Gennemførte arkitekturgranskninger forud for hver release og sikrede overensstemmelse med bankens overordnede enterprise-arkitektur.
+
+**Dokumenteret effekt:**
+Banken reducerede sit natlige vedligeholdelsesvindue med over halvdelen og opnåede stabil afvikling af straksbetalinger på dage med rekordhøjt transaktionsvolumen.
+
+**Platform og teknologier:** z/OS, CICS, JCL
+
+---
+
+### Nordisk finans- og bankkoncern
+**Periode:** Januar 2023 til december 2024 (2 år)
+**Branche:** Bank
+**Rolle:** Løsningsarkitekt (konsulent)
+
+**Forretningskontekst:**
+Efter en sammenlægning af to bankenheder skulle koncernen samle kontoføring, kortafregning og renteberegning på en fælles teknisk kerne med ensartede driftsprincipper.
+
+**Arkitekturomfang og designbidrag:**
+- Designede konsolideringsarkitekturen på z/OS til indflytning af kundekonti og transaktionshistorik fra den tilkøbte bank.
+- Fastlagde strukturen for fælles kernetjenester i CICS med tydelige grænseflader mellem produktmoduler og centrale kundeopslag.
+- Tegnede løsningen for samling af konverteringskæder og efterfølgende natlig driftsafvikling i JCL med indbygget kontrolpunkt ved hvert trin.
+- Modellerede afhængighedskort mellem samtlige berørte delsystemer, så test- og migreringsbølger kunne planlægges uden uforudsete sideeffekter.
+- Rådgav koncernens arkitekturråd om kapacitets- og licensoptimering på driftsplatformen.
+
+**Dokumenteret effekt:**
+Sammenlægningen af de to kundebestande blev gennemført uden driftsforstyrrelser for kunderne, og de løbende driftsomkostninger pr. transaktion blev nedbragt målbart.
+
+**Platform og teknologier:** z/OS, CICS, JCL
+
+---
+
+### Dansk realkredit- og bankvirksomhed
+**Periode:** Januar 2021 til december 2022 (2 år)
+**Branche:** Bank
+**Rolle:** Systemarkitekt (konsulent)
+
+**Forretningskontekst:**
+Virksomheden havde behov for at afkoble sine digitale rådgiver- og kundekanaler fra tætte afhængigheder til underliggende kernefunktioner, samtidig med at stabiliteten ved terminskørsler skulle bevares.
+
+**Arkitekturomfang og designbidrag:**
+- Var arkitekt for en lagdelt tjenestearkitektur i CICS, der udstillede veldefinerede forretningsfunktioner til de ydre kanaler.
+- Designede retningslinjer for ydeevne, transaktionsafgrænsning og ressourceforbrug under z/OS ved høje samtidige forespørgselsmængder.
+- Fastlagde arkitekturen for parallelisering af termins- og rentekørsler i JCL for at skabe større tidsmæssig margin før bankdagens start.
+- Udarbejdede beslutningsgrundlag for gradvis udfasning af forældede integrationspunkter i samarbejde med produktejere og drift.
+- Delte løbende mønstre og designskabeloner med bankens øvrige arkitekter for at sikre ensartet kvalitet i nye projekter.
+
+**Dokumenteret effekt:**
+Gennemløbstiden på de kvartalsvise terminskørsler blev reduceret med over en tredjedel, og udviklingshastigheden i de kundevendte teams steg markant takket være stabile kernegrænseflader.
+
+**Platform og teknologier:** z/OS, CICS, JCL
+
+---
+
+### Landsdækkende erhvervsbank
+**Periode:** Januar 2019 til december 2020 (2 år)
+**Branche:** Bank
+**Rolle:** IT-arkitekt (konsulent)
+
+**Forretningskontekst:**
+Erhvervsbanken skulle styrke sporbarheden og genopretningsevnen i sine systemer for indenlandske og udenlandske erhvervsbetalinger på baggrund af skærpede krav fra tilsynsmyndigheder og erhvervskunder.
+
+**Arkitekturomfang og designbidrag:**
+- Designede arkitekturen for forbedret driftssikkerhed og automatiseret genstartsevne i bankens centrale betalingsafvikling på z/OS.
+- Tegnede løsningen for adskillelse af realtidsvalidering i CICS fra efterfølgende bogføring og afstemning.
+- Fastlagde standarder for strukturering, fejlrapportering og afhængighedsstyring i bankens JCL-kørselsnetværk.
+- Udarbejdede sammenhængende arkitekturbeskrivelser til brug for intern revision og beredskabsøvelser, hvor Testkonsulent 300 indgik som faglig sparringspartner for driftsledelsen.
+- Definerede målbare kvalitetskrav til svartider, gennemløbstider og datakonsistens på tværs af betalingskæden.
+
+**Dokumenteret effekt:**
+Beredskabsøvelser dokumenterede væsentligt kortere genetableringstid ved simulerede driftsnedbrud, og banken fik godkendt sin tekniske risikodokumentation uden bemærkninger.
+
+**Platform og teknologier:** z/OS, CICS, JCL
+
+---
+
+### Regional dansk sparekasse og bankfællesskab
+**Periode:** Januar 2016 til december 2018 (3 år)
+**Branche:** Bank
+**Rolle:** Løsningsarkitekt (konsulent)
+
+**Forretningskontekst:**
+Et fællesskab af pengeinstitutter ønskede at samle og modernisere flere centrale moduler inden for indlån, udlån og lovpligtig skatte- og myndighedsindberetning.
+
+**Arkitekturomfang og designbidrag:**
+- Var arkitekt for indførelsen af ensartede online-tjenester i CICS til brug på tværs af de tilsluttede pengeinstitutter.
+- Designede drifts- og kapacitetsmodellen på z/OS, så flere pengeinstitutters data kunne håndteres sikkert og adskilt på samme fælles platform.
+- Tegnede løsningen for et nyt, modulopbygget sæt af års- og månedsafviklinger i JCL til myndighedsindberetning.
+- Fastlagde arkitekturprincipper for dataudveksling mellem centrale kernekomponenter og eksterne clearingcentraler.
+- Ledte tekniske designworkshops med repræsentanter fra flere banker for at afdække særregler og finde fælles standardløsninger.
+
+**Dokumenteret effekt:**
+De tilsluttede banker opnåede en fælles, skalerbar kerneplatform, som reducerede antallet af lokale særudviklinger og gjorde årlige lovændringer markant billigere at indføre.
+
+**Platform og teknologier:** z/OS, CICS, JCL
+
+---
+
+### Dansk bankdatacentral
+**Periode:** Januar 2015 til december 2015 (1 år)
+**Branche:** Bank
+**Rolle:** Systemarkitekt (fastansat)
+
+**Forretningskontekst:**
+Datacentralen igangsatte en systematisk gennemgang af sine natlige afviklingskæder for at fjerne flaskehalse og mindske risikoen for forsinket åbning af bankernes kundekanaler.
+
+**Arkitekturomfang og designbidrag:**
+- Designede en ny struktur for jobafhængigheder og kørselsvinduer i JCL på tværs af datacentralens centrale batchstrømme.
+- Fastlagde retningslinjer for ressourceallokering, prioritering og overvågning under z/OS i kritiske afviklingsperioder.
+- Kortlagde samtlige afhængigheder mellem hovedbog, betalingsafvikling og rapportering for at identificere unødige ventetider.
+- Udarbejdede designkrav til sikker genkørsel ved fejl i indgående filer fra eksterne partnere.
+
+**Dokumenteret effekt:**
+Antallet af forsinkede morgenåbninger faldt markant i løbet af året, og overblikket over kritiske kørselsveje blev løftet betydeligt.
+
+**Platform og teknologier:** z/OS, JCL
+
+---
+
+### Nordisk privatbank
+**Periode:** Januar 2014 til december 2014 (1 år)
+**Branche:** Bank
+**Rolle:** Løsningsarkitekt (fastansat)
+
+**Forretningskontekst:**
+Privatbanken ønskede en langsigtet arkitekturplan for konsolidering af sine centrale server- og stormaskinemiljøer efter flere års organisk vækst.
+
+**Arkitekturomfang og designbidrag:**
+- Var arkitekt for en teknisk målarkitektur på z/OS med fokus på høj tilgængelighed, enkel driftsstyring og klar ansvarsfordeling.
+- Fastlagde principper for dataplacering, sikkerhedskopiering og arkivering af historiske kundedata.
+- Tegnede løsningen for adskillelse af test-, uddannelses- og produktionsmiljøer, så nye opdateringer kunne verificeres under realistiske forhold.
+- Udarbejdede businesscase og trinvis overgangsplan til bankens it-styregruppe.
+
+**Dokumenteret effekt:**
+Gav banken et klart teknisk fundament for de efterfølgende års konsolidering og styrkede forudsigeligheden i den daglige drift.
+
+**Platform og teknologier:** z/OS
+
+---
+
+### Mellemstor dansk lokalbank
+**Periode:** Januar 2012 til december 2013 (2 år)
+**Branche:** Bank
+**Rolle:** IT-arkitekt (fastansat)
+
+**Forretningskontekst:**
+Lokalbanken etablerede en dedikeret arkitekturfunktion for at skabe bedre sammenhæng mellem forretningsstrategi, rådgiverværktøjer og kernebankleverancer.
+
+**Arkitekturomfang og designbidrag:**
+- Designede bankens første samlede oversigt over forretningskapabiliteter, systemlandskab og centrale datastrømme.
+- Fastlagde overordnede arkitekturprincipper for indkøb og integration af nye bankfaglige systemer.
+- Tegnede målbilleder for sammenhængende kundedata på tværs af privat-, erhvervs- og investeringsrådgivning.
+- Rådgav ledelsen ved større leverandørvalg og sikrede, at drifts- og sikkerhedskrav indgik fra opstarten.
+
+**Dokumenteret effekt:**
+Skabte gennemsigtighed i systemporteføljen og dannede grundlag for en mere målrettet prioritering af bankens it-investeringer.
+
+**Platform og teknologier:** Overordnet bank- og systemarkitektur for kernebanklandskab
+
+---
+
+## Uddannelse, metodecertificeringer og nøgleoplysninger
+
+- **Civilingeniør i Informatik og Systemarkitektur**, Dansk teknisk universitet, 2006 til 2011
+- **TOGAF Certified (Enterprise Architecture)**, 2017
+- **SAFe Architect**, 2021
+- **ITIL 4 Foundation**, 2019
+- **PRINCE2 Practitioner**, 2015
+- **Sprog:** Dansk (modersmål, flydende i skrift og tale)
+- **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse

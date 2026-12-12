@@ -1,23 +1,129 @@
-Testkonsulent 216
-Testvej 216, 0000 Testby
-Telefon: +45 00 00 02 16 | Mail: konsulent216@example.com
+# Testkonsulent 216
+Seniorudvikler med fokus på energisektoren
 
-Kort biografi
-Erfaren applikationsudvikler med ni års arbejde i energisektoren (2017 til 2026) efterfulgt af et tidligere år i detailhandlen (2016 til 2017). Testkonsulent 216 har primært kodet forretningslogik, integrationer og brugerflader til afregning, vedligehold og kundeservice i forsyningsvirksomheder.
+**Kontakt og stamdata**
+Navn: Testkonsulent 216
+E-mail: konsulent216@example.com
+Telefon: +45 00 00 02 16
+Adresse: Testvej 216, 0000 Testby
+Status: Aktiv selvstændig konsulent
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Teknisk erfaring i tal
-* SAP S/4HANA: ni år (2017 til 2026, energisektoren)
-* ABAP: syv år (2019 til 2026, energisektoren)
-* Fiori: seks år (2020 til 2026, energisektoren)
-* COBOL: et år (2016 til 2017, detailhandlen)
+## Personlig og faglig profil
 
-Udvalgte opgaver
+Testkonsulent 216 har ti års samlet erfaring som udvikler, heraf ni år i energisektoren og et år i detailhandlen. Arbejdet ligger tæt på forretningskritiske afregnings-, måler- og driftsløsninger, hvor stabile kørsler og præcise datamodeller afgør, om regninger, forbrugsopgørelser og leverandørskift går rigtigt igennem.
 
-Forsynings- og afregningsplatform i energiselskab (2017 til 2026)
-Udviklede og vedligeholdt løsninger i SAP S/4HANA gennem ni år for en større aktør i energibranchen. Fra 2019 programmerede og fejlrettede Testkonsulent 216 kundespecifik forretningslogik og snitflader i ABAP til målerhåndtering og fakturering. Siden 2020 har arbejdet også omfattet udvikling og vedligeholdelse af brugerflader i Fiori, så teknikere og kundeservice fik enklere arbejdsgange. Leverancerne blev planlagt i Scrum med løbende test sammen med forretningskonsulenter.
+I hverdagen arbejder Testkonsulent 216 roligt og metodisk. Før en ændring skrives, bliver eksisterende kode og forretningsregler læst igennem, så bivirkninger fanges tidligt i udviklingsforløbet. Samarbejdet med forretningsspecialister og driftsfolk foregår i et ligefremt sprog uden unødige fagudtryk. Når tidsplaner er stramme op til månedsluk eller tarifændringer, hjælper konsulenten med at skære opgaverne til, prioritere de vigtigste fejlrettelser og sikre grundig test før idriftsættelse.
 
-Kasseløsning og batchkørsler hos detailkæde (2016 til 2017)
-Vedligeholdt, fejlrettede og videreudviklede i et år programmer i COBOL til natlige salgsopgørelser og vareafstemninger i en dansk detailvirksomhed.
+Fagligt spænder erfaringen fra ni år med SAP S/4HANA og syv år med ABAP til seks år med Fiori i energibranchen, suppleret med et års tidligere udviklingserfaring i COBOL fra detailhandlen.
 
-Kurser, sprog og sikkerhed
-Kurser i Scrum og ITIL. Taler og skriver dansk og engelsk. Ikke sikkerhedsgodkendt.
+## Kompetenceoverblik
+
+* **Roller:** Seniorudvikler og systemudvikler (9 år i energisektoren, 1 år i detailhandlen)
+* **Teknologier:** SAP S/4HANA (9 år), ABAP (7 år), Fiori (6 år), COBOL (1 år)
+* **Domæner:** El-, gas- og varmeforsyning, forbrugsafregning, målerdata, kundeserviceprocesser, varelogistik i detailhandel
+* **Metoder:** Agil udvikling i Scrum-teams, systematisk fejlretning, kodereview og overdragelse til drift
+
+## Projekt- og ansættelseshistorik
+
+### Regionalt energiselskab (Energi)
+**Periode:** Foråret 2024 til december 2026
+**Rolle:** Seniorudvikler
+**Baggrund:** Selskabet gennemførte en omfattende udvidelse af sin afregningsplatform for både erhvervs- og privatkunder for at håndtere variable timepriser, nye nettariffer og hyppigere acontoreguleringer.
+
+**Udført arbejde:**
+* Udviklede nye afregningsmoduler og baggrundskørsler i ABAP direkte oven på kundens eksisterende opsætning i SAP S/4HANA.
+* Skrev og tilpassede brugergrænseflader i Fiori, så kundeservicemedarbejdere kunne se målerhistorik, fakturagrundlag og korrektioner samlet i ét skærmbillede.
+* Programmerede valideringsrutiner, der fangede manglende måleraflæsninger før fakturakørslerne gik i gang.
+* Fejlrettede komplekse ydeevneproblemer i natkørsler ved at omskrive tunge udtræk og forenkle databehandlingen i ABAP.
+* Vedligeholdt snitflader mellem kundeservice og afregning i SAP S/4HANA gennem løbende opgraderinger og fejlrettelsesrunder.
+* Gennemførte kodereviews for kolleger i teamet og dokumenterede tilpasninger før overdragelse til driftsafdelingen.
+
+**Resultat:** Faktureringskørslerne for over 250.000 målepunkter blev stabiliseret med færre manuelle efterbehandlinger og kortere sagsbehandlingstid i kundeservice.
+**Anvendte teknologier:** SAP S/4HANA, ABAP, Fiori
+
+### Dansk el- og forsyningskoncern (Energi)
+**Periode:** 2022 til foråret 2024
+**Rolle:** Udvikler
+**Baggrund:** Koncernen lagde to tidligere forsyningsselskaber sammen på en fælles platform i SAP S/4HANA og havde brug for en erfaren udvikler til at samle afregningsregler og selvbetjeningsvisninger.
+
+**Udført arbejde:**
+* Programmerede konverteringsprogrammer i ABAP til overførsel af stamdata, kontrakter og historiske saldi til SAP S/4HANA.
+* Udviklede nye sagsbehandlingsapplikationer i Fiori til håndtering af flytninger, leverandørskift og spærrede målere.
+* Skrev automatiserede kontrolprogrammer, som efter hver prøvekørsel sammenlignede afregningsbeløb mellem gammel og ny opsætning.
+* Fejlrettede uoverensstemmelser i moms- og afgiftsberegninger i tæt samarbejde med regnskabsafdelingen.
+* Vedligeholdt tilpasninger i SAP S/4HANA under selve overgangsweekenden og de efterfølgende tre måneder med forhøjet beredskab.
+
+**Resultat:** Sammenlægningen gik i drift til den planlagte dato uden afbrydelse i udsendelsen af regninger til kunderne.
+**Anvendte teknologier:** SAP S/4HANA, ABAP, Fiori
+
+### Nordisk energihandelsselskab (Energi)
+**Periode:** 2021 til 2022
+**Rolle:** Systemudvikler
+**Baggrund:** Virksomheden oplevede kraftige udsving i engrospriserne og havde behov for hurtigere opdatering af aftalevilkår og kundekonti i SAP S/4HANA.
+
+**Udført arbejde:**
+* Udviklede skærmbilleder og arbejdsgange i Fiori, som gav salgs- og risikoteams overblik over aktive fastpris- og variabelprisaftaler.
+* Skrev udvidelser i ABAP til automatisk genberegning af kreditgrænser ved ændringer i markedsvilkår.
+* Programmerede rapportudtræk i SAP S/4HANA til den daglige afstemning mellem handel og økonomi.
+* Fejlrettede fejlbehæftede bogføringskørsler og forbedrede fejllogningen, så driftsfolk selv kunne lokalisere datamangler.
+* Vedligeholdt eksisterende udvidelser og udarbejdede testdata til brugertest i samarbejde med både danske og engelsktalende forretningsbrugere.
+
+**Resultat:** Den daglige afstemning mellem engroshandel og økonomi blev afkortet fra flere timer til et fast morgenforløb med tydelige fejllister.
+**Anvendte teknologier:** SAP S/4HANA, ABAP, Fiori
+
+### Kommunalt forsyningsselskab (Energi)
+**Periode:** 2020 til 2021
+**Rolle:** Udvikler
+**Baggrund:** Forsyningsselskabet udvidede brugen af fjernaflæste målere og skulle tilpasse sin løsning i SAP S/4HANA til at modtage daglige aflæsninger i langt større mængder end tidligere.
+
+**Udført arbejde:**
+* Skrev nye indlæsnings- og fejlsikringsprogrammer i ABAP til daglig behandling af fjernaflæste forbrugsdata.
+* Vedligeholdt og rettede eksisterende forretningslogik i SAP S/4HANA vedrørende estimering af manglende aflæsninger.
+* Udviklede overvågningslister til driftsafdelingen, så fejlbehæftede målerpakker kunne genindlæses uden manuel kodeændring.
+* Fejlrettede flaskehalse i månedlige opgørelser og deltog i lasttest før fuld udrulning.
+
+**Resultat:** Løsningen håndterede overgangen til daglige målerdata stabilt, og mængden af manuelle korrektioner faldt markant.
+**Anvendte teknologier:** SAP S/4HANA, ABAP
+
+### Større dansk varmeforsyning (Energi)
+**Periode:** Slutningen af 2017 til udgangen af 2019
+**Rolle:** Udvikler
+**Baggrund:** Varmeforsyningen gik fra ældre spredte fagsystemer over til SAP S/4HANA for at samle kundehåndtering, tilslutningsbidrag og årsopgørelser.
+
+**Udført arbejde:**
+* Udviklede og tilpassede centrale processer for kundefakturering og årsopgørelse i SAP S/4HANA.
+* Skrev opsætnings- og testscripts til gennemførelse af forretningsmæssige integrationstests.
+* Vedligeholdt stamdataflow og rettede fejl opstået i forbindelse med dataoverførsel fra de tidligere systemer.
+* Samarbejdede tæt med superbrugerne om fejlfinding under de første to årsopgørelser i produktion.
+
+**Resultat:** Varmeforsyningen fik samlet sin kundeadministration i SAP S/4HANA og gennemførte to fejlfri årsopgørelser i træk.
+**Anvendte teknologier:** SAP S/4HANA
+
+### Landsdækkende detailhandelskæde (Detail)
+**Periode:** 2016 til 2017 (1 år)
+**Rolle:** Udvikler
+**Baggrund:** Detailhandelskæden drev sit centrale varebestillings- og lagerstyringssystem til mere end 150 butikker i COBOL og havde brug for løbende tilpasninger til kampagneperioder og sortimentsændringer.
+
+**Udført arbejde:**
+* Programmerede nye rutiner i COBOL til beregning af genbestillingspunkter for sæsonvarer.
+* Vedligeholdt eksisterende programmer i COBOL til natlig opdatering af butikkernes varebeholdninger og prisfiler.
+* Fejlrettede rapporteringsprogrammer, der gav butikschefer overblik over svind og restordrer.
+* Gennemførte enhedstest og dokumenterede programændringer før frigivelse til produktion.
+
+**Resultat:** Kæden fik mere præcise natlige genbestillinger i højsæsonen og færre fejl i de daglige prisopdateringer til butikkerne.
+**Anvendte teknologier:** COBOL
+
+## Uddannelse, kurser og certificeringer
+
+* **Professionsbachelor i softwareudvikling**, Dansk erhvervsakademi, afsluttet 2016
+* **Scrum Developer kursus**, gennemført 2021
+* **ITIL Foundation (generel drifts- og ændringsstyring)**, certificeret 2019
+* **Kurser i agil leverance og systematisk kvalitetssikring**, 2023
+
+## Sprog og formelle forhold
+
+* **Dansk:** Modersmål, vant til både teknisk dokumentation og kundedialog
+* **Engelsk:** Flydende i skrift og tale, erfaring fra internationale projekter
+* **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse
