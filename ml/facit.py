@@ -116,6 +116,8 @@ def maal(mappe: Path = FACIT_MAPPE) -> dict:
     with (mappe / "vurderinger.csv").open(encoding="utf-8-sig", newline="") as fil:
         for opgave, etiket, svar in list(csv.reader(fil, delimiter=";"))[1:]:
             svar = svar.strip().lower()
+            if etiket not in noegle.get(opgave, {}).get("etiketter", {}):
+                raise ValueError(f"Ukendt kandidat i vurderingerne: {opgave} {etiket}")
             if svar in JA:
                 relevante[opgave].add(noegle[opgave]["etiketter"][etiket])
             elif svar not in NEJ:

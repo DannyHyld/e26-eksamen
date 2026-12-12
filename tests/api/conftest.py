@@ -26,6 +26,8 @@ def kun_searcher():
 def app(monkeypatch):
     monkeypatch.setenv("API_NOEGLE_SEARCHER", SEARCHER_NOEGLE)
     monkeypatch.setenv("API_NOEGLE_BI_LAESER", BI_NOEGLE)
+    # Fast grænse, så en lav værdi i en lokal .env aldrig giver 429 i testene.
+    monkeypatch.setenv("RATE_LIMIT_PR_MINUT", "120")
     app = create_app()
     # Testene af nøgler og fejl har ingen database, så audit-loggen er slået fra her.
     # Testene af endpoints slår den til igen og tjekker rækkerne i audit_log.

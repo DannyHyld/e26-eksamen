@@ -19,12 +19,16 @@ def registrer_cors(app: Flask) -> None:
     @app.after_request
     def tilfoej_cors(svar: Response) -> Response:
         oprindelse = request.headers.get("Origin")
+        if oprindelse:
+            # Altid, så en cache aldrig giver ét domænes svar til et andet.
+            svar.headers.add("Vary", "Origin")
         if oprindelse and _tilladt(oprindelse):
             svar.headers["Access-Control-Allow-Origin"] = oprindelse
             svar.headers["Access-Control-Allow-Headers"] = "Authorization, Content-Type"
             svar.headers["Access-Control-Allow-Methods"] = "GET, POST, PATCH, OPTIONS"
             svar.headers["Access-Control-Max-Age"] = "600"
-            svar.headers.add("Vary", "Origin")
+            # Så interfacet kan læse, hvor længe det skal vente efter 429.
+            svar.headers["Access-Control-Expose-Headers"] = "Retry-After"
         return svar
 
 

@@ -23,6 +23,7 @@ class Begraenser:
         self._maks = maks_pr_minut
         self._ur = ur
         self._taeller: dict[str, tuple[int, int]] = {}
+        self._ryddet_vindue = -1
         self._laas = threading.Lock()
 
     def tillad(self, klient: str) -> tuple[bool, int]:
@@ -36,9 +37,11 @@ class Begraenser:
             if antal >= self._maks:
                 return False, max(1, 60 - int(nu % 60))
             self._taeller[klient] = (vindue, antal + 1)
-            if len(self._taeller) > 10_000:
-                # Gamle vinduer ryddes, så hukommelsen ikke vokser.
+            if len(self._taeller) > 10_000 and self._ryddet_vindue != vindue:
+                # Gamle vinduer ryddes højst én gang pr. minut, så oprydningen ikke kører ved
+                # hvert kald, når der er mange klienter.
                 self._taeller = {k: v for k, v in self._taeller.items() if v[0] == vindue}
+                self._ryddet_vindue = vindue
             return True, 0
 
 
@@ -49,7 +52,9 @@ def registrer_rate_limit(app: Flask) -> None:
     def begraens() -> Response | None:
         if request.method == "OPTIONS" or request.path in _UNDTAGET:
             return None
-        klient = request.access_route[0] if request.access_route else "ukendt"
+        # remote_addr og ikke første led i X-Forwarded-For, som klienten selv kan sætte. Bag
+        # Azure-ingressen sætter ProxyFix i create_app remote_addr til det led, ingressen tilføjede.
+        klient = request.remote_addr or "ukendt"
         tilladt, vent = current_app.extensions["rate_limit"].tillad(klient)
         if tilladt:
             return None

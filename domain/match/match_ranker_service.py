@@ -17,8 +17,8 @@ from domain.ports import MatchScorerPort
 
 # Trin 1: ML-modellen går fra alle aktive profiler til et forudvalg, som trin 2 vælger fra.
 FORUDVALG = 30
-# Kolonnen model_version i shortlist_kandidater er 30 tegn.
-_MAKS_VERSION = 30
+# Kolonnen model_version i shortlist_kandidater er 80 tegn, så et fuldt modelnavn er plads.
+_MAKS_VERSION = 80
 _MAKS_BEGRUNDELSE = 200
 
 

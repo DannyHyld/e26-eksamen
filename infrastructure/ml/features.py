@@ -130,9 +130,7 @@ def analyser_par(kravprofil: OpgaveKravprofil, profil: AnonymiseretProfil) -> Pa
         e for e in arbejdsform_raekker if _normaliser(e.teknologi) in maal_teknologier
     ]
     familie_raekker = [
-        e
-        for e in arbejdsform_raekker
-        if bool(_familier_for_teknologi(e.teknologi) & maal_familier)
+        e for e in arbejdsform_raekker if bool(_familier_for_teknologi(e.teknologi) & maal_familier)
     ]
 
     if not maal_teknologier:
@@ -142,9 +140,7 @@ def analyser_par(kravprofil: OpgaveKravprofil, profil: AnonymiseretProfil) -> Pa
     else:
         kerne_raekker = familie_raekker
 
-    rolle_kerne_raekker = [
-        e for e in kerne_raekker if _normaliser_rolle(e.rolle) == oensket_rolle
-    ]
+    rolle_kerne_raekker = [e for e in kerne_raekker if _normaliser_rolle(e.rolle) == oensket_rolle]
 
     matchede_tech_opslag: dict[str, str] = {}
     for e in direkte_raekker:
@@ -163,9 +159,7 @@ def analyser_par(kravprofil: OpgaveKravprofil, profil: AnonymiseretProfil) -> Pa
     teknologi_overlap = (
         len(matchede_tech_opslag) / len(maal_teknologier) if maal_teknologier else 0.0
     )
-    synonym_familie_overlap = (
-        len(matchede_familier) / len(maal_familier) if maal_familier else 0.0
-    )
+    synonym_familie_overlap = len(matchede_familier) / len(maal_familier) if maal_familier else 0.0
 
     maks_tech_aar = max((e.teknologi_aar for e in kerne_raekker), default=0)
     maks_rolle_aar = max((e.rolle_aar for e in rolle_kerne_raekker), default=0)
@@ -196,9 +190,7 @@ def analyser_par(kravprofil: OpgaveKravprofil, profil: AnonymiseretProfil) -> Pa
     )
 
 
-def udtraek_features(
-    kravprofil: OpgaveKravprofil, profil: AnonymiseretProfil
-) -> dict[str, float]:
+def udtraek_features(kravprofil: OpgaveKravprofil, profil: AnonymiseretProfil) -> dict[str, float]:
     """Beregner de 8 navngivne par-features mellem opgave og anonymiseret profil."""
     return analyser_par(kravprofil, profil).features
 

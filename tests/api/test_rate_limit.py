@@ -51,3 +51,22 @@ def test_graensen_gaelder_pr_klient():
     assert begraenser.tillad("10.0.0.1")[0]
     assert begraenser.tillad("10.0.0.2")[0]
     assert not begraenser.tillad("10.0.0.1")[0]
+
+
+def test_en_falsk_adresse_forrest_i_x_forwarded_for_omgaar_ikke_graensen(app, klient):
+    med_graense(app, 2)
+    # Ingressen tilføjer klientens rigtige adresse sidst. Det første led kan klienten selv skrive.
+    headers = [{"X-Forwarded-For": f"10.9.9.{nr}, 203.0.113.5"} for nr in range(3)]
+
+    statuskoder = [klient.get("/test/kun-searcher", headers=h).status_code for h in headers]
+
+    assert statuskoder == [401, 401, 429]
+
+
+def test_to_rigtige_klienter_har_hver_sin_graense(app, klient):
+    med_graense(app, 1)
+
+    foerste = klient.get("/test/kun-searcher", headers={"X-Forwarded-For": "203.0.113.5"})
+    anden = klient.get("/test/kun-searcher", headers={"X-Forwarded-For": "203.0.113.6"})
+
+    assert (foerste.status_code, anden.status_code) == (401, 401)

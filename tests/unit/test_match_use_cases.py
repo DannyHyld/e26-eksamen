@@ -294,3 +294,64 @@ def test_uden_brugbart_svar_fra_trin_2_bruges_ml_raekkefoelgen(vurdering):
 
     assert [k.konsulent_id for k in shortlist.kandidater] == ids[:5]
     assert shortlist.kandidater[0].match_score.model_version == "fast-v1"
+
+
+def koer_med(profiler, vurdering, scores=None):
+    opgave = lav_opgave()
+    scores = scores or {p.konsulent_id: 90 - nr for nr, p in enumerate(profiler)}
+    shortlist, _ = use_cases.koer_match(
+        Opgaver(opgave),
+        Profiler(profiler),
+        Shortlister(),
+        MatchRankerService(FastScorer(scores)),
+        opgave.id,
+        TIDSPUNKT,
+        vurdering=vurdering,
+    )
+    return shortlist
+
+
+def test_trin_2_kan_ikke_vaelge_den_samme_kandidat_to_gange():
+    profiler = [lav_profil(sikkerhedsgodkendt=True) for _ in range(6)]
+    kid = profiler[2].konsulent_id
+
+    shortlist = koer_med(profiler, FastVurdering(valg=[kid, kid, profiler[4].konsulent_id]))
+
+    assert [k.konsulent_id for k in shortlist.kandidater] == [kid, profiler[4].konsulent_id]
+
+
+def test_trin_2_giver_hoejst_fem_selv_om_llm_en_vaelger_flere():
+    profiler = [lav_profil(sikkerhedsgodkendt=True) for _ in range(10)]
+    valg = [p.konsulent_id for p in reversed(profiler)]
+
+    shortlist = koer_med(profiler, FastVurdering(valg=valg))
+
+    assert [k.konsulent_id for k in shortlist.kandidater] == valg[:5]
+
+
+@pytest.mark.parametrize(
+    ("vurdering", "version"),
+    [
+        (FastVurdering(), "fast-v1+falsk-llm"),
+        (FastVurdering(fejler=True), "fast-v1"),
+    ],
+    ids=["med trin 2", "reserve"],
+)
+def test_haendelsen_faar_den_version_der_lavede_shortlisten(vurdering, version):
+    profiler = [lav_profil(sikkerhedsgodkendt=True) for _ in range(6)]
+    if not vurdering.fejler:
+        vurdering.valg = [profiler[3].konsulent_id]
+
+    shortlist = koer_med(profiler, vurdering)
+
+    assert shortlist.haendelser[-1].model_version == version
+
+
+def test_et_langt_modelnavn_bliver_ikke_skaaret_af():
+    profiler = [lav_profil(sikkerhedsgodkendt=True) for _ in range(3)]
+    vurdering = FastVurdering(valg=[profiler[0].konsulent_id])
+    vurdering.model_version = "claude-sonnet-5-5-20261201"
+
+    shortlist = koer_med(profiler, vurdering)
+
+    assert shortlist.kandidater[0].match_score.model_version == "fast-v1+claude-sonnet-5-5-20261201"

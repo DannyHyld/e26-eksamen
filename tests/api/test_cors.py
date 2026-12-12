@@ -52,3 +52,15 @@ def test_uden_variablen_sendes_ingen_cors_headers(monkeypatch):
     svar = klient.get("/health", headers={"Origin": "https://eksempel.lovable.app"})
 
     assert "Access-Control-Allow-Origin" not in svar.headers
+
+
+def test_vary_saettes_ogsaa_for_ukendte_oprindelser(klient_med_cors):
+    svar = klient_med_cors.get("/health", headers={"Origin": "https://ond.example.com"})
+
+    assert "Origin" in svar.headers.get("Vary", "")
+
+
+def test_interfacet_maa_laese_retry_after(klient_med_cors):
+    svar = klient_med_cors.get("/health", headers={"Origin": "https://eksempel.lovable.app"})
+
+    assert svar.headers["Access-Control-Expose-Headers"] == "Retry-After"

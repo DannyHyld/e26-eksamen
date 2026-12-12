@@ -23,8 +23,9 @@ def _rolle_for_noegle(noegle: str) -> str | None:
     fundet = None
     for rolle, miljoevariabel in ROLLER.items():
         forventet = os.environ.get(miljoevariabel)
-        # En rolle uden nøgle i miljøet kan ikke logge ind. Der findes ingen standardnøgle.
-        if not forventet:
+        # En rolle uden nøgle i miljøet kan ikke logge ind. Der findes ingen standardnøgle, og
+        # pladsholderne fra .env.example virker heller ikke, fordi de står i et offentligt repo.
+        if not forventet or forventet.startswith("skift-mig"):
             continue
         # compare_digest bruger lige lang tid, uanset hvor tidligt nøglerne er forskellige,
         # så en angriber ikke kan gætte nøglen tegn for tegn ud fra svartiden.

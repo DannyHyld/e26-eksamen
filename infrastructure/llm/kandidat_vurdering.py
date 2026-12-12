@@ -35,6 +35,10 @@ må ikke indeholde navne eller kontaktoplysninger."""
 
 
 class LLMKlient(Protocol):
+    """En udbyders klient. Den skal have en timeout på højst 20 sekunder og kaste en fejl, når
+    den rammes, så en hængende udbyder aldrig binder en Gunicorn-worker. Udbyderen skal have en
+    databehandleraftale og behandle data i EU."""
+
     model_version: str
 
     def svar(self, system: str, besked: str) -> str: ...

@@ -55,3 +55,10 @@ def test_puljen_samler_top_5_fra_alle_rankere_i_fast_blandet_raekkefoelge():
 
     assert set(foerste) == {"A", "B", "C", "D", "E", "G", "H"}
     assert foerste == pulje(top, "OPG-T")
+
+
+def test_ukendt_kandidat_i_vurderingerne_stopper_maalingen(tmp_path):
+    skriv(tmp_path, {"K1": "ja", "K2": "nej", "K3": "nej", "K9": "ja"})
+
+    with pytest.raises(ValueError, match="OPG-T K9"):
+        maal(tmp_path)

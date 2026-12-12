@@ -127,3 +127,28 @@ def test_skemaet_tilfoejer_kolonnen_til_en_gammel_tabel(forbindelse):
         " AND TABLE_NAME = 'cv_kilder' AND COLUMN_NAME = 'renset_tekst'"
     )
     assert raekker(forbindelse, sql) == [(1,)]
+
+
+def test_profiler_uden_gemt_tekst_springes_over_af_tekstopslaget(forbindelse, tmp_path):
+    indlaes_cv_filer(forbindelse, skriv(tmp_path, **{"CONS-101": UDVIKLER}), TIDSPUNKT)
+    [(konsulent_id,)] = raekker(forbindelse, "SELECT konsulent_id FROM cv_kilder")
+    with forbindelse.cursor() as cursor:
+        cursor.execute("UPDATE cv_kilder SET renset_tekst = NULL")
+    forbindelse.commit()
+
+    assert MySQLCVTekster(forbindelse).hent([UUID(konsulent_id)]) == {}
+
+
+def test_skemaet_goer_modelversionen_bredere_i_en_gammel_tabel(forbindelse):
+    with forbindelse.cursor() as cursor:
+        cursor.execute("ALTER TABLE shortlist_kandidater MODIFY model_version VARCHAR(30) NOT NULL")
+    forbindelse.commit()
+
+    opret_skema(forbindelse)
+
+    sql = (
+        "SELECT CHARACTER_MAXIMUM_LENGTH FROM information_schema.COLUMNS WHERE"
+        " TABLE_SCHEMA = DATABASE() AND TABLE_NAME = 'shortlist_kandidater'"
+        " AND COLUMN_NAME = 'model_version'"
+    )
+    assert raekker(forbindelse, sql) == [(80,)]

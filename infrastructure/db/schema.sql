@@ -74,7 +74,7 @@ CREATE TABLE IF NOT EXISTS shortlist_kandidater (
     shortlist_id CHAR(36) NOT NULL,
     konsulent_id CHAR(36) NOT NULL,
     match_score DECIMAL(5, 2) NOT NULL,
-    model_version VARCHAR(30) NOT NULL,
+    model_version VARCHAR(80) NOT NULL,
     match_aarsager_json JSON NOT NULL,
     beslutning VARCHAR(20) NOT NULL,
     afvisnings_aarsag VARCHAR(255) NULL,

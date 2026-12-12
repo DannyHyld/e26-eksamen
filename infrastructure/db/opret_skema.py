@@ -21,10 +21,20 @@ def _saetninger(sql: str) -> list[str]:
     return [s.strip() for s in uden_kommentarer.split(";") if s.strip()]
 
 
-# Kolonner, der er kommet til efter første version. CREATE TABLE IF NOT EXISTS ændrer ikke en
-# tabel, der allerede findes, så de tilføjes her, hvis de mangler.
+# Kolonner, der er kommet til eller blevet bredere efter første version. CREATE TABLE IF NOT
+# EXISTS ændrer ikke en tabel, der allerede findes, så de rettes her. Hver ændring køres kun,
+# hvis den mangler, så scriptet kan køres igen. To samtidige kørsler kan dog støde sammen.
+# Profiler indlæst før renset_tekst fandtes, får ingen tekst. LLM-trinnet bruger så et resumé.
 _NYE_KOLONNER = (
     ("cv_kilder", "renset_tekst", "ALTER TABLE cv_kilder ADD COLUMN renset_tekst MEDIUMTEXT NULL"),
+)
+_BREDERE_KOLONNER = (
+    (
+        "shortlist_kandidater",
+        "model_version",
+        80,
+        "ALTER TABLE shortlist_kandidater MODIFY model_version VARCHAR(80) NOT NULL",
+    ),
 )
 
 
@@ -40,6 +50,14 @@ def opret_skema(connection: Connection) -> None:
             )
             if cursor.fetchone()[0] == 0:
                 cursor.execute(tilfoej)
+        for tabel, kolonne, bredde, udvid in _BREDERE_KOLONNER:
+            cursor.execute(
+                "SELECT CHARACTER_MAXIMUM_LENGTH FROM information_schema.COLUMNS"
+                " WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = %s AND COLUMN_NAME = %s",
+                (tabel, kolonne),
+            )
+            if cursor.fetchone()[0] < bredde:
+                cursor.execute(udvid)
     connection.commit()
 
 

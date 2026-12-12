@@ -62,6 +62,7 @@ def test_ml_modellen_slaar_sharepoint_baselinen_paa_precision_at_5_og_gemmer_eva
 
     scorer = MLMatchScorer(artefakt_sti)
     assert resultat["model_version"] == "logreg-v2"
+    assert resultat["profilkilde"] == "cv_filer"
     assert scorer.model_version == "logreg-v2"
 
     ml_p5 = float(resultat["ml"]["precision_at_5"])
