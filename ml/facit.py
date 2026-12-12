@@ -17,6 +17,7 @@ Trin 2:  python -m ml.facit maal
 import csv
 import json
 import random
+import re
 import sys
 from pathlib import Path
 
@@ -98,7 +99,9 @@ def lav(mappe: Path = FACIT_MAPPE, data_mappe: Path = STANDARD_DATA_MAPPE) -> in
         ]
         for etiket, konsulent in etiketter.items():
             renset = rens_personoplysninger(tekster[konsulent]).tekst.strip()
-            linjer += [f"### {kode} {etiket}", "", renset, ""]
+            # CV'ernes egne markdown-overskrifter fjernes, så de ikke blandes med opgavernes.
+            renset = re.sub(r"(?m)^#+\s*", "", renset)
+            linjer += [f"### {kode} {etiket}", "", renset, "", "---", ""]
             raekker.append([kode, etiket, ""])
     (mappe / "til_vurdering.md").write_text("\n".join(linjer), encoding="utf-8")
     (mappe / "noegle.json").write_text(json.dumps(noegle, indent=2), encoding="utf-8")

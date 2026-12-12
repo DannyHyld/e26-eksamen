@@ -47,6 +47,12 @@ _FELTSKILLE = re.compile(r"\s*[|–—•·,]\s*|\s+-\s+")
 # Markdown omkring navnet, fx "**Navn**" eller "# Curriculum Vitae".
 _MARKDOWN = re.compile(r"[*_#>`]+")
 _ETIKET = re.compile(r"^[^\W\d_][\w ]{0,24}:\s*")
+# En etiket uden kolon, fx "CV for Navn" eller "Profil af Navn".
+_LEDENDE_ETIKET = re.compile(
+    r"^(?:cv|curriculum vitae|konsulentprofil|profil)\s+(?:for|af|over)\s+", re.IGNORECASE
+)
+# Småord står i titler som "Specialist og Arkitekt", men næsten aldrig i et navn.
+_SMAAORD = {"og", "i", "for", "af", "med", "til", "hos", "som", "and", "of", "the"}
 _NAVNEORD = re.compile(r"[A-ZÆØÅ][\w'-]*\.?|\d+")
 _OVERSKRIFT = re.compile(
     r"\[|\b(?:cv|curriculum|vitae|profil|konsulentprofil|resum[eé]|kontakt|kompetencer|"
@@ -119,12 +125,13 @@ def _navn_i(felter: list[str]) -> str | None:
     som hverken er en overskrift, en teknologi eller en titel som "Senior Udvikler". En titel
     har aldrig et tal, så "Test Projektleder 30" kan godt være et navn."""
     for felt in felter:
-        kandidat = _ETIKET.sub("", felt).strip()
+        kandidat = _LEDENDE_ETIKET.sub("", _ETIKET.sub("", felt).strip()).strip()
         ord_ = kandidat.split()
         bogstavord = [o for o in ord_ if not o.isdigit()]
         if (
             2 <= len(ord_) <= 5
             and all(_NAVNEORD.fullmatch(o) for o in ord_)
+            and not any(o.lower() in _SMAAORD for o in ord_)
             and not _OVERSKRIFT.search(kandidat)
             and not naevner_teknologi(kandidat)
             and not (len(bogstavord) == len(ord_) and all(_TITELORD.search(o) for o in ord_))

@@ -119,3 +119,19 @@ def test_navnet_findes_ogsaa_i_markdown():
     )
 
     assert "Testkonsulent" not in tekst
+
+
+def test_cv_for_navn_i_overskriften_findes():
+    tekst = renset("CV for Testkonsulent 062\n\nTestkonsulent 062 skrev COBOL.")
+
+    assert "Testkonsulent" not in tekst
+
+
+def test_en_titel_med_smaaord_er_ikke_et_navn_og_navnet_nedenunder_findes():
+    tekst = renset(
+        "IT-SIKKERHEDSSPECIALIST OG SIKKERHEDSARKITEKT\n\nTestkonsulent 118\n\n"
+        "Testkonsulent 118 er sikkerhedsarkitekt."
+    )
+
+    assert "Testkonsulent" not in tekst
+    assert "SIKKERHEDSARKITEKT" in tekst and "sikkerhedsarkitekt" in tekst
