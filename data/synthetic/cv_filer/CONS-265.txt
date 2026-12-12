@@ -1,16 +1,131 @@
+CURRICULUM VITAE
+
 Testkonsulent 265
-Testvej 265, 0000 Testby | +45 00 00 02 65 | konsulent265@example.com
+Senior løsningsarkitekt og virksomhedsarkitekt i detailhandlen
+E-mail: konsulent265@example.com
+Telefon: +45 00 00 02 65
+Adresse: Testvej 265, 0000 Testby
 
-Karriereforløb som IT-arkitekt i detailbranchen
+FAGLIG OG PERSONLIG PROFIL
 
-2011 til 2015: Systemarkitekt i større dansk detailvirksomhed
-Testkonsulent 265 indledte sin 15-årige karriere som arkitekt i detailhandlen med at tegne løsninger for vareflow, prisberegning og lagerstyring. Her fastlagde konsulenten den overordnede arkitektur for virksomhedens centrale tjenester bygget på Python og udarbejdede integrationsprincipper mellem butikssystemer og hovedkontor. Samarbejdet med forretningen foregik i tværfaglige teams efter agil leverance.
+Testkonsulent 265 er en erfaren it-arkitekt med 15 års sammenhængende erfaring fra detailbranchen. Gennem hele karrieren har fokus ligget på at omsætte komplekse forretningsbehov fra butiksdrift, vareforsyning, prissætning og e-handel til holdbare tekniske løsninger. Arbejdsformen er struktureret, analytisk og jordnær, og der lægges stor vægt på at skabe fælles forståelse mellem forretningsansvarlige, produktchefer og udviklingsteams, før der træffes bindende arkitekturvalg.
 
-2015 til 2020: Løsningsarkitekt i nordisk detailkoncern
-I 2015 udvidede konsulenten sit ansvarsområde og var arkitekt for et nyt platformsskifte i detailbranchen. Ud over at videreføre arkitekturarbejdet omkring Python designede konsulenten løsninger i både Java og .NET til henholdsvis ordrehåndtering og kundevendte forretningsprocesser. Arbejdet omfattede valg af arkitekturmønstre, teknisk kvalitetssikring og sparring med eksterne leverandører.
+I samarbejdet fungerer Testkonsulent 265 som en rolig sparringspartner, der stiller skarpe spørgsmål til omfang, risici og afhængigheder mellem systemer. Det vigtigste i komplekse detailorganisationer er, at arkitekturen kan tåle spidsbelastninger ved kampagner og højsæsoner, samtidig med at nye forretningskoncepter kan indføres uden at skabe uoverskuelig teknisk gæld. Erfaringen dækker 15 års arkitekturarbejde med Python samt 11 års arkitekturarbejde med både Java og .NET på tværs af både landsdækkende kæder og specialiserede detailvirksomheder.
 
-2020 til 2026: Enterprise- og løsningsarkitekt i detailsektoren
-Gennem de seneste seks år har Testkonsulent 265 haft det overordnede arkitekturansvar for en samlet modernisering i detailhandlen. Konsulenten har fortsat fastlagt arkitekturen på tværs af Python, Java og .NET, hvilket i dag giver femten års samlet arkitekturerfaring med Python samt elleve års arkitekturerfaring med både Java og .NET siden 2015.
+KERNEKOMPETENCER OG ERFARINGSOVERBLIK
 
-Uddannelse, kurser og praktiske forhold
-Civilingeniør i softwareteknologi. Certificeret i TOGAF samt kurser i ITIL og forretningsarkitektur. Arbejder på dansk i skrift og tale. Ingen sikkerhedsgodkendelse.
+- Rolle: Løsningsarkitekt, systemarkitekt og lead arkitekt (15 år, 2012 til december 2026)
+- Branche: Detailhandel, dagligvarer, byggemarkeder, elektronik, bolig og tekstil (15 år)
+- Teknologier: Python (15 år), Java (11 år), .NET (11 år)
+- Arkitekturdiscipliner: Målbilleder, domæneopdeling, integrationsarkitektur, snitfladedesign, teknisk styring, kapacitetsplanlægning og modernisering af kerneplatforme
+- Metoder og rammeværk: TOGAF, SAFe, Scrum og ITIL
+
+UDVALGTE KUNDEPROJEKTER
+
+Januar 2025 til december 2026 (2 år)
+Kunde og branche: Landsdækkende dagligvarekoncern (Detail)
+Rolle: Lead løsningsarkitekt
+Forretningsmæssig baggrund: Koncernen ønskede at samle lagerdisponering og ordrehåndtering på tværs af fysiske supermarkeder og digital dagligvarehandel for at nedbringe madspild og leveringstider.
+Opgaver og ansvar:
+- Var arkitekt for koncernens nye målbillede for samlet ordre- og lagerstyring på tværs af butiksnet og netbutik.
+- Designede de overordnede datastrømme mellem centrale vareplatforme i Java, butiksnære tjenester i .NET og prognosemoduler i Python.
+- Fastlagde tekniske standarder, snitfladekontrakter og fejlhåndteringsprincipper for fem selvstændige leveranceteams.
+- Tegnede løsningen for håndtering af spidsbelastning under højtider og landsdækkende tilbudsuger.
+- Gennemførte løbende arkitekturgennemgange med tekniske specialister og forretningsejere for at fastholde sammenhæng i leverancerne.
+- Rådgav styregruppen om etapeopdeling af udfasningen af ældre vareflowsystemer.
+Resultater: Løsningen blev sat i drift i alle kædens butikker med færre udsolgte varer i netbutikken og en reduktion på 18 procent i gennemløbstiden fra kundeordre til pakning.
+Teknologier: Python, Java, .NET
+
+Januar 2023 til december 2024 (2 år)
+Kunde og branche: Nordisk bolig- og møbelkæde (Detail)
+Rolle: Løsningsarkitekt
+Forretningsmæssig baggrund: Kæden skulle forny sin pris-, kampagne- og kundeklubplatform for at kunne styre personaliserede tilbud ensartet i butikker og online.
+Opgaver og ansvar:
+- Designede arkitekturen for en central pris- og kampagnemotor bygget med komponenter i Java og .NET.
+- Tegnede løsningen for sammenkobling mellem kundeklubbens medlemsprofiler og analysemodeller baseret på Python.
+- Fastlagde integrationsmønstre til butikkernes kassesystemer, så prisændringer slog igennem uden driftsforstyrrelser i åbningstiden.
+- Var arkitekt for sikker håndtering af kundedata og adskillelse mellem driftsmiljøer og analyseformål.
+- Udarbejdede beslutningsoplæg for ledelsen om valg mellem standardkomponenter og egenudviklede tjenester.
+Resultater: Kæden reducerede tiden til lancering af nye kampagner fra to uger til to dage og opnåede ensartet prissætning i alle salgskanaler.
+Teknologier: Python, Java, .NET
+
+Januar 2021 til december 2022 (2 år)
+Kunde og branche: Større dansk byggemarkedskæde (Detail)
+Rolle: System- og løsningsarkitekt
+Forretningsmæssig baggrund: Stigende efterspørgsel på klik-og-hent og direkte levering fra leverandører krævede en sammenhængende arkitektur for varestamdata og lagerstatus.
+Opgaver og ansvar:
+- Var arkitekt for en ny varestamdataplatform, der samlede produktinformation fra flere hundrede leverandører.
+- Designede integrationslaget mellem hovedlager, lokale varehuse og netbutik med tjenester i Java og .NET.
+- Fastlagde datavalideringsregler og automatiske datakvalitetstjek baseret på Python.
+- Tegnede løsningen for realtidsopdatering af lagerbeholdning ved kasseafslutning og online reservationer.
+- Sparrede med driftschefer og udviklingsteams om overvågning af forretningskritiske varebevægelser.
+Resultater: Fejl i lagervisningen faldt med over 40 procent, og andelen af klik-og-hent-ordrer, der var klar inden for den lovede tidsramme, steg markant.
+Teknologier: Python, Java, .NET
+
+Januar 2019 til december 2020 (2 år)
+Kunde og branche: Specialvarekæde inden for elektronik og husholdning (Detail)
+Rolle: Systemarkitekt
+Forretningsmæssig baggrund: Kæden havde voksende udfordringer med langsomme kasseforløb og uensartet håndtering af reklamationer, garantisager og returneringer mellem butikker og værksted.
+Opgaver og ansvar:
+- Designede en fælles servicearkitektur for reklamations- og returhåndtering på tværs af fysiske butikker og kundeservice.
+- Tegnede løsningen for udveksling af ordre- og garantidata mellem butikssystemer i .NET og centrale forretningstjenester i Java.
+- Fastlagde arkitekturen for fejlanalyse og rapportering om returårsager opbygget med Python.
+- Var arkitekt for migreringen fra et ældre samlet kassebagland til mere afgrænsede forretningsmoduler.
+- Faciliterede arbejdsgrupper med butikschefer for at sikre en enkel arbejdsgang i ekspeditionen.
+Resultater: Ekspeditionstiden ved returneringer blev halveret, og kæden fik et pålideligt datagrundlag til forhandling med leverandører om defekte varepartier.
+Teknologier: Python, Java, .NET
+
+Januar 2016 til december 2018 (3 år)
+Kunde og branche: Dansk tekstil- og modekoncern (Detail)
+Rolle: Løsningsarkitekt
+Forretningsmæssig baggrund: Koncernen udvidede antallet af sæsonkollektioner og havde behov for en mere fleksibel arkitektur til sortimentsplanlægning, størrelsesfordeling og vareallokering.
+Opgaver og ansvar:
+- Var arkitekt for en ny planlægningsplatform, hvor indkøbere og varefordelere arbejdede i samme datamodel.
+- Designede beregningsflowet til sæsonprognoser og efterspørgselsmodeller baseret på Python.
+- Tegnede løsningen for sammenkobling af planlægningsmodulerne med ordre- og økonomisystemer i Java og .NET.
+- Fastlagde retningslinjer for versionsstyring af snitflader og styret udrulning på tværs af koncernens butikskæder.
+- Gennemførte tekniske vurderinger af leverandørforslag og godkendte løsningsdesign før implementering.
+Resultater: Overlager ved sæsonskift blev reduceret mærkbart, og planlægningsteamet kunne justere varefordelingen ugentligt frem for månedligt.
+Teknologier: Python, Java, .NET
+
+Januar 2014 til december 2015 (2 år)
+Kunde og branche: Regional supermarkedsgruppe (Detail)
+Rolle: Løsningsarkitekt
+Forretningsmæssig baggrund: Supermarkedsgruppen ønskede at automatisere genbestilling af ferskvarer og kolonialvarer for at mindske manuel bestillingstid i butikkerne.
+Opgaver og ansvar:
+- Designede arkitekturen for et automatiseret genbestillingssystem baseret på salgsdata, vejrudsving og lokale kampagner.
+- Tegnede løsningen for dataindsamling, rensning og beregning af bestillingsforslag i Python.
+- Fastlagde ansvarsfordelingen mellem centrale forretningsregler og butikkernes mulighed for manuel overstyring.
+- Var arkitekt for overvågning af datakvalitet, så manglende kasseoverførsler blev opdaget tidligt.
+- Dokumenterede løsningsarkitektur og driftsforudsætninger til brug for overdragelse til driftsteamet.
+Resultater: Butikscheferne sparede i gennemsnit fire timer om ugen på manuelle bestillinger, mens tilgængeligheden på nøglevarer steg.
+Teknologier: Python
+
+Januar 2012 til december 2013 (2 år)
+Kunde og branche: National detailhandelsvirksomhed inden for dagligvarer og nonfood (Detail)
+Rolle: Arkitekt
+Forretningsmæssig baggrund: Virksomheden ville samle salgs- og leverandørdata fra flere nyopkøbte butikskæder i en fælles rapporterings- og analysearkitektur.
+Opgaver og ansvar:
+- Var arkitekt for en fælles datamodellering på tværs af fire forskellige butiksformater.
+- Designede udtræks- og transformationsforløb i Python til daglig konsolidering af salgs- og lagerdata.
+- Fastlagde navngivningskonventioner, datadefinitioner og kontroltrin i tæt samarbejde med økonomiafdelingen.
+- Tegnede løsningen for levering af nøgletal til kategoriansvarlige og ledelsesrapportering.
+Resultater: Ledelsen fik for første gang et samlet og sammenligneligt overblik over dækningsbidrag og lageromsætningshastighed på tværs af hele koncernen.
+Teknologier: Python
+
+UDDANNELSE, CERTIFICERINGER OG KURSER
+
+Uddannelse:
+- Cand.scient. i datalogi, Dansk universitet (2006 til 2011)
+
+Certificeringer og kurser:
+- TOGAF certificeret virksomhedsarkitekt
+- SAFe for Architects
+- ITIL Foundation
+- Scrum Master certificering
+- Løbende kurser i løsningsarkitektur, domænedrevet design og forretningsanalyse i detailhandlen
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Sprog: Dansk (modersmål, flydende i skrift og tale)
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)

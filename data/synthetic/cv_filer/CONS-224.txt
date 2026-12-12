@@ -1,16 +1,126 @@
-Testkonsulent 224
-Testvej 224, 0000 Testby | +45 00 00 02 24 | konsulent224@example.com
+TESTKONSULENT 224
+E-mail: konsulent224@example.com
+Telefon: +45 00 00 02 24
+Adresse: Testvej 224, 0000 Testby
 
 LEDELSESPROFIL
-Testkonsulent 224 er en erfaren IT-projektleder med seksten års samlet ledelseserfaring fordelt på tretten år i den offentlige sektor (2010 til 2023) og tre år i medicinalbranchen (2023 til 2026). Rollen har i hele karrieren været ren projektstyring, leverandørstyring, budgetansvar og koordinering mellem forretning og tekniske specialister.
 
-GENNEMFØRTE PROGRAMMER
+Erfaren it-projektleder med seksten års sammenhængende erfaring med ledelse og styring af komplekse forretnings- og it-projekter, fordelt på tretten år i den offentlige sektor og tre år i medicinalbranchen. Styrken ligger i at skabe ro, retning og forpligtende samarbejde i store leverancer med mange interessenter, stramme myndighedskrav og flere eksterne leverandører.
 
-Medicinalvirksomhed (pharma), projektleder (2023 til 2026)
-Ledte i tre år tværfaglige IT-projekter med fokus på tidsplaner, risikostyring og godkendelsesprocesser. Fra 2025 til 2026, i alt et år, var Testkonsulent 224 projektleder for udrulningen af nye arbejdsgange i Fiori. Konsulenten styrede leverandørerne, koordinerede brugertests omkring Fiori og rapporterede økonomi og fremdrift for Fiori-leverancen til styregruppen, uden selv at udføre teknisk udvikling.
+Det skal understreges helt tydeligt, at Testkonsulent 224 udelukkende arbejder i rollen som projektleder og programleder. Vedkommende har aldrig selv kodet, programmeret, konfigureret eller foretaget tekniske indgreb i nogen af de systemer, som projekterne har omfattet. Når projekterne har berørt tekniske miljøer som z/OS, CICS, COBOL eller Fiori, har det altid været specialister, udviklere og driftsfolk, der har udført det tekniske arbejde, mens Testkonsulent 224 har ledt projektet, styret tidsplaner, budgetter, leverandører, risici, testforløb og styregrupper. I pressede situationer tager vedkommende klare beslutningsoplæg med i styregruppen, holder fast i aftalte afhængigheder og sikrer, at både forretning og teknik taler ud fra samme virkelighed.
 
-Offentlige myndigheder, projektleder (2010 til 2023)
-Var i tretten år ansvarlig for komplekse drifts- og moderniseringsprojekter i staten. Styrede i fire år (2019 til 2023) et større opgraderingsprogram omkring z/OS, hvor hovedopgaven var budgetansvar, interessenthåndtering og koordinering af eksterne z/OS-leverandører. I tre år (2018 til 2021) ledte vedkommende leverancer med mange afhængigheder til CICS, herunder planlægning af driftsvinduer og risikomitigering for CICS-miljøerne. Derudover koordinerede konsulenten i to år (2017 til 2019) et udfasnings- og oprydningsprojekt med fokus på COBOL, hvor ansvaret alene omfattede bemanding, kontraktstyring og statusopfølgning på COBOL-opgaverne.
+PROJEKTLEDELSESFORLØB
 
-RAMMER OG GODKENDELSE
-Certificeret i PRINCE2 Practitioner og IPMA niveau B. Behersker dansk på modersmålsniveau i skrift og tale. Sikkerhedsgodkendt: Ja, har gyldig sikkerhedsgodkendelse.
+Kundetype: International medicinalvirksomhed (pharma)
+Periode: December 2025 til december 2026
+Rolle og ansvarsområde: Projektleder for brugerflade- og procesudrulning
+
+Virksomheden gennemførte et udrulningsprojekt for at samle godkendelsesgange og produktionsoversigter i nye brugerflader bygget på Fiori. Projektet omfattede flere produktionsenheder med strenge krav til kvalitet, sporbarhed og godkendt dokumentation.
+
+- Ledte projektorganisationen på tværs af forretning, kvalitetssikring og et eksternt udviklingsteam, som stod for hele den tekniske udvikling i Fiori.
+- Havde det fulde budgetansvar og styrede økonomi, tidsplan, milepæle og forandringsanmodninger fra foranalyse til idriftsættelse.
+- Koordinerede kravafklaring, brugeraccepttest og valideringsdokumentation for de nye Fiori-skærmbilleder uden selv at røre ved koden eller den tekniske opsætning.
+- Var ansvarlig for ugentlig fremdriftsrapportering, risikolog og beslutningsoplæg til styregruppen om rækkefølgen i udrulningen af Fiori på de enkelte produktionssteder.
+- Styrede overleveringen fra det eksterne Fiori-udviklingsteam til den interne support- og forvaltningsorganisation.
+
+Resultat: Samtlige nye arbejdsgange og Fiori-visninger blev sat i drift til tiden og godkendt i den interne kvalitetskontrol uden åbne afvigelser.
+Teknologisk ramme styret i projektet: Fiori (udelukkende projektledelse og koordinering, ingen kodning).
+
+Kundetype: Dansk lægemiddelproducent (pharma)
+Periode: December 2023 til november 2025
+Rolle og ansvarsområde: Projektleder for kvalitets- og dokumentationsprogram
+
+Producenten gennemførte et toårigt program for at opdatere interne forretningsgange, godkendelsesflows og dokumentstyring i produktions- og pakkeafdelingerne som led i skærpede myndighedskrav.
+
+- Ledte to delprojekter med deltagere fra produktion, kvalitetsafdeling, indkøb og it-drift.
+- Havde budgetansvar og styrede leverandørkontrakter, bemandingsplaner og milepælsgodkendelser gennem hele toårsperioden.
+- Koordinerede interessentmøder, risikoanalyser og træningsplaner for over hundrede medarbejdere på tværs af skiftehold.
+- Var ansvarlig for samlet styregrupperapportering, afhængighedsstyring og planlægning af driftsindførelse uden afbrydelse af den løbende produktion.
+- Sikrede formel overdragelse af processer, brugervejledninger og ansvarsfordeling til linjeorganisationen.
+
+Resultat: Programmet blev afsluttet inden for det godkendte budget, og virksomheden bestod efterfølgende myndighedsinspektion uden bemærkninger på dokumentationsområdet.
+
+Kundetype: Statslig skatte- og inddrivelsesmyndighed (offentlig sektor)
+Periode: December 2021 til november 2023
+Rolle og ansvarsområde: Senior projektleder for stabiliserings- og moderniseringsprogram
+
+Myndigheden drev forretningskritiske kernetjenester på en stormaskineplatform baseret på z/OS, CICS og COBOL, hvor lovændringer og stigende transaktionsmængder krævede stram koordinering mellem flere leverandører og interne enheder. Opgaven var at lede en række planlagte udgivelser og stabiliseringsindsatser uden at forstyrre den løbende drift.
+
+- Ledte tre leveranceteams bestående af tekniske specialister, der selv stod for alt arbejde i z/OS, CICS og COBOL, mens projektlederen alene varetog ledelse, planlægning og styring.
+- Havde budgetansvar og styrede leverandøraftaler, bemanding og leveranceplaner på tværs af ændringer i COBOL-programmer, afvikling i CICS og systemopdateringer på z/OS.
+- Koordinerede releasekalendere, afhængigheder og prøvekørsler mellem udviklere, testledere og driftsfolk, så rettelser i COBOL og CICS kunne rulles ud sikkert på z/OS.
+- Var ansvarlig for ugentlige risikomøder, eskalering af tekniske flaskehalse og klare beslutningsoplæg til direktionens styregruppe.
+- Planlagde og ledede samtlige idriftsættelsesweekender for z/OS, CICS og COBOL som overordnet drejebogsansvarlig, uden nogensinde selv at skrive COBOL eller udføre tekniske handlinger i CICS eller z/OS.
+
+Resultat: Alle planlagte lovpakker og stabiliseringsleverancer blev sat i drift rettidigt med høj oppetid og tydelig ansvarsfordeling mellem myndighed og leverandører.
+Teknologisk ramme styret i projektet: z/OS, CICS, COBOL (udelukkende ledelse, leverandør- og risikostyring, aldrig egen kodning).
+
+Kundetype: Statslig register- og udbetalingsstyrelse (offentlig sektor)
+Periode: December 2020 til november 2021
+Rolle og ansvarsområde: Projektleder for opgraderings- og kapacitetsprojekt
+
+Styrelsen skulle gennemføre en større opgradering af sit centrale afviklingsmiljø på z/OS samt tilhørende transaktionshåndtering i CICS for at sikre driftssikkerhed forud for kommende årsudbetalinger.
+
+- Ledte projektplanen og koordinerede samarbejdet mellem styrelsens forretningskontorer, ekstern driftsleverandør og interne tekniske specialister på z/OS og CICS.
+- Styrede tidsplan, testvinduer, fejlprioritering og økonomiopfølgning gennem hele opgraderingsforløbet.
+- Var ansvarlig for udarbejdelse af nedetidsplan, beredskabsplan og kommunikationsplan til berørte myndigheder ved skiftet på z/OS og CICS.
+- Faciliterede afklaringsmøder, hvor tekniske udfordringer i z/OS og CICS blev oversat til forståelige konsekvenser for tidsplan og drift, uden at projektlederen selv udførte teknisk arbejde.
+- Sikrede formel godkendelse fra styregruppe og driftsorganisation før endelig produktionssætning.
+
+Resultat: Opgraderingen af z/OS og CICS forløb inden for det planlagte weekendvindue uden tab af transaktioner eller forsinkelser i udbetalingerne.
+Teknologisk ramme styret i projektet: z/OS, CICS (udelukkende projektledelse og koordinering, ingen kodning eller konfiguration).
+
+Kundetype: Offentlig it-driftsorganisation (offentlig sektor)
+Periode: December 2019 til november 2020
+Rolle og ansvarsområde: Projektleder for driftskonsolidering og beredskab
+
+Driftsorganisationen skulle samle driftsansvaret for flere statslige kernetjenester på en fælles platform under z/OS og samtidig styrke beredskabs- og genopretningsprocedurerne.
+
+- Ledte arbejdsstrømme på tværs af driftsledelse, sikkerhedskontor og eksterne teknikere, der udførte selve flytningen og opsætningen på z/OS.
+- Havde ansvaret for projektets tidsplan, budget, kontraktmæssige milepæle og risikostyring i forbindelse med konsolideringen på z/OS.
+- Koordinerede beredskabsøvelser og dokumenterede opfølgningspunkter, så ledelsen fik et klart billede af genopretningstider på z/OS-miljøet.
+- Styrede månedlige styregruppemøder og målte fremdrift mod aftalte leverancekriterier, helt uden selv at arbejde teknisk i z/OS.
+
+Resultat: Driftskonsolideringen blev gennemført uden driftsafbrydelser for slutbrugerne, og beredskabsplanerne blev afprøvet og godkendt i fuld skala.
+Teknologisk ramme styret i projektet: z/OS (udelukkende ledelse og styring, intet teknisk udviklings- eller driftsarbejde).
+
+Kundetype: Kommunalt service- og borgerfællesskab (offentlig sektor)
+Periode: December 2015 til november 2019
+Rolle og ansvarsområde: Projektleder for tværkommunale digitaliserings- og udbudsprojekter
+
+Et samarbejde mellem flere kommuner gennemførte en række udbud og fælles indførelser af nye sagsbehandlings- og borgerserviceløsninger med fokus på ensartet forretningsunderstøttelse og gevinstrealisering.
+
+- Ledte udbudsforløb fra behovsafdækning og kravspecifikation til evaluering af tilbud og kontraktindgåelse.
+- Havde budgetansvar for projektporteføljen og fulgte op på både eksterne leverandører og kommunernes egne timeforbrug.
+- Koordinerede implementeringsplaner, forretningsgange og undervisning af sagsbehandlere på tværs af de deltagende kommuner.
+- Var ansvarlig for løbende forventningsafstemning med kommunale direktioner og udvalgte fagchefer.
+- Styrede afslutning, evaluering og overdragelse til fællesskabets faste forvaltningsenhed.
+
+Resultat: Projekterne leverede fælles sagsgange og mærkbare administrative besparelser på tværs af de deltagende kommuner.
+
+Kundetype: Statslig forvaltningsstyrelse (offentlig sektor)
+Periode: December 2010 til november 2015
+Rolle og ansvarsområde: Projektleder og delprojektleder
+
+Fem års fast ansættelse i styrelsens projektkontor med stigende ansvar for ledelse af lovbundne forretnings- og it-projekter samt leverandørskifte.
+
+- Ledte projektgrupper med sagsbehandlere, jurister, økonomer og leverandørrepræsentanter fra opstart til afslutning.
+- Styrede projektplaner, milepæle, interessentanalyser og risikovurderinger i tæt samarbejde med kontorchefer.
+- Koordinerede brugerinddragelse, testplaner og produktionssætning ved indførelse af nye arbejdsgange og opdaterede fagsystemer.
+- Havde medansvar for opbygning af styrelsens fælles projektmodel og standarder for statusrapportering.
+
+Resultat: En lang række lovbundne projekter blev leveret til de politisk fastsatte ikrafttrædelsesdatoer.
+
+METODECERTIFICERINGER, UDDANNELSE OG FORMALIA
+
+Uddannelse: Cand.merc. i projektledelse og organisation, afsluttet 2010.
+
+Certificeringer:
+- PRINCE2 Practitioner
+- IPMA niveau B certificeret projektleder
+- SAFe certificering i agil program- og leverancestyring
+- ITIL Foundation (drifts- og overleveringsprocesser)
+- Statens it-projektmodel (uddannelse og praksis)
+
+Sprog: Dansk (modersmål, skrift og tale).
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse.

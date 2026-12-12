@@ -1,10 +1,167 @@
-Testkonsulent 035
-Testvej 35, 0000 Testby | +45 00 00 00 35 | konsulent035@example.com
+# Testkonsulent 035
+**Senior it-projektleder med speciale i offentlige forretnings- og økonomisystemer**
 
-Gennem 13 år, fra 2013 til 2026, har Testkonsulent 035 fungeret som projektleder og programansvarlig i den offentlige sektor. Opgaverne har spændt fra store udbudsforløb til flerstrengede overgangsprojekter, hvor konsulenten altid har haft det overordnede styrings-, tidsplans- og budgetansvar uden selv at sidde med teknisk udvikling eller konfiguration.
+**Kontaktoplysninger:**
+Navn: Testkonsulent 035
+Mail: konsulent035@example.com
+Telefon: +45 00 00 00 35
+Adresse: Testvej 35, 0000 Testby
 
-I perioden 2023 til 2026 ledte Testkonsulent 035 et omfattende offentligt transformationsprogram omkring SAP S/4HANA og Fiori. Over disse tre år styrede konsulenten flere leverandørspor, havde budgetansvar for hele programmet og koordinerede forretningstests for brugerflader i Fiori samt datakonvertering ind i SAP S/4HANA. Hver måned rapporterede Testkonsulent 035 risici, bemanding og milepæle for SAP S/4HANA og Fiori til departementets styregruppe.
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
+**Sprog:** Dansk (modersmål) og engelsk (flydende på forhandlingsniveau i skrift og tale)
 
-Tidligere, gennem fem år i perioden 2018 til 2023, var konsulenten ansvarlig for en portefølje af forvaltnings- og opgraderingsprojekter med fokus på ABAP og SAP Basis. Her koordinerede projektlederen leveranceplaner mellem eksterne ABAP-leverandører og interne driftsgrupper inden for SAP Basis, styrede release-vinduer for SAP Basis og sikrede overholdelse af kontrakter og servicemål for tilpasninger leveret i ABAP. I de første fem år af karrieren i det offentlige, fra 2013 til 2018, styrede konsulenten generelle digitaliserings- og sagsbehandlingsprojekter.
+---
 
-Certificeret i PRINCE2, SAFe og ITIL. Arbejder rutineret på både dansk og engelsk. Er sikkerhedsgodkendt.
+## Profil og ledelsesstil
+
+Testkonsulent 035 er en erfaren og handlekraftig projektleder med tretten års sammenhængende erfaring fra den offentlige sektor, fra januar 2014 til december 2026. Gennem karrieren har konsulenten ledet komplekse udbuds-, implementerings- og moderniseringsprojekter i statslige styrelser, regioner, kommuner og offentlige fællesskaber. De seneste fem år har fokus i høj grad ligget på styring af store forretningskritiske økonomiløsninger og platformsskift, omfattende fem års projektledelse omkring både SAP Basis og ABAP samt tre års ledelse af projekter med SAP S/4HANA og Fiori.
+
+Ledelsesstilen er tydelig, nøgtern og forankret i tæt samarbejde med både topledelse, forretning og tekniske leverandører. Testkonsulent 035 påtager sig fuldt ansvar for fremdrift, økonomi, kontraktoverholdelse og risikostyring, mens teknisk udvikling, opsætning og kodning varetages af de respektive specialister og leverandørteams. Konsulentens styrke er at skabe gennemsigtighed i komplekse offentlige styringsstrukturer med mange interessenter, politiske skæringsdatoer og stramme budgetrammer.
+
+I pressede forløb, eksempelvis ved forsinkede leverandørleverancer eller skarpe lovgivningsmæssige frister, skærer konsulenten hurtigt ind til benet. Beslutningsgrundlag til styregrupper og direktioner formuleres kort, præcist og handlingsorienteret, så svære prioriteringer træffes i tide frem for at blive skubbet foran projektet.
+
+---
+
+## Nøglekompetencer
+
+* **Projekt- og programledelse:** 13 år som projektleder i den offentlige sektor (2014 til 2026)
+* **Ledelse af platforms- og applikationsleverancer:** SAP Basis (5 år), ABAP (5 år), SAP S/4HANA (3 år), Fiori (3 år)
+* **Styringsområder:** Budget- og kontraktansvar, offentlige udbud, leverandørstyring, styregrupperapportering, risikohåndtering, testledelse og forankring i drift
+* **Sektorforståelse:** Statslig forvaltning, kommunale it-fællesskaber, regionale driftsorganisationer og offentlige uddannelsesinstitutioner
+* **Samarbejdsform:** Tværfaglig koordinering mellem økonomiafdelinger, it-drift, jurister og internationale leverandørteams på dansk og engelsk
+
+---
+
+## Udvalgte projekter i kronologisk rækkefølge
+
+### Statslig styrelse under centralforvaltningen (offentlig sektor)
+**Periode:** Januar 2025 til december 2026 (2 år)
+**Rolle:** Senior it-projektleder
+
+Styrelsen stod over for en omfattende udskiftning af sit centrale økonomistyringssystem for at fremtidssikre regnskabsaflæggelse, indkøbsflow og ledelsesinformation på tværs af flere underliggende enheder.
+
+* Ledte det samlede implementeringsprojekt med fuldt budget- og leveranceansvar over for styrelsens direktion og tværministerielle styregruppe.
+* Styrede eksterne implementeringspartnere og interne fagkonsulenter gennem opbygning og idriftsættelse af SAP S/4HANA, herunder leveranceplaner for nye brugerflader i Fiori.
+* Koordinerede oprydning, prioritering og godkendelse af nødvendige kundetilpasninger i ABAP i tæt samspil med løsningsarkitekter og økonomiafdelingen.
+* Var ansvarlig for den overordnede driftsklargøring og samarbejdet med den tekniske driftsleverandør om miljøer, opgraderinger og beredskab inden for SAP Basis.
+* Ledte testforløb, brugeraccept, forandringsledelse og uddannelse af flere hundrede økonomi- og indkøbsmedarbejdere.
+* Håndterede kontraktuelle ændringsanmodninger og forhandlede leverancejusteringer med internationale leverandørrepræsentanter på engelsk.
+
+**Resultat og overdragelse:**
+Løsningen gik i produktion til det planlagte regnskabsårsskifte inden for det godkendte budget. Overgangen forløb uden afbrydelser i betalingsafviklingen, og hele forvaltnings- og driftsmodellen blev formelt overdraget til styrelsens interne systemejere.
+
+**Relevante teknologier i projektet:** SAP S/4HANA, Fiori, ABAP, SAP Basis
+
+---
+
+### Statslig uddannelses- og administrationsmyndighed (offentlig sektor)
+**Periode:** Januar 2024 til december 2024 (1 år)
+**Rolle:** It-projektleder
+
+Myndigheden skulle gennemføre foranalyse, leverandørudvælgelse og første implementeringsbølge frem mod en ny økonomisk og administrativ kerneplatform.
+
+* Ledte forprojektet og første leverancefase med ansvar for tidsplan, risikolog, ressourceallokering og månedlig status til styregruppen.
+* Koordinerede den forretningsmæssige kravspecifikation og sammenhængen mellem standardprocesser i SAP S/4HANA og nye rollebaserede arbejdsgange i Fiori.
+* Styrede kortlægningen af eksisterende specialtilpasninger og ledede prioriteringen af, hvilke udvidelser i ABAP der skulle udfases eller videreføres.
+* Samarbejdede tæt med driftsansvarlige om den overordnede tids- og leveranceplan for den tekniske klargøring omkring SAP Basis.
+* Sikrede gennemførelse af tværgående interessentworkshops med økonomi, indkøb og lokal administration for at afklare ansvarsgrænser tidligt i forløbet.
+
+**Resultat og overdragelse:**
+Første fase blev afleveret til tiden med et gennemarbejdet beslutningsgrundlag, godkendt løsningsomfang og en klar plan for de efterfølgende faser. Overdragelse skete struktureret til myndighedens interne programledelse.
+
+**Relevante teknologier i projektet:** SAP S/4HANA, Fiori, ABAP, SAP Basis
+
+---
+
+### Regional offentlig sundheds- og driftsorganisation (offentlig sektor)
+**Periode:** Fra 2022 til 2023 (2 år)
+**Rolle:** It-projektleder
+
+Organisationen gennemførte et toårigt stabiliserings- og opgraderingsprogram for sine centrale økonomi- og indkøbssystemer for at nedbringe driftsforstyrrelser og teknisk gæld.
+
+* Ledte programsporet for teknisk opgradering, leverandørstyring og kvalitetskontrol på tværs af organisationens interne it-afdeling og eksterne konsulenthuse.
+* Havde budget- og tidsplansansvar for planlagte opgraderingsvinduer og koordinerede indsatsen med driftsleverandørerne omkring SAP Basis.
+* Styrede oprydning og tilretning af en stor portefølje af ældre egenudviklede udvidelser i ABAP ved at indføre tydelige godkendelseskriterier og faste testrunder.
+* Indførte ugentlige risikogenemgange og en ny ændringsproces, som reducerede antallet af uplanlagte fejl i forbindelse med systemopdateringer.
+* Rapporterede fremdrift, økonomi og afvigelser direkte til den regionale direktørkreds.
+
+**Resultat og overdragelse:**
+Systemstabiliteten blev mærkbart forbedret, og den årlige vedligeholdelsesbyrde på tilpasninger blev nedbragt betydeligt. Styringsmodellen og opgraderingsplanen blev overdraget til den faste driftsledelse.
+
+**Relevante teknologier i projektet:** SAP Basis, ABAP
+
+---
+
+### Større dansk kommune (offentlig sektor)
+**Periode:** 2020 til 2021 (2 år)
+**Rolle:** Projektleder
+
+Kommunen samlede bevillings- og sagsbehandlingsprocesser på tværs af tre forvaltninger for at skabe ensartet sagsgang, bedre økonomistyring og kortere sagsbehandlingstid for borgerne.
+
+* Ledte projektet fra godkendt forretningsgrundlag til fuld ibrugtagning på tværs af de berørte forvaltninger.
+* Styrede ekstern systemleverandør, tidsplan, økonomi og milepælsgodkendelser efter kommunens projektmodel.
+* Koordinerede arbejdsgangsanalyser og brugerinddragelse med forvaltningschefer og teamledere.
+* Planlagde og ledede et samlet implementerings- og undervisningsforløb for over to hundrede sagsbehandlere.
+
+**Resultat og overdragelse:**
+Alle tre forvaltninger overgik planmæssigt til de fælles arbejdsgange, og den målte sagsbehandlingstid faldt allerede i første halvår efter idriftsættelsen. Projektet blev afsluttet under budget og overdraget til kommunens systemforvaltning.
+
+---
+
+### Statslig sektorstyrelse (offentlig sektor)
+**Periode:** 2018 til 2019 (2 år)
+**Rolle:** Projektleder
+
+Styrelsen fik til opgave at samle økonomirapportering og fakturaflow for en række underliggende statslige institutioner under én fælles styrings- og driftsmodel.
+
+* Ledte udbudsforberedelse, kravspecificering og tilbudsgennemgang i samarbejde med udbudsjurister og økonomiudvalg.
+* Havde ansvaret for den samlede leveranceplan, risikostyring og løbende koordinering med direktørerne i de tilknyttede institutioner.
+* Styrede accepttest og sikkerhedsgodkendelsesforløb op til produktionssætning.
+* Sikrede ensartet opfølgning på gevinstrealisering og budgetforbrug over for departementet.
+
+**Resultat og overdragelse:**
+Samtlige institutioner blev tilsluttet den fælles løsning til den aftalte dato, hvilket gav et ensartet datagrundlag for den samlede økonomistyring.
+
+---
+
+### Kommunalt it-fællesskab (offentlig sektor)
+**Periode:** 2016 til 2017 (2 år)
+**Rolle:** Projektleder
+
+Syv kommuner gik sammen om at etablere fælles drift og forvaltning af deres administrative støttesystemer for at opnå stordriftsfordele og højere forsyningssikkerhed.
+
+* Ledte etableringsprojektet og koordinerede mellem de syv kommuners it-chefer og administrative ledere.
+* Var ansvarlig for projektbudget, tidsplan, samarbejdsaftaler og etablering af fælles drifts- og styringsfora.
+* Styrede overflytningen af lokale systemaftaler og kundesupport til den nye fælles organisation.
+* Håndterede uenigheder om prioriteringer mellem kommunerne gennem klare beslutningsoplæg til bestyrelsen.
+
+**Resultat og overdragelse:**
+Det fælles drifts- og forvaltningssetup gik i drift som aftalt, og samarbejdsmodellen skabte mærkbare administrative besparelser for deltagerkommunerne.
+
+---
+
+### Offentlig uddannelses- og forskningsinstitution (offentlig sektor)
+**Periode:** Januar 2014 til december 2015 (2 år)
+**Rolle:** Projektleder
+
+Institutionen gennemførte en samlet omlægning af sine administrative arbejdsgange omkring budgetopfølgning, projekttilskud og dokumenthåndtering.
+
+* Ledte projektteamet bestående af repræsentanter fra økonomi, studieadministration og it-support.
+* Styrede leverandørkontakt, tidsplan, budgetopfølgning og ugentlige statusmøder.
+* Koordinerede brugertest og udarbejdede implementerings- og kommunikationsplan for medarbejdere på tværs af institutterne.
+* Rapporterede løbende til institutionens ledelse om fremdrift, risici og ibrugtagning.
+
+**Resultat og overdragelse:**
+De nye arbejdsgange blev indført planmæssigt med høj brugeropbakning, og Testkonsulent 035 overdrog en gennemført drifts- og vedligeholdelsesplan ved projektets afslutning.
+
+---
+
+## Uddannelse, certificeringer og formelle forhold
+
+* **Cand.scient.pol.**, dansk universitet, afsluttet 2011
+* **PRINCE2 Practitioner**, certificering i projektledelse, 2015
+* **IPMA Level C**, certificeret projektleder, 2018
+* **SAFe Program Consultant (grundlæggende agil programledelse og koordinering)**, 2022
+* **ITIL 4 Foundation**, styring af overdragelse til drift og serviceniveauer, 2020
+* **Sprog:** Dansk (modersmål) og engelsk på højt professionelt niveau i skrift og tale
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse til arbejde i statslige og øvrige offentlige myndigheder

@@ -1,21 +1,166 @@
-Testkonsulent 020
-konsulent020@example.com | +45 00 00 00 20 | Testvej 20, 0000 Testby
+CURRICULUM VITAE
 
-Overblik
-Projektleder med tolv års samlet erfaring: ti år i banksektoren og to år i detailbranchen. Testkonsulent 020 kombinerer klassisk program- og budgetstyring med praktisk indsigt i samarbejdet mellem forretning og tekniske specialister.
+Navn: Testkonsulent 020
+Mail: konsulent020@example.com
+Telefon: +45 00 00 00 20
+Adresse: Testvej 20, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Nøgleprojekter
-Detailkoncern, projektleder (2024 til 2026, 2 år)
-I de seneste to år ledte og koordinerede Testkonsulent 020 et infrastrukturprogram i detailhandlen med fokus på automatisering via Terraform. Konsulenten havde budgetansvar, styrede eksterne leverandører og rapporterede fremdrift til direktionen.
+FAGLIG PROFIL
 
-Dansk bank, projektleder (2014 til 2024, 10 år)
-Gennem ti år i banksektoren var Testkonsulent 020 ansvarlig for større systemprojekter, opgraderinger og forretningsforankring:
-* Ledte gennem fire år et større transformationsforløb omkring SAP S/4HANA med fokus på tidsplan, testkoordinering og forretningsparathed.
-* Styrede i fem år delprojekter med udrulning af brugerflader i Fiori på tværs af bankens rådgivnings- og økonomifunktioner.
-* Koordinerede gennem fire år leverancer med forretningsnære tilpasninger i ABAP og havde i tre år ansvaret for planlægning og risikostyring ved opgraderinger i SAP Basis.
+Ledelsesstil og samarbejde
+Testkonsulent 020 er projektleder med 12 års erfaring i at styre forretningskritiske it-projekter, fordelt på 10 år i bank- og finanssektoren og de seneste 2 år i detailhandlen. Arbejdsformen er kendetegnet ved klar struktur, stram opfølgning på aftaler og en ligefrem kommunikation, der skaber tillid hos både styregrupper, leverandører og interne specialister.
 
-Kompetencer i styring
-Certificeret i PRINCE2 Practitioner, SAFe og ITIL. Erfaren i interessenthåndtering, kontraktstyring og tværgående programkoordinering.
+I komplekse opgraderings- og infrastrukturprojekter, hvor fejl kan få direkte konsekvenser for kundedrift eller regnskabsaflæggelse, sørger Testkonsulent 020 for tydelige beslutningspunkter, realistiske tidsplaner og gennemarbejdede overgangsplaner. Konsulenten trives i krydsfeltet mellem forretning og teknik, holder fokus på gevinsterne ved projektet og træder til med roligt overblik, når tidsplaner eller leverandørleverancer kommer under pres.
 
-Uddannelse, sprog og sikkerhed
-Cand.merc. i projekt- og forandringsledelse. Arbejdssprog: Dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.
+Branchekendskab
+Gennem ti år i banker, realkredit og finanskoncerner har Testkonsulent 020 opbygget solid forståelse for økonomistyring, kreditprocesser, regulatoriske krav og store kerneplatforme. Gennem de seneste to år i detailhandlen er erfaringen udvidet til højt tempo omkring butiksdrift, lager, e-handel og standardisering af driftsmiljøer.
+
+OVERBLIK OVER ERFARING OG TEKNOLOGIER
+
+Projektledelse fordelt på brancher:
+* Bank og finans: 10 år som projektleder (december 2014 til november 2024)
+* Detailhandel: 2 år som projektleder (december 2024 til december 2026)
+
+Teknologisk erfaring i ledede projekter:
+* Fiori: 5 års projektledelse i banksektoren (2020 til 2024)
+* SAP S/4HANA: 4 års projektledelse i banksektoren (2021 til 2024)
+* ABAP: 4 års projektledelse i banksektoren (2021 til 2024)
+* SAP Basis: 3 års projektledelse i banksektoren (2020 til 2022)
+* Terraform: 2 års projektledelse i detailhandlen (2024 til 2026)
+
+KRONOLOGISK PROJEKTPORTEFØLJE
+
+Landsdækkende detailkoncern (Detail)
+Januar 2026 til december 2026 (1 år) | Rolle: Projektleder
+
+Kontekst:
+Detailkoncernen ønskede at samle og ensarte driftsmiljøerne bag kædens butiks-, kampagne- og lagerløsninger for at forkorte oprettelsestiden for nye miljøer og nedbringe antallet af manuelle driftsfejl i højsæsonen.
+
+Ansvar og leverancer:
+* Ledte et platformsteam på syv specialister og havde det samlede ansvar for tidsplan, budget og leverancekvalitet.
+* Koordinerede overgangen til ensartet infrastrukturstyring med Terraform på tværs af koncernens test- og produktionsmiljøer.
+* Styrede afhængigheder til butiksdrift og e-handelsprojekter, så omlægninger blev gennemført uden for spidsbelastningsperioder.
+* Afholdt ugentlige fremdriftsmøder på dansk og engelsk med interne driftsledere og eksterne konsulenter.
+* Planlagde testafvikling, driftsgodkendelse og overdragelse til den faste driftsorganisation.
+
+Resultat:
+Oprettelsen af nye test- og driftsmiljøer blev standardiseret, og koncernen gennemførte efterårets og julens spidsbelastning med stabil drift.
+Teknologi i projektet: Terraform.
+
+Nordisk handels- og detailvirksomhed (Detail)
+December 2024 til december 2025 (1 år) | Rolle: Projektleder
+
+Kontekst:
+Virksomheden udvidede sin e-handelsforretning til nye nordiske markeder og havde brug for en mere ensartet og gentagelig opsætning af driftsmiljøer på tværs af landene.
+
+Ansvar og leverancer:
+* Var ansvarlig for projektets etablering, styringsmodel, risikolog og økonomiopfølgning over for it-ledelsen.
+* Ledte leveranceteamet i arbejdet med at indføre standardiserede skabeloner og ændringsgange omkring Terraform.
+* Koordinerede samarbejdet mellem platformsteams, produktteams og eksterne leverandører med engelsk som fælles arbejdssprog.
+* Sikrede faste godkendelsesporte, dokumentation og oplæring af driftsmedarbejdere i de nye arbejdsgange.
+* Håndterede eskaleringer og justerede leverancerækkefølgen, da markedslanceringen i ét land blev fremrykket.
+
+Resultat:
+Driftsmiljøerne for de nye markeder blev leveret til den fremrykkede tidsplan med ensartet opsætning og lavere driftsrisiko.
+Teknologi i projektet: Terraform.
+
+Større dansk detailbank (Bank)
+Januar 2023 til november 2024 (knap 2 år) | Rolle: Senior projektleder
+
+Kontekst:
+Banken gennemførte en omfattende modernisering af sin finansielle kerne og ønskede samtidig mere tidssvarende brugergrænseflader for medarbejdere i økonomi, regnskab og controlling.
+
+Ansvar og leverancer:
+* Ledte et leverancespor med ti interne og eksterne konsulenter og havde budget- og leveranceansvar over for programledelsen.
+* Styrede kravprioritering, leveranceplaner og afhængigheder på tværs af kernefunktioner i SAP S/4HANA, kundetilpasninger i ABAP og nye brugerflader i Fiori.
+* Koordinerede integrations- og brugeraccepttest med 45 nøglebrugere fra regnskabs- og økonomiafdelingerne.
+* Forhandlede ændringsanmodninger og bemanding med bankens hovedleverandør.
+* Planlagde og styrede selve overgangsweekenden samt den efterfølgende stabiliseringsperiode og overdragelse til linjedrift.
+
+Resultat:
+Den nye finansielle platform og de tilhørende brugerflader i Fiori blev sat i drift uden forsinkelse i måneds- og årsregnskabet.
+Teknologier i projektet: SAP S/4HANA, Fiori, ABAP.
+
+Nordisk finanskoncern (Bank)
+Januar 2021 til december 2022 (2 år) | Rolle: Projektleder
+
+Kontekst:
+Koncernen samlede regnskabs- og rapporteringsfunktioner fra flere nordiske enheder i ét fælles systemlandskab og skulle samtidig sikre et stabilt teknisk driftsfundament.
+
+Ansvar og leverancer:
+* Ledte et toårigt transitionsprojekt med deltagere fra Danmark, Sverige og Norge, hvor engelsk var gennemgående projektsprog.
+* Koordinerede planlægning og gennemførelse af leverancer inden for SAP S/4HANA, tilpasninger i ABAP, brugeroplevelser i Fiori samt teknisk platform og opgradering i SAP Basis.
+* Havde ansvar for styregrupperapportering, økonomistyring og risikohåndtering på tværs af fire delprojekter.
+* Styrede datamigreringsprøver, afstemninger med revisionen og afvikling af formelle godkendelsesporte før produktionssætning.
+* Sikrede samlet driftsdokumentation og ansvarsfordeling mellem lokal forretning og central it-drift.
+
+Resultat:
+Alle nordiske enheder blev samlet på den fælles platform inden for det godkendte budget, og den interne revision godkendte overgangen uden kritiske bemærkninger.
+Teknologier i projektet: SAP S/4HANA, Fiori, ABAP, SAP Basis.
+
+Dansk realkredit- og bankinstitut (Bank)
+Januar 2020 til december 2020 (1 år) | Rolle: Projektleder
+
+Kontekst:
+Instituttet ønskede at forenkle brugerfladerne til intern kreditopfølgning og samtidig løfte driftsstabiliteten og vedligeholdelsesvinduerne på det tekniske fundament.
+
+Ansvar og leverancer:
+* Var ansvarlig for projektplan, leverandørkoordinering og interessenthåndtering i både kreditområdet og it-driften.
+* Ledte leverancerne omkring udvikling og udrulning af nye brugerflader i Fiori i tæt dialog med rådgivere og kreditmedarbejdere.
+* Koordinerede det tekniske stabiliseringsspor omkring SAP Basis, herunder planlægning af opdateringer, testvinduer og driftsberedskab.
+* Stod for brugerafprøvning, undervisningsmateriale og løbende fejlopfølgning efter idriftsættelse.
+
+Resultat:
+Brugervenligheden i kreditopfølgningen blev forbedret mærkbart, og planlagte vedligeholdelsesvinduer blev gennemført med færre afbrydelser.
+Teknologier i projektet: Fiori, SAP Basis.
+
+Erhvervs- og investeringsbank (Bank)
+Maj 2017 til december 2019 (2,5 år) | Rolle: Projektleder
+
+Kontekst:
+Skærpede myndighedskrav til finansiel rapportering gjorde det nødvendigt at stramme op på arbejdsgange, datakontrol og ansvarsfordeling i økonomi- og risikofunktionen.
+
+Ansvar og leverancer:
+* Ledte projektet fra foranalyse til implementering i samarbejde med finans-, risiko- og complianceafdelingerne.
+* Udarbejdede leveranceplan, budget og beslutningsoplæg til direktionsstyregruppen.
+* Koordinerede procesgennemgange, dokumentation af kontrolspor og test med interne og eksterne revisorer.
+* Styrede eksterne rådgivere og sikrede rettidig opfølgning på åbne revisionspunkter.
+
+Resultat:
+Banken opfyldte de nye rapporteringskrav til tiden med tydeligt dokumenterede kontrolspor.
+
+Regional sparekasse og finanshus (Bank)
+December 2014 til april 2017 (2,5 år) | Rolle: Projektleder
+
+Kontekst:
+Sparekassen voksede og havde behov for at ensarte sagsgange, dokumenthåndtering og ledelsesrapportering på tværs af sine filialer.
+
+Ansvar og leverancer:
+* Ledte omlægningen af udvalgte interne forretningsgange på tværs af otte filialer og hovedkontoret.
+* Planlagde og gennemførte workshops med filialdirektører og kundemedarbejdere for at sikre realistiske arbejdsgange.
+* Havde ansvar for tidsplan, kommunikationsplan, træning og opfølgning på gevinstrealisering.
+* Stod for overdragelse af nye forretningsgange til drifts- og procesejere.
+
+Resultat:
+Filialerne fik ensartede sagsgange, kortere gennemløbstid på standardopgaver og færre interne fejl.
+
+UDDANNELSE
+
+2014: Cand.merc. i økonomistyring og projektledelse, dansk handelshøjskole
+2012: HA i erhvervsøkonomi, dansk handelshøjskole
+
+CERTIFICERINGER OG KURSER
+
+* PRINCE2 Practitioner
+* SAFe Agilist
+* ITIL Foundation
+* TOGAF Foundation
+* Efteruddannelse i programledelse, leverandørforhandling og forandringsledelse
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+Sprog: Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende på forhandlingsniveau i skrift og tale).
+Sikkerhedsgodkendelse: Testkonsulent 020 har ingen aktiv sikkerhedsgodkendelse.

@@ -1,12 +1,144 @@
 Testkonsulent 295
-konsulent295@example.com
-+45 00 00 02 95
-Testvej 295, 0000 Testby
+Senior Data Engineer og dataingeniør med 16 års erfaring i lægemiddelindustrien
 
-Testkonsulent 295 har gennem 16 år fra 2010 til 2026 arbejdet som dataingeniør i medicinalbranchen (pharma). Konsulenten har stor rutine i at bygge og vedligeholde datagrundlag til kliniske studier, produktionsopfølgning og kvalitetsrapportering i en stærkt reguleret branche. I mange af forløbene deltog Testkonsulent 295 i styregruppemøder og månedlige prioriteringsmøder med forretningen for at afklare krav, men den daglige opgave har altid været konkret udvikling, kodning og fejlretning.
+Kontakt: konsulent295@example.com | +45 00 00 02 95 | Testvej 295, 0000 Testby
+Status: Aktiv og tilgængelig efter aftale | Sprog: Dansk og engelsk | Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-I det nuværende flerårige forløb hos en større medicinalvirksomhed (2018 til 2026) programmerede og vedligeholdt konsulenten datatransformationer og testsuiter i dbt samt avancerede udtræk og datamodeller i SQL. Samtidig byggede, opdaterede og fejlrettede konsulenten ledelses- og kvalitetsrapporter i Power BI, så både kvalitetssikring og produktionsledelse havde opdaterede nøgletal.
+SAMMENDRAG
 
-I en tidligere ansættelse i medicinalindustrien (2010 til 2018) startede Testkonsulent 295 fra første år med at skrive og vedligeholde datamodeller i dbt, hvilket giver 16 års samlet praktisk erfaring. Fra 2011 kodede og optimerede konsulenten løbende tabeller og forespørgsler i SQL (i alt 15 år), og fra 2013 udviklede og vedligeholdt konsulenten rapporteringsløsninger i Power BI (i alt 13 år).
+Gennem seksten år i lægemiddelindustrien og biotek har Testkonsulent 295 opbygget solid praktisk erfaring med at udvikle, modellere, fejlrette og vedligeholde forretningskritiske dataløsninger. Hovedfokus har hele vejen igennem været praktisk data engineering, hvor rå produktions-, laboratorie-, kliniske og kommercielle data omdannes til pålidelige og sporbare datagrundlag med dbt, SQL og Power BI.
 
-Uddannet cand.scient. i datalogi, 2010, og trænet i agil leverance samt kvalitetsdokumentation i medicinalindustrien. Arbejdssprog er dansk og engelsk. Ikke sikkerhedsgodkendt.
+FAGLIG PROFIL
+
+Teknisk arbejdsform
+Testkonsulent 295 arbejder tæt på koden og dataene i hverdagen. Hovedparten af arbejdstiden går med at skrive og vedligeholde datatransformationer i dbt, udvikle komplekse forespørgsler og datamodeller i SQL samt opbygge og optimere forretningsrettede rapporteringsmodeller i Power BI. Arbejdsstilen er systematisk og grundig: datakvalitetstests, klar navngivning, dokumenterede forretningsregler og stabil ydeevne tænkes ind fra første linje kode, så løsningerne holder i drift mange år frem.
+
+Samarbejde i regulerede miljøer
+I lægemiddelindustrien skal datagrundlag kunne tåle revision og dokumentationskontrol. Testkonsulent 295 er vant til at samarbejde direkte med kvalitetssikring, produktionsledere, kliniske dataansvarlige og økonomiafdelinger om at omsætte strenge krav til konkrete, testbare datamodeller. Kommunikationen holdes jordnær og præcis, så både forretningsejere og udviklerkolleger har samme billede af datadefinitioner, begrænsninger og afhængigheder.
+
+TEKNISK ERFARINGSOVERSIGT
+
+- Rolle: Data Engineer og dataingeniør (16 år, 2011 til 2026)
+- Branche: Pharma, medicinalindustri og biotek (16 år)
+- dbt: 16 år (udvikling, modellering, vedligeholdelse og fejlretning)
+- SQL: 15 år (udvikling, optimering, datamodellering og fejlretning)
+- Power BI: 13 år (udvikling af datamodeller, rapporter og løbende vedligeholdelse)
+
+SENESTE KONSULENTOPGAVER (2019 TIL 2026)
+
+Januar 2025 til december 2026
+Kunde: Global medicinalvirksomhed (Pharma)
+Rolle: Senior Data Engineer
+Forretningsmæssig baggrund: Produktionsenheden havde brug for et samlet og reviderbart datagrundlag for batchfrigivelse, afvigelser og udbytte på tværs af flere fabrikker for at reducere gennemløbstiden fra endt produktion til frigivet lægemiddel.
+Udførte opgaver:
+- Udviklede modulære datatransformationer i dbt til sammenstilling af produktionsordrer, kvalitetskontroller og frigivelsestidspunkter.
+- Skrev og optimerede komplekse SQL-forespørgsler til håndtering af historiske tidsserier og versionsstyring af batchdata.
+- Programmerede automatiske datakvalitetstests i dbt for at opfange manglende målinger og uoverensstemmelser før rapportering.
+- Byggede og vedligeholdt semantiske datamodeller og driftsrapporter i Power BI til produktionschefer og kvalitetssikringsansvarlige.
+- Fejlrettede ydeevneflaskehalse i daglige datakørsler, så opdateringstiden blev stabil også ved voksende datamængder.
+- Dokumenterede datalinjer og forretningsregler i tæt samarbejde med kvalitetsafdelingen som led i den interne validering.
+Resultater: Indlæsnings- og opdateringstiden for fabriksrapporteringen blev halveret, og produktionsledelsen fik dagligt overblik over flaskehalse i batchfrigivelsen.
+Anvendte teknologier: dbt, SQL, Power BI.
+
+Januar 2023 til december 2024
+Kunde: International pharmakoncern (Pharma)
+Rolle: Data Engineer
+Forretningsmæssig baggrund: Koncernens udviklingsafdeling ønskede en ensartet dataplatform for kliniske forsøgsdata, så fremdrift i patientrekruttering, forsøgscentre og milepæle kunne følges på tværs af flere behandlingsområder.
+Udførte opgaver:
+- Udviklede og strukturerede transformationslag i dbt til harmonisering af data fra eksterne forsøgscentre og interne registreringssystemer.
+- Skrev SQL-logik til sammenkædning af forsøgsprotokoller, besøgsplaner og indrapporterede forsøgshændelser.
+- Udviklede interaktive opfølgningsrapporter i Power BI til kliniske projektledere og ledelsen i forsknings- og udviklingsafdelingen.
+- Vedligeholdt eksisterende dbt-modeller ved ændringer i kliniske standarder og fejlrettede afvigelser i dataindlæsninger.
+- Deltog i kodegennemgange med teamets øvrige dataingeniører for at fastholde ensartet struktur og høj læsbarhed i SQL og dbt.
+Resultater: Kliniske teams sparede flere dages manuel dataindsamling hver måned og fik et fælles, kvalitetssikret grundlag til opfølgning på igangværende studier.
+Anvendte teknologier: dbt, SQL, Power BI.
+
+Januar 2021 til december 2022
+Kunde: Nordisk lægemiddelproducent (Pharma)
+Rolle: Dataingeniør
+Forretningsmæssig baggrund: Efter perioder med pres på globale forsyningskæder iværksatte virksomheden et dataprojekt for at give bedre indsigt i råvarelagre, leverandørpræstation og leveringssikkerhed mod hospitaler og apoteker.
+Udførte opgaver:
+- Udviklede datamodeller i dbt og SQL til samkøring af indkøbsordrer, lagerbeholdninger, holdbarhedsdatoer og planlagte produktionsserier.
+- Skrev beregningslogik i SQL til tidlig varsling om kritiske lagerniveauer og risiko for udløbne råvarer.
+- Udviklede og vedligeholdt Power BI-rapporter til forsyningsplanlæggere og indkøbsafdelingen med mulighed for nedbrydning pr. varenummer og leverandør.
+- Fejlrettede fejlbehæftede datastrømme fra regionale lagre og indførte klare kontrolregler i dbt for dubletter og manglende nøgler.
+- Optimerede opdateringssekvenser i dbt og SQL, så morgenrapporterne i Power BI altid lå klar før arbejdsdagens start.
+Resultater: Planlæggerne fik et markant bedre overblik over lagerbevægelser, hvilket bidrog til lavere kassation på grund af udløb og færre hasteindkøb.
+Anvendte teknologier: dbt, SQL, Power BI.
+
+Januar 2019 til december 2020
+Kunde: Dansk biotekselskab (Pharma)
+Rolle: Data Engineer
+Forretningsmæssig baggrund: Vækst i antallet af prækliniske projekter betød, at laboratoriedata lå spredt i mange forskellige udtræk, hvilket gjorde det tidskrævende for forskere og ledelse at sammenligne forsøgsresultater på tværs.
+Udførte opgaver:
+- Skrev datatransformationer i dbt for at samle og standardisere måledata fra flere laboratorieenheder.
+- Udviklede relationelle analysetabeller og visninger i SQL til hurtig udtrækning af forsøgsserier og sammenligningsgrundlag.
+- Byggede visualiseringer og ledelsesoverblik i Power BI til opfølgning på projektfremdrift og ressourceforbrug i laboratorierne.
+- Vedligeholdt og udbyggede kodebasen i takt med, at nye analysetyper blev taget i brug i forskningsafdelingen.
+- Fejlrettede datakonflikter og hjalp forskningskoordinatorer med at afstemme tal mellem rå måledata og færdige rapporter.
+Resultater: Sammenstilling af laboratorieresultater gik fra at tage flere dage manuelt til at være tilgængelig løbende i et samlet og dokumenteret datagrundlag.
+Anvendte teknologier: dbt, SQL, Power BI.
+
+TIDLIGERE OPGAVER I LÆGEMIDDELINDUSTRIEN (2011 TIL 2018)
+
+Januar 2016 til december 2018
+Kunde: Europæisk medicinalvirksomhed (Pharma)
+Rolle: Dataingeniør
+Forretningsmæssig baggrund: Den kommercielle organisation ønskede ensartet salgs- og markedsopfølgning på tværs af europæiske datterselskaber til brug for budgetlægning og porteføljestyring.
+Udførte opgaver:
+- Udviklede datapipelines og transformationsmodeller i dbt til konsolidering af salgsdata, rabatter og lagerudleveringer fra tolv lande.
+- Skrev SQL-modeller til valutaomregning, produktgruppering og historisk sammenligning af lanceringer.
+- Udviklede og vedligeholdt salgs- og ledelsesrapporter i Power BI med rollebaseret visning pr. marked.
+- Fejlrettede uoverensstemmelser i indsendte landefiler og vedligeholdt faste datakvalitetstjek i dbt.
+- Samarbejdede tæt med kommercielle analytikere om løbende justering af beregninger og nøgletal i Power BI.
+Resultater: Koncernen opnåede ensartede kommercielle nøgletal på tværs af alle tolv markeder med langt kortere lukketid ved månedsafslutning.
+Anvendte teknologier: dbt, SQL, Power BI.
+
+Januar 2014 til december 2015
+Kunde: Dansk kontraktproducent i lægemiddelindustrien (Pharma)
+Rolle: Data Engineer
+Forretningsmæssig baggrund: Virksomheden ville styrke sit overblik over produktionsafvigelser, reklamationer og kapacitetsudnyttelse for at kunne dokumentere stabil kvalitet over for sine medicinalkunder.
+Udførte opgaver:
+- Udviklede datamodeller i dbt og SQL til opfølgning på afvigelsessager, gennemløbstider og maskinudnyttelse.
+- Byggede den første generation af kvalitets- og driftsrapporter i Power BI til både afdelingsledere og kundemøder.
+- Skrev SQL-opslag og datatjek til sikring af fuldstændighed i sagsdata før udgivelse til Power BI.
+- Vedligeholdt eksisterende datastrømme og fejlrettede problemer ved opdateringer i kildesystemerne.
+Resultater: Kvalitetsafdelingen kunne præsentere opdaterede nøgletal direkte ved kunderevisioner uden tidskrævende manuelt forarbejde.
+Anvendte teknologier: dbt, SQL, Power BI.
+
+Januar 2012 til december 2013
+Kunde: Specialiseret lægemiddelvirksomhed (Pharma)
+Rolle: Dataingeniør
+Forretningsmæssig baggrund: Virksomheden samlede sine produktions- og stamdataregistre efter en udvidelse af produktporteføljen for at skabe ét pålideligt grundlag for rapportering og kontrol.
+Udførte opgaver:
+- Udviklede transformationslag i dbt og databasemodeller i SQL til samling af produktstamdata, styklistestrukturer og pakningsvarianter.
+- Skrev SQL-scripts til datarensning, dubletkontrol og historiksporing ved ændringer i godkendte produktdata.
+- Vedligeholdt daglige datakørsler og fejlrettede fejl i indlæste stamdata i tæt dialog med produktionsplanlægningen.
+- Dokumenterede tabelstrukturer og transformationsregler, så interne kolleger let kunne overtage daglig drift.
+Resultater: Stamdatakvaliteten blev væsentligt forbedret, og fejl i paknings- og varedata blev opdaget før produktionsplanlægning.
+Anvendte teknologier: dbt, SQL.
+
+Januar 2011 til december 2011
+Kunde: Dansk pharmavirksomhed (Pharma)
+Rolle: Dataingeniør
+Forretningsmæssig baggrund: Kvalitetsafdelingen havde behov for at strukturere og dokumentere grunddata om batchkontroller og udstyrslogning som led i en intern datamodenhedsindsats.
+Udførte opgaver:
+- Udviklede og vedligeholdt strukturerede datatransformationer i dbt til rensning og standardisering af kvalitetsdata.
+- Skrev automatiserede testregler i dbt til kontrol af datoer, batchnumre og referenceværdier.
+- Fejlrettede indlæsningsfejl og samarbejdede med kvalitetsmedarbejdere om entydige definitioner af datakolonner.
+- Opbyggede løbende teknisk dokumentation af transformationskæderne til intern brug.
+Resultater: Afdelingen fik et ensartet, sporbart og veldokumenteret datagrundlag, der dannede afsæt for videre udbygning af rapporteringen.
+Anvendte teknologier: dbt.
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+- Civilingeniør i matematisk modellering og databehandling, dansk teknisk universitet (afsluttet 2010)
+- Certificeret Scrum Developer og deltagelse i agile leveranceteams (2015)
+- ITIL Foundation (2014)
+- Kurser i dataintegritet, kvalitetsdokumentation og valideringskrav i lægemiddelindustrien (2013, 2018 og 2024)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, flydende i skrift og tale
+- Engelsk: Flydende i skrift og tale, dagligt arbejdssprog i internationale pharmateams
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt

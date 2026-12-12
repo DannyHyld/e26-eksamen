@@ -1,29 +1,103 @@
-Testkonsulent 161
+CV: Testkonsulent 161
+Udvikler med speciale i afregnings- og stormaskinesystemer til energisektoren
+
+KONTAKTOPLYSNINGER
+Navn: Testkonsulent 161
 E-mail: konsulent161@example.com
 Telefon: +45 00 00 01 61
 Adresse: Testvej 161, 0000 Testby
+Status: Aktiv og tilgængelig for nye opgaver
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Profil
-Systemudvikler med fem års praktisk erfaring fra energisektoren. Fra 2021 til 2026 har Testkonsulent 161 programmeret og vedligeholdt forretningskritiske løsninger på mainframeplatforme med høj oppetid og stramme krav til driftsstabilitet. Arbejdet foregår i tæt samarbejde med forretningsspecialister og driftsfolk i faste Scrum-forløb.
+PERSONLIG OG FAGLIG PROFIL
+Testkonsulent 161 er en driftssikker og systematisk systemudvikler med fem års sammenhængende erfaring fra energisektoren. Gennem de seneste fem år har fokus ligget på at skrive, vedligeholde og fejlrette forretningskritiske afregnings-, måler- og forsyningsløsninger på stormaskineplatforme. I hverdagen arbejder Testkonsulent 161 roligt og struktureret, også når natlige kørsler fejler tæt på månedsskifte, eller når nye lovkrav til el- og varmeafregning skal implementeres under korte tidsfrister.
 
-Tekniske kompetencer
-* z/OS: 5 års erfaring (2021 til 2026)
-* JCL: 5 års erfaring (2021 til 2026)
-* DB2: 3 års erfaring (2023 til 2026)
-* CICS: 1 års erfaring (2025 til 2026)
+I samarbejdet med både driftsfolk, testere og forretningskonsulenter lægger Testkonsulent 161 vægt på klare aftaler og gennemskuelig dokumentation. Komplekse afhængigheder i store kørselsplaner og databaser bliver oversat til et sprog, som afregningsspecialister og produktansvarlige kan tage stilling til uden teknisk støj. Ved fejlsøgning går arbejdet metodisk fra symptomer til grundårsag, så rettelser både løser det akutte driftsproblem og forebygger gentagelser ved næste afregningsperiode.
 
-Udvalgte projekter
-Forbrugsafregning og målerdata i energiselskab (2025 til 2026)
-Som udvikler vedligeholdt og fejlrettede Testkonsulent 161 transaktionsprogrammer under CICS på z/OS. Samtidig skrev konsulenten nye batchkørsler i JCL og opdaterede tabeller samt dataudtræk mod DB2 i takt med ændrede tarifregler.
+Testkonsulent 161 trives i tværfaglige teams med tæt sparring og kodegennemgang, men kan lige så sikkert løfte selvstændige udviklingsopgaver fra teknisk specifikation til aflevering i produktion. Erfaringen dækker fem år med z/OS og JCL, tre år med DB2 samt et års praktisk udviklingsarbejde med CICS, udelukkende inden for energibranchen.
 
-Modernisering af natkørsler i energisektoren (2023 til 2025)
-Udviklede og optimerede eksisterende batchjob i JCL på z/OS for at forkorte kørselsvinduerne om natten. Arbejdede indgående med datastrukturer i DB2, fejlrettede stop i afviklingen og skrev testscenarier i samarbejde med testteamet.
+KERNEKOMPETENCER
+- Rolle: Udvikler / systemudvikler (5 år i energisektoren)
+- Teknologier: z/OS (5 år), JCL (5 år), DB2 (3 år), CICS (1 år)
+- Fagområder: El- og varmeafregning, nettariffer, målerdata, engrosafstemning, batchkørsler og online kundeserviceopslag
+- Arbejdsmetoder: Agil leverance, Scrum, ITIL, struktureret test og driftsoverdragelse
 
-Drift og videreudvikling af kundesystemer (2021 til 2023)
-Programmerede og tilpassede kørselsflows i JCL på z/OS til et større forsyningsselskab. Deltog i løbende fejlretning, dokumentation efter ITIL-retningslinjer og overdragelse til drift.
+PROJEKT- OG ANSÆTTELSESHISTORIK
 
-Kurser og metoder
-Kurser i agil leverance, Scrum og grundlæggende ITIL-processer.
+Landsdækkende energiselskab (energi)
+Rolle: Udvikler
+Periode: Fra december 2025 til december 2026 (1 år)
+Forretningsmæssig baggrund: Selskabet skulle modernisere kundeserviceafdelingens direkte opslag i forbrugs- og afregningshistorik samt udbygge de natlige batchkørsler, så nye variable eltariffer blev beregnet korrekt og uden forsinkelse.
+Udførte opgaver:
+- Programmerede og vedligeholdt online transaktionsmoduler i CICS, så kundeservicemedarbejdere kunne slå opdaterede målerstande og acontorater op i realtid.
+- Skrev og optimerede natlige afregningskørsler i JCL til behandling af store datamængder fra fjernaflæste elmålere.
+- Udviklede nye tabeller, indeks og datastrukturer i DB2 til lagring af timebaserede forbrugsserier og tarifperioder.
+- Fejlrettede låsekonflikter mellem online opslag i CICS og tunge batchkørsler på z/OS i tæt dialog med driftsafdelingen.
+- Gennemførte enhedstest og integrationstest i testmiljøer på z/OS før månedlige produktionssætninger.
+- Dokumenterede kørselsafhængigheder og genstartprocedurer, så driftsteamet kunne håndtere afbrydelser uden eskalerede fejl.
+Resultat og overdragelse: Løsningen blev sat i stabil drift til planlagt tid og reducerede svartiderne ved kundehenvendelser mærkbart. Alle moduler og kørselsbeskrivelser blev overdraget til kundens interne forvaltningsteam gennem fælles gennemgange.
+Teknologier: CICS, DB2, JCL, z/OS
 
-Sprog og sikkerhedsgodkendelse
-Behersker dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.
+Regionalt elnetselskab (energi)
+Rolle: Systemudvikler
+Periode: Fra januar 2025 til november 2025 (knap 1 år)
+Forretningsmæssig baggrund: Selskabet gennemførte en større omlægning af nettariffer og spidsbelastningsberegninger for både private husstande og erhvervskunder, hvilket krævede omfattende ændringer i eksisterende batchafregning og datagrundlag.
+Udførte opgaver:
+- Udviklede opdaterede kørselsstrømme i JCL til beregning af sæson- og tidsdifferentierede nettariffer på z/OS.
+- Skrev og tunede databaseløsninger i DB2 for at forkorte kørselstiden ved kvartalsvise kontrolkørsler.
+- Fejlrettede historiske afvigelser i korrektioner af slutafregninger og skrev nye valideringsprogrammer til datakontrol.
+- Deltagelse i daglige standups og ugentlige prioriteringer med forretningsejere for at afklare regneregler og undtagelser.
+- Vedligeholdt testdata og gennemførte regressionstest før idriftsættelse af nye tarifskemaer.
+Resultat og overdragelse: Den samlede kørselstid for den månedlige tarifkørsel faldt med knap en tredjedel, og antallet af manuelle efterreguleringer i kundeservice blev reduceret betydeligt.
+Teknologier: DB2, JCL, z/OS
+
+Nordisk energihandelsvirksomhed (energi)
+Rolle: Udvikler
+Periode: Fra december 2023 til december 2024 (1 år)
+Forretningsmæssig baggrund: Virksomheden håndterede voksende handelsvolumener på el- og gasmarkedet og havde brug for hurtigere natlig afstemning mellem markedsdata, kontrakter og interne regnskabsposter.
+Udførte opgaver:
+- Programmerede nye afstemnings- og indlæsningskørsler i JCL til daglig kontrol af handels- og måledata på z/OS.
+- Udviklede tabeller, views og udtræk i DB2, som leverede faste afstemningsgrundlag til økonomi- og risikoafdelingen.
+- Vedligeholdt og fejlrettede eksisterende batchkæder, når eksterne markedsfiler ankom med uventede formater eller forsinkelser.
+- Skrev kontroltrin i JCL, som automatisk fangede dubletter og manglende serier før videre bogføring.
+- Samarbejdede på både dansk og engelsk med kolleger i nabolandene om harmonisering af datadefinitioner.
+Resultat og overdragelse: Afstemningen stod klar to timer tidligere hver morgen, hvilket gav forretningen bedre tid til opfølgning før børsåbning. Kildekode og driftsvejledninger blev overleveret til fastansatte udviklere.
+Teknologier: DB2, JCL, z/OS
+
+Kommunalt forsyningsselskab (energi)
+Rolle: Softwareudvikler
+Periode: Fra januar 2023 til november 2023 (knap 1 år)
+Forretningsmæssig baggrund: Forsyningsselskabet samlede afregningen for fjernvarme og flere mindre varmeværker på én fælles platform og havde brug for stabilisering og udvidelse af de centrale årskørsler.
+Udførte opgaver:
+- Skrev nye kørselsprocedurer i JCL til sammenlægning af kundedata og måleraflæsninger fra tilkøbte varmeværker.
+- Vedligeholdt og opdaterede eksisterende jobkæder på z/OS forud for selskabets årlige varmeopgørelse.
+- Fejlrettede udskrifts- og faktureringsjobs, der tidligere skabte afbrydelser ved høje datamængder.
+- Gennemførte tekniske prøveafviklinger sammen med forretningens afregningskonsulenter og rettede fundne afvigelser løbende.
+- Opdaterede driftsdokumentation og fejlkodelister til brug for driftsvagten.
+Resultat og overdragelse: Årsopgørelsen for samtlige tilsluttede husstande kørte igennem uden kritiske stop, og de nye rutiner indgik derefter som fast standard i driften.
+Teknologier: JCL, z/OS
+
+Større dansk energikoncern (energi)
+Rolle: Udvikler
+Periode: Fra december 2021 til december 2022 (1 år)
+Forretningsmæssig baggrund: Koncernen udvidede kapaciteten i sin centrale afregningsafdeling for at følge med øgede krav til løbende lovændringer, flytteopgørelser og prisjusteringer.
+Udførte opgaver:
+- Udviklede mindre og mellemstore ændringer i daglige batchjobs i JCL på z/OS efter specificerede forretningskrav.
+- Vedligeholdt faste driftsrutiner, filoverførsler og oprydningsjobs på tværs af test- og produktionsmiljøer på z/OS.
+- Fejlrettede afbrudte kørsler i tæt samarbejde med erfarne udviklere og driftsoperatører.
+- Skrev strukturerede testcases og dokumenterede resultater til godkendelse hos afregningsansvarlige.
+- Bidrog til oprydning i forældede JCL-procedurer for at gøre vedligeholdelsen enklere for hele teamet.
+Resultat og overdragelse: Testkonsulent 161 opbyggede her et solidt fundament i energisektorens afregningsprocesser og leverede stabile rettelser gennem et travlt år med hyppige prisjusteringer.
+Teknologier: JCL, z/OS
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+- Professionsbachelor i softwareudvikling, dansk erhvervsakademi, afsluttet 2021
+- Certificering i Scrum og agil leverance, 2024
+- Kursus i ITIL grundlæggende drifts- og hændelseshåndtering, 2023
+- Internt efteruddannelsesforløb i transaktions- og databaseoptimering på stormaskine, 2025
+
+SPROG OG SIKKERHEDSGODKENDELSE
+- Dansk: Modersmål, både skriftligt og mundtligt
+- Engelsk: Flydende på forhandlings- og projektniveau i skrift og tale
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse

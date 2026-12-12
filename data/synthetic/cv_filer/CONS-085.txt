@@ -1,19 +1,103 @@
 Testkonsulent 085
-E-mail: konsulent085@example.com
+Mail: konsulent085@example.com
 Telefon: +45 00 00 00 85
 Adresse: Testvej 85, 0000 Testby
 
-OVERBLIK
-Erfaren projektleder med tretten års samlet erfaring fra energibranchen. Testkonsulent 085 har gennem hele karrieren haft fokus på leverancestyring, økonomi, tidsplaner og forankring i forretningen. Konsulenten arbejder struktureret efter PRINCE2, Scrum og SAFe og sikrer klar kommunikation mellem teknikere, leverandører og ledelse.
+KARRIEREOVERBLIK
 
-PROJEKTERFARING I ENERGISEKTOREN
-* Ledte et større opgraderings- og udviklingsprogram på .NET over fire år. Havde budgetansvar, styrede tre leverandørteams, håndterede risici og koordinerede test og idriftsættelse med energiselskabets driftsorganisation.
-* Var ansvarlig for et toårigt projekt for et nyt internt planlægningsværktøj bygget med Python og Flask. Testkonsulent 085 styrede scope, sprintleverancer, interessenter og godkendelser i styregruppen, så løsningen blev afleveret til tiden uden at konsulenten selv deltog i programmeringen.
-* Koordinerede gennem de øvrige syv år af sin projektlederkarriere en række bredere it- og digitaliseringsprojekter i energibranchen, herunder udbud, leverandørskifte, driftsoverdragelse efter ITIL og forretningsændringer på tværs af kundeservice og netdrift.
+13 års erfaring som it-projektleder og senior projektleder i energisektoren (januar 2014 til december 2026). Erfaring med styring af både nyudviklingsprogrammer, systemudskiftninger, leverandørskift og sammenlægninger inden for elproduktion, elhandel, fjernvarme, eldistribution og biogas. Arbejdssprog: Dansk og engelsk. Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse.
 
-KURSER OG UDDANNELSE
-Cand.oecon. med supplerende certificeringer i PRINCE2, SAFe og projektøkonomi.
+LEDELSESPROFIL OG SAMARBEJDE
 
-PRAKTISKE OPLYSNINGER
-Sprog: Dansk og engelsk på højt fagligt niveau.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Jeg er en rolig og handlekraftig senior it-projektleder, der gennem tretten år udelukkende har arbejdet i energibranchen. Energiselskaber opererer under stramme regulatoriske rammer, faste sæson- og afregningsvinduer samt store krav til forsyningssikkerhed. Min styrke ligger i at skabe en realistisk plan, holde stram snor i budget og leverandører og få både driftspersonale, forretningsejere og udviklingsteams til at trække i samme retning.
+
+I mit arbejde er Testkonsulent 085 udelukkende leder og koordinator af leverancerne. Jeg skriver ikke kode og deltager ikke i den tekniske konstruktion, men jeg forstår de tekniske arbejdsmønstre godt nok til at spotte risici tidligt, udfordre estimater og sikre, at udviklingsteams får arbejdsro og klare beslutninger. Når uventede lovændringer, leverandørforsinkelser eller forretningsmæssige skift rammer et projekt, prioriterer jeg åbenhed over for styregruppen og konkrete handlingsmuligheder frem for bortforklaringer. Jeg bevæger mig naturligt i både danske og internationale energiorganisationer på dansk og engelsk.
+
+SENESTE HOVEDPROJEKTER (2019 TIL 2026)
+
+Senior it-projektleder, Dansk energikoncern inden for vedvarende produktion og elhandel (Energisektoren)
+Siden januar 2025 til december 2026
+
+Koncernen ønskede at styrke sine interne værktøjer til produktionsprognoser, porteføljeoverblik og kortsigtet elhandel for bedre at udnytte data fra egne vind- og solanlæg. Opgaven omfattede to tværfaglige udviklingsteams og tæt samspil med både handelsgulvet og den centrale it-drift.
+
+- Ledte det samlede toårige leveranceprogram med fuldt ansvar for fremdrift, økonomi, ressourceallokering og risikostyring.
+- Styrede og koordinerede udviklingsteams, som byggede selskabets nye beregnings- og prognosetjenester i Python samt tilhørende webtjenester og brugervendte grænseflader i Flask.
+- Faciliterede månedlige styregruppemøder med handelsdirektør og it-direktør, herunder beslutningsoplæg om prioritering af funktioner og budgettilpasninger.
+- Koordinerede leverancer og aftaler med eksterne konsulentpartnere på både dansk og engelsk, så kontraktuelle milepæle og kvalitetskrav blev overholdt.
+- Etablerede en stram proces for brugeraccepttest sammen med energihandlerne og planlagde trinvise produktionssættelser uden for de mest kritiske handelsvinduer.
+- Sikrede struktureret overdragelse til det faste forvaltnings- og vedligeholdelsesteam ved projektets afslutning.
+
+Resultat: Handels- og produktionsafdelingen fik nye, driftssikre støtteværktøjer leveret inden for budgetrammen, hvilket forkortede reaktionstiden ved markedsudsving og gjorde den daglige porteføljestyring mindre afhængig af manuelle processer.
+Teknologier i det ledede projekt: Python, Flask.
+
+It-projektleder, Nordisk fjernvarme- og forsyningskoncern (Energisektoren)
+Fra januar 2023 til december 2024
+
+Koncernen gennemførte en omfattende udskiftning af sin centrale kunde- og afregningsplatform på tværs af flere forsyningsområder for at understøtte nye tarifmodeller, forbedret selvbetjening og mere automatiseret fakturering.
+
+- Havde det overordnede projekt- og budgetansvar for hele det toårige leveranceforløb med deltagelse af interne forretningsspecialister og eksterne udviklingsleverandører.
+- Ledte koordineringen af udviklings- og testsporene, hvor de nye forretningskomponenter og integrationslag blev bygget af leverandørteams i .NET.
+- Stod for kontraktstyring, håndtering af ændringsanmodninger og løbende opfølgning på leverandørens kvalitet og bemanding.
+- Ledte tværgående projektmøder på dansk og engelsk mellem danske forretningsenheder og nordiske udviklingshold.
+- Planlagde datamigrering, brugertræning for kundeservice og en detaljeret drejebog for idriftsættelsen forud for årsafregningen.
+
+Resultat: Platformen gik i drift som planlagt før den store afregningsperiode med høj faktureringsnøjagtighed og mærkbart færre manuelle rettelser i kundeservice.
+Teknologier i det ledede projekt: .NET.
+
+Projektleder, Regionalt dansk eldistributionsselskab (Energisektoren)
+Fra januar 2021 til december 2022
+
+Med den hastige elektrificering af varme og transport steg antallet af ansøgninger om nettilslutning og effektudvidelser kraftigt. Distributionsselskabet havde brug for at samle og modernisere sine løsninger til sagsbehandling, netplanlægning og installatørportal.
+
+- Styrede projektet gennem foranalyse, udvikling, pilotafprøvning og fuld udrulning i organisationen.
+- Koordinerede et sammensat hold af interne ingeniører, sagsbehandlere og eksterne udviklere, der leverede løsningens forretningslogik og portaldele i .NET.
+- Udarbejdede detaljerede milepælsplaner, holdt tæt opfølgning på forbrugt tid og økonomi og rapporterede månedligt til direktionen.
+- Sikrede tidlig inddragelse af eksterne elinstallatører i testforløbet for at fange praktiske fejl inden lancering.
+- Gennemførte en kontrolleret overgang til drift med opdaterede driftsaftaler og tydeligt ejerskab i it-afdelingen.
+
+Resultat: Sagsbehandlingstiden for nye nettilslutninger blev reduceret betydeligt, og både installatører og interne sagsbehandlere fik et fælles overblik over igangværende sager.
+Teknologier i det ledede projekt: .NET.
+
+Leverance- og projektleder, Dansk energihandels- og forsyningsselskab (Energisektoren)
+I to år fra januar 2019 til december 2020
+
+Selskabet ønskede at samle kundeservice, produkthåndtering og fakturering i én ny standardplatform efter flere års vækst gennem opkøb af mindre kundeporteføljer.
+
+- Ledte hele udbuds- og udvælgelsesprocessen sammen med indkøb og jura frem til endelig leverandørkontrakt.
+- Havde det samlede ansvar for projektplan, økonomi, interessenthåndtering og koordinering mellem kundeservice, økonomiafdeling og valgt systemleverandør.
+- Opbyggede en klar styringsmodel med ugentlige risikogenemgange og faste godkendelseskriterier for hver projektfase.
+- Ledte forberedelsen af kundekommunikation, medarbejderuddannelse og overgangsberedskab i forbindelse med skiftet.
+- Overdrog den samlede løsning til den interne forvaltningsorganisation efter godkendt stabiliseringsperiode.
+
+Resultat: Alle kundeporteføljer blev samlet på én platform uden afbrydelse i faktureringen, og virksomheden fik et skalerbart grundlag for videre vækst.
+
+TIDLIGERE PROJEKTLEDEROPGAVER (2014 TIL 2018)
+
+Projektleder, Kommunalt forsyningsselskab inden for varme og el (Energisektoren)
+Januar 2018 til december 2018
+
+Ledte sammenlægningen af drifts-, kunde- og økonomisystemer efter en lokal selskabsfusion. Jeg havde ansvaret for masterplan, budgetopfølgning, koordinering af eksterne leverandører samt løbende afstemning med de to tidligere ledelser. Projektet blev afsluttet til tiden, så det nye selskab kunne køre samlet drift og regnskab fra årsskiftet.
+
+It-projektleder, Nordisk udvikler af vind- og solenergianlæg (Energisektoren)
+Fra sommeren 2016 til udgangen af 2017
+
+Var ansvarlig for indførelsen af et fælles projekt- og porteføljeoverblik for planlægning, opførelse og idriftsættelse af energianlæg i Danmark og nabolandene. Jeg ledte projektgruppen på tværs af landegrænser på dansk og engelsk, styrede leverandørens leverancer og gennemførte udrulning samt undervisning for projektchefer i tre lande. Ledelsen opnåede for første gang et samlet, månedligt overblik over økonomi og tidsplaner på tværs af alle anlægsprojekter.
+
+Projektleder, Regionalt dansk varmeforsyningssamarbejde (Energisektoren)
+Januar 2015 til juni 2016
+
+Styrede et digitaliseringsprojekt for fjernaflæste varmemålere og ny selvbetjening til andelshaverne. Jeg koordinerede indsatsen mellem tekniske målerleverandører, forsyningsafdelingen og it-drift, havde ansvaret for projektøkonomien og planlagde den løbende udrulning område for område. Resultatet blev højere aflæsningskvalitet, færre fejlregninger og mindre manuelt arbejde i administrationen.
+
+Projektleder, Dansk biogasselskab og energiproducent (Energisektoren)
+Januar 2014 til december 2014
+
+Ledte virksomhedens overgang til en ny ekstern it-driftsleverandør med fokus på øget driftssikkerhed omkring produktions- og administrationssystemer. Jeg stod for tidsplan, overdragelsestjeklister, kontraktmæssig opfølgning og koordinering af selve skiftet uden for produktionskritiske tidspunkter. Skiftet blev gennemført uden produktionsstop og med nye, målbare serviceaftaler på plads.
+
+CERTIFICERINGER, UDDANNELSE OG STATUS
+
+Uddannelse: Cand.merc. med speciale i projekt- og forandringsledelse, afsluttet i 2013.
+Certificeringer: PRINCE2 Practitioner, SAFe Agilist, Certified Scrum Master og ITIL Foundation.
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse.
+
+Med tretten års fokuseret projektledelse i energisektoren skaber Testkonsulent 085 forudsigelig styring, skarpt leverandørsamarbejde og tryg idriftsættelse i komplekse forsynings- og energiprojekter.

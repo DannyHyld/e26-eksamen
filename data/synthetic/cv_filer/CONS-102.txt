@@ -1,8 +1,53 @@
-Testkonsulent 102
-konsulent102@example.com | +45 00 00 01 02 | Testvej 102, 0000 Testby
+# Testkonsulent 102
 
-Testkonsulent 102 arbejder som løsningsarkitekt med fokus på dataplatforme og ledelsesrapportering i finansielle virksomheder. Gennem de seneste ni år, fra 2017 til 2026, har opgaverne ligget i banksektoren, hvor rollen udelukkende har handlet om at tegne målarkitekturen, fastlægge datastrømme og rådgive forretningsområder om skalerbare strukturer. I banksektoren har Testkonsulent 102 været arkitekt for store databehandlingsløsninger med Spark i otte år siden 2018, designet datamodeller og forespørgselslag på SQL i seks år fra 2020 til 2026 samt fastlagt rapporteringsarkitektur i Power BI i fem år fra 2021 til 2026.
+Testvej 102, 0000 Testby
+Telefon: +45 00 00 01 02
+E-mail: konsulent102@example.com
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-Arbejdet har krævet løbende dialog med risikostyring, finansafdelinger og dataejere for at omsætte lovkrav og forretningsbehov til klare arkitekturbeslutninger. Inden overgangen til arkitektrollen i bankverdenen arbejdede vedkommende i to år, fra 2015 til 2017, som udvikler i energibranchen. Her kodede, udviklede og vedligeholdt vedkommende driftstjenester på AWS i to år, hvor opgaverne omfattede daglig fejlretning og indkøring af måledata sammen med et lille Scrum-team.
+## Profil
 
-Den faglige baggrund bygger på en bachelorgrad i datalogi suppleret med TOGAF-certificering samt kurser i agil leverance og interessentstyring. Samarbejdet foregår ubesværet på både dansk og engelsk i internationale bankmiljøer. Vedkommende er ikke sikkerhedsgodkendt.
+Testkonsulent 102 er data- og løsningsarkitekt med ni års erfaring fra banksektoren og yderligere to års forudgående erfaring som udvikler i energisektoren. Gennem de seneste ni år har hovedopgaven været at designe robuste dataplatforme, fastlægge datamodeller og skabe sammenhæng mellem forretningens rapporteringsbehov og de tekniske løsninger i pengeinstitutter med høje krav til datakvalitet, sporbarhed og regulering. Arkitekturarbejdet har centreret sig om Spark i otte år, SQL i seks år og Power BI i fem år, mens de første to år i energibranchen bød på praktisk udvikling og kodning i AWS.
+
+I hverdagen er Testkonsulent 102 kendt for en pragmatisk og lyttende arbejdsform. Arkitektur må aldrig blive til skrivebordstegninger, der ligger fjernt fra driften, og derfor inddrager vedkommende tidligt både forretningsanalytikere, risikomedarbejdere og de udviklere, som senere skal bygge og vedligeholde løsningen. I pressede perioder op mod myndighedsrapporteringer eller større omlægninger skaber Testkonsulent 102 ro gennem skarpe prioriteringer, tydelige snitflader og en direkte dialog på både dansk og engelsk.
+
+## Erfaring og kundeprojekter
+
+### Dataarkitekt hos større dansk detailbank (bank)
+I tre år fra efteråret 2023 til efteråret 2026 fungerede Testkonsulent 102 som ledende dataarkitekt på bankens nye enterprise-dataplatform til både finansiel styring og myndighedsindberetning. Baggrunden var et ønske om at samle spredte datamarts fra privat- og erhvervsområdet i en fælles, veldokumenteret arkitektur med ensartede begreber og kortere leveringstid til forretningen.
+
+I rollen tegnede Testkonsulent 102 den overordnede målarkitektur for dataindtag, lagdeling og udstilling, hvor Spark udgjorde motoren for den skalerbare databehandling, mens SQL blev anvendt til fastlæggelse af kanoniske datamodeller og forretningsregler på tværs af kerneområderne. Samtidig designede vedkommende selvbetjenings- og sikkerhedsmodellen for ledelsesrapporteringen i Power BI, så forretningsenhederne kunne arbejde med ensartede nøgletal uden at miste kontrol over adgangsrettigheder. En stor del af arbejdet bestod i at afholde arkitekturgennemgange med udviklingsteams, fastlægge navngivnings- og modelleringsstandarder samt rådgive arkitekturrådet om valg af integrationsmønstre. Forløbet mundede ud i en godkendt referencearkitektur i Spark, SQL og Power BI, som blev overdraget til bankens permanente dataplatformsteam og reducerede tiden fra krav til ny rapport markant.
+
+### Løsningsarkitekt hos nordisk bankkoncern (bank)
+Fra efteråret 2021 til efteråret 2023 var Testkonsulent 102 tilknyttet som løsningsarkitekt i et nordisk initiativ, der skulle harmonisere rapportering om kundelønsomhed og kreditporteføljer på tværs af flere landeenheder. Koncernen arbejdede tidligere med forskelligartede lokale udtræk, hvilket gjorde det vanskeligt for ledelsen at sammenligne tal fra måned til måned.
+
+Opgaven omfattede at designe den samlede løsningsarkitektur fra rå transaktionsdata til færdige direktionsrapporter. Testkonsulent 102 var arkitekt for databehandlingslagene i Spark, hvor beregning af risikonøgletal og kundesegmentering blev samlet i genanvendelige komponenter. Parallelt fastlagde vedkommende strukturen for den tværgående rapporteringsløsning i Power BI, herunder opdeling i certificerede datasæt og roller for publicering og kvalitetssikring. Samarbejdet foregik i en international organisation på både dansk og engelsk med løbende afstemning mellem økonomiafdelinger og centrale arkitekturfora. Ved projektets afslutning blev løsningen i Spark og Power BI overdraget med fuld arkitekturdokumentation og anvendes fortsat som koncernens faste grundlag for porteføljestyring.
+
+### Dataarkitekt hos dansk erhvervs- og investeringsbank (bank)
+I tre år fra efteråret 2018 til efteråret 2021 arbejdede Testkonsulent 102 som dataarkitekt med ansvar for at nytænke bankens datagrundlag for markeds- og kreditrisiko. Skærpede dokumentationskrav fra tilsynsmyndigheder stillede krav om fuld sporbarhed fra kilde til færdige nøgletal samt hurtigere gennemløbstid for natlige beregninger.
+
+Testkonsulent 102 designede en ny logisk og fysisk dataarkitektur, der kombinerede store datamængder i Spark med strukturerede forretningslag og datamodeller udformet i SQL. Vedkommende tegnede dataflows, definerede kontroller for datakvalitet ved hvert overgangspunkt og fastlagde principper for historisering af data, så banken til enhver tid kunne genskabe tidligere indberetninger. Arbejdet indebar tæt sparring med både kreditrisikospecialister og udviklingsteams, ligesom arkitekturbeslutninger blev dokumenteret og forsvaret i bankens tekniske godkendelsesudvalg. Resultatet blev en stabil og dokumenterbar platform i Spark og SQL, som halverede afviklingstiden for de natlige risikokørsler og skabte et klart grundlag for videre udbygning.
+
+### Arkitekt hos regionalt pengeinstitut (bank)
+Fra efteråret 2017 til efteråret 2018 fungerede Testkonsulent 102 som data- og forretningsarkitekt i et forberedende moderniseringsprojekt. Pengeinstituttet ønskede at rydde op i sine kunde- og engagementsdata og skabe en fælles arkitekturretning, inden nye rapporterings- og analyseløsninger blev sat i gang.
+
+I dette første år som arkitekt i banksektoren fastlagde Testkonsulent 102 begrebsmodeller for kerneområderne kunde, konto og udlån, designede overordnede principper for datagovernance og kortlagde samspillet mellem bankens eksisterende kernesystemer og fremtidige analyselag. Derudover udarbejdede vedkommende beslutningsoplæg til ledelsen om trinvis opbygning af en samlet dataplatform samt ansvarsfordeling mellem forretning og it. Leverancen skabte et fælles sprog i organisationen og dannede grundlag for pengeinstituttets efterfølgende investeringsplan.
+
+### Udvikler hos regionalt energiselskab (energi)
+Fra foråret 2016 til efteråret 2017 arbejdede Testkonsulent 102 som udvikler på selskabets platform til indsamling og behandling af timebaserede forbrugs- og målerdata. Energiselskabet stod over for stigende datamængder fra nye målere og havde brug for en mere driftssikker og fleksibel løsning.
+
+Her bestod hverdagen af direkte udviklingsarbejde, hvor Testkonsulent 102 programmerede, testede og vedligeholdt dataindtagstjenester og beregningskomponenter i AWS. Vedkommende skrev kode til validering af indkommende målinger, fejlrettede hændelser i produktion og deltog i opsætning af automatiske kontroller, så manglende målerdata blev opdaget hurtigt. Ved overdragelsen til det interne udviklingsteam kørte løsningen stabilt i AWS med markant færre manuelle genkørsler end tidligere.
+
+### Systemudvikler hos dansk forsynings- og energivirksomhed (energi)
+I det første halve år af karrieren fra efteråret 2015 til foråret 2016 var Testkonsulent 102 ansat som systemudvikler i en mindre udviklingsgruppe under forsyningsområdet. Virksomheden ønskede at samle interne driftsrapporter og kundevendte forbrugsoversigter på en ny teknisk platform i AWS.
+
+Testkonsulent 102 udviklede og vedligeholdt applikationskomponenter i AWS, skrev enhedstest og fejlrettede mindre fejl i tæt samarbejde med mere erfarne kolleger. Det praktiske udviklingsarbejde i energisektoren gav en solid teknisk ballast, som senere blev et vigtigt fundament for rollen som arkitekt.
+
+## Uddannelse, kurser og certificeringer
+
+Testkonsulent 102 har en kandidatgrad i datalogi fra et dansk universitet, afsluttet i 2015. Undervejs i karrieren er den praktiske erfaring suppleret med certificeringen TOGAF 9 Certified inden for enterprise- og løsningsarkitektur samt kurser i agil leverance, Scrum og datagovernance i finansielle virksomheder.
+
+## Praktiske oplysninger
+
+Sprogfærdigheder dækker dansk på modersmålsniveau og engelsk på forhandlings- og arbejdsniveau i både skrift og tale. Der foreligger ingen aktiv sikkerhedsgodkendelse.

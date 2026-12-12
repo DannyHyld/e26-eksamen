@@ -1,20 +1,146 @@
-Testkonsulent 136
-Mail: konsulent136@example.com | Tlf.: +45 00 00 01 36 | Testvej 136, 0000 Testby
+# Curriculum Vitae
 
-PROFIL
-Softwareudvikler med solid erfaring fra både banksektoren og den offentlige sektor. Testkonsulent 136 har gennem syv år kodet, vedligeholdt og fejlrettet forretningskritiske løsninger i tæt samarbejde med forretning og drift.
+**Navn:** Testkonsulent 136
+**Mail:** konsulent136@example.com
+**Telefon:** +45 00 00 01 36
+**Adresse:** Testvej 136, 0000 Testby
+**Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-BANKSEKTOREN (2021 TIL 2026, 5 ÅR SOM UDVIKLER)
-* Skrev, opdaterede og fejlrettede kerneprogrammer i COBOL i fem år (2021 til 2026) til konto- og betalingssystemer.
-* Udviklede og vedligeholdt batchkørsler og jobkontrol i JCL i fem år (2021 til 2026).
-* Programmerede og tilpassede onlinetransaktioner i CICS i fire år (siden 2022).
-* Kodede nye integrationstjenester og driftskomponenter i Azure i fire år (siden 2022) for at koble bankens kernesystemer sammen med nyere digitale kanaler.
-* Arbejdede det seneste år (2025 til 2026) med kodning, systemtilpasning og fejlfinding direkte på z/OS.
+---
 
-DEN OFFENTLIGE SEKTOR (2019 TIL 2021, 2 ÅR SOM UDVIKLER)
-* Ansat som udvikler i to år hos en offentlig myndighed, hvor Testkonsulent 136 programmerede tilpasninger, udtræk og fejlrettelser i ABAP til sags- og økonomistyring.
+## Personlig og faglig profil
 
-UDDANNELSE, METODER OG FORMALIA
-Kurser i Scrum, ITIL og agil leverance. Vant til at arbejde i tværfaglige produktteams.
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Jeg er en stabil og grundig systemudvikler med syv års samlet erfaring fordelt på fem år i banksektoren og to år i den offentlige sektor. Min styrke ligger i at kode, vedligeholde og fejlrette forretningskritiske programmer, hvor høj driftsstabilitet og præcis overholdelse af finansielle og lovgivningsmæssige krav er afgørende i hverdagen.
+
+I samarbejdet med forretning, produktejere og driftsteams arbejder jeg struktureret og direkte. Testkonsulent 136 er kendt for at stille de opklarende spørgsmål tidligt i et udviklingsforløb, så uklare forretningsregler bliver afdækket, før koden skrives og sættes i produktion. Når der opstår fejl i natkørsler eller travle produktionsperioder, bevarer jeg roen, skaber hurtigt overblik over fejlårsagen og dokumenterer løsningen tydeligt for både udviklere og driftsansvarlige.
+
+Jeg trives lige godt i mindre tværfaglige teams og i større leveranceorganisationer med mange afhængigheder mellem kernesystemer og nyere løsninger. For mig handler godt udviklingsarbejde om læsbar kode, grundig test før frigivelse og ordentlig overdragelse, så næste udvikler kan overtage opgaven uden gætterier.
+
+---
+
+## Teknisk kompetenceoversigt
+
+* **Banksektoren (5 år som udvikler):** COBOL (5 år), JCL (5 år), CICS (4 år), Azure (4 år) og z/OS (1 år).
+* **Offentlig sektor (2 år som udvikler):** ABAP (2 år).
+* **Arbejdsform:** Praktisk programmering, videreudvikling af eksisterende kernesystemer, fejlfinding i produktion, batchkørsler, enhedstest og teknisk dokumentation.
+* **Metoder:** Agil leverance, Scrum og ITIL-baseret fejl- og ændringshåndtering.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Større dansk detailbank (bank)
+**Periode:** December 2025 til december 2026 (1 år)
+**Rolle:** Senior systemudvikler
+**Teknologier:** COBOL, z/OS, CICS, JCL, Azure
+
+Banken stod midt i et flerårigt program, der skulle modernisere kernefunktioner inden for kontobogføring og kortbetalinger samt koble dem tættere sammen med nyere kundevendte løsninger. Mit fokus var at sikre sikker videreudvikling af kernemodulerne, mens nye digitale funktioner blev bygget sideløbende.
+
+* Udviklede og udvidede centrale forretningsprogrammer i COBOL til bogføring af straksbetalinger og rentekorrektioner.
+* Skrev, optimerede og fejlrettede driftskørsler og jobkæder i JCL for at reducere kørselstiden i bankens natvindue.
+* Programmerede og vedligeholdt online transaktionsprogrammer i CICS, som blev kaldt fra rådgiver- og kundesystemer.
+* Arbejdede dagligt i drifts- og udviklingsmiljøet på z/OS med fejlfinding, loganalyse, kompileringsforløb og frigivelseshåndtering.
+* Kodede integrationskomponenter og dataudveksling i Azure, så udvalgte kontobevægelser kunne stilles hurtigt til rådighed for bankens nyere kanaler.
+* Gennemførte systematisk kodetest sammen med forretningstestere og udarbejdede kørselsvejledninger til bankens vagtordning.
+
+**Resultat og overdragelse:** De nye bogføringsrutiner gik i drift uden kritiske fejl, og natkørslens samlede varighed faldt med over tyve procent. Kildekode, testcases og driftsnotater blev overdraget fuldt gennemgået til bankens faste udviklingsteam.
+
+---
+
+### Nordisk finanskoncern (bank)
+**Periode:** December 2024 til november 2025 (1 år)
+**Rolle:** Systemudvikler
+**Teknologier:** COBOL, CICS, JCL, Azure
+
+Koncernen ønskede at ensrette afregnings- og rapporteringsrutiner på tværs af sine danske og øvrige nordiske detailporteføljer. Opgaven krævede tæt koordination med både danske og engelsktalende kolleger samt løbende afklaring af nationale særregler.
+
+* Programmerede nye beregningsmoduler i COBOL til håndtering af gebyrstrukturer og myndighedsrapportering.
+* Vedligeholdt og tilpassede eksisterende transaktionsprogrammer i CICS, så kundeopslag og afregningsstatus blev vist ensartet på tværs af enheder.
+* Skrev og opdaterede JCL-jobs til periodiske måneds- og kvartalsafslutninger samt kontroludtræk til økonomiafdelingen.
+* Udviklede understøttende komponenter i Azure til indsamling og videresendelse af afregningsfiler mellem koncernens systemer.
+* Fejlrettede fejlbehæftede transaktioner i test- og produktionsmiljøer samt deltog i ugentlige kodegennemgange i teamet.
+
+**Resultat og overdragelse:** Afregningsprocessen blev samlet på en fælles kodebase for de omfattede porteføljer, hvilket mindskede manuelt efterarbejde ved månedsskifte mærkbart. Løsningen blev dokumenteret på både dansk og engelsk og overdraget til intern forvaltning.
+
+---
+
+### Dansk realkredit- og bankinstitut (bank)
+**Periode:** December 2023 til november 2024 (1 år)
+**Rolle:** Udvikler
+**Teknologier:** COBOL, CICS, JCL, Azure
+
+Instituttet skulle opdatere sine låne- og renteberegningsmoduler som følge af nye produktvarianter og skærpede krav til sporbarhed over for både kunder og tilsyn. Teamet arbejdede agilt i to-ugers iterationer tæt på produktansvarlige og forretningsanalytikere.
+
+* Skrev nye programmoduler og tilpassede eksisterende logik i COBOL for amortisering, rentetilpasning og omlægningsberegninger.
+* Udviklede og fejlrettede interaktive rådgivertransaktioner i CICS, så nye beregningsparametre kunne anvendes direkte i kundemøder.
+* Vedligeholdt batchkæder i JCL til daglig opdatering af lånesaldi, rykkerkørsler og arkivering af beregningsgrundlag.
+* Kodede komponenter i Azure til håndtering af dokumentgenerering og videregivelse af låneoversigter til kundeportalen.
+* Skrev tekniske ændringsbeskrivelser og gennemførte fejlrettelser baseret på fund fra brugeraccepttesten.
+
+**Resultat og overdragelse:** De opdaterede låneprodukter blev lanceret til den aftalte termin uden nedetid. Testkonsulent 136 gennemførte desuden en række gennemgangssessioner, så nye fastansatte udviklere hurtigt kunne overtage den løbende vedligeholdelse.
+
+---
+
+### Regional erhvervsbank (bank)
+**Periode:** December 2022 til november 2023 (1 år)
+**Rolle:** Udvikler
+**Teknologier:** COBOL, CICS, JCL, Azure
+
+Erhvervsbanken havde behov for at udbygge sin kreditbehandling og forbedre kvaliteten af data til risikostyring og erhvervsrådgivere. Samtidig ønskede banken at opbygge sine første driftsnære koblinger mod Azure til nyere rapporteringsbehov.
+
+* Udviklede og tilrettede COBOL-programmer til opgørelse af erhvervskreditter, sikkerheder og trækningsrettigheder.
+* Programmerede udvidelser i CICS for hurtigere opslag i kundeforhold og kreditrammer.
+* Skrev nye JCL-kørsler til daglig klargøring og kontrol af dataleverancer til kreditafdelingen.
+* Implementerede kode i Azure til modtagelse, validering og videreformidling af kreditdata fra bankens kernesystemer.
+* Fejlrettede historiske uoverensstemmelser i eksisterende batchprogrammer og reducerede antallet af manuelle driftsafbrydelser.
+
+**Resultat og overdragelse:** Kreditafdelingen fik mere retvisende daglige opgørelser og færre manuelle rettelser. Alle programmer og kørselsplaner blev overleveret til bankens drift- og udviklingsafdeling med opdaterede driftsmanualer.
+
+---
+
+### Landsdækkende pengeinstitut (bank)
+**Periode:** December 2021 til november 2022 (1 år)
+**Rolle:** Udvikler
+**Teknologier:** COBOL, JCL
+
+Her trådte jeg ind i et vedligeholdelses- og moderniseringsteam med ansvar for stamdata, kunderegistre og natlige kontrolkørsler. En stor del af opgaven bestod i at nedbringe teknisk gæld og gøre eksisterende programmer lettere at fejlsøge og videreudvikle.
+
+* Vedligeholdt og refaktorerede forretningskritiske COBOL-programmer inden for kundestamdata og adresse- og ejerskabsregistrering.
+* Skrev og opryddede i JCL-jobs for at fjerne forældede kørselstrin og sikre klarere fejlhåndtering ved afbrudte jobs.
+* Fejlrettede indmeldte sager fra brugerorganisationen og sikrede overholdelse af aftalte svartider.
+* Udarbejdede strukturerede testdata og gennemførte regressionstest før hver månedlig produktionssætning.
+
+**Resultat og overdragelse:** Antallet af fejl i natkørslerne faldt markant i løbet af året, og teamet fik en mere overskuelig programportefølje at bygge videre på.
+
+---
+
+### Statslig styrelse (offentlig sektor)
+**Periode:** December 2019 til november 2021 (2 år)
+**Rolle:** Systemudvikler (ABAP)
+**Teknologier:** ABAP
+
+Efter endt uddannelse arbejdede jeg i to år som udvikler i en statslig styrelse, der forvaltede tilskudsordninger og borger- og virksomhedssager i et stort ABAP-baseret forretningssystem. Arbejdet foregik i tæt dialog med sagsbehandlere, jurister og øvrige udviklere.
+
+* Udviklede nye forretningsfunktioner, udtræk og tilpasninger i ABAP til understøttelse af ændrede bekendtgørelser og tilskudsregler.
+* Programmerede valideringsregler og automatiske kontroltrin i ABAP, som mindskede fejlindtastninger i sagsbehandlingen.
+* Vedligeholdt eksisterende programmer, skærmbilleder og udbetalingsrutiner samt fejlrettede sager indmeldt fra driften.
+* Deltog i afklaring af lovkrav med forretningsrepræsentanter og omsatte kravene til testbar kode og teknisk dokumentation.
+* Understøttede kvartalsvise opdateringer af systemet med fejlfinding og verifikation i testmiljøer.
+
+**Resultat og overdragelse:** Styrelsen fik leveret lovpligtige systemændringer til tiden ved samtlige regelændringer i perioden. Ved min afslutning blev al kode og dokumentation overdraget til de interne udviklere gennem fælles gennemgange.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Professionsbachelor i softwareudvikling**, 2016 til 2019.
+* **Scrum Master**, 2023.
+* **ITIL Foundation**, 2021.
+* **Kursus i agil leverance i regulerede organisationer**, 2022.
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål, sikker i både mundtlig og skriftlig formidling.
+* **Engelsk:** Flydende i skrift og tale, rutineret i nordisk og internationalt projektsamarbejde.
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt.

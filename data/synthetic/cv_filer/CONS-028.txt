@@ -1,20 +1,163 @@
+CURRICULUM VITAE
+
 Testkonsulent 028
-Mail: konsulent028@example.com
+Senior projektleder i banksektoren
+E-mail: konsulent028@example.com
 Telefon: +45 00 00 00 28
 Adresse: Testvej 28, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk i skrift og tale (modersmål)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-LEDELSESRESUMÉ
-Testkonsulent 028 har 12 års erfaring som it-projektleder i banksektoren fra 2014 til 2026. Rollen har omfattet både klassisk programstyring og agil leveranceledelse, hvor hovedansvaret har været at styre tidsplaner, økonomiske rammer, risici og leverandørsamarbejde sikkert i mål.
+LEDELSESPROFIL
 
-UDVALGTE PROJEKTER I BANKSEKTOREN
-Modernisering af kernebank (fem år)
-Ledte flere sammenhængende projekter omkring bankens COBOL-baserede betalingssystemer. Testkonsulent 028 havde budgetansvar, koordinerede udviklings- og testteams og rapporterede fremdrift til direktion og styregruppe. Arbejdet omfattede udelukkende projektledelse, bemanding og risikostyring.
+Jeg har tolv års samlet erfaring som projektleder i den danske og nordiske banksektor. Gennem årene har jeg stået i spidsen for både store forretningsdrevne forandringsprojekter, bankfusioner, compliance-forløb og teknisk tunge moderniseringsprojekter tæt på bankernes kerneplatforme. Min rolle er at skabe ro, retning og forudsigelighed, så komplekse initiativer leveres til aftalt tid, kvalitet og budget.
 
-Drifts- og platformsløft (fire år)
-Var ansvarlig for planlægning og gennemførelse af opgraderingsforløb på bankens z/OS-platform. Styrede milepæle, overgangsplaner og nødprocedurer i tæt samarbejde med interne driftsafdelinger og eksterne leverandører.
+I hverdagen arbejder jeg struktureret og nærværende. Jeg tror på tydelige aftaler, ærlig statusrapportering og en pragmatisk tilgang til styring, hvor processer støtter arbejdet i stedet for at bremse det. Når afhængigheder krydser på tværs af forretning, it-drift, leverandører og myndighedskrav, sørger Testkonsulent 028 for, at ansvar og beslutningsveje står klart for alle. Jeg er vant til at sidde i styregrupper med bankdirektører og områdedirektører, samtidig med at jeg har tæt daglig dialog med tekniske specialister, testledere og forretningsrepræsentanter. Under pres holder jeg fokus på de kritiske stier, får risici eskaleret i tide og hjælper teamet med at træffe svære prioriteringer uden unødig støj.
 
-Transaktionsprojekt i erhvervsbank (to år)
-Koordinerede et forretningskritisk leveranceforløb omkring bankens CICS-miljø, hvor fokus var på leverancesikkerhed, interessenthåndtering og godkendelse hos forretningen før idriftsættelse.
+NØGLETAL OG KOMPETENCEOMRÅDER
 
-METODER, SPROG OG SIKKERHEDSGODKENDELSE
-Certificeret i PRINCE2 og SAFe samt solid erfaring med Scrum og ITIL. Arbejdssprog er dansk. Konsulenten er sikkerhedsgodkendt.
+Erfaring som projektleder i banksektoren: 12 år (december 2014 til december 2026)
+
+Teknologisk erfaring i ledelsesrollen
+COBOL: 5 år
+z/OS: 4 år
+CICS: 2 år
+
+Projektledelsesdiscipliner
+Program- og projektledelse, budget- og økonomistyring, leverandørstyring, styregrupperapportering, risiko- og afhængighedsstyring, test- og udrulningskoordinering, forretningsforankring, myndigheds- og revisionsparathed.
+
+PROJEKTHISTORIK
+
+1. Større dansk detailbank (Bank)
+Periode: Januar 2025 til december 2026 (2 år)
+Rolle: Senior projektleder
+
+Baggrund
+Banken igangsatte et toårigt stabiliserings- og moderniseringsprogram for sin centrale betalings- og kortafvikling med henblik på højere tilgængelighed, færre driftsforstyrrelser i spidsbelastning og skarpere beredskab over for driftsafbrydelser.
+
+Ledelse i hverdagen
+- Ledte projektorganisationen på tværs af tre leveranceteams, driftsenhed og eksterne underleverandører med fuldt budget- og fremdriftsansvar.
+- Styrede planlægning og gennemførelse af omfattende opgraderinger og transaktionsoptimeringer på bankens platform bygget på z/OS og CICS.
+- Koordinerede testvinduer, generalprøver og nødberedskabsøvelser med forretningsområderne, så produktionssætninger foregik uden påvirkning af bankens kunder.
+- Udarbejdede månedlige beslutningsoplæg, økonomiopfølgning og risikovurderinger til bankens styregruppe og driftsledelse.
+- Sikrede formel revisions- og compliance-godkendelse af ændringsprocedurer før hver større idriftsættelse.
+- Løste flaskehalse mellem interne arkitekter, udviklere og driftsansvarlige gennem ugentlige afklaringsmøder med klare handlingspunkter.
+
+Resultat og overdragelse
+Programmet leverede samtlige planlagte milepæle inden for det godkendte budget. Antallet af driftsforstyrrelser i betalingsafviklingen faldt markant i løbet af 2026, og hele driftsmodellen blev overdraget til linjeorganisationen med dokumenterede opfølgningsrutiner.
+Teknologisk kontekst: CICS, z/OS.
+
+2. Nordisk finanskoncern (Bank)
+Periode: Januar 2023 til december 2024 (2 år)
+Rolle: Projektleder
+
+Baggrund
+Finanskoncernen stod over for et omfattende oprydnings- og opgraderingsprojekt på sine centrale kernebankløsninger for at nedbringe teknisk gæld og forberede platformen på kommende års reguleringskrav.
+
+Ledelse i hverdagen
+- Var ansvarlig for den overordnede projektplan, ressourceallokering og økonomistyring på et toårigt teknisk moderniseringsspor.
+- Ledte samarbejdet mellem tekniske specialister, forretningsanalytikere og driftsafdeling omkring gennemgang og omlægning af kernekomponenter i COBOL på z/OS.
+- Koordinerede nedlukning af forældede kørselsforløb og sikrede, at samtlige downstream-modtagere i regnskab og risikostyring blev inddraget i god tid.
+- Styrede leverandørkontrakter, milepælsgodkendelser og ændringsanmodninger, så omfanget forblev under kontrol.
+- Faciliterede ugentlige statusmøder og håndterede risici omkring knappe nøgleressourcer ved at planlægge videndeling og parløb i projektet.
+
+Resultat og overdragelse
+Koncernen gennemførte opgraderingen til tiden og fik saneret en betydelig del af de ældre afviklingsforløb uden kritiske fejl i produktion. Overdragelsen omfattede opdaterede driftsaftaler og klar ansvarsfordeling i forvaltningen.
+Teknologisk kontekst: z/OS, COBOL.
+
+3. Landsdækkende pengeinstitut og bankkoncern (Bank)
+Periode: Januar 2020 til december 2022 (3 år)
+Rolle: Projektleder
+
+Baggrund
+Nye lovkrav til renteberegning, gebyrgennemsigtighed og myndighedsindberetning krævede omfattende tilpasninger i bankens centrale kontosystemer over en treårig periode med ufravigelige lovdatoer.
+
+Ledelse i hverdagen
+- Ledte projektet fra kravspecificering til fuld idriftsættelse og efterkontrol med samlet budgetansvar på tværs af it og forretning.
+- Koordinerede udviklings- og testindsatsen for tilpasninger i bankens forretningslogik i COBOL samt afstemning mod jurister og compliance-eksperter.
+- Styrede planlægning af flere parallelle udgivelser hen over årsskifter, hvor fejl i indberetninger ville medføre direkte myndighedspåbud.
+- Etablerede faste kontrolpunkter for forretningsgodkendelse, stikprøvekontrol og parallelkørsel før endelig overgang til drift.
+- Rapporterede løbende fremdrift, afvigelser og handleplaner til koncernens programledelse og interne revision.
+
+Resultat og overdragelse
+Alle lovpligtige leverancer blev sat i drift før fristerne med godkendte revisionsspor og uden påbud. Erfaringerne fra projektets kontrolmodel blev efterfølgende indarbejdet i bankens faste projektstandard.
+Teknologisk kontekst: COBOL.
+
+4. Dansk erhvervsbank (Bank)
+Periode: Juni 2018 til december 2019 (1,5 år)
+Rolle: Projektleder
+
+Baggrund
+Efter opkøb af en mindre erhvervsportefølje skulle banken sammenlægge forretningsgange, kundeoverførsler og rådgiverprocesser, så erhvervskunderne oplevede en samlet og professionel overgang.
+
+Ledelse i hverdagen
+- Ledte forretnings- og implementeringssporet for kundeoverførsel på tværs af kredit, erhvervsrådgivning, kundeservice og juridisk afdeling.
+- Styrede detaljerede drejebøger for overflytningsweekender med tydelig rollefordeling og klare go/no-go-kriterier.
+- Koordinerede kundekommunikation, undervisning af rådgivere og opbygning af midlertidig beredskabsenhed efter overgangen.
+- Havde ansvar for opfølgning på aftalte forretningsgevinster, fejlhåndtering efter idriftsættelse og styregrupperapportering.
+
+Resultat og overdragelse
+Overflytningen af samtlige erhvervskunder forløb efter planen med høj kundetilfredshed og minimal belastning på kundeservice. Ansvaret for løbende opfølgning blev overdraget til erhvervsdirektøren og de regionale afdelingsledere.
+
+5. Regional sparekasse og bankkoncern (Bank)
+Periode: December 2016 til maj 2018 (1,5 år)
+Rolle: Projektleder
+
+Baggrund
+Sparekassen ønskede at ensarte kreditbevillingsprocesser, dokumentationskrav og interne kontroller på tværs af alle filialer for at reducere sagsbehandlingstid og styrke kvaliteten i kreditsager.
+
+Ledelse i hverdagen
+- Var ansvarlig for projektets tidsplan, leverancer og forankring i både privat- og erhvervsafdelingerne.
+- Faciliterede workshops med kreditchefer, rådgivere og compliance for at kortlægge flaskehalse og fastlægge nye arbejdsgange.
+- Koordinerede pilotafprøvning i fire udvalgte filialer og samlede feedback til justering inden fuld udrulning.
+- Ledte undervisnings- og implementeringsforløb for mere end to hundrede medarbejdere og fulgte op på målopfyldelse efter udrulning.
+
+Resultat og overdragelse
+Sagsbehandlingstiden på standardiserede kreditsager blev reduceret, og interne kvalitetskontroller viste markant færre mangler i dokumentationen.
+
+6. Dansk realkredit- og bankkoncern (Bank)
+Periode: Januar 2016 til november 2016 (11 måneder)
+Rolle: Projektleder
+
+Baggrund
+Koncernen gennemførte et skifte af ekstern samarbejdspartner inden for kundeserviceunderstøttelse og intern sagsbehandling og havde behov for stram styring af overgangsperioden.
+
+Ledelse i hverdagen
+- Styrede overgangsplanen mellem afgående og ny leverandør med fokus på servicemål, videnoverførsel og sikker håndtering af kundeforespørgsler.
+- Koordinerede kontraktlige milepæle med indkøb og jura samt afholdt ugentlige opfølgningsmøder med begge parter.
+- Sikrede klare eskalationsveje og beredskabsplaner for den første måned efter skiftet.
+
+Resultat og overdragelse
+Leverandørskiftet blev gennemført til den aftalte dato uden tab af serviceniveau, og den løbende leverandørstyring blev overdraget til koncernens driftsledelse.
+
+7. Mindre dansk specialbank (Bank)
+Periode: December 2014 til december 2015 (1 år)
+Rolle: Projektleder
+
+Baggrund
+Specialbanken oplevede kraftig kundetilgang og havde behov for en mere ensartet projektmodel samt nye procedurer for kundeoprettelse og intern dokumenthåndtering.
+
+Ledelse i hverdagen
+- Ledte etableringen af bankens fælles projekt- og prioriteringsmodel i tæt samarbejde med direktionen.
+- Koordinerede udrulningen af nye arbejdsgange for kundeoprettelse, hvor kontroltrin og ansvar blev tydeliggjort.
+- Fulgte op på tidsplaner, budgetter og risici på tværs af tre mindre delprojekter og sikrede månedlig afrapportering til ledelsen.
+
+Resultat og overdragelse
+Testkonsulent 028 afleverede en enkel og brugbar projektmodel, som gav direktionen et samlet porteføljeoverblik og forkortede gennemløbstiden ved kundeoprettelse.
+
+UDDANNELSE OG CERTIFICERINGER
+
+2011 til 2014: Cand.merc. i organisation og ledelse, dansk universitet
+2008 til 2011: HA almen erhvervsøkonomi
+
+Certificeringer
+PRINCE2 Practitioner (fornyet 2024)
+IPMA niveau B certificering i projektledelse (2021)
+SAFe certificeret i agil program- og porteføljestyring (2020)
+ITIL Foundation (2017)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+Sprog: Dansk, flydende i skrift og tale.
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

@@ -1,15 +1,138 @@
-Testkonsulent 056
-Mail: konsulent056@example.com
-Telefon: +45 00 00 00 56
-Adresse: Testvej 56, 0000 Testby
+# CV: Testkonsulent 056
 
-Introduktion
-Testkonsulent 056 har siden 2019 arbejdet syv år som systemarkitekt i den offentlige sektor. Opgaven er at skabe overblik, fastlægge bæredygtige arkitekturbeslutninger og rådgive offentlige myndigheder om videreudvikling af forretningskritiske kernesystemer.
+**Navn:** Testkonsulent 056
+**E-mail:** konsulent056@example.com
+**Telefon:** +45 00 00 00 56
+**Adresse:** Testvej 56, 0000 Testby
+**Sprog:** Dansk (modersmål, flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse til klassificerede offentlige opgaver
 
-Tre centrale ansvarsområder
-1. Transaktionsarkitektur i CICS: Seks års erfaring (2020 til 2026) med at designe stabile transaktionsforløb i CICS, fastlægge snitflader mellem myndigheders systemer og gennemgå tekniske løsningsforslag fra eksterne leverandører.
-2. Kørsels- og afviklingsdesign i JCL: Fem års erfaring (2021 til 2026) med at tegne sammenhængende strukturer og afhængighedsplaner for natlige og periodiske kørsler i JCL, så driftsafviklingen overholder faste tidsfrister.
-3. Løsningsdesign omkring COBOL: Fire års erfaring (2019 til 2023) som arkitekt for modernisering og opdeling af eksisterende offentlige fagsystemer bygget på COBOL, herunder dokumentation af forretningsregler og overdragelse til udviklingsteams.
+---
 
-Formelle forhold
-Testkonsulent 056 arbejder struktureret efter TOGAF og ITIL og er vant til tæt samarbejde med styregrupper, forretningseksperter og driftsansvarlige. Har gennemført kurser i løsningsarkitektur og offentlig it-styring. Sprog: Dansk i skrift og tale. Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+## Personlig og faglig profil
+
+Jeg har i syv år arbejdet som it- og løsningsarkitekt på forretningskritiske systemer i den offentlige sektor. Min styrke ligger i at skabe klarhed og struktur i store, langlivede kerneplatforme, hvor driftssikkerhed, lovmedholdelighed og sporbarhed vejer tungere end kortsigtede genveje. Jeg arbejder metodisk og tålmodigt med at afdække sammenhænge mellem lovgivning, sagsgange og de bagvedliggende tekniske komponenter, før der træffes beslutninger om ændringer.
+
+I det daglige samarbejde lægger jeg vægt på at gøre arkitekturbeslutninger forståelige for både styregrupper, forretningsejere og de udviklingsteams, der skal bygge og drifte løsningerne. Når tidsplaner presses op mod nye lovkrav eller årsskiftekørsler, bevarer jeg overblikket ved at skære komplekse problemstillinger op i overskuelige beslutningspunkter med tydelige konsekvenser for risiko, økonomi og drift. Kolleger beskriver Testkonsulent 056 som rolig, grundig og tydelig i både mundtlig dialog og skriftlig arkitekturdokumentation.
+
+Gennem mine seneste seks år har jeg haft særligt fokus på arkitektur omkring CICS, fem år med design af batch- og afviklingsstrukturer i JCL samt fire år med strukturering og modulopdeling af forretningslogik i COBOL. Jeg trives bedst i tæt samspil med offentlige styrelser og fællesoffentlige driftsmiljøer, hvor høj oppetid og lang levetid er en forudsætning.
+
+---
+
+## Kernekompetencer og metoder
+
+* **Roller og erfaring:** Syv års samlet erfaring som it-arkitekt, løsningsarkitekt og domænearkitekt udelukkende i den offentlige sektor (fra slutningen af 2019 til december 2026).
+* **Teknologisk arkitekturfokus:** CICS (6 år), JCL (5 år) og COBOL (4 år).
+* **Arkitekturdiscipliner:** Målarkitektur, overgangsarkitektur, domæneopdeling, transaktions- og kapacitetsdesign, fejlhåndtering i batchkæder, snitfladekontrakter samt dokumentation til arkitekturråd og revision.
+* **Metoder og rammeværk:** TOGAF, ITIL, agil leverance, SAFe og struktureret krav- og interessentstyring.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Løsningsarkitekt, statslig skatte- og inddrivelsesmyndighed (offentlig sektor)
+**Periode:** Foråret 2025 til december 2026
+
+**Forretningsmæssig baggrund:** Myndigheden stod over for omfattende lovændringer i opkrævnings- og inddrivelsesreglerne, som krævede en mere fleksibel opdeling mellem borgerrettede onlineforespørgsler og tunge natlige beregninger uden at sætte den eksisterende driftssikkerhed over styr.
+
+**Arkitekturopgaver:**
+* Designede den overordnede løsningsarkitektur for en ny opkrævningsmotor og fastlagde tydelige ansvarsgrænser mellem online-tjenester og batchafvikling.
+* Var arkitekt for omlægning af centrale transaktionsstrømme i CICS, så svartider forblev stabile under spidsbelastninger ved fristdage.
+* Tegnede løsningen for opdeling af ældre, sammensatte COBOL-programmer i mindre og mere vedligeholdelsesvenlige forretningsmoduler.
+* Fastlagde ensartede principper for afhængighedsstyring, genstartbarhed og afstemning i de natlige køreplaner bygget på JCL.
+* Udarbejdede beslutningsoplæg til myndighedens arkitekturråd og gennemførte løbende designgennemgange med udviklere og driftsansvarlige.
+* Beskrev overgangsarkitekturen, så nye regler kunne sættes i drift i etaper uden afbrydelse af løbende indbetalinger.
+
+**Resultater og overdragelse:** Målarkitekturen blev godkendt uden anmærkninger i arkitekturrådet, og de første to etaper blev sat i stabil produktion med markant færre driftsforstyrrelser ved månedsskifte. Al dokumentation blev overdraget til myndighedens faste arkitekturteam.
+**Anvendte teknologier:** CICS, JCL, COBOL.
+
+---
+
+### Domæne- og løsningsarkitekt, offentlig udbetalings- og ydelsesmyndighed (offentlig sektor)
+**Periode:** 2023 til foråret 2025
+
+**Forretningsmæssig baggrund:** En landsdækkende offentlig myndighed skulle konsolidere flere beslægtede ydelsesordninger på en fælles teknisk kerne for at nedbringe driftsomkostninger og reducere tiden fra politisk vedtagelse til udbetaling.
+
+**Arkitekturopgaver:**
+* Fastlagde domænegrænser og fælles begrebsmodel på tværs af fire forskellige ydelsesområder i tæt dialog med jurister og sagsbehandlere.
+* Designede transaktionsmønstre og fejlhåndtering i CICS for at sikre entydig status på borgerhenvendelser og udbetalingsanmodninger.
+* Tegnede strukturen for genanvendelige beregningskomponenter i COBOL, så fælles lovregler kun skulle vedligeholdes ét sted.
+* Var arkitekt for en samlet batcharkitektur i JCL med klare kontrolpunkter til revisionsspor og økonomisk afstemning.
+* Vurderede tekniske risici ved datamigrering og opstillede krav til parallelkørsel før endelig udfasning af ældre delsystemer.
+
+**Resultater og overdragelse:** Konsolideringen reducerede antallet af dublerede beregningsforløb og gav sagsbehandlerne en ensartet gennemløbstid ved store udbetalingsrunder. Løsningen blev formelt overdraget til intern forvaltning med opdaterede arkitekturtegninger og driftsprincipper.
+**Anvendte teknologier:** CICS, JCL, COBOL.
+
+---
+
+### IT-arkitekt, kommunalt it-fællesskab (offentlig sektor)
+**Periode:** 2022 til 2023
+
+**Forretningsmæssig baggrund:** Et tværkommunalt it-fællesskab havde behov for at standardisere udvekslingen af borger- og ydelsesoplysninger mellem kommunale sagsgange og centrale offentlige registre.
+
+**Arkitekturopgaver:**
+* Tegnede løsningen for en fælles integrations- og udvekslingsmodel, som samlede hidtidige enkeltløsninger under faste standarder.
+* Designede opkalds- og sikkerhedsmønstre for synkrone opslag gennem CICS med fokus på lav fejlrate og forudsigelig belastning.
+* Fastlagde standardiserede skabeloner til natlig filoverførsel, fejlsporing og kontrolrapporter i JCL.
+* Var arkitekt for indkapsling af eksisterende forretningslogik i COBOL, så nye kommunale forløb kunne genbruge gennemprøvede beregningsregler.
+* Faciliterede arbejdsgruppemøder mellem repræsentanter fra medlemskommunerne og omsatte forretningskrav til godkendte arkitekturbeskrivelser.
+
+**Resultater og overdragelse:** Fællesskabet fik en fælles referencearkitektur, som halverede opstartstiden ved tilkobling af nye kommunale opgaver. I forbindelse med overdragelsen afholdt Testkonsulent 056 gennemgange for både interne arkitekter og leverandørernes lead-udviklere.
+**Anvendte teknologier:** CICS, JCL, COBOL.
+
+---
+
+### Løsningsarkitekt, statslig transport- og registerstyrelse (offentlig sektor)
+**Periode:** 2021 til 2022
+
+**Forretningsmæssig baggrund:** Stigende henvendelser fra borgere og eksterne aktører skabte flaskehalse i et nationalt register for tilladelser og registreringer, og styrelsen ønskede en langsigtet arkitekturplan for stabilitet og kapacitet.
+
+**Arkitekturopgaver:**
+* Analyserede belastningsmønstre i kerneplatformen og designede en ny opdeling af kritiske onlinetransaktioner i CICS.
+* Fastlagde en struktur for genstartbare og uafhængige batchkæder i JCL, så fejl i én delkørsel ikke blokerede nattens øvrige opdateringer.
+* Tegnede grænsefladekontrakter mellem styrelsens kernefunktioner og eksterne myndighedsmodtagere.
+* Udarbejdede arkitekturkrav til overvågning, hændelseshåndtering og nødberedskab i samarbejde med driftsleverandøren.
+
+**Resultater og overdragelse:** Kapacitetsproblemerne ved spidsbelastning blev afhjulpet, og batchvinduet om natten fik en markant større sikkerhedsmargin. Anbefalinger og målbillede blev indarbejdet i styrelsens flerårige systemplan.
+**Anvendte teknologier:** CICS, JCL.
+
+---
+
+### Teknisk arkitekt, regional offentlig forvaltning (offentlig sektor)
+**Periode:** 2020 til 2021
+
+**Forretningsmæssig baggrund:** En regional forvaltningsenhed skulle styrke stabiliteten og adgangskontrollen på en central borgerserviceplatform med mange samtidige sagsbehandlere.
+
+**Arkitekturopgaver:**
+* Var arkitekt for ny transaktionsopdeling og fejlisolering i CICS for at hindre, at fejl i enkeltfunktioner påvirkede øvrige brugergrupper.
+* Designede retningslinjer for logging, sporbarhed og adgangsbegrænsning i overensstemmelse med interne revisionskrav.
+* Fastlagde krav til belastningstest og dokumentation før godkendelse af større systemændringer.
+* Rådgav projektledelsen om tekniske afhængigheder og rækkefølge i udrulningsplanen.
+
+**Resultater og overdragelse:** Antallet af driftsafbrydelser faldt mærkbart efter indførelsen af de nye designprincipper, og forvaltningen fik en ensartet model for godkendelse af fremtidige ændringer.
+**Anvendte teknologier:** CICS.
+
+---
+
+### Forretnings- og juniorarkitekt, statslig tilsynsmyndighed (offentlig sektor)
+**Periode:** Slutningen af 2019 til efteråret 2020
+
+**Forretningsmæssig baggrund:** Myndigheden stod foran en større omlægning af manuelle tilsyns- og kontrolgange og manglede et sammenhængende arkitekturgrundlag før udbud og teknisk gennemførelse.
+
+**Arkitekturopgaver:**
+* Kortlagde eksisterende arbejdsgange, datastrømme og lovbestemte frister i tæt samarbejde med myndighedens sagsbehandlere.
+* Tegnede målbilledet for fremtidige transaktions- og afstemningsforløb som grundlag for den senere tekniske realisering.
+* Fastlagde krav til dokumentation, sporbarhed og arkivering på tværs af tilsynsområderne.
+* Udarbejdede arkitekturafsnit til kravspecifikation og deltog i vurdering af løsningsforslag.
+
+**Resultater og overdragelse:** Myndigheden fik et gennemarbejdet arkitektur- og beslutningsgrundlag, der sikrede en klar linje fra forretningsbehov til efterfølgende implementering.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Cand.scient. i datalogi og systemudvikling** (dansk universitet, afsluttet 2019)
+* **TOGAF Certified Enterprise Architect** (certificeret 2022)
+* **ITIL 4 Foundation** (certificeret 2021)
+* **SAFe for Architects** (gennemført 2023)
+* **Kursus i offentlig it-arkitektur, kravstyring og revisionssikker dokumentation** (2020)

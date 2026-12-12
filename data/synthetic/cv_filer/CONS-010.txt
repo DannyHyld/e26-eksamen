@@ -1,21 +1,100 @@
-Testkonsulent 010
-konsulent010@example.com | +45 00 00 00 10 | Testvej 10, 0000 Testby
+CURRICULUM VITAE: TESTKONSULENT 010
+Senior cloud-ingeniør | Detailhandel | 16 års erfaring
+E-mail: konsulent010@example.com | Telefon: +45 00 00 00 10 | Adresse: Testvej 10, 0000 Testby
+Sprog: Dansk og engelsk | Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
 
-Kompetenceoversigt
-* Rolle: Cloudingeniør i detailbranchen, 16 år (2010 til 2026)
-* Azure: 16 år
-* AWS: 13 år
-* Kubernetes: 13 år
-* Arbejdsform: Scrum, agil leverance og ITIL
-* Sprog: Dansk og engelsk
-* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
+FAGLIG PROFIL OG ARBEJDSFORM
+Testkonsulent 010 er en erfaren og praktisk orienteret cloud-ingeniør med 16 års sammenhængende erfaring i detailbranchen. Arbejdet har gennem hele karrieren haft tyngdepunkt i selv at udvikle, skrive, programmere, vedligeholde og fejlrette skybaserede platforme og driftskritiske løsninger i Azure, AWS og Kubernetes.
 
-Sammenhængende erfaring fra detailhandlen
-Testkonsulent 010 har gennem seksten år arbejdet praktisk med drift, udvikling og automatisering af skyplatforme for store aktører i detailsektoren. Helt fra 2010 til 2026 udviklede, programmerede og vedligeholdt konsulenten driftsmiljøer og skalerbare tjenester i Azure til både e-handel, lagerstyring og kasseintegrationer.
+Detailhandel stiller kontante krav til stabilitet, svartider og omkostningsstyring, især under store salgsdage, sæsonskift og lanceringer. Konsulenten trives bedst tæt på produktionskoden og samarbejder direkte med produktteams, butiksdrift og forretningsansvarlige om at få nye funktioner sikkert i drift. Kommunikationen er ligefrem og konkret på både dansk og engelsk, både i daglige udviklingsteams og i samarbejdet med internationale leverandører og nordiske kolleger. I hverdagen tager konsulenten ejerskab for automatisering, systematisk fejlfinding og løbende forbedring af eksisterende platformskode, så løsningerne forbliver enkle at drifte.
 
-Fra 2013 til 2026, altså i tretten år, skrev og fejlrettede Testkonsulent 010 produktionsløsninger i AWS for at understøtte høj belastning under kampagner og sæsonudsving. I samme trettenårige periode udviklede og vedligeholdt konsulenten driftsklare klynger og udrulningsrutiner i Kubernetes, hvor stabilitet under spidsbelastning og hurtig fejlretning var afgørende for forretningen.
+KOMPETENCEOVERSIGT
+* Primær rolle: Cloud-ingeniør / cloud-udvikler (16 år, december 2010 til december 2026)
+* Branche: Detailhandel (dagligvarekoncerner, boligkæder, elektronikdetail, byggemarkeder, sport og stormagasiner)
+* Arbejdsform: Udvikling, programmering, opsætning i kode, vedligeholdelse og fejlretning
+* Azure: 16 år (december 2010 til december 2026)
+* AWS: 13 år (december 2013 til december 2026)
+* Kubernetes: 13 år (december 2013 til december 2026)
+* Metodecertificeringer: Scrum, SAFe, ITIL
 
-Arbejdet har hele vejen igennem fundet sted i tværfaglige leveranceteams sammen med produktledere, testere og forretningsansvarlige. Ud over den praktiske udvikling har konsulenten bidraget til oplæring af nye kolleger og løbende forbedring af overvågning og hændelseshåndtering efter ITIL.
+PROJEKTERFARING
 
-Uddannelse
-B.Sc. i softwareingeniørvidenskab samt løbende kurser i Scrum og driftsstabilitet.
+Landsdækkende dansk dagligvarekoncern (Detailhandel) | Senior cloud-ingeniør | Februar 2025 til december 2026
+Koncernen samlede sin digitale dagligvareplatform og ordrehåndtering på tværs af flere salgskanaler for at kunne håndtere kraftige belastningstoppe omkring højtider og kampagner. Målet var færre driftsforstyrrelser, hurtigere udrulning af ændringer og bedre udnyttelse af kapaciteten i skyen. Resultatet blev en mere stabil drift med markant færre manuelle indgreb under spidsbelastning samt kortere gennemløbstid fra kodeændring til produktion.
+Udførte opgaver:
+* Udviklede og vedligeholdt automatiseret infrastrukturkode til koncernens driftsmiljøer i både Azure og AWS.
+* Skrev konfigurations- og udrulningsskabeloner til forretningskritiske containerklynger i Kubernetes for ordre- og prisberegningstjenester.
+* Programmerede automatiserede skalerings- og sundhedstjek, så platformen tilpassede kapaciteten hurtigt under store kampagneperioder.
+* Fejlrettede komplekse netværks- og belastningsproblemer mellem klynger i Kubernetes og centrale tjenester i Azure og AWS.
+* Vedligeholdt sikkerhedsopdateringer, opgraderinger og oprydning i eksisterende platformskode i tæt samarbejde med de danske og engelsktalende udviklingsteams.
+Teknologier: Azure, AWS, Kubernetes
+
+Nordisk detailkoncern inden for bolig og møbler (Detailhandel) | Senior cloud-ingeniør | Januar 2023 til januar 2025
+Koncernen udbyggede sin nordiske netbutik og lagerfordeling på tværs af fire lande, hvilket krævede høj tilgængelighed døgnet rundt og hurtig synkronisering af lagerbeholdninger mellem centrallagre og fysiske varehuse. Projektet resulterede i en stabil flerlandsplatform med ensartet drift, lavere udgifter til overskydende regnekraft og hurtigere fejlfinding ved driftsafvigelser.
+Udførte opgaver:
+* Skrev genanvendelige moduler til oprettelse og vedligeholdelse af produktions- og testmiljøer i Azure og AWS.
+* Udviklede og vedligeholdt udrulningsopsætninger i Kubernetes for lager-, katalog- og betalingstjenester.
+* Programmerede hjælpescripts til overvågning af ressourceforbrug og automatisk nedlukning af ubrugte testmiljøer uden for arbejdstid.
+* Fejlrettede periodiske udfald i klyngedriften i Kubernetes og dokumenterede de tekniske rettelser til det øvrige platformsteam.
+* Vedligeholdt daglige driftsopgaver, opgraderinger af Kubernetes-versioner og kapacitetsjusteringer før store udsalgsperioder.
+Teknologier: Azure, AWS, Kubernetes
+
+Større dansk e-handels- og detailkæde for elektronik (Detailhandel) | Cloud-ingeniør | Maj 2020 til december 2022
+Kæden oplevede voldsom vækst i onlineordrer og havde brug for at flytte centrale dele af sin netbutik og søgefunktion væk fra ældre faste servere og over på en mere fleksibel platform. Efter omlægningen klarede netbutikken årets travleste udsalgsdage uden nedetid, og de interne udviklingsteams kunne idriftsætte rettelser flere gange ugentligt.
+Udførte opgaver:
+* Udviklede nye driftsmiljøer i AWS og Azure samt skrev automatiseret opbygningskode til gentagelig opsætning på tværs af udvikling, test og produktion.
+* Programmerede kørselsopsætninger og belastningsfordeling i Kubernetes til netbutikkens produktkatalog, indkøbskurv og ordrebehandling.
+* Fejlrettede ydeevneflaskehalse i containerklynger under belastningstest forud for årets største udsalgsuger.
+* Vedligeholdt netværksregler, adgangsopsætning og løbende opdateringer i både Azure og AWS.
+* Deltog i vagt- og fejlretningsrunder med fokus på hurtig udbedring af rodårsager direkte i platformskoden.
+Teknologier: Azure, AWS, Kubernetes
+
+Landsdækkende kæde af byggemarkeder (Detailhandel) | Cloud-udvikler | September 2018 til april 2020
+Byggemarkedskæden byggede en samlet platform til klik-og-hent samt levering direkte til byggepladser. Projektet skulle binde lagerdata fra lokale varehuse sammen med en ny digital bestillingsløsning. Testkonsulent 010 bidrog til at få platformen stabilt i drift i alle varehuse med færre fejlede ordreoverførsler og kortere ventetid for både erhvervs- og privatkunder.
+Udførte opgaver:
+* Programmerede og vedligeholdt tjenestemiljøer i Azure og AWS, der håndterede ordrestrømme mellem varehuse og netbutik.
+* Skrev konfigurationskode til Kubernetes for at køre flere mindre forretningstjenester adskilt og stabilt.
+* Udviklede automatiserede oprydnings- og backupjob i Azure for at sikre pålidelig gendannelse af driftsdata.
+* Fejlrettede forbindelsesfejl og tidsoverskridelser ved spidsbelastning tidligt om morgenen, når håndværkere afgav ordrer.
+* Vedligeholdt teknisk driftsdokumentation og testede genoprettelsesprocedurer i testmiljøer.
+Teknologier: Azure, AWS, Kubernetes
+
+Dansk detailhandelskæde inden for sport og fritid (Detailhandel) | Cloud-ingeniør | April 2016 til august 2018
+Kæden samlede sin kundeklub, digitale kvitteringer og e-handel på en fælles skybaseret platform for at give kunderne en ensartet oplevelse i både fysiske butikker og netbutik. Opgaven skabte en stabil driftsplatform, hvor nye kampagnefunktioner kunne udvikles og sættes i drift uden at påvirke butikkernes kassesystemer.
+Udførte opgaver:
+* Udviklede driftsmiljøer og automatiseret udrulning i Azure og AWS til kundeklub- og kampagnetjenester.
+* Skrev og vedligeholdt kørselskonfigurationer i Kubernetes til containerbaserede backendtjenester.
+* Programmerede overvågningsregler og automatiske alarmer ved øget fejlrate eller langsomme svartider.
+* Fejlrettede ustabile opstarter og hukommelsesfejl i produktionsklynger i Kubernetes.
+* Vedligeholdt opgraderinger og løbende tilpasninger i samarbejde med produktteamet.
+Teknologier: Azure, AWS, Kubernetes
+
+Skandinavisk stormagasin- og detailkæde (Detailhandel) | Cloud-ingeniør | December 2013 til marts 2016
+Stormagasinkæden påbegyndte en flerårig modernisering af sine digitale salgskanaler og kampagnesider og ønskede samtidig at udbrede containerbaseret drift på tværs af sine nye tjenester. Arbejdet lagde det tekniske fundament for hurtigere lancering af sæsonkampagner og færre manuelle fejl ved udskiftning af servere.
+Udførte opgaver:
+* Udviklede og skrev tidlige driftsopsætninger i AWS som supplement til kædens eksisterende miljøer i Azure.
+* Programmerede og testede de første produktionsnære containeropsætninger i Kubernetes til udvalgte forretningstjenester.
+* Vedligeholdt kørende tjenester i Azure med fokus på oppetid under julehandel og udsalgsperioder.
+* Fejlrettede konfigurationsfejl og ydeevneudfordringer ved trafikspidser på kampagnesider.
+* Udviklede mindre automatiseringsværktøjer til ensartet opsætning af testmiljøer for udviklerne.
+Teknologier: Azure, AWS, Kubernetes
+
+Dansk dagligvare- og kædekontor (Detailhandel) | Cloud-ingeniør | December 2010 til november 2013
+Kædekontoret ønskede at flytte udvalgte interne rapporterings- og kampagnesystemer fra lokale maskiner over i en fleksibel driftsplatform i skyen for at reducere ventetiden ved oprettelse af nye miljøer. Resultatet blev markant hurtigere klargøring af nye kampagnetjenester og en mere forudsigelig driftsmodel.
+Udførte opgaver:
+* Udviklede og opsatte nye applikations- og driftsmiljøer i Azure til interne kædeværktøjer og kampagnesider.
+* Skrev automatiserede opsætningsrutiner til klargøring af test- og produktionsmiljøer i Azure.
+* Vedligeholdt eksisterende skymiljøer, overvågede forbrug og justerede kapacitet efter sæsonudsving.
+* Fejlrettede driftsforstyrrelser og adgangsproblemer i tæt samarbejde med kædens udviklere.
+Teknologier: Azure
+
+UDDANNELSE OG CERTIFICERINGER
+* Diplomingeniør i softwareteknologi, dansk ingeniørhøjskole (2010)
+* Scrum-certificering (agil teamudvikling)
+* SAFe-certificering (skaleret agil udvikling i større organisationer)
+* ITIL-certificering (driftsstyring og hændelseshåndtering)
+* Kurser i driftsstabilitet, automatiseret infrastruktur og fejlfinding i distribuerede miljøer
+
+SPROG OG SIKKERHEDSGODKENDELSE
+* Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

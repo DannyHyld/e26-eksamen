@@ -1,18 +1,111 @@
 Testkonsulent 084
-konsulent084@example.com
-+45 00 00 00 84
-Testvej 84, 0000 Testby
+Mail: konsulent084@example.com
+Telefon: +45 00 00 00 84
+Adresse: Testvej 84, 0000 Testby
 
-ERFARINGSBESKRIVELSE
-Testkonsulent 084 har arbejdet som dataingeniør i den offentlige sektor i syv år, fra 2019 til 2026. Rollen har kombineret tæt daglig dialog med forretningen med dyb praktisk udvikling af dataplatforme og ledelsesrapportering. Undervejs har konsulenten løbende deltaget i styregruppemøder, præsenteret fremdrift for kontorchefer og sparret med projektledere om prioritering i Scrum-sprints.
+HVEM JEG ER I OPGAVELØSNINGEN
 
-Offentlig styrelse (2023 til 2026)
-Som erfaren dataingeniør skrev Testkonsulent 084 datatransformationer og tests i dbt (samlet fire års praktisk kodning fra 2022 til 2026) og programmerede dataudtræk samt automatiserede indlæsningsscripts i Python gennem tre år (2023 til 2026). Sideløbende vedligeholdt og fejlrettede konsulenten komplekse datamodeller i SQL samt udviklede interaktive rapporter og beregningslag i Power BI til budgetopfølgning og sagsstatistik. På trods af fast deltagelse i styregruppemøder lå hovedopgaven hver dag i selv at kode, fejlrette og optimere løsningerne.
+Jeg er en praktisk orienteret dataingeniør og dataudvikler med syv års erfaring fra den offentlige sektor, fra begyndelsen af 2020 til december 2026. Mit daglige arbejde består i at udvikle, skrive, teste og vedligeholde datapipelines, transformationslag og ledelsesrapporter, som offentlige myndigheder kan stole på i både den daglige drift og den politiske styring. Jeg trives bedst helt tæt på koden og dataene, hvor jeg selv bygger løsningerne i SQL, Python, dbt og Power BI og sikrer, at tallene holder ved eftersyn.
 
-Kommunalt datafællesskab (2019 til 2023)
-Udviklede og vedligeholdt tabeller, visninger og indlæsningsrutiner i SQL (i alt seks års udviklingserfaring fra 2020 til 2026). Fra 2021 til 2026, svarende til fem år, byggede og vedligeholdt konsulenten ligeledes rapporteringsløsninger i Power BI til fagchefer og analytikere. Fra 2022 påbegyndte vedkommende arbejdet med at kode modulære transformationer i dbt og dokumentere datakvalitet for forretningen.
+Samtidig har jeg i flere større offentlige projekter været den faste tekniske stemme ind i ledelses- og forretningsfora. Testkonsulent 084 har derfor jævnligt deltaget i styregruppemøder for at gennemgå datakvalitet, forklare tekniske årsager til afvigelser og afstemme prioriteringer med chefer og projektledere. Jeg påtager mig aldrig rollen som projektleder, men min evne til at forklare tekniske problemstillinger klart og kortfattet gør, at beslutninger hurtigt bliver truffet, så jeg og resten af udviklingsteamet kan komme videre med kodningen.
 
-UDDANNELSE OG FORMELLE FORHOLD
-Bachelor i softwareudvikling og kurser i agil leverance samt datakvalitet i offentlig forvaltning.
-Sprog: Dansk (modersmål) og engelsk (flydende).
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+I pressede leveranceforløb, for eksempel op til budgetopfølgninger, ministeriespørgsmål eller lovpligtige indberetninger, arbejder jeg systematisk med fejlfinding, dokumenterede test og små, sikre rettelser. Jeg kommunikerer ubesværet på både dansk og engelsk.
+
+KUNDEOPGAVER I DEN OFFENTLIGE SEKTOR
+
+Senior dataingeniør, Dansk region inden for hospitals- og driftsdata (Offentlig sektor)
+Fra januar 2025 til december 2026
+
+Regionen havde brug for et samlet og gennemtestet datagrundlag til styring af ventetider, belægning og personaleressourcer på tværs af flere hospitaler. De tidligere opgørelser byggede på manuelle udtræk, som ofte gav forskellige tal i forskellige afdelinger.
+
+Dagligt arbejde og leverancer:
+- Skrev og optimerede komplekse transformationer og datamodeller i SQL til samkøring af aktivitets-, personale- og økonomidata.
+- Udviklede modulære og dokumenterede datapipelines i dbt med indbyggede kvalitetstest, som fangede dubletter og manglende nøgler før offentliggørelse.
+- Programmerede indlæsnings- og valideringsscripts i Python til automatisk hentning og rensning af daglige dataleverancer fra flere kildesystemer.
+- Udviklede og vedligeholdt ledelsesrapporter og afdelingsvisninger i Power BI til både hospitalsledelser og driftskoordinatorer.
+- Deltog i de månedlige styregruppemøder som teknisk repræsentant for at fremlægge målinger på datakvalitet og besvare spørgsmål om datagrundlaget, mens langt hovedparten af arbejdstiden lå i daglig kodning og fejlretning.
+- Gennemførte kodegennemgange og overleverede fuld teknisk dokumentation til regionens faste dataingeniører.
+
+Resultat: Hospitalerne fik én fælles og dagligt opdateret sandhed om ventetider og kapacitet, og tiden brugt på manuel fejlretning i månedsopgørelserne faldt markant.
+Teknologier: SQL, Python, dbt, Power BI.
+
+Dataingeniør og dataudvikler, Statslig styrelse under beskæftigelsesområdet (Offentlig sektor)
+Hele 2024 (januar til december 2024)
+
+Styrelsen skulle etablere et mere gennemsigtigt og hurtigere opdateret analyse- og rapporteringsgrundlag til opfølgning på arbejdsmarkedsindsatser og lovpligtige nøgletal.
+
+Dagligt arbejde og leverancer:
+- Programmerede nye indlæsnings- og datarensningsrutiner i Python til strukturering af store indberetningsfiler fra kommuner og udbydere.
+- Byggede et lagdelt transformationssetup i dbt og SQL med faste navngivningsregler, afhængighedsstyring og automatiske datatest.
+- Udviklede og finjusterede interaktive analysevisninger i Power BI til styrelsens økonomer og kontorchefer.
+- Fejlrettede historiske beregningsuoverensstemmelser i eksisterende SQL-logik og nedbragte kørselstiden på de natlige opdateringer.
+- Deltog i styregruppemøder ved større milepæle for at redegøre for tekniske afhængigheder og fremdrift i dataplatformen, samtidig med at mit kernearbejde var fuldtidsudvikling i koden.
+
+Resultat: Styrelsen fik en stabil og fuldt sporbar datakæde, hvor nye datakilder kunne indarbejdes på få dage i stedet for flere uger.
+Teknologier: SQL, Python, dbt, Power BI.
+
+Dataingeniør, Større dansk kommune (Offentlig sektor)
+Januar 2023 til december 2023
+
+Kommunen ønskede at rydde op i et uoverskueligt lag af historiske udtræk og opbygge et vedligeholdelsesvenligt fundament for økonomistyring og borgerrettede nøgletal på tværs af forvaltningerne.
+
+Dagligt arbejde og leverancer:
+- Indførte og kodede de første strukturerede transformationsmodeller i dbt oven på kommunens eksisterende datagrundlag.
+- Omskrev og optimerede tunge SQL-forespørgsler, så de natlige opdateringer kørte færdigt i god tid før arbejdsdagens start.
+- Udviklede nye tværgående budget- og aktivitetsrapporter i Power BI i tæt samarbejde med økonomikonsulenterne.
+- Etablerede faste datakvalitetstest og dokumenterede beregningsdefinitioner direkte i dbt-modellerne.
+- Deltog lejlighedsvis i styregruppemøder med forvaltningschefer for at afklare definitionsspørgsmål, hvorefter jeg omsatte beslutningerne direkte i SQL og Power BI.
+
+Resultat: Kommunen reducerede antallet af fejlbehæftede månedsrapporter og skabte et fælles grundlag, som forvaltningens egne analytikere let kunne bygge videre på.
+Teknologier: SQL, dbt, Power BI.
+
+Dataudvikler, Statslig uddannelses- og tilsynsmyndighed (Offentlig sektor)
+Januar 2022 til december 2022
+
+Myndigheden havde behov for at samle og kvalitetssikre data til årlige tilsynsopgørelser og landsdækkende nøgletal for uddannelsesinstitutioner.
+
+Dagligt arbejde og leverancer:
+- Skrev og vedligeholdt komplekse SQL-udtræk, sammenstillinger og kontrolspørgsmål til kvalitetssikring af indberettede institutionsdata.
+- Fejlrettede og optimerede eksisterende beregningsrutiner, der tidligere havde givet inkonsistente totaler ved genberegninger.
+- Byggede genbrugelige visninger og datasæt i SQL, som lagde grundlaget for myndighedens årlige publiceringer.
+- Deltog i enkelte styregruppemøder for at gennemgå fund i datakvaliteten med afdelingsledelsen, mens den daglige opgave udelukkende var kodeudvikling og dataverificering.
+
+Resultat: Årets tilsynsopgørelser blev offentliggjort til tiden uden efterfølgende rettelsesrunder, og kørselstiden på kontrolrutinerne blev skåret kraftigt ned.
+Teknologier: SQL.
+
+Dataingeniør, Offentlig trafik- og mobilitetsmyndighed (Offentlig sektor)
+Fra januar 2021 til december 2021
+
+Myndigheden ønskede et mere præcist datagrundlag over passagerstrømme, rettidighed og driftsafvigelser til brug for køreplanlægning og kontraktstyring.
+
+Dagligt arbejde og leverancer:
+- Udviklede nye SQL-rutiner til sammenkobling af daglige driftsregistreringer med historiske køreplaner.
+- Skrev automatiserede kontrolforespørgsler i SQL til hurtig opsporing af manglende eller forsinkede dataleverancer fra operatørerne.
+- Optimerede langsomme aggregeringer, så analytikerne kunne hente opdaterede trafiktal allerede fra morgenstunden.
+- Dokumenterede tabeller, nøgler og dataregler til brug for vedligeholdelse i driften.
+
+Resultat: Planlæggerne fik pålidelige daglige rettidighedstal, og datateamet fik færre driftshenvendelser om manglende data.
+Teknologier: SQL.
+
+Dataudvikler, Tværkommunalt analyse- og datafællesskab (Offentlig sektor)
+Januar 2020 til december 2020
+
+Fællesskabet leverede sammenlignelige nøgletal til en kreds af samarbejdende kommuner og ønskede en mere ensartet og overskuelig rapporteringsløsning.
+
+Dagligt arbejde og leverancer:
+- Udviklede interaktive nøgletalsrapporter og datamodeller i Power BI til sammenligning på tværs af kommunernes serviceområder.
+- Vedligeholdt og fejlrettede eksisterende rapporter ved ændringer i kommunernes kontoplaner og nøgletalsdefinitioner.
+- Arbejdede tæt sammen med fagspecialister om udformning af filtre, beregninger og brugervenlige overblikssider i Power BI.
+- Klargjorde vejledninger og gennemførte korte introduktioner for nye brugere i medlemskommunerne.
+
+Resultat: De deltagende kommuner fik hurtig adgang til ensartede nøgletal uden at skulle udarbejde egne manuelle regneark hver måned.
+Teknologier: Power BI.
+
+UDDANNELSE, KURSER OG PRAKTISKE OPLYSNINGER
+
+Uddannelse: Cand.merc.(dat.), afsluttet i 2019.
+Kurser og metoder: Agil udvikling, Scrum samt kurser i datamodellering og kvalitetssikring af offentlige data.
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+
+Testkonsulent 084 leverer solid, velskrevet kode og pålidelige datagrundlag i den offentlige sektor, kombineret med evnen til at tale klart med både forretning og styregrupper.

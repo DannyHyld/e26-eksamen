@@ -1,20 +1,98 @@
-Testkonsulent 125
-Adresse: Testvej 125, 0000 Testby
+# Testkonsulent 125
+
+**It- og sikkerhedsarkitekt i energisektoren**
+E-mail: konsulent125@example.com
 Telefon: +45 00 00 01 25
-Mail: konsulent125@example.com
+Adresse: Testvej 125, 0000 Testby
+Sprog: Dansk
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-NI ÅRS ARKITEKTURARBEJDE I ENERGISEKTOREN
-Testkonsulent 125 har i ni år arbejdet som IT-arkitekt i energibranchen. Rollen har bestået i at tegne sammenhængende sikkerheds- og systemarkitekturer, der beskytter kritisk forsyningsdrift og samtidig understøtter effektiv forretningsudvikling. Gennem årene har konsulenten fungeret som fast sparringspartner for ledelse, driftsorganisation og eksterne leverandører.
+---
 
-ARKITEKTURMÆSSIGE ANSVARSOMRÅDER
-* Zero Trust: Otte års erfaring med at fastlægge segmenteringsprincipper, tillidsgrænser og overordnet målarkitektur for energiselskabers netværk og applikationer.
-* IAM: Fem års erfaring med at designe identitets- og adgangsarkitektur for interne medarbejdere, driftspartnere og eksterne teknikere.
-* SIEM: Fem års erfaring med at være arkitekt for central sikkerhedsovervågning, hændelseskorrelation og logarkitektur på tværs af forsyningsmiljøer.
+## Arkitektprofil
 
-UDVALGT PROJEKTERFARING
-Hos en større dansk energivirksomhed designede Testkonsulent 125 en samlet arkitekturramme, hvor principper fra Zero Trust blev koblet direkte til den nye identitetsmodel i IAM og en fælles overvågningsstruktur i SIEM. Løsningen gav forretningen et klart beslutningsgrundlag for etapevis udrulning gennem fem år uden afbrydelser i den daglige energiforsyning. Tidligere i karrieren fastlagde konsulenten arkitekturretningslinjer for tekniske integrationspunkter i energisektoren.
+Testkonsulent 125 har 9 års erfaring som it-arkitekt og sikkerhedsarkitekt i energisektoren fra 2018 til december 2026. Arbejdet har gennem hele perioden drejet sig om at tegne robuste og driftsvenlige arkitekturer for forsynings- og energiselskaber, hvor hensynet til døgnkontinuerlig forsyningssikkerhed altid vejer lige så tungt som behovet for moderne sikkerhedskontrol. Gennem de seneste 8 år har Zero Trust været omdrejningspunktet for målarkitekturer og segmenteringsprincipper, og i de seneste 5 år er dette kombineret tæt med arkitekturdesign for IAM og SIEM.
 
-METODER, SPROG OG GODKENDELSE
-Gennemførte kurser i TOGAF og ITIL samt rutineret i agil leverance.
-Sprog: Dansk flydende i skrift og tale.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+I hverdagen fungerer Testkonsulent 125 som bindeled mellem sikkerhedschefer, driftsingeniører, systemejere og it-ledelse. Vedkommende lytter grundigt til de praktiske vilkår ude på anlæg og i driftskontrolrum, så nye sikkerhedskrav aldrig ender som skrivebordsmodeller, der forhindrer akut fejlretning eller stabil drift. Kommunikation foregår klart og jordnært uden unødvendig fagjargon, og vedkommende bevarer roen i kritiske planlægningsfaser og ved skærpede myndighedskrav. Alle arkitekturer leveres med tydelige overgangsplaner, så selskaberne kan flytte sig i kontrollerede etaper.
+
+---
+
+## Arkitekturopgaver i energisektoren
+
+### Dansk transmissions- og netselskab
+**Rolle:** Ledende sikkerhedsarkitekt | **Periode:** Foråret 2025 til december 2026
+
+**Baggrund:** Selskabet havde behov for at samle sin sikkerhedsarkitektur på tværs af kontornetværk, eksterne samarbejdspartnere og forsyningsnære driftsmiljøer for at højne modstandskraften over for målrettede trusler og skabe bedre synlighed i hændelseshåndteringen.
+
+**Arkitekturarbejde:** Testkonsulent 125 var arkitekt for et samlet treårigt målbillede baseret på Zero Trust og fastlagde principper for streng adgangskontrol og netværkssegmentering mellem forretnings- og driftszoner. Vedkommende designede en ny helhedsarkitektur for IAM, som samlede styringen af egne medarbejdere, eksterne montører og tekniske tjenestekonti med tydelige godkendelseskrav og tidsbegrænsede rettigheder. Samtidig tegnede vedkommende referencearkitekturen for central logindsamling og hændelseskorrelation i SIEM, så sikkerhedsorganisationen fik sammenhængende indsigt fra både adgangsstyring og driftskritiske komponenter. Endelig fastlagde vedkommende arkitekturprincipper og godkendelseskriterier for alle kommende anskaffelser og leverandøraftaler.
+
+**Resultat og overdragelse:** Målarkitekturen og den tilhørende etapeplan blev vedtaget i direktionen, og første etape af løsningen inden for Zero Trust, IAM og SIEM blev sat i drift og overdraget til selskabets interne arkitektgruppe.
+**Teknologier:** Zero Trust, IAM, SIEM.
+
+---
+
+### Regionalt energiselskab
+**Rolle:** Løsnings- og sikkerhedsarkitekt | **Periode:** 2023 til foråret 2025
+
+**Baggrund:** Efter en sammenlægning af to regionale forsyningsselskaber stod koncernen med to forskellige adgangsmodeller, uensartet logning og overlappende netværksstrukturer, som skabte både driftsrisiko og høj kompleksitet.
+
+**Arkitekturarbejde:** Vedkommende tegnede den nye fælles sikkerhedsarkitektur med udgangspunkt i Zero Trust, hvor tidligere åbne forbindelser mellem lokaliteter blev afløst af opdelte sikkerhedszoner og eksplicit verificering af hver adgang. Derudover designede vedkommende den samlede IAM-arkitektur for den fusionerede organisation, herunder ensartede roller, livscyklusprocesser og adskillelse af driftsrettigheder. I tæt samarbejde med driftsansvarlige fastlagde vedkommende strukturen for central overvågning i SIEM med prioriterede logkilder, varslingsniveauer og faste reaktionsveje ved mistænkelig aktivitet. Vedkommende gennemførte løbende arkitekturgennemgange med eksterne leverandører for at sikre, at implementeringen fulgte de fastlagte tegninger.
+
+**Resultat og overdragelse:** Koncernen fik én samlet adgangs- og overvågningsplatform på tværs af begge tidligere selskaber med markant kortere opdagelsestid ved sikkerhedshændelser og fuld dokumentation overdraget til driftsorganisationen.
+**Teknologier:** Zero Trust, IAM, SIEM.
+
+---
+
+### Dansk vind- og vedvarende energiselskab
+**Rolle:** Sikkerhedsarkitekt | **Periode:** Januar 2022 til december 2022
+
+**Baggrund:** Hurtig vækst i antallet af produktionsanlæg og eksterne servicepartnere stillede nye krav til sikker fjernadgang, identitetsstyring og central hændelsesovervågning på tværs af selskabets parker.
+
+**Arkitekturarbejde:** Vedkommende var arkitekt for indførelsen af en samlet IAM-model, der gav kontrolleret og tidsafgrænset adgang for eksterne serviceteknikere ved vedligeholdelsesvinduer. Samtidig designede vedkommende selskabets første samlede SIEM-arkitektur til indsamling og korrelation af sikkerhedshændelser fra både administration og produktionsnære miljøer. Begge spor blev forankret i en opdateret Zero Trust-arkitektur, hvor adgange til hvert anlæg blev isoleret og løbende kontrolleret. Vedkommende udarbejdede desuden kravspecifikationer til leverandørudvælgelse og bistod it-ledelsen med teknisk vurdering af tilbuddene.
+
+**Resultat og overdragelse:** Selskabet opnåede fuld sporbarhed på eksterne adgange til produktionsanlæg og fik etableret en skalerbar ramme for Zero Trust, IAM og SIEM, som de interne sikkerhedsfolk overtog ved årets udgang.
+**Teknologier:** Zero Trust, IAM, SIEM.
+
+---
+
+### Landsdækkende varme- og forsyningskoncern
+**Rolle:** It-arkitekt | **Periode:** I to år fra januar 2020 til december 2021
+
+**Baggrund:** Koncernen ønskede at bevæge sig væk fra en ældre perimetersikring, der var blevet sårbar over for øget fjernarbejde, eksterne driftsleverandører og sammenkobling af nye styringsenheder i forsyningsnettet.
+
+**Arkitekturarbejde:** Testkonsulent 125 tegnede den overordnede overgangsarkitektur fra traditionel netværksafskærmning til en trinvis Zero Trust-model for både kontormiljøer og forsyningsanlæg. Vedkommende fastlagde zoneopdelinger, tillidsgrænser og krav til løbende verificering af brugere og enheder, så en hændelse i ét delnetværk ikke kunne sprede sig frit til kritisk forsyningsdrift. Arbejdet omfattede omfattende kortlægning af datastrømme i samarbejde med anlægsingeniører samt udarbejdelse af konkrete arkitekturprincipper, mønstre og beslutningsoplæg til koncernens it- og sikkerhedsudvalg.
+
+**Resultat og overdragelse:** Koncernen fik en praktisk anvendelig Zero Trust-referencearkitektur og gennemførte første runde af netværksopdeling uden driftsforstyrrelser i varmeforsyningen.
+**Teknologier:** Zero Trust.
+
+---
+
+### Nordisk energihandels- og produktionsselskab
+**Rolle:** Teknisk arkitekt | **Periode:** Januar 2019 til december 2019
+
+**Baggrund:** Selskabet havde brug for at styrke beskyttelsen omkring handelsplatforme og fjernadgang til energiproduktionsenheder efter en række øgede krav fra både ledelse og samarbejdspartnere.
+
+**Arkitekturarbejde:** Vedkommende designede selskabets første målarkitektur efter principperne for Zero Trust med fokus på streng adgangsafgrænsning, segmentering mellem handels- og driftsmiljøer samt klare sikkerhedskrav til eksterne snitflader. Vedkommende fastlagde arkitekturkrav til nye systemprojekter, deltog i løsningsgennemgange med leverandører og udarbejdede en prioriteret indførelsesplan for de mest forretningskritiske systemer.
+
+**Resultat og overdragelse:** Ledelsen godkendte den nye sikkerhedsretning, og arkitekturdokumentationen blev overdraget som fast grundlag for selskabets videre modernisering.
+**Teknologier:** Zero Trust.
+
+---
+
+### Lokalt el- og forsyningsselskab
+**Rolle:** It-arkitekt | **Periode:** Januar 2018 til december 2018
+
+**Baggrund:** Selskabet stod foran en opgradering af sine systemer til måleraflæsning, kundedata og netplanlægning og manglede en samlet arkitekturbeskrivelse til at styre leverandører og fremtidige investeringer.
+
+**Arkitekturarbejde:** Vedkommende kortlagde den eksisterende systemportefølje og tegnede en sammenhængende forretnings- og applikationsarkitektur for samspillet mellem målerdata, kundeservice og driftsplanlægning. Vedkommende fastlagde integrationsprincipper, krav til datakvalitet og en klar ansvarsfordeling mellem interne systemejere og eksterne driftsleverandører samt udarbejdede beslutningsgrundlag for næste års projektportefølje.
+
+**Resultat og overdragelse:** Selskabet fik et fuldt arkitekturoverblik og en realistisk plan for udskiftning af forældede delsystemer, som blev overdraget til selskabets it-chef.
+
+---
+
+## Uddannelse, certificeringer og øvrige oplysninger
+
+* **Uddannelse:** Civilingeniør i it og kommunikationsteknologi, dansk universitet (2017)
+* **Certificeringer og kurser:** TOGAF Certified, ITIL Foundation og kurser i agil leverance
+* **Sprog:** Dansk (modersmål, flydende i skrift og tale)
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse

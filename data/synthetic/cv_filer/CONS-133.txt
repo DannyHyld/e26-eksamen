@@ -1,13 +1,137 @@
-Testkonsulent 133
-Testvej 133, 0000 Testby | +45 00 00 01 33 | konsulent133@example.com
+TESTKONSULENT 133
+Senior Dataingeniør | Medicinal- og Life Science-branchen
 
-DATAPLATTFORME OG DATABEHANDLING I MEDICINALBRANCHEN
-Testkonsulent 133 har fjorten års erfaring som dataingeniør i medicinal- og pharmabranchen. Gennem alle fjorten år har det centrale tekniske fundament været praktisk udvikling i Spark, hvor konsulenten har skrevet datapipelines, optimeret tunge beregninger og vedligeholdt produktionskørsler for forsknings- og produktionsdata. Over ti år er der desuden opbygget bred kodeerfaring med SQL til datarensning, udtræk og opbygning af validerede datalag til regulerede miljøer.
+Mail: konsulent133@example.com
+Telefon: +45 00 00 01 33
+Adresse: Testvej 133, 0000 Testby
+Status: Aktiv og tilgængelig for nye opgaver
+Sprog: Dansk og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-RAPPORTERING OG FORRETNINGSNÆRE LEVERANCER
-I elleve år har Testkonsulent 133 udviklet og fejlrettet løsninger i Power BI for ledelse, kvalitetsafdelinger og forsyningskæde i pharmasektoren. Konsulenten har bygget datamodeller, implementeret beregningslogik og vedligeholdt rapportering, så data fra Spark og SQL omsættes direkte til overskuelige beslutningsgrundlag for forretningen. Arbejdet foregår i tæt daglig dialog med forretningsbrugere, hvor krav omsættes til konkrete og testede leverancer.
+PROFIL OG ARBEJDSFORM
 
-ARBEJDSFORM, KURSER OG FORMALIA
-Erfaren i Scrum, SAFe og struktureret dokumentation i medicinalindustrien. Har gennemført kurser i agil leverance og datakvalitetsstyring.
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Testkonsulent 133 er en praktisk orienteret og grundig senior dataingeniør med 14 års samlet erfaring fra medicinal- og life science-branchen. Siden 2012 har arbejdet været koncentreret om at bygge, optimere og vedligeholde datapipelines, analytiske datamodeller og ledelsesrapportering til klinisk udvikling, lægemiddelproduktion, kvalitetskontrol og forsyningskæde.
+
+I medicinalindustrien er sporbarhed, datakvalitet og reproducerbarhed ikke til forhandling. Derfor skriver konsulenten ren, veltestet og gennemskuelig kode, hvor fejl opdages tidligt i behandlingskæden, og hvor ændringer altid kan dokumenteres over for både interne kvalitetsteams og eksterne revisorer. Testkonsulent 133 trives lige godt i dybt teknisk udviklingsarbejde og i den direkte dialog med forskere, produktionsplanlæggere og forretningsanalytikere, når forretningsbehov skal omsættes til præcise datamodeller og brugbare rapporter.
+
+Samarbejdet er præget af ro, hjælpsomhed og klare aftaler. Når produktionstal eller kliniske udtræk haster, træder konsulenten til med systematisk fejlfinding, tydelig prioritering og ærlig kommunikation om årsag og løsning. Viden deles løbende gennem kodegennemgange og enkel dokumentation, så kundens faste medarbejdere selv kan vedligeholde løsningerne bagefter.
+
+FAGLIG VÆRKTØJSKASSE
+
+* Rolle: Dataingeniør / Senior Data Engineer i medicinalbranchen (14 år, 2012 til 2026)
+* Spark: 14 års praktisk kodnings- og udviklingserfaring (2012 til 2026)
+* Power BI: 11 års praktisk udviklings- og modelleringserfaring (2015 til 2026)
+* SQL: 10 års praktisk kodnings- og databaseerfaring (2016 til 2026)
+* Arbejdsform: Hands-on udvikling, programmering, datamodellering, fejlretning og vedligeholdelse
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+International medicinalvirksomhed med produktion i Danmark (pharma)
+Periode: Fra foråret 2024 til december 2026
+Rolle: Senior Dataingeniør
+
+Forretningsmæssig baggrund: Virksomhedens globale produktionsenheder manglede et ensartet, opdateret datagrundlag til løbende opfølgning på udbytte, batchkvalitet og leveringspræcision på tværs af flere fabrikker.
+Konkrete opgaver:
+* Udviklede og programmerede skalerbare databehandlingsjobs i Spark til samling og rensning af store mængder produktions- og batchdata fra flere anlæg.
+* Skrev komplekse transformationer, visninger og kvalitetstjek i SQL til det analytiske datalag med fuld historik og sporbarhed.
+* Udviklede forretningsvendte datamodeller og interaktive ledelsesrapporter i Power BI til produktionsdirektører og kvalitetschefer.
+* Fejlrettede uoverensstemmelser mellem rå produktionsmålinger og frigivne kvalitetstal gennem systematisk sporing gennem hele datakæden.
+* Vedligeholdt eksisterende produktionspipelines og forbedrede kørselstiderne i Spark, så morgenrapporterne lå klar inden vagtskiftet.
+* Deltog i faglige afklaringer på både dansk og engelsk med globale interessenter og lokale fabriksteams.
+Resultater og overdragelse: Rapporteringstiden for månedlig kvalitetsopfølgning blev skåret fra flere dages manuelt arbejde ned til automatiske daglige opdateringer. Kodebase, testcases og driftsvejledninger er løbende forankret i det interne datateam.
+Teknologier: Spark, SQL, Power BI.
+
+Dansk biotek- og lægemiddelvirksomhed (pharma)
+Periode: 2022 til foråret 2024 (2 år)
+Rolle: Senior Dataingeniør
+
+Forretningsmæssig baggrund: Virksomheden udvidede antallet af kliniske studier og havde brug for en mere sammenhængende dataplatform til opfølgning på studieforløb, rekruttering og laboratoriedata.
+Konkrete opgaver:
+* Programmerede automatiserede indlæsnings- og berigelsesforløb i Spark til strukturerede og delvist strukturerede studiedata.
+* Skrev og optimerede SQL-forespørgsler og aggregeringstabeller til brug for kliniske projektteams og biostatistikere.
+* Udviklede og vedligeholdt rapporter og nøgletalsoversigter i Power BI med adgangsstyring opdelt per klinisk studie.
+* Kodede valideringsregler, som automatisk fangede manglende felter og formatfejl fra eksterne laboratorier før publicering.
+* Fejlrettede fejl i natlige kørsler og håndterede ændringsønsker fra studielederne i tæt samspil med kvalitetsafdelingen.
+Resultater og overdragelse: Kliniske ledere fik et ensartet overblik over fremdriften på tværs af studier med markant færre manuelle rettelser. Løsningen blev overdraget med fuld dokumentation og oplæring af to fastansatte dataingeniører.
+Teknologier: Spark, SQL, Power BI.
+
+Nordisk medicinalselskab inden for kliniske studier (pharma)
+Periode: 2020 til 2022 (2 år)
+Rolle: Data Engineer
+
+Forretningsmæssig baggrund: Selskabet skulle samle data fra forsyningskæde, lagerstyring og distribution af temperaturfølsomme lægemidler for at reducere spild og forbedre leveringssikkerheden.
+Konkrete opgaver:
+* Udviklede databehandlingspipelines i Spark til sammenstilling af forsendelsesdata, lagerbevægelser og temperaturlogge.
+* Skrev og vedligeholdt datamarts og forretningslogik i SQL med fokus på ensartede beregninger af leveringsevne og holdbarhed.
+* Byggede og tilpassede opfølgningsdashboards i Power BI til forsyningsplanlæggere i Danmark og udlandet.
+* Fejlrettede periodiske dubletter i indgående datafiler og styrkede kontroltrinene i den daglige indlæsning.
+* Gennemførte tekniske gennemgange med forretningsanalytikere for at sikre, at definitionerne i Power BI stemte overens med økonomisystemets opgørelser.
+Resultater og overdragelse: Forsyningsafdelingen fik et dagligt redskab til at spotte flaskehalse og udløbsrisici i god tid. Ved opdragets afslutning overtog det interne analyseteam driften uden afbrydelser.
+Teknologier: Spark, SQL, Power BI.
+
+Specialiseret dansk lægemiddelproducent (pharma)
+Periode: 2018 til 2020 (2 år)
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund: Producenten moderniserede sin interne rapportering for salg, produktionskapacitet og kvalitetsafvigelser, hvor tidligere løsninger var langsomme og svære at vedligeholde.
+Konkrete opgaver:
+* Kodede nye batchjobs i Spark til erstatning for ældre, ustabile udtræksrutiner.
+* Skrev vedligeholdelsesvenlige SQL-scripts og datamodeller, der samlede tal fra produktion, kvalitet og kommercielle enheder.
+* Udviklede en ny serie af standardrapporter i Power BI til både afdelingsledere og direktion.
+* Vedligeholdt og fejlrettede løbende eksisterende databehandlingsjobs ved opdateringer i kildesystemerne.
+* Dokumenterede datalinjer og beregningsregler til brug ved interne kvalitetsgennemgange.
+Resultater og overdragelse: Kørselstiden på de natlige datakørsler blev reduceret væsentligt, og forretningen fik ét fælles talgrundlag til månedsmøderne. Løsningen blev overdraget til kundens interne forvaltningsteam.
+Teknologier: Spark, SQL, Power BI.
+
+Europæisk medicinalkoncerns danske udviklingsafdeling (pharma)
+Periode: 2016 til 2018 (2 år)
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund: Udviklingsafdelingen samlede data fra forsøgsserier og procesmålinger i et fælles analytisk grundlag for at forkorte analysetiden for kemikere og procesingeniører.
+Konkrete opgaver:
+* Udviklede og kodede transformationsforløb i Spark til behandling af store datamængder fra udviklingsforsøg.
+* Begyndte i denne opgave systematisk at skrive og optimere analytiske forespørgsler og datastrukturer i SQL til afdelingens datagrundlag.
+* Programmerede og vedligeholdt visualiseringer og analysevisninger i Power BI til projektgrupperne.
+* Fejlrettede indlæsningsfejl og håndterede løbende udvidelser af datamodellen efter ønsker fra forskningsgrupperne.
+* Arbejdede tæt sammen med engelsktalende kolleger i søsterafdelinger om fælles datadefinitioner.
+Resultater og overdragelse: Forskerne kunne selv filtrere og sammenligne forsøgsserier direkte i Power BI i stedet for at vente på manuelle udtræk.
+Teknologier: Spark, SQL, Power BI.
+
+Dansk diagnostik- og medicinalselskab (pharma)
+Periode: 2015 til 2016 (1,5 år)
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund: Selskabet ønskede hurtigere visuel indsigt i produktionskvalitet og testresultater oven på eksisterende store datamængder fra produktionslinjerne.
+Konkrete opgaver:
+* Udviklede og vedligeholdt databehandlingsjobs i Spark til sammenlægning af måledata fra testudstyr.
+* Introducerede og udviklede de første drifts- og kvalitetsrapporter i Power BI til produktionsledelsen.
+* Skrev datarensningsrutiner og fejlrettede afvigelser i rådata fra nye måleinstrumenter.
+* Afholdt korte gennemgange med nøglebrugere om brugen af de nye rapporter i hverdagen.
+Resultater og overdragelse: Produktionsledelsen fik adgang til daglige kvalitetsoversigter, og løsningen dannede grundlag for selskabets senere udbygning af ledelsesrapporteringen.
+Teknologier: Spark, Power BI.
+
+Mellemstor dansk lægemiddelvirksomhed (pharma)
+Periode: 2012 til 2015 (3 år)
+Rolle: Dataingeniør (fastansættelse)
+
+Forretningsmæssig baggrund: Første ansættelse efter studiet i et lille datateam, som opbyggede dataindsamling og storskala databehandling til analyse af produktions- og laboratoriedata.
+Konkrete opgaver:
+* Udviklede, programmerede og vedligeholdt tidlige databehandlingsforløb i Spark til håndtering af store mængder måle- og produktionsdata.
+* Skrev indlæsnings- og rensningsrutiner samt simple kvalitetskontroller til verifikation af daglige dataleverancer.
+* Fejlrettede fejl i produktionskørsler og støttede analyseafdelingen med ad hoc-udtræk ved kvalitetsundersøgelser.
+* Dokumenterede koden og opbyggede faste testdatasæt til brug ved ændringer i databehandlingen.
+Resultater og overdragelse: Teamet etablerede en stabil kerne for databehandling af produktionsdata, som gjorde senere udvidelser langt nemmere at gennemføre.
+Teknologier: Spark.
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+* Cand.polyt. i matematisk modellering og beregning, dansk teknisk universitet (2012)
+* Certified Scrum Developer (2016)
+* Kursus i valideret it-udvikling og dokumentationskrav i medicinalindustrien (2015, opdateret 2021)
+* Kursus i agil leverance og tværfagligt teamsamarbejde (2019)
+
+SPROG OG FORMELLE FORHOLD
+
+* Dansk: Modersmål, flydende i skrift og tale
+* Engelsk: Flydende i skrift og tale (dagligt arbejdssprog på flere internationale medicinalprojekter)
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt

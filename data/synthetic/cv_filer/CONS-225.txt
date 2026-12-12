@@ -1,22 +1,126 @@
+CURRICULUM VITAE
+
 Testkonsulent 225
 E-mail: konsulent225@example.com
-Mobil: +45 00 00 02 25
-Bopæl: Testvej 225, 0000 Testby
+Telefon: +45 00 00 02 25
+Adresse: Testvej 225, 0000 Testby
 
-NØGLETAL
-* Rolle: Systemudvikler (10 år, 2016 til 2026)
-* Branche: Offentlig sektor
-* Sprog: Dansk
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt
+ARBEJDSFORM OG FAGLIG PROFIL
 
-FAGLIG BAGGRUND
-Testkonsulent 225 har i ti år programmeret, vedligeholdt og fejlrettet kritiske kernesystemer hos offentlige myndigheder. Arbejdet kræver stor præcision, struktureret dokumentation og tæt samarbejde med driftsansvarlige og forretningskonsulenter.
+Systemudvikler med ti års sammenhængende erfaring fra den offentlige sektor, hvor hverdagen har bestået af konkret udvikling, vedligeholdelse og fejlretning i centrale driftsmiljøer. Erfaringen omfatter ni år med programmering og driftstilpasning i JCL og CICS, otte år med systemnært udviklingsarbejde på z/OS samt syv år med databaseudvikling, datatilgang og optimering i DB2.
 
-TEKNISK ERFARING I OPGAVER
-* JCL (9 år, 2017 til 2026): Skrev og vedligeholdt batchjobs, opdaterede afhængigheder i natkørsler og fejlrettede afbrudte produktionskørsler.
-* CICS (9 år, 2017 til 2026): Udviklede og vedligeholdt transaktionsprogrammer til højvolumen sagsbehandling samt fejlrettede svartider ved spidsbelastning.
-* z/OS (8 år, 2018 til 2026): Arbejdede direkte i z/OS-miljøet med fejlfinding, driftsnær kodning, overvågning af jobs og vedligeholdelse af driftsrutiner i forbindelse med større systemopdateringer.
-* DB2 (7 år, 2019 til 2026): Programmerede databasekald, vedligeholdt tabeller og indeks i DB2 og fejlrettede låseproblemer i samarbejde med testteamet.
+Testkonsulent 225 trives i opgaver, hvor stabilitet, præcision og gennemtestet kode vejer tungere end hurtige genveje. Som kollega er vedkommende direkte, hjælpsom og omhyggelig med at dele viden om komplekse kørselskæder og forretningsregler, så vigtig systemviden ikke sidder i hovedet på en enkelt person. Når en lovændring har kort frist, eller en natkørsel fejler lige før en stor udbetaling, går vedkommende systematisk til værks: find rodårsagen i loggene, skriv en ren rettelse, verificer gennem testkørsel og få driften sikkert tilbage på sporet.
 
-ARBEJDSFORM OG KURSER
-Testkonsulent 225 har arbejdet efter både klassiske vandfaldsmodeller og Scrum afhængigt af myndighedens organisering. Har gennemført kurser i ITIL Foundation, testdrevet kvalitetssikring og offentlig forvaltningspraksis. Har en bachelorgrad i datalogi.
+OPGAVEHISTORIK
+
+Statslig skatte- og opkrævningsmyndighed (offentlig sektor)
+Periode: Siden slutningen af 2024 til december 2026
+Rolle: Seniorudvikler
+
+Myndigheden gennemførte løbende tilpasninger af centrale beregnings- og opkrævningssystemer som følge af nye afgiftsregler og krav til hurtigere sagsbehandling. Systemerne behandler store daglige transaktionsmængder og omfattende natkørsler med små fejlmarginer.
+
+- Udviklede og vedligeholdt online-transaktionsprogrammer i CICS til realtidsopslag og opdatering af borger- og virksomhedskonti.
+- Skrev nye batchkæder og optimerede eksisterende jobstrømme i JCL for at nedbringe kørselstiden i det natlige afviklingsvindue.
+- Programmerede og tilpassede tabelstrukturer, indeks og dataudtræk i DB2 for at fjerne flaskehalse ved spidsbelastning.
+- Fejlrettede kørselsstop, filallokeringer og systemafvigelser på z/OS i tæt samarbejde med driftsafdelingen.
+- Gennemførte tekniske kodereviews og skrev fejlfindingsvejledninger til myndighedens faste udviklere.
+
+Resultat: Samtlige lovtilpasninger blev leveret til fristen, og varigheden af den tungeste månedskørsel blev reduceret væsentligt uden fejl i opkrævningerne.
+Anvendte teknologier: CICS, JCL, DB2, z/OS.
+
+Statslig borger- og registerstyrelse (offentlig sektor)
+Periode: I to år fra slutningen af 2022 til slutningen af 2024
+Rolle: Systemudvikler
+
+Styrelsen udvidede sine centrale register- og ydelsessystemer med nye kontrolregler og udvidet datadeling med andre offentlige myndigheder. Kravene til oppetid og korrekt datakonsistens var høje gennem hele forløbet.
+
+- Skrev og fejlrettede transaktionshåndtering og skærmdialoger i CICS til brug for sagsbehandlere med daglig borgerkontakt.
+- Vedligeholdt og udbyggede daglige, ugentlige og månedlige batchafviklinger i JCL, herunder genstartspunkter og fejlkontrol.
+- Udviklede nye tabeller, visninger og datatilgangsrutiner i DB2 samt ryddede op i tunge forespørgsler, der låste data.
+- Arbejdede med afviklingsopsætning, datasætstruktur og sporing af systemfejl i z/OS.
+- Deltog i testafvikling og rettede fejl rapporteret fra styrelsens fagkontorer inden hver udgivelse.
+
+Resultat: Nye registerkontroller blev sat i produktion uden nedetid, og antallet af manuelle datarettelser faldt mærkbart i det efterfølgende regnskabsår.
+Anvendte teknologier: CICS, JCL, DB2, z/OS.
+
+Offentlig arbejdsmarkeds- og sikringsinstitution (offentlig sektor)
+Periode: Fra efteråret 2021 til efteråret 2022
+Rolle: Udvikler
+
+Institutionen skulle implementere nye satser, reguleringsregler og kontrolkørsler i sine centrale udbetalingssystemer inden for en stram politisk tidsplan.
+
+- Programmerede nye afviklingsjob og kontroltrin i JCL til månedlige masseberegninger og udbetalingsfiler.
+- Fejlrettede og videreudviklede eksisterende transaktioner i CICS, så sagsbehandlerne straks kunne se opdaterede beregningsgrundlag.
+- Vedligeholdt databasestrukturer og skrev effektive udtræk og opdateringer mod DB2.
+- Tilpassede kørselsmiljø, filhåndtering og fejlsporing på z/OS for at sikre stabil afvikling under spidsbelastning omkring årsskiftet.
+- Udarbejdede afprøvningsdata og støttede testteamet med hurtige fejlrettelser i de sidste uger før idriftsættelse.
+
+Resultat: Samtlige reguleringer blev udbetalt korrekt ved første månedskørsel efter ikrafttrædelse, og koden blev overdraget uden åbne fejl.
+Anvendte teknologier: JCL, CICS, DB2, z/OS.
+
+Statslig told- og erhvervsstyrelse (offentlig sektor)
+Periode: I to år fra slutningen af 2019 til efteråret 2021
+Rolle: Systemudvikler
+
+Styrelsen moderniserede dele af sin indberetnings- og afgiftsbehandling for at imødekomme nye nationale og fælleseuropæiske kontrolkrav. Testkonsulent 225 sad som fast del af udviklingsteamet gennem både opbygning og efterfølgende driftssikring.
+
+- Skrev nye databehandlingsstrømme og genstartsrobuste jobkæder i JCL til modtagelse og validering af virksomhedsindberetninger.
+- Udviklede og vedligeholdt online-funktioner i CICS til sagsopslag, godkendelser og manuelle efterreguleringer.
+- Introducerede og vedligeholdt datamodeller, tabeller og indeksering i DB2 med fokus på sporbarhed og hurtige opslag.
+- Udførte fejlfinding, ydeevnetjek og tilpasning af kørselsopsætning på z/OS sammen med systemprogrammørerne.
+- Dokumenterede afhængigheder mellem online-transaktioner og natlige batchkørsler før overlevering til forvaltningen.
+
+Resultat: Indberetningsløsningen kørte stabilt fra første dag med kortere behandlingstid på afgiftssager og højere datakvalitet.
+Anvendte teknologier: JCL, CICS, DB2, z/OS.
+
+Regionalt offentligt administrationsfællesskab (offentlig sektor)
+Periode: Fra slutningen af 2018 til slutningen af 2019
+Rolle: Udvikler
+
+Administrationsfællesskabet samlede løn- og regnskabsafviklinger for flere offentlige enheder, hvilket krævede omlægning af både batchkørsler og transaktionssystemer.
+
+- Programmerede tilpassede jobstrømme og filoverførsler i JCL til samling af data fra de enkelte enheder.
+- Vedligeholdt og fejlrettede transaktionsprogrammer i CICS, så brugere fra alle enheder kunne arbejde i samme løsning uden adgangsfejl.
+- Arbejdede med filallokering, kørselsafvikling og loganalyse direkte i z/OS-miljøet.
+- Gennemførte gentagne prøvekørsler og rettede fejl i overgangsdata inden den endelige sammenlægning.
+
+Resultat: Sammenlægningen blev gennemført efter planen med ensartede natkørsler og færre manuelle arbejdsgange i administrationen.
+Anvendte teknologier: JCL, CICS, z/OS.
+
+Kommunalt pensions- og udbetalingskontor (offentlig sektor)
+Periode: Fra slutningen af 2017 til slutningen af 2018
+Rolle: Udvikler
+
+Kontoret havde brug for ekstra udviklingskapacitet til vedligeholdelse og fejlretning i det eksisterende udbetalingssystem sideløbende med årlige takst- og regelændringer.
+
+- Skrev rettelser og mindre udvidelser til eksisterende online-transaktioner i CICS.
+- Vedligeholdt, tilpassede og fejlrettede natlige afregnings- og udskriftsjob i JCL.
+- Gennemgik fejlmeddelelser fra driften, lokaliserede programfejl og leverede testede rettelser inden for aftalte svartider.
+- Opdaterede system- og driftsdokumentation for de mest kritiske kørselskæder.
+
+Resultat: Stabil udbetalingsdrift gennem hele året og færre gentagne driftsalarmer i natkørslerne.
+Anvendte teknologier: CICS, JCL.
+
+Offentlig tilsyns- og sagsbehandlingsmyndighed (offentlig sektor)
+Periode: Fra slutningen af 2016 til slutningen af 2017
+Rolle: Juniorudvikler
+
+Første ansættelse efter studiet som del af myndighedens interne udviklingsafdeling med ansvar for vedligeholdelse af fagsystemer til sagsbehandling og beregning.
+
+- Kodede mindre ændringer og fejlrettelser i eksisterende beregnings- og sagsprogrammer efter opgavebeskrivelser fra fagkontorerne.
+- Udførte systematisk test, fejlgenskabelse og dokumentation af rettelser før idriftsættelse.
+- Vedligeholdt eksisterende programdokumentation og hjalp med oprydning i ældre fejlrapporter.
+- Arbejdede tæt sammen med erfarne kolleger om kodekvalitet, fejlsporing og sikre udgivelsesrutiner.
+
+Resultat: Bidrog til nedbringelse af efterslæbet på mindre fejlrettelser og opnåede solid erfaring med offentlig systemforvaltning.
+
+UDDANNELSE, KURSER OG ØVRIGE OPLYSNINGER
+
+Uddannelse: Datamatiker, afsluttet 2016.
+Kurser og certificeringer:
+- Kursus i systematisk test og fejlfinding i forretningskritiske systemer
+- ITIL Foundation (drifts- og ændringsstyring)
+- Kursus i agil arbejdsform og Scrum i offentlige udviklingsteams
+
+Sprog: Dansk (modersmål, flydende i skrift og tale).
+Sikkerhedsgodkendelse: Har gyldig og aktiv sikkerhedsgodkendelse.

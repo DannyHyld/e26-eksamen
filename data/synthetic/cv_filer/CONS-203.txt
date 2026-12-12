@@ -1,22 +1,132 @@
-Testkonsulent 203
-Mail: konsulent203@example.com
-Telefon: +45 00 00 02 03
-Adresse: Testvej 203, 0000 Testby
+# Konsulent-CV: Testkonsulent 203
 
-Nøgleoverblik
-* Rolle: Systemudvikler med otte år i den offentlige sektor (2018 til 2026) og to år i banksektoren (2016 til 2018)
-* Teknologier i offentlig sektor: SAP S/4HANA (seks år), ABAP (seks år), SAP Basis (seks år), Fiori (seks år)
-* Teknologi i banksektoren: ISO 27001 (et år)
-* Sprog: Dansk og engelsk
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt
+**Navn:** Testkonsulent 203
+**Mail:** konsulent203@example.com
+**Telefon:** +45 00 00 02 03
+**Adresse:** Testvej 203, 0000 Testby
+**Status:** Aktiv freelancekonsulent
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
+**Sprog:** Dansk og engelsk
 
-Erfaring
+## Personlig og faglig profil
 
-2018 til 2026: Systemudvikler hos offentlige myndigheder
-Testkonsulent 203 har i otte år arbejdet med forretningskritiske løsninger i den offentlige sektor. Fra 2020 til 2026 programmerede, udviklede og vedligeholdt vedkommende løsninger på SAP S/4HANA gennem seks år. Arbejdet dækkede seks års kodning i ABAP til økonomimoduler og sagsintegrationer, seks års teknisk konfiguration, fejlretning og vedligeholdelse i SAP Basis samt seks års udvikling af brugerflader i Fiori til interne sagsbehandlere. I de første to år af ansættelsen fra 2018 til 2020 bestod opgaverne i tilpasning, fejlretning og opgradering af eksisterende offentlige økonomisystemer i samarbejde med driften under ITIL og SAFe.
+Testkonsulent 203 er en erfaren og driftssikker systemudvikler med samlet ti års erfaring fordelt på otte år i den offentlige sektor (2019 til 2026) og to år i banksektoren (2017 til 2018). De seneste seks år har han arbejdet dybt og vedvarende med udvikling, tilpasning og teknisk drift i SAP S/4HANA, ABAP, SAP Basis og Fiori hos statslige, kommunale og regionale organisationer. Tidligere i karrieren arbejdede han som udvikler i finansielle virksomheder, herunder et år med udvikling af tekniske kontroller rettet mod ISO 27001.
 
-2016 til 2018: Systemudvikler i banksektoren
-I to år udviklede og vedligeholdt Testkonsulent 203 interne kontrolrutiner og logningsmoduler for et pengeinstitut. Heraf gik et år, fra 2017 til 2018, til konkret kodning og vedligeholdelse af tekniske sikkerhedskontroller og revisionsrapporter rettet mod efterlevelse af ISO 27001.
+I samarbejdet med projektledere, forretningsejere og driftsteams er han kendt for at stille præcise spørgsmål og afdække tekniske konsekvenser, før der træffes beslutninger om tilretninger. Testkonsulent 203 arbejder tæt sammen med funktionelle konsulenter og testansvarlige, og han sætter en ære i at aflevere gennemtestet kode og klare driftsvejledninger. Når der opstår akutte driftsfejl i løn-, økonomi- eller tilskudskørsler, bevarer han overblikket, indkredser rodårsagen systematisk og kommunikerer status klart til både it-drift og forretning.
 
-Uddannelse og kurser
-Cand.merc.dat samt efteruddannelse i ITIL og agil leverance. Arbejder ubesværet på dansk og engelsk og har gyldig sikkerhedsgodkendelse.
+Hele hans profil er forankret i praktisk udviklingsarbejde: han skriver selv programmer, udvikler brugergrænseflader, konfigurerer tekniske systemkomponenter, fejlretter produktionsfejl og vedligeholder løsningerne i tæt samspil med kundens eget it-personale.
+
+## Teknisk kompetenceoverblik
+
+* **SAP S/4HANA:** 6 års udviklings- og tilpasningserfaring i offentlige organisationer (2021 til 2026).
+* **ABAP:** 6 års programmering, fejlretning og vedligeholdelse af forretningslogik og udvidelser (2021 til 2026).
+* **SAP Basis:** 6 års praktisk teknisk systemvedligeholdelse, opgraderinger, transportstyring og fejlsøgning (2021 til 2026).
+* **Fiori:** 6 års udvikling og tilretning af brugervendte applikationer og arbejdsflader (2021 til 2026).
+* **ISO 27001:** 1 års udvikling af tekniske sikkerhedskontroller og logningsrutiner i banksektoren (2018).
+
+## Projekt- og ansættelseshistorik
+
+### Projekt 1: Statslig styrelse (offentlig sektor)
+**Periode:** 2025 til 2026 (to år)
+**Rolle:** Udvikler
+**Teknologier:** SAP S/4HANA, ABAP, SAP Basis, Fiori
+
+**Baggrund:** Styrelsen skulle konsolidere sine økonomi- og tilskudsprocesser på en fælles platform og samtidig indføre enklere selvbetjeningsbilleder for sagsbehandlere og økonomimedarbejdere. Kravene til sporbarhed og stabilitet ved årsafslutning var høje.
+
+**Udførte opgaver:**
+* Udviklede og programmerede kundespecifikke moduler og udvidelser i ABAP til håndtering af tilskudsbevillinger og automatisk bilagskontrol i SAP S/4HANA.
+* Byggede og tilpassede brugergrænseflader i Fiori, så godkendere hurtigt kunne gennemgå og attestere bilag uden at skifte mellem flere skærmbilleder.
+* Udførte tekniske opgaver inden for SAP Basis, herunder vedligeholdelse af transportveje, brugerroller, batchkørsler og løbende fejlretning ved opdateringer.
+* Fejlrettede ydeevneproblemer i tunge regnskabsudtræk og omskrev ældre programdele for at sikre kortere svartider.
+* Udarbejdede tekniske tests, deltog i brugeraccepttest sammen med styrelsens nøglebrugere og gennemførte løbende overdragelse til den faste driftsorganisation.
+
+**Resultat:** Løsningen blev sat i drift til planlagt tid forud for styrelsens regnskabsafslutning, og antallet af manuelle fejlrettelser i bilagsflowet faldt mærkbart.
+
+### Projekt 2: Kommunalt it-fællesskab (offentlig sektor)
+**Periode:** 2023 til 2024 (to år)
+**Rolle:** Udvikler
+**Teknologier:** SAP S/4HANA, ABAP, SAP Basis, Fiori
+
+**Baggrund:** Flere kommuner gik sammen om at modernisere deres indkøbs- og fakturaflow på en fælles SAP S/4HANA-løsning. Projektet krævede både tilpasning af eksisterende forretningslogik og udvikling af nye brugervenlige flader til decentrale ledere.
+
+**Udførte opgaver:**
+* Skrev nye ABAP-programmer til automatisk match mellem indkøbsordrer, varemodtagelser og elektroniske fakturaer i SAP S/4HANA.
+* Udviklede og vedligeholdt Fiori-applikationer til fakturagodkendelse og budgetopfølgning på tværs af kommunernes institutioner.
+* Varetog daglige tekniske vedligeholdelsesopgaver i SAP Basis, herunder overvågning af baggrundsjobs, fejlretning i grænseflader og klargøring af testmiljøer.
+* Fejlrettede fejlindberetninger fra produktion og sikrede hurtig udrulning af rettelser gennem faste test- og godkendelsesprocedurer.
+* Sparrede løbende med kommunernes fagspecialister om hensigtsmæssig udnyttelse af standardfunktionalitet frem for unødige specialtilretninger.
+
+**Resultat:** Kommunerne opnåede en mere ensartet fakturabehandling og hurtigere gennemløbstid fra modtagelse til betaling.
+
+### Projekt 3: Regional offentlig forvaltning (offentlig sektor)
+**Periode:** 2021 til 2022 (to år)
+**Rolle:** Udvikler
+**Teknologier:** SAP S/4HANA, ABAP, SAP Basis, Fiori
+
+**Baggrund:** En regional forvaltning gennemførte en omfattende overgang til SAP S/4HANA for sine centrale økonomi- og logistikområder. Der var brug for en udvikler, som både kunne skrive kode og støtte den tekniske idriftsættelse.
+
+**Udførte opgaver:**
+* Omskrev og tilpassede eksisterende forretningslogik i ABAP, så den fungerede stabilt på SAP S/4HANA efter migreringen.
+* Udviklede nye Fiori-billeder til rekvisition, varebestilling og intern varefordeling på regionens enheder.
+* Vedligeholdt tekniske opsætninger i SAP Basis under både testkørsler, generalprøver og selve idriftsættelsen.
+* Programmerede kontrol- og afstemningsprogrammer til verifikation af overførte stamdata og åbne poster.
+* Afhjalp fejl i stabiliseringsperioden efter go-live og dokumenterede alle specialudviklinger til intern drift.
+
+**Resultat:** Overgangen forløb uden driftsstop på kritiske indkøbs- og betalingskørsler, og brugerne tog hurtigt de nye arbejdsflader i brug.
+
+### Projekt 4: Offentlig drifts- og økonomimyndighed (offentlig sektor)
+**Periode:** 2019 til 2020 (to år)
+**Rolle:** Udvikler
+**Teknologier:** Ingen yderligere specialteknologier angivet (interne offentlige fagsystemer)
+
+**Baggrund:** Myndigheden gennemførte en løbende tilpasning af sine interne sags- og økonomisystemer som følge af ændrede regler for tilskudsforvaltning og kontrol.
+
+**Udførte opgaver:**
+* Udviklede og vedligeholdt forretningslogik i myndighedens eksisterende sags- og regnskabsmoduler.
+* Programmerede nye valideringsregler, som sikrede korrekt udfyldelse af ansøgninger og bilag før videre sagsbehandling.
+* Fejlrettede kendte driftsproblemer i natkørsler og forbedrede stabiliteten i de månedlige udbetalingskørsler.
+* Gennemførte tekniske gennemgange sammen med testteamet og udarbejdede dokumentation for de ændrede funktioner.
+
+**Resultat:** Stabil udbetalingsafvikling gennem hele perioden og færre manuelle sager sendt til efterbehandling.
+
+### Projekt 5: Større dansk detailbank (banksektoren)
+**Periode:** 2018 (et år)
+**Rolle:** Udvikler
+**Teknologier:** ISO 27001
+
+**Baggrund:** Banken arbejdede på at styrke den tekniske understøttelse af sine interne sikkerhedskrav og dokumentationsspor som led i en bred indsats for efterlevelse af ISO 27001 på tværs af centrale forretningssystemer.
+
+**Udførte opgaver:**
+* Udviklede og programmerede automatiske logningsrutiner og adgangskontroller i bankens applikationer for at understøtte kravene i ISO 27001.
+* Skrev kontrolscripts til periodisk verifikation af brugerrettigheder og ændringshistorik i forretningskritiske systemer.
+* Fejlrettede mangler i eksisterende sporingsfunktioner efter interne og eksterne revisionsgennemgange.
+* Vedligeholdt den tekniske dokumentation, som indgik direkte som dokumentation ved bankens ISO 27001-gennemgange.
+
+**Resultat:** Banken lukkede samtlige tekniske revisionsbemærkninger på området inden for tidsplanen og fik automatiseret en række hidtil manuelle kontroller.
+
+### Projekt 6: Nordisk bankkoncern (banksektoren)
+**Periode:** 2017 (et år)
+**Rolle:** Udvikler
+**Teknologier:** Ingen yderligere specialteknologier angivet (interne bank- og afregningssystemer)
+
+**Baggrund:** Koncernen gennemførte løbende videreudvikling af sine interne kunde- og afregningsmoduler i forbindelse med harmonisering af produkter på tværs af afdelinger.
+
+**Udførte opgaver:**
+* Udviklede funktionelle udvidelser i bankens afregningsmoduler til håndtering af nye gebyr- og rentestrukturer.
+* Vedligeholdt og fejlrettede eksisterende programkode på baggrund af indmeldinger fra kundeservice og rådgivere.
+* Skrev automatiserede enhedstests og bistod forretningstestere ved godkendelse af nye udgivelser.
+* Dokumenterede ændringer efter bankens gældende ændringsprocedurer.
+
+**Resultat:** Rettidige produktlanceringer og lav fejlrate i de efterfølgende månedsafregninger.
+
+## Uddannelse, certificeringer og kurser
+
+* **Professionsbachelor i softwareudvikling**, Dansk erhvervsakademi (afsluttet 2016).
+* **ITIL Foundation**, certificeret i 2019.
+* **SAFe Practitioner**, certificeret i 2022.
+* **Scrum-kursus i agil leverance**, 2020.
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale).
+* **Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse til opgaver med krav om fortrolighed i både offentlige og finansielle miljøer.

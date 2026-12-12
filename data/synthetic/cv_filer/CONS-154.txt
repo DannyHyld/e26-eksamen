@@ -1,18 +1,113 @@
+CURRICULUM VITAE
+
 Testkonsulent 154
-Mail: konsulent154@example.com | Telefon: +45 00 00 01 54 | Adresse: Testvej 154, 0000 Testby
+Platform- og løsningsarkitekt (banksektoren)
+E-mail: konsulent154@example.com | Telefon: +45 00 00 01 54
+Adresse: Testvej 154, 0000 Testby
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk og engelsk
 
-UDVALGTE OPGAVER I BANKSEKTOREN
+1. PROFIL OG ARBEJDSFORM
 
-Platformarkitekt, ny afviklingsplatform i bank (2021 til 2026)
-Testkonsulent 154 har i fem år fungeret som arkitekt i banksektoren med ansvar for at tegne den tekniske platform bag nye kunde- og betalingsløsninger. Gennem alle fem år fastlagde konsulenten arkitekturen for bankens afviklingsmiljø baseret på Kubernetes og designede den tilhørende opbygning af miljøer og netværk gennem Terraform. Opgaven indebar at skabe ensartede principper for skalerbarhed, adskillelse mellem test og produktion samt dokumenterede godkendelsesforløb over for intern revision.
+Testkonsulent 154 er en erfaren it-arkitekt med 5 års samlet erfaring fra banksektoren. Hovedfokus ligger på at designe robuste, regulerede og skalerbare container- og infrastrukturplatforme med Kubernetes, Terraform og Docker. Konsulenten arbejder metodisk fra forretningsmæssige og regulatoriske krav ned til konkrete referencearkitekturer, sikkerhedszoner og driftsmodeller, som udviklings- og driftsteams kan implementere uden tvetydighed.
 
-Arkitekt, standardisering af applikationsleverancer i bank (2025 til 2026)
-I det seneste år tegnede Testkonsulent 154 desuden retningslinjer for pakning og klargøring af bankens applikationer i Docker, så flere udviklingsteams kunne arbejde efter samme skabelon ved overdragelse til drift.
+I hverdagen kombinerer vedkommende tung teknisk arkitekturfaglighed med evnen til at skabe fælles retning på tværs af sikkerhed, drift, udvikling og ledelse. Konsulenten har på flere opgaver deltaget i styregruppemøder for at fremlægge arkitekturbeslutninger, tekniske risici og handlingsmuligheder for beslutningstagere, mens kernearbejdet altid har været at tegne løsninger, fastlægge standarder og kvalitetssikre det arkitekturmæssige design.
 
-ARKITEKTURTILGANG OG SAMARBEJDE
-Konsulenten arbejder struktureret efter TOGAF og ITIL og er vant til at præsentere beslutningsoplæg for både tekniske specialister og forretningsledelse. I hverdagen foregår samarbejdet tæt med sikkerhedsansvarlige, driftsgrupper og agile leveranceteams.
+Samarbejdsformen er pragmatisk og direkte. Arkitekturbeslutninger dokumenteres kort og præcist med klare begrundelser, så både tekniske teams og revisionsfunktioner kan følge logikken bag de valgte mønstre.
 
-FORMALIA
-Kurser: TOGAF certificering og ITIL Foundation.
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+2. ARKITEKTURPROFIL OG NØGLEKOMPETENCER
+
+Rollerfaring:
+- Arkitekt (platformarkitekt, infrastrukturarkitekt, løsningsarkitekt, teknisk arkitekt): 5 år (2022 til 2026)
+
+Teknologier og erfaringslængde:
+- Kubernetes: 5 år (design af multiklynge-arkitektur, netværkssegmentering, adgangsmodeller og høj tilgængelighed)
+- Terraform: 5 år (design af modulstrukturer, miljøadskillelse, tilstandsstyring og standardiseret infrastruktur som kode)
+- Docker: 1 år (design af standardiserede containerbilleder, lagdeling og sikkerhedsprincipper for kørselsmiljøer)
+
+Brancheerfaring:
+- Bank og finans (5 år): detailbank, erhvervsbank, investeringsbank, realkredit og fælles bankinfrastruktur
+
+3. UDVALGTE KUNDEOPGAVER
+
+Opgave 1: Platformarkitekt for container- og sikkerhedsplatform
+Kunde: Større dansk detailbank (bank)
+Periode: Januar 2026 til december 2026 (1 år)
+Baggrund: Banken ønskede at samle sine kundeorienterede applikationer på en fælles, gennemdokumenteret containerplatform for at forkorte udrulningstiden og samtidig leve op til skærpede tilsynskrav om driftsstabilitet og isolering mellem forretningsområder.
+Arkitekturarbejde:
+- Var arkitekt for bankens nye målarkitektur for containerbaserede kørselsmiljøer baseret på Kubernetes, Terraform og Docker.
+- Designede retningslinjer og referencearkitektur for opbygning, hærdning og livscyklusstyring af Docker-billeder på tværs af udviklingsteams.
+- Tegnede løsningen for klyngeopdeling, sikkerhedszoner og katastrofeberedskab i Kubernetes med fuld adskillelse mellem test og produktion.
+- Fastlagde modularkitekturen i Terraform, så nye forretningsmiljøer kunne oprettes ensartet og sporbart med faste sikkerhedspolitikker.
+- Deltog i styregruppemøder hver måned for at gennemgå arkitekturvalg, tekniske risici og afhængigheder over for programledelsen.
+- Gennemførte arkitekturgennemgange med tekniske specialister for at sikre, at implementeringen fulgte det fastlagte målbillede.
+Effekt: Banken etablerede en ensartet platformsstandard på tværs af seks forretningsområder, halverede gennemløbstiden for nye driftsmiljøer og bestod den årlige tekniske revision uden anmærkninger.
+Teknologier: Kubernetes, Terraform, Docker.
+
+Opgave 2: Infrastrukturarkitekt for grænseoverskridende bankplatform
+Kunde: Nordisk bankkoncern (bank)
+Periode: Januar 2025 til december 2025 (1 år)
+Baggrund: Koncernen skulle konsolidere tre landespecifikke driftsmiljøer til en fælles nordisk platformsarkitektur for at sænke driftsomkostningerne og forenkle efterlevelse af finansielle regler.
+Arkitekturarbejde:
+- Designede en fælles nordisk klyngearkitektur i Kubernetes med klare principper for trafikstyring, fejltolerance og kapacitetsplanlægning.
+- Fastlagde en fælles lagdelt struktur i Terraform til styring af netværk, rettigheder og miljøkonfiguration på tværs af fire lande.
+- Tegnede løsningen for adskillelse af følsomme kundedata og revisionslogning på platforms- og klyngeniveau.
+- Var arkitekt for opgraderings- og livscyklusmodellen, så platformen kunne opdateres uden nedetid for betalings- og rådgivningstjenester.
+- Deltog i styregruppemøder i det nordiske konsolideringsprogram, hvor konsulenten præsenterede tekniske beslutningsoplæg og afklarede arkitekturmæssige prioriteringer.
+Effekt: Koncernen samlede driften på en fælles referencearkitektur, reducerede antallet af afvigende miljøopsætninger markant og forbedrede den planlagte oppetid.
+Teknologier: Kubernetes, Terraform.
+
+Opgave 3: Løsningsarkitekt for modernisering af erhvervsportal
+Kunde: Dansk erhvervs- og investeringsbank (bank)
+Periode: Januar 2024 til december 2024 (1 år)
+Baggrund: Bankens digitale platform for erhvervskunder oplevede flaskehalse ved høj belastning omkring kvartals- og årsafslutninger, og ledelsen iværksatte en arkitekturmæssig genopbygning af driftsfundamentet.
+Arkitekturarbejde:
+- Var arkitekt for afkoblingen af forretningstjenester i selvstændige driftsenheder kørende på Kubernetes.
+- Designede autoskaleringsprincipper, ressourcegrænser og netværkssegmentering i Kubernetes for at sikre stabil svartid under spidsbelastning.
+- Fastlagde principper og skabeloner i Terraform for gentagelig opbygning af miljøer med tydelig adskillelse mellem forretningsdomæner.
+- Udarbejdede arkitekturbeslutninger og sikkerhedsdokumentation til godkendelse i bankens arkitekturråd og risikofunktion.
+- Deltog i styregruppemøder for at formidle fremdrift på de arkitekturmæssige milepæle og afklare tekniske grænseflader med øvrige programmer.
+Effekt: Platformen håndterede efterfølgende årsafslutningen med mere end fordoblet belastning uden driftsforstyrrelser og med kortere gendannelsestid ved fejl.
+Teknologier: Kubernetes, Terraform.
+
+Opgave 4: IT-arkitekt for fælles bankinfrastruktur
+Kunde: Regionalt pengeinstitut og bankfællesskab (bank)
+Periode: Januar 2023 til december 2023 (1 år)
+Baggrund: Flere pengeinstitutter i et fælles driftssamarbejde skulle etablere en standardiseret platform til nye digitale rådgivnings- og selvbetjeningsløsninger med strikte krav til dataseparation mellem institutterne.
+Arkitekturarbejde:
+- Designede en flerkundemodel i Kubernetes, der sikrede logisk og netværksmæssig adskillelse mellem de enkelte pengeinstitutter.
+- Tegnede løsningen for styring af miljøer og infrastrukturpolitikker med Terraform, så manuelle konfigurationstrin blev elimineret.
+- Fastlagde standarder for overvågningspunkter, hændelsesrapportering og gendannelsesøvelser på tværs af hele platformen.
+- Faciliterede arkitekturworkshops med bankernes tekniske repræsentanter og dokumenterede det endelige målbillede.
+Effekt: Testkonsulent 154 leverede en godkendt referencearkitektur, som dannede grundlag for indfasning af syv pengeinstitutter på samme driftsplatform.
+Teknologier: Kubernetes, Terraform.
+
+Opgave 5: Teknisk arkitekt for skalerbar udlånsplatform
+Kunde: Dansk realkredit- og bankkoncern (bank)
+Periode: Januar 2022 til december 2022 (1 år)
+Baggrund: Koncernen skulle udskifte en ældre driftsopsætning for sin digitale låneberegnings- og sagsbehandlingsplatform for at øge ændringshastigheden og styrke it-sikkerheden.
+Arkitekturarbejde:
+- Var arkitekt for overgangen til containerbaseret drift på Kubernetes med fokus på høj tilgængelighed på tværs af to datacentre.
+- Designede grundstrukturen for infrastruktur som kode i Terraform, herunder navngivning, rettighedsmodeller og ændringskontrol.
+- Tegnede løsningen for sikker kommunikation mellem platformens interne komponenter og eksisterende kernebanksystemer.
+- Fastlagde arkitekturprincipper for fejlhåndtering, kapacitetstest og teknisk dokumentation før overdragelse til drift.
+Effekt: Koncernen opnåede en mere forudsigelig udrulningsproces og øgede driftsstabiliteten i de kundevendte låneløsninger.
+Teknologier: Kubernetes, Terraform.
+
+4. UDDANNELSE, CERTIFICERINGER OG RAMMEFORHOLD
+
+Uddannelse:
+- Cand.scient. i datalogi, dansk universitet (afsluttet 2019)
+
+Metodecertificeringer og kurser:
+- TOGAF Certified Enterprise Architect
+- ITIL Foundation
+- Professional Scrum Master (Scrum)
+- Kurser i it-risikostyring, driftskontinuitet og tilsynskrav i den finansielle sektor (2023 og 2025)
+
+Sprog:
+- Dansk: Modersmål, sikker formidler i skrift og tale på både teknisk og ledelsesmæssigt niveau
+- Engelsk: Flydende i skrift og tale, omfattende erfaring fra nordiske og internationale finansprogrammer
+
+Sikkerhedsgodkendelse:
+- Gyldig sikkerhedsgodkendelse (aktiv og kan dokumenteres ved opstart)

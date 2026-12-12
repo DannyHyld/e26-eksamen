@@ -1,17 +1,171 @@
-Testkonsulent 110
-konsulent110@example.com | +45 00 00 01 10 | Testvej 110, 0000 Testby
+# CV: Testkonsulent 110
 
-PRÆSENTATION
-Gennem elleve år som projektleder i banksektoren, fra 2015 til 2026, har Testkonsulent 110 styret komplekse sikkerheds- og complianceprogrammer for danske pengeinstitutter. Rollen har gennem hele karrieren handlet om ledelse, budgetansvar, risikostyring og koordination mellem it-drift, revision og direktion. Vedkommende formår at holde ro på tidsplaner og leverancer, når nye myndighedskrav skal omsættes i praksis.
+**IT-projektleder med speciale i informationssikkerhed og regulatoriske programmer i banksektoren**
 
-SIKKERHEDSPROGRAMMER I BANKSEKTOREN
-Zero Trust (5 år, 2021 til 2026): Ledte et femårigt transformationsprogram, hvor adgangsstyring og netværkssegmentering blev udrullet på tværs af forretningsområder. Havde det overordnede budgetansvar og koordinerede både interne afdelinger og eksterne konsulenthuse.
+Navn: Testkonsulent 110
+E-mail: konsulent110@example.com
+Telefon: +45 00 00 01 10
+Adresse: Testvej 110, 0000 Testby
+Sprog: Dansk (modersmål)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-ISO 27001 (3 år, 2018 til 2021): Var ansvarlig for et treårigt forløb frem mod certificering og efterfølgende vedligeholdelse af ledelsessystemet for informationssikkerhed. Styrede arbejdsgrupper, politikopdateringer og ledelsesrapportering.
+---
 
-NIS2 (2 år, 2024 til 2026): Koordinerede og styrede bankens toårige forberedelsesprojekt for overholdelse af NIS2-krav, herunder gap-analyser, handleplaner og opfølgning i styregruppen.
+## Ledelsesprofil
 
-SIEM (2 år, 2019 til 2021): Ledte et toårigt anskaffelses- og implementeringsprojekt for en central SIEM-løsning med fokus på leverandørstyring, driftsmodel og overdragelse til bankens sikkerhedsdrift.
+Jeg har 11 års sammenhængende erfaring som projektleder i den danske og nordiske banksektor, hvor jeg har ledet forretningskritiske programmer inden for informationssikkerhed, regulatorisk efterlevelse og driftsrobusthed. Gennem hele min karriere har jeg arbejdet i krydsfeltet mellem direktion, risikofunktioner, intern revision og de tekniske specialister, der skal omsætte lovkrav og sikkerhedsstrategier til fungerende hverdag i banken.
 
-KVALIFIKATIONER OG FORMALIA
-Cand.merc. med certificeringer i PRINCE2 og ITIL. Testkonsulent 110 arbejder til daglig på dansk og har gyldig sikkerhedsgodkendelse.
+Min ledelsesstil er struktureret, tydelig og pragmatisk. Jeg lægger vægt på klare mandater, realistiske tidsplaner og gennemsigtig risikorapportering, så styregrupper kan træffe rettidige beslutninger uden overraskelser. I pressede faser op mod myndighedsfrister eller eksterne revisioner skaber Testkonsulent 110 ro ved at skære opgaverne til, afklare ejerskab på tværs af afdelinger og fjerne forhindringer for leveranceteamene. Jeg er vant til at have fuldt budgetansvar, forhandle leveranceaftaler med eksterne samarbejdspartnere og forankre nye arbejdsgange i driftsorganisationen, så resultaterne holder efter projektets afslutning.
+
+## Nøgleerfaring og fagområder
+
+* **Projektledelse i banksektoren:** 11 år (2015 til 2026) med ansvar for styregrupper, budgetter, leverandørstyring og forankring i drift
+* **Zero Trust:** 5 års projektledelseserfaring (2019 til 2024) på tværs af tre større finansielle institutter
+* **ISO 27001:** 3 års projektledelseserfaring (2016 til 2019) med opbygning, certificeringsforberedelse og forankring af ledelsessystemer for informationssikkerhed
+* **NIS2:** 2 års projektledelseserfaring (2024 til 2026) med regulatorisk kortlægning, styringsmodeller og efterlevelse i detailbank
+* **SIEM:** 2 års projektledelseserfaring (2024 til 2026) med programstyring af ny sikkerhedsovervågning og hændelseshåndtering
+* **Branche:** Bank, realkredit, sparekasser og fælles bankservicecentre
+
+---
+
+## Projekthistorik
+
+### Større dansk detailbank
+**Periode:** Fra efteråret 2024 til efteråret 2026 (2 år)
+**Rolle:** Program- og senior projektleder
+**Branche:** Bank
+**Fagområder og rammer:** NIS2, SIEM
+
+**Forretningsmæssig baggrund:** Banken igangsatte et toårigt strategisk sikkerhedsprogram for at opfylde kravene i NIS2 og samtidig løfte sin samlede evne til at opdage, vurdere og indberette sikkerhedshændelser ved hjælp af en ny løsning til SIEM. Programmet omfattede både bankens it-organisation, risikostyring, jura, indkøb og udvalgte driftsleverandører.
+
+**Ledelsesansvar og udførte opgaver:**
+* Ledte det samlede toårige program med fuldt budgetansvar, bemandingsplanlægning og løbende afrapportering til bankens direktion og risikokomité.
+* Styrede arbejdsstrømmen omkring NIS2, herunder kortlægning af afvigelser, fastlæggelse af ledelsesansvar, opdatering af leverandørkontrakter og opbygning af nye indberetningsgange ved alvorlige hændelser.
+* Var ansvarlig for leveranceplanen omkring indførelsen af SIEM, hvor jeg koordinerede indkobling af bankens kritiske systemer, udarbejdelse af overvågningsregler og træning af driftsberedskabet.
+* Koordinerede samarbejdet mellem bankens interne sikkerhedsafdeling, juridisk afdeling og eksterne leverandører, så tekniske milepæle og dokumentationskrav fulgtes ad.
+* Etablerede faste risikogennegange og håndterede afhængigheder til bankens øvrige it-projekter for at undgå flaskehalse i nøgleressourcer.
+* Ledte gennemførelsen af realistiske beredskabs- og hændelsesøvelser, der afprøvede samspillet mellem SIEM-overvågningen og ledelsens krisehåndtering under NIS2.
+
+**Resultat og overdragelse:** Banken opnåede dokumenteret efterlevelse af NIS2-kravene inden for budgetrammen og fik sat en fuldt operationel SIEM-overvågning i drift med klare ansvarsfordelinger og driftsaftaler overdraget til den faste sikkerhedsorganisation.
+
+---
+
+### Nordisk bankkoncern
+**Periode:** Fra efteråret 2023 til efteråret 2024 (1 år)
+**Rolle:** Senior IT-projektleder
+**Branche:** Bank
+**Fagområder og rammer:** Zero Trust
+
+**Forretningsmæssig baggrund:** Koncernen ønskede at fuldføre sidste fase af sin sikkerhedsstrategi ved at udbrede Zero Trust til samtlige medarbejderarbejdspladser, eksterne konsulentadgange og forretningsapplikationer på tværs af organisationen.
+
+**Ledelsesansvar og udførte opgaver:**
+* Ledte gennemførelsen af udrulningsplanen for Zero Trust på tværs af hovedkontor, filialer og eksterne samarbejdspartnere.
+* Styrede projektets økonomi, leveranceplaner og milepæle med månedlig rapportering til koncernens sikkerhedsstyregruppe.
+* Koordinerede ændringsledelse og intern kommunikation, så skærpede krav til løbende verificering og adgangsbegrænsning ikke skabte driftsstop for kundevendte rådgivere.
+* Var ansvarlig for afklaring af undtagelser og midlertidige overgangsordninger sammen med forretningsområderne og intern revision.
+* Sikrede løbende kvalitetssikring af leverandørleverancer og styrede overgangen fra projekt til stabil hverdagsdrift.
+
+**Resultat og overdragelse:** Over 95 procent af målgruppens adgange blev flyttet ind i den nye Zero Trust-model inden projektets afslutning, og der blev overdraget en fast styringsmodel til løbende opfølgning på resterende specialsystemer.
+
+---
+
+### Dansk erhvervs- og investeringsbank
+**Periode:** Fra efteråret 2021 til efteråret 2023 (2 år)
+**Rolle:** IT-projektleder
+**Branche:** Bank
+**Fagområder og rammer:** Zero Trust
+
+**Forretningsmæssig baggrund:** Banken gennemførte en grundlæggende styrkelse af sikkerheden omkring sine erhvervs- og handelsplatforme efter skærpede forventninger fra bestyrelse og tilsynsmyndigheder.
+
+**Ledelsesansvar og udførte opgaver:**
+* Havde det overordnede projekt- og budgetansvar for bankens toårige indsats for at indføre Zero Trust omkring forretningskritiske systemer og interne netværkszoner.
+* Ledte et tværfagligt projektteam bestående af sikkerhedsarkitekter, driftsspecialister og systemejere fra handels- og kreditområderne.
+* Styrede opdelingen af projektet i overskuelige leverancebølger, så hver bølge kunne afprøves og godkendes uden risiko for bankens daglige markedshandel.
+* Koordinerede løbende afstemninger med intern revision og eksterne sikkerhedskonsulenter om dokumentation og testresultater.
+* Fulgte tæt op på leverandørkontrakter, tidsplaner og risikomitigering, når uforudsete afhængigheder til ældre systemer dukkede op.
+
+**Resultat og overdragelse:** Banken fik etableret skarp opdeling og løbende kontrol efter Zero Trust-principperne på sine mest følsomme platforme uden driftsafbrydelser i åbningstiden. Testkonsulent 110 overdrog en samlet gevinst- og driftsplan til bankens sikkerhedschef.
+
+---
+
+### Dansk realkredit- og bankkoncern
+**Periode:** Fra efteråret 2019 til efteråret 2021 (2 år)
+**Rolle:** Projektleder
+**Branche:** Bank
+**Fagområder og rammer:** Zero Trust
+
+**Forretningsmæssig baggrund:** Koncernen ønskede at bevæge sig væk fra en traditionel tillidsmodel på det interne netværk og igangsatte sit første større program for gradvis indførelse af Zero Trust.
+
+**Ledelsesansvar og udførte opgaver:**
+* Ledte foranalyse, planlægning og de første tre implementeringsbølger af koncernens Zero Trust-program.
+* Udarbejdede business case, projektmandat, tidsplan og risikolog til direktion og styregruppe.
+* Styrede samarbejdet mellem it-drift, forretningsenheder og informationssikkerhed om prioritering af de vigtigste systemgrupper.
+* Koordinerede testforløb, pilotafprøvninger i udvalgte afdelinger og efterfølgende justering af arbejdsgange før bred udrulning.
+* Var ansvarlig for leverandørstyring og opfølgning på aftalte leverancer, tidsforbrug og kvalitet.
+
+**Resultat og overdragelse:** Programmet leverede et gennemprøvet fundament for Zero Trust og dokumenterede arbejdsgange, som koncernen byggede videre på i efterfølgende faser.
+
+---
+
+### Regional dansk sparekasse
+**Periode:** Fra efteråret 2017 til efteråret 2019 (2 år)
+**Rolle:** IT-projektleder
+**Branche:** Bank
+**Fagområder og rammer:** ISO 27001
+
+**Forretningsmæssig baggrund:** Sparekassen havde besluttet at opbygge et formaliseret ledelsessystem for informationssikkerhed efter ISO 27001 for at styrke den interne styring og imødekomme krav fra samarbejdspartnere og bestyrelse.
+
+**Ledelsesansvar og udførte opgaver:**
+* Ledte hele projektet fra indledende modenhedsvurdering til fuld implementering af politikker, risikoprocesser og kontroller efter ISO 27001.
+* Styrede arbejdsgrupper på tværs af it, compliance, HR og forretning for at sikre ejerskab til de nye sikkerhedsprocesser i hele sparekassen.
+* Havde ansvar for projektbudget, fremdriftsrapportering til ledelsen og koordinering med ekstern auditor op til den endelige gennemgang.
+* Planlagde og gennemførte interne for-audits og opfølgning på fundne afvigelser, så alle væsentlige punkter var lukket før godkendelse.
+* Sørgede for træning af procesejere og udarbejdelse af et overskueligt årshjul for løbende ledelsesevaluering.
+
+**Resultat og overdragelse:** Sparekassen gennemførte ekstern gennemgang efter ISO 27001 uden væsentlige afvigelser og overtog et velfungerende årshjul for informationssikkerhed.
+
+---
+
+### Dansk nichebank
+**Periode:** Fra efteråret 2016 til efteråret 2017 (1 år)
+**Rolle:** Projektleder
+**Branche:** Bank
+**Fagområder og rammer:** ISO 27001
+
+**Forretningsmæssig baggrund:** Banken stod i en vækstfase med flere nye eksterne samarbejdspartnere og havde brug for at få bragt sine sikkerhedspolitikker, risikovurderinger og leverandørkrav på linje med ISO 27001.
+
+**Ledelsesansvar og udførte opgaver:**
+* Styrede kortlægningen af eksisterende politikker og driftsrutiner op mod kravene i ISO 27001.
+* Koordinerede opdatering af risikoregister, beredskabsplaner og leverandørvurderinger sammen med bankens ledelse og driftsansvarlige.
+* Ledte ugentlige fremdriftsmøder og sikrede, at beslutninger om accept eller reduktion af risici blev dokumenteret formelt i ledelsen.
+* Udarbejdede overdragelsesplan og introduktionsmateriale til bankens nyansatte sikkerhedskoordinator.
+
+**Resultat og overdragelse:** Banken fik et sammenhængende rammeværk baseret på ISO 27001, som forkortede sagsbehandlingstiden ved nye leverandør- og partnergodkendelser.
+
+---
+
+### Fælles servicecenter for danske pengeinstitutter
+**Periode:** Fra efteråret 2015 til efteråret 2016 (1 år)
+**Rolle:** IT-projektleder
+**Branche:** Bank
+**Fagområder og rammer:** It-governance, driftsberedskab og ændringsstyring
+
+**Forretningsmæssig baggrund:** Servicecentret skulle ensarte sine procedurer for driftsberedskab, ændringsstyring og leverandøropfølgning på tværs af de tilknyttede pengeinstitutter.
+
+**Ledelsesansvar og udførte opgaver:**
+* Ledte arbejdsgrupper med repræsentanter fra flere pengeinstitutter for at fastlægge fælles krav til beredskabsøvelser og hændelsesrapportering.
+* Styrede tidsplan, ressourcer og leverancer for indførelsen af nye godkendelsesgange ved større driftsændringer.
+* Koordinerede gennemførelsen af årets fælles beredskabsøvelse og samlede opfølgningspunkter til ledelsen.
+* Udarbejdede faste skabeloner til statusrapportering og leverandørgennemgang, som blev forankret i driften.
+
+**Resultat og overdragelse:** Servicecentret opnåede en mere ensartet og dokumenterbar driftsstyring på tværs af pengeinstitutterne og markant højere deltagelse og kvalitet i de årlige beredskabsøvelser.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Cand.merc. i strategi, organisation og ledelse**, dansk handelshøjskole (afsluttet 2015)
+* **PRINCE2 Practitioner** (projektledelse og styregruppearbejde)
+* **SAFe Agilist** (skaleret agil program- og leverancestyring)
+* **ITIL 4 Foundation** (servicestyring og driftsforankring)
+* **Kursus i risikostyring, revision og ledelsesrapportering i finansielle virksomheder** (2018)

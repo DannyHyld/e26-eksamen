@@ -1,27 +1,128 @@
-Testkonsulent 206
-Testvej 206, 0000 Testby | +45 00 00 02 06 | konsulent206@example.com
+# CV: Testkonsulent 206
 
-Fakta
-Rolle: IT-sikkerhedsspecialist (ni år, 2017 til 2026)
-Branche: Banksektoren
-Sprog: Dansk og engelsk
-Sikkerhedsgodkendelse: Har aktiv sikkerhedsgodkendelse
+**Kontaktdata**
+Navn: Testkonsulent 206
+Mail: konsulent206@example.com
+Telefon: +45 00 00 02 06
+Adresse: Testvej 206, 0000 Testby
+Status: Aktiv og tilgængelig for nye opgaver
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-Faglig profil
-Testkonsulent 206 har gennem ni år designet sikkerhedsløsninger for danske og nordiske banker. Arbejdet spænder fra overordnede principper til konkrete tekniske designbeslutninger, altid i tæt samarbejde med bankens jurister, risikochefer og driftsteams under ITIL og TOGAF.
+## Personlig og faglig profil
 
-Udvalgte opdrag i banksektoren
+Testkonsulent 206 er en erfaren selvstændig IT-sikkerhedsspecialist med ni års sammenhængende erfaring fra den finansielle sektor. Gennem hele karrieren har fokus ligget på at designe sikkerhedsarkitektur, adgangsmodeller, logningsstrukturer og ledelsessystemer, der kan bære både den daglige bankdrift og strenge tilsynskrav. Arbejdsformen er analytisk og struktureret, og der lægges stor vægt på at skabe løsninger, som både forretningsenheder, risikofunktioner og driftsafdelinger reelt kan arbejde med i hverdagen.
 
-Sikkerhedsmodernisering i erhvervsbank (2020 til 2026)
-* Designede målbillede og segmenteringsprincipper baseret på Zero Trust gennem i alt syv år (påbegyndt i 2019).
-* Fastlagde styringsramme, kontroller og dokumentationsstruktur til ISO 27001 gennem seks år fra 2020 til 2026.
-* Tegnede udvidet design for SIEM med fokus på detektering af misbrug og hurtig hændelsesrespons.
-* Var arkitekt for fornyelse af IAM med strammere rettighedsstyring for privilegerede brugere og automatiseret godkendelsesflow.
+I samarbejdet er Testkonsulent 206 rolig, direkte og forberedt. Når sikkerhedskrav støder sammen med stramme leverancefrister i et bankprogram, handler det om at stille skarpe spørgsmål, synliggøre konsekvenserne uden dramatik og pege på et konkret design, som alle parter kan træffe beslutning ud fra. Kommunikation med både tekniske specialister, interne revisorer og ledelsesgrupper foregår på et tydeligt og jordnært dansk eller engelsk, hvor faglige vurderinger kobles direkte til forretningsrisiko og dokumentationsbehov.
 
-Etablering af sikkerhedsfundament i detailbank (2017 til 2020)
-* Var arkitekt for bankens første samlede løsning inden for SIEM, så sikkerhedshændelser kunne følges ensartet på tværs af kerneplatforme (samlet ni års erfaring med SIEM fra 2017 til 2026).
-* Designede central struktur for IAM for både interne medarbejdere og eksterne konsulenter (samlet ni års erfaring med IAM fra 2017 til 2026).
-* Påbegyndte i 2019 designet af Zero Trust principper for fjernadgang og intern netværksadskillelse.
+## Faglige kerneområder
 
-Certificeringer
-TOGAF Foundation og ITIL 4 Foundation. Testkonsulent 206 kommunikerer ubesværet på dansk og engelsk og har gyldig sikkerhedsgodkendelse.
+- Rolle: Sikkerhedsspecialist og IT-sikkerhedsspecialist (9 år i banksektoren)
+- Arbejdsform: Design, arkitektur, målbilleder, politikker og kontrolrammer
+- SIEM: 9 års erfaring med design af logarkitektur, korrelationsregler og overvågningsmodeller
+- IAM: 9 års erfaring med design af identitetsstyring, rollemodeller og rettighedsprocesser
+- Zero Trust: 7 års erfaring med design af segmentering, tillidsmodeller og adgangskontrol
+- ISO 27001: 6 års erfaring med design og forankring af informationssikkerhedsledelse og årshjul
+
+## Projekt- og ansættelseshistorik
+
+### Større dansk detailbank (Bank)
+**Periode:** Foråret 2025 til december 2026
+**Rolle:** Sikkerhedsspecialist
+
+**Forretningsmæssig baggrund:** Banken gennemførte en gennemgribende omlægning af sine kerneprocesser for brugeradgang og sikkerhedsovervågning som forberedelse til en kommende koncernrevision og skærpede krav til operationel modstandskraft.
+
+**Opgaver og ansvar:**
+- Designede en samlet Zero Trust målbilledemodel for adgang mellem medarbejdere, interne systemer og eksterne samarbejdspartnere.
+- Fastlagde en opdateret IAM rolle- og rettighedsmodel med tydelig funktionsadskillelse mellem bestilling, godkendelse og recertificering.
+- Tegnede løsningen for udvidet logopsamling og hændelseskorrelation i bankens SIEM, så kritiske kontobevægelser og privilegerede handlinger blev dækket ensartet.
+- Udarbejdede kontrolbeskrivelser og risikovurderinger tilpasset ISO 27001, så tekniske kontroller hang sammen med ledelsesrapporteringen.
+- Afholdt workshops med systemejere og intern revision for at afstemme undtagelsesprocesser og ejerskab.
+
+**Resultat og overdragelse:** Samtlige designpakker blev godkendt i bankens arkitektur- og risikoudvalg uden anmærkninger, og overdragelsen til driftsorganisationen skete via gennemgåede håndbøger og faste målepunkter.
+**Teknologier:** Zero Trust, IAM, SIEM, ISO 27001
+
+### Nordisk finanskoncern (Bank)
+**Periode:** 2023 til foråret 2025
+**Rolle:** IT-sikkerhedsspecialist
+
+**Forretningsmæssig baggrund:** Efter en sammenlægning af to forretningsområder havde koncernen behov for at harmonisere sikkerhedsstandarder, overvågning og adgangsstyring på tværs af danske og engelsksprogede enheder.
+
+**Opgaver og ansvar:**
+- Var arkitekt for en fælles Zero Trust adgangsstrategi, der fjernede afhængigheden af brede netværksrettigheder for eksterne konsulenter og interne driftsteams.
+- Designede koncernens tværgående IAM livscyklus fra ansættelse til fratrædelse med krav til løbende rettighedsgennemgang.
+- Fastlagde kravspecifikation og alarmeringshierarki i SIEM for at nedbringe antallet af falske positiver og skærpe responstider ved mistænkelige mønstre.
+- Udarbejdede gap-analyser og styringsdokumenter mod ISO 27001 som grundlag for en fælles certificeringsplan.
+- Rådgav programledelsen om prioritering af sikkerhedstiltag ud fra forretningskritikalitet.
+
+**Resultat og overdragelse:** Koncernen opnåede en ensartet sikkerhedsramme på tværs af enhederne, og det interne sikkerhedsteam overtog designet med faste skabeloner til fremtidige systemtilslutninger.
+**Teknologier:** Zero Trust, IAM, SIEM, ISO 27001
+
+### Dansk realkredit- og bankkoncern (Bank)
+**Periode:** I to år fra 2021 til 2023
+**Rolle:** Sikkerhedsspecialist
+
+**Forretningsmæssig baggrund:** Virksomheden ønskede at formalisere sit arbejde med informationssikkerhed og etablere et revisionsklart ledelsessystem samtidig med en modernisering af adgangsstyringen.
+
+**Opgaver og ansvar:**
+- Designede strukturen for koncernens ledelsessystem for informationssikkerhed efter ISO 27001, herunder risikometode, ledelsesevaluering og årshjul.
+- Fastlagde principper for Zero Trust på interne rådgiverplatforme og følsomme kunderegistre.
+- Tegnede løsningen for opstramning af IAM rettigheder for medarbejdere med udvidede driftsbeføjelser.
+- Designede nye brugssager og logningskrav til SIEM, så revisionsspor for dataudtræk kunne dokumenteres entydigt.
+- Gennemførte gennemgange med eksterne auditorer før selve hovedrevisionen.
+
+**Resultat og overdragelse:** Organisationen bestod sin eksterne gennemgang uden væsentlige afvigelser, og den faste sikkerhedsansvarlige overtog et komplet årshjul.
+**Teknologier:** ISO 27001, Zero Trust, IAM, SIEM
+
+### Regional dansk sparekasse (Bank)
+**Periode:** 2020 til 2021
+**Rolle:** IT-sikkerhedsspecialist
+
+**Forretningsmæssig baggrund:** Øget hjemmearbejde og nye digitale kundekanaler stillede krav om en mere findelt adgangsmodel og stærkere overvågning af kritiske systemer.
+
+**Opgaver og ansvar:**
+- Designede de første byggeklodser til sparekassens Zero Trust arkitektur med fokus på identitetsbaseret godkendelse og mindste nødvendige rettighed.
+- Var arkitekt for en forenkling af eksisterende IAM roller på tværs af filialnet og hovedkontor.
+- Fastlagde logningsstandarder og opbevaringskrav til SIEM i samarbejde med juridisk afdeling og drift.
+- Udarbejdede beslutningsoplæg til direktionen om investeringer i sikkerhedskontroller og risikoreduktion.
+
+**Resultat og overdragelse:** Sparekassen fik reduceret antallet af forældede brugerrettigheder markant og stod klar med en dokumenteret overgangsplan til det faste it-team.
+**Teknologier:** Zero Trust, IAM, SIEM
+
+### Nordisk investerings- og erhvervsbank (Bank)
+**Periode:** 2019 til 2020
+**Rolle:** Sikkerhedsspecialist
+
+**Forretningsmæssig baggrund:** Banken skulle styrke overvågningen af handels- og afviklingsmiljøer og sikre klar dokumentation over for finansielle tilsynsmyndigheder.
+
+**Opgaver og ansvar:**
+- Designede udvidet overvågningsdækning i SIEM for centrale betalings- og handelsplatforme.
+- Fastlagde regler for adskillelse af driftsroller og forretningsroller i bankens IAM struktur.
+- Tegnede løsningen for rapportering af adgangsafvigelser til månedsstatus for risikokomitéen.
+- Bidrog til planlægning af beredskabsøvelser med fokus på hændelseshåndtering og eskalering.
+
+**Resultat og overdragelse:** Tilsynsrapporteringen blev standardiseret, og overvågningsteamet overtog et opdateret katalog over alarmer og handleplaner.
+**Teknologier:** SIEM, IAM
+
+### Mellemstor dansk erhvervsbank (Bank)
+**Periode:** 2018 til 2019
+**Rolle:** Sikkerhedsspecialist
+
+**Forretningsmæssig baggrund:** Banken stod over for en intern oprydning i adgangsstyring og central logning efter bemærkninger fra den eksterne revision.
+
+**Opgaver og ansvar:**
+- Designede bankens første samlede kravkatalog til central logopsamling og hændelsesanalyse i SIEM.
+- Fastlagde nye godkendelsesgange og rollebeskrivelser i IAM for både fastansatte og eksterne leverandører.
+- Udarbejdede designnotater og retningslinjer, der gjorde det enkelt for afdelingsledere at gennemføre halvårlige rettighedstjek.
+- Koordinerede den tekniske afklaring med bankens driftsleverandør for at sikre sporbarhed.
+
+**Resultat og overdragelse:** Revisionsbemærkningerne blev lukket inden tidsfristen, og dokumentationen blev indarbejdet i bankens faste sikkerhedshåndbog.
+**Teknologier:** SIEM, IAM
+
+## Uddannelse og certificeringer
+
+- Cand.merc.(it.), Handelshøjskole i Danmark, afsluttet 2017
+- TOGAF certificeret virksomheds- og løsningsarkitekt
+- ITIL Foundation inden for it-serviceledelse
+- PRINCE2 Foundation projektledelsesmetode
+- Løbende kurser i risikostyring, intern revision og finansiel sikkerhedsgovernance

@@ -1,21 +1,124 @@
-Testkonsulent 230
-Adresse: Testvej 230, 0000 Testby
-Telefon: +45 00 00 02 30
-Mail: konsulent230@example.com
+# CV: Testkonsulent 230
 
-OVERBLIK
-Rolle: Sikkerheds- og IT-arkitekt i ti år (2016 til 2026)
-Sektor: Medicinalindustri (pharma)
-Kompetencer med årsangivelse: NIS2 (9 år), IAM (9 år), ISO 27001 (6 år), Zero Trust (6 år)
-Sprog: Dansk i skrift og tale
-Godkendelse: Sikkerhedsgodkendt
+**Rolle:** Senior sikkerheds- og enterprisearkitekt (pharma)
+**E-mail:** konsulent230@example.com
+**Telefon:** +45 00 00 02 30
+**Adresse:** Testvej 230, 0000 Testby
+**Status:** Aktiv freelancekonsulent
+**Sprog:** Dansk
+**Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse
 
-ARKITEKTERFARING I PHARMA
-Testkonsulent 230 har i et årti tegnet sikkerhedsarkitektur for danske medicinalvirksomheder, hvor høje krav til informationssikkerhed, dokumentation og produktionsstabilitet er afgørende.
+## Personlig og faglig profil
 
-Fra 2020 til 2026 var konsulenten ledende arkitekt for virksomhedens informationssikkerhedsmodel. Testkonsulent 230 designede kontrolrammer og ledelsesprocesser efter ISO 27001 gennem seks år og fastlagde samtidig en samlet Zero Trust-arkitektur for segmentering og adgangskontrol over de samme seks år. Sideløbende har vedkommende siden 2017, i alt ni år, designet identitets- og rettighedsstrukturer inden for IAM samt udarbejdet arkitekturkrav og modenhedsplaner rettet mod NIS2 (ni år, fra forberedende EU-sikkerhedskrav til fuld efterlevelse).
+Jeg har ti års erfaring som arkitekt i medicinal- og biotekbranchen (2017 til december 2026) med særligt fokus på informationssikkerhed, identitets- og adgangsarkitektur samt regulatorisk robusthed i kritiske produktions- og forskningsmiljøer. I pharma-sektoren handler it-sikkerhed direkte om patientsikkerhed, leveringssikkerhed og beskyttelse af forretningskritiske data, og min opgave er at designe arkitekturer, der både opfylder stramme myndighedskrav og fungerer i en travl hverdag.
 
-Fra 2016 til 2020 bestod arbejdet i at tegne overordnede sikkerhedsprincipper for forsknings- og produktionsmiljøer, gennemføre arkitekturreviews og sparre med compliance, intern revision og driftsorganisationen.
+I samarbejdet med ledelser, kvalitetsafdelinger og tekniske specialister arbejder jeg metodisk, roligt og uden unødvendig dramatik. Jeg er vant til at stå på mål for arkitekturbeslutninger over for både direktion, interne revisorer og driftsfolk, og jeg lægger stor vægt på at forklare risici og valg i et klart dansk sprog. Testkonsulent 230 trives bedst i komplekse organisationer, hvor produktions-it, laboratorier og koncern-it skal bringes til at spille sammen under fælles sikkerhedsprincipper. Når tidsplanen er stram op mod et tilsyn, en certificering eller en større systemomlægning, skaber jeg hurtigt overblik over de væsentligste sårbarheder, prioriterer indsatsen efter reel risiko og sikrer, at dokumentation og arkitekturtegninger hænger sammen med virkeligheden. Jeg har en gyldig sikkerhedsgodkendelse og er vant til at arbejde med fortrolige og forretningskritiske miljøer.
 
-METODE OG UDDANNELSE
-Uddannet civilingeniør i IT og certificeret i TOGAF samt ITIL. Har stor erfaring med risikovurderinger, arkitekturboards og tæt samarbejde med topledelse og fagspecialister.
+## Arkitekturprofil og kerneområder
+
+- **Arkitekturerfaring:** 10 år som sikkerheds- og løsningsarkitekt i pharma (2017 til 2026).
+- **Kerneområder og teknologier:** NIS2 (9 år, 2018 til 2026), IAM (9 år, 2018 til 2026), ISO 27001 (6 år, 2021 til 2026) samt Zero Trust (6 år, 2021 til 2026).
+- **Arbejdsform:** Mål- og referencearkitektur, sikkerhedsprincipper, identitets- og rettighedsmodeller, segmenteringsdesign, risikovurdering, arkitekturgennemgange og overdragelse til drift og sikkerhedsorganisation.
+- **Rammeværk og metoder:** TOGAF, ITIL og agil leverance.
+
+## Projekt- og ansættelseshistorik
+
+### Ledende sikkerhedsarkitekt, Større dansk medicinalkoncern (pharma)
+**Periode:** Januar 2025 til december 2026 (2 år)
+**Baggrund:** Koncernen skulle samle sit sikkerheds- og compliance-program på tværs af danske produktionsanlæg, laboratorier og koncernfunktioner for at sikre fuld efterlevelse af skærpede europæiske sikkerhedskrav og styrke modstandskraften mod driftsforstyrrelser.
+
+**Arkitekturopgaver og leverancer:**
+- Designede koncernens samlede sikkerheds- og målarkitektur, der forbandt tekniske sikringskrav fra NIS2 med ledelsessystemets struktur i ISO 27001.
+- Var arkitekt for næste generation af virksomhedens identitets- og adgangsplatform i IAM med klar livscyklusstyring for fastansatte, eksterne konsulenter og tekniske konti.
+- Fastlagde principper og referencearkitektur for Zero Trust på tværs af brugere, enheder og produktionsnære systemer med tydelig adskillelse af rettigheder og adgangszoner.
+- Tegnede løsningen for sporbar godkendelse af privilegerede adgange i regulerede produktionsmiljøer i tæt dialog med kvalitetssikring.
+- Gennemførte løbende arkitekturgennemgange med projektteams og rådgav it-direktøren om prioritering af risikoreducerende tiltag.
+
+**Resultat og overdragelse:** Koncernen opnåede en sammenhængende og reviderbar sikkerhedsarkitektur på tværs af alle danske lokationer. Løsningen og tilhørende arkitekturstandarder blev overdraget til koncernens interne sikkerhedsarkitekter i december 2026.
+**Anvendte rammer og teknologier:** NIS2, ISO 27001, Zero Trust, IAM.
+
+### Sikkerheds- og løsningsarkitekt, Nordisk lægemiddelproducent (pharma)
+**Periode:** I to år fra 2023 til 2024
+**Baggrund:** Virksomheden oplevede stigende krav fra både myndigheder og samarbejdspartnere til adgangskontrol, dokumentation af sikkerhedsstyring og beskyttelse af kritiske produktionsdata.
+
+**Arkitekturopgaver og leverancer:**
+- Fastlagde en ny referencearkitektur for Zero Trust, som erstattede tidligere tillidsbaserede adgangsmodeller mellem interne netværkszoner.
+- Designede ny rolle- og rettighedsmodel i IAM, herunder strammere krav til godkendelse, periodisk gennemgang af adgange og adskillelse af opgaver i GxP-kritiske systemer.
+- Udarbejdede arkitekturkrav og kontrolramme, der bragte virksomhedens centrale driftsprocesser i overensstemmelse med ISO 27001 og kravene under NIS2.
+- Modellerede hændelses- og beredskabsafhængigheder mellem forretningskritiske systemer og udarbejdede beslutningsoplæg til sikkerhedskomitéen.
+- Sparrede med implementeringsteams for at sikre, at arkitekturprincipperne blev omsat ensartet i driften.
+
+**Resultat og overdragelse:** Virksomheden bestod sin eksterne certificeringsrevision uden væsentlige afvigelser og fik væsentligt bedre overblik over brugerrettigheder på tværs af alle afdelinger.
+**Anvendte rammer og teknologier:** Zero Trust, IAM, ISO 27001, NIS2.
+
+### Sikkerhedsarkitekt, Dansk biotek- og medicinalvirksomhed (pharma)
+**Periode:** Fra 2021 til 2022 (2 år)
+**Baggrund:** Efter en periode med hurtig ekspansion og flere nye forskningsprojekter manglede virksomheden en samlet sikkerhedsarkitektur og en struktureret ramme for informationssikkerhed.
+
+**Arkitekturopgaver og leverancer:**
+- Designede virksomhedens første samlede arkitekturramme for informationssikkerhed forankret i ISO 27001.
+- Tegnede løsningen for indførelse af Zero Trust-principper omkring adgang til følsomme forsknings- og produktionsdata.
+- Var arkitekt for centralisering af brugerstyring og rettighedstildeling i IAM, så oprettelse og nedlæggelse af adgange fulgte faste, dokumenterede arbejdsgange.
+- Fastlagde tekniske og organisatoriske arkitekturkrav rettet mod NIS2, herunder risikostyring i leverandørkæden og krav til forsyningskritiske systemer.
+- Dokumenterede hele målarkitekturen og trænede interne systemejere i at anvende arkitekturprincipperne ved nye indkøb.
+
+**Resultat og overdragelse:** Virksomheden fik et solidt og dokumenteret sikkerhedsfundament, som dannede grundlag for de efterfølgende års vækst og myndighedsinspektioner.
+**Anvendte rammer og teknologier:** ISO 27001, Zero Trust, IAM, NIS2.
+
+### Enterprise- og sikkerhedsarkitekt, Specialiseret lægemiddelvirksomhed (pharma)
+**Periode:** Gennem hele 2020 (1 år)
+**Baggrund:** Virksomheden skulle samle adgangsstyringen efter opkøb af et mindre produktionsanlæg og samtidig styrke beskyttelsen af sine forretningskritiske driftsmiljøer.
+
+**Arkitekturopgaver og leverancer:**
+- Designede fælles identitets- og adgangsarkitektur i IAM på tværs af moderselskab og det nyopkøbte produktionssted.
+- Fastlagde arkitekturkrav til forsyningssikkerhed, risikovurdering og teknisk robusthed i tråd med NIS2.
+- Kortlagde samtlige forretningskritiske applikationer og udarbejdede en prioriteret overgangsplan for harmonisering af adgangsrettigheder.
+- Varetog arkitekturafklaringer med både it-drift og kvalitetssikring.
+
+**Resultat og overdragelse:** Adgangsstyringen blev samlet i en ensartet model uden afbrydelse af produktionen, og Testkonsulent 230 overleverede den godkendte målarkitektur til den faste it-afdeling.
+**Anvendte rammer og teknologier:** IAM, NIS2.
+
+### Sikkerhedsarkitekt, Mellemstor dansk medicinalproducent (pharma)
+**Periode:** Fra januar 2019 til december 2019 (1 år)
+**Baggrund:** En intern gennemgang havde påvist uensartede adgangsrettigheder og manglende sporbarhed i tildelingen af roller på tværs af produktion og administration.
+
+**Arkitekturopgaver og leverancer:**
+- Var arkitekt for en ny rollebaseret adgangsmodel i IAM med tydelig kobling mellem stillingskategorier og systemrettigheder.
+- Fastlagde designprincipper for sporbarhed, logning af rettighedsændringer og sikkerhedskrav forankret i NIS2.
+- Tegnede snitfladerne mellem personaleadministrationens stamdata og de centrale adgangsprocesser for at fjerne manuelle fejl.
+- Gennemførte workshops med afdelingsledere for at få ryddet op i historiske særrettigheder.
+
+**Resultat og overdragelse:** Antallet af uafklarede adgangsrettigheder blev nedbragt markant, og virksomheden fik en revisionsklar proces for løbende rettighedskontrol.
+**Anvendte rammer og teknologier:** IAM, NIS2.
+
+### Arkitekt, Dansk medicinalvirksomhed (pharma)
+**Periode:** I løbet af 2018 (1 år)
+**Baggrund:** Virksomheden igangsatte et modenhedsprogram for at samle sin brugerstyring og forberede sine kritiske produktions- og forsyningssystemer på skærpede sikkerhedskrav.
+
+**Arkitekturopgaver og leverancer:**
+- Designede første bølge af en central identitetsarkitektur i IAM til erstatning for spredte lokale brugerregistre.
+- Kortlagde kritiske systemer og fastlagde overordnede arkitekturprincipper for driftssikkerhed og beredskab i forhold til NIS2.
+- Udarbejdede beslutningsgrundlag, risikomatricer og et flerårigt arkitekturroadmap til ledelsen.
+- Deltog i leverandørevaluering ud fra fastlagte arkitektur- og sikkerhedskrav.
+
+**Resultat og overdragelse:** Ledelsen godkendte det samlede roadmap, og første fase af den centrale adgangsarkitektur blev gennemført inden udgangen af 2018.
+**Anvendte rammer og teknologier:** IAM, NIS2.
+
+### Løsningsarkitekt, Dansk kontraktproducent i medicinalbranchen (pharma)
+**Periode:** Fra januar 2017 til december 2017 (1 år)
+**Baggrund:** Kontraktproducenten skulle konsolidere sine interne it- og produktionsstøttesystemer efter udvidelse af produktionskapaciteten og ønskede en samlet arkitekturramme.
+
+**Arkitekturopgaver og leverancer:**
+- Var arkitekt for konsolideringen af interne kvalitets- og produktionsstøttesystemer og fastlagde overordnede sikkerheds- og integrationsprincipper.
+- Udarbejdede systemlandskabsoversigter, kravspecifikationer og referencearkitektur til brug for kommende investeringer.
+- Rådgav it-ledelsen om ansvarsfordeling mellem intern drift og eksterne leverandører samt dokumentationskrav i regulerede miljøer.
+
+**Resultat og overdragelse:** Virksomheden opnåede et klart overblik over sit samlede systemlandskab og fik en gennemarbejdet arkitekturramme som fundament for den videre modernisering.
+**Anvendte rammer og teknologier:** Overordnet enterprise- og løsningsarkitektur uden særskilte sikkerhedsplatforme i dette indledende forløb.
+
+## Uddannelse, metodecertificeringer og formelle forhold
+
+- **Uddannelse:** Civilingeniør i informationsteknologi (2016).
+- **Metodecertificeringer:** TOGAF Certified, ITIL Foundation og agil leverance i regulerede organisationer.
+- **Sprog:** Dansk (modersmål, flydende i skrift og tale).
+- **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse.

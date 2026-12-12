@@ -1,25 +1,115 @@
-Testkonsulent 294
-Mail: konsulent294@example.com
-Telefon: +45 00 00 02 94
-Adresse: Testvej 294, 0000 Testby
+KONSULENTPROFIL OG CV
 
-Profil
-Testkonsulent 294 er en rutineret IT-projektleder med ni års erfaring i den offentlige sektor fra 2017 til 2026. Konsulenten styrer komplekse drifts- og moderniseringsforløb med fast hånd om budget, tidsplan, udbudsopfølgning og styregrupperapportering.
+Navn: Testkonsulent 294
+Rolle: Senior it-projektleder (9 års erfaring)
+Branchefokus: Den offentlige sektor
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Kontakt: konsulent294@example.com | +45 00 00 02 94 | Testvej 294, 0000 Testby
+Status: Frameldt (ikke tilgængelig for nye opgaver)
 
-Tidslinje over projekter i det offentlige
-2021 til 2026: Projektleder for stabilitets- og driftsprogram i statslig styrelse
-Ledte gennem fem år koordineringen af leverancer, ændringshåndtering og testforløb for kritiske transaktionsløsninger i CICS. Havde samlet budgetansvar og styrede dialogen mellem interne fagkontorer og eksterne leverandører.
+LEDELSESPROFIL OG ARBEJDSFORM
 
-2019 til 2023: Leveranceleder for automatisering af batchkørsler
-Styrede i fire år planlægning, risikostyring og produktionssætning i et omfattende projekt omkring omlægning af køreplaner i JCL.
+Testkonsulent 294 er en erfaren it-projektleder med ni års fokuseret arbejde i den offentlige sektor, hvor opgaverne spænder fra store statslige kernesystemer til fælleskommunale driftsinitiativer. Kernen i profilen er struktureret styring af samfundskritiske systemleverancer, stram tids- og budgetopfølgning samt evnen til at binde forvaltning, jura, leverandører og tekniske driftsmiljøer sammen.
 
-2018 til 2021: Projektleder for datakvalitet og arkivoprydning
-Koordinerede over tre år samarbejdet mellem forretningsansvarlige og driftsfolk i et offentligt projekt med fokus på oprydning og opgradering omkring DB2.
+Et centralt kendetegn ved Testkonsulent 294 er en skarp og tydelig rolleforståelse. I samtlige projekter har opgaven udelukkende været at lede, styre og koordinere leverancer, kontrakter, risici, testforløb og interessenter. Konsulenten har ledet talrige projekter, der bygger på CICS, JCL, DB2 og COBOL, men har aldrig selv kodet, programmeret, ændret jobs eller foretaget tekniske indgreb i CICS, JCL, DB2 eller COBOL. Alt teknisk arbejde er udført af dedikerede udviklere, databaspecialister og driftsfolk under konsulentens projektledelse. Det tekniske kendskab anvendes alene til at stille skarpe spørgsmål til estimater, afdække afhængigheder i tidsplaner og sikre, at styregrupper får et retvisende beslutningsgrundlag.
 
-2017 til 2019: Projektleder for lovtilpasning i kommunalt fagsystem
-Var i to år ansvarlig for tidsplan, interessentinddragelse og godkendelsesforløb ved lovændringer i eksisterende systemer baseret på COBOL.
+I samarbejdet er Testkonsulent 294 rolig, velforberedt og direkte. Offentlige projekter rummer ofte mange hensyn til lovgivning, høringsfrister, udbudsregler og driftssikkerhed, og konsulenten trives med at skabe klare beslutningsspor, så både kontorchefer, styregrupper og eksterne leverandører ved præcis, hvad der skal leveres hvornår.
 
-Metoder og formalia
-Testkonsulent 294 er certificeret i PRINCE2, ITIL og SAFe.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+STYRINGSOMRÅDER OG METODER
+
+- Projektledelse og programkoordinering: 9 år i statslige, regionale og kommunale organisationer
+- Ledelse af projekter med CICS: 5 år (alene ledelse, koordinering og leverancestyring, ingen kodning)
+- Ledelse af projekter med JCL: 4 år (alene ledelse, planlægning og driftskoordinering, ingen kodning)
+- Ledelse af projekter med DB2: 3 år (alene ledelse, risikostyring og tidsplanlægning, ingen kodning)
+- Ledelse af projekter med COBOL: 2 år (alene ledelse, kravstyring og leverandøropfølgning, ingen kodning)
+- Styringsmetoder: PRINCE2, SAFe, ITIL, gevinstrealisering, offentlig udbudskoordinering og leverandørstyring
+
+PROJEKTHISTORIK
+
+Januar 2025 til december 2026
+Statslig styrelse | Offentlig sektor | Senior it-projektleder
+Baggrund: Styrelsen gennemførte et toårigt stabiliserings- og moderniseringsforløb for et centralt borgerrettet kernesystem, hvor høje krav til oppetid, dataintegritet og lovbunden sagsbehandling skulle sikres under løbende driftsændringer.
+Ansvar og opgaver:
+- Ledte projektorganisationen på tværs af to eksterne driftsleverandører, interne forretningskonsulenter og styrelsens sikkerhedsansvarlige.
+- Havde budgetansvar for et projektbudget i millionklassen og fulgte ugentligt op på forbrugsprognoser, milepæle og kontraktuelle leverancer.
+- Styrede den samlede tidsplan for omlægninger i CICS og tilhørende strukturændringer i DB2, hvor alle tekniske ændringer i CICS og DB2 blev udført af leverandørernes udviklere og databasefolk.
+- Koordinerede fejlhåndtering, godkendelsestests og produktionsvinduer med styrelsens driftschefer for at undgå nedetid i spidsbelastningsperioder.
+- Udarbejdede beslutningsoplæg til styregruppen og forhandlede ændringsanmodninger, når ny lovgivning krævede omprioritering af leverancer i CICS og DB2.
+- Var ansvarlig for risikostyring, beredskabsplaner og formel overdragelse til linjeorganisationen.
+Resultater: Alle seks hovedleverancer gik i drift uden uplanlagte driftsafbrydelser og inden for den godkendte økonomiske ramme.
+Styrede teknologiområder: CICS, DB2 (udelukkende projektledelse og leverancestyring).
+
+Januar 2024 til december 2024
+Offentlig udbetalingsmyndighed | Offentlig sektor | Projektleder
+Baggrund: Nye regler for beregning og kontrol af offentlige ydelser krævede en koordineret tilpasning af både natlige kørselsforløb, transaktionsbehandling og underliggende databasestrukturer inden årsskiftet.
+Ansvar og opgaver:
+- Ledte et tværgående projektteam med jurister, sagsbehandlere, testledere og eksterne tekniske specialister.
+- Styrede afhængighederne mellem leverancer på tværs af DB2, JCL og CICS, så databasemigreringer, natkørsler og onlinebehandling hang sammen i den samlede plan.
+- Koordinerede tre fulde generalprøver af kørselsplanerne for JCL og belastningstests i CICS og DB2, uden selv at skrive eller tilpasse kode.
+- Var ansvarlig for leverandørstyring, bodsvurdering ved forsinkelser og ugentlig rapportering til direktionen.
+- Sikrede at dokumentation, brugervejledninger og forretningsmæssige accepttests blev godkendt før endelig idriftsættelse.
+Resultater: De lovpligtige udbetalingskørsler blev gennemført rettidigt ved årets udgang med dokumenteret korrekthed ved første kørsel.
+Styrede teknologiområder: DB2, JCL, CICS (udelukkende projektledelse og koordinering).
+
+Januar 2023 til december 2023
+Statslig it-driftsorganisation | Offentlig sektor | Projektleder
+Baggrund: Driftsorganisationen skulle stramme op på stabiliteten i natkørsler og online transaktionsafvikling på tværs af flere statslige myndigheder efter en periode med gentagne forsinkelser i morgenåbningen.
+Ansvar og opgaver:
+- Var ansvarlig for etablering af en fælles forbedringsplan med målbare leverancemål for responstider og rettidig afslutning af natkørsler.
+- Ledte de ugentlige drifts- og leverancemøder, hvor specialister inden for CICS og JCL rapporterede status på fejlårsager og rettelsesplaner.
+- Styrede prioriteringen af fejlrettelser i JCL-kørsler og CICS-miljøer ud fra forretningsmæssig kritikalitet, mens al teknisk fejlretning blev foretaget af drifts- og udviklingsteamet.
+- Koordinerede ændringsvinduer efter ITIL-praksis med de berørte myndigheders driftsansvarlige.
+- Havde ansvar for ledelsesrapportering, interessentkommunikation og opfølgning på servicemål over for kundemyndighederne.
+Resultater: Antallet af forsinkede morgenåbninger blev nedbragt med mere end 70 procent inden for otte måneder.
+Styrede teknologiområder: CICS, JCL (udelukkende projektledelse og driftskoordinering).
+
+Januar 2022 til december 2022
+Offentlig forvaltningsmyndighed | Offentlig sektor | Projektleder
+Baggrund: Myndigheden skulle gennemføre en større lovpakke, som krævede ændringer i centrale forretningsregler og online sagsbehandlingsbilleder i et eksisterende kernesystem.
+Ansvar og opgaver:
+- Ledte projektet fra kravindhentning med fagkontorerne til fuld produktionssætning og efterfølgende stabiliseringsperiode.
+- Koordinerede eksterne udviklingsleverancer i COBOL og tilhørende tilpasninger i CICS, hvor leverandørens udviklere stod for al programmering.
+- Styrede kravsporbarhed mellem lovtekst, forretningsspecifikationer og testcases, så samtlige lovkrav blev dokumenteret opfyldt.
+- Havde budgetansvar for projektets konsulent- og leverandørudgifter samt ansvar for ændringshåndtering ved politiske tillægskrav.
+- Ledte styregruppemøder og sikrede hurtige beslutninger ved konflikter mellem tidsplan og funktionalitet.
+Resultater: Lovpakken blev sat i drift på den lovbestemte ikrafttrædelsesdato uden kritiske fejl i sagsbehandlingen.
+Styrede teknologiområder: CICS, COBOL (udelukkende projektledelse og leverandørstyring).
+
+Januar 2020 til december 2021
+Kommunalt it-fællesskab | Offentlig sektor | Projektleder
+Baggrund: Flere kommuner samlede deres bagvedliggende sagsbehandlingskørsler i et fælles driftsSetup for at reducere vedligeholdelsesomkostninger og ensarte driftsovervågningen.
+Ansvar og opgaver:
+- Ledte sammenlægningsprojektet på tværs af tolv deltagende kommuner og to eksterne driftsleverandører.
+- Styrede hovedtidsplan, overgangsplaner og afhængigheder for omlægning af kommunernes samlede kørselsplaner i JCL.
+- Koordinerede tekniske afklaringer mellem driftsleverandørernes JCL-specialister og kommunernes forvaltningsansvarlige, uden selv at udføre teknisk opsætning eller kodning.
+- Var ansvarlig for risikostyring, budgetopfølgning, kommunikationsplan og afholdelse af styregruppemøder hver fjerde uge.
+- Sikrede formel driftsaccept fra hver kommune gennem strukturerede test- og godkendelsesforløb.
+Resultater: Samtlige tolv kommuner blev flyttet til den fælles driftsmodel inden for tidsplanen, hvilket gav mærkbare besparelser på de årlige driftsudgifter.
+Styrede teknologiområder: JCL (udelukkende projektledelse og implementeringsstyring).
+
+Januar 2018 til december 2019
+Statslig registermyndighed | Offentlig sektor | Projektleder
+Baggrund: Myndigheden skulle forberede og gennemføre lovbundne tilpasninger samt en kontrolleret leverandøroverdragelse for et ældre, forretningskritisk registersystem. I 2018 bestod opgaven i foranalyse, udbudskoordinering og overdragelsesplan, mens 2019 omfattede den konkrete styring af programtilpasninger og test.
+Ansvar og opgaver:
+- Ledte foranalyse, kravspecificering og overdragelsesforløb mellem afgående og tiltrædende leverandør gennem hele 2018.
+- Styrede i 2019 leveranceplanen for lovbundne rettelser og vedligeholdelsespakker udført af eksterne udviklere i COBOL.
+- Koordinerede forretningsmæssige accepttests, datakontrol og dokumentationskrav, så den nye leverandør kunne overtage ansvaret for driften af COBOL-systemet uden tab af viden.
+- Var ansvarlig for kontraktuelle milepæle, fremdriftsrapportering til direktionen og håndtering af overgangsrisici.
+- Sikrede, at al projektstyring forblev rent ledelsesmæssig, mens teknisk analyse og kodeændringer i COBOL lå hos leverandørernes udviklingsteams.
+Resultater: Leverandørskiftet og de lovbundne tilpasninger blev gennemført uden afbrydelse af registerdriften og med godkendt overtagelsesprøve.
+Styrede teknologiområder: COBOL (styret i 2019, udelukkende projektledelse og leverandørstyring).
+
+UDDANNELSE OG CERTIFICERINGER
+
+- Cand.scient.adm., dansk universitet (afsluttet 2016)
+- PRINCE2 Practitioner (2019, recertificeret 2023)
+- SAFe Agilist (2022)
+- ITIL Foundation (2020)
+- Kursus i offentlig kontrakt- og leverandørstyring (2021)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, sikkert og præcist i både skrift og tale
+- Engelsk: Flydende i skrift og tale, vant til internationale leverandører og styregruppedokumenter
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse til arbejde i den offentlige sektor

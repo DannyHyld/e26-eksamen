@@ -1,15 +1,51 @@
 Testkonsulent 054
+Løsnings- og systemarkitekt med speciale i offentlige kernesystemer og modernisering
 Mail: konsulent054@example.com
 Telefon: +45 00 00 00 54
 Adresse: Testvej 54, 0000 Testby
+Status: Aktiv freelancekonsulent (opdateret 11. december 2026)
+Sprog: Dansk (modersmål, flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
 
-Kort profil
-Testkonsulent 054 har fem års erfaring som løsningsarkitekt i den offentlige sektor fra 2021 til 2026. Specialet er brobygning mellem eksisterende offentlige kernesystemer og moderne driftsmiljøer, hvor arkitekturen skal holde både teknisk og organisatorisk.
+FAGLIG PROFIL OG SAMARBEJDSFORM
+Testkonsulent 054 har fem års målrettet erfaring som it-, system- og løsningsarkitekt i den offentlige sektor, fra december 2021 til december 2026. Specialet er arkitektur og design i krydsfeltet mellem samfundskritiske, mangeårige kernesystemer og moderne skymiljøer. Gennem de seneste fem år har Testkonsulent 054 designet løsninger og målarkitekturer baseret på COBOL i samtlige fem år, Azure i fire år, CICS i tre år samt JCL og z/OS i det seneste år.
 
-Opgaveoversigt i den offentlige sektor
-* Moderniseringsarkitektur (2022 til 2026): Tegnede i fire år målarkitekturer i Azure for offentlige forvaltningsløsninger og fastlagde integrationsmønstre til myndighedens eksisterende systemlandskab.
-* Kerneforretning og transaktionsdesign (2021 til 2026): Var gennem alle fem år arkitekt for videreudvikling og dokumentation af løsninger baseret på COBOL. I tre af disse år (2021 til 2024) fastlagde vedkommende samtidig arkitektur for transaktionsafvikling i CICS.
-* Platformsafklaring på stormaskine (2021 til 2022): I det første år designede og kortlagde Testkonsulent 054 afhængigheder på z/OS samt planlagde strukturen for eksisterende kørsler i JCL som grundlag for den efterfølgende moderniseringsplan.
+Hovedarbejdet er altid selve løsningsdesignet: at analysere komplekse lovgivningskrav, tegne holdbare arkitekturmodeller, fastlægge grænseflader mellem eksisterende og nye systemdele og sikre, at udviklingsteams har et klart, gennemtænkt grundlag at bygge ud fra. Vedkommende arbejder tæt sammen med både domæneeksperter, udviklere og drift, og har på alle opdrag desuden deltaget i styregruppemøder for at fremlægge arkitekturvalg, forklare tekniske risici i klart dansk og sikre opbakning til de valgte designprincipper. Rollen i styregruppen er altid arkitektfaglig rådgivning, ikke projektledelse eller budgetstyring.
 
-Certificeringer og rammevilkår
-Kurser i TOGAF, agil leverance og offentlig forvaltningspraksis. Samarbejder løbende med produktledere, jurister og driftsleverandører. Arbejdssproget er dansk i både skrift og tale. Ikke sikkerhedsgodkendt.
+I samarbejdet er Testkonsulent 054 grundig, rolig og direkte. Når offentlige moderniseringsprojekter rammes af stramme lovgivningsfrister eller uventede afhængigheder i gamle kernesystemer, skaber vedkommende overblik ved at bryde arkitekturen op i håndterbare etaper, så forretningen kan se konsekvenserne af hvert enkelt valg, før der tages beslutninger.
+
+PROJEKTER I DEN OFFENTLIGE SEKTOR
+
+Statslig myndighed (offentlig), december 2025 til december 2026
+Rolle: Løsningsarkitekt
+Myndigheden stod over for en kontrolleret omlægning af udvalgte sagsbehandlings- og beregningsområder, hvor store dele af forretningslogikken fortsat skulle køre stabilt på den eksisterende platform, mens nye borgerrettede tjenester blev etableret i skyen. Jeg var arkitekt for hele overgangs- og målarkitekturen på tværs af den centrale afviklingsplatform i z/OS og de nye komponenter i Azure. I det daglige designede jeg samspillet mellem eksisterende kerneprogrammer i COBOL, online transaktionsafvikling i CICS, natlige batchforløb styret i JCL og de nyetablerede tjenester i Azure. Jeg fastlagde klare snitflader, dataejerskab og fejltolerante overgange, så den daglige drift på z/OS forblev stabil under hele forløbet. Sideløbende med det daglige arkitekturarbejde har jeg deltaget i styregruppemøder hver måned for at fremlægge løsningsscenarier og arkitektoniske risici, så ledelsen kunne træffe oplyste prioriteringer mellem tid, driftssikkerhed og moderniseringstakt. Arkitekturen blev godkendt i myndighedens arkitekturudvalg, og alle designbeskrivelser blev overdraget til de udførende udviklingsteams.
+Arkitekturfokus og teknologier: z/OS, JCL, CICS, COBOL, Azure.
+
+Offentlig udbetalings- og forvaltningsmyndighed (offentlig), december 2024 til november 2025
+Rolle: Systemarkitekt
+Myndigheden havde behov for at afkoble tæt koblede forretningsregler i sine centrale udbetalingssystemer for at gøre det hurtigere at gennemføre lovændringer. Jeg tegnede løsningen for en gradvis opdeling af kernefunktionaliteten, så stabile beregningsdele blev fastholdt i COBOL og eksponeret kontrolleret gennem CICS, mens nye sags- og selvbetjeningsfunktioner blev designet til afvikling i Azure. I hverdagen udarbejdede jeg komponenttegninger, sekvensbeskrivelser og principper for transaktionssikkerhed, og jeg afholdt ugentlige designgennemgange med udviklings- og driftsspecialister for at sikre, at de valgte mønstre kunne bygges uden at øge kompleksiteten. Som led i forankringen har jeg løbende deltaget i styregruppemøder for at afstemme tekniske afhængigheder med forretningsledelsen, mens den altoverskyggende del af arbejdstiden gik med teknisk analyse og arkitekturdesign. Resultatet var en dokumenteret overgangsarkitektur, der gjorde det muligt at idriftsætte to nye lovpakker før fristen uden forstyrrelser i udbetalingerne.
+Arkitekturfokus og teknologier: COBOL, CICS, Azure.
+
+Tværoffentligt it-fællesskab (offentlig), december 2023 til november 2024
+Rolle: It-arkitekt
+It-fællesskabet skulle samle dataudveksling mellem ældre centrale registre og nyere forvaltningsløsninger for en bred kreds af offentlige myndigheder. Min opgave var at designe den sammenhængende integrations- og løsningsarkitektur på tværs af eksisterende kernekomponenter i COBOL og transaktionslaget i CICS samt nye, skalerbare tjenester i Azure. Jeg fastlagde arkitekturprincipper for synkron og asynkron udveksling, håndtering af spidsbelastning og entydig fejlhåndtering på tværs af systemgrænserne. Jeg udarbejdede detaljerede designspecifikationer, som udviklerne direkte kunne realisere, og jeg deltog i styregruppemøder sammen med projektledelsen for at redegøre for arkitekturens modenhed og tekniske forudsætninger ved faseovergange. Løsningen blev taget i brug efter planen og skabte en genanvendelig skabelon for efterfølgende tilslutninger.
+Arkitekturfokus og teknologier: COBOL, CICS, Azure.
+
+Statslig styrelse (offentlig), december 2022 til november 2023
+Rolle: Løsningsarkitekt
+Styrelsen påbegyndte sin første større modernisering ved at supplere de centrale, mangeårige fagsystemer i COBOL med nye digitale indberetningsmuligheder i Azure. Jeg var arkitekt for målarkitekturen og designede ansvarsfordelingen mellem de eksisterende kerneprogrammer i COBOL og de nye komponenter i Azure, så forretningsregler ikke blev dobbeltvedligeholdt. Hverdagen bestod i at kortlægge eksisterende systemafhængigheder, tegne datastrømme, beskrive arkitekturkrav til eksterne leverandører og kvalitetssikre deres tekniske løsningsforslag. Desuden har jeg deltaget i styregruppemøder som arkitektfaglig rådgiver, når der skulle tages stilling til grænseflader og leverandørafgrænsninger. Ved afslutningen af opgaven stod styrelsen med et færdigt, godkendt løsningsdesign og de første nye moduler i drift i Azure i samspil med COBOL.
+Arkitekturfokus og teknologier: COBOL, Azure.
+
+Offentlig registermyndighed (offentlig), december 2021 til november 2022
+Rolle: Arkitekt
+Registermyndigheden havde et stort, forretningskritisk kernesystem i COBOL, der gennem mange år var vokset i kompleksitet og var blevet vanskeligt at ændre ved nye lovkrav. Jeg designede en mere overskuelig modulstruktur og fastlagde retningslinjer for opdeling af forretningslogik og datatilgang i COBOL. Jeg udarbejdede arkitekturdokumentation, kortlagde kritiske afhængigheder og sparrede tæt med myndighedens udviklere om at rydde op i de mest sårbare områder uden at påvirke den daglige drift. Jeg har desuden deltaget i styregruppemøder for at synliggøre fremdriften i den tekniske oprydning over for ledelsen. Arbejdet gav myndigheden et tydeligt målbillede og sænkede risikoen ved efterfølgende lovændringer markant.
+Arkitekturfokus og teknologier: COBOL.
+
+UDDANNELSE, KURSER OG METODECERTIFICERINGER
+* Professionsbachelor i softwareudvikling og it-arkitektur, dansk erhvervsakademi (2021)
+* TOGAF certificeret it-arkitekt
+* Certificeret i agil leverance og Scrum
+* Kursus i offentlig it-arkitektur og modernisering af ældre kernesystemer
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Testkonsulent 054 arbejder på dansk og behersker dansk på modersmålsniveau i både skrift og tale. Vedkommende er ikke sikkerhedsgodkendt og har ingen aktiv sikkerhedsgodkendelse pr. 11. december 2026.

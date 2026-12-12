@@ -1,23 +1,88 @@
-Testkonsulent 112
-Mail: konsulent112@example.com | Telefon: +45 00 00 01 12 | Adresse: Testvej 112, 0000 Testby
+# CV: Testkonsulent 112
 
-NØGLEPROFIL TIL OFFENTLIGE OPGAVER
-Testkonsulent 112 er en senior IT-projektleder med 15 års sammenhængende erfaring i den offentlige sektor fra 2011 til 2026. Gennem hele perioden har arbejdet været forankret i styrelser og kommunale fællesskaber med fokus på sikkerhedsprogrammer, kontraktstyring, budgetansvar og forankring i driften.
+Kontakt: konsulent112@example.com | Telefon: +45 00 00 01 12 | Adresse: Testvej 112, 0000 Testby
+Rolle: Senior IT-projektleder og programleder i den offentlige sektor
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-DOKUMENTEREDE OPGAVER
-1. Program- og projektleder, NIS2-implementering i statslig myndighed (2021 til 2026, 5 år)
-Ledte og koordinerede myndighedens femårige arbejde med forberedelse og gennemførelse af NIS2-krav. Havde ansvar for styregruppeoplæg, risikorapportering og tværgående koordinering mellem jura, drift og leverandører.
+## Profil og arbejdsform
 
-2. Projektleder, etablering og driftsoverdragelse af SIEM i offentlig sektor (2019 til 2024, 5 år)
-Styrede et femårigt udbuds- og implementeringsforløb for overvågningsplatformen SIEM. Var ansvarlig for milepæle, økonomi og godkendelsesprøver.
+Med femten års sammenhængende erfaring som projektleder i den offentlige sektor har Testkonsulent 112 specialiseret sig i at styre komplekse sikkerheds-, drifts- og digitaliseringsprogrammer i statslige styrelser, ministerier, regioner og kommunale fællesskaber. Gennem de seneste ti år har hovedvægten ligget på informationssikkerhed og cyberrobusthed, hvor opgaverne ofte spænder fra tidlig foranalyse og offentligt udbud til fuld organisatorisk forankring og overdragelse til drift.
 
-3. Projektleder, sikkerhedsmodernisering med Zero Trust (2017 til 2021, 4 år)
-Var ansvarlig for et fireårigt program i en offentlig driftsorganisation omkring indførelse af Zero Trust. Testkonsulent 112 styrede leverandører, tidsplaner og interessentkommunikation.
+Testkonsulent 112 arbejder roligt, vedholdende og gennemsigtigt i miljøer med mange interessenter, politisk bevågenhed og stramme budgetrammer. Styrken ligger i at få tekniske specialister, jurister, driftsorganisationer og eksterne leverandører til at arbejde ud fra samme plan og samme virkelighedsbillede. Ved uforudsete afvigelser eller ændrede myndighedskrav samler Testkonsulent 112 hurtigt beslutningsgrundlaget, tydeliggør konsekvenserne for tid, økonomi og risiko og sikrer, at styregruppen kan træffe rettidige valg. Samarbejdet bygger på klar skriftlighed, realistiske milepæle og en direkte, respektfuld dialog i både direktionslokalet og projektgruppen.
 
-4. Projektleder, informationssikkerhed efter ISO 27001 (2014 til 2017, 3 år)
-Ledte i tre år opbygning og forankring af processer efter ISO 27001, samt i de indledende år 2011 til 2014 generelle offentlige digitaliseringsprojekter.
+## Kronologisk projekthistorik
 
-FORMELLE KVALIFIKATIONER
-Cand.scient.pol., certificeret i PRINCE2, SAFe og ITIL.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+### Program- og projektleder for NIS2 og Zero Trust | Statslig styrelse (offentlig)
+Fra januar 2025 til december 2026 (2 år)
+
+Styrelsen driver samfundskritiske borger- og myndighedsløsninger og skulle inden for en stram tidsramme bringe både styring, leverandørkrav og netværkssikkerhed i overensstemmelse med de skærpede krav i NIS2. Samtidig havde ledelsen besluttet at indføre Zero Trust som gennemgående sikkerhedsprincip på tværs af styrelsens interne og eksterne miljøer.
+
+I rollen som overordnet projektleder ledte Testkonsulent 112 fire delspor dækkende risikostyring, hændelsesberedskab, leverandørstyring og udrulning af Zero Trust. Ansvaret omfattede det samlede programbudget, styring af eksterne rådgivere og løbende rapportering til styrelsens direktion og styregruppe. Projektlederen koordinerede tæt mellem sikkerhedsarkitekter, driftschefer og juridiske rådgivere for at sikre, at indførelsen af Zero Trust ikke bremsede den daglige sagsbehandling, og at dokumentationen under NIS2 opfyldte både nationale og europæiske tilsynskrav. Derudover styrede vedkommende gennemførelsen af tværgående beredskabsøvelser og en trinvis overdragelse af nye kontroller til den faste sikkerhedsorganisation.
+
+Ved afslutningen i december 2026 stod styrelsen med en fuldt dokumenteret styringsramme for NIS2, gennemførte tilpasninger i leverandørkontrakter samt en faseinddelt, driftsklar udrulning af Zero Trust på tværs af de mest kritiske forretningssystemer. Anvendte rammer og områder: NIS2 og Zero Trust.
+
+### Projektleder for fælles sikkerhedsovervågning og NIS2-parathed | Tværkommunalt it-fællesskab (offentlig)
+Fra januar 2023 til december 2024 (2 år)
+
+En sammenslutning af flere danske kommuner ønskede at styrke det fælles beredskab mod cyberhændelser gennem én delt overvågningsløsning baseret på SIEM, kombineret med skærpede principper for adgangsstyring under Zero Trust og en samlet forberedelse til NIS2. Opgaven var præget af forskellig modenhed i de deltagende kommuner og krav om klar omkostningsfordeling.
+
+Projektlederen var ansvarlig for at sammensætte og styre projektorganisationen på tværs af medlemskommunerne, gennemføre leverandørkoordinering og lede indfasningen af SIEM-platformen fra pilot til fuld drift. Parallelt styrede vedkommende et spor for Zero Trust, hvor kommunernes driftsansvarlige blev hjulpet gennem ensartede krav til segmentering og brugerverifikation. På ledelsesniveau koordinerede projektlederen kortlægningen af kravene i NIS2, udarbejdede fælles styringsdokumenter og forankrede aftaler om responstider og eskalering mellem det fælles overvågningscenter og de lokale kommunale it-afdelinger. Budgetopfølgning, risikolog og håndtering af ændringsønsker blev gennemført efter en fast månedlig kadence.
+
+Resultatet blev en stabilt kørende fælles SIEM-løsning for alle deltagende kommuner, en fælles køreplan for NIS2 samt dokumenterede principper og første udrulningsbølge for Zero Trust, som efterfølgende blev overdraget til den faste fælleskommunale drift. Anvendte teknologier og rammer: SIEM, Zero Trust og NIS2.
+
+### Projektleder for sikkerhedsløft og logkonsolidering | Regional it-organisation (offentlig)
+Gennem hele 2022 (1 år)
+
+Den regionale it-organisation skulle samle fragmenterede sikkerhedslogs fra en række fagsystemer i én central SIEM-opsætning og samtidig påbegynde det forberedende arbejde frem mod kommende myndighedskrav under NIS2. En tidligere indsats var gået i stå på grund af uklare snitflader mellem driftsenhederne.
+
+Testkonsulent 112 overtog ledelsen af projektet, genopbyggede tidsplanen med realistiske delmål og afklarede ansvarsfordelingen mellem systemejere, driftsleverandører og det regionale sikkerhedsteam. I hverdagen styrede projektlederen ugentlige fremdriftsmøder, fulgte op på leverandørernes tilkobling af kritiske systemer til SIEM og koordinerede udarbejdelsen af ensartede alarm- og eskaleringsprocedurer. Samtidig ledte vedkommende en indledende modenhedsvurdering op mod NIS2, som gav ledelsen et konkret overblik over investeringsbehov, tidsmæssige afhængigheder og organisatoriske tiltag de følgende år.
+
+Ved årets udgang var de prioriterede fagsystemer tilkoblet SIEM-løsningen med testede reaktionsgange, og direktionen havde godkendt et prioriteret flerårigt programoplæg for NIS2. Anvendte teknologier og rammer: SIEM og NIS2.
+
+### Projektleder for anskaffelse og ibrugtagning af SIEM | Ministerielt departement og underliggende institutioner (offentlig)
+I to år fra januar 2020 til december 2021
+
+Departementet ønskede at etablere et samlet teknisk og organisatorisk fundament for løbende sikkerhedsovervågning på tværs af koncernens institutioner. Projektet omfattede både offentligt udbud, kontraktindgåelse, teknisk etablering og organisatorisk forankring af en fælles SIEM-platform.
+
+Som projektleder var vedkommende ansvarlig for hele forløbet fra kravspecifikation og udbudsplanlægning til gennemførelse af evaluering, forhandling og implementering sammen med den valgte leverandør. Arbejdet indebar stram styring af projektøkonomi og milepæle, koordinering af juridiske og sikkerhedsmæssige godkendelser samt ledelse af de tværgående arbejdsgrupper fra de enkelte institutioner. Projektlederen styrede testforløb, godkendelsesprøver og udarbejdelse af driftsaftaler, så overgangen fra projekt til permanent overvågningsdrift foregik uden tab af viden.
+
+Projektet blev afleveret til aftalt tid og budget, og SIEM-platformen dannede efterfølgende rygraden i koncernens løbende hændelseshåndtering og sikkerhedsrapportering. Anvendte teknologier og rammer: SIEM.
+
+### Projektleder for ISO 27001-implementering og certificering | Større dansk kommune (offentlig)
+Tre år fra januar 2017 til december 2019
+
+Kommunen havde truffet politisk og administrativ beslutning om at løfte informationssikkerheden samlet på tværs af seks forvaltninger og opnå en formel certificering efter ISO 27001. Opgaven krævede både nye styringsprocesser i it-afdelingen og konkret forankring hos forvaltningernes ledere og medarbejdere.
+
+Projektlederen ledte hele indførelsesprogrammet over tre år og havde det daglige ansvar for fremdrift, ressourcekoordinering og forankring i direktion og forvaltningsledelser. Opgaverne omfattede styring af risikovurderinger på tværs af samtlige forretningsområder, udarbejdelse og implementering af sikkerhedspolitikker, koordinering af interne audits samt opfølgning på afvigelser og korrigerende handlinger. Projektlederen styrede desuden dialogen med eksterne auditorer frem mod selve certificeringsrevisionen og sørgede for, at årshjul og kontrolopgaver blev forankret hos faste procesejere i organisationen.
+
+Kommunen opnåede fuld certificering efter ISO 27001 uden væsentlige anmærkninger og fortsatte efterfølgende med et velfungerende internt årshjul for risikostyring og ledelsesevaluering. Anvendte rammer: ISO 27001.
+
+### IT-projektleder for udskiftning af sagsbehandlingssystemer | Offentlig forsynings- og infrastrukturmyndighed (offentlig)
+Fra januar 2015 til december 2016 (2 år)
+
+Myndigheden skulle udskifte en forældet sagsbehandlingsløsning og samtidig stramme op på den løbende leverandørstyring i sine driftskontrakter. Projektet var kendetegnet ved stramme lovgivningsmæssige frister og behov for tæt inddragelse af sagsbehandlere.
+
+Projektlederen styrede projektplan, risikostyring og budget, koordinerede arbejdet mellem forretningsrepræsentanter og den eksterne leverandør og havde ansvaret for gennemførelsen af brugeraccepttest og datamigrering. Derudover ledte vedkommende arbejdet med at etablere klare servicemål og opfølgningsmøder i driftskontrakten før overdragelsen til drift.
+
+Systemet blev sat i drift som planlagt med høj brugertilfredshed og mærkbart forbedret gennemsigtighed i leverandørernes driftsleverancer.
+
+### Projektleder for digitalisering og driftskonsolidering | Statslig uddannelses- og administrationsinstitution (offentlig)
+Fra januar 2012 til december 2014 (3 år)
+
+Institutionen gennemførte en treårig modernisering med fokus på digitale selvbetjeningsgange for borgere samt sammenlægning af tidligere decentrale it-driftsenheder til én fælles organisation.
+
+I rollen som projektleder koordinerede vedkommende udbudsforløb, forretningsafklaring og udrulning af nye digitale arbejdsgange på tværs af flere lokale afdelinger. Ansvaret omfattede tids- og økonomistyring, interessenthåndtering i en periode med organisatorisk forandring samt styring af sammenlægningen af support- og driftsprocesser. Projektet skabte en mere ensartet driftsmodel og lagde grundlaget for en mere struktureret projektmodel i institutionen.
+
+## Uddannelse, certificeringer og metoder
+
+* Cand.scient.pol., dansk universitet (afsluttet 2011)
+* PRINCE2 Practitioner
+* ITIL Foundation
+* Erfaring med Statens IT-projektmodel, Scrum, SAFe og offentlige udbudsprocesser
+
+## Sprog og sikkerhedsgodkendelse
+
+* Dansk: Modersmål, meget stærk mundtlig og skriftlig formidling til både tekniske grupper og direktioner.
+* Engelsk: Flydende i skrift og tale, vant til internationale leverandører og myndighedsdokumentation.
+* Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse.

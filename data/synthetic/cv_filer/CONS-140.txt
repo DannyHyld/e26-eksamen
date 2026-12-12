@@ -1,26 +1,151 @@
-Testkonsulent 140
-E-mail: konsulent140@example.com | Telefon: +45 00 00 01 40
+# Arkitekturprofil og CV : Testkonsulent 140
+
+**Kontakt**
+Navn: Testkonsulent 140
+Mail: konsulent140@example.com
+Telefon: +45 00 00 01 40
 Adresse: Testvej 140, 0000 Testby
 
-ARKITEKTURPROFIL
-Testkonsulent 140 er en erfaren IT-arkitekt med elleve års erfaring i banksektoren i perioden 2015 til 2026. Konsulenten har gennem hele forløbet designet robuste arkitekturer til banker og finansielle kerneplatforme, hvor krav til oppetid, sporbarhed og forretningskontinuitet er afgørende.
+**Formelle oplysninger**
+Rolle: Løsnings- og enterprisearkitekt (11 år i banksektoren)
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-TEKNISK DOMÆNEOVERBLIK
-* COBOL: 11 års arkitekterfaring (2015 til 2026)
-* z/OS: 11 års arkitekterfaring (2015 til 2026)
-* DB2: 11 års arkitekterfaring (2015 til 2026)
-* Azure: 4 års arkitekterfaring (2022 til 2026)
+---
 
-NØGLEPROJEKTER I BANKSEKTOREN
-Større dansk bank, ledende løsningsarkitekt (2022 til 2026)
-Var arkitekt for en hybrid målarkitektur, der koblede bankens eksisterende kernetjenester i COBOL, z/OS og DB2 sammen med nye skymoduler i Azure. Testkonsulent 140 tegnede løsningen, fastlagde integrationsmønstre og udarbejdede beslutningsoplæg til arkitekturrådet og forretningsledelsen.
+## Personlig og faglig profil
 
-Nordisk finanskoncern, systemarkitekt (2015 til 2022)
-Designede datamodeller, systemafgrænsninger og afviklingsarkitektur for betalingssystemer og kontoføring baseret på COBOL, z/OS og DB2. Fastlagde tekniske retningslinjer for ydeevne og sikker drift i tæt samarbejde med bankens produktteams.
+Jeg har gennem 11 år arbejdet som arkitekt i den danske og nordiske banksektor med særligt fokus på kernebankplatforme, højtransaktionsmiljøer og kontrolleret modernisering. Min faglige base er dyb forståelse for forretningskritiske systemer bygget på COBOL, z/OS og DB2, kombineret med fire års arkitekturerfaring med hybridløsninger og trinvise udlægninger til Azure.
 
-CERTIFICERINGER
-TOGAF og ITIL samt erfaring med agil leverance i SAFe-rammeværk.
+Det særlige ved kernebankarkitektur er, at man aldrig bygger på en bar mark. Enhver beslutning skal balancere nye forretningsbehov og regulatoriske krav mod eksisterende systemer, der afvikler millioner af daglige kontobevægelser med strenge krav til datakonsistens, ydeevne og oppetid. Jeg trives netop i det spændingsfelt. I samarbejdet med både forretningsdirektører, domæneejere og erfarne udviklere er jeg optaget af at gøre komplekse tekniske afhængigheder forståelige, så beslutninger træffes på et oplyst grundlag.
 
-SPROG OG SIKKERHED
-Sprog: Dansk og engelsk flydende i skrift og tale.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Testkonsulent 140 arbejder metodisk med tydelige målbilleder, velbegrundede arkitekturbeslutninger og tæt opfølgning i leverancefasen. I pressede perioder som fusioner, frister fra finanstilsyn eller store platformsskift skaber jeg ro ved at skære løsningsrummet klart til, adskille det strengt nødvendige fra det valgfrie og fastholde arkitekturdisciplinen på tværs af leverandører og interne teams.
+
+---
+
+## Arkitektonisk spændvidde
+
+* **Banksektoren (11 år som arkitekt):** Kernebank, betalinger, realkredit, erhvervskredit, regulatorisk rapportering og fælles bankinfrastruktur.
+* **Teknologisk arkitekturerfaring:** COBOL (11 år), z/OS (11 år), DB2 (11 år) og Azure (4 år).
+* **Arbejdsform:** Målbilleder, løsningsdesign, datamodellering, referencearkitektur, arkitekturstyring, designreviews og teknisk rådgivning til ledelse og udviklingsteams.
+* **Rammeværk og metode:** TOGAF, SAFe for Architects, ITIL og agil leverance.
+
+---
+
+## Udvalgte arkitekturforløb og ansættelser
+
+### Større dansk detailbank (bank)
+**Periode:** December 2024 til december 2026 (2 år)
+**Rolle:** Chefarkitekt og løsningsarkitekt
+**Teknologisk ramme:** COBOL, z/OS, DB2, Azure
+
+**Kontekst:** Banken gennemførte en strategisk fornyelse af sine kunde- og betalingsflader med det mål at afkoble kundevendte digitale tjenester fra kernen uden at sætte driftsstabilitet eller bogføringsintegritet over styr.
+
+**Arkitektonisk ansvar og leverancer:**
+* Tegnede det samlede målbillede for bankens hybride kernearkitektur på tværs af z/OS og Azure.
+* Fastlagde designprincipper for, hvilke kernefunktioner der skulle forblive i COBOL og DB2 på z/OS, og hvilke læse- og kanalnære funktioner der med fordel kunne placeres i Azure.
+* Designede snitfladekontrakter, hændelsesmønstre og datareplikering mellem DB2 på z/OS og tilhørende komponenter i Azure, så kundesaldi og posteringer fremstod konsistente.
+* Ledte bankens tekniske arkitekturforum for programmet og gennemførte løbende designreviews af løsningsforslag fra seks leveranceteams.
+* Rådgav programledelsen og risikofunktionen om beredskab, kapacitetsstyring og afhængigheder ved trinvise overflytninger.
+
+**Resultat og forankring:** Banken fik en godkendt og gennemprøvet hybrid referencearkitektur, hvor de første kundekanaler gik i drift i 2026 med markant lavere belastning på kerneplatformen. Samtlige arkitekturbeslutninger og principper blev overdraget til bankens permanente arkitekturråd.
+
+---
+
+### Nordisk finanskoncern (bank)
+**Periode:** December 2022 til november 2024 (2 år)
+**Rolle:** Løsningsarkitekt for kernebank og hybridplatform
+**Teknologisk ramme:** COBOL, z/OS, DB2, Azure
+
+**Kontekst:** Efter flere års vækst på tværs af nordiske markeder havde koncernen behov for at modernisere udvalgte rapporterings- og rådgiverløsninger samt reducere omkostningerne til løbende ændringer i kerneplatformen. Arbejdet foregik i en international organisation med både dansk og engelsk som arbejdssprog.
+
+**Arkitektonisk ansvar og leverancer:**
+* Var arkitekt for afkoblingen af tunge rådgiveropslag og analyseudtræk fra koncernens centrale COBOL-programmer og DB2-databaser på z/OS til nyere drifts- og analyselag i Azure.
+* Designede overordnede integrationsmønstre og fejlhåndteringsprincipper, der sikrede datakvalitet og fuld sporbarhed mellem z/OS og Azure.
+* Udarbejdede løsningsbeskrivelser for opdeling af store, tætkoblede COBOL-moduler i mere afgrænsede forretningsdomæner.
+* Fastlagde krav til adgangsstyring, logning og revisionsspor på tværs af hele den hybride arkitektur i samarbejde med koncernens sikkerhedsafdeling.
+* Sparrede løbende med produktchefer og lead-udviklere på engelsk og dansk for at omsætte forretningskrav til robuste, faseopdelte leverancer.
+
+**Resultat og forankring:** Koncernen fik reduceret den daglige spidsbelastning på kerneplatformen og opnåede en mere skalerbar arkitektur for kommende digitale produkter. Designgrundlaget blev overdraget med fuld sporbarhed til koncernens interne domænearkitekter.
+
+---
+
+### Dansk realkredit- og bankkoncern (bank)
+**Periode:** To år fra december 2020 til november 2022
+**Rolle:** Domæne- og løsningsarkitekt
+**Teknologisk ramme:** COBOL, z/OS, DB2
+
+**Kontekst:** Skærpede regulatoriske krav til pant, værdiansættelse og udlånsstyring stillede nye krav til datakvalitet, historisering og genberegning i koncernens centrale realkredit- og bankplatform.
+
+**Arkitektonisk ansvar og leverancer:**
+* Designede den overordnede domæne- og datamodel for udlån, sikkerheder og ejendomsvurderinger i DB2 på z/OS.
+* Fastlagde arkitekturen for de centrale beregnings- og afregningsforløb i COBOL med fokus på sporbarhed, genkørbarhed og entydige ansvarsgrænser mellem moduler.
+* Tegnede løsninger for høj tilgængelighed og kapacitetsudnyttelse i z/OS-miljøet under store konverteringsbølger, hvor transaktionsmængderne flerdobledes.
+* Udarbejdede arkitekturvurderinger og risikobilleder til styregruppen forud for hver større produktionssætning.
+* Gennemførte strukturerede designgennemgange med udviklingsteams for at sikre ensartet datamodellering og overholdelse af koncernens standarder.
+
+**Resultat og forankring:** Den nye domænearkitektur muliggjorde rettidig efterlevelse af myndighedskrav og klarede efterfølgende store konverteringsbølger uden kapacitetsproblemer. Overdragelsen omfattede opdaterede domænekort og retningslinjer for videre udbygning.
+
+---
+
+### Regional erhvervs- og privatbank (bank)
+**Periode:** December 2018 til november 2020 (2 år)
+**Rolle:** Teknisk løsningsarkitekt
+**Teknologisk ramme:** COBOL, z/OS, DB2
+
+**Kontekst:** Banken havde behov for at samle sin kreditrisikoberegning og lovpligtige myndighedsrapportering i en mere ensartet og vedligeholdelsesvenlig arkitektur på sin eksisterende kerneplatform.
+
+**Arkitektonisk ansvar og leverancer:**
+* Designede målarkitekturen for indsamling, konsolidering og beregning af kredit- og eksponeringsdata i DB2 og COBOL på z/OS.
+* Fastlagde principper for datalinje og historik i DB2, så økonomi- og risikoafdelingen altid kunne dokumentere beregningsgrundlaget over for revision og tilsyn.
+* Tegnede strukturen for en ny modulær opdeling af bankens rapporteringsprogrammer i COBOL for at halvere gennemløbstiden ved lovændringer.
+* Koordinerede arkitekturafhængigheder mellem eksterne leverandører og bankens interne drifts- og udviklingsafdeling.
+* Kvalitetssikrede tekniske designoplæg og godkendte ændringer i centrale tabeller og kørselsmønstre.
+
+**Resultat og forankring:** Banken fik en mere gennemskuelig rapporteringsarkitektur med færre manuelle korrektioner og kortere reaktionstid ved nye lovkrav. Testkonsulent 140 gennemførte ved afslutningen en struktureret vidensoverdragelse til bankens faste arkitekter.
+
+---
+
+### Fælles dansk bankdatacentral (bank)
+**Periode:** December 2016 til november 2018 (2 år)
+**Rolle:** Systemarkitekt
+**Teknologisk ramme:** COBOL, z/OS, DB2
+
+**Kontekst:** Datacentralen drev fælles kernebanksystemer for en række danske pengeinstitutter og stod over for at skulle optage nye medlemsbanker samtidig med, at kravene til oppetid og adskillelse af bankdata blev skærpet.
+
+**Arkitektonisk ansvar og leverancer:**
+* Var arkitekt for fælles dataseparations- og kapacitetsmønstre i DB2 på z/OS til sikker håndtering af flere pengeinstitutter på samme platform.
+* Designede arkitekturretningslinjer for parametriserede COBOL-moduler, så produktspecifikke forskelle mellem banker kunne håndteres uden kopiering af kildekode.
+* Udarbejdede målbilleder og overgangsarkitektur for indflytning af nye bankers kunde- og kontoporteføljer.
+* Rådgav programledelsen om belastningsscenarier, afhængigheder i natkørselsvinduer og risici ved konverteringsweekender.
+* Sikrede gennem designreviews at både interne hold og leverandører efterlevede datacentralens standarder for ydeevne og stabilitet.
+
+**Resultat og forankring:** Nye medlemsbanker blev optaget på den fælles platform inden for de aftalte driftsvinduer, og arkitekturmønstrene blev indarbejdet som fast standard i datacentralens leverancemodel.
+
+---
+
+### Landsdækkende pengeinstitut (bank)
+**Periode:** Et år fra december 2015 til november 2016
+**Rolle:** Løsningsarkitekt
+**Teknologisk ramme:** COBOL, z/OS, DB2
+
+**Kontekst:** Pengeinstituttet ønskede at rydde op i en historisk kompleks kontostruktur og forbedre ydeevnen i centrale kernefunktioner, som var begyndt at give lange svartider i spidsbelastningsperioder.
+
+**Arkitektonisk ansvar og leverancer:**
+* Analyserede flaskehalse i eksisterende forretningsflows på z/OS og designede en forenklet data- og modulstruktur i DB2 og COBOL.
+* Fastlagde nye retningslinjer for tabeldesign, indekseringsstrategi og transaktionsafgrænsning i DB2 for at mindske låsekonflikter.
+* Tegnede overgangsarkitekturen, så gamle og nye kontostrukturer kunne køre side om side i migreringsperioden uden nedetid.
+* Faciliterede designworkshops med forretningens produktansvarlige og de tekniske teams for at afklare undtagelser og ældre særregler.
+
+**Resultat og forankring:** Svartiderne i de mest belastede forretningsgange blev forbedret betydeligt, og pengeinstituttet fik et klarere arkitektonisk fundament for de følgende års videreudvikling.
+
+---
+
+## Uddannelse, certificeringer og formel baggrund
+
+* **Cand.scient. i datalogi**, afsluttet 2015.
+* **TOGAF certificeret enterprisearkitekt**, 2019.
+* **SAFe for Architects**, 2022.
+* **ITIL Foundation**, 2017.
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i både skrift og tale).
+* **Sikkerhedsgodkendelse:** Aktiv og gyldig sikkerhedsgodkendelse.

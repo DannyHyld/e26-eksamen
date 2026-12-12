@@ -1,19 +1,146 @@
 Testkonsulent 169
-konsulent169@example.com | +45 00 00 01 69 | Testvej 169, 0000 Testby
+Mail: konsulent169@example.com | Telefon: +45 00 00 01 69 | Adresse: Testvej 169, 0000 Testby
+Rolle: Projektleder og programleder i pharma | 15 års erfaring (2011 til 2026) | Sikkerhedsgodkendt
 
-Resumé
-Testkonsulent 169 har i femten år fra 2011 til 2026 arbejdet som IT-projektleder i pharmabranchen. Fokus i de seneste år har været ledelse af sikkerheds- og complianceprogrammer, hvor tekniske teams, ledelse og eksterne revisorer skal spille sammen under faste tidsrammer og budgetter.
+OM ARBEJDET SOM PROJEKTLEDER
 
-Udvalgte projektledelsesopgaver
+Testkonsulent 169 har i 15 år arbejdet som selvstændig og ansat projektleder inden for den regulatoriske pharma- og life science branche. Arbejdsformen er jordnær, vedholdende og præget af klar struktur. Når store forandringer skal gennemføres på tværs af produktion, kvalitetssikring, jura og IT, opstår der let modsatrettede hensyn mellem driftssikkerhed, dokumentationskrav og tempo. Her træder Testkonsulent 169 til som samlende projektleder, der holder styr på budgetter, tidsplaner, leverandører og beslutningsgange.
 
-1. Efterlevelses- og certificeringsprogram i international lægemiddelvirksomhed (2024 til 2026)
-Ledte gennem to år arbejdet med at forberede organisationen på kravene i ISO 27001. Havde ansvaret for projektplan, risikostyring, ledelsesrapportering og koordinering af dokumentation på tværs af drift og kvalitetssikring.
+I det daglige samarbejde lægger konsulenten vægt på direkte og gennemsigtig kommunikation. Styregrupper får præcise beslutningsoplæg uden skjulte forbehold, mens projektteams får tydelige prioriteringer og ro til at løse deres opgaver. Konsulenten blander sig ikke i den lavpraktiske tekniske opsætning, men sikrer, at specialister, arkitekter, kvalitetsafdelinger og eksterne leverandører arbejder mod samme mål og leverer til tiden. Evnen til at tale både forretningens og teknikkens sprog har gjort en mærkbar forskel i projekter med høje krav til sporbarhed, revision og oppetid.
 
-2. Regulatorisk sikkerhedsprogram og overvågningsløft (2023 til 2026)
-Styrede i tre år virksomhedens indsats omkring NIS2 samt et parallelt leveranceforløb for etablering og driftsoverdragelse af SIEM. Testkonsulent 169 koordinerede eksterne leverandører, budgetopfølgning og samarbejde med koncernens sikkerhedsudvalg, så rapporteringskrav og beredskabsplaner blev klar til tiden.
+Testkonsulent 169 har gyldig sikkerhedsgodkendelse fra dansk myndighed og arbejder ubesværet på både dansk og engelsk i internationale projektorganisationer.
 
-3. Langsigtet modernisering af adgangs- og sikkerhedsmodel (2021 til 2026)
-Var i fem år program- og projektleder for indførelsen af Zero Trust på tværs af forsknings- og produktionsenheder. Ansvaret dækkede milepælsstyring, interessenthåndtering og forandringsledelse. I perioden 2011 til 2021 styrede konsulenten desuden en række interne IT-projekter inden for produktionsstøtte og forretningsprocesser i pharmabranchen.
+UDVALGTE PROJEKTER OG ANSÆTTELSER
 
-Rammer og formalia
-Certificeret i PRINCE2, ITIL og SAFe. Arbejder dagligt på dansk og engelsk. Sikkerhedsgodkendt.
+Januar 2025 til december 2026 (2 år)
+Global medicinalvirksomhed (Pharma)
+Rolle: Programleder og senior projektleder
+
+Baggrund: Koncernen stod over for skærpede europæiske sikkerhedskrav samt behov for en samlet styringsramme på tværs af flere produktionssteder og distributionsenheder. Ledelsen igangsatte et toårigt program for at løfte sikkerhedsmodenheden uden at forstyrre den løbende lægemiddelproduktion.
+
+Ansvar og dagligt arbejde:
+- Ledte programorganisationen med fire delprojekter og samlet budgetansvar på tværs af IT, kvalitetssikring og produktionsledelse.
+- Styrede tidsplan, ressourceallokering og leverandørleverancer for indførelsen af Zero Trust principper på tværs af bruger- og produktionsnetværk.
+- Koordinerede arbejdet med opbygning af ledelsessystem og kontrolstruktur efter ISO 27001, herunder planlægning af interne og eksterne audits.
+- Var ansvarlig for den samlede programstyring af efterlevelse under NIS2, herunder afklaring af roller, rapporteringsveje og risikohåndtering med koncernens juridiske afdeling.
+- Faciliterede månedlige styregruppemøder med direktionsdeltagelse og udarbejdede månedlige risikorapporter og beslutningsoplæg.
+- Håndterede leverandørkontrakter, milepælsgodkendelser og eskaleringer, når afhængigheder mellem delprojekter skabte forsinkelser.
+
+Resultat: Koncernen gennemførte certificeringsaudit uden kritiske afvigelser, etablerede faste ledelsesprocesser til løbende opfølgning og overholdt samtlige fastsatte budgetrammer og tidsfrister.
+Anvendte områder og teknologier i opdraget: Zero Trust, ISO 27001, NIS2.
+
+Januar 2024 til december 2024 (1 år)
+International biotekvirksomhed (Pharma)
+Rolle: Senior IT-projektleder
+
+Baggrund: Efter hurtig vækst og flere nye samarbejdsaftaler med eksterne forskningspartnere havde virksomheden brug for en samlet plan for styrket sikkerhedsovervågning og strammere adgangsrammer. Samtidig skulle ledelsen klædes på til de nye lovkrav for kritiske sektorer.
+
+Ansvar og dagligt arbejde:
+- Ledte et tværgående projektteam bestående af interne sikkerhedsspecialister, driftsledere og to eksterne rådgivningsleverandører.
+- Styrede udrulningsplanen for en ny overvågningsopsætning baseret på SIEM og sikrede, at overlevering til den daglige drift fulgte gældende kvalitetsprocedurer.
+- Koordinerede gapanalyser og handlingsplaner relateret til NIS2 på tværs af forskningsenheder, IT-drift og ledelse.
+- Var ansvarlig for fremdrift og forankring i forretningen ved indførelse af næste fase i organisationens Zero Trust indsats.
+- Havde det fulde budgetansvar for projektet, førte løbende risikolog og afholdt ugentlige statusmøder med både arbejdsgrupper og projektejer.
+
+Resultat: Overvågningen blev sat i stabil drift tre uger før deadline, ledelsen fik et fuldt overblik over manglende kontroller, og samarbejdet mellem forskning og IT-drift blev styrket gennem faste eskalationsaftaler.
+Anvendte områder og teknologier i opdraget: Zero Trust, NIS2, SIEM.
+
+Januar 2022 til december 2023 (2 år)
+Europæisk lægemiddelproducent (Pharma)
+Rolle: Projektleder for sikkerhedsmodernisering
+
+Baggrund: Producenten drev fem fabrikker i Nordeuropa med historisk uensartede sikkerhedsprocedurer og begrænset indsigt i hændelser på tværs af anlæggene. Bestyrelsen godkendte en toårig moderniseringsindsats med krav om tæt styring af både omkostninger og produktionspåvirkning.
+
+Ansvar og dagligt arbejde:
+- Ledte projektet fra indledende foranalyse og business case til fuld idriftsættelse på tværs af samtlige fem lokationer.
+- Styrede udbud, leverandørvalg og kontraktforhandling med ekstern sikkerhedspartner til implementering af fælles SIEM løsning.
+- Koordinerede planlægning af ændringsvinduer med lokale fabrikschefer, så indførelsen af Zero Trust tiltag ikke medførte uplanlagte driftsstop.
+- Var ansvarlig for løbende interessenthåndtering i en international organisation med repræsentanter fra produktion, kvalitet og økonomi.
+- Holdt ugentlig opfølgning på budgetforbrug, milepæle og testgodkendelser, så al dokumentation levede op til branchens krav til sporbarhed.
+- Etablerede en overdragelsesplan, der sikrede tydelig ansvarsfordeling mellem projektteam og driftsorganisation efter projektets afslutning.
+
+Resultat: Samtlige fem produktionssteder blev tilsluttet central sikkerhedsovervågning inden for den godkendte ramme, og reaktionstiden ved kritiske sikkerhedshændelser blev væsentligt reduceret.
+Anvendte områder og teknologier i opdraget: Zero Trust, SIEM.
+
+Marts 2019 til december 2021 (2 år og 10 måneder)
+Større life science virksomhed i Danmark (Pharma)
+Rolle: Senior projektleder
+
+Baggrund: Virksomheden ønskede at samle driftsansvaret for centrale IT-tjenester hos færre leverandører og samtidig stramme op på dokumentation, ændringsstyring og revisionsparathed inför kommende myndighedsinspektioner.
+
+Ansvar og dagligt arbejde:
+- Ledte hele transformationsforløbet fra kravindsamling og leverandørudvælgelse til overdragelse af drift og lukning af gamle aftaler.
+- Styrede samarbejdet mellem interne systemejere, indkøbsafdeling, jura og tre eksterne driftsleverandører.
+- Var ansvarlig for udarbejdelse af samlet tidsplan, risikostyring og økonomiopfølgning over for koncernens IT-direktion.
+- Koordinerede gennemgang og opdatering af driftsprocesser, så alle ændringer og godkendelser blev dokumenteret i henhold til kvalitetskravene i pharma.
+- Faciliterede tværgående workshops for at afklare grænseflader og servicemål mellem forretningens afdelinger og driftsorganisationen.
+
+Resultat: Leverandørskiftet blev gennemført uden driftsafbrydelser for kliniske og produktionsnære enheder, og den efterfølgende myndighedsinspektion forløb uden bemærkninger til IT-styringen.
+Anvendte områder i opdraget: Leverandørstyring, driftsgovernance, kvalitets- og complianceprocesser.
+
+April 2016 til februar 2019 (2 år og 11 måneder)
+Medicoteknisk produktionsvirksomhed (Pharma)
+Rolle: Projektleder
+
+Baggrund: Efter opkøb af to mindre produktionsselskaber skulle koncernen ensrette arbejdsgange, ændringsstyring og dokumentationskrav på tværs af sine produktions- og distributionsenheder.
+
+Ansvar og dagligt arbejde:
+- Ledte harmoniseringsprojektet på tværs af fire lande og koordinerede opgaverne mellem lokale projektkoordinatorer og centrale specialister.
+- Styrede fastlæggelsen af fælles godkendelsesgange for systemændringer, risikovurderinger og testdokumentation.
+- Var ansvarlig for projektets budget, bemanding og fremdriftsrapportering til en tværgående styregruppe.
+- Koordinerede træning og kommunikation til mere end 400 medarbejdere, så nye arbejdsgange blev forankret i hverdagen.
+- Sikrede tæt opfølgning på aftalte leverancer fra eksterne konsulenter og håndterede løbende ændringsanmodninger.
+
+Resultat: De opkøbte enheder blev fuldt integreret i koncernens fælles kvalitets- og driftsramme tre måneder før oprindelig plan, og antallet af gentagne fejl ved ændringer faldt mærkbart.
+Anvendte områder i opdraget: Procesharmonisering, ændringsstyring, tværnational projektledelse.
+
+September 2013 til marts 2016 (2 år og 7 måneder)
+Skandinavisk lægemiddelkoncern (Pharma)
+Rolle: Projektleder
+
+Baggrund: Koncernen oplevede lange sagsbehandlingstider på interne IT-bestillinger og uklare ansvarsforhold mellem de kliniske udviklingsafdelinger og den centrale supportorganisation.
+
+Ansvar og dagligt arbejde:
+- Ledte projektet for omlægning af interne serviceprocesser og etablering af klare servicemål på tværs af koncernen.
+- Styrede arbejdsgrupper med repræsentanter fra klinisk drift, kvalitetssikring og brugerstøtte for at kortlægge flaskehalse.
+- Var ansvarlig for projektplan, risikolog og løbende budgetkontrol over for IT-ledelsen.
+- Koordinerede udarbejdelse af nye brugervejledninger, eskalationsprocedurer og månedlige opfølgningsmøder for driftsledere.
+- Stod for forankring af en ny forretningsgang for årlig gennemgang af brugerrettigheder i tæt samarbejde med afdelingsledere.
+
+Resultat: Gennemløbstiden på standardbestillinger blev halveret inden for seks måneder, og brugertilfredsheden i de kliniske enheder steg markant ved den efterfølgende måling.
+Anvendte områder i opdraget: Serviceprocesser, interessenthåndtering, forretningsforankring.
+
+December 2011 til august 2013 (1 år og 9 måneder)
+Specialiseret bioteknologisk virksomhed (Pharma)
+Rolle: Projektleder og delprojektleder
+
+Baggrund: Virksomheden overgik fra tidlig forskningsfase til forberedelse af kommerciel produktion, hvilket stillede væsentligt højere krav til styring af IT-leverancer, dokumentation og leverandøraftaler.
+
+Ansvar og dagligt arbejde:
+- Ledte delprojekter for etablering af formelle drifts- og kvalitetsprocedurer i tæt samarbejde med virksomhedens kvalitetschef.
+- Koordinerede tidsplaner, afhængigheder og testforløb mellem interne nøglebrugere og eksterne leverandører.
+- Var ansvarlig for referater, beslutningslogs, opgavefordeling og ugentlig fremdriftsrapportering til ledelsesgruppen.
+- Styrede opbygningen af en struktureret leverandørliste med faste krav til responstider og dokumentation.
+- Sikrede, at alle milepæle blev godkendt formelt før overgang til næste fase.
+
+Resultat: Virksomheden fik et solidt fundament for skalerbar drift og bestod sin første uafhængige kvalitetsgennemgang uden væsentlige fund.
+Anvendte områder i opdraget: Projektkoordinering, leverandørstyring, kvalitetsdokumentation.
+
+FORMELLE RAMMER, UDDANNELSE OG CERTIFICERINGER
+
+Uddannelse:
+- Cand.merc. i projekt- og forandringsledelse, dansk handelshøjskole (afsluttet 2011).
+- HA i erhvervsøkonomi, dansk handelshøjskole (afsluttet 2009).
+
+Metodecertificeringer og kurser:
+- PRINCE2 Practitioner.
+- ITIL Foundation.
+- Scrum Master certificering.
+- Løbende kurser i regulatorisk projektstyring, leverandørkontrakter og risikostyring i pharma.
+
+Sprog:
+- Dansk: Modersmål, sikkert og præcist i både skrift og tale.
+- Engelsk: Flydende på forhandlings- og styregruppeniveau i skrift og tale.
+
+Sikkerhedsgodkendelse:
+- Har gyldig sikkerhedsgodkendelse (klareret gennem dansk myndighed).

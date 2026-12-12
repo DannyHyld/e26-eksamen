@@ -1,13 +1,42 @@
-Testkonsulent 019
-Adresse: Testvej 19, 0000 Testby | Mail: konsulent019@example.com | Tlf.: +45 00 00 00 19
+Testkonsulent 019 | konsulent019@example.com | +45 00 00 00 19 | Testvej 19, 0000 Testby
+Status: Aktiv | Sprog: Dansk og engelsk | Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-Testkonsulent 019 har i to år, fra 2024 til 2026, arbejdet som it-projektleder i den offentlige sektor. Gennem de to år har konsulenten ledet og koordineret agile udviklingsforløb for offentlige webtjenester og fagsystemer, hvor den tekniske leverance har omfattet komponenter i MySQL, Java, Flask og Python. Rollen har hele tiden været ren projektledelse med ansvar for planlægning, økonomi og interessenter, mens udviklingsteamet stod for selve implementeringen.
+Om mig
 
-Centrale ansvarsområder gennem de to år
-* Ledte daglig koordinering og sprintleverancer i projekter baseret på Flask og Python (begge med to års projektledererfaring).
-* Var ansvarlig for milepæle, risikostyring og budgetansvar i leverancer, hvor kernen bestod af Java og databaser i MySQL (begge med to års projektledererfaring).
-* Styrede dialogen mellem offentlige produktejere, jurister, testere og eksterne leverandører frem mod godkendt idriftsættelse.
-* Udarbejdede beslutningsoplæg til styregrupper og sikrede dokumentation til driftsorganisationen.
+Jeg hedder Testkonsulent 019 og har de sidste to år arbejdet som projektleder på it-projekter i den offentlige sektor. Min baggrund er praktisk projekt- og leverancestyring i krydsfeltet mellem offentlige sagsbehandlere, kontorchefer og udviklingsteams. Jeg trives bedst i projekter, hvor tingene ikke er låst fast i tykke skabeloner, men hvor man løbende taler sig til rette om, hvad der skaber reel værdi for borgere og medarbejdere.
 
-Uddannelse, kurser og formalia
-Kandidat i digital forretningsudvikling. Gennemført kurser i Scrum, PRINCE2 og offentlig udbudsstyring. Testkonsulent 019 taler og skriver både dansk og engelsk. Ikke sikkerhedsgodkendt.
+Kolleger og kunder beskriver ofte Testkonsulent 019 som en projektleder, der hurtigt får skabt overblik, når kravene stritter i flere retninger. Jeg blander mig ikke i selve programmeringen, men jeg sørger for, at udviklerne får ro til at levere, at afhængigheder til andre afdelinger bliver ryddet af vejen i tide, og at styregruppen altid får ærlige statusmeldinger. Når en deadline nærmer sig, holder jeg fokus på det, der skal med i første leverance, så vi undgår halve løsninger.
+
+Jeg arbejder ubesværet på både dansk og engelsk, blandt andet når projekterne involverer eksterne leverandører med internationale udviklingsteams.
+
+Projekter og erfaring (offentlig sektor, 2 år som projektleder)
+
+Statslig styrelse, projektleder (siden december 2025 til december 2026)
+Hos en statslig styrelse har jeg det seneste år ledet et udviklingsprojekt, der skal give borgere og virksomheder en enklere digital indberetning samt bedre sagsudveksling med sagsbehandlerne. Styrelsen havde brug for at afløse et ældre indberetningsflow, som skabte mange fejlhenvendelser til borgerservice.
+
+I hverdagen har jeg ledet et tværfagligt team på seks personer og haft det fulde ansvar for tidsplan, opgaveprioritering, risikostyring og økonomiopfølgning over for kontorchefen. Samarbejdet med leverandøren foregik delvist på engelsk, mens dialogen med fagkontorerne foregik på dansk. Jeg styrede leverancerne på tværs af teamets arbejde med kernetjenester i Java, tilhørende servicelag og integrationer i Python og Flask samt databaseløsninger i MySQL. Derudover stod jeg for koordinering af brugertest med sagsbehandlere, løbende afklaring af juridiske krav og planlægning af en tryg idriftsættelse. Resultatet blev en samlet selvbetjeningsløsning, som blev taget i brug efter planen og mærkbart sænkede antallet af fejlindberetninger i de første måneder efter lanceringen.
+
+Kommunalt it-fællesskab (juni 2025 til november 2025), rolle: projektleder
+Et halvt år hos et kommunalt it-fællesskab, hvor jeg var ansvarlig for et konsolideringsprojekt omkring tilskudsadministration og borgerhenvendelser for fire samarbejdende kommuner. Baggrunden var, at kommunerne arbejdede med forskellige lokale registreringsløsninger, hvilket gjorde det svært at sammenligne sagsbehandlingstider og økonomi.
+
+Her var hverdagen præget af tæt koordinering og hurtige afklaringer:
+- Ledte projektets ugentlige planlægningsmøder, backlog-prioritering og leveranceopfølgning med udviklingsteamet.
+- Stod for styregruppemøder med repræsentanter fra de fire kommuner og fik landet kompromiser, når ønskerne trak i hver sin retning.
+- Koordinerede leverancerne i et blandet teknisk landskab, hvor teamet arbejdede med Java, Python, Flask og MySQL, så afhængigheder mellem de enkelte komponenter ikke blokerede testfasen.
+- Havde ansvaret for testplan, fejlopfølgning og overdragelse til fællesskabets driftsafdeling.
+Projektet sluttede med fælles idriftsættelse i alle fire kommuner og en enkel driftsmanual, som det interne team kunne overtage direkte.
+
+Offentlig uddannelsesinstitution, december 2024 til maj 2025
+Rolle: Projektleder. Mit første selvstændige projektlederansvar i det offentlige handlede om at digitalisere ansøgnings- og registreringsflowet for studieadministrationen, som tidligere brugte meget tid på manuel indtastning og opfølgning per mail.
+
+Jeg var ansvarlig for at kortlægge arbejdsgange sammen med studieadministratorene, omsætte ønskerne til en realistisk leveranceplan og styre projektets budget og milepæle. Undervejs koordinerede jeg arbejdet i et mindre udviklingsteam, der byggede og tilpassede løsningen med Python, Flask, Java og MySQL, og jeg stod for planlægning af pilotafprøvning, undervisning af administrative medarbejdere og endelig godkendelse før studieoptaget. Løsningen kom i luften til den aftalte skæringsdato og gav studieadministrationen langt bedre overblik i spidsbelastningsperioden.
+
+Uddannelse og kurser
+Cand.it. med fokus på it-ledelse og organisation fra dansk universitet.
+Bachelor i informationsvidenskab.
+Har taget PRINCE2 Foundation og Scrum Master certificering samt kurser i offentlig projektledelse, interessenthåndtering og agil leverance.
+
+Praktisk om sprog og sikkerhed
+Dansk: Modersmål, flydende i skrift og tale.
+Engelsk: Flydende i skrift og tale, vant til at lede projektmøder og leverandørsamarbejde på engelsk.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

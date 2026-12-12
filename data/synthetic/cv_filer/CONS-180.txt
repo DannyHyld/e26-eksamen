@@ -1,20 +1,103 @@
-Testkonsulent 180
+CV: TESTKONSULENT 180
+
+Kontaktoplysninger
+Navn: Testkonsulent 180
 E-mail: konsulent180@example.com
 Telefon: +45 00 00 01 80
 Adresse: Testvej 180, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk (modersmål)
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse
 
-Kort om profilen
-Softwareudvikler med tre års praktisk erfaring i banksektoren fra 2023 til 2026. Testkonsulent 180 arbejder direkte med både skybaserede komponenter og klassiske kernesystemer og trives i tværfaglige teams med tæt kontakt til forretningen.
+FAGLIG OG PERSONLIG PROFIL
 
-Praktisk udviklingserfaring i banksektoren
-Siden 2023 har konsulenten programmeret og vedligeholdt integrationer og kundevendte tjenester i Azure som led i en banks løbende digitalisering, i alt tre års erfaring. Fra 2024 til 2026 har opgaverne også omfattet to års udvikling på bankens centrale kerneapplikationer, hvor Testkonsulent 180 har skrevet og fejlrettet forretningslogik i COBOL, vedligeholdt datastrukturer og udtræk i DB2 samt kodet og tilpasset natlige batchkørsler i JCL. I det seneste år, fra 2025 til 2026, har vedkommende desuden programmeret og fejlrettet transaktionsmoduler i CICS til kontohåndtering og betalinger.
+Jeg er udvikler med tre års sammenhængende erfaring fra banksektoren, hvor jeg har bygget, vedligeholdt og fejlrettet både kernebanksløsninger på stormaskine og moderne komponenter i Azure. Netop koblingen mellem klassisk bankudvikling og nyere cloudbaserede tjenester er det område, hvor jeg skaber størst værdi: jeg kan sætte mig direkte ind i eksisterende forretningskritisk kode i kernebanken og samtidig udvikle de nye funktioner, der binder den sammen med bankens moderne platforme.
 
-Faglig værktøjskasse
-* Azure: tre års erfaring (2023 til 2026)
-* COBOL: to års erfaring (2024 til 2026)
-* DB2: to års erfaring (2024 til 2026)
-* JCL: to års erfaring (2024 til 2026)
-* CICS: et års erfaring (2025 til 2026)
+I samarbejdet er jeg nysgerrig, grundig og pålidelig. Bankudvikling kræver præcision, fordi selv små fejl i beregninger, bogføring eller natkørsler hurtigt får store konsekvenser for kunder og afstemninger. Testkonsulent 180 arbejder derfor struktureret med test, kodegennemgang og tydelig dokumentation, og jeg siger hurtigt til, hvis en specifikation rummer uklare randtilfælde. Jeg trives i agile teams med tæt samarbejde mellem forretningsspecialister, testere og erfarne udviklere, og i pressede udgivelsesforløb bevarer jeg roen og fokuserer på at få løst årsagen til fejlen frem for symptomerne.
 
-Sprog, kurser og sikkerhed
-Kurser i Scrum, agil leverance og grundlæggende ITIL. Arbejdssprog er dansk i både skrift og tale. Sikkerhedsgodkendt.
+TEKNISK OVERBLIK
+
+Rolle: Udvikler i banksektoren (3 års erfaring, december 2023 til december 2026).
+Teknologier:
+- Azure: 3 års erfaring
+- COBOL: 2 års erfaring
+- DB2: 2 års erfaring
+- JCL: 2 års erfaring
+- CICS: 1 års erfaring
+
+PROJEKTHISTORIK
+
+Større dansk detailbank
+Periode: December 2025 til december 2026
+Branche: Bank
+Rolle: Udvikler
+
+Baggrund: Banken gennemførte en løbende modernisering af sine konto- og betalingssystemer, hvor eksisterende transaktioner på stormaskinen skulle tilpasses nye produktregler og samtidig udstilles sikkert til nyere digitale kanaler i Azure.
+
+Udførte opgaver:
+- Udviklede og programmerede nye forretningsprogrammer samt ændringer i eksisterende kernebankmoduler i COBOL.
+- Skrev og vedligeholdt online transaktionsprogrammer i CICS med fokus på korte svartider og stabil drift.
+- Udviklede og fejlrettede databaseoperationer og optimerede udtræk i DB2.
+- Vedligeholdt, tilrettede og fejlrettede natlige batchkørsler og afviklingsjob i JCL.
+- Udviklede og vedligeholdt tilknyttede integrationstjenester og driftskomponenter i Azure, så nye kundevendte visninger modtog opdaterede kontodata.
+- Deltog i fejlfinding ved testkørsler, gennemgik kollegers kode og opdaterede driftsdokumentation før produktionssætning.
+
+Resultater og overdragelse: Alle planlagte produktændringer blev sat i drift uden driftsforstyrrelser i betalingsoverførslerne. Koden og de tilhørende kørselsvejledninger blev overdraget til bankens faste vedligeholdelsesteam.
+Anvendte teknologier: COBOL, DB2, JCL, CICS, Azure.
+
+Regional dansk bank
+Periode: December 2024 til november 2025
+Branche: Bank
+Rolle: Udvikler
+
+Baggrund: Banken skulle tilpasse sine afregnings- og renteberegningskørsler til nye myndigheds- og rapporteringskrav samt flytte udvalgte dataoverførsler og overvågningsfunktioner til Azure.
+
+Udførte opgaver:
+- Programmerede nye beregnings- og afstemningsprogrammer i COBOL efter forretningens detaljerede specifikationer.
+- Skrev og vedligeholdt tabeller, udtræk og dataopdateringer i DB2 i samarbejde med bankens dataansvarlige.
+- Udviklede og vedligeholdt batchstrømme, afhængigheder og genstartsrutiner i JCL til de natlige kørsler.
+- Udviklede støttetjenester i Azure til modtagelse, validering og videresendelse af afstemningsfiler.
+- Fejlrettede afvigelser fundet under accepttest og bidrog til automatiserede testdata, som gjorde regressionstest hurtigere.
+
+Resultater og overdragelse: De nye beregningskørsler gik i stabil drift til den fastsatte myndighedsfrist og mindskede behovet for manuelle efterposteringer. Testkonsulent 180 gennemførte ved afslutningen en grundig kodegennemgang med bankens egne udviklere.
+Anvendte teknologier: COBOL, DB2, JCL, Azure.
+
+Nordisk bankkoncern
+Periode: Foråret 2024 til efteråret 2024
+Branche: Bank
+Rolle: Udvikler
+
+Baggrund: Bankkoncernen udbyggede sin fælles platform i Azure for at samle kundedokumenter, rådgivningsdata og interne arbejdsgange på tværs af filialerne.
+
+Udførte opgaver:
+- Udviklede og programmerede nye tjenester og datastrømme i Azure til håndtering af kundedokumentation.
+- Vedligeholdt eksisterende komponenter og fejlrettede driftsfejl indmeldt fra rådgivere og support.
+- Skrev enhedstest og integrationskontroller for at sikre stabilitet ved løbende udgivelser.
+- Samarbejdede tæt med produktejer og forretningsanalytikere om afklaring af krav og prioritering i sprintplanlægningen.
+
+Resultater og overdragelse: Løsningen blev rullet ud til samtlige danske filialer og reducerede sagsbehandlingstiden for standarddokumenter. Ved opgavens afslutning blev kildekode og driftsnoter overleveret til det interne udviklingsteam.
+Anvendte teknologier: Azure.
+
+Dansk erhvervsbank
+Periode: December 2023 til foråret 2024
+Branche: Bank
+Rolle: Udvikler
+
+Baggrund: Erhvervsbanken ønskede en mere ensartet intern løsning til opfølgning på erhvervskunders kreditdokumenter og årlige gennemgange.
+
+Udførte opgaver:
+- Udviklede nye funktioner til oprettelse, statusopfølgning og arkivering af kundesager i Azure.
+- Programmerede valideringsregler og fejlrettede fejl i eksisterende moduler.
+- Vedligeholdt opsætning af testmiljøer og støttede forretningstesterne under brugeraccepttesten.
+- Dokumenterede brugervendte arbejdsgange og tekniske afhængigheder før idriftsættelse.
+
+Resultater og overdragelse: Rådgiverne fik et samlet overblik over udestående kreditdokumenter, og løsningen blev overdraget uden udestående fejl til bankens interne it-afdeling.
+Anvendte teknologier: Azure.
+
+UDDANNELSE, METODER, SPROG OG SIKKERHEDSGODKENDELSE
+
+- Professionsbachelor i softwareudvikling, Dansk erhvervsakademi (2023)
+- Certificering i Scrum og agil leverance
+- Kurser i stormaskineudvikling og sikker programmering i finanssektoren
+- Sprog: Dansk (modersmål, flydende i skrift og tale)
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

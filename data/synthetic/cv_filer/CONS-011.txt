@@ -1,18 +1,101 @@
-Testkonsulent 011
+CURRICULUM VITAE
+
+Navn: Testkonsulent 011
 Mail: konsulent011@example.com
 Telefon: +45 00 00 00 11
 Adresse: Testvej 11, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sprog: Dansk (modersmål), engelsk (forhandlingsniveau i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Teknisk profil
-Systemudvikler med ni års erfaring fra den offentlige sektor (2017 til 2026). Testkonsulent 011 arbejder struktureret med vedligeholdelse, fejlretning og nyudvikling i stabile produktionsmiljøer med høje krav til datakvalitet og rettidig kørsel.
+PERSONLIG OG FAGLIG PROFIL
 
-Opgavehistorik i den offentlige sektor
-* 2021 til 2026 (fem år), offentlig myndighed: Programmerede, vedligeholdt og fejlrettede batchkørsler i JCL samt online transaktionsprogrammer i CICS på z/OS. Deltog i løbende opgraderinger og koordinerede testforløb med fagkonsulenter og driftsafdeling.
-* 2019 til 2021 (to år), offentlig sagsbehandlingsplatform: Udviklede og skrev nye jobkæder i JCL og vedligeholdt eksisterende applikationer på z/OS og i CICS. Håndterede fejlretning i produktion samt dokumentation af kørselsafhængigheder.
-* 2017 til 2019 (to år), offentlig registerdrift: Skrev og vedligeholdt driftskritiske jobstrømme i JCL (i alt ni års erfaring fra 2017 til 2026) og assisterede ved kvartalsvise ændringsvinduer efter ITIL.
+Testkonsulent 011 er en grundig og driftsorienteret systemudvikler med 9 års sammenhængende erfaring fra den offentlige sektor. Gennem hele karrieren har fokus været på at udvikle, vedligeholde og fejlrette samfundskritiske kerneapplikationer med høje krav til stabilitet, datakvalitet og rettidig kørsel. Den tekniske kerne består af 9 års praktisk udviklingserfaring med JCL samt 7 års dyb erfaring med CICS og z/OS.
 
-Samlet teknisk erfaring
-JCL: 9 år. CICS: 7 år. z/OS: 7 år.
+I samarbejdet er Testkonsulent 011 kendt for en rolig, systematisk tilgang og en høj grad af ejerskab over for den kode, der sættes i produktion. Komplekse regelændringer fra lovgivning og sagsbehandling bliver hurtigt omsat til overskuelige og testbare programmer, og samarbejdet med både faglige sagsbehandlere, driftsteams og testere foregår i et ligefremt og konstruktivt sprog. I pressede perioder, eksempelvis op mod lovbestemte årskørsler eller ved akutte produktionsfejl i natkørsler, bevarer konsulenten overblikket, lokaliserer fejlårsagen metodisk og dokumenterer løsningen grundigt, så hele teamet kan overtage driften bagefter.
 
-Kurser og formalia
-Datamatiker med kurser i ITIL og agil leverance. Testkonsulent 011 behersker dansk og engelsk i både skrift og tale og er sikkerhedsgodkendt.
+KERNEKOMPETENCER
+
+Roller: Systemudvikler og seniorudvikler i offentlige kerneplatforme (9 år, 2017 til 2026)
+Teknologier: JCL (9 år), CICS (7 år), z/OS (7 år)
+Brancheerfaring: Offentlig sektor, herunder statslige styrelser, offentlige registre, skatteforvaltning, udbetalingsmyndigheder og kommunalt it-fællesskab
+Arbejdsform: Hands-on kodning, nyudvikling, videreudvikling, batchafvikling, online transaktionsbehandling, fejlretning, ydeevneoptimering og teknisk dokumentation
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Statslig udbetalingsmyndighed (offentlig sektor)
+Periode: Foråret 2025 til december 2026
+Rolle: Seniorudvikler
+Baggrund: Myndigheden skulle gennemføre omfattende ændringer i de centrale udbetalings- og beregningsrutiner som følge af ny regulering og skærpede krav til revision og sporbarhed i både daglige transaktioner og månedlige massekørsler.
+Arbejdsopgaver:
+* Udviklede og tilpassede online transaktioner i CICS til sagsbehandling og straksopslag i ydelsesregistre.
+* Skrev og omlagde komplekse batchkæder i JCL for at reducere kørselsvinduet ved månedsskifte og sikre sikker genstart ved afbrydelser.
+* Programmerede kontrolrutiner og afstemningsprogrammer i z/OS-miljøet til validering af udbetalingsfiler før endelig frigivelse.
+* Fejlrettede periodiske låseproblemer i CICS-transaktioner ved spidsbelastning og forbedrede svartiderne for sagsbehandlerne.
+* Vedligeholdt tekniske driftsvejledninger og deltog i faglig sparring med nye udviklere på teamet.
+Resultater: Alle lovbundne ændringer gik i produktion til tiden uden driftsstop, og afviklingstiden på den månedlige hovedkørsel blev reduceret markant. Løsningen blev overdraget til det interne vedligeholdelsesteam med komplette testcases og kørselsbeskrivelser.
+Teknologier: CICS, JCL, z/OS
+
+Offentlig skatte- og afgiftsforvaltning (offentlig sektor)
+Periode: 2023 til foråret 2025
+Rolle: Systemudvikler
+Baggrund: I forbindelse med en større stabilisering og modernisering af afregnings- og opkrævningsmodulerne var der behov for erfaren udviklingskapacitet til at håndtere både ny funktionalitet og nedbringelse af teknisk gæld.
+Arbejdsopgaver:
+* Kodede nye beregningsmoduler og rettede eksisterende forretningslogik i et stort z/OS-driftsmiljø.
+* Vedligeholdt og optimerede eksisterende CICS-programmer, så fejlhåndtering ved ugyldige inddata blev ensartet og sporbar.
+* Skrev og testede JCL-jobs til natlige dataleverancer mellem interne registre og eksterne offentlige modtagere.
+* Fejlrettede akutte hændelser i produktion via grundig gennemgang af joblogs, dumps og kørselsstatistikker.
+* Gennemførte systematisk kodereview sammen med kolleger og opdaterede skriftlige procedurer for produktionssætning.
+Resultater: Antallet af fejlslagne natjobs faldt mærkbart over projektperioden, og sagsbehandlere fik mere stabile skærmbilleder under årsopgørelsen. Alle nye jobs og programmer blev fuldt dokumenteret og overdraget til myndighedens faste forvaltningsteam.
+Teknologier: CICS, JCL, z/OS
+
+Statsligt registercenter (offentlig sektor)
+Periode: 2021 til 2023
+Rolle: Systemudvikler
+Baggrund: Registercentret driver centrale grundregistre for borgere og virksomheder og skulle udvide datamodellen samt indføre strammere frister for daglig opdatering og udveksling til andre offentlige myndigheder.
+Arbejdsopgaver:
+* Udviklede nye online opslags- og opdateringstransaktioner i CICS med fokus på høj tilgængelighed i hele åbningstiden.
+* Programmerede og vedligeholdt daglige og ugentlige batchforløb i JCL til udtræk, sortering og kvalitetssikring af registerdata.
+* Arbejdede dagligt i z/OS med opsætning af testmiljøer, filhåndtering og overvågning af ressourceforbrug under belastningstest.
+* Fejlrettede uoverensstemmelser i historiske dataposter og skrev engangskørsler til kontrolleret oprydning i samråd med dataejere.
+* Udarbejdede detaljerede leverancepakker og samarbejdede tæt med testkoordinatorer ved større frigivelser.
+Resultater: De udvidede registerudtræk blev leveret stabilt inden for de nye tidsfrister, og datakvaliteten på tværs af tilknyttede myndigheder blev styrket. Efter endt opgave blev løsningerne overdraget uden udestående fejl.
+Teknologier: CICS, JCL, z/OS
+
+Kommunalt it-fællesskab (offentlig sektor)
+Periode: 2019 til 2021
+Rolle: Udvikler
+Baggrund: Et tværkommunalt it-fællesskab samlede drift og videreudvikling af flere ældre sags- og afregningssystemer for medlemskommunerne. Testkonsulent 011 indgik i kernetruppen for at sikre stabil drift og løbende tilpasning.
+Arbejdsopgaver:
+* Skrev og vedligeholdt CICS-transaktioner til kommunale medarbejderes daglige registrering og forespørgsler.
+* Udviklede JCL-scripts til periodiske indlæsninger, filkonverteringer og kontroludskrifter på tværs af kommuner.
+* Foretog fejlsøgning og rettelser i eksisterende applikationer på z/OS ved ændrede regler og nye satser.
+* Optimerede ressourcekrævende batchkørsler for at undgå overlap med morgendriftens åbningstid.
+* Deltog i forberedelse og afvikling af weekendfrigivelser i samarbejde med driftsoperatørerne.
+Resultater: Fællesskabet opnåede en mere ensartet og forudsigelig afvikling på tværs af kommunerne, og flere manuelle fejlretninger i driften blev elimineret gennem bedre validering i batchkæderne.
+Teknologier: CICS, JCL, z/OS
+
+Offentlig forvaltningsmyndighed (offentlig sektor)
+Periode: 2017 til 2019
+Rolle: Udvikler
+Baggrund: Fastansættelse i en offentlig myndigheds interne it-afdeling med ansvar for løbende udvikling og vedligeholdelse af batchbaserede forvaltnings- og indberetningssystemer.
+Arbejdsopgaver:
+* Skrev, rettede og vedligeholdt JCL til daglige, månedlige og årlige batchkørsler for indberetning og arkivering.
+* Programmerede mindre tilretninger i eksisterende batchprogrammer ved årlige lov- og takstændringer.
+* Udførte fejlfinding i afbrudte kørsler, udarbejdede rettelser og gennemførte regressionstest før genkørsel.
+* Dokumenterede afhængigheder mellem jobs, filer og kørselsplaner, så vagtteamet havde opdaterede fejlfindingsguider.
+Resultater: Opbyggede en stærk forståelse for offentlig sagsbehandling, driftskritisk batchafvikling og struktureret ændringshåndtering, hvilket reducerede antallet af gentagne driftsfejl i de faste indberetningsforløb.
+Teknologier: JCL
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+* Professionsbachelor i softwareudvikling, dansk erhvervsakademi, afsluttet 2017
+* ITIL Foundation, certificeret i struktureret drifts- og hændelseshåndtering
+* Scrum og agil leverance i offentlige it-projekter, kursusforløb
+* Videregående kursus i ydeevneoptimering og fejlfinding i større driftsmiljøer
+
+SPROG OG SIKKERHED
+
+* Dansk: Modersmål, flydende i skrift og tale
+* Engelsk: Godt fagligt niveau i skrift og tale, vant til teknisk dokumentation og samarbejde med internationale leverandører
+* Sikkerhedsgodkendelse: Indehaver af gyldig sikkerhedsgodkendelse til arbejde med fortrolige offentlige systemer

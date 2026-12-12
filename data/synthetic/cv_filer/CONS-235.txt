@@ -1,14 +1,107 @@
-Testkonsulent 235
-Testvej 235, 0000 Testby
-Telefon: +45 00 00 02 35
-Mail: konsulent235@example.com
+# Testkonsulent 235
+**Systemudvikler | Energi og Offentlig sektor**
 
-Testkonsulent 235 er softwareudvikler med tre års praktisk erfaring fordelt på to år i energisektoren (2024 til 2026) og et år i den offentlige sektor (2023 til 2024). Vedkommende trives tæt på forretningen og har i flere projekter deltaget i styregruppemøder og sprintplanlægning for at afklare tekniske krav, mens hovedopgaven i dagligdagen altid har været konkret programmering, vedligeholdelse og fejlretning.
+**Kontakt:** konsulent235@example.com | +45 00 00 02 35 | Testvej 235, 0000 Testby
+**Status:** Aktiv konsulent
+**Sprog:** Dansk (modersmål) og Engelsk (flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-Energiselskab, udvikler (2024 til 2026)
-I to år skrev og vedligeholdt Testkonsulent 235 forretningslogik, rapporter og tilpasninger i ABAP til selskabets afregnings- og kundesystemer. I det seneste år fra 2025 til 2026 udviklede og fejlrettede konsulenten brugergrænseflader i Fiori samt nye moduler på SAP S/4HANA. Samtidig vedligeholdt og fejlrettede vedkommende gennem et år (2025 til 2026) tekniske konfigurationer og transportopgaver i SAP Basis. Under forløbet deltog udvikleren løbende i styregruppemøder for at give teknisk status på leverancerne sammen med teamet, som arbejdede efter Scrum.
+---
 
-Offentlig myndighed, udvikler (2023 til 2024)
-I et år programmerede, vedligeholdt og fejlrettede konsulenten tekniske lognings- og kontrolfunktioner til understøttelse af myndighedens krav inden for ISO 27001. Opgaverne blev løst i tæt samspil med sagsbehandlere og sikkerhedsansvarlige efter ITIL-retningslinjer.
+## Om Testkonsulent 235
 
-Uddannet professionsbachelor i softwareudvikling med kursus i agil leverance. Taler og skriver både dansk og engelsk. Sikkerhedsgodkendt: Ja.
+Testkonsulent 235 er en grundig og praksisnær softwareudvikler med 3 års erhvervserfaring fordelt på 2 år i energisektoren og 1 år i den offentlige sektor. Hovedfokus i hverdagen er konkret programmering, vedligeholdelse af forretningskritiske applikationer, systematisk fejlretning og opbygning af gennemtestet kode, der er let for det næste teammedlem at overtage.
+
+I energisektoren har arbejdet været koncentreret om udvikling i ABAP, opbygning af brugerflader i Fiori, tilpasninger i SAP S/4HANA samt driftsnære opgaver i SAP Basis. Fra den offentlige sektor har konsulenten desuden praktisk udviklingserfaring med teknisk implementering af sikkerhedskontroller og krav efter ISO 27001.
+
+I teamsamarbejdet arbejder Testkonsulent 235 struktureret og åbent. Krav afklares direkte med forretningskonsulenter, testere og driftsfolk, før koden skrives, så misforståelser undgås tidligt. Dokumentationen holdes kort, præcis og opdateret sammen med selve ændringerne.
+
+---
+
+## Erfaringsoversigt
+
+- **Udvikler i energisektoren:** 2 år (januar 2025 til december 2026)
+- **Udvikler i den offentlige sektor:** 1 år (januar 2024 til december 2024)
+- **ABAP:** 2 år (energi)
+- **SAP S/4HANA:** 1 år (energi)
+- **Fiori:** 1 år (energi)
+- **SAP Basis:** 1 år (energi)
+- **ISO 27001:** 1 år (offentlig)
+- **Arbejdsformer og metoder:** Scrum, ITIL, struktureret test og kodegennemgang
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Regionalt energiselskab med elnet og fjernvarme (Energi)
+- **Periode:** Januar 2026 til december 2026 (1 år)
+- **Rolle:** Systemudvikler
+- **Opgavebaggrund:** Energiselskabet moderniserede sine interne arbejdsgange omkring anlægsstyring, måleraflæsning og kundeservice på SAP S/4HANA og havde behov for nye brugervenlige skærmbilleder samt stabil vedligeholdelse af eksisterende forretningslogik.
+- **Dagligt udviklingsarbejde:**
+  - Udviklede nye forretningsmoduler og rapportfunktioner i ABAP til understøttelse af vedligeholdelsesordrer og afregningskontroller i SAP S/4HANA.
+  - Programmerede brugerflader og udvidelser i Fiori, så teknikere og kundeservicemedarbejdere fik hurtigere adgang til sagshistorik og målerdata.
+  - Fejlrettede komplekse fejl i eksisterende ABAP-programmer efter forretningens overgang til SAP S/4HANA.
+  - Vedligeholdt tilpasninger, opdaterede fejlhåndtering og optimerede svartider i centrale sagsbehandlingskørsler.
+  - Skrev automatiserede enhedstests og gennemførte gensidig kodegennemgang med de øvrige udviklere i Scrum-teamet.
+- **Leverede resultater:** De nye Fiori-løsninger reducerede antallet af manuelle indtastninger i kundeservice, og fejlraten i de månedlige afregningskørsler faldt mærkbart.
+- **Anvendte teknologier:** ABAP, SAP S/4HANA, Fiori.
+
+---
+
+### Dansk forsynings- og energivirksomhed (Energi)
+- **Periode:** Juli 2025 til december 2025 (6 måneder)
+- **Rolle:** Udvikler
+- **Opgavebaggrund:** Virksomheden oplevede driftsforstyrrelser og langsomme kørsler i flere centrale rapporterings- og bogføringsprogrammer og ønskede både fejlretning i applikationskoden og teknisk stabilisering af driftsmiljøet.
+- **Dagligt udviklingsarbejde:**
+  - Vedligeholdt og fejlrettede eksisterende ABAP-programmer til fakturering og forbrugsopgørelse.
+  - Programmerede nye valideringsrutiner i ABAP, som fangede ufuldstændige stamdata før månedslukning.
+  - Skrev og tilpassede tekniske driftsrutiner samt transport- og jobopsætninger i SAP Basis i samarbejde med driftsteamet.
+  - Analyserede fejllogge, rettede ydeevneproblemer og dokumenterede løsningerne til den daglige drift.
+  - Deltog i fejlfinding ved kritiske driftsmeldinger efter faste ITIL-arbejdsgange.
+- **Leverede resultater:** Kørselstiden på de tungeste månedsrapporter blev væsentligt nedbragt, og antallet af driftsrelaterede fejl ved transport mellem test og produktion blev reduceret.
+- **Anvendte teknologier:** ABAP, SAP Basis.
+
+---
+
+### Nordisk energihandels- og produktionsselskab (Energi)
+- **Periode:** Januar 2025 til juni 2025 (6 måneder)
+- **Rolle:** Udvikler
+- **Opgavebaggrund:** Selskabet havde brug for ekstra udviklingskapacitet til at rydde op i efterslæb på fejlrettelser, opdatere eksisterende udtræksprogrammer og understøtte tekniske opdateringer i driftsmiljøet.
+- **Dagligt udviklingsarbejde:**
+  - Skrev nye udtræks- og afstemningsprogrammer i ABAP til brug for økonomifunktionen og energihandelsafdelingen.
+  - Fejlrettede og refaktorerede ældre ABAP-kode for at gøre vedligeholdelse og fejlsøgning enklere.
+  - Vedligeholdt brugerroller, autorisationsændringer og tekniske systemopdateringer inden for SAP Basis.
+  - Udarbejdede teknisk dokumentation og testbeskrivelser til forretningens accepttest.
+- **Leverede resultater:** Teamets efterslæb af prioriterede fejl og mindre forbedringsønsker blev afviklet inden for projektperioden, og driften fik et mere stabilt overblik over autorisationsændringer.
+- **Anvendte teknologier:** ABAP, SAP Basis.
+
+---
+
+### Statslig it- og driftsmyndighed (Offentlig)
+- **Periode:** Januar 2024 til december 2024 (1 år)
+- **Rolle:** Softwareudvikler
+- **Opgavebaggrund:** Myndigheden arbejdede målrettet på at indbygge kravene fra ISO 27001 direkte i sine interne systemer gennem tekniske kontroller, logning og forbedret adgangshåndtering.
+- **Dagligt udviklingsarbejde:**
+  - Udviklede tekniske kontrolrutiner og logningsfunktioner, der dokumenterede hændelser og brugerhandlinger i overensstemmelse med ISO 27001.
+  - Programmerede automatiserede tjek af adgangsrettigheder og konfigurationer for at opdage afvigelser tidligt.
+  - Fejlrettede sikkerhedsmæssige mangler identificeret i interne gennemgange og eksterne revisioner under ISO 27001.
+  - Vedligeholdt eksisterende interne værktøjer til registrering af sikkerhedshændelser og opfølgning på rettelser.
+  - Skrev tekniske vejledninger og deltog i afprøvning af sikkerhedsrettelser sammen med myndighedens sikkerhedsansvarlige.
+- **Leverede resultater:** Myndigheden fik lukket samtlige prioriterede tekniske revisionspunkter og opnåede en mere ensartet og automatiseret kontrol af adgangsforhold og logning.
+- **Anvendte teknologier:** ISO 27001.
+
+---
+
+## Uddannelse, metodekurser og certificeringer
+
+- **Bachelor i Softwareudvikling**, Dansk universitet (afsluttet 2023)
+- **Scrum Developer kursus**, praktisk undervisning i sprintplanlægning, testdrevet udvikling og løbende leverancer
+- **ITIL Foundation**, certificering i hændelses-, problem- og ændringshåndtering
+
+---
+
+## Sprog og sikkerhedsgodkendelse
+
+- **Dansk:** Modersmål, vant til både teknisk dokumentation og direkte dialog med forretningsbrugere.
+- **Engelsk:** Flydende i skrift og tale fra samarbejde med nordiske og internationale kolleger.
+- **Sikkerhedsgodkendelse:** Testkonsulent 235 besidder gyldig sikkerhedsgodkendelse.

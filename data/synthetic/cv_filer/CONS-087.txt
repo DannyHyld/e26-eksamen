@@ -1,23 +1,63 @@
+Curriculum Vitae
 Testkonsulent 087
 Mail: konsulent087@example.com
 Telefon: +45 00 00 00 87
 Adresse: Testvej 87, 0000 Testby
+Sprog: Dansk
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-PROFIL
-Senior systemudvikler med femten års sammenhængende erfaring i pharma-branchen fra 2011 til 2026. Testkonsulent 087 arbejder hjemmevant i regulerede miljøer med høje krav til sporbarhed, dokumentation, ændringsstyring og validering. Samarbejdet foregår dagligt med kvalitetssikring, produktionsplanlægning og driftsteams.
+Om mig som konsulent
+Mit navn er Testkonsulent 087, og jeg har arbejdet 15 år som udvikler i medicinalbranchen. Hele min erhvervskarriere har udspillet sig omkring forretningskritiske systemer til lægemiddelproduktion, kvalitetskontrol, lagerstyring og distribution hos danske medicinalvirksomheder og biotekvirksomheder. Jeg kender vilkårene i en stærkt reguleret branche, hvor ændringer i koden skal dokumenteres grundigt, testes reproducerbart og kunne tåle eftersyn fra både intern kvalitetssikring og myndigheder.
 
-TEKNISK ERFARING (2011 TIL 2026)
-* SAP Basis: femten års hands-on erfaring med vedligeholdelse, fejlretning, systemopgraderinger og tekniske tilpasninger (2011 til 2026).
-* ABAP: tretten års udviklingserfaring (2013 til 2026), hvor konsulenten har skrevet rapporter, udvidelser og integrationer.
-* Fiori: tolv års erfaring (2014 til 2026) med at udvikle og fejlrette brugerflader til produktion og lager.
-* SAP S/4HANA: elleve års erfaring (2015 til 2026) med tilpasning, kodning og løbende vedligeholdelse af kerneprocesser.
+I det daglige samarbejde er jeg pragmatisk, rolig og direkte. Jeg bruger tid på at forstå, hvad operatører på fabrikken, planlæggere i forsyningskæden og kvalitetsspecialister rent faktisk har brug for, inden jeg skriver den første linje kode. Mange fejl og misforståelser i store systemprojekter opstår i overgangen mellem forretningskrav og teknisk implementering, og her trives jeg godt med at oversætte komplekse arbejdsgange til enkle og driftssikre løsninger. Når en produktionslinje eller en forsendelse er presset af en fejl i systemet, arbejder jeg systematisk med årsagsanalyse, holder de berørte parter opdateret undervejs og sørger for, at rettelsen dokumenteres ordentligt bagefter.
 
-UDVALGTE FORLØB I PHARMA
-2018 til 2026: Seniorudvikler hos dansk medicinalvirksomhed. Testkonsulent 087 programmerede nye produktions- og sporbarhedsmoduler i ABAP på SAP S/4HANA, byggede tilhørende Fiori-applikationer til operatører og fejlrettede komplekse driftsproblemer i SAP Basis.
+Erhvervs- og projekthistorik
 
-2011 til 2018: Systemudvikler i pharma-produktion. Vedligeholdt og opgraderede SAP Basis-miljøer, udviklede forretningslogik i ABAP samt implementerede de første Fiori-løsninger og overgangen til SAP S/4HANA i et agilt Scrum-setup.
+Større dansk medicinalvirksomhed med global lægemiddelproduktion
+Tidsrum: Fra foråret 2024 til december 2026
+Rolle: Seniorudvikler og teknisk specialist
+Virksomheden gennemførte en omfattende konsolidering af produktions- og kvalitetsprocesser på tværs af sine danske fabrikker med henblik på hurtigere batchfrigivelse og bedre sporbarhed fra råvaremodtagelse til færdigvarelager. Som del af kernetemaet udviklede jeg nye forretningsprogrammer og udvidelser i ABAP oven på SAP S/4HANA til understøttelse af automatisk afvigelseshåndtering og mærkning i produktionen. Sideløbende programmerede og tilpassede jeg brugervenlige skærmbilleder i Fiori til lager- og produktionsmedarbejdere, så registreringer kunne udføres direkte ved linjen uden manuelle papirskemaer. Jeg vedligeholdt desuden systemlandskabet og skrev driftsnære rutiner i SAP Basis for at sikre stabil transport af ændringer mellem udvikling, kvalitetssikring og produktion samt hurtig fejlfinding ved ydelsesproblemer. Alle rettelser blev fejlrettet og gennemgået i tæt samarbejde med kvalitetsafdelingen efter virksomhedens valideringsprocedure. Arbejdet resulterede i en markant kortere gennemløbstid ved frigivelse af produktionsbatcher og færre manuelle indtastningsfejl. Inden overdragelsen til det interne applikationsteam udarbejdede jeg udførlige tekniske beskrivelser og fejlfindingsvejledninger. Anvendte teknologier: SAP S/4HANA, ABAP, Fiori, SAP Basis.
 
-UDDANNELSE, SPROG OG SIKKERHED
-Datamatiker samt kurser i god dokumentationspraksis og ITIL.
-Sprog: Dansk flydende i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Nordisk biotek- og lægemiddelkoncern (dansk produktions- og udviklingsenhed)
+Tidsrum: 2022 til 2024
+Rolle: Udvikler på forretningskritiske produktions- og kvalitetsløsninger
+Efter flere års vækst stod koncernens danske afdeling over for et behov for at strømline planlægning, indkøb af kritiske ingredienser og opfølgning på udløbsdatoer. Jeg programmerede skræddersyede rapporterings- og valideringsmoduler i ABAP direkte i SAP S/4HANA, som gav planlæggere og kvalitetsansvarlige samlet overblik over varepartier med kort restholdbarhed. Til afdelingsledere og produktionskoordinatorer udviklede jeg dedikerede applikationer i Fiori til godkendelse af frigivelser og overblik over åbne produktionsordrer. Derudover vedligeholdt og optimerede jeg de underliggende systemopsætninger i SAP Basis, herunder jobafvikling, systemovervågning og fejlrettelse ved opgraderinger og sikkerhedspakker. Under et større vedligeholdelsesvindue fejlrettede jeg en langvarig flaskehals i natlige lagerkørsler, hvilket reducerede kørselstiden fra flere timer til under tyve minutter. Løsningerne blev sat i stabil drift og overdraget til koncernens faste danske udviklingsgruppe. Anvendte teknologier: SAP S/4HANA, ABAP, Fiori, SAP Basis.
+
+Dansk producent af hospitalsmedicin og medicinsk udstyr
+Tidsrum: 2020 til 2022
+Rolle: Seniorudvikler
+Virksomheden skulle udvide sin produktionskapacitet og samtidig skærpe dokumentationskravene for leverancer til danske og nordiske sygehuse. I denne periode udviklede og skrev jeg komplekse dataudtræk, etiketteudskrifter og sporbarhedskontroller i ABAP inden for SAP S/4HANA. For at mindske antallet af tastefejl i pakkeriet programmerede jeg forenklede arbejdsflader i Fiori, der var tilpasset medarbejdere med håndholdte scannere og produktionsskærme. Jeg deltog samtidig i den daglige tekniske drift i SAP Basis, hvor jeg vedligeholdt systemmiljøer, gennemførte systemkopier til testforløb og fejlrettede forbindelsesfejl mod eksterne pakkerisystemer. Gennem tæt dialog med superbrugerne blev flere tidskrævende manuelle kontroller automatiseret direkte i koden. Ved afslutningen af opgaven gennemførte jeg oplæring af to interne udviklere og afleverede gennemtestede moduler med tilhørende testdokumentation. Anvendte teknologier: SAP S/4HANA, ABAP, Fiori, SAP Basis.
+
+Dansk medicinalvirksomhed med flere produktionsanlæg
+Tidsrum: I tre år fra 2017 til 2020
+Rolle: Udvikler og systemtekniker
+Her var jeg tilknyttet et flerårigt moderniseringsforløb, hvor virksomheden flyttede sine kerneprocesser inden for økonomi, indkøb, produktion og kvalitetsstyring over på en ny samlet platform baseret på SAP S/4HANA. Som gennemgående udvikler skrev og tilpassede jeg en lang række forretningsprogrammer i ABAP, både ved omskrivning af eksisterende egenudviklinger og ved nyudvikling af snitflader til laboratorie- og lagersystemer. Jeg udviklede løbende brugergrænseflader i Fiori til indkøbere, kvalitetskontrollører og produktionsledere, så de fik et samlet arbejdspunkt uden at skulle skifte mellem mange skærmbilleder. En væsentlig del af min hverdag lå også i SAP Basis, hvor jeg vedligeholdt miljøerne gennem fire større testrunder, håndterede transporter og fejlrettede ydelsesproblemer under belastningstest. Overgangen til produktion forløb planmæssigt i en weekend uden tab af produktionstid på fabrikkerne, og Testkonsulent 087 blev på opgaven i yderligere ni måneder for at sikre stabil efterdrift og løbende fejlrettelser. Anvendte teknologier: SAP S/4HANA, ABAP, Fiori, SAP Basis.
+
+Dansk lægemiddelgrossist og logistikvirksomhed i medicinalbranchen
+Tidsrum: 2015 til 2017
+Rolle: Udvikler
+Grossisten havde behov for højere leveringssikkerhed til apoteker og hospitaler samt hurtigere håndtering af tilbagekaldelser og temperaturkontrollerede forsendelser. Projektet markerede virksomhedens indførelse af SAP S/4HANA som ny kerneplatform. Jeg programmerede nye logistik- og ordrebehandlingsprogrammer i ABAP, som håndterede prioritering af hasteordrer og spærrede berørte varepartier øjeblikkeligt ved kvalitetsafvigelser. Samtidig udviklede jeg de første oversigts- og godkendelsesvisninger i Fiori til lagerledelsen. I samarbejde med driftsafdelingen vedligeholdt jeg systemopsætningen i SAP Basis, fejlrettede kørselsfejl i natlige ordreudtræk og deltog i beredskabet omkring første idriftsættelse. Løsningen forbedrede leveringspræcisionen og gjorde det muligt at dokumentere fuld varesporing på få minutter ved myndighedstilsyn. Anvendte teknologier: SAP S/4HANA, ABAP, Fiori, SAP Basis.
+
+Mellemstor dansk medicinalproducent inden for kliniske forsyninger
+Tidsrum: 2013 til 2015
+Rolle: Udvikler
+Virksomheden producerede og pakkede forsøgsmedicin til kliniske studier og krævede høj præcision i styring af forsøgskoder, holdbarhed og forsendelsespapirer. I dette forløb udvidede jeg min tekniske profil til fuldtidsudvikling i ABAP, hvor jeg skrev nye moduler til styring af pakkeordrer og mærkningskontrol samt vedligeholdt eksisterende egenudviklede programmer. Fra foråret 2014 begyndte jeg desuden at udvikle de første rollebaserede brugergrænseflader i Fiori til projektkoordinatorerne i forsyningsafdelingen. Parallelt hermed varetog jeg løbende teknisk vedligeholdelse, systemovervågning, opdateringer og fejlrettelser i SAP Basis. Arbejdet skabte en mere stabil hverdag for pakkeafdelingen og reducerede behovet for manuel kontrol af følgedokumenter. Anvendte teknologier: ABAP, SAP Basis, samt Fiori fra 2014 til 2015.
+
+Dansk farmaceutisk virksomhed med egen produktion og pakkeri
+Tidsrum: 2011 til 2013
+Rolle: Teknisk udvikler og driftsudvikler
+Min første ansættelse i medicinalbranchen var i virksomhedens interne it-afdeling med ansvar for stabil drift og teknisk videreudvikling af det centrale forretningssystem. Jeg arbejdede målrettet i SAP Basis, hvor jeg vedligeholdt udviklings-, test- og produktionsmiljøer, opsatte og overvågede baggrundsjob, håndterede brugerrettigheder efter gældende adgangskrav og fejlrettede driftsforstyrrelser i tæt samarbejde med applikationskonsulenterne. Derudover skrev jeg mindre tekniske overvågnings- og vedligeholdelsesrutiner, som gav driftsgruppen tidlig advarsel om fulde køer og afbrudte udskrifter i pakkeriet. I denne rolle fik jeg et solidt kendskab til medicinalbranchens krav til ændringsstyring, testdokumentation og stabil drift. Anvendte teknologier: SAP Basis.
+
+Samlet oversigt over erfaring og kompetencer
+Rolleerfaring: 15 år som udvikler i medicinalbranchen (2011 til december 2026).
+Teknologierfaring:
+- SAP Basis: 15 år (2011 til 2026)
+- ABAP: 13 år (2013 til 2026)
+- Fiori: 12 år (2014 til 2026)
+- SAP S/4HANA: 11 år (2015 til 2026)
+
+Uddannelse, kurser og formelle oplysninger
+Uddannelse: Professionsbachelor i softwareudvikling, dansk erhvervsakademi, 2011.
+Kurser og metodecertificeringer: ITIL Foundation i drifts- og ændringsstyring, kursus i agil leverance og Scrum samt løbende efteruddannelse i kvalitetskrav og systemvalidering i medicinalbranchen.
+Sprog: Dansk i skrift og tale på modersmålsniveau.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

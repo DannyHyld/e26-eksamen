@@ -1,23 +1,74 @@
-Testkonsulent 185
-Adresse: Testvej 185, 0000 Testby
-Telefon: +45 00 00 01 85
-E-mail: konsulent185@example.com
+# CURRICULUM VITAE
 
-KORT PRÆSENTATION
-Testkonsulent 185 er løsningsarkitekt med tre års målrettet erfaring fra energisektoren i perioden 2023 til 2026. Rollen har samlet set handlet om at fastlægge teknisk arkitektur, tegne skalerbare løsningsbilleder og skabe tydelig retning for udviklingsteams omkring dataindsamling, prognoser og intern drift i energivirksomheder.
+**Navn:** Testkonsulent 185
+**Rolle:** Løsnings- og it-arkitekt i energisektoren
+**E-mail:** konsulent185@example.com
+**Telefon:** +45 00 00 01 85
+**Adresse:** Testvej 185, 0000 Testby
+**Status:** Inaktiv (afsluttede seneste konsulentopgave i oktober 2026)
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-ERFARINGSFORLØB (KRONOLOGISK)
+---
 
-2023 til 2024: Løsningsarkitekt, målerdata og analyseplatform (energi)
-Startede som arkitekt for en ny analyseplatform til el- og varmeproduktion. Testkonsulent 185 designede den overordnede komponentstruktur baseret på Python og fastlagde integrationsmønstre mellem indsamlingstjenester og forretningsapplikationer. Samarbejdede med forretningsarkitekter og produktansvarlige om principper for datakvalitet og udarbejdede beslutningsoplæg i henhold til TOGAF.
+## Faglig profil
 
-2024 til 2025: Løsningsarkitekt, kundedata og produktionshistorik (energi)
-Videreførte arkitekturansvaret med fortsat fokus på Python, nu udvidet med design af databasestrukturer i MySQL. Tegnede løsningen for historisk lagring og opslag af produktionstal, udarbejdede datamodelleringsstandarder og sikrede sammenhæng med virksomhedens øvrige forretningssystemer gennem faste arkitekturgennemgange.
+Testkonsulent 185 er en struktureret og forretningsnær it- og løsningsarkitekt med tre års fokuseret arkitekterfaring i energisektoren fra efteråret 2023 til oktober 2026. Erfaringen spænder over arkitekturdesign og fastlæggelse af målarkitekturer for løsninger baseret på Python (tre år), MySQL (to år) og Java (et år) hos netselskaber, fjernvarmeselskaber og aktører inden for vedvarende energi og energihandel.
 
-2025 til 2026: Løsningsarkitekt, tværgående integrationsplatform (energi)
-Har i det seneste år designet en samlet integrationsarkitektur, hvor eksisterende løsninger i Python og MySQL kobles sammen med en ny tjenesteplatform baseret på Java. Dermed dækker profilen tre års arkitektarbejde med Python, to år med MySQL og ét år med Java, alt sammen i energibranchen.
+I hverdagen fungerer Testkonsulent 185 som bindeled mellem forretning, produktejere og udviklingsteams. Arbejdet handler om at tegne klare, realistiske løsningsdesign, fastlægge snitflader og datamodeller samt sikre, at tekniske valg understøtter stabil drift, sporbarhed og fremtidig udbygning. Kommunikation og dokumentation holdes enkel og konkret, så arkitekturbeslutninger faktisk bliver brugt af udviklerne i praksis og ikke ender som hyldedokumenter.
 
-FORMELLE FORHOLD
-* Uddannelse: Cand.scient. i it-arkitektur, kursus i TOGAF samt grundlæggende Scrum.
-* Sprog: Dansk og engelsk i både skrift og tale.
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Når projekter rammer stramme leverancevinduer eller skiftende regulering i energibranchen, skaber konsulenten fremdrift ved at afgrænse løsningerne skarpt, synliggøre tekniske kompromiser og fastholde en gennemtænkt retning i samarbejdet med både danske og engelsktalende interessenter. Konsulenten har gyldig sikkerhedsgodkendelse og er vant til at arbejde i samfundskritiske energimiljøer.
+
+---
+
+## Arkitekturfokus
+
+* **Løsnings- og applikationsarkitektur:** Design af modulære løsninger med Python (3 år) og Java (1 år), fastlæggelse af snitflader, fejlhåndteringsprincipper og overdragelseskrav.
+* **Data- og integrationsarkitektur:** Overordnet datamodellering, arkitektur for tidsserier, datakvalitet og driftsmæssig adskillelse med MySQL (2 år).
+* **Domæneforståelse:** Energisektoren (3 år), herunder målerdata, eldistribution, fjernvarme, vedvarende energi og energihandel.
+
+---
+
+## Udvalgte kundeprojekter
+
+### Regionalt energiselskab med eldistribution og målerdata
+**Periode:** Efteråret 2025 til oktober 2026
+**Rolle:** Løsningsarkitekt
+
+**Baggrund:** Energiselskabet skulle samle flere ældre datastrømme fra elforbrugere, netstationer og afregningssystemer i en ny, overskuelig dataplatform, der kunne understøtte øget elektrificering og skærpede krav til datakvalitet.
+
+**Arkitekturarbejde:** Konsulenten var arkitekt for målarkitekturen og designede den overordnede løsning baseret på Python til databehandling og validering samt MySQL som struktureret datalager. Derudover fastlagde konsulenten principper for opdeling af ansvarsområder mellem indlæsning, forretningsregler og rapporteringsudtræk, tegnede datamodeller til historiske målerserier og definerede krav til fejlsikring og genkørsel. I hele forløbet ledte konsulenten arkitekturgennemgange med udviklingsteamet og afstemte ikke-funktionelle krav om svartider, sikkerhed og driftsoverdragelse med selskabets it-drift.
+
+**Resultat og overdragelse:** Målarkitekturen blev godkendt i arkitekturrådet og dannede grundlag for de første to produktionssatte moduler. Samtlige arkitekturbeslutninger, diagrammer og datakontrakter blev overdraget til den interne arkitekturfunktion ved afslutning i oktober 2026.
+**Teknologier:** Python, MySQL
+
+### Dansk fjernvarme- og forsyningskoncern
+**Periode:** Efteråret 2024 til efteråret 2025
+**Rolle:** It-arkitekt
+
+**Baggrund:** Koncernen ønskede at forbedre planlægningen af varmeproduktion og netbelastning gennem bedre udnyttelse af vejr-, produktions- og forbrugsdata på tværs af flere forsyningsområder.
+
+**Arkitekturarbejde:** Testkonsulent 185 tegnede den samlede løsningsarkitektur for den nye planlægnings- og beregningsplatform i Python med tilhørende relationsmodel og historiklag i MySQL. Konsulenten designede dataflow fra måler- og produktionssystemer ind i det centrale lager, fastlagde standarder for datakvalitet og navngivning samt udarbejdede referencebeskrivelser for integration til koncernens eksisterende afregnings- og ledelsessystemer. Sideløbende rådgav konsulenten produktejeren om opdeling af leverancen i mindre, håndterbare faser og deltog i teknisk kvalitetssikring af udviklingsteamets designvalg.
+
+**Resultat og overdragelse:** Koncernen fik en sammenhængende og dokumenteret arkitektur, som muliggjorde trinvis idriftsættelse uden forstyrrelse af den daglige varmeleverance.
+**Teknologier:** Python, MySQL
+
+### Operatør af vedvarende energi og energihandel
+**Periode:** Efteråret 2023 til efteråret 2024
+**Rolle:** Løsningsarkitekt
+
+**Baggrund:** Virksomheden oplevede kraftig vækst i produktionsporteføljen og havde behov for en bedre struktureret løsningsarkitektur til at forbinde produktionsprognoser med interne handels- og opfølgningssystemer.
+
+**Arkitekturarbejde:** Konsulenten designede samspillet mellem nye prognose- og beregningskomponenter i Python og selskabets eksisterende kernemoduler i Java. Opgaven omfattede at fastlægge tydelige grænseflader og dataformater mellem komponenterne, tegne fejl- og overvågningsmønstre for tidskritiske morgendata samt udarbejde arkitekturdokumentation på engelsk til både danske og internationale udviklere. Konsulenten faciliterede desuden designworkshops med forretningsanalytikere og systemejere for at sikre en enkel overgang fra manuelle arbejdsgange til en samlet løsning.
+
+**Resultat og overdragelse:** De nye grænseflader nedbragte antallet af manuelle datatjek før daglig handel, og den færdige arkitektur blev overdraget til det faste udviklingsteam med klare retningslinjer for videre udbygning.
+**Teknologier:** Python, Java
+
+---
+
+## Uddannelse, certificeringer og formelle forhold
+
+* **Uddannelse:** Cand.scient. i datalogi, dansk universitet (2018 til 2023)
+* **Metodecertificeringer:** TOGAF-certificeret arkitekt (2024), SAFe for Architects (2025), Scrum-grundkursus (2023)
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse

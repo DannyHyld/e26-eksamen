@@ -1,23 +1,134 @@
-Testkonsulent 211
-Mail: konsulent211@example.com
-Telefon: +45 00 00 02 11
-Adresse: Testvej 211, 0000 Testby
+# CV: Testkonsulent 211
 
-Resumé
-IT-projektleder med seks års erfaring fra den offentlige sektor i perioden 2020 til 2026. Testkonsulent 211 har specialiseret sig i at styre komplekse dataprojekter med mange faglige interessenter, stramme politiske tidsfrister og faste krav til økonomistyring og leverancekvalitet.
+**Navn:** Testkonsulent 211
+**E-mail:** konsulent211@example.com
+**Telefon:** +45 00 00 02 11
+**Adresse:** Testvej 211, 0000 Testby
+**Rolle:** IT-projektleder med speciale i offentlige dataprojekter
+**Sprog:** Dansk og engelsk
+**Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse
 
-Ledelseserfaring
+## Personlig og faglig profil
 
-Program for fællesoffentlig dataudveksling (2023 til 2026)
-Ledte et tværgående projektteam med ansvar for tidsplan, budgetansvar og rapportering til styregruppen. Gennem tre år fra 2023 til 2026 styrede konsulenten leverancer baseret på dbt, hvor fokus var på klar arbejdsdeling mellem forretning og teknikere. Sideløbende koordinerede vedkommende i to år fra 2024 til 2026 udvidelser og leverancer omkring SQL til ledelsesinformation, samt fortsatte styringen af store datakørsler på Spark.
+Testkonsulent 211 har seks års sammenhængende erfaring som projektleder i den offentlige sektor, hvor hovedvægten har ligget på dataplatforme, myndighedsregistre og tværgående digitaliseringsprogrammer. Gennem årene har fokus været på at skabe fremdrift i komplekse opgaver med mange faggrupper, skiftende politiske frister og stramme udbuds- og økonomirammer.
 
-Etablering af analyseplatform i statslig myndighed (2020 til 2023)
-Var ansvarlig for opstart, udbudsopfølgning og leverandørstyring på en ny offentlig dataplatform. Fra 2021 ledte Testkonsulent 211 de tekniske leverancer på Spark, hvilket i alt giver fem års projektledelse omkring Spark frem til 2026. Rollen omfattede risikolog, ressourcestyring, interessentmøder og godkendelse af delleverancer uden selv at skrive kode.
+I samarbejdet er Testkonsulent 211 rolig, struktureret og direkte i sin kommunikation. Forretningschefer, jurister og tekniske specialister taler sjældent samme sprog, og en stor del af arbejdet handler om at få antagelser frem i lyset, så beslutninger træffes på et oplyst grundlag. Når tidsplaner presses, eller leverandører melder afvigelser, fastholdes et tydeligt overblik over afhængigheder, økonomi og risici, uden at dialogen i projektgruppen bliver unødigt formel.
 
-Metoder og certificeringer
-* PRINCE2 Practitioner
-* Certificeret i Scrum og agil leverance
-* Erfaring med offentlige projektmodeller og styregruppebetjening
+Erfaringen dækker styring af dataleverancer med Spark over fem år, dbt over tre år og SQL over to år. Rollen har gennemgående været ren ledelse, koordinering og økonomistyring af teams og leverandører, mens den tekniske opbygning udføres af data- og driftsspecialisterne i projekterne.
 
-Generelle oplysninger
-Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale). Ingen sikkerhedsgodkendelse.
+## Kompetenceoversigt
+
+* **Projekt- og programledelse (6 år i offentlig sektor):** Styregrupperapportering, gevinstrealisering, budgetansvar, risikostyring, kontrakt- og leverandørstyring, bemanding og overdragelse til drift.
+* **Teknisk domænestyring:** Ledelse af udviklings- og datateams på tværs af Spark (5 år), dbt (3 år) og SQL (2 år).
+* **Metoder og rammeværk:** PRINCE2, Scrum, SAFe, ITIL og Statens IT-projektmodel.
+* **Sektorfokus:** Statslige styrelser, kommunale it-fællesskaber, regionale forvaltninger og offentlige tilsynsmyndigheder.
+
+## Projekt- og ansættelseshistorik
+
+### Statslig registermyndighed (Offentlig sektor)
+**Rolle:** IT-projektleder
+**Periode:** Januar 2026 til december 2026
+
+**Baggrund:** Styrelsen skulle konsolidere flere ældre myndighedsregistre i en fælles analyse- og udstillingsløsning for at sikre ensartede nøgletal på tværs af ressortområder og kortere svartider over for andre offentlige myndigheder.
+
+**Opgaver og ansvar:**
+* Ledte et tværfagligt projektteam på 11 interne og eksterne medarbejdere gennem hele gennemførelsesfasen.
+* Havde det fulde budgetansvar på 14 mio. kr. og afrapporterede månedligt om fremdrift, bemanding og risici til styregruppen.
+* Styrede arbejdsstrømmene mellem datamodellering i dbt, datakvalitetstjek baseret på SQL og tunge databehandlingskørsler i Spark.
+* Koordinerede godkendelsesforløb med jurister, dataansvarlige og driftsorganisationen forud for idriftsættelse.
+* Faciliterede ugentlige prioriteringsmøder med forretningens produktejere for at afgrænse ændringsønsker inden for den aftalte tidsplan.
+* Tilrettelagde og styrede en trinvist planlagt overdragelse til det faste forvaltningsteam.
+
+**Resultat:** Løsningen gik i produktion til den fastsatte lovgivningsdato uden budgetoverskridelse, og sagsbehandlingstiden ved dataudtræk til samarbejdende myndigheder blev mærkbart reduceret.
+
+**Anvendte teknologier i projektet:** SQL, dbt, Spark.
+
+### Kommunalt it-fællesskab (Offentlig sektor)
+**Rolle:** Projektleder
+**Periode:** Januar 2025 til december 2025
+
+**Baggrund:** Et fællesskab af 14 kommuner ønskede at samle økonomiske styringsdata og ydelsesstatistik i en fælles model, så kommunerne kunne sammenligne forbrug og planlægge budgetter på ensartet grundlag.
+
+**Opgaver og ansvar:**
+* Var ansvarlig for projektplan, milepælsopfølgning og kontraktstyring over for to eksterne konsulenthuse.
+* Koordinerede samarbejdet mellem kommunale fagkonsulenter og det tekniske leveranceteam, der udarbejdede datatransformationer i dbt og udtræk i SQL.
+* Ledte afklaringen af dataleverancer og tidsplaner for de daglige datakørsler i Spark.
+* Etablerede en enkel risikolog og faste eskalationsveje til den tværkommunale styregruppe.
+* Styrede brugeraccepttest på tværs af pilotkommunerne og sikrede opfølgning på fejl og mangler inden godkendelse.
+
+**Resultat:** Alle 14 kommuner blev koblet på den nye rapporteringsplatform inden udgangen af året, og den fælles driftsmodel blev godkendt af bestyrelsen.
+
+**Anvendte teknologier i projektet:** SQL, dbt, Spark.
+
+### Regional sundheds- og driftsforvaltning (Offentlig sektor)
+**Rolle:** Leverance- og projektleder
+**Periode:** Januar 2024 til december 2024
+
+**Baggrund:** En regional forvaltning havde behov for at udskifte manuelle dataforberedelser til ledelsesinformation med en dokumenteret og sporbar proces for store datamængder fra regionale driftsenheder.
+
+**Opgaver og ansvar:**
+* Ledte omlægningen fra uensartede lokale dataudtræk til en samlet leveranceproces bygget omkring dbt og Spark.
+* Styrede sprintplanlægning, ressourceallokering og afhængigheder mellem datateamet og forvaltningens økonomikontor.
+* Var ansvarlig for løbende økonomi- og tidsopfølgning samt udarbejdelse af beslutningsoplæg til direktionen.
+* Koordinerede dokumentationskrav og overdragelsesforløb, så interne medarbejdere kunne overtage forvaltningen efter projektets afslutning.
+* Sikrede løbende forventningsafstemning med seks regionale driftsafdelinger om datakvalitet og leveringsfrister.
+
+**Resultat:** Projektet leverede et samlet datagrundlag for den regionale ledelsesrapportering med tydelig sporbarhed og færre manuelle rettelser ved månedsafslutninger.
+
+**Anvendte teknologier i projektet:** dbt, Spark.
+
+### Statslig tilskuds- og uddannelsesadministration (Offentlig sektor)
+**Rolle:** Projektleder
+**Periode:** Januar 2023 til december 2023
+
+**Baggrund:** Myndigheden oplevede voksende datamængder fra årlige ansøgningsrunder og havde brug for en mere stabil behandling af store datapakker til kontrol og statistik.
+
+**Opgaver og ansvar:**
+* Ledte projektet fra indledende afklaring til godkendt idriftsættelse med et samlet team på syv personer.
+* Havde budget- og tidsplansansvar og styrede afhængigheder til myndighedens eksisterende forretningssystemer.
+* Koordinerede leverandørens arbejde med at omlægge tunge datakørsler til Spark og sikrede, at driftskrav blev opfyldt under belastningstest.
+* Faciliterede statusmøder med kontorchefer og sikrede hurtige beslutninger ved scope-afklaringer.
+* Udarbejdede overdragelsesplan og gennemførte undervisningsforløb for myndighedens forvaltningsgruppe.
+
+**Resultat:** Behandlingstiden for store indberetningsrunder faldt fra flere dage til få timer, og driftsorganisationen overtog løsningen med dokumenterede driftsprocedurer.
+
+**Anvendte teknologier i projektet:** Spark.
+
+### Offentlig miljø- og tilsynsmyndighed (Offentlig sektor)
+**Rolle:** Projektleder
+**Periode:** Januar 2022 til december 2022
+
+**Baggrund:** Som led i nye indberetningskrav skulle myndigheden etablere en samlet behandling af måle- og tilsynsdata fra virksomheder og kommuner i hele landet.
+
+**Opgaver og ansvar:**
+* Styrede projektets tidsplan, leverancepakker og samarbejde med en ekstern udviklingsleverandør.
+* Koordinerede indsamling af forretningskrav fra sagsbehandlere, jurister og faglige konsulenter.
+* Ledte opbygningen af det nye databehandlingsspor på Spark og fulgte op på testresultater og datakvalitet.
+* Håndterede ændringsanmodninger, kontraktlige milepæle og risikovurderinger i tæt samarbejde med styregruppen.
+* Planlagde udrulning i to faser for at sikre mindst mulig forstyrrelse af den løbende tilsynsdrift.
+
+**Resultat:** Begge leverancefaser blev godkendt uden væsentlige afvigelser, og myndigheden fik et samlet datagrundlag til årets nationale tilsynsrapport.
+
+**Anvendte teknologier i projektet:** Spark.
+
+### Tværkommunalt digitaliseringssekretariat (Offentlig sektor)
+**Rolle:** Projektleder
+**Periode:** Januar 2021 til december 2021
+
+**Baggrund:** En gruppe kommuner gik sammen om at forberede et fælles udbud og en ny styringsmodel for fremtidige dataprojekter på tværs af forvaltningsområder.
+
+**Opgaver og ansvar:**
+* Ledte foranalyse, interessentkortlægning og udarbejdelse af forretningscase for det fælles dataprogram.
+* Koordinerede arbejdsgrupper med repræsentanter fra økonomi, jura og fagforvaltninger i de deltagende kommuner.
+* Var ansvarlig for tidsplan, budgetestimater og kvalitetssikring af udbudsmaterialet frem mod tilbudsindhentning.
+* Rådgav programledelsen om organisering, gevinstmåling og samarbejdsmodel mellem bestiller og kommende leverandører.
+
+**Resultat:** Udbudsmaterialet og beslutningsgrundlaget blev godkendt i alle deltagende kommuners styregrupper, hvilket dannede fundamentet for den efterfølgende implementering.
+
+## Uddannelse, certificeringer og øvrige oplysninger
+
+* **Cand.merc.(it),** dansk universitet, afsluttet 2018.
+* **Bachelor i erhvervsøkonomi og erhvervsret,** afsluttet 2016.
+* **Certificeringer og kurser:** PRINCE2 Practitioner, Professional Scrum Master (PSM I), SAFe Agilist, ITIL 4 Foundation samt kursus i offentlig it-kontraktstyring og Statens IT-projektmodel.
+* **Sprog:** Dansk på modersmålsniveau samt engelsk på flydende forretnings- og forhandlingsniveau i skrift og tale.
+* **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse.

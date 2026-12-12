@@ -1,20 +1,72 @@
-Testkonsulent 187
-E-mail: konsulent187@example.com | Telefon: +45 00 00 01 87 | Adresse: Testvej 187, 0000 Testby
+CV FOR TESTKONSULENT 187
 
-OVERBLIK
-Med femten års samlet erfaring fra energisektoren kombinerer Testkonsulent 187 tolv år som it-arkitekt (2014 til 2026) med tre indledende år som softwareudvikler (2011 til 2014). Profilen samler dyb teknisk forståelse for store datamængder med evnen til at tegne holdbare løsningsarkitekturer for produktion, handel og netdrift.
+Kontaktoplysninger
+Navn: Testkonsulent 187
+E-mail: konsulent187@example.com
+Telefon: +45 00 00 01 87
+Adresse: Testvej 187, 0000 Testby
+Status: Aktiv selvstændig konsulent
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-CASE 1: DATAPLATFORM TIL ELNET OG FORBRUGSMÅLING (2019 til 2026)
-Som arkitekt fastlagde Testkonsulent 187 målbilledet for en fælles dataplatform hos en større energiaktør. Tegnede arkitekturen for databehandling med Spark og Python samt datamodeller og forespørgselslag baseret på SQL. Var arkitekt for snitflader mellem målerindsamling og forretningsrapportering og afholdt faste designgennemgange med udviklingsteams og produktejere.
+Profil og tilgang til arbejdet
+Jeg hedder Testkonsulent 187 og har arbejdet femten år i energisektoren, heraf de seneste tolv år som arkitekt på store dataplatforme, målerdataløsninger og analytiske systemer til el, varme og vedvarende energi. Mine første tre år i branchen tilbragte jeg som praktisk udvikler tæt på afregnings- og driftsdatabaser, hvilket stadig præger den måde, jeg designer løsninger på i dag. Når jeg tegner en arkitektur, er det afgørende for mig, at løsningen kan bygges, vedligeholdes og drives uden unødig kompleksitet af de teams, der skal eje den bagefter.
 
-CASE 2: ANALYSEARKITEKTUR TIL ENERGIHANDEL (2014 til 2019)
-Designede fra 2014 datastrukturer og forespørgselsarkitektur i SQL til prissætning og afregning. Fra 2015 udvidede konsulenten løsningen ved at tegne nye skalerbare behandlingsflows i Spark og Python. Samlet set giver det tolv års arkitekterfaring med SQL (2014 til 2026) og elleve år med både Python og Spark (2015 til 2026).
+I samarbejdet med forretning, produktejere og udviklingsteams lægger jeg vægt på klare beslutninger og gennemsigtighed omkring fravalg. Energibranchen er præget af skærpede krav til målerkvalitet, balancering, prognoser og myndighedsrapportering, og det kræver en arkitekt, der både kan oversætte regulatoriske krav til datamodeller og forklare tekniske konsekvenser i et klart sprog for ledelsen. Under pressede udrulninger og stramme tidsplaner bevarer jeg roen ved at opdele store målbilleder i små, verificerbare leverancer, hvor datakvalitet og sporbarhed tjekkes fra dag ét.
 
-TIDLIGERE UDVIKLERROLLE (2011 til 2014)
-Inden skiftet til arkitektur arbejdede Testkonsulent 187 tre år som udvikler i energibranchen. Skrev og vedligeholdt interne driftsapplikationer, herunder to års konkret udvikling og fejlretning i MySQL fra 2012 til 2014.
+Overblik over roller og teknologier
+Roller: Arkitekt i energisektoren i 12 år (2014 til december 2026) og udvikler i energisektoren i 3 år (2011 til 2014).
+Teknologier i arkitektroller: SQL (12 år), Python (11 år) og Spark (11 år).
+Teknologi i udviklerrolle: MySQL (2 år).
+Arbejdsform: Arkitekturdesign, målbilleder, datamodellering, tekniske retningslinjer og løsningsbeskrivelser som arkitekt; kodning, vedligeholdelse og fejlretning som udvikler.
 
-METODE OG CERTIFICERINGER
-Civilingeniør i informationsteknologi. Certificeret i TOGAF og bekendt med SAFe samt agil leverance.
+Projekt- og ansættelseshistorik
 
-PRAKTISKE OPLYSNINGER
-Behersker dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.
+Nordisk el- og fjernvarmekoncern (energi)
+Siden foråret 2024 til december 2026 | Løsnings- og dataarkitekt
+Koncernen stod over for en omfattende omlægning af sine centrale dataflows for time- og kvartersmålinger fra både erhvervs- og privatkunder på tværs af flere forsyningsområder. Jeg var arkitekt for den samlede dataplatform og fastlagde strukturen for indsamling, kvalitetssikring og klargøring af forbrugs- og produktionsdata til afregning og netplanlægning. I hverdagen designede jeg datamodeller og forretningsregler i SQL, tegnede den distribuerede databehandlingsarkitektur i Spark til håndtering af meget store tidsserier og fastlagde fælles kode- og modulprincipper for koncernens beregningskomponenter i Python. Jeg faciliterede ugentlige arkitekturgennemgange med fire udviklingsteams og afstemte krav med forretningsansvarlige inden for netdrift og kundeservice. Resultatet blev en samlet arkitektur med tydelig datalinje og ensartede valideringsregler, som reducerede behandlingstiden for daglige målerdata fra flere timer til under tyve minutter og blev overdraget med fuld arkitekturdokumentation til koncernens interne arkitektgruppe.
+Anvendte teknologier: Python, SQL, Spark.
+
+Regionalt netselskab (energi)
+2022 til foråret 2024 | Dataarkitekt
+Med hastig udbygning af varmepumper, elbiler og lokal solproduktion havde netselskabet brug for et bedre datagrundlag til at forudse belastninger i distributionsnettet. Jeg designede målbilledet for selskabets analytiske dataplatform og var arkitekt for opbygningen af en fælles kernemodel for netkomponenter, belastningsmålinger og fejlmeldinger. Jeg fastlagde standarder for datatransformationer og aggregeringer i SQL, tegnede strukturen for skalerbar parallelbehandling af historiske målerserier i Spark og udarbejdede designmønstre for analytiske prognosemoduler i Python, som selskabets datafolk byggede videre på. En væsentlig del af opgaven bestod i at afklare datakvalitetskrav med driftsingeniører og sikre tydelige ansvarsgrænser mellem kildesystemer og analyseplatform. Løsningen gav netplanlæggerne et pålideligt grundlag for investeringsbeslutninger og lagde sporet for selskabets langsigtede datastyring.
+Anvendte teknologier: Python, SQL, Spark.
+
+Dansk handelsselskab for vedvarende energi (energi)
+I to år fra 2020 til 2022 | Løsningsarkitekt
+Selskabet handlede med strøm fra vind- og solparker og ønskede en mere sammenhængende arkitektur til at koble vejrprognoser, markedspriser og produktionsdata med kort varsel. Som løsningsarkitekt tegnede jeg løsningen fra modtagelse af rå produktions- og markedsdata til færdige beregningsgrundlag for handelsteamet. Jeg fastlagde datastrukturer og udtræksmønstre i SQL til historisk afregning og risikostyring, designede behandlingskæder i Spark til hurtig genberegning af store scenarier og definerede arkitekturprincipper for beregnings- og simuleringskomponenter i Python. Jeg fungerede desuden som fast sparringspartner for it-ledelsen ved prioritering af teknisk gæld og ved valg af snitflader mod eksterne markedsdataleverandører. Ved afslutningen af forløbet havde handelsteamet adgang til opdaterede produktions- og prisgrundlag med langt højere datakvalitet, og interne medarbejdere var klædt på til den videre drift.
+Anvendte teknologier: Python, SQL, Spark.
+
+Større dansk forsynings- og energiselskab (energi)
+2018 til 2020 | Løsningsarkitekt
+Efter en fusion mellem to regionale forsyningsselskaber skulle de to organisationers forskellige rapporterings- og afregningsdata samles i én fælles arkitektur. Jeg var arkitekt for konsolideringsprogrammet og udarbejdede det samlede løsningsdesign for fælles kunde-, måler- og forbrugsdata. Jeg designede konverterings- og afstemningsregler i SQL, fastlagde skalerbare behandlingsmønstre i Spark til samkøring af historiske forbrugsarkiver og tegnede rammerne for automatiserede datakvalitetskontroller i Python. I tæt dialog med økonomi, kundeservice og myndighedsrapportering fik jeg afdækket forskelle i definitioner af tariffer og målepunkter, så de to tidligere selskaber kunne rapportere efter samme standard. Konsolideringen blev gennemført uden afbrydelser i den månedlige fakturering, og Testkonsulent 187 afsluttede opgaven med en struktureret overdragelse til det faste arkitektur- og driftsteam.
+Anvendte teknologier: Python, SQL, Spark.
+
+Skandinavisk vindkrafts- og energiproducent (energi)
+2016 til 2018 | Dataarkitekt
+Virksomheden drev et større antal vindmølleparker og ønskede en fælles dataarkitektur til opfølgning på driftstid, tabt produktion og forebyggende vedligeholdelse. Jeg designede arkitekturen for indsamling og strukturering af drifts- og sensordata fra mølleparkerne samt sammenstilling med vedligeholdelseslogger. Jeg udformede den analytiske datamodel i SQL, tegnede den overordnede databehandling i Spark til håndtering af store mængder højfrekvente målinger og specificerede modulstrukturen for datarensning og afvigelsesberegninger i Python. Gennem workshops med driftsledere og teknikere i marken sikrede jeg, at arkitekturen afspejlede reelle fejltyper og driftsmønstre frem for teoretiske antagelser. Resultatet blev en fælles opfølgningsplatform, som gav driftsorganisationen et ensartet billede på tværs af parkerne.
+Anvendte teknologier: Python, SQL, Spark.
+
+Kommunalt ejet varme- og energiforsyningsselskab (energi)
+2014 til 2016 | Arkitekt
+Dette opdrag markerede min overgang fra udvikler til fuldtidsarkitekt i energisektoren. Selskabet skulle modernisere sin ældre rapporterings- og dataopsamling for fjernvarme- og elnet i forbindelse med udrulning af fjernaflæste målere. Fra projektets start i 2014 designede jeg den samlede datamodel, nøgletalsdefinitioner og forespørgselslag i SQL. Da datamængderne voksede kraftigt i 2015, tegnede jeg desuden den nye skalerbare behandlingsarkitektur baseret på Spark og fastlagde de overordnede designrammer for datavalidering og beregningsscripts i Python. Jeg styrede arkitekturbeslutninger gennem projektets følgegruppe og udarbejdede klare grænsefladebeskrivelser for leverandørerne. Løsningen skabte det tekniske fundament for selskabets overgang til hyppigere aflæsninger og bedre kundekommunikation.
+Anvendte teknologier: SQL (2014 til 2016), Python og Spark (2015 til 2016).
+
+Regionalt elselskab (energi)
+2012 til 2014 | Systemudvikler
+Som fastansat udvikler i selskabets kundedatasystemer havde jeg ansvaret for den praktiske opbygning og drift af centrale afregnings- og forbrugsdatabaser. Jeg udviklede, programmerede og vedligeholdt tabeller, lagrede rutiner og dataindgangsmoduler i MySQL til håndtering af kundeskift, måleraflæsninger og årsopgørelser. En stor del af hverdagen gik med at fejlrette indrapporterede afvigelser i forbrugsberegninger, skrive korrigerende opdateringsrutiner i MySQL og optimere tunge forespørgsler omkring årsafslutning. Jeg samarbejdede tæt med kundeservice og afregningsmedarbejdere om hurtig afklaring af fejl og sikrede høj stabilitet i selskabets månedlige faktureringskørsler.
+Anvendt teknologi: MySQL.
+
+Dansk energirådgivnings- og målerselskab (energi)
+2011 til 2012 | Udvikler
+Min første ansættelse i energisektoren var som udvikler i et mindre produktteam, der leverede forbrugsoverblik og nøgletalsrapporter til erhvervskunder. Her udviklede, skrev og fejlrettede jeg beregningsmoduler til opgørelse af timeforbrug, spidsbelastning og energibesparelser, ligesom jeg vedligeholdt eksisterende datakontroller og indlæsningsrutiner. Arbejdet gav mig et solidt indblik i energidata, målerkvalitet og afregningslogik, som blev afsættet for min senere rolle som arkitekt.
+
+Uddannelse, certificeringer og kurser
+* Cand.scient. i datalogi, dansk universitet, 2006 til 2011.
+* TOGAF certificeret enterprise- og løsningsarkitekt, 2017.
+* SAFe for Architects, gennemført forløb og certificering, 2021.
+* Scrum Master og agil leverance, kursus og certificering, 2015.
+
+Sprog og sikkerhedsgodkendelse
+Dansk: Modersmål, flydende i skrift og tale.
+Engelsk: Flydende på forhandlings- og arkitekturniveau i både skrift og tale, med mangeårig erfaring fra nordiske og internationale projekter.
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

@@ -1,30 +1,193 @@
-Testkonsulent 281
-Mail: konsulent281@example.com
-Telefon: +45 00 00 02 81
-Adresse: Testvej 281, 0000 Testby
+# Curriculum Vitae: Testkonsulent 281
 
-Profil
-Erfaren softwareudvikler med 14 års samlet erfaring fra energisektoren i perioden 2012 til 2026. Testkonsulent 281 arbejder tæt sammen med forretning og driftsfolk om stabile løsninger til måledata, afregning og planlægning. Fokus ligger på ren, vedligeholdelsesvenlig kode, grundig fejlretning og løbende forbedring af eksisterende systemer i agile teams.
+**Navn:** Testkonsulent 281
+**Mail:** konsulent281@example.com
+**Telefon:** +45 00 00 02 81
+**Adresse:** Testvej 281, 0000 Testby
+**Status:** Aktiv freelancekonsulent
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
 
-Kernekompetencer
-- Python: 11 års praktisk erfaring (2015 til 2026)
-- .NET: 11 års praktisk erfaring (2015 til 2026)
-- Java: 10 års praktisk erfaring (2016 til 2026)
-- Metoder: Scrum, agil leverance og kodegennemgang i tværfaglige teams
+---
 
-Udvalgte projekter
-Forbrugsplatform hos energiselskab (2020 til 2026)
-Som udvikler skrev og vedligeholdt Testkonsulent 281 centrale tjenester i .NET og Python til behandling af timeaflæsninger. Samtidig videreudviklede og fejlrettede konsulenten eksisterende integrationsmoduler i Java, så afregningen forløb uden driftsstop ved spidsbelastning.
+## Faglig og personlig profil
 
-Afregnings- og tariferingsløsning i energibranchen (2015 til 2020)
-Programmerede beregningsmotorer i Python samt bagvedliggende forretningslogik i .NET. Fra 2016 deltog konsulenten desuden i kodning og løbende fejlretning på selskabets kundevendte komponenter i Java.
+Testkonsulent 281 er en erfaren softwareudvikler og systemudvikler med 14 års samlet erfaring fra energisektoren. Gennem hele karrieren har fokus ligget på praktisk kodning, vedligeholdelse og fejlretning i forretningskritiske systemer inden for elnet, fjernvarme, energihandel, produktionsplanlægning og afregning.
 
-Vedligeholdelse af ældre fagsystemer i energisektoren (2012 til 2015)
-Indgik som nyere udvikler i et internt team, hvor opgaven bestod i at skrive mindre funktioner, rette fejl og udarbejde teknisk dokumentation for driftskritiske moduler.
+I det daglige samarbejde er Testkonsulent 281 rolig, systematisk og direkte i sin kommunikation. Når krav fra forretningen er uklare, tager vedkommende fat i fagpersonerne i drift, handel eller kundeservice for at få konkrete eksempler på bordet, før der skrives kode. Koden skal være til at læse for den næste udvikler i teamet, og ændringer skal understøttes af grundige automatiserede test, så fejl fanges tidligt og ikke rammer driftskritiske afregningskørsler eller tidsserier.
 
-Uddannelse og kurser
-Cand.scient. i datalogi, 2012. Certificeret i Scrum Master (2019) samt løbende interne kurser i testdrevet udvikling og sikker kodning.
+Som konsulent trives vedkommende bedst tæt på selve kodebasen i tværfaglige udviklingsteams. Arbejdsformen er udpræget håndværkspræget: at skrive ny funktionalitet, refaktorere ældre moduler, fejlrette i produktionsnære miljøer og sikre stabil ydeevne under spidsbelastning. Vedkommende bidrager aktivt ved kodegennemgange og sparrer gerne med både nyere og erfarne kolleger om teststrategi, fejlsøgning og praktiske løsninger i hverdagen.
 
-Sprog og sikkerhedsgodkendelse
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+---
+
+## Kernekompetencer og teknologier
+
+| Område | Erfaring | Primær anvendelse |
+| :--- | :--- | :--- |
+| Rolle: Udvikler / softwareudvikler | 14 år (2012 til 2026) | Nyudvikling, videreudvikling, refaktorering og fejlretning i energisektoren |
+| Python | 11 år (2015 til 2026) | Databehandling, prognoseberegninger, måledata og interne tjenester |
+| .NET | 11 år (2015 til 2026) | Forretningslogik, integrationskomponenter, afregningsmotorer og driftssystemer |
+| Java | 10 år (2012 til 2024) | Kernesystemer, transaktionsbehandling, energihandel og integrationslag |
+| Branche: Energi | 14 år | Elnet, energihandel, fjernvarme, havvind, solenergi og kommunal forsyning |
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### 1. Nationalt elnet- og transmissionsselskab (Energi)
+**Periode:** Januar 2025 til december 2026
+**Rolle:** Senior softwareudvikler
+
+**Forretningsmæssig baggrund:** Selskabet stod over for stigende datamængder fra decentral elproduktion og skærpede krav til minutnøjagtig indsamling og validering af netdata. Den eksisterende kodebase havde flaskehalse i natlige kørsler og krævede en målrettet omskrivning og udbygning af centrale beregningsmoduler.
+
+**Hvad konsulenten udførte:**
+- Udviklede og programmerede nye valideringsmoduler i Python til kontrol af indkomne tidsserier fra målepunkter i hele landet.
+- Skrev og vedligeholdt forretningslogik i .NET for fordeling af nettab og afvigelsesrapportering til markedsparter.
+- Fejlrettede periodiske låsninger og hukommelseslækager i eksisterende .NET-tjenester, som tidligere skabte forsinkelser i morgendriften.
+- Optimerede eksisterende Python-scripts til håndtering af historiske genberegninger ved korrigerede måleraflæsninger.
+- Skrev omfattende enheds- og integrationstest for samtlige ændringer og gennemførte løbende kodegennemgange i teamet.
+- Samarbejdede tæt med driftsoperatører om at reproducere og rette komplekse randtilfælde ved overgang mellem sommer- og vintertid.
+
+**Resultater:** Køretiden på den daglige valideringsproces faldt fra knap tre timer til under fyrre minutter, og antallet af manuelle driftsindgreb ved afvigende måledata blev markant reduceret.
+**Teknologier:** Python, .NET
+
+---
+
+### 2. Nordisk energihandelshus (Energi)
+**Periode:** Februar 2023 til december 2024
+**Rolle:** Softwareudvikler
+
+**Forretningsmæssig baggrund:** Virksomheden handlede med el og gas på tværs af nordiske og europæiske markeder og havde behov for hurtigere opdatering af positioner, risikoopgørelser og afregningsgrundlag på tværs af flere eksisterende handelssystemer.
+
+**Hvad konsulenten udførte:**
+- Programmerede nye komponenter i Java til modtagelse og normalisering af markedspriser og handelsbekræftelser.
+- Udviklede beregningsmoduler i Python til løbende opgørelse af daglige handelspositioner og porteføljeafvigelser.
+- Vedligeholdt og udbyggede .NET-tjenester, som leverede afregningsgrundlag videre til økonomi- og complianceafdelingen.
+- Fejlrettede afrundingsforskelle og tidszonefejl i ældre Java-kode, der tidligere gav uoverensstemmelser i månedsafslutningen.
+- Refaktorerede delte forretningsbiblioteker i .NET for at reducere kodegentagelser på tværs af tre udviklingsteams.
+- Deltog i daglige tavlemøder med handlere og analytikere for hurtigt at afklare nye produkttyper og oversætte dem til testbar kode.
+
+**Resultater:** Månedsafslutningen blev gennemført uden manuelle efterreguleringer fra afrundingsfejl, og nye handelsprodukter kunne sættes i produktion hurtigere end tidligere.
+**Teknologier:** Python, .NET, Java
+
+---
+
+### 3. Regionalt forsynings- og fjernvarmeselskab (Energi)
+**Periode:** Marts 2021 til januar 2023
+**Rolle:** Senior systemudvikler
+
+**Forretningsmæssig baggrund:** Efter sammenlægning af to lokale varmeværker skulle kundeafregning, målerstyring og driftsdata samles på en fælles platform, så kundeservice og drift fik et samlet datagrundlag.
+
+**Hvad konsulenten udførte:**
+- Udviklede og vedligeholdt afregningsmoduler i .NET til håndtering af differentierede tariffer, acontorater og årsopgørelser.
+- Skrev datamigrerings- og kvalitetstjekscripts i Python til sammenføring af kunde- og målerregistre fra de to tidligere selskaber.
+- Vedligeholdt og fejlrettede ældre Java-komponenter, som håndterede udveksling af målerdata med eksterne samarbejdspartnere.
+- Programmerede nye kontrolregler i .NET for at fange fejlbehæftede fjernaflæsninger før fakturering.
+- Gennemførte systematisk fejlfinding i tæt samarbejde med afregningsmedarbejdere i spidsperioden omkring årsafregningen.
+
+**Resultater:** Sammenlægningen af de to kundebaser blev gennemført inden for tidsplanen med under 0,2 procent korrektioner på den første samlede årsopgørelse.
+**Teknologier:** .NET, Python, Java
+
+---
+
+### 4. International udvikler af havvind- og solenergianlæg (Energi)
+**Periode:** April 2019 til februar 2021
+**Rolle:** Softwareudvikler
+
+**Forretningsmæssig baggrund:** Virksomheden ønskede bedre overblik over produktion, nedetid og vedligeholdelsesbehov på tværs af en voksende portefølje af vind- og solparker i Danmark og udlandet.
+
+**Hvad konsulenten udførte:**
+- Skrev og videreudviklede Python-tjenester til indlæsning, rensning og aggregering af produktionsdata fra energianlæg.
+- Programmerede forretningslogik i .NET til beregning af rådighedstal, garantikrav og planlagte servicevinduer.
+- Fejlrettede fejlhåndtering i eksisterende dataindlæsninger, så midlertidige forbindelsesudfald ikke førte til tabte måleintervaller.
+- Udviklede automatiserede regressionstest i Python og .NET, så ændringer i beregningsregler kunne afprøves på historiske anlægsdata.
+- Indgik i et internationalt udviklingsteam med engelsk som arbejdssprog og bidrog til fælles kodestandarder og dokumentation.
+
+**Resultater:** Driftsingeniørerne fik et ensartet og stabilt grundlag for opfølgning på anlæggenes ydeevne på tværs af flere lande.
+**Teknologier:** Python, .NET
+
+---
+
+### 5. Dansk el- og gashandelsselskab (Energi)
+**Periode:** Maj 2017 til marts 2019
+**Rolle:** Systemudvikler
+
+**Forretningsmæssig baggrund:** Nye markedsregler for leverandørskifte og kundeflytninger krævede tilpasning af selskabets kunde- og kontraktplatform samt hurtigere behandling af indkomne sager.
+
+**Hvad konsulenten udførte:**
+- Programmerede nye sagshåndteringsfunktioner i .NET til automatisk behandling af til- og fraflytninger samt leverandørskifte.
+- Vedligeholdt og udbyggede eksisterende Java-tjenester til udveksling af markedsbeskeder med branchens fælles datahub.
+- Skrev hjælpeværktøjer i Python til afstemning af uoverensstemmelser mellem egne kunderegistre og eksterne meddelelser.
+- Fejlrettede kritiske fejl i kontraktberegningen, som tidligere havde krævet manuel indtastning i kundeservice.
+- Udarbejdede teknisk driftsdokumentation for de ændrede komponenter, så driftsafdelingen nemt kunne overtage overvågningen.
+
+**Resultater:** Andelen af automatisk behandlede kundeflytninger steg betydeligt, og sagsbehandlingstiden i kundeservice blev nedbragt.
+**Teknologier:** Python, .NET, Java
+
+---
+
+### 6. Kommunalt energiselskab (Energi)
+**Periode:** November 2015 til april 2017
+**Rolle:** Softwareudvikler
+
+**Forretningsmæssig baggrund:** Det kommunale selskab skulle modernisere ældre interne programmer til planlægning af netvedligeholdelse og indberetning af driftsforstyrrelser.
+
+**Hvad konsulenten udførte:**
+- Udviklede nye brugervendte og bagvedliggende moduler i .NET til registrering af planlagte afbrydelser og fejlretninger i el- og varmenettet.
+- Skrev Python-programmer til sammenstilling af driftslogge og udarbejdelse af månedlige oversigter til ledelsen.
+- Vedligeholdt eksisterende Java-moduler til indberetning af netdata til tilsynsmyndigheder.
+- Fejlrettede ydeevneproblemer i sagsoversigter, som tidligere havde lange svartider for teknikerne i marken.
+
+**Resultater:** Driftsafdelingen fik samlet fejlmeldinger og planlagte afbrydelser i én løsning med kortere svartider og færre dobbeltindtastninger.
+**Teknologier:** Python, .NET, Java
+
+---
+
+### 7. Nordisk producent af vindmøllekomponenter og energistyring (Energi)
+**Periode:** Januar 2014 til oktober 2015
+**Rolle:** Softwareudvikler
+
+**Forretningsmæssig baggrund:** Virksomheden udviklede software til overvågning og styring af energianlæg og havde behov for ekstra udviklingskapacitet til vedligeholdelse og ny funktionalitet.
+
+**Hvad konsulenten udførte:**
+- Programmerede og vedligeholdt overvågningsmoduler i Java til indsamling af driftstilstande og alarmer fra anlæg.
+- Begyndte fra starten af 2015 at udvikle nye service- og testværktøjer i .NET samt mindre databehandlingsscripts i Python.
+- Fejlrettede og refaktorerede eksisterende Java-kode for at gøre fejlfinding ved kundesager mere gennemsigtig.
+- Skrev automatiserede test og deltog i frigivelsestest før nye softwareversioner blev sendt til kunderne.
+
+**Resultater:** Færre fejl efter nye udgivelser og kortere gennemløbstid fra fejlmelding til rettet version.
+**Teknologier:** Java, .NET, Python
+
+---
+
+### 8. Regionalt netselskab (Energi)
+**Periode:** November 2012 til december 2013
+**Rolle:** Systemudvikler (fastansættelse)
+
+**Forretningsmæssig baggrund:** Ansat i selskabets interne udviklingsafdeling med ansvar for løbende udvikling og drift af eksisterende sags- og målersystemer.
+
+**Hvad konsulenten udførte:**
+- Udviklede mindre funktioner og rettelser i selskabets centrale Java-applikationer til håndtering af målerudskiftninger.
+- Skrev automatiserede enhedstest for eksisterende moduler for at øge sikkerheden ved ændringer.
+- Fejlrettede indmeldte fejl fra interne brugere i netplanlægning og kundeservice.
+- Vedligeholdt eksisterende kodebase og opdaterede intern dokumentation i takt med nye krav fra forretningen.
+
+**Resultater:** Stabil daglig drift og et solidt kendskab til energisektorens arbejdsgange, dataformater og regler.
+**Teknologier:** Java
+
+---
+
+## Uddannelse, kurser og metodecertificeringer
+
+- **Cand.scient. i datalogi**, dansk universitet (2012)
+- **Certified Scrum Developer (Scrum)** (2016)
+- **ITIL Foundation** (2018)
+- **Løbende faglige kurser** i testdrevet udvikling, kodekvalitet og sikker kodning i energisektoren
+
+---
+
+## Sprog og sikkerhedsgodkendelse
+
+- **Dansk:** Modersmål, flydende i skrift og tale.
+- **Engelsk:** Flydende i skrift og tale, vant til dagligt samarbejde i internationale udviklingsteams.
+- **Sikkerhedsgodkendelse:** Testkonsulent 281 er ikke sikkerhedsgodkendt og har ingen aktiv sikkerhedsgodkendelse.

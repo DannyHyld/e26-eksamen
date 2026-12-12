@@ -1,18 +1,182 @@
-Testkonsulent 052
-Mail: konsulent052@example.com
-Telefon: +45 00 00 00 52
-Adresse: Testvej 52, 0000 Testby
+# CV: Testkonsulent 052
 
-Oversigt
-Senior cloud-ingeniør med 16 års sammenhængende erfaring fra energisektoren (2010 til 2026). Testkonsulent 052 bygger, koder og vedligeholder skalerbare driftsplatforme til forsynings- og energiselskaber med strenge krav til oppetid og stabilitet.
+**Rolle:** Senior Cloud-ingeniør / Cloud Engineer  
+**E-mail:** konsulent052@example.com  
+**Telefon:** +45 00 00 00 52  
+**Adresse:** Testvej 52, 0000 Testby  
+**Status:** Aktiv konsulent, tilgængelig for opgaveopstart  
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)  
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse  
 
-Tidslinje i energisektoren
-* 2019 til 2026: Udviklede, vedligeholdt og fejlrettede produktionsplatforme i AWS baseret på Kubernetes og Docker, kombineret med fuldt automatiseret infrastruktur skrevet i Terraform. Samarbejdede tæt med drift og forretning i SAFe- og Scrum-opsætninger.
-* 2013 til 2019: Programmerede fra 2013 nye infrastrukturmoduler i Terraform og opsatte driftsmiljøer i AWS, samtidig med at eksisterende containerklynger i Kubernetes og Docker blev udbygget og løbende fejlrettet.
-* 2010 til 2013: Startede i 2010 som cloud-ingeniør i energibranchen med udvikling og vedligeholdelse af containerløsninger i Docker, og fra 2011 kom driftskodning og automatisering i Kubernetes til.
+---
 
-Opsummering af teknisk praksis
-Samlet set har Testkonsulent 052 16 års kodeerfaring med Docker, 15 års erfaring med Kubernetes, 13 års erfaring med Terraform og 13 års erfaring med AWS.
+## Faglig og personlig profil
 
-Kurser, sprog og sikkerhed
-Kurser i ITIL, SAFe og agil leverance. Taler og skriver flydende dansk og engelsk. Er sikkerhedsgodkendt.
+Testkonsulent 052 er en erfaren og driftsvant cloud-ingeniør med 16 års samlet erfaring fra energisektoren. Gennem de seneste 16 år har jeg arbejdet tæt på forsyningskritiske platforme hos elnetselskaber, fjernvarmeoperatører, energihandelsvirksomheder og producenter af vedvarende energi. Mit fokus ligger på den praktiske implementering: jeg skriver, vedligeholder og fejlretter den kode og infrastruktur, der får forretningskritiske systemer til at køre stabilt døgnet rundt.
+
+I samarbejdet med både produktteams, driftsafdelinger og forretningsansvarlige lægger jeg vægt på klare aftaler, dokumenterede ændringer og kort vej fra problem til løsning. Jeg trives bedst i tværfaglige teams, hvor udviklere og driftsfolk sidder sammen om ansvaret for oppetid, sikkerhed og kapacitet. Når en fejl rammer produktionen midt i en spidsbelastning, bevarer jeg overblikket, isolerer rodårsagen systematisk og omsætter erfaringen til konkrete rettelser i koden, så fejlen ikke gentager sig. Jeg kommunikerer nøgternt og konkret, både når jeg gennemgår tekniske detaljer med kolleger i teamet, og når jeg forklarer driftsrisici eller leveranceplaner for ledelse og interessenter på dansk eller engelsk.
+
+---
+
+## Kernekompetencer og erfaringsoversigt
+
+- **Roller:** Senior Cloud-ingeniør, Cloud Engineer, Cloud-udvikler (16 års erfaring, 2010 til 2026)
+- **Branche:** Energisektoren (16 års erfaring fra elnet, fjernvarme, energihandel, forsyning og vindenergi)
+- **Teknologier:**
+  - Docker: 16 år (2010 til 2026)
+  - Kubernetes: 15 år (2011 til 2026)
+  - Terraform: 13 år (2013 til 2026)
+  - AWS: 13 år (2013 til 2026)
+- **Arbejdsform:** Praktisk udvikling, opsætning af infrastruktur som kode, automatiseret udrulning, fejlretning og løbende vedligeholdelse af driftsmiljøer.
+- **Sikkerhed:** Gyldig sikkerhedsgodkendelse til opgaver i kritisk energiinfrastruktur.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Senior Cloud-ingeniør | Landsdækkende elnetselskab (Energisektoren)
+**Periode:** Marts 2024 til december 2026  
+
+**Forretningsmæssig baggrund:**  
+Elnetselskabet havde behov for at samle indsamling og behandling af timebaserede måledata fra flere hundrede tusinde elforbrugere på en ny, skalerbar driftsplatform med høje krav til sporbarhed og adskillelse mellem driftsmiljøer.
+
+**Opgaver og ansvar:**  
+- Udviklede og vedligeholdt genanvendelige moduler i Terraform til oprettelse af netværkssegmenter, rettigheder og klynger i AWS på tværs af udviklings-, test- og produktionsmiljøer.
+- Skrev og optimerede containerbilleder i Docker til databehandlingstjenester, så opstartstiden faldt og billedstørrelsen blev reduceret markant.
+- Programmerede udrulnings- og skaleringskonfigurationer i Kubernetes til håndtering af store daglige spidsbelastninger ved modtagelse af måledata.
+- Fejlrettede periodiske netværksafbrydelser og hukommelseslækager i produktionsklynger i tæt samarbejde med applikationsteamet.
+- Vedligeholdt sikkerhedsopdateringer, certifikatfornyelse og løbende versionsopgraderinger af Kubernetes og AWS-ressourcer uden planlagt nedetid.
+
+**Resultater:**  
+Platformen håndterede den fulde daglige volumen af måledata med stabil oppetid over 99,95 procent, og oprettelsen af et nyt testmiljø blev skåret ned fra tre uger til under to timer.  
+**Teknologier:** AWS, Terraform, Kubernetes, Docker
+
+---
+
+### Cloud Engineer | Nordisk energihandelsvirksomhed (Energisektoren)
+**Periode:** Januar 2022 til februar 2024  
+
+**Forretningsmæssig baggrund:**  
+Virksomheden handlede med el og gas på tværs af nordiske og europæiske markeder og stod over for kraftigt stigende datamængder fra prisprognoser og afregningsmodeller. De eksisterende miljøer var manuelle at udvide og svære at genskabe ved fejl.
+
+**Opgaver og ansvar:**  
+- Udviklede fuldt automatiserede miljøskabeloner i Terraform til udrulning af beregningsmiljøer i AWS.
+- Skrev og standardiserede opskrifter i Docker, som samlede handelsteamets beregningskomponenter i ensartede pakker på tværs af lokale maskiner og drift.
+- Programmerede skaleringsregler og kørselsplaner i Kubernetes, så tunge prognosekørsler skalerede op om morgenen før markedsåbning og ned igen efter lukketid.
+- Fejlrettede flaskehalse i klyngernes ressourcefordeling, der tidligere havde forsinket daglige risikorapporter.
+- Vedligeholdt driftsovervågning, logopsamling og nødgenopretningsprocedurer i AWS i overensstemmelse med interne revisionskrav.
+
+**Resultater:**  
+De månedlige driftsomkostninger i AWS faldt med 28 procent gennem automatisk nedskalering uden for handelstid, og de daglige prognosekørsler gennemførte konsekvent inden for tidsfristen.  
+**Teknologier:** AWS, Kubernetes, Terraform, Docker
+
+---
+
+### Senior Cloud-ingeniør | Skandinavisk vindenergiproducent (Energisektoren)
+**Periode:** August 2019 til december 2021  
+
+**Forretningsmæssig baggrund:**  
+Producenten indsamlede løbende drifts- og sensordata fra vindmølleparker til forebyggende vedligeholdelse. Platformen skulle flyttes fra ældre enkeltservere til en samlet cloud-platform, som kunne vokse i takt med nye parker. Her trådte Testkonsulent 052 ind i platformsteamet med ansvar for selve opbygningen og den daglige kodeleverance.
+
+**Opgaver og ansvar:**  
+- Programmerede grundinfrastruktur, adgangsroller og backup-opsætning i AWS ved brug af Terraform.
+- Udviklede containeropsætninger i Docker til modtagelse, validering og videresendelse af driftsdata fra møllerne.
+- Skrev og vedligeholdt produktionsopsætninger i Kubernetes for både strømmende datatjenester og interne overvågningsværktøjer.
+- Fejlrettede ustabile opgraderinger og skrev rullende opdateringsstrategier i Kubernetes, så datastrømmen ikke gik tabt under skift af versioner.
+- Vedligeholdt dokumentation og køreplaner for driftsoverdragelse til virksomhedens interne driftshold på både dansk og engelsk.
+
+**Resultater:**  
+Over 40 driftsapplikationer blev flyttet ind i den nye platform uden tab af produktionsdata, og tiden til at rulle sikkerhedsrettelser ud faldt fra flere dage til under en time.  
+**Teknologier:** AWS, Terraform, Kubernetes, Docker
+
+---
+
+### Cloud-ingeniør | Regionalt fjernvarme- og forsyningsselskab (Energisektoren)
+**Periode:** Maj 2017 til juli 2019  
+
+**Forretningsmæssig baggrund:**  
+Forsyningsselskabet moderniserede sin kundeportal og afregningsplatform for fjernvarme og vand for at give forbrugerne daglig indsigt i forbrug og styring af varmeøkonomi.
+
+**Opgaver og ansvar:**  
+- Udviklede infrastrukturkode i Terraform til opbygning af isolerede test-, præproduktions- og produktionsmiljøer i AWS.
+- Skrev og vedligeholdt Docker-billeder til kundeportalens moduler og tilhørende baggrundsjob til forbrugsberegning.
+- Programmerede opsætning af tjenester, indgående trafik og ressourcegrænser i Kubernetes.
+- Fejlrettede ydeevneproblemer under månedlige faktureringskørsler ved at justere klyngernes skalering og arbejdsfordeling.
+- Vedligeholdt løbende opdateringer af basiskomponenter og hjalp udviklingsteamet med fejlfinding i driftsmiljøet.
+
+**Resultater:**  
+Kundeportalen gik i drift til planlagt tid og klarede vinterens spidsbelastning uden nedetid eller langsomme svartider.  
+**Teknologier:** AWS, Terraform, Kubernetes, Docker
+
+---
+
+### Cloud-ingeniør | International energioperatør (Energisektoren)
+**Periode:** Oktober 2015 til april 2017  
+
+**Forretningsmæssig baggrund:**  
+En international energioperatør med aktiviteter i flere nordeuropæiske lande samlede sine lokale udviklingsmiljøer på en fælles platform i AWS for at reducere forskelle mellem landekontorerne.
+
+**Opgaver og ansvar:**  
+- Skrev fælles grundmoduler i Terraform, så nye produktteams hurtigt kunne bestille standardiserede miljøer i AWS.
+- Udviklede en samlet pakkestruktur i Docker til virksomhedens drifts- og rapporteringstjenester.
+- Vedligeholdt og opgraderede produktionsklynger i Kubernetes på tværs af flere regioner i AWS.
+- Fejlrettede netværks- og rettighedsfejl mellem tværgående tjenester i et internationalt team med daglig koordinering på engelsk.
+
+**Resultater:**  
+Antallet af miljørelaterede fejl ved idriftsættelse blev halveret på et år, og nye teams kunne oprette et kørende miljø på første projektuge.  
+**Teknologier:** AWS, Terraform, Kubernetes, Docker
+
+---
+
+### Cloud-udvikler | Regionalt energiselskab (Energisektoren)
+**Periode:** November 2013 til september 2015  
+
+**Forretningsmæssig baggrund:**  
+Energiselskabet tog de første skridt mod en samlet cloud-platform for at flytte interne analyseredskaber og forbrugsoverblik væk fra lokalt placeret serverudstyr.
+
+**Opgaver og ansvar:**  
+- Programmerede den første generation af infrastruktur som kode i Terraform til udrulning af miljøer i AWS.
+- Udviklede og vedligeholdt Docker-containere til dataindlæsning, rapportering og interne driftsværktøjer.
+- Skrev klyngekonfigurationer i Kubernetes til afvikling af interne servicemoduler med automatisk genstart ved nedbrud.
+- Fejlrettede driftsforstyrrelser i tidlige cloud-udrulninger og dokumenterede arbejdsgange for efterfølgende hold.
+
+**Resultater:**  
+Selskabet etablerede et gentageligt fundament i AWS, som dannede grundlag for de efterfølgende års udfasning af ældre serverrum.  
+**Teknologier:** AWS, Terraform, Kubernetes, Docker
+
+---
+
+### Cloud-ingeniør | Kommunalt forsyningsfællesskab (Energisektoren)
+**Periode:** November 2010 til oktober 2013  
+
+**Forretningsmæssig baggrund:**  
+Flere kommunale forsyningsenheder gik sammen om en fælles driftsplatform til overvågning af elforbrug, gadelys og varmestyring for at sænke de faste driftsomkostninger.
+
+**Opgaver og ansvar:**  
+- Udviklede fra projektstart i 2010 containerbaserede pakker i Docker for at adskille forsyningernes applikationer på delt infrastruktur.
+- Skrev og vedligeholdt fra 2011 opsætninger til klyngestyring i Kubernetes for at sikre automatisk flytning af tjenester ved hardwarefejl.
+- Programmerede rutiner til automatisk pakning, test og opdatering af driftskomponenter mellem miljøerne.
+- Fejlrettede driftsstop og ydeevneflaskehalse i tæt samarbejde med lokale driftsteknikere.
+
+**Resultater:**  
+Fællesskabet samlede driften for fire kommunale forsyningsenheder på én fælles platform og reducerede tiden til fejlrettelse mærkbart.  
+**Teknologier:** Docker, Kubernetes
+
+---
+
+## Uddannelse, certificeringer og formelle oplysninger
+
+**Uddannelse:**  
+- Professionsbachelor i it-teknologi og systemdrift, erhvervsakademi i Danmark (2007 til 2010)
+
+**Metodecertificeringer og kurser:**  
+- ITIL Foundation (driftsprocesser, ændringsstyring og hændelseshåndtering)
+- Certified Scrum Developer (agil leverance i tværfaglige teams)
+- SAFe for Teams (koordinering af leverancer på tværs af flere leveranceteams)
+
+**Sprog:**  
+- Dansk: Modersmål
+- Engelsk: Flydende i skrift og tale
+
+**Sikkerhedsgodkendelse:**  
+- Gyldig sikkerhedsgodkendelse (aktiv og kan fremvises ved opgaveopstart)

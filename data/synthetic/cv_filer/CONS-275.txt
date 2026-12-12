@@ -1,15 +1,173 @@
-Testkonsulent 275
-konsulent275@example.com
-+45 00 00 02 75
-Testvej 275, 0000 Testby
+CV: TESTKONSULENT 275
+Senior systemudvikler og mainframe-specialist til den offentlige sektor
 
-Baggrund
-Testkonsulent 275 har siden 2013 arbejdet som systemudvikler i den offentlige sektor. Gennem de tretten år frem til 2026 har hverdagen budt på tæt samspil med både forretningsafdelinger, driften og ledelsen. Konsulenten har ofte fungeret som teknisk sparringspartner for projektledelsen, deltog i styregruppemøder omkring større lovændringer og hjalp med at vurdere tidsforbrug for kommende leverancer, men hovedopgaven har hele tiden været praktisk udvikling og direkte kodning i produktionssystemerne.
+Stamdata
+Navn: Testkonsulent 275
+Mail: konsulent275@example.com
+Telefon: +45 00 00 02 75
+Adresse: Testvej 275, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Arbejde i den offentlige sektor
-Fra 2013 til 2026, gennem alle tretten år, har Testkonsulent 275 programmeret, fejlrettet og vedligeholdt transaktionstunge borger- og skattesystemer baseret på CICS. Opgaverne har spændt fra nyudvikling ved lovændringer til akut fejlretning i spidsbelastningsperioder. I hele den samme trettenårige periode fra 2013 til 2026 skrev, tilrettede og vedligeholdt konsulenten omfattende batchkørsler og driftsafviklinger med JCL, så natlige opdateringer og udvekslinger mellem offentlige registre forløb uden nedetid.
+1. SAMMENFATNING OG SAMARBEJDSSTIL
 
-Fra 2015 og frem til i dag i 2026, i alt elleve år, har konsulenten tillige udviklet, fejlrettet og optimeret systemnære komponenter direkte på z/OS. Leverancerne er gennemført i agile teams kombineret med strukturerede driftsprocedurer efter ITIL og Scrum.
+Testkonsulent 275 er en erfaren systemudvikler med 13 års uafbrudt praksis med udvikling, vedligeholdelse og fejlretning af samfundskritiske løsninger i den offentlige sektor. Kernen i arbejdet er daglig programmering, tilpasning af onlinetransaktioner, opbygning og driftstilpasning af store batchkørsler samt grundig fejlfinding på centrale mainframeplatforme, hvor fejl har direkte konsekvenser for borgere, virksomheder og offentlige myndigheder.
 
-Øvrige oplysninger
-Uddannet datamatiker med efteruddannelse i softwarekvalitet og agil leverance. Begår sig sikkert på både dansk og engelsk i skrift og tale. Aktuelt sikkerhedsgodkendt.
+I hverdagen er Testkonsulent 275 kendt for grundighed, høj kvalitet i leverancerne og en rolig, pragmatisk tilgang til komplekse lovændringer med korte tidsfrister. Konsulenten trives både i dyb teknisk fordybelse i ældre og nyere programmoduler og i den løbende dialog med forretningskonsulenter, jurister, testere og driftsansvarlige. Krav fra lovgivning og sagsbehandling bliver omsat til klar, vedligeholdelsesvenlig kode og driftsstabile kørsler, der kan dokumenteres og efterprøves. Når der opstår kritiske fejl i natkørsler eller travle sagsbehandlingstider, tager konsulenten ejerskab fra første fejlanalyse til afprøvet rettelse i produktion.
+
+2. TEKNISK KERNEPROFIL OG ERFARING I DEN OFFENTLIGE SEKTOR
+
+Samlet rolle- og brancheerfaring:
+* Rolle: Systemudvikler / Mainframe-udvikler (13 år, 2014 til 2026)
+* Branche: Offentlig sektor (13 år for statslige styrelser, skatte-, register- og udbetalingsmyndigheder samt kommunalt it-fællesskab)
+* Arbejdsform: Udvikling, kodning, vedligeholdelse, ydelsesoptimering og fejlretning
+
+Teknologisk erfaring:
+* CICS: 13 år (2014 til 2026)
+* JCL: 13 år (2014 til 2026)
+* z/OS: 11 år (2016 til 2026)
+
+3. OPGAVE- OG PROJEKTOVERSIGT
+
+Opgave 1 | Januar 2025 til december 2026 | Statslig udbetalingsmyndighed (Offentlig)
+Rolle: Senior systemudvikler
+
+Forretningsmæssig baggrund:
+Myndigheden gennemførte omfattende lovpligtige tilpasninger af centrale ydelses- og udbetalingssystemer med høje krav til korrekt beregning, sporbarhed og rettidig månedlig afregning til hundredtusindvis af borgere.
+
+Udført udviklingsarbejde:
+* Udviklede og udvidede onlinetransaktioner i CICS til sagsbehandling, regulering og opslag i borgersager med stramme svartidskrav.
+* Skrev og vedligeholdt komplekse batchkørsler i JCL til månedlige masseudbetalinger, afstemninger og kontrolrapporter.
+* Optimerede kørselstider og ressourceforbrug i centrale natkørsler på z/OS for at sikre overholdelse af stramme produktionsvinduer.
+* Fejlrettede afvigelser i beregnings- og afstemningsforløb i tæt samarbejde med forretningsanalytikere og testteam.
+* Gennemførte systematisk testforberedelse, dataafprøvning og kodegennemgange forud for hver lovbestemt idriftsættelse.
+* Vedligeholdt teknisk dokumentation af transaktionsforløb og jobafhængigheder til brug for myndighedens driftsorganisation.
+
+Opnåede resultater:
+Alle lovændringer blev sat i produktion til de fastsatte datoer uden fejlagtige masseudbetalinger, og den samlede kørselstid for månedsafslutningen blev reduceret med over en fjerdedel.
+
+Anvendte teknologier: CICS, JCL, z/OS.
+
+Opgave 2 | Januar 2023 til december 2024 | Central skattemyndighed (Offentlig)
+Rolle: Mainframe-udvikler
+
+Forretningsmæssig baggrund:
+Skattemyndigheden havde behov for løbende udvikling, stabilisering og fejlretning på kernekomponenter i årsopgørelse og opkrævning, hvor driftsstabilitet under årets spidsbelastninger var førsteprioritet.
+
+Udført udviklingsarbejde:
+* Programmerede nye og tilpassede eksisterende transaktionsmoduler i CICS som følge af årlige ændringer i skattelovgivningen.
+* Udviklede og omstrukturerede jobstrømme i JCL til opkrævning, renteberegning og udsendelse af meddelelsesgrundlag.
+* Analyserede systemfejl, kørselsafbrydelser og flaskehalse i produktionsafviklingen på z/OS og udarbejdede varige rettelser.
+* Vedligeholdt sikker genstartshåndtering i batchforløb, så delvise fejl kunne håndteres kontrolleret uden datatab.
+* Samarbejdede tæt med sagsbehandlere og jurister om at afklare grænsetilfælde i beregningsreglerne før kodning.
+
+Opnåede resultater:
+Årsopgørelsens kritiske kørsler afvikledes uden uplanlagte stop, og antallet af genkørsler i natdriften blev nedbragt væsentligt over den toårige periode.
+
+Anvendte teknologier: CICS, JCL, z/OS.
+
+Opgave 3 | Januar 2021 til december 2022 | Statslig registermyndighed (Offentlig)
+Rolle: Seniorudvikler
+
+Forretningsmæssig baggrund:
+Registermyndigheden gennemførte en større opgradering af sine grunddataregistre og havde brug for en erfaren udvikler til at sikre stabil ajourføring, datakvalitet og høj tilgængelighed for tilsluttede offentlige aftagere.
+
+Udført udviklingsarbejde:
+* Udviklede og vedligeholdt hurtige opslags- og opdateringstransaktioner i CICS med strenge krav til datakonsistens.
+* Skrev nye batchjobs i JCL til daglig datavalidering, historikdannelse og leverancefiler til eksterne offentlige myndigheder.
+* Fejlrettede og trimmede eksisterende køreplaner og systemopsætninger på z/OS i forbindelse med stigende datamængder.
+* Skrev interne kontrolprogrammer til tidlig opdagelse af uoverensstemmelser i registerdata før videregivelse.
+* Deltog i beredskabs- og fejlanalysearbejde ved større systemopgraderinger og bidrog til sikker produktionssætning.
+
+Opnåede resultater:
+Datakvaliteten i udtrækkene til tilsluttede myndigheder blev mærkbart forbedret, og svartiderne på de mest benyttede onlinetransaktioner forblev stabile trods væsentligt flere opslag.
+
+Anvendte teknologier: CICS, JCL, z/OS.
+
+Opgave 4 | Januar 2019 til december 2020 | Kommunalt it-fællesskab (Offentlig)
+Rolle: Systemudvikler
+
+Forretningsmæssig baggrund:
+Det kommunale it-fællesskab forvaltede fælles fagsystemer for en stor kreds af danske kommuner og skulle både håndtere løbende lovtilpasninger og rydde op i teknisk gæld i centrale driftskørsler.
+
+Udført udviklingsarbejde:
+* Vedligeholdt og nyudviklede transaktionsflows i CICS til kommunale sagsbehandlere inden for borgerservice og ydelser.
+* Omskrev og standardiserede ældre jobopsætninger i JCL for at fjerne skrøbelige manuelle trin i natkørslerne.
+* Fejlrettede komplekse produktionshændelser på z/OS og dokumenterede årsager samt forebyggende ændringer.
+* Implementerede forbedret fejlhåndtering og tydeligere driftslogning i batchforløb til brug for driftsovervågningen.
+* Sparrede med yngre udviklere i teamet gennem kodegennemgange og praktisk indføring i mainframeudvikling.
+
+Opnåede resultater:
+Antallet af natlige driftsalarmer faldt markant, og de kommunale brugere oplevede færre driftsafbrydelser i spidsbelastningsperioder ved månedsskifter.
+
+Anvendte teknologier: CICS, JCL, z/OS.
+
+Opgave 5 | Januar 2017 til december 2018 | Tværoffentlig driftsorganisation (Offentlig)
+Rolle: Mainframe-udvikler
+
+Forretningsmæssig baggrund:
+Organisationen konsoliderede flere myndigheders centrale kørselsmiljøer og havde brug for udviklingskapacitet til tilpasning, test og fejlretning af fagsystemer under overflytningen.
+
+Udført udviklingsarbejde:
+* Tilpassede eksisterende onlinetransaktioner i CICS, så de fungerede korrekt i de konsoliderede driftsmiljøer.
+* Gennemgik, rettede og testede flere hundrede batchjobs i JCL for at sikre korrekte filhenvisninger, afhængigheder og genstartspunkter.
+* Udførte fejlfinding og ydelsesjusteringer på z/OS i forbindelse med parallelkørsel og sammenligning af gamle og nye miljøer.
+* Vedligeholdt afviklingsscripts og testkørsler, der dokumenterede identiske beregningsresultater før endelig overgang.
+* Udarbejdede overleveringsnotater til den modtagende drifts- og forvaltningsafdeling.
+
+Opnåede resultater:
+Overflytningen af de omfattede systemer blev gennemført uden datatab og inden for det planlagte omlægningsvindue.
+
+Anvendte teknologier: CICS, JCL, z/OS.
+
+Opgave 6 | Januar 2016 til december 2016 | Statslig styrelse på beskæftigelsesområdet (Offentlig)
+Rolle: Systemudvikler
+
+Forretningsmæssig baggrund:
+Styrelsen skulle implementere en politisk aftalt reform af centrale dagpenge- og beskæftigelsesregler, hvilket krævede omfattende ændringer i eksisterende kernesystemer på kort tid.
+
+Udført udviklingsarbejde:
+* Udviklede nye skærm- og baggrundstransaktioner i CICS til understøttelse af de ændrede beregnings- og sagsbehandlingsregler.
+* Skrev og testede nye batchkørsler i JCL til engangskonvertering af eksisterende sager samt løbende månedlige kontroller.
+* Arbejdede dagligt i drifts- og testmiljøet på z/OS med overvågning af testkørsler, fejlanalyse og rettelser.
+* Deltog i tværfaglige afklaringsmøder med forretningsfolk og testledelse for hurtigt at løse regeluklarheder.
+
+Opnåede resultater:
+Reformen gik i drift på den lovbestemte skæringsdato med høj afregningspræcision og få efterfølgende fejlrettelser.
+
+Anvendte teknologier: CICS, JCL, z/OS.
+
+Opgave 7 | Januar 2014 til december 2015 | Offentlig pensions- og ydelsesmyndighed (Offentlig)
+Rolle: Systemudvikler
+
+Forretningsmæssig baggrund:
+Myndigheden styrkede sit faste udviklingsteam for at nedbringe fejl- og ændringskøen i sine centrale udbetalings- og beregningssystemer.
+
+Udført udviklingsarbejde:
+* Programmerede rettelser og mindre nyudviklinger i eksisterende onlinetransaktioner i CICS til daglig sagsbehandling.
+* Skrev, rettede og vedligeholdt produktions- og testjobs i JCL til ugentlige og månedlige opgørelser.
+* Fejlrettede dataafvigelser i tæt samarbejde med erfarne kolleger og myndighedens forretningsspecialister.
+* Udarbejdede enhedstests og kørselsdokumentation for alle leverede ændringer for at sikre høj sporbarhed.
+
+Opnåede resultater:
+Testkonsulent 275 bidrog til en mærkbar nedbringelse af den åbne fejlbeholdning og opbyggede et stærkt fundament i offentlig mainframeudvikling.
+
+Anvendte teknologier: CICS, JCL.
+
+4. UDDANNELSE, KURSER OG METODECERTIFICERINGER
+
+Uddannelse:
+* Datamatiker, dansk erhvervsakademi (afsluttet 2013)
+
+Kurser og metodecertificeringer:
+* ITIL 4 Foundation (2021)
+* Scrum Developer og agil udviklingspraksis (2019)
+* PRINCE2 Foundation (2018)
+* Specialiserede kurser i transaktionsydelse, batchoptimering og sikker driftsafvikling i offentlige kernesystemer (løbende 2015 til 2024)
+
+5. SPROG OG SIKKERHEDSGODKENDELSE
+
+* Dansk: Modersmål, flydende i skrift og tale.
+* Engelsk: Godt arbejdskendskab i skrift og tale, herunder teknisk dokumentation og leverandørsamarbejde.
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

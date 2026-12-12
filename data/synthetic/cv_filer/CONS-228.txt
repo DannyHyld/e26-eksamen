@@ -1,16 +1,96 @@
-Testkonsulent 228
-Mail: konsulent228@example.com
-Tlf.: +45 00 00 02 28
-Adresse: Testvej 228, 0000 Testby
+# Testkonsulent 228
+**Data- og løsningsarkitekt (pharma)**
 
-ARKITEKTPROFIL
-Testkonsulent 228 er data- og løsningsarkitekt med otte års erfaring i medicinalbranchen (pharma) fra 2018 til 2026. Opgaven er at omsætte forretningsbehov fra forskning, kliniske studier og produktion til gennemtænkte og skalerbare dataplatforme.
+E-mail: konsulent228@example.com | Telefon: +45 00 00 02 28 | Adresse: Testvej 228, 0000 Testby
+Status: Aktiv freelancekonsulent | Sprog: Dansk og engelsk | Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-DATAARKITEKTUR OG TEKNISK RETNING
-Gennem alle otte år (2018 til 2026) har Testkonsulent 228 designet dataplatforme og distributionsmønstre baseret på Spark, med fokus på sporbarhed, ydeevne og kontrolleret adgang til store forskningsdatasæt. Siden 2021, altså i fem år, har konsulenten fastlagt arkitekturprincipper og komponentstrukturer for analytiske tjenester i Python. I de seneste fire år (2022 til 2026) har vedkommende desuden været arkitekt for datamodellering, lagdeling og dokumentationsstandarder bygget på dbt.
+---
 
-GOVERNANCE, METODE OG SAMARBEJDE
-Konsulenten har tegnet løsninger i tæt samspil med produktansvarlige, kvalitetsafdelinger og udviklingsteams under GxP-krav. Arbejdet omfatter udarbejdelse af beslutningsoplæg til arkitekturråd, review af løsningsforslag og vejledning af teams i agil leverance.
+## Profil og arbejdsform
 
-UDDANNELSE, SPROG OG GODKENDELSE
-Kandidat i softwareteknologi samt certificering i TOGAF og kurser i SAFe og GxP-validering. Taler og skriver både dansk og engelsk på professionelt niveau. Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Jeg er data- og løsningsarkitekt med otte års specialiseret erfaring i medicinal- og biotekbranchen (2019 til december 2026). Mit fokus er at designe robuste, sporbare og skalerbare dataplatforme i regulerede pharma-miljøer, hvor krav til datakvalitet, dokumentation og reproducerbarhed er afgørende for både forskning, produktion og myndighedsrapportering.
+
+I samarbejdet med kunder fungerer jeg som bindeled mellem forretning, kvalitetssikring og udviklingsteams. Jeg omsætter uklare dataproblemer og komplekse lovkrav til klare målarkitekturer, datamodeller og styrende principper, som leveranceteams direkte kan bygge efter. Kolleger og projektledere beskriver Testkonsulent 228 som rolig, analytisk og tydelig i sin kommunikation. Jeg foretrækker enkle, veldokumenterede designs frem for overkomplicerede løsninger, og jeg tager ansvar for at få truffet arkitekturbeslutninger i tide, så teams ikke går i stå. I pressede faser op mod myndighedsleverancer eller produktionsskift holder jeg fast i sporbarhed og kvalitetskrav, samtidig med at jeg hjælper teamet med at skære løsningen rigtigt til.
+
+## Teknisk og arkitekturmæssig tyngde
+
+- **Rolle:** 8 år som data- og løsningsarkitekt i pharma (2019 til 2026).
+- **Kerneteknologier i arkitekturarbejdet:** Spark (8 år), Python (5 år) og dbt (4 år).
+- **Arkitekturdiscipliner:** Målarkitektur, lagdelte datamodeller, datalinjer og sporbarhed, batch- og storskala databehandling, kvalitetsvalidering, arkitekturstyring og teknisk dokumentation til GxP-miljøer.
+- **Samarbejde og metode:** TOGAF, SAFe for Architects, agil leverance og arkitekturgennemgange i tværfaglige teams.
+
+## Udvalgte kundeprojekter
+
+### Ledende data- og løsningsarkitekt | Global medicinalvirksomhed (pharma)
+*Januar 2025 til december 2026 (2 år)*
+
+Virksomheden havde behov for at samle kliniske forsøgsdata og produktionsdata fra flere internationale afdelinger i en fælles, validerbar dataplatform til brug for både interne analyser og myndighedsdokumentation.
+
+- Designede den overordnede målarkitektur for dataindtag, behandling og udstilling af kliniske og produktionsnære datasæt med Spark som central behandlingsmotor.
+- Fastlagde standardiserede transformationslag, navngivningskonventioner og testprincipper i dbt, så alle forretningsregler fik fuld sporbarhed fra rådata til godkendte dataprodukter.
+- Udarbejdede arkitekturmønstre for specialiserede beregnings- og datakvalitetsmoduler i Python, som kunne genbruges på tværs af flere leveranceteams.
+- Tegnede løsningen for adskillelse mellem rådata, kvalitetssikrede lag og rapporteringsklare datamarts i samarbejde med virksomhedens kvalitetssikringsafdeling.
+- Gennemførte ugentlige arkitekturgennemgange med udviklingsteams i Danmark og udlandet og godkendte designændringer før idriftsættelse.
+
+Platformen blev etableret som ny koncernstandard for kliniske dataleverancer. Leveringstiden på godkendte datasæt blev forkortet betydeligt, og den tilhørende arkitekturdokumentation bestod intern kvalitetsgennemgang uden bemærkninger.
+**Anvendte teknologier:** Spark, Python, dbt.
+
+### Dataarkitekt | Skandinavisk lægemiddelproducent (pharma)
+*To år fra 2023 til 2024*
+
+Efter flere år med lokalt udviklede rapporteringsløsninger ønskede producenten en sammenhængende dataplatform til opfølgning på produktionsbatcher, udbytte og kvalitetsafvigelser på tværs af fabrikker.
+
+- Var arkitekt for den lagdelte datamodel og fastlagde klare grænseflader mellem dataindtag, behandling og udstilling.
+- Designede transformationsarkitekturen i dbt med indbyggede kvalitetskontroller, dokumentation af dataafhængigheder og ensartet håndtering af historik.
+- Specificerede behandlingsflows i Spark til håndtering af store mængder tidsserier og produktionsmålinger.
+- Fastlagde principper for datavalidering og hjælpekomponenter i Python, så fejl i kildedata blev fanget tidligt i kæden.
+- Rådgav programledelsen om tekniske risici, trinvis udfasning af ældre rapporteringsflows og overdragelse til det interne datateam.
+
+Den nye arkitektur erstattede seks uensartede løsninger og gav produktionsledelsen et ensartet, sporbart datagrundlag. Testkonsulent 228 overleverede komplette arkitekturtegninger og beslutningslogs til kundens faste arkitekter.
+**Anvendte teknologier:** Spark, Python, dbt.
+
+### Løsningsarkitekt | Dansk biotekvirksomhed (pharma)
+*Gennem hele 2022 (1 år)*
+
+Virksomheden oplevede kraftigt voksende datamængder fra laboratorieudstyr og forskningsforsøg, og de eksisterende filbaserede arbejdsgange kunne ikke længere følge med.
+
+- Designede en samlet databehandlingsarkitektur baseret på Spark, der kunne håndtere store mængder ustrukturerede og halvstrukturerede laboratoriedata.
+- Fastlagde strukturen for dataklargøring, kvalitetstjek og standardiseret forbehandling i Python i tæt dialog med forskere og bioinformatikere.
+- Tegnede sammenhængen mellem indlæsning, versionsstyring af datasæt og arkiveringskrav for at understøtte sporbarhed i forskningsdokumentationen.
+- Udarbejdede løsningsbeskrivelser og gennemførte arkitekturworkshops med implementeringsteamet.
+
+Løsningen gjorde det muligt for forskningsafdelingen at behandle nye forsøgsdata på timer frem for dage og skabte en stabil teknisk ramme for virksomhedens videre vækst.
+**Anvendte teknologier:** Spark, Python.
+
+### Data- og løsningsarkitekt | International pharma-koncern
+*I to år fra 2020 til 2021*
+
+Koncernen gennemførte et tværeuropæisk program for at samle produktions- og forsyningsdata fra flere fabrikker med henblik på bedre kapacitetsplanlægning og ensartet kvalitetsopfølgning.
+
+- Var arkitekt for den fælles dataprocesseringsløsning i Spark på tværs af fire produktionssteder.
+- Fastlagde standarder for datakontrakter, batchkørsler, fejlhåndtering og genkørsel ved mangelfulde leverancer fra lokale systemer.
+- Designede en skalerbar datamodel, der kunne håndtere forskelle i lokale produktkoder uden at miste sporbarhed på koncernniveau.
+- Deltog i styregruppe- og arkitekturfora på engelsk og sikrede løbende afstemning mellem lokale it-afdelinger og den centrale programledelse.
+
+Arkitekturen blev implementeret på alle fire fabrikker i løbet af 2021 og dannede grundlag for koncernens samlede produktionsopfølgning.
+**Anvendte teknologier:** Spark.
+
+### Dataarkitekt | Mellemstor dansk medicinalvirksomhed (pharma)
+*Fra januar 2019 til december 2019 (1 år)*
+
+Virksomheden havde behov for bedre overblik over råvarepartier, produktionsbatcher og leveringstider i forsyningskæden samt mere pålidelig dokumentation ved kvalitetsopfølgning.
+
+- Tegnede løsningen for virksomhedens første centrale dataplatform til samling af produktions- og leverancedata med Spark.
+- Fastlagde principper for datarensning, entydig identifikation af batcher og historisk sporbarhed.
+- Udarbejdede arkitekturdokumentation og bistod projektledelsen med at opdele implementeringen i overskuelige leverancefaser.
+- Sparrede løbende med udviklerne under opbygningen og verificerede, at den færdige løsning levede op til de fastlagte kvalitetskrav.
+
+Virksomheden fik et samlet og dokumenteret overblik over hele batchkæden, og løsningen blev uden problemer overdraget til intern forvaltning ved årets udgang.
+**Anvendte teknologier:** Spark.
+
+## Uddannelse, certificeringer og sprog
+
+- **Uddannelse:** Cand.scient. i datalogi (2018).
+- **Metodecertificeringer:** TOGAF 9 Certified og SAFe for Architects.
+- **Sprog:** Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale).
+- **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse.

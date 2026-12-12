@@ -1,14 +1,157 @@
-Testkonsulent 069
-konsulent069@example.com | +45 00 00 00 69 | Testvej 69, 0000 Testby
+# Testkonsulent 069
 
-ERHVERVSERFARING I DETAILHANDLEN
-Gennem tolv år fra 2014 til 2026 har Testkonsulent 069 arbejdet som cloud-ingeniør i detailbranchen, hvor tempoet er højt og nedetid under spidsbelastninger direkte rammer omsætningen. Rollen har gennem hele perioden været teknisk og udførende, med vægt på at skrive konfigurationskode, bygge nye miljøer og fejlrette løsninger i produktion.
+Cloud-ingeniør med fokus på stabil drift i detailhandlen  
+Mail: konsulent069@example.com | Telefon: +45 00 00 00 69 | Adresse: Testvej 69, 0000 Testby  
+Status: Aktiv konsulent  
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse  
+Sprog: Dansk og engelsk  
 
-Fra 2015 til 2026, i alt elleve år, har konsulenten udviklet, vedligeholdt og standardiseret containerbaserede applikationsmiljøer i Docker på tværs af flere webshops og lagersystemer. Siden 2016, svarende til ti års praktisk erfaring, har arbejdet desuden omfattet løbende kodning, udrulning og fejlretning i Azure til både kundevendte platforme og interne driftssystemer. I de seneste otte år fra 2018 til 2026 har opgaverne også dækket AWS, hvor konsulenten kodede automatiserede opsætninger, vedligeholdt netværksregler og fejlrettede driftskritiske tjenester for nordiske detailkæder.
+---
 
-Samarbejdet er foregået i tværfaglige teams sammen med forretningsansvarlige, produktledere og eksterne leverandører.
+## Hvem jeg er, og hvordan jeg arbejder
 
-BAGGRUND, KURSER OG RAMMER
-Uddannet inden for it og infrastruktur med efterfølgende kurser i ITIL, Scrum og agil leverancestyring. Vant til at dokumentere løsninger og indgå i vagt- og overdragelsesforløb.
-Sprog: Dansk og engelsk i både skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Jeg har brugt de seneste 12 år på at bygge, vedligeholde og fejlrette skalerbare driftsplatforme i detailhandlen. Detailbranchen har en direkte rytme, som jeg sætter pris på: når der er udsalg, julehandel eller store kampagnedage, mærker man med det samme, om infrastrukturen holder. Der er ikke plads til løse ender eller gætterier.
+
+Som konsulent går Testkonsulent 069 typisk ind direkte i det eksisterende udviklings- eller platformsteam. Jeg foretrækker at sætte mig hurtigt ind i den kode og de driftsrutiner, der allerede ligger der, før jeg foreslår ændringer. I hverdagen arbejder jeg tæt sammen med både udviklere, produktansvarlige og driftsfolk. Når forretningen planlægger en ny kampagne eller udvider til et nyt marked, oversætter jeg kravene til konkrete tekniske ændringer i driftsmiljøet, så løsningen skalerer uden overraskelser.
+
+Jeg er rolig under pres og direkte i min kommunikation. Hvis en løsning har en teknisk gæld, der udgør en reel driftsrisiko inden en travl weekend, siger jeg det tydeligt og kommer med en realistisk plan for at få det rettet. Samtidig dokumenterer jeg løbende det, jeg koder og ændrer, så kundens faste medarbejdere selv kan overtage driften bagefter. Jeg arbejder ubesværet på både dansk og engelsk i nordiske og internationale projektteams.
+
+---
+
+## Arbejdshistorik og kundeopgaver (2014 til 2026)
+
+### April 2024 til december 2026: Senior Cloud-ingeniør hos landsdækkende dagligvarekoncern (Detailhandel)
+
+Koncernen drev flere hundrede fysiske butikker samt en hurtigt voksende online dagligvarehandel. Efter en sammenlægning af to tidligere separate digitale afdelinger stod virksomheden med systemer fordelt på flere cloud-udbydere og uensartede udrulningsmønstre, som skabte dyre driftsstop i forbindelse med ugentlige tilbudsrunder. Opgaven byggede videre på mine samlede 12 års erfaring som cloud-ingeniør i detailhandlen, heraf 11 år med Docker, 10 år med Azure og 8 år med AWS.
+
+**Hvad jeg udførte i hverdagen:**
+- Udviklede ensartede driftsopsætninger til håndtering af ordremodtagelse og lageropdateringer på tværs af Azure og AWS, så fejl i én region kunne afbødes uden tab af indkøbskurve.
+- Skrev og opdaterede containerpakker i Docker til kassesystemernes synkroniseringstjenester og kundeappens bagvedliggende komponenter.
+- Programmerede automatiserede bygge- og udrulningsforløb, der gjorde det muligt for tre produktteams at frigive rettelser flere gange om ugen uden manuelle natkørsler.
+- Fejlrettede langvarige flaskehalse i ordrebehandlingen under fredagens spidsbelastning ved at omstrukturere køhåndtering og ressourceallokering i Azure og AWS.
+- Vedligeholdt sikkerhedsopdateringer, netværksregler og overvågningsalarmer på tværs af udviklings-, test- og produktionsmiljøer.
+- Deltog i vagtordning under julehandlen og fulgte op på alle hændelser med konkrete rettelser i koden.
+
+**Resultat:**  
+Antallet af driftsforstyrrelser ved tilbudsstart faldt fra seks til nul i løbet af det første år, og gennemsnitlig udrulningstid for nye funktioner i kundeappen blev nedbragt fra fire timer til tyve minutter.  
+**Anvendte teknologier i opgaven:** Azure, AWS, Docker
+
+---
+
+### August 2022 til marts 2024: Cloud Engineer hos nordisk e-handelskoncern inden for bolig og indretning (Detailhandel)
+
+Virksomheden solgte møbler og boligtilbehør online på fire nordiske markeder og skulle udskifte en ældre netbutik med en ny modulær løsning. De største udfordringer var store udsving i trafikken ved sæsonkampagner samt behov for tæt integration mellem netbutik, centrallager og leveringspartnere.
+
+**Hvad jeg udførte i hverdagen:**
+- Skrev og vedligeholdt produktionsmiljøer i AWS til selve netbutikken og produktkataloget, mens interne regnskabs- og rapporteringstjenester blev opbygget og driftet i Azure.
+- Udviklede standardiserede Docker-opsætninger, som sikrede, at udviklere kunne køre samtlige nøgletjenester identisk på egen maskine og i testmiljøet.
+- Programmerede automatisk skalering i AWS til håndtering af femdoblet trafik ved udsalgsstart uden manuel indgriben fra driften.
+- Fejlrettede periodiske udfald i lageropdateringerne mellem AWS og Azure, hvor datapakker tidligere blev tabt ved midlertidige netværksfejl.
+- Vedligeholdt daglig omkostningsopfølgning på cloud-forbruget og tilpassede maskinstørrelser og lagringsklasser løbende.
+
+**Resultat:**  
+Netbutikken gennemførte to store efterårs- og vinterkampagner uden nedetid, og det samlede forbrug i AWS og Azure blev reduceret med 22 procent gennem løbende optimering.  
+**Anvendte teknologier i opgaven:** AWS, Azure, Docker
+
+---
+
+### November 2020 til juli 2022: Cloud-ingeniør hos skandinavisk mode- og tekstilkæde (Detailhandel)
+
+Modekæden oplevede markant vækst i nethandlen under lukkede fysiske butikker og havde akut behov for at udvide kapaciteten for betaling, returhåndtering og klik-og-hent på tværs af Skandinavien. Testkonsulent 069 indgik i et internationalt platformsteam med daglig koordinering på engelsk.
+
+**Hvad jeg udførte i hverdagen:**
+- Udviklede og pakkede kernetjenester til retur- og pakkesporing i Docker, så de kunne flyttes væk fra overbelastede enkeltservere.
+- Programmerede skalerings- og nødskiftsopsætninger i AWS for de kundevendte indkøbsflows.
+- Vedligeholdt og fejlrettede interne integrationer til varehåndtering og personaleplanlægning, der kørte i Azure.
+- Skrev automatiserede test- og godkendelsestrin før produktionssætning, så ødelagte pakker blev fanget i testmiljøet.
+- Fejlrettede ydeevnefald i billed- og produktvisning under kollektionslanceringer, hvor mange tusinde kunder ramte siderne samtidigt.
+
+**Resultat:**  
+Klik-og-hent-løsningen blev udrullet til samtlige 140 butikker på fire måneder og håndterede mere end en tredobling af onlineordrer uden kritiske udfald.  
+**Anvendte teknologier i opgaven:** AWS, Azure, Docker
+
+---
+
+### December 2018 til oktober 2020: Cloud-udvikler hos dansk byggemarkeds- og havecenterkæde (Detailhandel)
+
+Kæden havde hidtil haft fokus på fysiske varehuse, men besluttede at opbygge en selvstændig digital salgsplatform til både private og håndværkskunder med realtidsopslag i varehusenes lagerbeholdning.
+
+**Hvad jeg udførte i hverdagen:**
+- Påbegyndte opbygningen af kædens nye cloud-miljø i AWS til den kundevendte salgsplatform og produktberegner.
+- Udviklede containeropsætninger i Docker til lagersynkronisering mellem lokale varehuse og den centrale platform.
+- Vedligeholdt eksisterende backoffice-tjenester og prissætningsmoduler i Azure samt opsatte sikre forbindelser mellem Azure og AWS.
+- Programmerede overvågningsrutiner og automatiske genstartsprocedurer for dataindlæsning fra leverandørkataloger.
+- Fejlrettede fejlslagne natkørsler ved prisopdateringer, som tidligere krævede manuel gennemgang hver morgen.
+
+**Resultat:**  
+Håndværkskunder fik adgang til opdaterede lagerbeholdninger med få minutters forsinkelse mod tidligere et helt døgn, og antallet af manuelle driftsindgreb faldt markant.  
+**Anvendte teknologier i opgaven:** AWS, Azure, Docker
+
+---
+
+### Februar 2017 til november 2018: Cloud-ingeniør hos regional elektronikkæde med netbutik (Detailhandel)
+
+Elektronikkæden skiftede fra lokalt driftet serverudstyr til en moderne cloud-platform for at kunne lancere hurtigere kampagnesider og håndtere kraftige trafikspidser ved produktlanceringer.
+
+**Hvad jeg udførte i hverdagen:**
+- Udviklede og opsatte produktions- og testmiljøer i Azure til netbutikkens indkøbskurv, søgefunktion og kundeklub.
+- Skrev Docker-opsætninger til adskillelse af søge-, pris- og bestillingsmoduler, så de enkelte dele kunne opdateres uafhængigt af hinanden.
+- Programmerede udrulningsrutiner i Azure, der automatisk rullede tilbage ved fejl i helbredstjek.
+- Fejlrettede hukommelses- og responstidsproblemer i søgemodulet under store udsalgskampagner.
+- Vedligeholdt backup-rutiner og gennemførte kvartalsvise genopretningstest sammen med driften.
+
+**Resultat:**  
+Svartiden i produktkataloget blev halveret under spidsbelastning, og udviklingsteamet gik fra månedlige til ugentlige udgivelser.  
+**Anvendte teknologier i opgaven:** Azure, Docker
+
+---
+
+### December 2015 til januar 2017: Cloud-ingeniør hos landsdækkende kæde inden for sport og fritid (Detailhandel)
+
+Sportskæden samlede sin digitale kundeklub og gavekortløsning på én fælles platform på tværs af butikker og netbutik. Opgaven markerede overgangen fra manuelle serverinstallationer til pakkede applikationer og skybaseret drift.
+
+**Hvad jeg udførte i hverdagen:**
+- Udviklede fra december 2015 pakkede driftsenheder i Docker til kundeklubbens medlemstjenester og gavekortvalidering.
+- Programmerede automatiserede opdateringsforløb for at fjerne forskelle mellem udviklings-, test- og produktionsservere.
+- Påbegyndte fra december 2016 flytningen af de første kundevendte komponenter til Azure som led i kædens nye driftsstrategi.
+- Fejlrettede driftsstop i gavekortløsningen under julehandlen og indførte tydelig logning af fejlårsager.
+- Vedligeholdt driftsdokumentation og oplærte to interne udviklere i den nye arbejdsgang med Docker.
+
+**Resultat:**  
+Tiden fra færdig kode til idriftsættelse blev forkortet fra to dage til under en time, og julehandlens gavekorttransaktioner blev afviklet uden datatab.  
+**Anvendte teknologier i opgaven:** Docker, Azure
+
+---
+
+### December 2014 til november 2015: Junior Cloud-ingeniør hos dansk dagligvarekæde (Detailhandel)
+
+I min første faste rolle som cloud-ingeniør arbejdede jeg i kædens interne drifts- og integrationsafdeling med fokus på stabil drift af kampagneværktøjer og butiksnære dataleverancer.
+
+**Hvad jeg udførte i hverdagen:**
+- Skrev og vedligeholdt automatiseringsrutiner til daglig indlæsning af salgs- og sortimentsdata fra butikkerne.
+- Udviklede enkle overvågningsscripts, der varslede driften tidligt ved forsinkede natkørsler.
+- Fejlrettede fejl i prisfiler og kampagneopdateringer før butikkernes åbningstid i tæt dialog med butikssupporten.
+- Programmerede mindre hjælpeværktøjer til oprettelse af testdata og oprydning i ældre logfiler.
+- Vedligeholdt driftsvejledninger og bistod senioringeniører ved større opdateringer i weekenderne.
+
+**Resultat:**  
+Andelen af fejlbehæftede morgendata til butikkerne faldt med over 40 procent i løbet af året, og supportteamet fik hurtigere overblik over fejlårsager.  
+**Anvendte teknologier i opgaven:** Driftsautomatisering og interne skymiljøer
+
+---
+
+## Uddannelse, kurser og praktiske oplysninger
+
+**Uddannelse:**  
+- Datamatiker, erhvervsakademi i Danmark (2012 til 2014)
+
+**Kurser og metodecertificeringer:**  
+- Professional Scrum Developer (agilt teamsamarbejde og løbende leverancer)
+- ITIL Foundation (hændelses-, problem- og ændringsstyring i it-drift)
+
+**Sprog:**  
+- Dansk: Modersmål
+- Engelsk: Professionelt niveau i skrift og tale
+
+**Sikkerhedsgodkendelse:**  
+- Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

@@ -1,8 +1,90 @@
 Testkonsulent 082
-konsulent082@example.com | +45 00 00 00 82 | Testvej 82, 0000 Testby
+Mail: konsulent082@example.com
+Telefon: +45 00 00 00 82
+Adresse: Testvej 82, 0000 Testby
 
-Testkonsulent 082 har ti års erfaring som IT-projektleder i energisektoren, hvor rollen har spændt fra 2016 til 2026 over både klassiske leveranceprojekter og større omstillingsprogrammer for forsynings- og energiselskaber. Gennem alle ti år har fokus været på tidsplaner, risikostyring, budgetansvar og tæt styring af tværfaglige teams og eksterne leverandører under PRINCE2 og SAFe.
+PROFIL OG ARBEJDSFORM
 
-Fra 2021 til 2026, svarende til fem år, ledte Testkonsulent 082 flere infrastrukturprogrammer med brug af Terraform, hvor ansvaret lå på prioritering, leveranceplaner, milepæle og koordinering mellem drift og projektdeltagere. Sideløbende fra 2022 til 2026 styrede vedkommende fire års projekter på AWS, herunder migreringer af energiselskabers handels- og afregningsmiljøer, med fuldt budgetansvar og fast rapportering til styregrupper. I de seneste tre år siden 2023 har projektporteføljen desuden omfattet Kubernetes, hvor rollen var at koordinere udrulning på tværs af flere forretningsenheder, sikre bemanding og styre overdragelsen til den daglige drift efter ITIL.
+Jeg har i ti år arbejdet som it-projektleder og teknisk leveranceleder udelukkende i energisektoren, fra januar 2017 til december 2026. I løbet af denne periode har jeg ledet komplekse platforms-, infrastruktur- og forretningsprojekter for transmissionsselskaber, vindenergiproducenter, forsyningsselskaber og energihandelsvirksomheder. Mit arbejde handler om at skabe fremdrift, styre økonomi og risici samt sikre, at tekniske leverancer rammer forretningens og myndighedernes krav til forsyningssikkerhed.
 
-Tidligere i perioden 2016 til 2021 ledte konsulenten forretningskritiske udbuds- og implementeringsprojekter i energibranchen med fokus på leverandørstyring, kontraktopfølgning og forankring i organisationen. Testkonsulent 082 er uddannet diplomingeniør og har gennemført certificeringer i PRINCE2 Practitioner, Scrum og agil programledelse. Arbejdssprogene er dansk og engelsk, begge på forhandlingsniveau i både skrift og tale. Konsulenten er sikkerhedsgodkendt.
+I hverdagen er jeg en struktureret og tydelig projektleder, der holder både styregrupper, driftsafdelinger og eksterne leverandører fast på aftalerne. Testkonsulent 082 skriver ikke selv kode og bygger ikke teknisk infrastruktur, men jeg har gennem mange år opbygget en solid forståelse for tekniske afhængigheder, driftsvinduer og leverancekæder i energibranchen. Det gør mig i stand til at stille skarpe spørgsmål til arkitekter og specialister, udfordre urealistiske tidsplaner og oversætte tekniske udfordringer til klare beslutningsoplæg for ledelsen.
+
+Når et projekt kommer under pres fra stramme idriftsættelsesvinduer, myndighedsfrister eller leverandørskift, skaber jeg ro ved at samle de rigtige fagpersoner, tydeliggøre prioriteterne og fjerne uklarheder om ejerskab. Jeg arbejder lige så ubesværet på dansk som på engelsk, hvilket har været afgørende i nordiske og internationale energikoncerner med tværnationale leverandørhold. Jeg har desuden gyldig sikkerhedsgodkendelse til arbejde med kritisk infrastruktur.
+
+UDVALGTE PROJEKTER I ENERGISEKTOREN
+
+Teknisk projektleder, Dansk transmissions- og systemoperatør inden for el (Energisektoren)
+Januar 2025 til december 2026
+
+Baggrunden for opgaven var behovet for at forny selskabets centrale platform til netbalance, kapacitetsberegning og driftsplanlægning som følge af større andele af svingende vedvarende energi i elnettet. Projektet spændte over flere interne afdelinger og to eksterne leverandører med høje krav til dokumentation og sikker drift.
+
+Jeg ledte det samlede it-leverancespor fra opstart til fuld overdragelse i drift. I hverdagen havde jeg det fulde ansvar for tidsplan, budgetopfølgning, ressourceplanlægning og løbende risikostyring over for programledelsen og styregruppen. Jeg koordinerede samarbejdet mellem interne platformsarkitekter, driftsspecialister og leverandørteams, der opbyggede miljøerne i AWS, klargjorde containerdriften i Kubernetes og automatiserede miljøopsætningen ved hjælp af Terraform. Jeg udarbejdede faste leveranceplaner, styrede ændringsanmodninger, ledede ugentlige statusmøder på både dansk og engelsk og planlagde de formelle godkendelses- og sikkerhedstest forud for idriftsættelse.
+
+Platformen blev overdraget til den faste driftsorganisation inden for det aftalte budget og den fastlagte tidsramme. Overdragelsen omfattede opdaterede driftsprocedurer, tydelig ansvarsmatrice og nul kritiske fejl ved idriftsættelse.
+Teknologier i det ledede projekt: AWS, Kubernetes, Terraform.
+
+It-projektleder, Nordisk producent af havvindenergi (Energisektoren)
+Fra januar 2024 til december 2024
+
+Virksomheden havde brug for at samle datagrundlag og driftsovervågning på tværs af flere havvindmølleparker i Nordeuropa i én fælles skydriftsmodel. Projektet havde et internationalt projektteam med deltagere fra Danmark, Sverige og Storbritannien, hvor engelsk var hovedsproget i samarbejdet.
+
+Jeg var ansvarlig for den samlede projektstyring, herunder milepælsplan, økonomistyring, leverandørstyring og løbende rapportering til den nordiske styregruppe. Jeg koordinerede tre tekniske spor, hvor specialisterne arbejdede med skydrift i AWS, applikationsdrift i Kubernetes og standardiseret miljøstyring i Terraform. Min daglige opgave var at sikre sammenhæng mellem sporlederne, rydde blokeringer af vejen mellem sikkerhedsafdelingen og udviklingsleverandøren samt holde skarpt øje med kontraktuelle leverancer og kvalitetsporte. Jeg tilrettelagde desuden trænings- og overdragelsesforløb for driftspersonalet i de berørte lande.
+
+Projektet leverede den samlede driftsplatform til tiden før vindsæsonens spidsbelastning, hvilket gav driftscentrene et ensartet overblik over produktion og vedligeholdelsesbehov.
+Teknologier i det ledede projekt: AWS, Kubernetes, Terraform.
+
+Projektleder, Regionalt dansk forsyningsselskab inden for fjernvarme og elnet (Energisektoren)
+Hele 2023 (januar til december 2023)
+
+Forsyningsselskabet ønskede at løfte sine ældre drifts- og rapporteringsmiljøer over på en mere fleksibel skyplatform for bedre at kunne håndtere voksende datamængder fra fjernvarmemålere og transformerstationer.
+
+Jeg styrede projektet fra foranalyse og leverandørvalg til afsluttet migrering og overdragelse til drift. Jeg havde budgetansvar for hele forløbet, forhandlede leveranceplaner med eksterne rådgivere og holdt månedlige styregruppemøder med direktionen. Jeg koordinerede arbejdet mellem interne forretningsejere og det tekniske implementeringshold, som etablerede skymiljøerne i AWS og styrede opsætningen gennem Terraform. I løbet af efteråret ledte jeg også de praktiske forberedelser omkring driftsprøver, beredskabsplaner og formel godkendelse fra selskabets it-sikkerhedsansvarlige.
+
+Selskabet fik samlet sine miljøer på en veldokumenteret platform med mærkbart hurtigere klargøring af nye driftsmiljøer og bedre overblik over de månedlige driftsudgifter.
+Teknologier i det ledede projekt: AWS, Terraform.
+
+Leverance- og projektleder, Nordisk energihandels- og balancevirksomhed (Energisektoren)
+Januar 2022 til december 2022
+
+Virksomheden opererer på de nordiske el- og gasmarkeder og havde behov for at skabe større ensartethed og sporbarhed i måden, hvorpå test- og produktionsmiljøer blev opbygget og ændret, så man levede op til skærpede revisionskrav.
+
+Jeg ledte forandrings- og implementeringsprojektet i tæt samarbejde med den tekniske driftschef og afdelingen for risikostyring. Jeg lagde den overordnede gennemførelsesplan, fordelte opgaver mellem fire teams på tværs af danske og engelsktalende medarbejdere og fulgte op på fastsatte kvalitetskriterier ved hver delleverance. Under projektet styrede jeg indførelsen af nye arbejdsgange, hvor de tekniske teams overgik til ensartet opsætning og ændringshåndtering gennem Terraform. Jeg stod også for den interne kommunikation, styring af eksterne konsulenter samt afrapportering til intern revision ved projektets afslutning.
+
+Projektet gennemgik efterfølgende revision uden anmærkninger, og virksomheden nedbragte antallet af manuelle opsætningsfejl ved miljøændringer betydeligt.
+Teknologier i det ledede projekt: Terraform.
+
+It-projektleder, Større dansk elnetselskab (Energisektoren)
+I to år fra januar 2020 til december 2021
+
+Elnetselskabet stod over for en omfattende udskiftning af sine centrale systemer til håndtering af måledata, nettilslutninger og kundehenvendelser. Systemerne er kritiske for den daglige elafregning og krævede nøje styring af overgangen uden forstyrrelser for forbrugerne.
+
+Jeg havde det overordnede projekt- og budgetansvar gennem hele toårsforløbet. I hverdagen koordinerede jeg indsatsen mellem kundeservice, netdriftsafdelingen, jurister og en større systemleverandør. Jeg opbyggede en stram risikolog, styrede leverandørens delleverancer mod kontraktens betalingstrin og ledede både ugentlige fremdriftsmøder og de kvartalsvise styregruppemøder. Infør idriftsættelsen tilrettelagde jeg flere gennemspilninger af overgangsplanen og koordinerede bemandingen i hele overgangsweekenden sammen med driftsledelsen.
+
+Det nye systemlandskab gik i drift som planlagt med fuld datakvalitet fra første dag, og alle berørte medarbejdere var uddannet og klar ved åbning.
+
+Projektleder, Kommunalt forsynings- og fjernvarmeselskab (Energisektoren)
+Fra januar 2018 til december 2019
+
+To lokale forsyningsselskaber inden for fjernvarme og el blev lagt sammen, hvilket krævede en samlet plan for at forene kundesystemer, afregningsrutiner og it-driftsprocesser under én fælles ledelse.
+
+Jeg ledte sammenlægningsprojektet på it-området med reference direkte til den fælles it-direktør. Min rolle omfattede interessenthåndtering på tværs af to forskellige arbejdskulturer, udarbejdelse af samlet masterplan, opfølgning på økonomi samt styring af eksterne drifts- og systemleverandører. Jeg planlagde og faciliterede workshops med forretningsansvarlige for at harmonisere arbejdsgange før systemovergangen og sikrede, at ledelsen hele tiden havde et retvisende billede af fremdrift og afhængigheder.
+
+Sammenlægningen blev afsluttet før fristen for den første fælles årsafregning, og selskabet opnåede en samlet og overskuelig it-driftsmodel.
+
+Projektleder, Regionalt energiselskab med kraftvarme og distribution (Energisektoren)
+Januar 2017 til december 2017
+
+Energiselskabet ønskede at styrke modstandskraften i sin centrale it-drift gennem en ny driftsorganisation, tydeligere serviceaftaler og opdaterede beredskabsplaner for forsyningskritiske systemer.
+
+Jeg styrede projektet fra kortlægning til indførelse i organisationen. Jeg koordinerede arbejdsgrupper med deltagelse af driftschefer, sikkerhedskoordinatorer og eksterne driftsleverandører, udarbejdede projektplaner og sikrede løbende forankring hos afdelingslederne. Jeg havde ansvaret for at gennemføre de første fuldskala beredskabsøvelser og samle op på alle forbedringspunkter før overdragelsen til den faste driftsledelse.
+
+Selskabet fik indført klare eskaleringsveje, målbare driftstider og et afprøvet beredskab, der efterfølgende blev fast del af den årlige driftsrytme.
+
+FORMEL BAGGRUND, SPROG OG SIKKERHED
+
+Uddannelse: Cand.polyt. i teknologiledelse og projektstyring, afsluttet i 2016.
+Certificeringer og metodekurser: PRINCE2 Practitioner, SAFe Agilist, ITIL Foundation og kurser i leverandørstyring og kontraktforhandling.
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale, anvendt dagligt i internationale projekter).
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.
+
+Testkonsulent 082 kan træde hurtigt ind i komplekse leverancer i energisektoren, hvor der kræves fast hånd om styring, budget, sikkerhed og samarbejde på tværs af forretning og teknik.

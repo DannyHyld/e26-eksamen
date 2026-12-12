@@ -1,24 +1,80 @@
 Testkonsulent 209
-Mail: konsulent209@example.com | Telefon: +45 00 00 02 09 | Adresse: Testvej 209, 0000 Testby
+Mail: konsulent209@example.com
+Telefon: +45 00 00 02 09
+Adresse: Testvej 209, 0000 Testby
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
+Status: Aktiv
 
-Cloud-ingeniør med ti års erfaring i den offentlige sektor (2016 til 2026)
+Lidt om mig og hvordan jeg arbejder
 
-Teknologier og varighed (praktisk kodning og vedligeholdelse)
-* Azure: ni år (2017 til 2026)
-* Terraform: otte år (2018 til 2026)
-* Docker: syv år (2019 til 2026)
-* AWS: seks år (2020 til 2026)
+Jeg hedder Testkonsulent 209 og har de sidste ti år arbejdet som selvstændig cloud-ingeniør og platformsudvikler udelukkende for offentlige myndigheder, kommuner, regioner og styrelser. Jeg har valgt at springe de lange tjeklister over i starten af CV'et og i stedet lade opgaverne tale for sig selv længere nede, så man kan se præcis, hvad jeg har bygget, hvor længe jeg har arbejdet med tingene, og hvad der faktisk kom i drift.
 
-Udvalgte offentlige opgaver
+Min hverdag er praktisk. Jeg trives bedst, når jeg sidder sammen med et driftsteam eller et udviklingsteam og selv koder infrastruktur, byggeforløb og afviklingsmiljøer, frem for at sidde i et hjørne og skrive lange strategipapirer. I offentlige projekter er der ofte mange interessenter, udbudsrammer, skiftende prioriteringer og stramme budgetter. Her er min styrke, at jeg hurtigt får overblik over det eksisterende landskab, skærer gennem uklare ønsker med konkrete prototyper og holder fast i en enkel opsætning, som myndighedens egne folk faktisk kan drive videre, når min kontrakt udløber. Jeg kommunikerer ubesværet på både dansk og engelsk, også når leverandører eller eksterne specialister sidder i andre lande.
 
-Fælles skyplatform for styrelse (2021 til 2026)
-Testkonsulent 209 udviklede og vedligeholdt infrastrukturkode i Terraform til både Azure og AWS. Vedkommende programmerede skabeloner til miljøoprettelse, fejlrettede netværks- og rettighedsopsætninger og skrev containerkonfigurationer i Docker til fagapplikationer. Samarbejdede tæt med applikationsteams og driftsafdeling under ITIL og Scrum.
+Hvad jeg har lavet (nyeste først)
 
-Containerisering og miljøautomatisering for kommunalt fællesskab (2019 til 2021)
-Skrev og vedligeholdt konfigurationer i Docker samt genanvendelige moduler i Terraform til drift i Azure og AWS. Opgaven reducerede manuel klargøring af testmiljøer og skabte ensartede leverancer på tværs af leverandører.
+Statslig styrelse inden for digital infrastruktur (Offentlig sektor)
+Fra foråret 2025 til december 2026 | Cloud-ingeniør
 
-Indførelse af skybaserede driftsmiljøer i statslig organisation (2016 til 2019)
-Startede som cloud-ingeniør i 2016 med opbygning og drift af offentlige platforme, fra 2017 med kodning og konfiguration i Azure og fra 2018 med infrastruktur som kode i Terraform. Testkonsulent 209 sørgede løbende for fejlretning, dokumentation og overdragelse til det interne driftsteam.
+Styrelsen skulle samle driften af en række borger- og virksomhedsrettede løsninger, der tidligere havde levet på spredte konti med meget forskellig grad af automatisering. Målet var færre manuelle fejl, bedre overblik over forbruget og ensartede test- og produktionsmiljøer.
+I hverdagen sad jeg direkte i platformsteamet og kodede hovedparten af de nye fælles byggeklodser:
+- Udviklede og vedligeholdt genanvendelige infrastrukturmoduler i Terraform til både Azure og AWS, så nye applikationer kunne sættes op efter samme skabelon.
+- Skrev og optimerede containeropsætninger i Docker til styrelsens egne applikationer, så lokal afvikling og produktionsmiljø stemte overens.
+- Programmerede automatiske kvalitetstjek og miljøoprydning i opsætningerne på tværs af AWS og Azure, så glemte testressourcer ikke trak unødige udgifter.
+- Fejlrettede netværks- og adgangsproblemer i driften og parprogrammerede med tre fastansatte kolleger, så viden ikke hang på én konsulent.
+- Gennemførte tekniske gennemgange på engelsk med en ekstern softwareleverandør om krav til pakning og udrulning.
 
-Kurser, sprog og sikkerhed
-Kurser i Scrum, ITIL og offentlig udbuds- og leverandørstyring. Behersker dansk og engelsk i skrift og tale. Ikke sikkerhedsgodkendt.
+Da vi gik mod afslutningen i slutningen af 2026, var over ti fagsystemer flyttet ind på de fælles skabeloner, og de fastansatte platformsfolk kørte selv nye opsætninger uden ekstern hjælp. Teknologier brugt i opgaven: Azure, AWS, Terraform, Docker.
+
+Kommunalt it-fællesskab (Offentlig sektor)
+2023 til foråret 2025 | Cloud-udvikler og platformsingeniør
+
+Et samarbejde mellem flere danske kommuner ville modernisere driften af fælles selvbetjenings- og datatjenester, fordi manuelle opdateringer skabte lange nedetider og usikkerhed før kommunale spidsbelastninger som årsafslutning og budgetlægning.
+
+Her trådte jeg ind for at bygge en samlet, kodebaseret platform op fra bunden sammen med et mindre internt team. Jeg skrev moduler i Terraform til oprettelse af netværk, miljøer og overvågning i Azure, mens udvalgte eksterne integrationer og analysetjenester blev kodet og driftet i AWS. Samtidig pakkede og vedligeholdt jeg applikationerne i Docker, så opdateringer kunne rulles ud trinvist uden lange driftspauser. En stor del af ugen gik med at fejlrette drilske miljøforskelle, rydde op i gammel konfiguration og holde korte fredagsgennemgange for driftsmedarbejderne, så alle forstod strukturen bag koden. Fællesskabet endte med en stabil platform, der nedbragte planlagt vedligeholdelsestid fra hele weekender til under en time, og alt blev overdraget med en enkel driftsvejledning. Brugte teknologier: Azure, AWS, Terraform, Docker.
+
+Regional sundheds- og driftsorganisation (Offentlig sektor)
+2022 til 2023 | Cloud-ingeniør
+
+Regionen havde et voksende antal mindre fagsystemer og datatjenester, der skulle driftes mere ensartet uden at bremse leverancetempoet i de enkelte projekter. Som konsulent arbejdede Testkonsulent 209 tæt sammen med både driftsafdelingen og to udviklingsteams.
+
+Jeg udviklede standardiserede opsætninger i Terraform til hurtig oprettelse af isolerede projektmiljøer i både Azure og AWS. Derudover skrev jeg nye Docker-opsætninger til ældre webtjenester, som tidligere kun havde kørt direkte på faste servere, og fejlrettede fejl i opstartssekvenser og ressourceforbrug. Jeg deltog desuden i vagtforberedelse op til større opdateringer og lavede tjeklister, som hjalp driften med at rulle tilbage på få minutter, hvis en udrulning gav uventede fejl. Resultatet blev markant færre afbrudte udrulninger og et løft i driftsteamets egen kodeforståelse. Brugte teknologier: Azure, AWS, Terraform, Docker.
+
+Statsligt ministerieområde (Offentlig sektor)
+2021 til 2022 | Cloud-specialist
+
+I dette etårige forløb skulle ministerieområdet etablere et parallelt miljø til nye digitale pilotprojekter og eksterne samarbejder, hvor myndigheden for første gang kombinerede flere cloudplatforme. Det var også her, jeg for alvor begyndte at kode produktionsmiljøer i AWS sideløbende med det løbende arbejde i Azure.
+
+Konkret i hverdagen:
+- Skrev grundstrukturen for konti, netværksopdeling og miljøopsætning i AWS ved hjælp af Terraform.
+- Vedligeholdt eksisterende miljøer i Azure og tilpassede fælles navngivnings- og mærkningsregler på tværs af begge platforme.
+- Byggede og vedligeholdt Docker-billeder til tre nye borgerrettede tjenester og fejlrettede pakningsfejl sammen med leverandørernes udviklere.
+- Udarbejdede en konkret overdragelsesmappe med eksempler på oprettelse og nedtagning af miljøer, så ministeriets it-enhed selv kunne fortsætte.
+
+Alle tre pilotprojekter kom i stabil drift inden for budgetrammen, og myndigheden fik et praktisk beslutningsgrundlag for fremtidige cloudvalg. Brugte teknologier: AWS, Azure, Terraform, Docker.
+
+Dansk uddannelses- og forskningsinstitution (Offentlig sektor)
+2020 til 2021 | Cloud-ingeniør
+
+Institutionen ønskede at give forsknings- og administrationsgrupper hurtigere adgang til ensartede test- og afviklingsmiljøer i stedet for lange ventetider på traditionel bestilling. Her begyndte jeg systematisk at bruge Docker i produktionsnære miljøer kombineret med infrastrukturkode.
+
+Jeg udviklede skabeloner i Terraform til oprettelse af projektområder i Azure, programmerede og vedligeholdt Docker-opsætninger til interne fagsystemer og fejlrettede tilgængelighedsproblemer ved semesterstart, hvor belastningen steg kraftigt. Samtidig lærte jeg institutionens yngre udviklere at læse og rette i opsætningerne gennem fælles arbejdssessioner. Ved kontraktens udløb kunne nye undervisnings- og projektmiljøer klargøres på under en halv time, og løsningen blev drevet videre internt. Brugte teknologier: Azure, Terraform, Docker.
+
+Større dansk kommune (Offentlig sektor)
+2019 til 2020 | Cloud-udvikler
+
+Kommunen var i gang med at flytte interne administrationsløsninger og sagsbehandlingssystemer over på en ny cloudplatform og havde brug for hjælp til at erstatte klik-opsætning med reproducerbar kode.
+
+Her indførte og kodede jeg kommunens første samlede struktur i Terraform til at styre netværk, lagring og miljøer i Azure. I det daglige udviklede jeg modulerne, fejlrettede konfigurationsfejl mellem test og produktion, vedligeholdt dokumentationen direkte ved koden og deltog i afklaringer med forretningsejere om nedetid og krav til genskabelse. Arbejdet lagde det tekniske fundament for kommunens efterfølgende udvidelser og blev overdraget til et nyetableret internt team. Brugte teknologier: Azure, Terraform.
+
+Statslig forvaltningsmyndighed (Offentlig sektor)
+2017 til 2018 | Cloud-ingeniør
+
+Mit første længere forløb i den offentlige sektor startede med forberedelse af en større modernisering af myndighedens interne drift. Det første år gik med at kortlægge applikationer, opbygge testforløb og klargøre driftsteamet til cloudskiftet, og fra starten af 2018 kodede og vedligeholdt jeg myndighedens første drifts- og testmiljøer i Azure. Jeg skrev opsætningsrutiner, fejlrettede adgangs- og forbindelsesfejl mod eksisterende fagsystemer og hjalp med at dokumentere hverdagsopgaverne for driftsgruppen. Ved udgangen af 2018 var de første fem interne systemer flyttet sikkert over i ny drift. Brugte teknologier: Azure.
+
+Baggrund, kurser og det praktiske
+
+Uddannet datamatiker fra dansk erhvervsakademi i 2016, suppleret med løbende efteruddannelse i agil leverance (Scrum), ITIL Foundation og grundlæggende projektstyring efter PRINCE2.
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt på nuværende tidspunkt.
+Arbejdsform i korte træk: Ti år som praktisk, kodende cloud-ingeniør i den offentlige sektor, med tyngden lagt på Azure (ni år), Terraform (otte år), Docker (syv år) og AWS (seks år), altid med fokus på kode, som kunden selv kan eje bagefter.

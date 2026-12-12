@@ -1,19 +1,106 @@
-Testkonsulent 105
-konsulent105@example.com | +45 00 00 01 05 | Testvej 105, 0000 Testby
+# Testkonsulent 105
 
-OM KONSULENTEN
-Testkonsulent 105 er en praktisk orienteret softwareudvikler med seks års samlet udviklingserfaring fordelt på bank og detailhandel. Arbejdsformen er tæt på koden med fokus på stabil vedligeholdelse, fejlretning og tydelig dialog med forretningsbrugere i agile Scrum-teams.
+**Adresse:** Testvej 105, 0000 Testby
+**Telefon:** +45 00 00 01 05
+**E-mail:** konsulent105@example.com
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt
 
-ERFARING I BANKSEKTOREN (5 ÅR, 2021 TIL 2026)
-Som udvikler i en nordisk bankorganisation har Testkonsulent 105 arbejdet fem fulde år med SAP S/4HANA. Hverdagen har bestået i at udvikle udvidelser, fejlrette konteringsflows og vedligeholde standardnære løsninger til bogholderi og indkøb.
-I tre af årene, fra 2023 til 2026, programmerede og vedligeholdt vedkommende brugerflader i Fiori, så sagsbehandlere fik enklere arbejdsgange til godkendelser og rapportering.
-Fra 2022 til 2024 skrev og fejlrettede vedkommende kundetilpassede moduler og grænseflader i ABAP gennem to år.
-Derudover omfattede opgaverne to år fra 2021 til 2023 med teknisk vedligeholdelse, fejlretning og transportopsætning i SAP Basis.
+---
 
-ERFARING I DETAILHANDLEN (1 ÅR, 2020 TIL 2021)
-Inden skiftet til banksektoren arbejdede Testkonsulent 105 i et år som udvikler i detailbranchen. Her udviklede, konfigurerede og vedligeholdt vedkommende containeriserede tjenester i Docker til lager- og kassesystemer, herunder daglig fejlretning under højsæson.
+## Personlig og faglig profil
 
-UDDANNELSE, SPROG OG STATUS
-Professionsbachelor i softwareudvikling samt kursus i ITIL Foundation.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Testkonsulent 105 er en praktisk orienteret systemudvikler med seks års erhvervserfaring, heraf fem år i banksektoren og et indledende år i detailhandlen. De seneste fem år har fokus ligget på udvikling, tilpasning og driftsteknisk vedligeholdelse omkring SAP S/4HANA i danske og nordiske pengeinstitutter, hvor Testkonsulent 105 har kodet brugergrænseflader i Fiori (3 år), skrevet forretningslogik og udtræk i ABAP (2 år) samt arbejdet med teknisk opsætning og fejlretning i SAP Basis (2 år). Inden skiftet til banksektoren arbejdede vedkommende et år som udvikler i en landsdækkende detailkoncern med containerbaserede applikationsmiljøer i Docker.
+
+I det daglige arbejde er Testkonsulent 105 grundig, løsningsorienteret og nem at samarbejde med. Vedkommende trives bedst tæt på både kodebasen og de brugere, som anvender løsningerne i økonomi-, regnskabs- og driftsafdelingerne. Når fejl opstår i test eller lige før en produktionssætning, går Testkonsulent 105 systematisk til værks, afgrænser årsagen hurtigt og kommunikerer klart om status og mulige løsninger på både dansk og engelsk.
+
+## Fagligt overblik
+
+| Område | Erfaring | Branche | Arbejdsform |
+|---|---|---|---|
+| Systemudvikler (samlet i bank) | 5 år (efterår 2021 til efterår 2026) | Bank | Udvikling, kodning og fejlretning |
+| SAP S/4HANA | 5 år | Bank | Udviklede, programmerede og vedligeholdt |
+| Fiori | 3 år | Bank | Udviklede og fejlrettede brugergrænseflader |
+| ABAP | 2 år | Bank | Skrev, programmerede og testede |
+| SAP Basis | 2 år | Bank | Konfigurerede, vedligeholdt og fejlrettede |
+| Systemudvikler med Docker | 1 år (efterår 2020 til efterår 2021) | Detail | Udviklede og vedligeholdt miljøer |
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Udvikler, Større dansk detailbank (bank)
+**Periode:** Efteråret 2024 til efteråret 2026 (2 år)
+**Teknologier:** SAP S/4HANA, Fiori, SAP Basis
+
+Banken havde sat en opgraderet økonomi- og koncernregnskabsplatform baseret på SAP S/4HANA i drift og havde behov for en udvikler, der kunne både videreudvikle brugervendte applikationer og håndtere tekniske drifts- og transportopgaver på platformen.
+
+* Udviklede og tilpassede brugergrænseflader i Fiori til regnskabsmedarbejdere, herunder godkendelsesoversigter og udvidelser til daglig bogføring på SAP S/4HANA.
+* Vedligeholdt, konfigurerede og fejlrettede driftstekniske komponenter, transportveje, autorisationsroller og systemparametre i SAP Basis.
+* Programmerede mindre funktionelle udvidelser og rettede fejl på SAP S/4HANA efter tilbagemeldinger fra forretningens brugere.
+* Gennemførte systematisk fejlfinding ved ydeevneproblemer og kørselsfejl i samarbejde med bankens driftsgruppe.
+* Dokumenterede ændringer, transportrækkefølger og driftsprocedurer og overdrog løbende nye komponenter til intern vedligeholdelse.
+
+**Resultat:** Økonomiafdelingen fik hurtigere og mere overskuelige arbejdsgange i Fiori, og den daglige stabilitet i SAP S/4HANA og SAP Basis blev forbedret med færre fejlede transporter og hurtigere fejlretning.
+
+### Applikationsudvikler, Nordisk finanskoncern (bank)
+**Periode:** Efteråret 2023 til efteråret 2024 (1 år)
+**Teknologier:** SAP S/4HANA, Fiori
+
+Koncernen ønskede at forenkle brugeroplevelsen for sine økonomi- og controllingafdelinger i Danmark og de øvrige nordiske lande ved at erstatte ældre, tunge skærmbilleder med nye, målrettede applikationer i Fiori oven på SAP S/4HANA.
+
+* Skrev og udviklede brugerrettede applikationer i Fiori til fakturahåndtering, omkostningsfordeling og månedlig opfølgning på SAP S/4HANA.
+* Tilpassede standardapplikationer i Fiori til koncernens godkendelsesregler og landespecifikke krav.
+* Gennemførte brugertests sammen med regnskabsspecialister på dansk og engelsk og rettede fejl hurtigt mellem testrunderne.
+* Deltog i sprintplanlægning og demonstrationer for forretningen samt udarbejdede teknisk dokumentation for de leverede applikationer.
+* Sikrede smidig idriftsættelse og efterfølgende fejlretning i den indledende driftsperiode.
+
+**Resultat:** De nye Fiori-applikationer på SAP S/4HANA reducerede antallet af manuelle klik i fakturagodkendelsen og fik hurtig udbredelse på tværs af koncernens økonomiafdelinger.
+
+### Systemudvikler, Dansk erhvervsbank (bank)
+**Periode:** Efteråret 2022 til efteråret 2023 (1 år)
+**Teknologier:** SAP S/4HANA, ABAP
+
+Erhvervsbanken havde behov for kundetilpassede udtræk, afstemningsprogrammer og udvidelser i sin nye økonomiplatform på SAP S/4HANA for at dække bankens særlige rapporterings- og kontrolkrav.
+
+* Programmerede kundetilpassede rapporter, datakontroller og forretningslogik i ABAP direkte på SAP S/4HANA.
+* Vedligeholdt og optimerede eksisterende ABAP-programmer, så store månedlige udtræk afviklede hurtigere uden at belaste dagdriften.
+* Skrev enhedstests, gennemførte tekniske testforløb og rettede afvigelser fundet i samarbejde med bankens finanscontrollere.
+* Dokumenterede samtlige kundetilpasninger i ABAP, så bankens eget team let kunne overtage videre vedligeholdelse.
+
+**Resultat:** Banken fik stabile og dokumenterede afstemningsprogrammer i ABAP på SAP S/4HANA, som skar flere timer af den månedlige regnskabsafslutning.
+
+### Udvikler, Regionalt pengeinstitut (bank)
+**Periode:** Efteråret 2021 til efteråret 2022 (1 år)
+**Teknologier:** SAP S/4HANA, ABAP
+
+Pengeinstituttet stod midt i overgangen fra et ældre økonomisystem til SAP S/4HANA og havde brug for udviklingshjælp til datamigrering, tilpasninger og fejlretning op mod idriftsættelsen.
+
+* Udviklede datakonverterings- og indlæsningsprogrammer i ABAP til flytning af kontoplaner, leverandørstamdata og åbne poster ind i SAP S/4HANA.
+* Fejlrettede datakvalitetsproblemer og tilpassede valideringsregler i ABAP mellem flere fulde prøvemigreringer.
+* Byggede mindre udvidelser og udskriftsformularer i ABAP efter specifikationer fra økonomiafdelingen.
+* Deltog i produktionssætningen og håndterede hurtig fejlretning i de første uger efter opstart på SAP S/4HANA.
+
+**Resultat:** Overgangen til SAP S/4HANA gennemførtes til aftalt dato med fuldt afstemte økonomidata og høj stabilitet fra første regnskabsmåned.
+
+### Udvikler, Landsdækkende detailkoncern (detail)
+**Periode:** Efteråret 2020 til efteråret 2021 (1 år)
+**Teknologi:** Docker
+
+Detailkoncernen moderniserede udviklings- og driftsopsætningen omkring sine interne butiks- og lagerapplikationer for at opnå ensartede afviklingsmiljøer fra lokal udvikling til test og drift.
+
+* Skrev og vedligeholdt containeropsætninger i Docker til pakketering af virksomhedens interne butiks- og lagertjenester.
+* Udviklede ensartede opstarts- og testopsætninger i Docker, så nye udviklere hurtigt kunne køre hele applikationspakken lokalt.
+* Fejlrettede problemer med netværksopsætning, afhængigheder og billedstørrelser i Docker sammen med resten af udviklingsteamet.
+* Dokumenterede opsætning og daglig brug af Docker-miljøerne til de øvrige teams i it-afdelingen.
+
+**Resultat:** Udviklingsteamet fik hurtigere og mere ensartede testmiljøer i Docker, og antallet af fejl forårsaget af forskelle mellem udviklings- og testmiljøer faldt mærkbart.
+
+---
+
+## Uddannelse, kurser og praktiske oplysninger
+
+* **Professionsbachelor i softwareudvikling**, dansk professionshøjskole (2020).
+* **Kurser og metodecertificeringer:** Scrum Developer-kursus, ITIL Foundation samt efteruddannelseskurser i struktureret test og driftsoverdragelse.
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale).
+* **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse.

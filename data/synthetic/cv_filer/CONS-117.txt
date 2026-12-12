@@ -1,23 +1,138 @@
+CURRICULUM VITAE
+
 Testkonsulent 117
-konsulent117@example.com | +45 00 00 01 17 | Testvej 117, 0000 Testby
+Mail: konsulent117@example.com
+Telefon: +45 00 00 01 17
+Adresse: Testvej 117, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
+Sprog: Dansk og engelsk
 
-PROFIL
-Senior IT-arkitekt med ti års erfaring i pharmabranchen fra 2016 til 2026. Testkonsulent 117 har gennem et årti tegnet og fastlagt arkitekturen for regulerede forretningsplatforme, hvor sporbarhed, validering og stabil global drift er afgørende for produktion og forsyningskæde.
+1. PERSONLIG OG FAGLIG PROFIL
 
-ARKITEKTURKOMPETENCER
-SAP S/4HANA (9 år): Design af kernearkitektur, processnitflader og opgraderingsveje.
-SAP Basis (9 år): Fastlæggelse af teknisk landskabsarkitektur, driftssikkerhed og miljøstruktur.
-Fiori (7 år): Arkitektur for brugerflader, rolleopdeling og ensartet brugeroplevelse.
-ABAP (6 år): Fastlæggelse af kodestandarder, udvidelsesarkitektur og opdeling mellem standard og kundetilpasninger.
+Testkonsulent 117 er en erfaren løsnings- og platformsarkitekt med 10 års sammenhængende erfaring fra pharmabranchen. Gennem det seneste årti har konsulenten fungeret som teknisk og forretningsnær arkitekt på større moderniseringsprogrammer, platformsopgraderinger og koncernomspændende ERP-transformationer hos både nordiske og globale lægemiddelproducenter.
 
-OPGAVEHISTORIK I PHARMA
-Lead arkitekt, globalt forretningsprogram (2017 til 2026)
-Var i ni år arkitekt for overgangen til og udbygningen af en samlet platform på SAP S/4HANA og SAP Basis. Fra 2019 til 2026 designede Testkonsulent 117 i syv år brugerfladearkitekturen i Fiori, og fra 2020 til 2026 fastlagde vedkommende gennem seks år arkitekturprincipper for kundetilpasninger i ABAP.
+I samarbejdet er Testkonsulent 117 rolig, analytisk og direkte i sin kommunikation. Konsulenten trives i spændingsfeltet mellem forretningsledelse, kvalitetssikring, driftsorganisation og eksterne leverandører, hvor komplekse tekniske afhængigheder skal oversættes til klare beslutningsoplæg. Erfaringen fra højt regulerede lægemiddelmiljøer betyder, at sporbarhed, dokumentationskrav, validering og driftsstabilitet altid indtænkes fra første udkast af en målarkitektur.
 
-Løsningsarkitekt, forstudie og produktionsstøtte (2016 til 2017)
-Tegnede løsningen for indledende systemkonsolidering i pharmavirksomhedens europæiske fabrikker og udarbejdede målbilleder til styregruppen.
+Konsulentens tilgang til arkitekturarbejde bygger på enkelhed og holdbarhed. Frem for at tillade unødige kundetilpasninger fastlægger konsulenten tydelige arkitekturprincipper, som beskytter kernen i platformen og gør fremtidige opgraderinger forudsigelige. Samtidig er Testkonsulent 117 pragmatisk i dialogen med udviklingsteams og forretningsansvarlige, så løsningsdesignet både lever op til myndighedskrav og fungerer i hverdagen for brugerne i produktion, forsyningskæde og økonomi.
 
-METODER, UDDANNELSE OG FORMALIA
-Civilingeniør i produktion og IT. Certificeret i TOGAF og ITIL Foundation samt erfaring med SAFe.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+2. KOMPETENCEOVERBLIK
+
+Rolle og brancheerfaring:
+- Løsningsarkitekt, teknisk arkitekt og platformsarkitekt i pharmabranchen: 10 år (2017 til 2026).
+
+Teknologiske fokusområder (arkitektur og design):
+- SAP S/4HANA: 9 års erfaring med målarkitektur, opgraderingsdesign og koncernløsninger.
+- SAP Basis: 9 års erfaring med teknisk platformsarkitektur, landskabsdesign, transportstrategi og høj tilgængelighed.
+- Fiori: 7 års erfaring med brugerfladearkitektur, rollestruktur og design af applikationslandskaber.
+- ABAP: 6 års erfaring med udvidelsesarkitektur, kodeprincipper og design af tilpasninger og grænseflader.
+
+Metoder og rammeværker:
+- TOGAF, ITIL, SAFe, Scrum og PRINCE2.
+
+3. KRONOLOGISK PROJEKTHISTORIK
+
+Chefarkitekt for ERP-platformen, Global farmaceutisk koncern (pharma)
+Periode: januar 2025 til december 2026 (2 år)
+Baggrund: Koncernen gennemførte en global harmonisering af produktionsplanlægning, kvalitetsfrigivelse og økonomistyring på tværs af otte produktionssteder i Europa og Nordamerika. Målet var at samle flere regionale installationer på en fælles og opgraderingsklar platform under fuld efterlevelse af gældende lægemiddelkrav.
+Opgaver og arkitekturarbejde:
+- Var arkitekt for den samlede koncernplatform og tegnede løsningen for samspillet mellem centrale forretningsprocesser og lokale produktionsanlæg.
+- Fastlagde tekniske arkitekturprincipper for systemlandskab, systemkopiering, nødberedskab og opgraderingsforløb inden for SAP Basis.
+- Designede målarkitekturen i SAP S/4HANA med skarpt fokus på standardprocesser og reduktion af teknisk gæld.
+- Definerede brugerflade- og adgangsarkitekturen i Fiori på tværs af roller i produktion, lager og kvalitetssikring.
+- Godkendte løsningsforslag fra tre eksterne leverandørteams i det ugentlige arkitekturråd og sikrede overensstemmelse med koncernens kvalitetskrav.
+- Udarbejdede beslutningsoplæg til styregruppen om rækkefølge for udrulning, risikoafbødning og nedetidsvinduer.
+Resultater: De første fem produktionssteder gik i drift uden kritiske driftsafbrydelser eller revisionsbemærkninger, og planlagte vedligeholdelsesvinduer blev forkortet med over 35 procent.
+Teknologier: SAP S/4HANA, SAP Basis, Fiori.
+
+Teknisk løsningsarkitekt, Nordisk lægemiddelproducent (pharma)
+Periode: januar 2024 til december 2024 (1 år)
+Baggrund: Virksomheden stod foran en større versionsopgradering af sit centrale forretningssystem og ønskede samtidig at modernisere brugeroplevelsen for medarbejdere i planlægning og indkøb uden at forstyrre den løbende lægemiddelproduktion.
+Opgaver og arkitekturarbejde:
+- Designede opgraderings- og overgangsarkitekturen for hele landskabet i SAP S/4HANA fra udviklingsmiljø til valideret produktion.
+- Fastlagde krav til kapacitet, systemstabilitet, overvågning og ændringshåndtering i SAP Basis i tæt dialog med den interne driftsorganisation.
+- Tegnede løsningen for den fremtidige arbejdsflade i Fiori, herunder gruppering af apps, rollekoncepter og forenkling af indkøbsgodkendelser.
+- Udarbejdede tekniske arkitekturdokumenter som direkte grundlag for kvalitetssikringens validerings- og kvalificeringspakker.
+- Sparrede med projektledere og procesejere om opdeling af leverancer i overskuelige frigivelser.
+Resultater: Opgraderingen blev gennemført inden for den planlagte weekend uden datatab, og over 400 brugere skiftede til det nye Fiori-design med markant færre supporthenvendelser end tidligere.
+Teknologier: SAP S/4HANA, SAP Basis, Fiori.
+
+Platformsarkitekt, Dansk biotekvirksomhed (pharma)
+Periode: januar 2023 til december 2023 (1 år)
+Baggrund: Efter en periode med hurtig vækst og godkendelse af nye produkter skulle biotekvirksomheden etablere en mere moden og skalerbar drifts- og applikationsarkitektur, der kunne håndtere international distribution og strenge krav til batchsporbarhed.
+Opgaver og arkitekturarbejde:
+- Var arkitekt for etableringen af et nyt firesporet systemlandskab og fastlagde transportveje og godkendelseskontroller i SAP Basis.
+- Designede kernearkitekturen i SAP S/4HANA til understøttelse af batchstyring, kvalitetskontrol og forsyningskæde på tværs af markeder.
+- Tegnede løsningen for selvbetjenings- og rapporteringsflader i Fiori til ledelse og forsyningsplanlæggere.
+- Fastlagde grænsefladeprincipper mellem platformen og virksomhedens laboratorie- og produktionsudstyr.
+- Gennemførte arkitekturgennemgange med ekstern implementeringspartner før hver milepæl.
+Resultater: Virksomheden opnåede fuld myndighedsgodkendelse af den validerede platform i første forsøg og stod klar til europæisk markedsudrulning til den aftalte dato.
+Teknologier: SAP S/4HANA, SAP Basis, Fiori.
+
+Integrations- og applikationsarkitekt, International medicinalvirksomhed (pharma)
+Periode: januar 2021 til december 2022 (2 år)
+Baggrund: Medicinalvirksomheden havde gennem flere år opbygget en stor mængde kundespecifikke løsninger omkring sit ERP-landskab, hvilket gjorde opgraderinger dyre og fejlbehæftede. Der blev igangsat et toårigt oprydnings- og moderniseringsprogram.
+Opgaver og arkitekturarbejde:
+- Kortlagde samtlige eksisterende tilpasninger og designede en ny udvidelsesarkitektur for, hvilke løsninger der skulle afvikles, erstattes af standard eller flyttes ind i veldefinerede udvidelser i ABAP.
+- Fastlagde kodestandarder, arkitekturregler og godkendelseskrav for nye tilpasninger i ABAP, som udviklingsteams i to lande skulle følge.
+- Tegnede løsningen for den løbende overgang til nye forretningsprocesser i SAP S/4HANA i samarbejde med procesarkitekterne.
+- Designede det overordnede brugerfladelag i Fiori, så forretningen fik en ensartet indgang til godkendelser og lagerstyring.
+- Definerede landskabs- og driftskrav i SAP Basis for at understøtte parallel udvikling under den toårige omstilling.
+Resultater: Mængden af kundespecifik kode blev reduceret med over 45 procent, og gennemsnitlig gennemløbstid fra krav til valideret produktionssætning blev halveret.
+Teknologier: SAP S/4HANA, SAP Basis, Fiori, ABAP.
+
+Løsningsarkitekt, Europæisk life science-koncern (pharma)
+Periode: januar 2020 til december 2020 (1 år)
+Baggrund: Koncernen opkøbte to mindre produktionsenheder og havde brug for en samlet teknisk arkitektur til at indlemme dem i koncernens centrale ERP-platform uden at bremse leverancer til hospitaler og apoteker.
+Opgaver og arkitekturarbejde:
+- Var arkitekt for indlemmelsesplanen og tegnede løsningen for sammenlægning af stamdata, varenumre og produktionsordrer i SAP S/4HANA.
+- Fastlagde krav til systemkapacitet, brugerstyring og miljøopsætning i SAP Basis for de nye enheder.
+- Designede de første rollebaserede brugerflader i Fiori til produktionsplanlæggere på de opkøbte fabrikker.
+- Specificerede udvidelsesdesignet i ABAP for lovpligtige mærknings- og frigivelsesdokumenter på lokale markeder.
+- Ledte tekniske afklaringsworkshops med lokale driftsledere og forretningsansvarlige.
+Resultater: Begge produktionsenheder blev optaget på den centrale platform inden årets udgang med uafbrudt leveringsevne.
+Teknologier: SAP S/4HANA, SAP Basis, Fiori, ABAP.
+
+Teknisk arkitekt, Specialiseret medicinalproducent (pharma)
+Periode: januar 2018 til december 2019 (2 år)
+Baggrund: Producenten igangsatte et stort program for at skifte fra et ældre, udtjent ERP-miljø til en moderne kerneplatform med højere sporbarhed og bedre understøttelse af internationale kvalitetskrav.
+Opgaver og arkitekturarbejde:
+- Designede målarkitekturen for overgangen til SAP S/4HANA, herunder valg af konverteringsstrategi, datamigreringsmodel og testmiljøer.
+- Tegnede løsningen for hele det tekniske systemlandskab, sikkerhedskopiering, gendannelseskrav og driftsoverdragelse i SAP Basis.
+- Fastlagde arkitekturdesignet for tilpasning af kritiske kundespecifikke rapporter og produktionsgrænseflader i ABAP.
+- Udarbejdede tekniske kravspecifikationer til leverandørudbud og vurderede indkomne løsningsforslag.
+- Sparrede løbende med kvalitetssikringen om dokumentation af systemændringer og sporbarhed.
+Resultater: Overgangen til den nye kerneplatform blev gennemført til budget og tidsplan, og den efterfølgende eksterne myndighedsinspektion forløb uden bemærkninger til it-arkitekturen.
+Teknologier: SAP S/4HANA, SAP Basis, ABAP.
+
+Applikationsarkitekt, Forskningsbaseret lægemiddelvirksomhed (pharma)
+Periode: januar 2017 til december 2017 (1 år)
+Baggrund: Virksomheden ønskede at stramme op på kvaliteten og vedligeholdelsen af sine eksisterende ERP-tilpasninger forud for en kommende platformsstrategi og flere planlagte produktlanceringer.
+Opgaver og arkitekturarbejde:
+- Kortlagde den eksisterende portefølje af kundespecifikke moduler og designede en struktureret opdeling af forretningslogik og datatilgang i ABAP.
+- Fastlagde fælles designmønstre, navngivningsregler og krav til teknisk dokumentation for hele udviklingsområdet i ABAP.
+- Tegnede løsningen for ensartede grænseflader mellem ERP-kernen og interne planlægnings- og kvalitetsværktøjer.
+- Gennemførte designgennemgange med interne og eksterne udviklere for at højne kvaliteten før test og validering.
+Resultater: Fejlraten ved kvartalsvise ændringspakker faldt mærkbart, og virksomheden fik et samlet arkitekturoverblik som grundlag for sin videre platformsmodernisering.
+Teknologier: ABAP.
+
+4. UDDANNELSE OG CERTIFICERINGER
+
+Uddannelse:
+- Cand.scient. i datalogi, dansk universitet, afsluttet 2014.
+- Bachelor i datalogi, dansk universitet, afsluttet 2012.
+
+Metodecertificeringer og kurser:
+- TOGAF Certified Enterprise Architect, 2020.
+- SAFe Architect, 2022.
+- ITIL Foundation, 2018.
+- PRINCE2 Foundation, 2019.
+- Scrum Master grundkursus, 2018.
+- Efteruddannelse i validering af computerbaserede systemer i lægemiddelindustrien, 2019 og 2023.
+
+5. SPROG OG ØVRIGE OPLYSNINGER
+
+- Dansk: Modersmål (flydende i skrift og tale).
+- Engelsk: Koncern- og forhandlingsniveau i skrift og tale, 10 års erfaring fra internationale projekter.
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).
+- Tilgængelighed: Testkonsulent 117 er aktiv på markedet og står til rådighed for nye arkitektopgaver i pharmabranchen.

@@ -1,21 +1,95 @@
-Testkonsulent 050
-Mail: konsulent050@example.com
+# CV: Testkonsulent 050
+
+**It-projektleder, bank- og finanssektoren**
+E-mail: konsulent050@example.com
 Telefon: +45 00 00 00 50
 Adresse: Testvej 50, 0000 Testby
+Status: Pt. mellem opgaver (seneste opgave afsluttet sommeren 2026)
 
-Fakta og nøgletal
-* Rolle: IT-projektleder med fire års erfaring (2022 til 2026)
-* Branche: Banksektoren
-* Status: P.t. inaktiv i forhold til nye opgaver
-* Sprog: Dansk og engelsk
-* Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+---
 
-Erfaringsgennemgang
-Testkonsulent 050 har gennem fire år fra 2022 til 2026 ledet tekniske infrastruktur- og moderniseringsprojekter i banksektoren. Rollen har udelukkende omfattet projektledelse, budgetstyring, risikohåndtering og koordinering mellem forretning, compliance og tekniske leveranceteams.
+## Profil
 
-I alle fire år har Testkonsulent 050 styret projekter, hvor bankens systemer blev flyttet til og driftet på AWS, samt ledet leveranceforløb med containerorkestrering i Kubernetes. Her bestod ansvaret i at planlægge tidsplaner, følge op på milepæle, koordinere leverandører og rapportere fremdrift til styregruppen.
+Jeg er it-projektleder med fire års erfaring i banksektoren, hvor jeg har ledt tekniske platformsmigreringer, infrastrukturprogrammer og leveranceprojekter fra 2022 til sommeren 2026. Min styrke ligger i at skabe fremdrift og klar ansvarsfordeling mellem forretning, risikofunktioner, interne driftsteams og eksterne leverandører i en branche med høje krav til dokumentation, revision og stabil drift.
 
-Gennem tre år, fra 2023 til 2026, havde vedkommende desuden projektansvar for standardiseringsinitiativer omkring Docker i bankens udviklingsafdelinger, hvor fokus var på tværgående koordinering, forankring i driftsorganisationen og godkendelsesprocesser.
+I hverdagen arbejder jeg struktureret med tidsplaner, risikologge, økonomi og afhængigheder, men uden at drukne teams i overflødigt papirarbejde. Jeg stiller spørgsmål, når antagelser ikke hænger sammen, og jeg eskalerer tidligt med konkrete løsningsforslag, når en leverance er truet. Testkonsulent 050 er vant til at stå på mål for både budget og milepæle i styregrupper, samtidig med at jeg beskytter udviklings- og driftsteams mod støj i de mest intense overgangsweekender.
 
-Metoder og baggrund
-Certificeret i PRINCE2 og Scrum samt kurser i finansiel projektstyring og ITIL. Vant til at lede internationale projektdeltagere på både dansk og engelsk.
+## Udvalgte nøglekompetencer
+
+* It-projektledelse i bank- og finanssektoren: 4 år (2022 til 2026)
+* Ledelse af platform- og migreringsprojekter på AWS: 4 år
+* Styring af containerbaserede driftsplatforme med Kubernetes: 4 år
+* Projektledelse af applikationspakning og udrulningsforløb med Docker: 3 år
+* Budgetansvar, leverandørstyring, risikohåndtering og styregrupperapportering
+
+---
+
+## Projekt- og leverancehistorik
+
+### Teknisk it-projektleder, større dansk detailbank
+Periode: Foråret 2025 til sommeren 2026
+Branche: Bank
+
+Banken ønskede at flytte en række kundevendte selvbetjenings- og rådgiverapplikationer fra ældre interne servermiljøer til en mere fleksibel driftsplatform med kortere frigivelsestider og tydeligere omkostningsstyring.
+* Ledte et tværfagligt projekt med femten deltagere fordelt på to tekniske teams, driftsansvarlige og forretningsrepræsentanter.
+* Havde budgetansvar for projektet og fulgte månedligt op på timeforbrug, licensomkostninger og løbende driftsudgifter i AWS.
+* Styrede flytteplanen for over tyve applikationer, som blev pakket i Docker og sat i drift på bankens platform i Kubernetes.
+* Koordinerede godkendelser med bankens interne risiko- og revisionsfunktioner, så samtlige driftskrav og tilbagefaldsplaner var testet før overgang.
+* Afholdt ugentlige statusmøder med leverandører og præsenterede beslutningsoplæg for styregruppen ved hver faseovergang.
+
+Resultat: Samtlige prioriterede applikationer blev overført inden for det aftalte budget og med færre driftsforstyrrelser end forventet ved overdragelsen til den faste driftsorganisation.
+Teknologisk ramme: AWS, Kubernetes, Docker.
+
+### Projektleder for platformsmigrering, nordisk erhvervs- og investeringsbank
+Periode: 2024 til foråret 2025
+Branche: Bank
+
+Banken havde besluttet at samle sine nordiske udviklings- og testmiljøer på én fælles skymodel for at reducere ventetiden på nye miljøer og ensarte driften på tværs af lande.
+* Var ansvarlig for planlægning, risikostyring og løbende opfølgning på tværs af infrastruktur- og applikationsteams i både Danmark og nabolandene.
+* Styrede indfasningen af nye arbejdsgange og driftsstandarder på AWS samt opbygningen af fælles driftsmiljøer i Kubernetes.
+* Koordinerede samarbejdet mellem applikationsejere og platformsteamet om pakning og standardisering af leverancer i Docker.
+* Håndterede leverandørkontrakter, milepælsgodkendelser og månedlig prognose for projektets samlede økonomi.
+* Sikrede gennemførelse af beredskabs- og gendannelsesøvelser i samarbejde med bankens driftsledelse før ibrugtagning.
+
+Resultat: Ventetiden på oprettelse af nye testmiljøer blev reduceret fra flere uger til få dage, og projektet blev afsluttet til tiden med fuld overdragelse til intern drift.
+Teknologisk ramme: AWS, Kubernetes, Docker.
+
+### Projektleder, landsdækkende pengeinstitut og realkreditkoncern
+Periode: Foråret 2023 til foråret 2024
+Branche: Bank
+
+Koncernen gennemførte et moderniseringsforløb for sine interne støttesystemer til kreditbehandling og risikorapportering med målet om højere stabilitet ved kvartals- og årsafslutninger.
+* Ledte projektets daglige fremdrift og koordinerede opgaver mellem interne arkitekter, driftsspecialister og forretningsansvarlige.
+* Var ansvarlig for koordinering af overgangen til standardiserede leverancepakker i Docker samt driftssætning i Kubernetes på AWS.
+* Styrede projektets risikolog, afhængigheder til øvrige bankprojekter og tidsplaner for fælles afprøvningsvinduer.
+* Havde ansvar for løbende interessentkommunikation og forberedte månedlige styregruppemøder med klart overblik over status, afvigelser og handleplaner.
+
+Resultat: De moderniserede støttesystemer kom stabilt igennem årsafslutningen uden planlagte nødstop, og koncernen fik et ensartet sæt driftsprocedurer for kommende migreringer.
+Teknologisk ramme: AWS, Kubernetes, Docker.
+
+### It-projektleder, regional sparekasse og lokalbank
+Periode: Sommeren 2022 til foråret 2023
+Branche: Bank
+
+Sparekassen indledte sin første strukturerede overgang til moderne infrastruktur for udvalgte interne administrations- og rapporteringssystemer og havde brug for en projektleder til at holde samling på forundersøgelse, leverandørvalg og første pilotleverance.
+* Ledte forundersøgelsen, udarbejdede projektplan og fastlagde realistiske milepæle sammen med sparekassens it-chef.
+* Koordinerede samarbejdet mellem interne it-medarbejdere og eksterne specialister under opsætningen af det første miljø i AWS og driftsplatformen i Kubernetes.
+* Havde budgetansvar for pilotfasen og sikrede løbende gennemsigtighed omkring forbrug og ændringsønsker.
+* Styrede krav til dokumentation, uddannelse af driftspersonale og godkendelse før piloten blev sat i almindelig drift.
+
+Resultat: Pilotforløbet blev gennemført inden for tids- og budgetrammen og dannede beslutningsgrundlag for sparekassens videre moderniseringsplan.
+Teknologisk ramme: AWS, Kubernetes.
+
+---
+
+## Uddannelse, certificeringer og baggrund
+
+* Cand.merc. i projektledelse og forretningsudvikling, dansk handelshøjskole, afsluttet 2022
+* PRINCE2 Practitioner certificering
+* SAFe Agilist og Certified Scrum Master
+* ITIL 4 Foundation kursus i it-driftsstyring
+
+## Sprog og sikkerhedsgodkendelse
+
+* Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale, vant til styregrupper og leverandørsamarbejde på engelsk).
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt. Testkonsulent 050 har ingen aktiv sikkerhedsgodkendelse.

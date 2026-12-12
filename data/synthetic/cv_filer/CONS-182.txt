@@ -1,10 +1,107 @@
-Testkonsulent 182
-konsulent182@example.com | +45 00 00 01 82 | Testvej 182, 0000 Testby
+# CURRICULUM VITAE
 
-Testkonsulent 182 har arbejdet som it-sikkerhedsspecialist i den offentlige sektor i femten år, fra 2011 til 2026. Gennem hele perioden har hovedopgaven været at designe sammenhængende sikkerhedsløsninger for styrelser, kommuner og tværoffentlige myndigheder, hvor krav til driftssikkerhed, sporbarhed og lovgivning fylder i hverdagen. Konsulenten er sikkerhedsgodkendt og vant til opgaver med fortroligt materiale og klare adgangsgrænser.
+**Testkonsulent 182**
+Senior it-sikkerhedsspecialist og sikkerhedsarkitekt
+E-mail: konsulent182@example.com | Telefon: +45 00 00 01 82 | Adresse: Testvej 182, 0000 Testby
+Status: Aktiv freelancekonsulent | Sprog: Dansk | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Allerede siden 2011 har Testkonsulent 182 været arkitekt for overvågningsopsætninger baseret på SIEM. Opgaven har omfattet hele femten års erfaring med at tegne logarkitektur, fastlægge regler for hændelseshåndtering og tilpasse overvågningen til offentlige driftsmiljøer. Parallelt hermed har konsulenten i femten år, ligeledes fra 2011 til 2026, designet ledelsessystemer for informationssikkerhed efter ISO 27001. Arbejdet har bestået i at udarbejde politikker, risikostyringsmodeller og kontrolrammer, som både ledelse og teknikere kan arbejde efter i praksis.
+---
 
-Fra 2014 til 2026, svarende til tolv års specialiseret erfaring, har fokus også omfattet NIS2. Her har konsulenten fastlagt kravbilleder, tegnet governance-modeller og forberedt offentlige organisationer på tilsyn, hændelsesrapportering og leverandørstyring. Arbejdsformen har konsekvent været rådgivende og designorienteret i tæt samspil med informationssikkerhedschefer, jurister og it-drift, uden selv at sidde med daglig programmering.
+## Profil og arbejdsform
 
-Fagligheden understøttes af kurser i ITIL, PRINCE2 og risikostyring i offentlige programmer samt en kandidatgrad i samfundsvidenskab og it-styring. Testkonsulent 182 taler og skriver dansk som arbejdssprog ved alle opdrag og indgår typisk i tværfaglige arbejdsgrupper, hvor tekniske sikkerhedskrav skal omsættes til beslutningsgrundlag for direktion og udvalg. Aktiv sikkerhedsgodkendelse foreligger.
+Testkonsulent 182 har femten års sammenhængende erfaring som it-sikkerhedsspecialist i den offentlige sektor fra slutningen af 2011 til december 2026. Arbejdet har gennem hele karrieren været centreret om at designe, fastlægge og forankre sammenhængende sikkerhedsløsninger, styringsmodeller og overvågningsarkitekturer hos statslige styrelser, ministerier, kommuner og regionale organisationer. De bærende fagområder er SIEM (femten år), ISO 27001 (femten år) og NIS2 (tolv år).
+
+Kendetegnende for Testkonsulent 182 er evnen til at omsætte komplekse regulatoriske krav og trusselsbilleder til praktiske, målbare designbeslutninger, som både topledelse, juridisk afdeling og tekniske driftsteams kan handle på. I stedet for at aflevere lange teoretiske rapporter fokuserer konsulenten på tydelige ansvarsgrænser, realistiske implementeringsplaner og sporbar dokumentation, der holder til både intern revision og statslige tilsyn.
+
+I samarbejdet med projektgrupper og styregrupper optræder konsulenten roligt, struktureret og direkte. Når offentlige organisationer står under tidspres op mod revisionsfrister, nye myndighedskrav eller skærpede hændelsesforløb, bidrager konsulenten med overblik over prioriteringer, klare risikovurderinger og velgennemtænkte målarkitekturer. Alt arbejde foregår på dansk med stærk skriftlig formidling til både beslutningstagere og tekniske specialister. Konsulenten besidder gyldig sikkerhedsgodkendelse og er vant til at arbejde med fortrolige og samfundskritiske miljøer.
+
+---
+
+## Erfaringshistorik i den offentlige sektor
+
+### Statslig styrelse inden for samfundskritisk forvaltning
+**Periode:** Siden foråret 2024 (marts 2024 til december 2026)
+**Rolle:** Ledende it-sikkerhedsspecialist og sikkerhedsarkitekt
+
+Styrelsen skulle løfte sit samlede modenhedsniveau inden for cybersikkerhed, styrke den centrale hændelsesovervågning og sikre dokumenteret efterlevelse af skærpede myndighedskrav på tværs af flere kritiske fagsystemer og eksterne driftsleverandører.
+
+Som hovedarkitekt på sikkerhedsområdet designede konsulenten målarkitekturen for styrelsens nye SIEM-opsætning, herunder krav til logkilder, korrelationsregler, opbevaringstider og eskalationsveje til beredskabet. Konsulenten fastlagde derudover styrelsens samlede styringsmodel og kontrolramme for NIS2 og koblede kravene direkte sammen med det eksisterende ledelsessystem for informationssikkerhed efter ISO 27001, så dobbeltarbejde mellem revisioner blev undgået. I hverdagen tegnede konsulenten risikostyringsprocesser for kritiske leverandører, udarbejdede beslutningsoplæg til direktionen og gennemførte designgennemgange med driftsteamet forud for nye systemlanceringer.
+
+Ved udgangen af 2026 står styrelsen med en godkendt målarkitektur, opdateret ISO 27001-dokumentation, fuld sporbarhed til NIS2-kravene og en velfungerende SIEM-overvågning, som er overdraget til den faste sikkerhedsorganisation.
+*Anvendte fagområder og teknologier:* SIEM, NIS2, ISO 27001.
+
+### Fælleskommunalt it-fællesskab
+**Periode:** Efteråret 2021 til februar 2024
+**Rolle:** Senior it-sikkerhedsspecialist
+
+Et it-fællesskab på tværs af flere danske kommuner ønskede at samle overvågning, risikostyring og sikkerhedskontroller i en fælles ramme, så de tilknyttede kommuner opnåede et ensartet og revisionsklart sikkerhedsniveau uden at belaste de lokale afdelinger unødigt.
+
+Konsulenten var arkitekt for den fælles SIEM-løsning på tværs af medlemskommunerne og fastlagde logningsstandarder, alarmeringskriterier og snitflader til det fælles hændelseshåndteringsteam. Sideløbende designede konsulenten en fælles skabelon og kontrolstruktur baseret på ISO 27001, som blev tilpasset både kommunernes centrale drift og de enkelte forvaltningers særlige risikoprofiler. Derudover udarbejdede konsulenten en sammenhængende plan og arkitektur for efterlevelse af NIS2 på tværs af kommunernes kritiske forsynings- og borgerrettede opgaver. Konsulenten faciliterede faglige arbejdsgrupper med lokale it-chefer og revisionsansvarlige for at sikre ejerskab i hele organisationen.
+
+Resultatet blev en gennemført fælles sikkerhedsarkitektur, væsentligt færre revisionsbemærkninger i de årlige sikkerhedseftersyn og en klar arbejdsdeling mellem fællesskabet og hver enkelt kommune.
+*Anvendte fagområder og teknologier:* SIEM, NIS2, ISO 27001.
+
+### Regional it-organisation og offentlig driftscentral
+**Periode:** 2019 til efteråret 2021
+**Rolle:** Sikkerhedsarkitekt og informationssikkerhedsspecialist
+
+Organisationen drev centrale fagsystemer og netværk for en stor offentlig sektor og stod over for en gennemgribende omlægning af både overvågning og ledelsessystem for informationssikkerhed efter en større organisationsændring.
+
+Testkonsulent 182 designede den overordnede arkitektur for central logindsamling og SIEM-overvågning med fokus på tidlig opdagelse af uautoriserede ændringer og unormal trafik i kritiske driftsmiljøer. Konsulenten fastlagde endvidere et opdateret ledelsessystem efter ISO 27001 med nye politikker, årshjul, leverandørkrav og målepunkter til ledelsesrapportering. Som en central del af opgaven tegnede konsulenten desuden de tekniske og organisatoriske sikkerhedsrammer for NIS2-arbejdet, herunder krav til hændelsesrapportering, forretningskontinuitet og ledelsesansvar. Arbejdet omfattede løbende sparring med interne driftsarkitekter samt gennemførelse af beredskabsøvelser baseret på realistiske hændelsesscenarier.
+
+Organisationen opnåede en markant stærkere overvågningsdækning, bestod den efterfølgende ISO 27001-gennemgang uden væsentlige afvigelser og overtog komplette design- og driftsbeskrivelser ved projektets afslutning.
+*Anvendte fagområder og teknologier:* SIEM, NIS2, ISO 27001.
+
+### Ministerielt departement og underliggende offentlige enheder
+**Periode:** 2017 til 2019
+**Rolle:** It-sikkerhedsspecialist
+
+Departementet ønskede at harmonisere sikkerhedsstyringen på tværs af flere underliggende styrelser og sikre ensartede standarder for risikovurdering, overvågning og beredskab i hele koncernen.
+
+Konsulenten designede en fælles referencearkitektur for SIEM-overvågning på koncernniveau, så de enkelte styrelser kunne tilslutte deres kritiske systemer efter samme klassifikationsmodel og prioritering. Derudover fastlagde konsulenten fælles metodekrav til risikovurderinger og kontrolopfølgning i overensstemmelse med ISO 27001, samt tegnede de overordnede styringsprincipper til understøttelse af NIS2-relaterede krav i koncernens samfundskritiske enheder. I hverdagen udarbejdede konsulenten arkitekturbeslutninger, gennemgik udbudsmateriale for nye it-anskaffelser med henblik på sikkerhedskrav og rådgav styrelsesledelser om prioritering af sikkerhedsinvesteringer.
+
+Ved overdragelsen forelå et fælles sikkerhedsrammeværk, der blev vedtaget i koncernens sikkerhedsudvalg og dannede grundlag for de efterfølgende års fælles sikkerhedsprojekter.
+*Anvendte fagområder og teknologier:* SIEM, NIS2, ISO 27001.
+
+### Offentlig tilsyns- og kontrolmyndighed
+**Periode:** I tre år fra slutningen af 2014 til slutningen af 2017
+**Rolle:** Specialist i informationssikkerhed
+
+Myndigheden håndterede store mængder følsomme borger- og virksomhedsdata og havde behov for at opbygge en struktureret sikkerhedsorganisation med dokumenteret kontrol og systematisk overvågning af kritiske systemer.
+
+Konsulenten var arkitekt for designet af myndighedens første samlede SIEM-platform, hvor logningskrav, brugsscenarier og reaktionsprocedurer blev fastlagt fra bunden. Samtidig designede konsulenten hele kontrol- og dokumentationsstrukturen efter ISO 27001, herunder klassifikation af informationsaktiver, årlige risikovurderinger og leverandørkontrol. Fra projektets start indarbejdede konsulenten desuden strukturer og kravrammer rettet mod NIS2, så beredskabsplaner, hændelsesklassifikation og ledelsesforankring fra begyndelsen matchede de højeste offentlige standarder. Konsulenten stod også for interne workshops, hvor systemejere lærte at anvende den nye risikomodel i praksis.
+
+Myndigheden gik fra spredte og manuelle sikkerhedsrutiner til et sammenhængende og sporbart sikkerhedsniveau med faste rutiner for både forebyggelse og overvågning.
+*Anvendte fagområder og teknologier:* SIEM, NIS2, ISO 27001.
+
+### Større dansk kommune, central it-afdeling
+**Periode:** 2013 til efteråret 2014
+**Rolle:** It-sikkerhedsspecialist
+
+Kommunens centrale it-afdeling skulle styrke den tekniske sikkerhedsovervågning og skabe en samlet ramme for informationssikkerhed efter en større konsolidering af lokale it-miljøer.
+
+Konsulenten designede kommunens lognings- og SIEM-struktur for de mest kritiske administrative systemer og fastlagde kriterier for alarmprioritering og opfølgning i driftsafdelingen. Derudover udarbejdede og designede konsulenten kommunens grundlæggende politikker, retningslinjer og risikostyringsproces med udgangspunkt i ISO 27001. Arbejdet indebar tæt dialog med forvaltningsdirektører, systemejere og eksterne revisorer for at sikre en praktisk balance mellem sikkerhed og borgerbetjening.
+
+Løsningen gav kommunen et tydeligt risikobillede og et solidt fundament for de efterfølgende års årlige sikkerhedsrevisioner.
+*Anvendte fagområder og teknologier:* SIEM, ISO 27001.
+
+### Selvejende offentlig uddannelses- og forskningsinstitution
+**Periode:** Slutningen af 2011 til begyndelsen af 2013
+**Rolle:** It-sikkerhedsspecialist (fastansat)
+
+Institutionen havde behov for at etablere en mere systematisk tilgang til hændelsesovervågning og ledelsesmæssig forankring af informationssikkerhed på tværs af administration og fagmiljøer.
+
+Konsulenten designede de første centrale overvågningsregler og logningsprincipper i institutionens SIEM-miljø og fastlagde procedurer for registrering og opfølgning på sikkerhedshændelser. Parallelt tegnede konsulenten de indledende rammer for et ledelsessystem efter ISO 27001, herunder katalog over kritiske systemer, adgangsprincipper og beredskabsinstrukser. Konsulenten bistod ledelsen med den første samlede risikovurdering og forankrede sikkerhedskrav i nye it-projekter.
+
+Arbejdet lagde grundstenen til institutionens faste sikkerhedsfunktion og medførte markant hurtigere opdagelse og håndtering af drifts- og sikkerhedsafvigelser.
+*Anvendte fagområder og teknologier:* SIEM, ISO 27001.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Uddannelse:** Cand.merc.(it.) fra dansk universitet, afsluttet 2011
+* **Metodecertificeringer:** TOGAF-certificeret virksomheds- og it-arkitekt (2020), PRINCE2 Practitioner (2018), ITIL 4 Foundation (2019), Scrum Master-grundkursus (2016)
+* **Efteruddannelse:** Løbende danske fagkurser i offentlig forvaltning, risikostyring, kriseberedskab og it-revision
+* **Sprog:** Dansk (modersmål, stærk skriftlig og mundtlig formidling)
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse

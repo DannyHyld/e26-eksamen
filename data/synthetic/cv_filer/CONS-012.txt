@@ -1,16 +1,76 @@
 Testkonsulent 012
-Testvej 12, 0000 Testby | +45 00 00 00 12 | konsulent012@example.com
+Senior it-arkitekt med speciale i offentlige kernesystemer
+Mail: konsulent012@example.com
+Telefon: +45 00 00 00 12
+Adresse: Testvej 12, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål)
 
-Tidlige år som it-arkitekt
-Testkonsulent 012 har arbejdet som it-arkitekt i den offentlige sektor i femten år fra 2011 til 2026. De første to år gik med at fastlægge overordnede principper for systemlandskaber, datadeling og governance i samarbejde med offentlige styrelser og eksterne leverandører med TOGAF som fælles ramme.
+PROFIL OG ARBEJDSTILGANG
 
-Konsolidering og større løsninger
-Fra 2013 til 2026, gennem tretten år, var Testkonsulent 012 arkitekt for store offentlige løsninger, hvor konsulenten designede både teknisk platform og applikationslag. I hele denne trettenårige periode tegnede konsulenten løsningen for driftsarkitektur og opgraderingsveje i SAP Basis, fastlagde brugerfladearkitektur og designprincipper i Fiori og designede tilpasningsstrategier og udvidelsesmodeller for ABAP.
+Testkonsulent 012 er en erfaren it-arkitekt med 15 års sammenhængende arkitekterfaring udelukkende inden for den offentlige sektor, heraf 13 år med specialisering i arkitektur og løsningsdesign baseret på SAP Basis, Fiori og ABAP. Gennem femten år i statslige styrelser, ministerområder, regioner og kommunale fællesskaber har arbejdet konsekvent handlet om at tegne robuste, vedligeholdelsesvenlige og lovmedholdelige løsninger til økonomi, ressourcestyring, indkøb og borgervendt forvaltning.
 
-Seneste år og styringssamarbejde
-I de seneste år har fokus især været på forenkling af komplekse offentlige landskaber, arkitekturgennemgange før udbud og tæt sparring med både forretningsledelse og udviklingsteams under SAFe og PRINCE2. Konsulenten har løbende opdateret sin viden gennem kurser i TOGAF, offentlig it-styring og arkitekturdokumentation.
+I hverdagen kombinerer Testkonsulent 012 dyb teknisk indsigt i driftsplatformen med evnen til at oversætte komplekse forretningsbehov til klare arkitekturbeslutninger. Når forretningsledere, sagsbehandlere, driftsfolk og udviklingsteams sidder rundt om samme bord, skaber arkitekten fælles sprog og tydelige afgrænsninger, så vigtige valg omkring snitflader, autorisationsmodeller, opgraderingsveje og brugeroplevelse bliver truffet på et oplyst grundlag. Under pressede udbuds- og transformationsforløb bidrager konsulenten med ro, beslutningsdygtighed og skarpe arkitekturdokumenter, der kan modstå både faglig gennemgang og teknisk granskning. Alle beslutninger dokumenteres kort og præcist, så overdragelsen til myndighedens interne arkitekter og forvaltningsorganisation bliver gnidningsfri.
 
-Fakta
-Uddannelse: Cand.polyt. i it og ledelse.
-Sprog: Dansk, flydende i skrift og tale.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+ERFARINGSHISTORIK
+
+Løsningsarkitekt for statsligt ministerområde (offentlig sektor)
+Siden foråret 2025 til december 2026
+
+Ministerområdet stod over for en samlet konsolidering af sine økonomiske og administrative systemer på tværs af flere underliggende styrelser med forskellig modenhed og driftsopsætning. Målet var en fælles målarkitektur, der både kunne understøtte ensartede arbejdsgange og opfylde skærpede krav til driftssikkerhed, sporbarhed og fremtidige opgraderinger.
+
+I denne opgave var konsulenten hovedansvarlig for at tegne den samlede tekniske og applikationsmæssige arkitektur. Konsulenten designede systemlandskabet og driftsopsætningen i SAP Basis med tydelig adskillelse mellem udviklings-, test- og produktionsspor samt fastlagde principper for transportstyring og opgraderingsvinduer. Samtidig fastlagde konsulenten arkitekturen for nye brugerflader i Fiori til både økonomimedarbejdere og decentrale godkendere, så komplekse sagsgange blev forenklet uden at gå på kompromis med kontrolkrav. Derudover fastlagde konsulenten designprincipper og retningslinjer for kundespecifikke udvidelser i ABAP, så mængden af skræddersyet kode blev holdt nede, og standardfunktionalitet blev prioriteret. Arkitekten faciliterede løbende arkitekturråd, udarbejdede beslutningsoplæg til programledelsen og gennemgik leverandørens tekniske løsningsbeskrivelser kritisk. Arbejdet resulterede i en godkendt målarkitektur og en faseopdelt indføringsplan, som styrelserne nu eksekverer efter, og hele arkitekturpakken er overdraget til den faste koncernarkitekturfunktion. Anvendte teknologier: SAP Basis, Fiori, ABAP.
+
+Enterprise- og løsningsarkitekt i regional hospitals- og sundhedsforvaltning (offentlig sektor)
+Fra foråret 2023 til foråret 2025
+
+En større regional forvaltning skulle modernisere sine administrative løsninger til indkøb, lagerstyring og intern afregning på tværs af hospitaler og fælles centre. De eksisterende skærmbilleder var tunge at anvende i en travl hverdag, og driften oplevede lange opdateringsforløb ved årlige lovændringer.
+
+Konsulenten var arkitekt for det nye sammenhængende løsningsdesign og fastlagde de tekniske rammer for hele programmet. Der blev udarbejdet en ny landskabs- og driftsarkitektur i SAP Basis, som sikrede bedre kapacitetsplanlægning, højere oppetid og en mere forudsigelig opdateringscyklus. Til slutbrugerne designede arkitekten en rollebaseret brugerfladearkitektur i Fiori, hvor indkøbere, afdelingsledere og regnskabsfolk kun blev præsenteret for de funktioner og godkendelsesflows, deres rolle krævede. For de tilbageværende specialbehov og integrationer til regionale fagsystemer tegnede konsulenten en ren og modulær udvidelsesarkitektur i ABAP med klare snitfladekontrakter og entydig fejlhåndtering. Arkitekten styrede desuden de tekniske afklaringer mellem regionens interne it-afdeling og eksterne leverandører, så løsningsdesignet hele tiden forblev i overensstemmelse med regionens sikkerheds- og dokumentationskrav. Resultatet var en markant forenkling af systemlandskabet, høj brugertilfredshed ved pilotafprøvningen og en gennemarbejdet arkitekturmanual, som det regionale drifts- og forvaltningsteam overtog ved afslutningen. Anvendte teknologier: SAP Basis, Fiori, ABAP.
+
+Teknisk arkitekt hos statslig transport- og infrastrukturstyrelse (offentlig sektor)
+I to år fra 2021 til 2023
+
+Styrelsen forvaltede store flerårige anlægsprojekter og havde behov for en mere gennemsigtig og skalerbar arkitektur til projektøkonomi, anlægsregnskab og leverandørafregning. Eksisterende tilpasninger var vokset ukontrolleret over flere år, hvilket gjorde både drift og fejlfinding dyr.
+
+Testkonsulent 012 blev tilknyttet som teknisk arkitekt med mandat til at stramme arkitekturstyringen op og designe et fremtidssikret løsningsfundament. Konsulenten gennemførte en fuld arkitekturgennemgang af driftsplatformen i SAP Basis og designede en ny struktur for systemkopier, autorisationsroller og overvågning af kritiske baggrundskørsler. På applikationssiden tegnede arkitekten en konsolideret løsning for projektledernes tids- og budgetopfølgning i Fiori, hvilket fjernede en række manuelle mellemregninger i lokale regneark. Samtidig fastlagde konsulenten en stram kodestandard og arkitekturramme for udvidelser i ABAP og udpegede hvilke ældre tilpasninger, der skulle udfases til fordel for standardfunktionalitet. Gennem tæt dialog med både projektøkonomer og udviklingsteams blev den nye arkitektur forankret i daglig praksis. Ved overdragelsen var over en tredjedel af de forældede specialtilpasninger nedlagt, driftsstabiliteten var løftet, og styrelsen stod med en klar køreplan for de næste års vedligeholdelse. Anvendte teknologier: SAP Basis, Fiori, ABAP.
+
+Løsningsarkitekt i landsdækkende offentlig uddannelsesforvaltning (offentlig sektor)
+Fra 2019 til 2021
+
+Uddannelsesforvaltningen gennemførte et større sammenlægningsprojekt, hvor flere selvstændige institutioners økonomi- og personalesystemer skulle samles på en fælles platform for at opnå ensartet rapportering og lavere driftsomkostninger.
+
+I rollen som løsningsarkitekt tegnede konsulenten målbilledet for den fælles platform og fastlagde sammenhængen mellem koncernfælles kerneprocesser og lokale institutionsbehov. Konsulenten designede den tekniske landskabsmodel i SAP Basis, herunder klientstrategi, dataadskillelse og backupprincipper for de sammenlagte miljøer. For de mange administrative medarbejdere på uddannelsesstederne designede arkitekten et overskueligt indgangspunkt og selvbetjeningsdesign i Fiori, der mindskede behovet for omfattende brugertræning ved skiftet. Til datamigrering og specialintegrationer mod statslige løn- og bevillingsregistre fastlagde konsulenten arkitekturen for overførsels- og valideringskomponenter i ABAP. Konsulenten fungerede desuden som fast sparringspartner for programmets styregruppe på tekniske risici og afhængigheder. Projektet blev gennemført efter planen med samtlige institutioner samlet på den nye arkitektur, og løsningsbeskrivelserne blev overdraget til den fælles driftsorganisation. Anvendte teknologier: SAP Basis, Fiori, ABAP.
+
+Applikationsarkitekt for offentlig skatte- og inddrivelsesmyndighed (offentlig sektor)
+I tre år fra 2016 til 2019
+
+Myndigheden skulle styrke sporbarheden og driftssikkerheden i sine kerneprocesser for opkrævning, modregning og regnskabsaflæggelse som følge af skærpede revisionskrav og stigende sagsmængder.
+
+Konsulenten havde arkitekturansvaret for en række centrale forretningsmoduler og fastlagde de tekniske designprincipper på tværs af flere leveranceteams. Arkitekten designede forbedringer i drifts- og arkiveringsarkitekturen i SAP Basis for at håndtere voksende datamængder uden at forringe svartiderne ved spidsbelastning. Samtidig tegnede konsulenten en ny brugergrænsefladearkitektur i Fiori til sagsbehandlernes overblik over inddrivelsessager og restancer, hvor brugervenlighed og klar visning af sagsstatus var i centrum. På kerneniveau fastlagde arkitekten strukturen for centrale forretningsudvidelser og myndighedssnitflader i ABAP samt gennemførte arkitekturreview af samtlige større ændringsforslag før udviklingsstart. Indsatsen skabte langt bedre gennemsigtighed i de tekniske afhængigheder, færre fejl ved produktionssætning og en solid dokumentationspakke, der gjorde det let for interne arkitekter at drive platformen videre. Anvendte teknologier: SAP Basis, Fiori, ABAP.
+
+It-arkitekt i kommunalt administrationsfællesskab (offentlig sektor)
+Fra 2013 til 2016
+
+Et samarbejde mellem flere større kommuner etablerede en fælles administrativ systemplatform til økonomi, indkøb og fakturahåndtering. Opgaven krævede en arkitekt, der kunne forene forskellige kommunale arbejdsgange i et samlet og bæredygtigt design.
+
+Konsulenten var med fra de indledende designfaser og fastlagde grundarkitekturen for den fælles løsning. Her designede arkitekten den tekniske driftsstruktur og systemopsætning i SAP Basis, så de enkelte kommuners data blev holdt strengt adskilt i et fælles driftsmiljø. Til fakturagodkendelse og budgetopfølgning tegnede konsulenten en tidlig, enkel brugerfladearkitektur i Fiori, som gav ledere og sagsbehandlere hurtigere adgang til godkendelsesopgaver. Endvidere designede arkitekten rammerne for tilretninger og snitflader i ABAP til de kommunale fagsystemer og udarbejdede tekniske kravspecifikationer til de udførende udviklere. Platformen kom stabilt i drift i samtlige deltagende kommuner og lagde et holdbart arkitekturmæssigt fundament for senere udvidelser. Anvendte teknologier: SAP Basis, Fiori, ABAP.
+
+It-arkitekt i statslig forvaltningsstyrelse (offentlig sektor)
+Fra 2011 til 2013
+
+Fastansættelse som it-arkitekt i en statslig styrelses interne arkitektur- og udviklingsenhed. Styrelsen gennemførte en omfattende kortlægning og forenkling af sit administrative systemlandskab for at nedbringe kompleksitet og skabe bedre sammenhæng mellem sagsbehandling, økonomi og ledelsesinformation.
+
+Konsulenten designede forretnings- og applikationsarkitektur for flere centrale forvaltningsområder, fastlagde snitfladestandarder mellem interne fagsystemer og udarbejdede tekniske beslutningsoplæg til it-ledelsen. Arkitekten deltog desuden i udarbejdelse af udbudsmateriale og vurdering af leverandørløsninger ud fra krav til sikkerhed, skalerbarhed og samlede ejeromkostninger. Perioden dannede det metodiske fundament for konsulentens videre virke som specialiseret arkitekt i den offentlige sektor.
+
+UDDANNELSE, METODECERTIFICERINGER OG RAMMEVILKÅR
+
+* Cand.merc.(dat.), dansk handelshøjskole, afsluttet 2011
+* TOGAF 9 Certified, struktureret enterprise- og løsningsarkitektur
+* PRINCE2 Practitioner, projektstyring i komplekse offentlige programmer
+* ITIL Foundation, it-driftsledelse og ændringsstyring
+* SAFe for Architects, arkitekturarbejde i store agile organisationer
+
+Sprog: Dansk på modersmålsniveau i skrift og tale.
+Sikkerhedsgodkendelse: Konsulenten har gyldig sikkerhedsgodkendelse til arbejde med fortrolige og samfundskritiske offentlige systemer.

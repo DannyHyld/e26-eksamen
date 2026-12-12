@@ -1,18 +1,111 @@
-Testkonsulent 053
+CURRICULUM VITAE: Testkonsulent 053
+Ledende data- og løsningsarkitekt i den offentlige sektor
 Mail: konsulent053@example.com
 Telefon: +45 00 00 00 53
 Adresse: Testvej 53, 0000 Testby
+Status: Aktiv konsulent (opdateret 11. december 2026)
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Kompetenceprofil som IT-arkitekt
-Testkonsulent 053 har elleve års erfaring som IT-arkitekt i den offentlige sektor. Fokus ligger på at tegne sammenhængende data- og analysearkitekturer, der gør det muligt for myndigheder at træffe oplyste beslutninger på et dokumenteret datagrundlag. Vedkommende arbejder typisk i krydsfeltet mellem direktion, forretningsenheder og udviklingsteams og fastlægger løsningsdesign, standarder og styring.
+FAGLIG OG PERSONLIG PROFIL
+Testkonsulent 053 har arbejdet 11 år som it-arkitekt, løsningsarkitekt og dataarkitekt i den offentlige sektor. Fra slutningen af 2015 og frem til december 2026 har opgaverne spændt fra statslige styrelser og ministerier til regioner, kommuner og offentlige forskningsinstitutioner. Den røde tråd har hele vejen været at skabe overskuelige, langtidsholdbare arkitekturer for data, analyse og ledelsesinformation, så offentlige organisationer kan træffe beslutninger på et dokumenteret og ensartet grundlag.
 
-Erfaringsområder opgjort i år
-Inden for ledelsesinformation har Testkonsulent 053 ti års erfaring med at designe rapporterings- og datamodeller i Power BI til offentlige styrelser og kommuner. Hertil kommer ni års arkitekturerfaring med Python, hvor opgaven har været at specificere opbygningen af analyse- og datapipelines samt fastlægge krav til kvalitet og sporbarhed.
+I hverdagen arbejder Testkonsulent 053 struktureret, nysgerrigt og tæt på både fagkontorer og tekniske teams. En god dataarkitektur bliver først værdifuld, når sagsbehandlere, kontorchefer og udviklere forstår de samme begreber. Vedkommende er kendt for at stille de præcise spørgsmål tidligt i et projekt, skære komplekse lovgivnings- og datakrav ned til overskuelige modeller og skabe ro, når stramme politiske tidsfrister eller mange interessenter skaber pres på leverancen. Arbejdsformen er udpræget arkitektfaglig: vedkommende tegner løsningen, fastlægger datamodeller, standarder og grænseflader samt sikrer sammenhæng fra datakilder til ledelsesrapportering, mens udviklingsteams står for den løbende kodning.
 
-På data- og beregningslaget har vedkommende otte års erfaring som arkitekt for løsninger bygget omkring SQL og syv års erfaring med at tegne storskala databehandlingsarkitektur i Spark. I alle opgaver har ansvaret ligget på målarkitektur, tekniske valg og samarbejde med leverandører.
+UDDANNELSE OG METODECERTIFICERINGER
+* Cand.scient. i datalogi og informationssystemer, dansk universitet (2015)
+* TOGAF certificeret it-arkitekt
+* SAFe (Scaled Agile Framework) certificeret i agil arkitektur og leverance
+* PRINCE2 Foundation
+* ITIL Foundation
+* Kurser i offentlig forvaltningsarkitektur, datakvalitet og interessenthåndtering
 
-Uddannelse, metoder og formelle forhold
-* Certificeret i TOGAF og kursus i SAFe samt offentlig projektstyring.
-* Erfaren facilitator af forretningsworkshops og arkitekturgennemgange.
-* Sprog: Flydende dansk og engelsk.
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt til arbejde i fortrolige offentlige miljøer.
+ARKITEKTURKOMPETENCER I DEN OFFENTLIGE SEKTOR
+* 11 års erfaring som it-, løsnings- og dataarkitekt i den offentlige sektor (december 2015 til december 2026)
+* Power BI (10 år): Var arkitekt for koncernrapportering, semantiske lag, rettighedsmodeller og selvbetjeningsdesign.
+* Python (9 år): Designede modulære datapipelines, valideringsarkitekturer og analyselag til struktureret og ustruktureret offentlig data.
+* SQL (8 år): Fastlagde relationelle datamodeller, datalagringsstrukturer, navngivningsstandarder og forespørgselslag.
+* Spark (7 år): Tegnede løsninger for skalerbar, distribueret databehandling af store offentlige registre og hændelsesdata.
+
+PROJEKTHISTORIK
+
+Statslig styrelse (offentlig)
+Periode: Januar 2025 til december 2026 (2 år)
+Rolle: Ledende data- og løsningsarkitekt
+Styrelsen skulle samle datagrundlaget fra fem tidligere adskilte forvaltningsområder på en ny, fælles analyseplatform til både intern driftsovervågning og ministerbetjening.
+* Var arkitekt for den samlede målarkitektur fra kildedata og forædling til ledelsesrapportering.
+* Tegnede løsningen for distribueret databehandling i Spark og modulopbygget datatransformation i Python, så store datamængder fra nationale registre kunne behandles inden for faste natlige tidsvinduer.
+* Designede den centrale datamodel og lagdelingen i SQL med tydelig historik og sporbarhed til revisionsformål.
+* Fastlagde strukturen for de fælles semantiske modeller og ledelsesvisninger i Power BI, så nøgletal blev opgjort ens på tværs af kontorer.
+* Gennemførte arkitekturgennemgange med udviklingsteamet og afstemte designbeslutninger med styrelsens arkitekturboard.
+Resultat: Platformen blev sat i drift i to etaper med fuld dækning af de vigtigste styringsnøgletal, og arkitekturdokumentationen blev overdraget til styrelsens interne dataarkitekter.
+Anvendte teknologier i arkitekturen: Spark, Python, SQL, Power BI.
+
+Tværkommunalt it-fællesskab (offentlig)
+Periode: Marts 2023 til december 2024
+Rolle: It- og dataarkitekt
+Et it-fællesskab på vegne af en større gruppe danske kommuner ønskede en fælles analyse- og styringsplatform til velfærdsområderne, hvor data tidligere blev opgjort forskelligt fra kommune til kommune.
+* Designede den fælles begrebs- og datamodel i SQL på tværs af kommunernes kildesystemer.
+* Fastlagde arkitekturen for indlæsning, datarensning og kvalitetssikring baseret på Python og Spark til håndtering af store mængder borger- og ydelsesdata.
+* Var arkitekt for den fælles rapporteringsmodel i Power BI, herunder principper for adgangsstyring på tværs af kommuner og forvaltninger.
+* Udarbejdede arkitekturvejledninger og referenceeksempler til de eksterne udviklingsleverandører, som byggede komponenterne.
+* Faciliterede tværkommunale workshops for at lande fælles definitioner af centrale nøgletal.
+Resultat: Medlemskommunerne fik et ensartet sammenligningsgrundlag uden manuel efterbehandling, og arkitekturen blev godkendt som reference for kommende fælleskommunale dataprojekter.
+Anvendte teknologier i arkitekturen: SQL, Python, Spark, Power BI.
+
+Dansk region (offentlig)
+Periode: Januar 2021 til februar 2023
+Rolle: Løsningsarkitekt
+Regionen havde behov for hurtigere og mere sammenhængende ledelsesinformation om kapacitet, aktivitet og ressourceforbrug på tværs af flere driftsenheder og hospitaler.
+* Tegnede løsningen for den regionale dataplatform med klar adskillelse mellem rådata, forædlede data og publicerede analysedata i SQL.
+* Designede arkitekturmønstre for storskala databehandling i Spark og automatiseret datavalidering i Python.
+* Fastlagde designstandarder for rapportering og dashboards i Power BI, så både hospitalsledelser og centrale analytikere kunne arbejde i det samme datagrundlag.
+* Sparrede løbende med it-drift, informationssikkerhed og udviklingsteamet om ydeevne, sporbarhed og vedligeholdelsesvenlighed.
+Resultat: Rapporteringstiden for månedlige kapacitetsopgørelser faldt markant, og regionens interne arkitektgruppe overtog et gennemarbejdet sæt arkitekturprincipper.
+Anvendte teknologier i arkitekturen: Spark, Python, SQL, Power BI.
+
+Centralt ministerium (offentlig)
+Periode: December 2019 til december 2020
+Rolle: Dataarkitekt
+Ministeriet igangsatte et moderniseringsprogram for at samle økonomiske og faglige data fra underliggende institutioner i en skalerbar platform til analyser og politiske beregninger.
+* Var arkitekt for indførelsen af distribueret databehandling i Spark kombineret med datapipelines designet til Python.
+* Designede datastrukturer og forespørgselslag i SQL rettet mod både faste rapporter og ad hoc-analyser.
+* Fastlagde rammerne for ledelsesrapportering og visuelle standarder i Power BI.
+* Udarbejdede overgangsarkitektur og risikovurderinger til departementets projektledelse og gennemførte kvalitetssikring af leverandørens tekniske løsningsforslag.
+Resultat: Ministeriet fik en skalerbar og revisionssikker dataarkitektur, som understøttede hurtigere svar på parlamentariske og budgetmæssige forespørgsler.
+Anvendte teknologier i arkitekturen: Spark, Python, SQL, Power BI.
+
+Statslig myndighed (offentlig)
+Periode: December 2018 til november 2019
+Rolle: It-arkitekt
+Myndigheden ønskede at afløse spredte lokale dataudtræk med en samlet, centralt forvaltet dataplatform til sags- og driftsopfølgning.
+* Designede myndighedens centrale datamodel og datalagring i SQL med entydige nøgler og regler for historik.
+* Tegnede løsningen for dataindhentning, datakvalitetskontrol og anonymisering i Python.
+* Fastlagde arkitektur og styringsmodel for selvbetjeningsrapportering i Power BI.
+* Samarbejdede tæt med fagkontorer og udviklere om at dokumentere datastrømme fra kilde til færdig rapport.
+Resultat: Antallet af manuelle dataudtræk blev kraftigt reduceret, og myndigheden fik et dokumenteret fundament til videre udbygning.
+Anvendte teknologier i arkitekturen: SQL, Python, Power BI.
+
+Større dansk kommune (offentlig)
+Periode: December 2017 til november 2018
+Rolle: Løsningsarkitekt
+Kommunen samlede sin økonomiske og faglige opfølgning på tværs af forvaltningerne for at skabe gennemsigtighed i budgetter og servicemål.
+* Fastlagde arkitekturen for dataindhentning og struktureret dataklargøring baseret på Python.
+* Designede den koncernfælles rapporteringsarkitektur i Power BI med klare skabeloner, rollebaseret visning og ensartet definition af nøgletal.
+* Gennemførte tekniske gennemgange med kommunens udviklere og eksterne konsulenter for at fastholde enkelhed i løsningen.
+Resultat: Direktion og forvaltningschefer fik fælles månedlige visninger i Power BI, hvilket forkortede forberedelsen til udvalgsmøder.
+Anvendte teknologier i arkitekturen: Python, Power BI.
+
+Offentlig uddannelses- og forskningsinstitution (offentlig)
+Periode: December 2015 til november 2017
+Rolle: It-arkitekt
+Institutionen gennemførte en bred digital oprydning efter sammenlægning af flere afdelinger og havde brug for en sammenhængende informations- og rapporteringsarkitektur.
+* Var arkitekt for kortlægningen af institutionens centrale datadomæner, begrebsmodeller og overordnede sammenhænge i det første år af ansættelsen.
+* Designede fra slutningen af 2016 institutionens første samlede rapporterings- og analyseløsning i Power BI til opfølgning på optag, gennemførelse og økonomi.
+* Fastlagde principper for dataejerskab, dokumentation og godkendelse af nye rapporter på tværs af afdelingerne.
+* Overdrog løsningsdesign og vedligeholdelsesplan til institutionens interne it-afdeling.
+Resultat: Institutionen opnåede et samlet overblik over nøgletal på tværs af alle afdelinger og fik en stabil ramme for fremtidige it-projekter.
+Anvendte teknologier i arkitekturen: Power BI (fra december 2016 til november 2017).
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Testkonsulent 053 taler og skriver dansk på modersmålsniveau samt engelsk på højt professionelt niveau, blandt andet til arkitekturdokumentation og samarbejde med internationale leverandører. Vedkommende er i besiddelse af en gyldig sikkerhedsgodkendelse.

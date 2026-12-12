@@ -1,15 +1,115 @@
+CURRICULUM VITAE
+
 Testkonsulent 270
-Mail: konsulent270@example.com | Telefon: +45 00 00 02 70 | Adresse: Testvej 270, 0000 Testby
+Senior it-arkitekt med speciale i energisektoren
+Adresse: Testvej 270, 0000 Testby
+Telefon: +45 00 00 02 70
+Mail: konsulent270@example.com
 
-Hvem er Testkonsulent 270?
-En løsnings- og systemarkitekt med otte års sammenhængende erfaring fra energisektoren fra 2018 til 2026. Konsulenten specialiserer sig i at tegne skalerbare og driftssikre platforme til energihandel, målerdata og produktionsstyring, hvor tekniske beslutninger altid kobles til forretningens mål og driftsøkonomi.
+Status: Aktiv konsulent (igangværende opgave)
+Sprog: Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
 
-Arkitekturarbejde i energisektoren
-Gennem de seneste seks år, fra 2020 til 2026, har konsulenten været arkitekt for virksomhedens centrale afviklingsplatform og fastlagt arkitekturen omkring Kubernetes. I fem år, fra 2019 til 2024, designede vedkommende standarder og pakkerammer for løsninger baseret på Docker, så flere produktteams kunne levere efter samme arkitekturprincipper. Siden 2022, i alt fire år, har Testkonsulent 270 desuden tegnet løsninger og fastlagt driftsmodeller i AWS i forbindelse med udflytning af datatunge energisystemer. I de indledende år fra 2018 til 2019 udarbejdede konsulenten overordnede målbilleder og forretningsnære systemdesigns for energiselskabets eksisterende platforme.
+Faglig og personlig profil
 
-Samarbejde og metoder
-Arbejdet har foregået i tæt dialog med produktledere, udviklingsteams og leverandører efter SAFe, TOGAF og agil leverance. Konsulenten har en civilingeniørgrad i informationsteknologi samt certificering i TOGAF.
+Testkonsulent 270 er en erfaren og pragmatisk it-arkitekt med 8 års samlet erfaring som arkitekt i energisektoren. Siden december 2018 har jeg arbejdet på tværs af elhandel, netselskaber, fjernvarme og vedvarende energiproduktion, hvor jeg har hjulpet både ledelse og udviklingsteams med at omsætte komplekse forretningsmål til holdbare tekniske løsninger.
 
-Praktiske oplysninger
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Min arbejdsform er kendetegnet ved klar struktur, tæt dialog med interessenter og evnen til at skabe overblik, når mange systemer og afdelinger skal spille sammen. Jeg tegner ikke arkitektur for arkitekturens egen skyld. En god løsning skal kunne forstås af forretningen, bygges effektivt af udviklerne og drives sikkert i produktion over mange år. Derfor bruger jeg meget tid i opstarten af en opgave på at afklare driftskrav, afhængigheder, skalerbarhed og omkostningsdrivere, før målbilledet låses fast.
+
+I samarbejdet er Testkonsulent 270 rolig, lyttende og tydelig omkring valg og fravalg. Jeg fungerer godt som bindeled mellem it-ledelse, produktansvarlige, eksterne leverandører og ingeniørteams, og jeg dokumenterer beslutninger løbende, så organisationen kan overtage og videreudvikle arkitekturen efter min indsats.
+
+Arkitektoniske kerneområder og teknologier
+
+* Løsningsarkitektur, platformarkitektur og referencearkitektur i energisektoren (8 år)
+* Kubernetes: 6 års erfaring med design af skalerbare klyngearkitekturer, driftsmodeller og arbejdsbelastningsisolation
+* Docker: 5 års erfaring med design af containerstrategier, standardiserede pakkemodeller og miljøuafhængige udrulninger
+* AWS: 4 års erfaring med design af skymiljøer, netværksopdeling, høj tilgængelighed og omkostningsstyring i cloud
+* Governance, arkitekturråd, beslutningsnotater og samarbejde på tværs af flere agile leveranceteams
+
+Udvalgte projekter i energisektoren
+
+1. Nordisk elhandels- og forsyningskoncern (Energisektoren)
+Periode: Januar 2025 til nu (december 2026)
+Rolle: Lead løsnings- og platformarkitekt (konsulent)
+Forretningsbaggrund: Koncernen oplevede markant vækst i korttidshandel med strøm og behov for hurtigere beregning af prognoser, priser og risikopositioner på tværs af nordiske markeder. Den eksisterende platform var fragmenteret og svær at skalere ved spidsbelastninger.
+Arkitekturarbejde:
+* Designede målbillede og referencearkitektur for en samlet handels- og dataplatform i AWS.
+* Var arkitekt for klyngeopbygning og driftsisolation i Kubernetes, så forretningskritiske handelskomponenter kunne skalere uafhængigt af analysearbejdsbelastninger.
+* Fastlagde standarder og sikkerhedsprincipper for pakning og leverance af applikationer baseret på Docker på tværs af fem udviklingsteams.
+* Tegnede løsningen for høj tilgængelighed, fejlhåndtering ved zoneudfald og kontrolleret opgradering uden nedetid.
+* Faciliterede ugentlige arkitekturgennemgange med tekniske leadroller og præsenterede beslutningsoplæg for it-direktionen.
+Resultater: Platformen håndterer nu dobbelt så store datamængder under spidsbelastning med forudsigelig drift og væsentligt hurtigere udrulning af nye markedsfunktioner.
+Anvendte teknologier: AWS, Kubernetes, Docker.
+
+2. Regionalt energiselskab og netselskab (Energisektoren)
+Periode: December 2022 til december 2024
+Rolle: Cloud- og infrastrukturarkitekt (konsulent)
+Forretningsbaggrund: Selskabet skulle modernisere sine kunde- og måledatasystemer som led i overgangen fra eget datacenter til offentlig cloud for at øge leverancehastigheden og forbedre modstandsdygtigheden i forsyningsdriften.
+Arkitekturarbejde:
+* Designede den overordnede cloudarkitektur i AWS med klar adskillelse mellem produktionsmiljøer, testmiljøer og centrale driftsfunktioner.
+* Var arkitekt for migrering af udvalgte forretningsapplikationer til containerbaseret afvikling i Kubernetes.
+* Fastlagde retningslinjer for opbygning og livscyklusstyring af Docker-images, så alle teams fulgte ensartede kvalitets- og sikkerhedskrav.
+* Tegnede løsningen for overvågning af kapacitet, omkostningsfordeling mellem forretningsområder og genopretning ved nedbrud.
+* Rådgav programledelsen om migreringsrækkefølge, risici og afvikling af forældede komponenter.
+Resultater: Selskabet gennemførte migreringen af sine første bølge-applikationer til AWS efter planen og fik etableret en genbrugelig platformmodel for efterfølgende projekter.
+Anvendte teknologier: AWS, Kubernetes, Docker.
+
+3. Dansk vind- og vedvarende energiproducent (Energisektoren)
+Periode: December 2021 til november 2022
+Rolle: Løsningsarkitekt (konsulent)
+Forretningsbaggrund: Virksomheden udvidede sin portefølje af vind- og solparker og havde brug for en mere ensartet teknisk arkitektur til indsamling og behandling af produktions- og vedligeholdelsesdata fra anlæggene.
+Arkitekturarbejde:
+* Tegnede løsningen for en modulær og containeriseret applikationsarkitektur bygget omkring Docker og Kubernetes.
+* Fastlagde grænsefladeprincipper mellem anlægsnære datastrømme og centrale analyse- og driftsapplikationer.
+* Designede miljøstrategi og udrulningsmodel, der gjorde det muligt at afprøve nye beregningsmoduler uden at påvirke den løbende overvågning af energiproduktionen.
+* Sparrede løbende med produktansvarlige og interne udviklere om teknisk gæld og prioritering af arkitekturforbedringer.
+* Dokumenterede arkitekturbeslutninger og udarbejdede overleveringsmateriale til virksomhedens interne platformteam.
+Resultater: Nye datamoduler kunne tages i brug væsentligt hurtigere, og driften fik færre driftsforstyrrelser ved opdateringer.
+Anvendte teknologier: Kubernetes, Docker.
+
+4. Landsdækkende fjernvarme- og forsyningsselskab (Energisektoren)
+Periode: December 2020 til november 2021
+Rolle: Teknisk arkitekt (konsulent)
+Forretningsbaggrund: Forsyningsselskabet ønskede at samle en række mindre selvbetjenings- og driftsapplikationer på en fælles moderne klyngeplatform for at reducere manuel servervedligeholdelse.
+Arkitekturarbejde:
+* Var arkitekt for selskabets første fælles klyngeplatform baseret på Kubernetes.
+* Designede opdeling i navnerum, ressourcegrænser og skaleringsprincipper tilpasset sæsonudsving i varmeforbruget.
+* Fastlagde arkitekturkrav til logning, sundhedstjek og kontrollerede opdateringer for alle applikationer på platformen.
+* Gennemførte tekniske workshops med interne driftsspecialister for at sikre ejerskab til den nye driftsmodel.
+Resultater: Selskabet opnåede højere stabilitet på sine digitale kundeløsninger i højsæsonen og reducerede det manuelle driftsarbejde.
+Anvendte teknologier: Kubernetes.
+
+5. Skandinavisk energidistributionsselskab (Energisektoren)
+Periode: November 2019 til november 2020
+Rolle: Integrations- og løsningsarkitekt (konsulent)
+Forretningsbaggrund: Skærpede markedsregler i elmarkedet stillede krav om hurtigere udveksling af måledata og tydeligere adskillelse mellem reguleret netdrift og kommerciel forretning.
+Arkitekturarbejde:
+* Designede målbillede for dataudveksling mellem måledatasystemer, afregningsløsninger og kundeservice.
+* Fastlagde arkitekturprincipper for afkobling af kritiske forretningsdomæner og sporbarhed i dataflow.
+* Tegnede løsningen for håndtering af fejlbeskeder og genafsendelse ved midlertidige fejl hos eksterne markedsaktører.
+* Udarbejdede beslutningsgrundlag for leverandørvalg og grænsefladekontrakter til eksterne partnere.
+Resultater: Selskabet opfyldte markedsreglerne til tiden og fik markant bedre overblik over fejl i dataudvekslingen.
+
+6. Regional forsyningsvirksomhed inden for el og varme (Energisektoren)
+Periode: December 2018 til oktober 2019
+Rolle: It-arkitekt (fastansat)
+Forretningsbaggrund: Virksomheden var vokset gennem lokale sammenlægninger og stod med overlappende kunde- og afregningssystemer uden et samlet teknisk overblik.
+Arkitekturarbejde:
+* Kortlagde det eksisterende applikationslandskab og designede en samlet referencearkitektur for kunde- og forbrugsdata.
+* Fastlagde standarder for systemdokumentation og vurdering af nye it-projekter i organisationens ændringsudvalg.
+* Tegnede løsningen for en gradvis konsolidering af kunderegistre uden afbrydelse i den daglige fakturering.
+* Bidrog til etablering af en fælles arkitekturpraksis mellem it-afdelingen og forretningsområderne.
+Resultater: Ledelsen fik et klart beslutningsgrundlag for systemoprydning, og flere overlappende systemer blev udfaset efter planen.
+
+Uddannelse og metodecertificeringer
+
+* Cand.scient. i datalogi, Dansk universitet, 2018
+* TOGAF Certified (Enterprise Architecture), 2022
+* SAFe for Architects, 2021
+* ITIL Foundation, 2019
+
+Sprog og formelle oplysninger
+
+* Dansk: Modersmål, flydende i skrift og tale
+* Engelsk: Flydende på forhandlingsniveau i skrift og tale (vant til internationale projekter og teknisk dokumentation på engelsk)
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

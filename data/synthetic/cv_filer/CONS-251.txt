@@ -1,29 +1,160 @@
-Testkonsulent 251
-E-mail: konsulent251@example.com | Telefon: +45 00 00 02 51 | Adresse: Testvej 251, 0000 Testby
+TESTKONSULENT 251
+Senior system- og mainframe-udvikler med speciale i detailhandlens kernesystemer
 
-Branche: Detail
-Rolle: Udvikler (11 år, 2015 til 2026)
-Sprog: Dansk og engelsk
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+KONTAKT OG NØGLEDATA
 
-Teknologisk erfaringsoversigt
-z/OS: 10 år (2016 til 2026)
-DB2: 10 år (2016 til 2026)
-COBOL: 10 år (2016 til 2026)
-JCL: 8 år (2018 til 2026)
+| Felt | Oplysning |
+|---|---|
+| Navn | Testkonsulent 251 |
+| E-mail | konsulent251@example.com |
+| Telefon | +45 00 00 02 51 |
+| Adresse | Testvej 251, 0000 Testby |
+| Primær rolle | Udvikler / senior systemudvikler (11 års erfaring) |
+| Brancheerfaring | Detailhandel (11 år) |
+| Sprog | Dansk (modersmål) og engelsk (flydende i skrift og tale) |
+| Sikkerhedsgodkendelse | Ikke sikkerhedsgodkendt |
 
-Opgaver i detailhandlen
+SAMARBEJDE OG FAGLIG PROFIL
 
-Udvikler på logistik- og indkøbsplatform, Detailkæde (2018 til 2026)
-Testkonsulent 251 har som fast udvikler kodet nye funktioner til varegenbestilling og leverandørafregning. Opgaverne omfattede:
-* Programmering og fejlretning af forretningsregler i COBOL.
-* Skrivning og vedligeholdelse af natlige kørselsforløb i JCL gennem otte år.
-* Udvikling og løbende fejlfinding i dataadgang mod DB2 samt vedligeholdelse af kørselsmiljøer på z/OS.
-* Deltagelse i daglige tavlemøder efter kanban og tæt dialog med forretningsbrugere.
+Jeg har arbejdet som software- og systemudvikler i detailbranchen i 11 år, fra november 2015 til efteråret 2026. Mit fokus har gennem hele karrieren været udvikling, vedligeholdelse og optimering af de store bagvedliggende systemer, som holder styr på vareflow, priser, lagerbeholdninger, fakturering og daglige opgørelser på tværs af butikker og lagre.
 
-Junior- og systemudvikler, Dansk detailvirksomhed (2015 til 2018)
-* Startede i 2015 med vedligeholdelse og mindre ændringer i detailkædens varehåndtering.
-* Fra 2016 programmerede Testkonsulent 251 i COBOL, vedligeholdt tabeller og forespørgsler i DB2 og fejlrettede applikationer på z/OS.
+Som kollega og konsulent er Testkonsulent 251 pragmatisk, struktureret og nem at arbejde sammen med. Jeg lægger vægt på, at koden er til at forstå for den næste udvikler, der skal røre ved den, og at ændringer altid er ordentligt testet, før de rammer produktion. I detailhandlen mærker både kunder og butiksmedarbejdere det med det samme, hvis en natkørsel fejler eller en varefil bliver forsinket. Derfor arbejder jeg systematisk med fejlhåndtering, ydelsesmåling og klar kommunikation med både forretningen og driftsafdelingen.
 
-Kurser og metode
-Gennemført kurser i Scrum, ITIL og kanban. Vant til at dokumentere kodeændringer og samarbejde med testere på både dansk og engelsk. Ingen sikkerhedsgodkendelse.
+Jeg trives godt i internationale og danske udviklingsteams, hvor jeg bruger både dansk og engelsk i den daglige dialog, i teknisk dokumentation og i samarbejdet med eksterne partnere. Jeg er vant til at overtage komplekse, ældre kodebaser, sætte mig hurtigt ind i sammenhængene og levere stabile forbedringer i et roligt og forudsigeligt tempo.
+
+TEKNISK ERFARINGSOVERSIGT
+
+| Teknologi | Erfaring | Typiske opgaver i hverdagen |
+|---|---|---|
+| COBOL | 10 år (2016 til 2026) | Nyudvikling, omskrivning, fejlretning og vedligeholdelse af forretningslogik |
+| DB2 | 10 år (2016 til 2026) | Databasedesign, forespørgsler, indeksering og optimering af tunge datakørsler |
+| z/OS | 10 år (2016 til 2026) | Programafvikling, filhåndtering, fejlsporing og samarbejde om driftsstabilitet |
+| JCL | 8 år (2018 til 2026) | Opbygning, vedligeholdelse og fejlretning af jobkæder og natlige batchkørsler |
+
+KRONOLOGISK PROJEKTHISTORIK
+
+1. Nordisk detailkoncern inden for dagligvarer og bolig (detail)
+Periode: Marts 2025 til oktober 2026 (1 år og 8 måneder)
+Rolle: Senior COBOL- og mainframe-udvikler
+
+Koncernen gennemførte en samling af varedata og indkøbsafregning på tværs af flere nordiske butikskæder, så priser, leverandørvilkår og varenumre fremover blev styret fra ét centralt hovedsystem.
+
+Hvad jeg udførte:
+- Udviklede nye sammenlægnings- og valideringsprogrammer i COBOL til løbende indlæsning af varedata fra fire tidligere adskilte kæder.
+- Skrev nye databasetabeller, visninger og effektive forespørgsler i DB2 til hurtig opslag og kontrol af vare- og prisændringer.
+- Programmerede og vedligeholdt omfattende jobkæder i JCL, som styrede rækkefølgen for natlig indlæsning, afstemning og videresendelse af prisfiler.
+- Arbejdede dagligt i z/OS med testafvikling, overvågning af køretider og fejlsporing på store datamængder.
+- Fejlrettede afvigelser i valuta- og momsbehandling mellem danske og øvrige nordiske butikker under hele indkøringsfasen.
+- Deltog i fælles planlægningsmøder og tekniske gennemgange på engelsk med det nordiske udviklingsteam.
+
+Udbytte: Alle fire kæder blev samlet på den centrale vareplatform inden for tidsplanen, og den samlede natkørsel holdt sig stabilt inden for det aftalte driftsvindue.
+Anvendte teknologier: COBOL, DB2, z/OS, JCL.
+
+2. Dansk kæde af byggemarkeder og havecentre (detail)
+Periode: Maj 2023 til februar 2025 (1 år og 10 måneder)
+Rolle: Senior systemudvikler
+
+Kæden ønskede at forbedre sine daglige genbestillingsforslag og lageropgørelser, særligt op til forårs- og sommersæsonen hvor salgsmønstrene svinger kraftigt.
+
+Hvad jeg udførte:
+- Programmerede en ny beregningsmotor i COBOL til automatisk vurdering af minimumslagre og sæsonbestemte genbestillinger.
+- Optimerede eksisterende dataudtræk og opdateringsrutiner i DB2, så tunge beregninger ikke forsinkede øvrige systemer.
+- Skrev nye kørselsstrømme i JCL med indbygget genstartsmulighed og tydelig fejlrapportering ved manglende leverandørfiler.
+- Vedligeholdt fildefinitioner og kørselsmiljøer på z/OS i tæt samarbejde med kædens driftsteknikere.
+- Fejlrettede ældre lagerjusteringsprogrammer, som gav skæve beholdninger ved returnering af sammensatte varer.
+
+Udbytte: Antallet af udsolgte sæsonvarer faldt mærkbart i højsæsonen, og driftsafdelingen fik væsentligt færre natlige genkørsler at håndtere.
+Anvendte teknologier: COBOL, DB2, z/OS, JCL.
+
+3. Landsdækkende detailhandelsvirksomhed med lager- og butiksdrift (detail)
+Periode: August 2021 til april 2023 (1 år og 9 måneder)
+Rolle: Systemudvikler
+
+Virksomheden oplevede stigende køretider på sine ugentlige og månedlige opgørelser over bruttoavance, svind og leverandørbonus, hvilket forsinkede ledelsesrapporteringen.
+
+Hvad jeg udførte:
+- Analyserede og omskrev forældede beregningsprogrammer i COBOL til en mere overskuelig og hurtigere struktur.
+- Gennemgik og optimerede adgangsveje, nøgler og tunge forespørgsler i DB2 i samarbejde med databaseansvarlige.
+- Tilpassede og vedligeholdt jobopsætninger i JCL, så flere uafhængige opgørelser kunne afvikles sideløbende under z/OS.
+- Fejlrettede vedvarende afrundingsfejl i bonusafregningen over for udvalgte hovedleverandører.
+- Skrev grundige testplaner og gennemførte parallelkørsler sammen med økonomiafdelingen for at dokumentere ensartede tal.
+
+Udbytte: Afviklingstiden for den månedlige regnskabs- og avancekørsel blev skåret ned med over halvdelen, og økonomiafdelingen modtog nu sine opgørelser mandag morgen til tiden.
+Anvendte teknologier: COBOL, DB2, z/OS, JCL.
+
+4. Større dansk detailkæde inden for tøj og boligtekstiler (detail)
+Periode: Januar 2020 til juli 2021 (1 år og 7 måneder)
+Rolle: Backend- og mainframe-udvikler
+
+Kæden omlagde sin retur- og ombytningshåndtering, så varer købt på nettet uden videre kunne returneres og afregnes i alle fysiske butikker.
+
+Hvad jeg udførte:
+- Udviklede nye programmer i COBOL til behandling af tværgående returtransaktioner og opdatering af varebeholdninger.
+- Skrev opdaterede tabelstrukturer og forespørgsler i DB2 til sporing af oprindelige salgsbilag og kreditnotaer.
+- Programmerede nye natlige afstemningskørsler i JCL til kontrol mellem netbutikkens betalinger og de fysiske butikkers kasser.
+- Vedligeholdt og fejlrettede filudveksling og fejlhåndtering under z/OS mellem hovedkontoret og butiksnettet.
+- Sparrede med forretningsanalytikere om undtagelser ved delvis returnering og gavekort.
+
+Udbytte: Løsningen blev taget i brug i samtlige butikker uden driftsforstyrrelser og reducerede antallet af uafstemte returposter i bogholderiet betydeligt.
+Anvendte teknologier: COBOL, DB2, z/OS, JCL.
+
+5. Regional dagligvare- og grossistkæde i detailsektoren (detail)
+Periode: August 2018 til december 2019 (1 år og 5 måneder)
+Rolle: Softwareudvikler
+
+Kæden skulle udskifte sin gamle filbaserede prisudveksling med eksterne leverandører til et mere kontrolleret og hurtigere indlæsningsforløb.
+
+Hvad jeg udførte:
+- Udviklede indlæsnings- og kontrolprogrammer i COBOL, der afviste ufuldstændige prisfiler før opdatering af stamdata.
+- Skrev opdaterings- og historiktabeller i DB2, så tidligere indkøbspriser altid kunne findes frem ved fakturakontrol.
+- Byggede fra august 2018 nye jobstrømme i JCL til automatisk modtagelse, kontrol og arkivering af daglige leverandørfiler på z/OS.
+- Vedligeholdt eksisterende rabatrutiner og fejlrettede fejl i udtræk til kædens kassecentral.
+- Dokumenterede arbejdsgange og fejlkoder for driftsteamet.
+
+Udbytte: Fejlbehæftede leverandørfiler blev fanget før prisudsendelse til butikkerne, hvilket sænkede antallet af forkerte hyldepriser markant.
+Anvendte teknologier: COBOL, DB2, z/OS, JCL.
+
+6. Landsdækkende elektronik- og hvidevarekæde i detailbranchen (detail)
+Periode: December 2016 til juli 2018 (1 år og 8 måneder)
+Rolle: Systemudvikler
+
+Kæden udvidede sit garanti- og servicekoncept og havde brug for udvidet registrering af serienumre, tilkøbte forsikringer og reklamationer i kernesystemet.
+
+Hvad jeg udførte:
+- Programmerede nye moduler i COBOL til registrering og opslag af serienumre og tilhørende garantiperioder.
+- Skrev nye databasetabeller og forespørgsler i DB2 til understøttelse af reklamationssager og leverandørkrav.
+- Vedligeholdt og fejlrettede daglige opdateringsprogrammer på z/OS.
+- Udviklede udtræksprogrammer til månedlig afregning med eksterne serviceværksteder.
+- Gennemførte systemtest i tæt samarbejde med kundeservice og kædens varehuschefer.
+
+Udbytte: Kæden fik fuld sporbarhed på solgte hvidevarer og en hurtigere behandling af reklamationssager i butikkerne.
+Anvendte teknologier: COBOL, DB2, z/OS.
+
+7. Dansk detailhandelskæde med centrale varesystemer (detail)
+Periode: November 2015 til november 2016 (1 år og 1 måned)
+Rolle: Juniorudvikler / systemudvikler (fastansat)
+
+I sin første stilling efter uddannelsen indgik Testkonsulent 251 i kædens centrale udviklingsteam med fokus på vedligeholdelse af stamdata og rapportering for butiksdriften.
+
+Hvad jeg udførte:
+- Vedligeholdt og fejlrettede mindre programmer til varekartotek, stregkoderegistrering og daglige salgsopgørelser.
+- Programmerede fra foråret 2016 selvstændige rettelser og mindre udvidelser i COBOL.
+- Skrev forespørgsler og datakontroller i DB2 til kvalitetssikring af nye varegrupper.
+- Arbejdede med programafvikling, testkørsler og fejlfinding i z/OS-miljøet under vejledning af seniorudviklere.
+- Udarbejdede testdokumentation og bistod ved kvartalsvise systemopdateringer.
+
+Udbytte: Opbyggede hurtigt selvstændighed i kædens kernesystemer og bidrog til stabil afvikling gennem flere store kampagneperioder.
+Anvendte teknologier: COBOL (fra 2016), DB2 (fra 2016), z/OS (fra 2016).
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+- Professionsbachelor i softwareudvikling, dansk erhvervsakademi (afsluttet 2015)
+- Scrum Developer certificering
+- ITIL Foundation
+- Efteruddannelse i struktureret programmering i COBOL, databasedesign og ydelsesoptimering i DB2 samt driftsafvikling og jobstyring i JCL på z/OS.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, flydende i skrift og tale.
+- Engelsk: Flydende i skrift og tale, vant til dagligt samarbejde i nordiske og internationale teams.
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

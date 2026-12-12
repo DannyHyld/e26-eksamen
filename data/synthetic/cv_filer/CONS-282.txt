@@ -1,10 +1,161 @@
-Testkonsulent 282
-konsulent282@example.com | +45 00 00 02 82 | Testvej 282, 0000 Testby
+CV: TESTKONSULENT 282
+It-projektleder med speciale i informationssikkerhed og detailhandel
 
-Testkonsulent 282 har arbejdet som IT-projektleder i detailbranchen i otte år og har gennem hele perioden haft ansvar for planlægning, fremdrift, risikostyring og dialog med både ledere og leverandører. Opgaverne har især kredset om sikkerhedsmæssige forandringsprojekter i store butikskæder og handelsvirksomheder, hvor stramme leveranceplaner og travle højsæsoner stiller høje krav til koordinationen.
+KONTAKTOPLYSNINGER OG FAKTA
+------------------------------------------------------------
+Navn:                   Testkonsulent 282
+Mail:                   konsulent282@example.com
+Telefon:                +45 00 00 02 82
+Adresse:                Testvej 282, 0000 Testby
+Status:                 Inaktiv (pt. optaget og ikke tilgængelig for nye opgaver)
+Sprog:                  Dansk (modersmål) og engelsk (forhandlingsniveau)
+Sikkerhedsgodkendelse:  Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
 
-Gennem fire år ledte Testkonsulent 282 programmer omkring ISO 27001, hvor konsulenten styrede milepæle, budget og samarbejde mellem interne afdelinger og eksterne revisorer frem mod forankrede arbejdsgange. Derudover har konsulenten i tre år haft projektansvaret for udrulning af IAM på tværs af hovedkontor og butiksenheder, hvor opgaven bestod i at koordinere tidsplaner, ressourcer og overlevering til drift.
+NØGLETAL FOR ERFARING
+------------------------------------------------------------
+- 8 års erfaring som projektleder i detailbranchen (2019 til 2026)
+- 4 års projektledelseserfaring med ISO 27001 (2023 til 2026)
+- 3 års projektledelseserfaring med IAM (2024 til 2026)
+- 2 års projektledelseserfaring med Zero Trust (2025 til 2026)
+- 2 års projektledelseserfaring med NIS2 (2025 til 2026)
 
-I de seneste to år har projektporteføljen omfattet både et NIS2-forberedelsesprojekt og et overgangsprogram for Zero Trust i detailsektoren. Her havde Testkonsulent 282 det samlede budgetansvar, holdt ugentlige statusmøder med styregruppen og sikrede, at tekniske specialister og forretningsansvarlige arbejdede efter samme prioriterede leveranceplan.
+LEDELSESPROFIL OG SAMARBEJDSFORM
+------------------------------------------------------------
+Testkonsulent 282 har i 8 år ledet it- og forandringsprojekter i danske og nordiske detailvirksomheder. Arbejdet har spændt fra udrulning af forretningskritiske løsninger på tværs af butikker og lagre til gennemførelse af omfattende sikkerheds- og complianceprogrammer inden for ISO 27001, IAM, Zero Trust og NIS2.
 
-Konsulenten er uddannet cand.merc. og har certificeringer i PRINCE2 Practitioner, SAFe og ITIL Foundation. I hverdagen trives rollen bedst i tæt samspil med forretningschefer, indkøbere og interne leveranceteams. Arbejdssprogene er både dansk og engelsk, og der foreligger ingen sikkerhedsgodkendelse.
+Som projektleder arbejder Testkonsulent 282 struktureret, tydeligt og med blik for den virkelighed, som butikschefer, driftsfolk og it-specialister står i. Detailbranchen har stramme sæsonvinduer omkring højtider og kampagner, hvor driften ikke må forstyrres. Derfor bygger ledelsesstilen på realistiske tidsplaner, tidlig håndtering af risici og klar ansvarsfordeling mellem forretning, interne specialister og eksterne leverandører.
+
+Konsulenten udfører ikke selv teknisk konfiguration eller kodning. Rollen er udelukkende styring, ledelse, koordinering, budgetopfølgning og forankring i organisationen. Det betyder konkret at sikre beslutningskraft i styregruppen, holde leverandører op på aftalte milepæle og oversætte komplekse sikkerhedskrav til håndterbare arbejdspakker, som de tekniske teams og forretningsenhederne kan eksekvere på.
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+------------------------------------------------------------
+
+1. Landsdækkende dagligvarekoncern (Detail)
+Periode: Januar 2025 til december 2026
+Rolle:   Senior it-projektleder
+
+Baggrund:
+Koncernen var omfattet af skærpede regulatoriske krav til modstandsdygtighed og informationssikkerhed på tværs af hovedkontor, distributionscentre og flere hundrede butikker. Ledelsen igangsatte et tværgående sikkerhedsprogram, der samlede arbejdet med NIS2, indførelse af principper for Zero Trust, modernisering af IAM samt vedligeholdelse og udvidelse af koncernens ISO 27001-ledelsessystem.
+
+Ansvar og daglige opgaver:
+- Ledte det samlede program med fire delprojekter og koordinerede arbejdet mellem sikkerhedsspecialister, driftsorganisation, jura og forretningsledelse.
+- Havde det fulde budgetansvar på et tocifret millionbeløb samt ansvar for løbende økonomiopfølgning og ressourceallokering.
+- Styrede eksterne rådgivere og tekniske leverandører gennem klare leveranceaftaler, ugentlige opfølgningsmøder og formelle godkendelsesporte.
+- Forberedte og faciliterede månedlige styregruppemøder med direktion og it-ledelse, herunder beslutningsoplæg om risici og prioriteringer.
+- Koordinerede udrulningsvinduer med butiksdrift og logistik, så sikkerhedsændringer inden for IAM og Zero Trust ikke påvirkede salget i højsæsonen.
+- Sikrede fremdrift i dokumentation, risikovurderinger og beredskabsøvelser til brug for NIS2-efterlevelse og intern ISO 27001-audit.
+
+Udbytte:
+Programmet nåede samtlige hovedmilepæle til tiden og inden for budget. Koncernen bestod den eksterne ISO 27001-gennemgang uden kritiske afvigelser og stod klar med dokumenteret NIS2-governance samt første bølge af Zero Trust og IAM i drift.
+Fokusområder og rammeværk: NIS2, Zero Trust, IAM, ISO 27001
+
+---
+
+2. Nordisk bolig- og interiørkæde (Detail)
+Periode: Januar 2024 til december 2024
+Rolle:   It-projektleder
+
+Baggrund:
+Kæden havde oplevet høj medarbejderudskiftning i butikkerne og manglede sammenhæng mellem personaleprocesser og systemadgange. Samtidig ønskede bestyrelsen en mere moden struktur for informationssikkerhed baseret på ISO 27001.
+
+Ansvar og daglige opgaver:
+- Var ansvarlig for projektplan, risikolog, interessentstyring og den samlede fremdrift for indførelsen af en ny IAM-løsning og tilhørende forretningsgange.
+- Styrede samarbejdet mellem personaleafdelingen, butiksledelsen, it-driften og den eksterne implementeringspartner på dansk og engelsk.
+- Koordinerede arbejdet med roller, rettighedsmodeller og godkendelsesflows, så forretningen tog ejerskab over brugeradgange.
+- Ledte delsporet for opbygning af politikker, kontroller og årshjul i overensstemmelse med ISO 27001.
+- Havde budgetansvar for projektet og rapporterede status hver anden uge til styregruppen.
+
+Udbytte:
+Tiden til oprettelse og lukning af medarbejderadgange ved ansættelse og fratrædelse blev reduceret væsentligt, og kæden fik etableret et dokumenteret årshjul under ISO 27001.
+Fokusområder og rammeværk: IAM, ISO 27001
+
+---
+
+3. Større dansk nonfood- og varehuskæde (Detail)
+Periode: Januar 2023 til december 2023
+Rolle:   Projektleder for informationssikkerhed
+
+Baggrund:
+Efter vækst i både fysiske varehuse og nethandel ønskede ledelsen at løfte sikkerhedsmodenheden og etablere et formelt ledelsessystem for informationssikkerhed efter ISO 27001.
+
+Ansvar og daglige opgaver:
+- Ledte projektet fra indledende gapanalyse til implementering af kontroller, politikker og ledelsesevaluering efter ISO 27001.
+- Koordinerede workshops med afdelingsledere inden for indkøb, logistik, økonomi og it for at kortlægge kritiske aktiver og risici.
+- Styrede tidsplan og leverancer fra eksterne sikkerhedsrådgivere og interne fageksperter.
+- Var ansvarlig for trænings- og kommunikationsplan, så medarbejdere på hovedkontor og i varehuse kendte de nye sikkerhedsprocedurer.
+- Udarbejdede ledelsesrapportering med tydelig status på afhjælpning af fund fra interne audits.
+
+Udbytte:
+Virksomheden fik etableret et fungerende ledelsessystem efter ISO 27001 med forankret ejerskab i forretningen og en klar plan for de efterfølgende års sikkerhedsinitiativer.
+Fokusområder og rammeværk: ISO 27001
+
+---
+
+4. International mode- og tekstilkoncern med detailbutikker (Detail)
+Periode: Juli 2021 til december 2022
+Rolle:   It-projektleder
+
+Baggrund:
+Koncernen skulle samle flere nationale butiks- og e-handelsorganisationer under fælles driftsprocesser og ensartede krav til leverandørstyring og adgangsprocedurer.
+
+Ansvar og daglige opgaver:
+- Ledte et tværgående projekt med deltagere fra Danmark, Sverige og Tyskland med engelsk som primært projektsprog.
+- Styrede projektets økonomi, bemanding, milepælsplan og afhængigheder på tværs af interne teams og eksterne leverandører.
+- Koordinerede forretningsafklaringer mellem butiksdrift, kundeservice og it-organisationen.
+- Faciliterede styregruppemøder og håndterede eskalationer ved forsinkelser hos underleverandører.
+- Var ansvarlig for overdragelse til den faste driftsorganisation og gennemførelse af evaluering efter idriftsættelse.
+
+Udbytte:
+De udvalgte markeder overgik til en fælles drifts- og styringsmodel uden forstyrrelser i julehandlen.
+Fokusområder og rammeværk: Projektstyring, leverandørstyring og forandringsledelse i detaildrift
+
+---
+
+5. Dansk byggemarkeds- og gør-det-selv-kæde (Detail)
+Periode: Januar 2020 til juni 2021
+Rolle:   Projektleder
+
+Baggrund:
+Kæden gennemførte en modernisering af sine arbejdsgange for varemodtagelse, lagerstyring og butikssupport på tværs af landsdelene.
+
+Ansvar og daglige opgaver:
+- Var ansvarlig for planlægning, risikostyring og gennemførelse af pilotforløb i udvalgte varehuse før fuld udrulning.
+- Koordinerede uddannelse af superbrugerne i butikkerne og sikrede tæt feedback tilbage til projektgruppen.
+- Styrede tidsplan og leverancer fra de involverede systemleverandører og forhandlede ændringsanmodninger.
+- Havde budgetansvar og leverede faste månedlige statusrapporter til direktionen.
+
+Udbytte:
+Alle varehuse blev omlagt efter planen med høj brugeradoption og færre driftshenvendelser efter de første uger.
+Fokusområder og rammeværk: Forretningsforankring, udrulningsledelse og leverandørstyring
+
+---
+
+6. Regional specialbutikskæde og netbutik (Detail)
+Periode: Januar 2019 til december 2019
+Rolle:   Projektleder (fastansættelse)
+
+Baggrund:
+Kæden havde behov for en dedikeret projektleder til at skabe overblik over porteføljen af interne it- og forretningsprojekter samt forbedre samarbejdet mellem hovedkontor og butikker.
+
+Ansvar og daglige opgaver:
+- Ledte flere mindre og mellemstore projekter omkring butiksdrift, kundeklub og interne arbejdsgange.
+- Indførte faste projektmodeller, risikolister og månedsrapportering til ledelsen.
+- Koordinerede opgaver mellem interne medarbejdere og eksterne konsulenter.
+- Styrede tidsplaner og sikrede løbende forventningsafstemning med butikscheferne.
+
+Udbytte:
+Større gennemsigtighed i projektporteføljen og højere leveringssikkerhed på aftalte deadlines.
+Fokusområder og rammeværk: Projektledelse og porteføljekoordinering
+
+METODER, CERTIFICERINGER OG UDDANNELSE
+------------------------------------------------------------
+- PRINCE2 Practitioner (2020)
+- SAFe Agilist (2022)
+- ITIL 4 Foundation (2021)
+- Cand.merc. i projekt- og forandringsledelse, dansk handelshøjskole (2018)
+
+SPROG, SIKKERHEDSGODKENDELSE OG PRAKTISKE FORHOLD
+------------------------------------------------------------
+- Sprog: Dansk (modersmål) og engelsk (flydende i tale og skrift, herunder styregruppepræsentationer og leverandørforhandlinger).
+- Sikkerhedsgodkendelse: Testkonsulent 282 har ingen aktiv sikkerhedsgodkendelse og er ikke sikkerhedsgodkendt.
+- Status: Inaktiv på markedet i øjeblikket.

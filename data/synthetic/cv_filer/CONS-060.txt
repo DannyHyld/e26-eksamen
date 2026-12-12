@@ -1,19 +1,138 @@
-Testkonsulent 060
-Mail: konsulent060@example.com
-Telefon: +45 00 00 00 60
-Adresse: Testvej 60, 0000 Testby
+# CV: Testkonsulent 060
 
-Profilkort
-* Arkitekt i den offentlige sektor: 7 år (2019 til 2026)
-* Udvikler i energisektoren: 3 år (2016 til 2019)
-* Sprog: Dansk og engelsk
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt
+| Felt | Oplysning |
+|---|---|
+| **Navn** | Testkonsulent 060 |
+| **Kontakt** | konsulent060@example.com \| +45 00 00 00 60 |
+| **Adresse** | Testvej 60, 0000 Testby |
+| **Hovedprofil** | Løsnings- og integrationsarkitekt (offentlig sektor, 7 år) med baggrund som systemudvikler (energisektoren, 3 år) |
+| **Sprog** | Dansk (modersmål) og engelsk (flydende i skrift og tale) |
+| **Sikkerhedsgodkendelse** | Gyldig sikkerhedsgodkendelse |
 
-Arkitekturarbejde i den offentlige sektor (2019 til 2026)
-Gennem syv år har Testkonsulent 060 været løsningsarkitekt for digitale sags- og borgerløsninger hos offentlige myndigheder. Rollen har omfattet at tegne målarkitekturen, udarbejde tekniske standarder og rådgive både ledelse og udviklingsteams. I alle syv år (2019 til 2026) designede vedkommende løsninger baseret på .NET, Python og Flask, hvor snitflader, skalerbarhed og driftsvenlighed blev fastlagt i tæt samarbejde med forretningen. I fire år, fra 2022 til 2026, var Testkonsulent 060 desuden arkitekt for databaselag og datamodeller bygget på MySQL til offentlige registre.
+---
 
-Udviklingsarbejde i energisektoren (2016 til 2019)
-Inden skiftet til arkitektrollen arbejdede vedkommende i tre år som udvikler i energisektoren, hvor fokus lå på at kode, teste og vedligeholde afregnings- og forsyningsapplikationer. I et af disse år (2018 til 2019) programmerede og fejlrettede vedkommende transaktionskomponenter i CICS som del af et driftsnært udviklingsteam.
+## Profil og samarbejdsform
 
-Metoder og efteruddannelse
-Certificeret i TOGAF samt kurser i Scrum, agil leverance og interessenthåndtering på tværs af myndigheder og leverandører.
+Jeg har ti års samlet erfaring fra komplekse samfundskritiske it-løsninger: først tre år som praktisk systemudvikler i energisektoren og derefter syv år som it- og løsningsarkitekt i den offentlige sektor. Min baggrund fra gulvet i udviklings- og driftsteams betyder, at jeg ikke tegner teoretiske luftkasteller. Når jeg designer en løsning, tænker jeg fra første dag over fejlhåndtering, testbarhed, driftsomkostninger og hvordan løsningen faktisk skal forvaltes af det næste hold medarbejdere.
+
+I samarbejdet med forretningsejere, jurister og udviklere er jeg direkte, lyttende og struktureret. Jeg gør mig umage for at oversætte komplekse tekniske valg til klare konsekvenser for tidsplan, økonomi og risici, så beslutningstagere kan vælge på et oplyst grundlag. Når kravene ændrer sig midt i et forløb, eller en frist nærmer sig, hjælper jeg teamet med at skære ind til kernen og holde fast i en holdbar struktur. I tidligere opgaver er Testkonsulent 060 især blevet værdsat for at skabe ro omkring svære integrationsbeslutninger og sikre en smidig overgang mellem arkitektur og implementering.
+
+---
+
+## Erfarings- og teknologioversigt
+
+* **Arkitektur i offentlig sektor (7 år, slutningen af 2019 til december 2026):** Design af modulære fagsystemer, tjenestelag, datamodeller og integrationsarkitektur med Python (7 år), Flask (7 år), .NET (7 år) og MySQL (4 år).
+* **Systemudvikling i energisektoren (3 år, slutningen af 2016 til slutningen af 2019):** Udvikling, vedligeholdelse og fejlretning af afregnings- og transaktionssystemer, herunder et års praktisk udviklingsarbejde med CICS.
+* **Metoder og standarder:** TOGAF, SAFe, Scrum, ITIL, domænedrevet design og fællesoffentlige arkitekturprincipper.
+
+---
+
+## Karrierefase 1: Løsnings- og integrationsarkitektur i offentlig sektor (2019 til 2026)
+
+### Løsningsarkitekt, statslig digitaliserings- og registerstyrelse (offentlig sektor)
+**Periode:** 2024 til december 2026
+
+**Baggrund:** Styrelsen skulle etablere en ny samlet selvbetjenings- og sagsudvekslingsplatform på tværs af flere offentlige myndigheder med høje krav til oppetid, dataintegritet og hurtig tilpasning ved nye lovkrav.
+
+**Konkret arkitekturarbejde:**
+* Designede den samlede målarkitektur og fastlagde tydelige servicegrænser mellem sagsbehandlingskerne, indberetningstjenester og databaselag.
+* Tegnede løsningen for letvægts- og valideringstjenester bygget i Python med Flask til håndtering af indkomne borger- og virksomhedsdata.
+* Var arkitekt for forretningskernen og den interne sagsbehandlingsmotor designet på .NET med klare snitfladekontrakter mod eksterne registre.
+* Fastlagde datamodel, indekseringsstrategi, opbevaringsregler og sikkerhedskopieringskrav i MySQL.
+* Gennemførte løbende arkitekturgennemgange med tre agile udviklingsteams og sikrede ensartet anvendelse af designprincipper.
+* Udarbejdede dokumentation og risikovurderinger til styrelsens arkitekturråd og interne sikkerhedsansvarlige.
+
+**Resultat og overdragelse:** De første fire myndighedsintegrationer gik i drift uden alvorlige produktionsfejl, og svartiderne lå markant under de aftalte servicemål. Arkitekturbeskrivelser og beslutningslog blev overdraget til styrelsens interne chefarkitekt.
+**Teknologier:** Python, Flask, .NET, MySQL.
+
+---
+
+### Løsnings- og applikationsarkitekt, kommunalt it-fællesskab (offentlig sektor)
+**Periode:** Slutningen af 2022 til 2024
+
+**Baggrund:** Fem ældre kommunale fagsystemer skulle samles på en fælles og mere driftssikker platform for at sænke licens- og vedligeholdelsesomkostningerne på tværs af medlemskommunerne.
+
+**Konkret arkitekturarbejde:**
+* Var arkitekt for overgangs- og målarkitekturen, så de fem systemer kunne udfases trinvis uden driftsstop for sagsbehandlerne.
+* Designede et modulært integrations- og datatransformationslag i Python og Flask til løbende udveksling mellem gamle og nye delkomponenter.
+* Fastlagde applikationsstrukturen og rettighedsmodellen i platformens bagvedliggende tjenester i .NET.
+* Tegnede den nye relationelle datamodel og arkiveringsstrategi i MySQL med fuld sporbarhed til revisionsformål.
+* Faciliterede afklaringsworkshops med forretningsejere fra syv kommuner og oversatte lokale særbehov til fælles standarder.
+
+**Resultat og overdragelse:** Fire af de fem ældre systemer blev udfaset inden for projektperioden, og det femte stod klar med fuld migreringsplan ved overdragelse til det faste forvaltningsteam.
+**Teknologier:** Python, Flask, .NET, MySQL.
+
+---
+
+### IT-arkitekt, regional sundheds- og forvaltningsmyndighed (offentlig sektor)
+**Periode:** 2021 til slutningen af 2022
+
+**Baggrund:** Regionen havde behov for en ny løsning til sikker dokumentudveksling og automatiseret fordeling af indkomne sager mellem flere forvaltningsafdelinger.
+
+**Konkret arkitekturarbejde:**
+* Designede arkitekturen for dokumentmodtagelse, automatisk kategorisering og viderefordeling til sagsbehandlere.
+* Fastlagde det tekniske design for dokument- og regelkomponenter i Python og Flask, så nye forretningsregler hurtigt kunne indføres uden store ændringer i resten af platformen.
+* Tegnede integrations- og kernekomponenterne i .NET og fastlagde standarder for fejllogning og genforsøg ved midlertidige netværksudfald.
+* Sparrede løbende med projektledelse og drift om kapacitetsbehov, ændringshåndtering og testkrav før idriftsættelse.
+
+**Resultat og overdragelse:** Fordelingstiden på indkomne sager faldt fra flere dage til få minutter, og Testkonsulent 060 sikrede en veldokumenteret overlevering til regionens interne arkitektur- og driftsfunktion.
+**Teknologier:** Python, Flask, .NET.
+
+---
+
+### Løsningsarkitekt, statslig tilsyns- og kontrolmyndighed (offentlig sektor)
+**Periode:** Slutningen af 2019 til 2021
+
+**Baggrund:** Myndigheden ønskede at udskifte manuelle kontrolskemaer med en samlet digital indberetnings- og tilsynsløsning, der kunne håndtere årlige kontrolrunder med høj datakvalitet.
+
+**Konkret arkitekturarbejde:**
+* Tegnede løsningsarkitekturen for den nye indberetnings- og kontrolplatform ud fra myndighedens forretningsmål og lovkrav.
+* Designede validerings- og datakontroltjenester i Python og Flask til automatisk tjek af indsendte oplysninger ved modtagelse.
+* Fastlagde strukturen for sagsbehandlingsmodulet og interne myndighedssnifladen i .NET.
+* Udarbejdede principper for sporbarhed, adgangsstyring og kvalitetssikring i samarbejde med leverandørteamet.
+
+**Resultat og overdragelse:** Løsningen gik i produktion før den årlige indberetningsrunde og reducerede antallet af fejlbehæftede indsendelser med over halvdelen.
+**Teknologier:** Python, Flask, .NET.
+
+---
+
+## Karrierefase 2: Systemudvikling i energisektoren (2016 til 2019)
+
+### Systemudvikler, regionalt energiselskab (energisektoren)
+**Periode:** Slutningen af 2018 til slutningen af 2019
+
+**Baggrund:** Energiselskabet skulle tilpasse sin centrale afregnings- og kundeserviceplatform til nye afgiftsregler og samtidig stabilisere svartiderne under månedlige aflæsningsperioder.
+
+**Konkret udviklingsarbejde:**
+* Kodede og videreudviklede transaktionsmoduler i CICS til hurtige kundeopslag, målerregistreringer og reguleringer.
+* Fejlrettede driftskritiske hændelser i eksisterende CICS-transaktioner og fjernede årsager til tilbagevendende afbrydelser ved spidsbelastning.
+* Programmerede tilpasninger ved nye afgifts- og tarifsatser i tæt samarbejde med selskabets afregningsspecialister.
+* Vedligeholdt eksisterende programkomponenter, skrev tekniske testcases og deltog aktivt i gennemførelsen af releaseweekender.
+
+**Resultat og overdragelse:** Afregningsplatformen kørte stabilt gennem hele årsopgørelsen uden forsinkede fakturakørsler, og fejlfindingsnoter samt kodeændringer blev overdraget til det interne vedligeholdelsesteam.
+**Teknologier:** CICS.
+
+---
+
+### Udvikler, landsdækkende forsynings- og energivirksomhed (energisektoren)
+**Periode:** Slutningen af 2016 til slutningen af 2018
+
+**Baggrund:** En større energivirksomhed udbyggede sine interne forbrugs- og afregningsløsninger for at håndtere hyppigere måleraflæsninger og mere detaljerede forbrugsopgørelser til både privat- og erhvervskunder.
+
+**Konkret udviklingsarbejde:**
+* Udviklede nye beregnings- og valideringsrutiner til kontrol af indkomne forbrugsdata før fakturering.
+* Fejlrettede uoverensstemmelser i afregningsgrundlag og kundesaldi i tæt dialog med kundeservice og regnskab.
+* Vedligeholdt eksisterende forretningslogik ved sæson- og tarifskift og skrev dokumentation til drifts- og testteamet.
+* Gennemførte systematisk funktionstest og regressionstest forud for hver månedlig driftsopdatering.
+
+**Resultat og overdragelse:** Antallet af manuelle korrektioner på slutafregninger blev reduceret mærkbart over toårsperioden, og løsningerne blev overdraget med fuld testdækning.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Civilingeniør i softwareteknologi**, dansk teknisk universitet (2016)
+* **TOGAF 9 Certified**, enterprise- og løsningsarkitektur (2021)
+* **SAFe for Architects**, agil arkitektur i større programmer (2023)
+* **ITIL 4 Foundation**, drifts- og ændringsstyring (2020)
+* **Certified ScrumMaster (CSM)**, agilt samarbejde og leverancestyring (2019)

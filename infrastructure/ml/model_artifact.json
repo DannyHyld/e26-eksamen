@@ -1,5 +1,5 @@
 {
-  "model_version": "logreg-v1",
+  "model_version": "logreg-v2",
   "seed": 42,
   "feature_names": [
     "rolle_match",
@@ -12,53 +12,53 @@
     "antal_matchede_teknologier"
   ],
   "scaler_mean": [
-    0.12786324786324788,
-    0.15008547008547007,
-    0.09176638176638176,
-    0.14034188034188033,
-    0.27499259888601046,
-    0.2687046692674626,
-    0.031794871794871796,
-    0.3435897435897436
+    0.13696763202725723,
+    0.1543441226575809,
+    0.09301533219761499,
+    0.14395229982964225,
+    0.28606828066210027,
+    0.28783579337145554,
+    0.034412265758091996,
+    0.3485519591141397
   ],
   "scaler_scale": [
-    0.3339374757482496,
-    0.35715517881544095,
-    0.24473586849408543,
-    0.34025614188754005,
-    0.6944646460929433,
-    0.7304502487456122,
-    0.17545357768485942,
-    0.9158980101643343
+    0.3438131757279058,
+    0.36127830610022094,
+    0.24564819812819272,
+    0.343560946251786,
+    0.7139415855077366,
+    0.7632108637940477,
+    0.18228565967592195,
+    0.9200458002499127
   ],
   "coefficients": [
-    0.6273077847520099,
-    0.49940987128809194,
-    0.8961691150753915,
-    0.1056886347350521,
-    0.7773554019116603,
-    0.3727541107180563,
-    0.4402467802933229,
-    0.5667490677770323
+    0.2119963859945865,
+    0.646483209784684,
+    1.1731827245290547,
+    -0.050349894856210275,
+    0.5713751622442238,
+    0.7844728730117633,
+    0.39863243563953127,
+    0.42084220224404884
   ],
-  "intercept": -7.937384789063704,
+  "intercept": -7.658499544414339,
   "eval_summary": {
     "train_opgaver": 24,
     "test_opgaver": 6,
-    "train_eksempler": 2925,
-    "test_eksempler": 695,
-    "kandidatfelt_eksempler": 128,
+    "train_eksempler": 2935,
+    "test_eksempler": 705,
+    "kandidatfelt_eksempler": 132,
     "precision_at_5": 1.0,
     "recall_at_5": 0.4869,
-    "sharepoint_kql_precision_at_5": 0.4,
-    "sharepoint_kql_recall_at_5": 0.1867,
-    "noegleords_scorer_precision_at_5": 0.8667,
-    "noegleords_scorer_recall_at_5": 0.4253,
-    "delta_precision_at_5_vs_sharepoint": 0.6,
-    "delta_precision_at_5_vs_noegleord": 0.1333,
-    "roc_auc": 0.9983,
-    "brier_score": 0.011,
-    "roc_auc_kandidatfelt": 0.9823,
-    "brier_score_kandidatfelt": 0.0596
+    "sharepoint_kql_precision_at_5": 0.4333,
+    "sharepoint_kql_recall_at_5": 0.1927,
+    "noegleords_scorer_precision_at_5": 0.8,
+    "noegleords_scorer_recall_at_5": 0.3963,
+    "delta_precision_at_5_vs_sharepoint": 0.5667,
+    "delta_precision_at_5_vs_noegleord": 0.2,
+    "roc_auc": 0.9976,
+    "brier_score": 0.0117,
+    "roc_auc_kandidatfelt": 0.9767,
+    "brier_score_kandidatfelt": 0.0626
   }
 }

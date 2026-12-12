@@ -1,28 +1,97 @@
-Testkonsulent 190
-Mail: konsulent190@example.com
+CV: Testkonsulent 190
+Senior IT-sikkerhedsspecialist
+
+Nøgledata
+Navn: Testkonsulent 190
+E-mail: konsulent190@example.com
 Telefon: +45 00 00 01 90
 Adresse: Testvej 190, 0000 Testby
+Status: Aktiv selvstændig konsulent
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse
 
-PROFIL
-Sikkerhedsgodkendt it-sikkerhedsspecialist med ti års samlet erfaring fordelt på ni år i banksektoren (2017 til 2026) og ét år i den offentlige sektor (2016 til 2017). Testkonsulent 190 arbejder udelukkende med at designe, fastlægge og gennemføre modstandsdygtige sikkerhedsløsninger på tværs af forretning og teknik.
+Profil og samarbejdsform
+Testkonsulent 190 har ti års samlet erfaring som sikkerhedsspecialist fordelt på ni år i bank- og finanssektoren og et års indledende erfaring i den offentlige sektor. Min styrke ligger i at omsætte komplekse regulatoriske krav og trusselsbilleder til konkret, gennemførbar sikkerhedsarkitektur, som både it-drift, udviklingsteams og forretningsledelse kan arbejde efter i hverdagen.
 
-ERFARING (NYESTE FØRST)
+I samarbejdet er jeg rolig, analytisk og tydelig omkring risici. Finansielle virksomheder og statslige myndigheder har ikke brug for generelle sikkerhedsrapporter uden prioritering, så jeg fokuserer altid på at synliggøre de væsentligste sårbarheder, de konkrete arkitekturvalg og den forretningsmæssige konsekvens ved at udskyde en beslutning. I pressede tilsynsforløb eller ved skærpede hændelsessituationer skaber jeg struktur, holder fast i klare beslutningsspor og formidler tekniske sikkerhedsforhold i et nøgternt sprog over for direktion, revision og eksterne myndigheder.
 
-2017 til 2026: It-sikkerhedsspecialist, nordisk bankkoncern (bank)
-  * Fastlagde fra 2017 bankens overordnede arkitektur for Zero Trust (ni års erfaring) med fokus på identitetskontrol, netværkssegmentering og mindste rettighedsprincip.
-  * Designede fra 2019 styrings- og kontrolrammer til efterlevelse af NIS2 (syv års erfaring), herunder risikovurderinger og krav til kritiske leverandører.
-  * Var fra 2021 arkitekt for indretning og videreudvikling af bankens SIEM-opsætning (fem års erfaring), hvor logkilder, alarmkriterier og eskalering blev tegnet i samarbejde med sikkerhedsdriften.
-  * Sparrede løbende med direktion, compliance og revision i agile leveranceforløb.
+Faglige fokusområder
+* Roller og brancher: 9 år som sikkerhedsspecialist i banksektoren (slutningen af 2017 til december 2026) samt 1 år som sikkerhedsspecialist i den offentlige sektor (efteråret 2016 til efteråret 2017).
+* Kerneområder og teknologier: Zero Trust (9 år i bank), NIS2 (7 år i bank), SIEM (5 år i bank) og SAP S/4HANA (1 år i offentlig sektor).
+* Arbejdsform: Design af sikkerhedsarkitektur, kontrolrammeværk, målbilleder, overvågningsdesign, risikovurderinger og arkitekturstyring.
+* Metoder: PRINCE2, ITIL, TOGAF og agil leverance i regulerede organisationer.
 
-2016 til 2017: Sikkerhedsspecialist, statslig myndighed (offentlig)
-  * Testkonsulent 190 designede i ét år roller, adgangsmodeller og sikkerhedskontroller til et offentligt økonomisystem på SAP S/4HANA.
-  * Udarbejdede dokumentation til intern revision og koordinerede sikkerhedsgodkendelser med projektets interessenter.
+Kundeopgaver og ansættelser
 
-OVERSIGT OVER TEKNOLOGIER OG ÅR
-* Zero Trust: 9 år (bank)
-* NIS2: 7 år (bank)
-* SIEM: 5 år (bank)
-* SAP S/4HANA: 1 år (offentlig)
+Nordisk bank- og finanskoncern (bank)
+Periode: Foråret 2024 til december 2026
+Rolle: Senior sikkerhedsspecialist
+Baggrund: Koncernen skulle gennemføre en samlet styrkelse af sin tekniske og organisatoriske modstandskraft på tværs af nordiske forretningsenheder for at leve op til skærpede europæiske sikkerhedskrav og øgede trusler mod betalings- og kernebankssystemer.
+Eget bidrag:
+* Var arkitekt for koncernens tværgående målbillede for Zero Trust på tværs af interne netværk, applikationer og brugeradgange, herunder klare principper for segmentering og løbende verifikation.
+* Designede det overordnede efterlevelses- og kontrolrammeværk for NIS2, så risikostyring, leverandørsikkerhed og hændelsesrapportering hang direkte sammen med bankens eksisterende driftsprocesser.
+* Fastlagde arkitektur og korreleringsregler for central logindsamling og trusselsdetektion i SIEM, så kritiske afvigelser i betalings- og kundesystemer blev opfanget hurtigere.
+* Gennemførte løbende arkitekturgennemgange af nye digitale initiativer og stillede bindende sikkerhedskrav før driftsætning.
+* Rådgav koncernens sikkerhedsledelse og forberedte dokumentation til både intern revision og eksterne tilsynsmyndigheder.
+Resultat og overdragelse: Banken gennemgik ekstern gennemgang af sin NIS2-parathed uden kritiske anmærkninger, og både overvågningsregler og Zero Trust-principper blev forankret i det faste sikkerhedsteam.
+Teknologier: Zero Trust, NIS2, SIEM.
 
-UDDANNELSE, SPROG OG SIKKERHEDSGODKENDELSE
-Uddannet cand.merc.(it) med kurser i ITIL og risikostyring. Arbejder flydende på dansk og engelsk. Har aktiv sikkerhedsgodkendelse.
+Større dansk detailbank (bank)
+Periode: Slutningen af 2021 til foråret 2024
+Rolle: Sikkerhedsspecialist
+Baggrund: Banken oplevede voksende kompleksitet i sit it-landskab og ønskede en sammenhængende sikkerhedsarkitektur med bedre synlighed i hændelser samt forberedelse til kommende myndighedskrav.
+Eget bidrag:
+* Designede en trinvis udrulningsmodel for Zero Trust, der afskaffede bred netværkstillid og indførte strammere adgangsgrænser omkring bankens kerneapplikationer.
+* Tegnede sikkerhedsløsningen for bankens centrale overvågning i SIEM, herunder udvælgelse af kritiske logkilder, varslingsniveauer og eskalationsspor til drifts- og beredskabsteamet.
+* Fastlagde krav og tekniske kontrolmål for bankens NIS2-program og kortlagde mangler i både forretningskritiske systemer og leverandøraftaler.
+* Faciliterede faste risikoworkshops med systemejere og udviklingsledere for at sikre realistiske handlingsplaner.
+* Udarbejdede målbillede og driftsvejledninger, som muliggjorde en glidende overdragelse til bankens interne sikkerhedsafdeling.
+Resultat og overdragelse: Banken fik markant kortere opdagelsestid på mistænkelig adfærd gennem SIEM og en godkendt flerårig plan for efterlevelse af NIS2.
+Teknologier: Zero Trust, NIS2, SIEM.
+
+Dansk realkredit- og bankkoncern (bank)
+Periode: Slutningen af 2019 til efteråret 2021
+Rolle: Sikkerhedsspecialist
+Baggrund: Koncernen indledte et flerårigt sikkerhedsprogram for at fremtidssikre sine kerneplatforme mod strengere europæisk regulering og mere målrettede angrebsmetoder.
+Eget bidrag:
+* Var arkitekt for koncernens tidlige tilpasning til NIS2 ved at omsætte direktivets kommende krav til tekniske arkitekturprincipper, beredskabsplaner og leverandørkrav.
+* Designede målbilledet for Zero Trust i koncernens centrale forretningsapplikationer med fokus på mindste rettighed og tydelig adskillelse mellem bruger-, drifts- og administrationszoner.
+* Kortlagde forretningskritiske dataflows og opstillede prioriterede risikoreducerende tiltag for direktionens sikkerhedsudvalg.
+* Kvalitetssikrede sikkerhedsdesignet i større projekter og sparrede løbende med interne løsningsarkitekter.
+Resultat og overdragelse: Koncernen fik et tidligt forspring i forberedelsen til NIS2 og et samlet designgrundlag for Zero Trust, som dannede rammen for de efterfølgende års investeringer.
+Teknologier: Zero Trust, NIS2.
+
+Regional dansk erhvervs- og privatbank (bank)
+Periode: Slutningen af 2017 til efteråret 2019
+Rolle: Sikkerhedsspecialist
+Baggrund: Banken gennemgik en modernisering af sine rådgiver- og selvbetjeningssystemer og ønskede at bygge sikkerheden ind fra starten frem for at lappe på den efter driftsætning.
+Eget bidrag:
+* Designede bankens første sammenhængende arkitekturprincipper for Zero Trust til afskærmning af kundedata og interne rådgiversystemer.
+* Fastlagde krav til adgangsadskillelse, godkendelsesflows og sporbarhed på tværs af bankens vigtigste forretningssystemer.
+* Udarbejdede trusselsvurderinger for nye løsninger i tæt samarbejde med projektledere og eksterne leverandører.
+* Bidrog til opbygning af en fast sikkerhedsgodkendelsesproces før ibrugtagning af nye systemændringer.
+Resultat og overdragelse: Testkonsulent 190 etablerede en varig sikkerhedsarkitekturpraksis i banken, som reducerede antallet af revisionsbemærkninger væsentligt.
+Teknologi: Zero Trust.
+
+Statslig styrelse (offentlig)
+Periode: Efteråret 2016 til efteråret 2017
+Rolle: Sikkerhedsspecialist
+Baggrund: Styrelsen forberedte implementeringen af et nyt centralt økonomi- og forvaltningssystem med strenge krav til funktionsadskillelse, adgangsstyring og revisionsspor.
+Eget bidrag:
+* Designede den overordnede sikkerheds- og rollearkitektur i SAP S/4HANA for at sikre klar funktionsadskillelse mellem bogføring, godkendelse og udbetaling.
+* Fastlagde sikkerhedskrav til adgangsmodeller, logning af følsomme transaktioner og periodisk rettighedsgennemgang i SAP S/4HANA.
+* Sparrede med styrelsens jurister, kontorchefer og ekstern implementeringspartner om myndighedskrav og godkendelsesprocedurer.
+* Dokumenterede sikkerhedskontroller og overgav det færdige design til styrelsens systemforvaltning og intern revision.
+Resultat og overdragelse: Løsningen blev godkendt ved revisionsgennemgangen uden væsentlige mangler i rolle- og adgangsdesignet.
+Teknologi: SAP S/4HANA.
+
+Uddannelse, kurser og certificeringer
+* Cand.scient. i it-sikkerhed og systemdesign, dansk universitet, 2011 til 2016.
+* TOGAF certificering i enterprise- og sikkerhedsarkitektur, 2020.
+* ITIL Foundation, fokus på hændelses- og problemstyring, 2018.
+* PRINCE2 Foundation, projektstyring i regulerede miljøer, 2019.
+* Kursusforløb i agil leverance og sikkerhedsstyring i store udviklingsprogrammer, 2022.
+
+Sprog og sikkerhedsgodkendelse
+* Dansk: Modersmål, flydende i skrift og tale.
+* Engelsk: Flydende i skrift og tale, omfattende erfaring fra nordiske og internationale finanskoncerner.
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

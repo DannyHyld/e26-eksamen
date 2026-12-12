@@ -1,12 +1,103 @@
-Testkonsulent 279
-konsulent279@example.com, +45 00 00 02 79, Testvej 279, 0000 Testby
+TESTKONSULENT 279
+Projektleder med 10 års erfaring fra den offentlige sektor
 
-Gennem ti år, fra 2016 til 2026, har Testkonsulent 279 arbejdet som projektleder og leveranceleder i den offentlige sektor. Opgaverne har primært handlet om at lede datadrevne initiativer og ledelsesinformation fra første foranalyse til stabil drift i tæt samarbejde med styrelser, kommunale forvaltninger og eksterne leverandører. Konsulenten fokuserer fuldt ud på planlægning, økonomi, interessenthåndtering og fremdriftsstyring, mens de tekniske teams tager sig af selve udviklingen.
+Kontakt: konsulent279@example.com | +45 00 00 02 79 | Testvej 279, 0000 Testby
 
-I de seneste fem år, fra 2021 til 2026, har konsulenten ledet en række større rapporteringsprojekter baseret på Power BI. Her omfattede ansvaret koordinering af forretningskrav, styring af tidsplaner, budgetansvar og forankring hos brugerne i forvaltningen. Overlappende og forud for dette, fra 2019 til 2023, styrede Testkonsulent 279 et fireårigt moderniseringsforløb af centrale datastrømme, hvor løsningerne byggede på Spark.
+HVEM ER JEG SOM PROJEKTLEDER
+Jeg har de seneste ti år ledet it- og dataprojekter i statslige styrelser, regioner og kommuner. I stedet for at begynde med en lang liste af stikord foretrækker jeg at lade selve opgaverne fortælle, hvad jeg kan, og hvordan jeg skaber fremdrift. Min rolle har gennem hele karrieren været at samle forretning, analytikere, udviklere og ledelse om et fælles mål, så projekter ikke sander til i uklare beslutninger eller modstridende ønsker mellem kontorer.
 
-Tidligere i forløbet, fra 2017 til 2020, havde konsulenten i tre år projektledelsen for udviklingsforløb omkring dataværktøjer i Python, hvor opgaven var at koordinere mellem analytikere, udviklere og styregruppe. Det første år i det offentlige (2016 til 2017) gik med projektkoordinering og gevinstrealisering på tværgående digitaliseringsindsatser. Arbejdet er gennemført efter PRINCE2, SAFe og agil leverance.
+I hverdagen er Testkonsulent 279 den projektleder, der holder styr på de kedelige, men afgørende detaljer: hvem der træffer beslutningen på fredag, hvad en ændring koster på budgettet, og hvilken afhængighed der vælter tidsplanen om seks uger, hvis vi ikke handler i dag. Jeg taler lige ubesværet med departements- og kontorchefer som med tekniske specialister, og jeg bruger meget energi på at oversætte mellem forvaltningens behov og udviklingsteamets virkelighed. Jeg tror på åbenhed om risici, korte beslutningsoplæg og en uhøjtidelig tone i projektgruppen, hvor problemer kommer på bordet med det samme.
 
-Uddannelse: Cand.polit. med efteruddannelse i PRINCE2 Practitioner og offentlig projektstyring.
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+OPGAVER OG ANSÆTTELSER I DEN OFFENTLIGE SEKTOR (2016 TIL 2026)
+
+Januar 2025 til december 2026: Statslig styrelse (Offentlig sektor)
+Rolle: Senior projektleder
+Styrelsen havde i flere år kæmpet med fragmenterede datakilder på tværs af fire fagkontorer, hvilket gjorde den månedlige sags- og økonomistyring både langsom og sårbar over for fejl. Jeg blev hentet ind for at samle indsatsen i et samlet udviklings- og implementeringsprojekt med klart ledelsesfokus.
+I hverdagen udførte jeg følgende opgaver:
+* Ledte et tværgående projektteam på 12 deltagere bestående af forretningskonsulenter, dataingeniører, analytikere og repræsentanter fra fagkontorerne.
+* Havde budgetansvar for projektets samlede ramme på 11 millioner kroner og udarbejdede månedlige prognoser og afvigelsesforklaringer til styregruppen.
+* Styrede fremdriften i leverancerne, hvor teamet byggede datapipelines i Python og Spark samt opbyggede nye ledelsesrapporter i Power BI.
+* Koordinerede juridiske og sikkerhedsmæssige afklaringer med styrelsens databeskyttelsesrådgiver og it-sikkerhedsansvarlige, så godkendelser ikke blev en flaskehals.
+* Var ansvarlig for interessenthåndtering på kontorchefniveau samt for planlægning af uddannelse og ibrugtagning for over 180 medarbejdere.
+* Ledte den afsluttende overdragelse til forvaltnings- og driftsorganisationen, herunder aftaler om ejerskab for nye rapporter og datakvalitet.
+Resultat: Styrelsen fik én fælles og rettidig ledelsesrapportering, som nedbragte den månedlige klargøringstid fra otte arbejdsdage til én arbejdsdag, og projektet blev afsluttet 4 procent under budget.
+Anvendte teknologier i projektet: Python, Spark, Power BI.
+
+Januar 2024 til december 2024: Regional it- og analyseafdeling (Offentlig sektor)
+Rolle: IT-projektleder
+Regionen ønskede et bedre datagrundlag til kapacitetsplanlægning og opfølgning på ventetider på tværs af flere driftsenheder. Tidligere var analyserne spredt på lokale udtræk, som ofte gav forskellige tal ved direktionsmøder.
+Mine opgaver i projektet var:
+* Ledte projektet fra opstart og gevinstplan til idriftsættelse af første og anden leverancebølge.
+* Var ansvarlig for samarbejdet med en ekstern leverandør og fulgte ugentligt op på leveranceaftaler, milepæle og kvalitet.
+* Koordinerede prioriteringen af krav mellem kliniske planlæggere, økonomikonsulenter og det tekniske team, der arbejdede med databehandling i Python og Spark samt visuel rapportering i Power BI.
+* Styrede risikobilledet og håndterede ressourceflaskehalse hos nøglemedarbejdere i regionens egne driftsenheder.
+* Forberedte beslutningsoplæg til styregruppen og sikrede klar prioritering, når nye ønsker fra forvaltningen skulle vejes op mod tidsplanen.
+Resultat: Begge leverancebølger blev sat i drift som planlagt, og regionens planlægningsenheder fik et ensartet og verificeret talgrundlag, der halverede diskussionerne om datadefinitioner på ledelsesmøder.
+Anvendte teknologier i projektet: Python, Spark, Power BI.
+
+Januar 2023 til december 2023: Større dansk kommune (Offentlig sektor)
+Rolle: Projektleder
+Kommunen stod foran en modernisering af sin samlede ledelsesinformation inden for borgerservice, beskæftigelse og økonomi, hvor eksisterende løsninger ikke længere kunne følge med den stigende mængde registerdata.
+Hvad jeg stod for i det daglige:
+* Ledte et projektteam på ni personer på tværs af kommunens it-afdeling, økonomikontor og fagspecialister.
+* Havde budgetansvar for projektets indkøb af eksterne specialisttimer og fulgte løbende op på realiserede udgifter mod godkendt bevilling.
+* Styrede de to ugers sprintplanlægninger efter Scrum, så forretningsenhederne løbende kunne afprøve nye visninger i Power BI og give konkret feedback.
+* Koordinerede samarbejdet omkring tunge datakørsler i Spark, så opdateringstiderne overholdt de aftalte morgenfrister for kommunens ledere.
+* Var ansvarlig for implementeringsplan, nøglebrugertræning og intern kommunikation i fem forvaltninger.
+Resultat: Over 250 ledere og controllere fik adgang til dagligt opdaterede nøgletal, og antallet af manuelle hasteudtræk til byrådsudvalg faldt med over 40 procent.
+Anvendte teknologier i projektet: Spark, Power BI.
+
+Januar 2022 til december 2022: Kommunalt it-fællesskab (Offentlig sektor)
+Rolle: Projektleder
+Syv samarbejdende kommuner ønskede en fælles tilgang til opfølgning på økonomi og servicemål, så man kunne dele viden og sammenligne nøgletal uden at hver kommune skulle bygge egne rapporter fra bunden.
+Her bestod mit arbejde af:
+* Ledte tværkommunale arbejdsgrupper med repræsentanter fra økonomi- og fagforvaltningerne i alle syv kommuner.
+* Var ansvarlig for fælles tidsplan, mødekalender og forankring i den tværkommunale styregruppe.
+* Koordinerede afklaring af fælles begrebsdefinitioner, så udviklerne i it-fællesskabet kunne opbygge standardiserede rapporter i Power BI.
+* Styrede pilottest i to foregangskommuner og samlede ændringsønsker, før løsningen blev rullet ud til resten af kredsen.
+* Ledte udarbejdelsen af en enkel forvaltningsmodel for, hvordan nye rapportønsker fremover skulle prioriteres og finansieres i fællesskabet.
+Resultat: Alle syv kommuner tog den fælles rapporteringspakke i brug inden årets udgang, og Testkonsulent 279 fik særlig ros i den afsluttende evaluering for at skabe enighed på tværs af meget forskellige kommunale behov.
+Anvendte teknologier i projektet: Power BI.
+
+Juli 2020 til december 2021: Statsligt tilskuds- og analysekontor (Offentlig sektor)
+Rolle: Projektleder
+Kontoret skulle gennemføre en større datamigrering og omlægning af ansøgnings- og tilskudsforvaltningen som følge af nye lovkrav og kortere sagsbehandlingsfrister.
+I den periode udførte jeg:
+* Ledte et komplekst lovforberedende it- og forretningsprojekt med 10 involverede medarbejdere og tæt tilknytning til kontorets jurister.
+* Havde budgetansvar og styrede projektets samlede tidsplan med faste lovbestemte skæringsdatoer, der ikke kunne rykkes.
+* Koordinerede udbudsproces, tilbudsgennemgang og kontraktstyring med en ekstern it-leverandør.
+* Var ansvarlig for accepttestforløbet med sagsbehandlere samt for nødprocedurer i overgangsperioden omkring lovens ikrafttrædelse.
+* Styrede den ugentlige rapportering til kontorchef og direktion, herunder eskalering og løsning af tværgående afhængigheder til andre myndigheder.
+Resultat: Den nye tilskudsordning åbnede til lovens ikrafttrædelsesdato uden nedetid, og den gennemsnitlige sagsbehandlingstid faldt allerede i første kvartal efter lanceringen.
+Anvendte teknologier i projektet: Forretnings-, udbuds- og implementeringsledelse uden specifik udviklingsteknologi.
+
+Januar 2019 til juni 2020: Offentlig forvaltningsmyndighed (Offentlig sektor)
+Rolle: Projektleder
+Myndigheden skulle gennemføre en organisatorisk og digital omlægning af sagsgange for at skabe ensartet sagsbehandling på tværs af tre geografiske afdelinger.
+Mit bidrag omfattede:
+* Ledte kortlægningen af eksisterende arbejdsgange i tæt samarbejde med teamledere og erfarne sagsbehandlere.
+* Var ansvarlig for projektplan, risikostyring og løbende gevinstopfølgning over for ledelsen.
+* Koordinerede tilpasninger af interne skabeloner, vejledninger og it-understøttelse med myndighedens interne it-afdeling.
+* Styrede gennemførelsen af undervisningsforløb og løbende opsamling af erfaringer efter overgangen til nye arbejdsgange.
+Resultat: De tre afdelinger opnåede ensartede arbejdsgange og kortere oplæringstid for nyansatte medarbejdere.
+Anvendte teknologier i projektet: Organisatorisk implementering og procesprojekt.
+
+December 2016 til december 2018: Regional forvaltning (Offentlig sektor)
+Rolle: Projektleder
+Forvaltningen igangsatte en række tværgående digitaliseringsprojekter med fokus på bedre borgerkommunikation og hurtigere intern sagsfordeling.
+Jeg stod for:
+* Ledte fire mindre og mellemstore digitaliseringsprojekter parallelt med budgetansvar på op til 3 millioner kroner pr. projekt.
+* Koordinerede brugertest, interessentmøder og godkendelsesprocesser mellem forvaltning, kommunikationsafdeling og it-drift.
+* Var ansvarlig for fremdriftsrapportering, projektregnskab og dokumenteret afslutning med erfaringsopsamling.
+* Styrede overdragelsen af nye digitale løsninger til driftsansvarlige og sikrede faste opfølgningsmøder efter idriftsættelse.
+Resultat: Alle fire projekter blev afleveret inden for aftalt tid og økonomi og dannede grundlag for forvaltningens videre digitaliseringsplan.
+Anvendte teknologier i projektet: Generel digitaliserings- og projektledelse.
+
+UDDANNELSE, METODER OG PRAKTISKE OPLYSNINGER
+* Cand.scient.pol., Dansk Universitet, 2011 til 2016
+* PRINCE2 Practitioner, 2018
+* Scrum Master-certificering, 2020
+* Grundkursus i TOGAF og offentlig it-arkitekturstyring, 2022
+* Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
+* Status: Aktiv og klar til nye projektlederopgaver i den offentlige sektor

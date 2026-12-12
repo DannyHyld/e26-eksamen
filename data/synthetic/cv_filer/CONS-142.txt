@@ -1,10 +1,123 @@
-Testkonsulent 142
-konsulent142@example.com | +45 00 00 01 42 | Testvej 142, 0000 Testby
+# Konsulent-CV: Testkonsulent 142
 
-Gennem ni år, fra 2017 til 2026, har Testkonsulent 142 virket som projektleder i banksektoren med ansvar for komplekse leverancer, hvor forretning, compliance og IT skal mødes på fælles grund. De første fem år gjaldt bredere bankprogrammer med fokus på driftsmodning, leverandørstyring og forandringsledelse på tværs af afdelinger, inden fokus fra 2022 samlede sig om bankens sikkerhedsprogrammer.
+Navn: Testkonsulent 142
+Mail: konsulent142@example.com
+Telefon: +45 00 00 01 42
+Adresse: Testvej 142, 0000 Testby
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-Fra 2022 til 2026 ledte Testkonsulent 142 et flerårigt complianceprogram omkring ISO 27001, hvilket svarer til fire års sammenhængende erfaring med at styre politikforankring, risikoworkshops og ekstern auditforberedelse. I samme fireårige periode fra 2022 til 2026 var konsulenten ansvarlig for udrulningen af et program for Zero Trust på tværs af bankens interne arbejdsstationer og kernefunktioner, herunder budgetansvar, milepælsopfølgning og rapportering til direktion og styregruppe.
+## Konsulentprofil
 
-De seneste to år, fra 2024 til 2026, koordinerede konsulenten desuden indførelsen af en ny arbejdsgang omkring SIEM i bankens sikkerhedscenter. Her lå opgaven udelukkende i projektstyring, tidsplanlægning, kontraktforhandling med leverandører og afstemning mellem driftsorganisationen og sikkerhedsteamet, så overgangen fra implementering til fast drift forløb uden afbrydelser.
+Testkonsulent 142 er en struktureret og driftsorienteret it-projektleder med 9 års erfaring udelukkende fra bank- og finanssektoren. Erfaringen dækker både forretningsnære digitaliseringsprojekter, regulatoriske forløb og komplekse sikkerhedsprogrammer med fokus på ISO 27001, Zero Trust og SIEM. Konsulenten har gyldig sikkerhedsgodkendelse og er vant til at arbejde i stærkt regulerede pengeinstitutter med skærpede krav til dokumentation, risikostyring og ledelsesrapportering.
 
-Arbejdsformen bygger på struktureret styring efter PRINCE2 og ITIL kombineret med faste opfølgningsmøder i Scrum teams. Testkonsulent 142 har gennemført kurser i interessenthåndtering og programledelse i finansielle virksomheder. Konsulenten taler og skriver flydende dansk og engelsk og er sikkerhedsgodkendt.
+I det daglige samarbejde skaber konsulenten fremdrift gennem klare aftaler, gennemsigtige tidsplaner og rettidig eskalering af risici. Samarbejdet med både tekniske specialister, jurister, forretningsenheder og øverste ledelse bygger på en praktisk og løsningsorienteret tilgang uden overflødigt bureaukrati. Når projekter krydser flere afdelinger eller eksterne leverandører, tager konsulenten tydeligt ejerskab for koordinering, afhængigheder og beslutningskraft.
+
+Konsulentens rolle er rendyrket projekt- og programledelse. Det tekniske design og den praktiske implementering udføres af specialiserede arkitekter og teknikere, mens konsulenten styrer rammer, økonomi, bemanding, leverandører, testforløb og forankring i bankens organisation.
+
+## Udvalgte nøgleresultater i banksektoren
+
+- Ledte en større dansk detailbank gennem et toårigt informationssikkerhedsprogram, der forenede efterlevelse af ISO 27001, udrulning af Zero Trust og etablering af SIEM inden for aftalt budget og tidsplan.
+- Styrede et tværgående sikkerheds- og modenhedsprogram i en nordisk finanskoncern på tværs af fire forretningsområder og seks eksterne leverandører uden væsentlige forsinkelser.
+- Gennemførte omlægning af kredit- og sagsbehandlingsprocesser i et landsdækkende pengeinstitut med dokumenteret reduktion i manuel sagsbehandlingstid og høj brugertilfredshed.
+
+## Erfaringsoversigt
+
+- Projektleder i banksektoren: 9 år (januar 2018 til december 2026), ansvarlig for projektstyring, budgetansvar, risikostyring, interessenthåndtering og leverandørstyring.
+- ISO 27001: 4 års erfaring som projektleder for styring, implementering og certificeringsforberedelse i bankmiljøer.
+- Zero Trust: 4 års erfaring som projektleder for programplanlægning, udrulning og interessentforankring af sikkerhedsinitiativer baseret på Zero Trust.
+- SIEM: 2 års erfaring som projektleder for etablering, indfasning og driftsmæssig overdragelse af sikkerhedsovervågning med SIEM.
+
+## Kundeopgaver
+
+### Senior it-projektleder, Større dansk detailbank (bank)
+Periode: Januar 2025 til december 2026 (2 år)
+Områder og teknologiske rammer i projektet: ISO 27001, Zero Trust, SIEM
+
+Forretningsmæssig baggrund: Banken skulle løfte sin samlede informationssikkerhed og beredskabsevne i lyset af skærpede finansielle myndighedskrav og ønsket om en ensartet styringsmodel på tværs af forretning og it-drift.
+
+Konkrete opgaver og ansvarsområder:
+- Ledte et tværgående sikkerhedsprogram med mere end 25 tilknyttede interne specialister og eksterne konsulenter.
+- Havde budgetansvar for projektets samlede økonomiramme og rapporterede månedligt om fremdrift, afvigelser og risici til bankens direktion og styregruppe.
+- Styrede forløbet for etablering og indfasning af bankens nye overvågningsplatform baseret på SIEM fra kravindsamling og leverandørvalg til overdragelse i fast sikkerhedsdrift.
+- Koordinerede indsatsen for at bringe forretningskritiske systemer og adgangsprocesser i overensstemmelse med principperne i Zero Trust.
+- Var ansvarlig for projektplanen omkring opbygning af ledelsessystem, kontroller og dokumentation efter ISO 27001 frem mod uafhængig ekstern revision.
+- Koordinerede testforløb, beredskabsøvelser og træning af drifts- og forretningsenheder inden ibrugtagning.
+
+Resultater: Banken opnåede anbefaling til certificering efter ISO 27001, idriftsatte SIEM med aftalt dækning af kritiske banktjenester og gennemførte første hovedbølge af Zero Trust til tiden og inden for budget.
+
+### Projektleder for sikkerhedsprogram, Nordisk finanskoncern (bank)
+Periode: Januar 2023 til december 2024 (2 år)
+Områder og teknologiske rammer i projektet: ISO 27001, Zero Trust
+
+Forretningsmæssig baggrund: Efter flere organisatoriske sammenlægninger havde finanskoncernen forskelligartede sikkerhedsprocedurer i sine bankenheder og ønskede én fælles governance- og sikkerhedsstandard.
+
+Konkrete opgaver og ansvarsområder:
+- Ledte harmoniseringen af informationssikkerhedsledelse efter ISO 27001 på tværs af koncernens danske og nordiske bankenheder.
+- Styrede et flerårigt transformationsspor for indførelse af Zero Trust i samarbejde med sikkerhedsarkitekter, driftsansvarlige og forretningsejere.
+- Var ansvarlig for programplan, milepæle, ressourceallokering og styring af afhængigheder mod øvrige it-programmer i banken.
+- Koordinerede leverancer fra eksterne rådgivere og sikkerhedsleverandører samt håndterede kontraktuelle milepæle og godkendelser.
+- Faciliterede styregruppemøder på både dansk og engelsk og udarbejdede beslutningsoplæg ved prioritering af omfang og tidsplan.
+
+Resultater: Koncernen etablerede en fælles styringsramme under ISO 27001, lukkede samtlige højt prioriterede revisionsbemærkninger og fik en vedtaget og igangsat udrulningsplan for Zero Trust.
+
+### It-projektleder, Dansk erhvervsbank (bank)
+Periode: Januar 2022 til december 2022 (1 år)
+
+Forretningsmæssig baggrund: Erhvervsbanken havde behov for en ny samlet proces og it-understøttelse til løbende kundekendskab, risikovurdering og intern kontrol for mellemstore og store erhvervskunder.
+
+Konkrete opgaver og ansvarsområder:
+- Ledte projektet fra foranalyse til fuld implementering i bankens erhvervsafdelinger.
+- Styrede samarbejdet mellem bankens compliance-enhed, rådgivere, it-udvikling og ekstern systemleverandør.
+- Havde budgetansvar og sikrede stram opfølgning på ændringsønsker, så projektet holdt sig inden for aftalt omfang.
+- Koordinerede forretningstest, datakvalitetskontrol og oplæring af 140 erhvervsrådgivere, hvor Testkonsulent 142 stod for den samlede udrulningsplan.
+- Var ansvarlig for risikolog, statusrapportering og overdragelse til bankens interne driftsorganisation.
+
+Resultater: Løsningen blev taget i brug uden driftsforstyrrelser, og gennemløbstiden ved periodisk gennemgang af erhvervskunder blev reduceret mærkbart.
+
+### Projektleder, Dansk realkredit- og bankkoncern (bank)
+Periode: Januar 2021 til december 2021 (1 år)
+
+Forretningsmæssig baggrund: Koncernen ønskede at samle kundevendte rådgivnings- og låneprocesser for at skabe en mere ensartet kundeoplevelse og nedbringe dobbeltarbejde mellem bank- og realkreditrådgivere.
+
+Konkrete opgaver og ansvarsområder:
+- Ledte et tværorganisatorisk projekt med deltagelse fra produktudvikling, kreditafdeling, rådgivernetværk og it-leveranceorganisation.
+- Styrede tidsplan, leverancekvalitet og forretningsmæssige acceptkriterier på tværs af fire delprojekter.
+- Koordinerede pilotafprøvning i udvalgte filialer og opsamlede tilbagemeldinger til justering før landsdækkende udrulning.
+- Var ansvarlig for kommunikationsplan og ledelsesforankring i bankens regionale enheder.
+
+Resultater: Rådgiverne fik et enklere og mere sammenhængende arbejdsforløb ved boligfinansiering, og antallet af fejlbehæftede lånesager ved overlevering til sagsbehandling faldt.
+
+### Projektleder, Landsdækkende pengeinstitut (bank)
+Periode: Januar 2019 til december 2020 (2 år)
+
+Forretningsmæssig baggrund: Pengeinstituttet skulle modernisere sine interne kreditgodkendelses- og sagsbehandlingsprocesser for at imødekomme højere krav til sporbarhed og hurtigere svar til privat- og erhvervskunder.
+
+Konkrete opgaver og ansvarsområder:
+- Ledte hele gennemførelsesfasen for moderniseringen af bankens kreditforløb på tværs af hovedkontor og filialer.
+- Havde budgetansvar og styrede løbende ressourcetræk fra både forretningsspecialister og eksterne leverandører.
+- Koordinerede kravprioritering, brugertest og godkendelsesforløb med kreditkomité, revision og it-drift.
+- Var ansvarlig for overdragelsesplan, beredskab ved ibrugtagning og opfølgning på gevinstrealisering i de første seks måneder efter lancering.
+
+Resultater: Kreditprocessen blev gennemført med væsentligt færre manuelle arbejdsgange, fuld dokumentation til intern revision og kortere svartider over for kunderne.
+
+### It-projektleder, International bankkoncern med dansk afdeling (bank)
+Periode: Januar 2018 til december 2018 (1 år)
+
+Forretningsmæssig baggrund: Den danske afdeling skulle indføre en fælles styringsmodel for leverandøropfølgning, ændringsstyring og it-projekter i tråd med koncernens internationale retningslinjer.
+
+Konkrete opgaver og ansvarsområder:
+- Ledte indførelsen af den nye projekt- og leverandørstyringsmodel i den danske organisation.
+- Koordinerede tilpasninger med internationale interessenter i koncernens hovedkontor på engelsk.
+- Styrede overgangen for igangværende bankprojekter til de nye rapporterings- og godkendelsesprocesser.
+- Var ansvarlig for gennemførelse af workshops og træning af interne projektkoordinatorer og systemejere.
+
+Resultater: Den danske afdeling opnåede fuld efterlevelse af koncernens styringskrav inden årets udgang og fik et bedre overblik over leverandørforpligtelser og projektportefølje.
+
+## Uddannelse, metodecertificeringer, sprog og sikkerhedsgodkendelse
+
+- Uddannelse: Cand.merc. i projekt- og forandringsledelse, Dansk handelshøjskole (2017)
+- Certificeringer: PRINCE2 Practitioner, SAFe Agilist, Scrum Master og ITIL Foundation
+- Kurser: Finansiel risikostyring i pengeinstitutter, ledelse af informationssikkerhedsprogrammer og it-kontraktstyring
+- Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

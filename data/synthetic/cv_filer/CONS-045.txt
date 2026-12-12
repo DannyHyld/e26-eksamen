@@ -1,19 +1,115 @@
-Testkonsulent 045
-konsulent045@example.com
-+45 00 00 00 45
-Testvej 45, 0000 Testby
+# CURRICULUM VITAE
 
-Ledelsesprofil
-Erfaren IT-projektleder med samlet otte års erfaring fra komplekse programmer i energisektoren og medicinalbranchen. Testkonsulent 045 styrer tidsplaner, økonomi, risici og leverandørsamarbejde med klar rapportering til styregrupper og topledelse.
+**Navn:** Testkonsulent 045
+**Mail:** konsulent045@example.com
+**Telefon:** +45 00 00 00 45
+**Adresse:** Testvej 45, 0000 Testby
+**Status:** Aktiv konsulent
+**Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse
 
-Projektledelse i energisektoren (2021 til 2026, fem år)
-* Ledte et femårigt transformationsprogram centreret omkring SAP S/4HANA og driftsplatformen SAP Basis, med fuldt budgetansvar og koordinering på tværs af forretningsenheder og eksterne konsulenthuse.
-* Var i tre år (2023 til 2026) ansvarlig for udrulningsprojekter omkring nye brugerflader i Fiori, herunder interessenthåndtering, forandringsledelse og testkoordinering med slutbrugere.
-* Koordinerede i to år (2021 til 2023) tilpasningsforløb og leveranceplaner for udviklingsteams omkring ABAP, hvor fokus var på leverancestyring, godkendelseskriterier og fremdriftsopfølgning.
+---
 
-Projektledelse i pharma (2018 til 2021, tre år)
-* Styrede gennem tre år regulatoriske IT-projekter i en medicinalvirksomhed med høje krav til dokumentation og validering.
-* Havde i et år (2020 til 2021) det overordnede projektansvar for et migreringsforløb, der omfattede planlægning og driftskoordinering omkring eksisterende kørsler i JCL.
+## Personlig og faglig profil
 
-Certificeringer og rammer
-PRINCE2 Practitioner, ITIL Foundation og kurser i programledelse og interessentstyring. Testkonsulent 045 kommunikerer ubesværet på både dansk og engelsk og er sikkerhedsgodkendt.
+Testkonsulent 045 er en struktureret og handlekraftig it-projektleder med otte års samlet ledelseserfaring fra komplekse og regulerede virksomheder: fem år i energisektoren (2022 til 2026) og tre år i lægemiddelbranchen (2019 til 2021). Gennem hele karrieren har rollen udelukkende været projektledelse, leverancestyring, budgetansvar og koordinering af tekniske og forretningsmæssige teams, uden selv at sidde med udvikling eller systemopsætning.
+
+I energisektoren har Testkonsulent 045 stået i spidsen for større moderniserings-, opgraderings- og udrulningsprojekter omkring SAP S/4HANA og SAP Basis gennem fem år, suppleret med tre års projektledelse af brugervendte løsninger i Fiori og to års ledelse af tilpasningsforløb i ABAP. Fra de første tre år i medicinalindustrien medbringer vedkommende en skarp disciplin omkring kvalitetssikring, dokumentationskrav og ændringskontrol, herunder et års projektledelse af kritiske kørselsforløb baseret på JCL.
+
+Samarbejdsformen er tydelig, nærværende og forudsigelig. Testkonsulent 045 skaber ro i projekter med mange interessenter ved at opstille realistiske tidsplaner, synliggøre risici i god tid og sikre en klar ansvarsfordeling mellem forretning, interne driftsafdelinger og eksterne leverandører. Under pres, eksempelvis op til en stor idriftsættelse eller en stram myndighedsfrist, holder vedkommende skarpt fokus på beslutningskraft, eskalering og en sikker overdragelse til drift.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Nordisk energikoncern (Energi)
+**Periode:** To år fra januar 2025 til december 2026
+**Rolle og mandat:** Overordnet it-projektleder med budget- og leveranceansvar for tre tværfaglige teams og eksterne konsulentleverandører.
+**Forretningsmæssig baggrund:** Koncernen skulle samle sine finansielle og logistiske kerneprocesser på tværs af flere driftsselskaber for at få ensartet styring af anlæg, vedligehold og indkøb i en ny koncernstruktur.
+**Daglige opgaver og styring:**
+* Ledte det samlede leveranceprogram på SAP S/4HANA med direkte rapportering til programstyregruppen og koncernens it-direktion.
+* Havde det fulde budgetansvar på tværs af interne timer og eksterne leverandøraftaler samt løbende opfølgning på afvigelser og ændringsanmodninger.
+* Koordinerede samarbejdet mellem driftsansvarlige for SAP Basis, forretningsejere og udviklingshold, der stod for nødvendige kundetilpasninger i ABAP.
+* Styrede udrulningsplanen for nye brugergrænseflader i Fiori til driftsteknikere og økonomimedarbejdere, herunder brugerinddragelse og accepttest.
+* Var ansvarlig for risikostyring, testkoordinering, beredskabsplaner og godkendelsesporte før hver etapevis produktionssætning.
+
+**Resultat og overdragelse:** Alle tre driftsselskaber blev samlet på den fælles platform inden for det godkendte budget, og den løbende forvaltning blev overdraget til koncernens faste drifts- og forvaltningsorganisation med nul kritiske nedbrud efter idriftsættelse.
+**Teknologier i leverancen:** SAP S/4HANA, SAP Basis, Fiori, ABAP
+
+### Regionalt energiselskab (Energi)
+**Periode:** Januar 2024 til december 2024
+**Rolle og mandat:** It-projektleder med ansvar for tidsplan, ressourcekoordinering, leverandørstyring og forandringsledelse.
+**Forretningsmæssig baggrund:** Selskabet ønskede at forenkle arbejdsgangene for medarbejdere i økonomi, kundeservice og netvedligehold, som oplevede tunge og uensartede skærmbilleder i den daglige sagsbehandling.
+**Daglige opgaver og styring:**
+* Ledte projektet for indførelse af en række nye brugervendte arbejdsflader i Fiori koblet direkte til selskabets eksisterende SAP S/4HANA.
+* Koordinerede de tekniske afhængigheder og opgraderingsvinduer med driftsleverandøren omkring SAP Basis, så daglig drift og afregning ikke blev påvirket.
+* Styrede arbejdet hos den eksterne implementeringspartner, gennemgik ugentlige fremdriftsrapporter og holdt faste styregruppemøder med forretningsledelsen.
+* Var ansvarlig for planlægning og gennemførelse af brugeraccepttest, undervisningsforløb og kommunikation til over to hundrede slutbrugere.
+* Sikrede formel driftsgodkendelse og håndterede alle udestående fejl og prioriteringer i stabiliseringsperioden efter opstart.
+
+**Resultat og overdragelse:** De nye arbejdsflader i Fiori blev taget i brug til planlagt dato med høj brugertilfredshed og kortere sagsbehandlingstid, og projektet blev afsluttet og overdraget til den interne applikationsforvaltning.
+**Teknologier i leverancen:** SAP S/4HANA, SAP Basis, Fiori
+
+### Landsdækkende kraftvarme- og netselskab (Energi)
+**Periode:** Halvandet år fra juli 2022 til december 2023
+**Rolle og mandat:** Teknisk projektleder med ansvar for overgangsplan, testledelse, leverandørkoordinering og driftsoverdragelse.
+**Forretningsmæssig baggrund:** Selskabet gennemførte en større konvertering af sine centrale økonomi-, anlægs- og vedligeholdelsessystemer for at sikre en fremtidssikret platform til udbygningen af el- og varmenettet.
+**Daglige opgaver og styring:**
+* Ledte planlægningen og gennemførelsen af den tekniske overgang til SAP S/4HANA på tværs af fem forretningsenheder.
+* Koordinerede samtlige miljøopbygninger, prøvekonverteringer og ydelsestest med det ansvarlige SAP Basis-team og den eksterne driftsleverandør.
+* Styrede den detaljerede drejebog for produktionssætningsweekenden med time-for-time opfølgning, klare beslutningspunkter og tilbagefaldsplan.
+* Var ansvarlig for løbende interessenthåndtering, risikolog og beslutningsoplæg til direktionens styregruppe.
+* Sikrede at driftsdokumentation, snitfladeaftaler og ansvarsmatricer var på plads før overdragelsen til daglig drift.
+
+**Resultat og overdragelse:** Overgangen til SAP S/4HANA blev gennemført inden for det planlagte driftsvindue uden forstyrrelser i forsyningsdriften, og selskabets egen driftsorganisation overtog platformen efter en fire ugers stabiliseringsfase.
+**Teknologier i leverancen:** SAP S/4HANA, SAP Basis
+
+### Dansk energihandels- og forsyningsvirksomhed (Energi)
+**Periode:** Januar 2022 til juni 2022
+**Rolle og mandat:** Projektleder for foranalyse, udbudsforberedelse og første projektfase.
+**Forretningsmæssig baggrund:** Virksomheden stod foran en strategisk udskiftning af sin centrale forretningsplatform og havde brug for et realistisk beslutningsgrundlag, en solid tidsplan og en gennemarbejdet projektorganisation før hovedkontrakten blev indgået.
+**Daglige opgaver og styring:**
+* Ledte foranalysearbejdet med workshops på tværs af økonomi, handel og it for at fastlægge omfang, succeskriterier og faser for den kommende indførelse af SAP S/4HANA.
+* Koordinerede vurderingen af driftskrav, miljøbehov og leverandøransvar omkring SAP Basis i tæt dialog med it-ledelsen.
+* Udarbejdede samlet projektplan, budgetoverslag, risikovurdering og forslag til styringsmodel til virksomhedens ledelse.
+* Styrede tilbudsgennemgang og afklaringsmøder med potentielle implementeringspartnere frem mod endeligt valg af leverandør.
+
+**Resultat og overdragelse:** Ledelsen godkendte den samlede business case og projektplan, og Testkonsulent 045 overdragede et fuldt bemandet og klargjort projektgrundlag til hovedfasen.
+**Teknologier i leverancen:** SAP S/4HANA, SAP Basis
+
+### International medicinalvirksomhed (Pharma)
+**Periode:** To år fra januar 2020 til december 2021
+**Rolle og mandat:** It-projektleder med leverance- og koordineringsansvar på tværs af produktion, kvalitetssikring og it.
+**Forretningsmæssig baggrund:** Virksomheden gennemførte et program til harmonisering af interne it-støtteprocesser og kvalitetsdokumentation på tværs af flere europæiske produktionssteder for at forenkle forberedelsen til myndighedsinspektioner.
+**Daglige opgaver og styring:**
+* Ledte et tværfagligt projektteam med deltagere fra produktionsplanlægning, kvalitetssikring og eksterne it-leverandører i Danmark og udlandet.
+* Styrede projektets tidsplan, milepæle og budget samt rapporterede månedligt til programmets styregruppe.
+* Koordinerede godkendelses- og valideringsforløb, så samtlige ændringer levede op til medicinalindustriens skærpede dokumentations- og sporbarhedskrav.
+* Var ansvarlig for ændringsstyring, afvigelseshåndtering og opfølgning på aftalte leverancefrister hos eksterne samarbejdspartnere.
+* Planlagde og gennemførte overdragelse til de lokale drifts- og kvalitetsorganisationer på tre produktionssteder.
+
+**Resultat og overdragelse:** De harmoniserede processer og tilhørende it-leverancer blev sat i drift på alle tre lokationer og bestod efterfølgende intern kvalitetsrevision uden anmærkninger.
+**Teknologier i leverancen:** Validerede forretnings- og produktionsnære it-leverancer (uden specifikke navngivne teknologier)
+
+### Dansk lægemiddelproducent (Pharma)
+**Periode:** Januar 2019 til december 2019
+**Rolle og mandat:** Projektleder for modernisering og stabilisering af planlagte driftskørsler.
+**Forretningsmæssig baggrund:** Virksomheden oplevede forsinkelser i sine natlige produktions- og rapporteringskørsler, hvilket gav følgevirkninger for morgenens produktionsplanlægning og kvalitetsfrigivelse.
+**Daglige opgaver og styring:**
+* Ledte et projekt med fokus på oprydning, omlægning og bedre tidsstyring af virksomhedens kritiske batchkørsler baseret på JCL.
+* Koordinerede samarbejdet mellem interne systemejere, den eksterne driftsleverandør og kvalitetsafdelingen for at sikre korrekt godkendelse af hver ændring.
+* Styrede testplanlægning, godkendelse af parallelkørsler og fastlæggelse af klare eskaleringsprocedurer ved driftsafvigelser.
+* Havde ansvar for ugentlig statusrapportering, risikohåndtering og overholdelse af budgetrammen gennem hele forløbet.
+
+**Resultat og overdragelse:** Antallet af forsinkede natkørsler faldt markant i andet halvår, og driften overtog en opdateret og gennemtestet kørselsplan for de relevante JCL-forløb med tydelig ansvarsfordeling.
+**Teknologier i leverancen:** JCL
+
+---
+
+## Uddannelse, certificeringer og formelle forhold
+
+* **Cand.merc. i projekt- og forandringsledelse**, Dansk handelshøjskole, afsluttet 2018
+* **PRINCE2 Practitioner**, struktureret projekt- og leverancestyring
+* **SAFe og agil leverance**, certificeret i ledelse af større tværfaglige leveranceforløb
+* **ITIL Foundation**, ændringsstyring og overdragelse til stabil drift
+* **Sprog:** Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende forretnings- og projektsprog i skrift og tale)
+* **Sikkerhedsgodkendelse:** Har aktiv og gyldig sikkerhedsgodkendelse

@@ -1,19 +1,114 @@
-Testkonsulent 143
-E-mail: konsulent143@example.com
-Tlf.: +45 00 00 01 43
-Bopæl: Testvej 143, 0000 Testby
+# Testkonsulent 143
+Softwareudvikler med speciale i forretningskritiske løsninger til pharma-branchen
 
-Testkonsulent 143 er softwareudvikler med fem års samlet erhvervserfaring i pharmabranchen. Gennem hele perioden har arbejdet bestået af konkret programmering, vedligeholdelse og fejlretning i tæt samarbejde med produktejere og testspecialister i agile leveranceteams.
+**Kontakt:** konsulent143@example.com | +45 00 00 01 43 | Testvej 143, 0000 Testby
+**Tilgængelighed:** Aktiv i kundeopgave (pr. december 2026)
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt
+**Sprog:** Dansk og engelsk
 
-Erfaring og leverancer i pharma:
-* Fem års erfaring med Python som hovedsprog: udviklede beregningsmoduler, automatiserede datakontroller og fejlrettede produktionsfejl i interne analyseværktøjer til forskningsafdelinger.
-* Fire års praktisk erfaring med .NET: programmerede forretningslogik og vedligeholdt eksisterende applikationer til håndtering af prøvedata, ordreflow og brugerrettigheder i laboratoriemiljøet.
-* To års erfaring med Flask: skrev mindre interne webtjenester og indtastningsflader, som bandt laboratorieudstyr sammen med virksomhedens øvrige sagsbehandling, og rettede løbende fejl efter brugertest.
-* Fast deltager i sprintplanlægning, kodegennemgang og daglige standups efter Scrum, hvor Testkonsulent 143 hjalp med at nedbryde forretningskrav til konkrete udviklingsopgaver.
+## Faglig profil
 
-Uddannelse og kurser:
-Kurser i agil leverance, testdrevet arbejdsform og dokumentationskrav i medicinalindustrien.
+Testkonsulent 143 er en pragmatisk og ansvarsbevidst udvikler med 5 års praktisk erfaring i at skrive, vedligeholde og fejlrette produktionskode i medicinal- og bioteksektoren. Hun trives bedst tæt på koden og forretningen, hvor kravene til datakvalitet, sporbarhed og stabilitet er høje, og hvor der skal leveres løsninger, som både kolleger og kvalitetsafdelinger kan stole på.
 
-Sprog og sikkerhed:
-Behersker dansk og engelsk på professionelt niveau.
-Ingen sikkerhedsgodkendelse.
+I hverdagen arbejder hun systematisk og gennemsigtigt. Hun spørger ind til den reelle forretningsmæssige problemstilling, før hun sætter sig til tastaturet, og hun formår at forklare tekniske valg i et ligefremt sprog for produktejere, laboratoriemedarbejdere og kvalitetsspecialister. I pressede perioder op til frigivelser eller myndighedsgennemgange holder hun hovedet koldt, prioriterer fejlrettelser efter driftskritikalitet og dokumenterer ændringerne grundigt, så intet tabes ved overlevering.
+
+Teknisk har hun 5 års erfaring som udvikler i Python, 4 års erfaring med udvikling i .NET og 2 års erfaring med at bygge og vedligeholde webtjenester i Flask. Hun arbejder lige så naturligt på engelsk som på dansk, hvilket ofte er en fordel i internationale pharma-teams.
+
+## Nøglekvalifikationer
+
+* **Udviklererfaring:** 5 år i pharma-industrien (november 2021 til december 2026)
+* **Teknologier:** Python (5 år), .NET (4 år), Flask (2 år)
+* **Arbejdsform:** Nyudvikling, videreudvikling, fejlrettelse, vedligeholdelse, automatiseret test og kodegennemgang i agile leveranceteams
+* **Domæneforståelse:** Validerede produktions- og laboratorieprocesser, batchdata, klinisk databehandling og sporbarhed i pharma
+
+## Kundeprojekter
+
+### Systemudvikler, International medicinalvirksomhed (pharma)
+**Periode:** Fra december 2024 til i dag (december 2026)
+
+**Baggrund:** Kunden driver flere produktionsanlæg og havde behov for at udbygge sin interne platform til håndtering af prøveresultater, afvigelser og dokumentation til batchfrigivelse.
+
+**Dagligt arbejde:**
+* Udviklede nye webtjenester og datakontrolmoduler i Flask og Python til indlæsning og validering af analyseresultater fra produktionslaboratorier.
+* Programmerede forretningslogik og sagsbehandlingsfunktioner i .NET til kvalitetsmedarbejdernes godkendelsesflows.
+* Skrev omfattende automatiserede test for at understøtte kundens interne valideringskrav før hver frigivelse.
+* Fejlrettede driftsproblemer i eksisterende komponenter i både .NET og Python samt optimerede langsomme dataudtræk i samarbejde med driften.
+* Deltog aktivt i kodegennemgange på tværs af et internationalt team på engelsk og opdaterede løbende teknisk dokumentation ved hver ændring.
+
+**Resultat og overdragelse:** Løsningen har reduceret manuelle indtastninger i laboratorieopfølgningen og kører stabilt i daglig drift på tværs af to produktionssteder med løbende overlevering af ny funktionalitet til kundens interne team.
+
+**Teknologier:** Python, Flask, .NET
+
+### Softwareudvikler, Nordisk biotekvirksomhed (pharma)
+**Periode:** November 2023 til november 2024
+
+**Baggrund:** En nordisk biotekvirksomhed skulle erstatte en række manuelle beregningsrutiner med en samlet og sporbar løsning til opfølgning på forsøgsserier og råvareforbrug.
+
+**Dagligt arbejde:**
+* Udviklede beregnings- og datakontrolscripts i Python til håndtering af måledata fra flere laboratorieenheder.
+* Videreudviklede virksomhedens interne forretningsapplikation i .NET, så forskere og planlæggere kunne se opdaterede forsøgsstatusser samme sted.
+* Vedligeholdt og forbedrede eksisterende snitflader mellem beregningsmodulerne i Python og brugerfladen i .NET.
+* Fejlrettede dataindlæsningsfejl, der opstod ved ændrede måleformater, og indbyggede tydeligere fejlbeskeder til brugerne.
+* Arbejdede tæt sammen med produktejer og kvalitetssikring om accepttest og dokumentation af hver udgivelse.
+
+**Resultat og overdragelse:** Beregningstiden blev skåret kraftigt ned, og fejlraterne ved dataindlæsning faldt mærkbart. Testkonsulent 143 afsluttede opgaven med en struktureret overdragelse af kodebase og testsuiter til to fastansatte udviklere.
+
+**Teknologier:** Python, .NET
+
+### Udvikler, Dansk lægemiddelproducent (pharma)
+**Periode:** December 2022 til oktober 2023
+
+**Baggrund:** En dansk lægemiddelproducent gennemførte en opgradering af sine interne hjælpesystemer omkring lagerkontrol, holdbarhedsovervågning og udskrivning af produktionsetiketter.
+
+**Dagligt arbejde:**
+* Programmerede nye funktioner i .NET til sporing af råvarepartier og automatisk varsling ved kommende udløbsdatoer.
+* Skrev dataudtræks- og afstemningsværktøjer i Python, som kvalitetsafdelingen brugte til månedlige kontroller.
+* Vedligeholdt eksisterende .NET-applikationer og rettede prioriterede fejl indmeldt fra produktionsgulvet.
+* Opdaterede eksisterende enhedstest og bidrog til at reducere teknisk gæld i ældre moduler.
+* Deltog i daglige standups og sprintgennemgange sammen med både it-kolleger og nøglebrugere fra lageret.
+
+**Resultat og overdragelse:** Lager- og produktionsmedarbejdere fik hurtigere varsling om råvarer tæt på udløb, hvilket mindskede spild og gav færre hasteafklaringer i driften.
+
+**Teknologier:** .NET, Python
+
+### Softwareudvikler, Klinisk forskningsvirksomhed (pharma)
+**Periode:** Maj 2022 til november 2022
+
+**Baggrund:** Virksomheden koordinerede kliniske studier på tværs af flere klinikker og havde brug for bedre automatiseret kontrol af indsendte forsøgsdata før statistisk bearbejdning.
+
+**Dagligt arbejde:**
+* Udviklede regelbaserede valideringsmoduler i Python, der automatisk fangede manglende felter og ulogiske værdier i indsendte datasæt.
+* Skrev udtræksrutiner i Python, som genererede ensartede kontrolrapporter til studiekoordinatorerne.
+* Fejlrettede eksisterende konverteringsprogrammer og forbedrede logningen, så uregelmæssigheder hurtigt kunne spores tilbage til kilden.
+* Samarbejdede tæt med datamanagere om at oversætte kliniske kontrolregler til klar og testbar kode.
+
+**Resultat og overdragelse:** Tiden brugt på manuel gennemgang af rå studiedata faldt markant, og koden blev overdraget med fuld dokumentation og brugervejledning til det interne datateam.
+
+**Teknologier:** Python
+
+### Softwareudvikler, Mellemstor medicinalvirksomhed (pharma)
+**Periode:** November 2021 til april 2022
+
+**Baggrund:** Virksomheden havde behov for at samle og strukturere drifts- og afvigelsesdata fra flere mindre interne værktøjer for at lette den ugentlige kvalitetsopfølgning.
+
+**Dagligt arbejde:**
+* Programmerede indlæsnings- og oprydningsrutiner i Python til sammenstilling af produktions- og kvalitetsdata.
+* Vedligeholdt mindre interne hjælpeværktøjer i Python og rettede løbende fejl sammen med virksomhedens seniorudviklere.
+* Skrev testcases og gennemførte systematisk fejlsøgning før idriftsættelse af opdateringer.
+* Dokumenterede programstruktur og kørselsvejledninger, så driftsmedarbejdere selv kunne håndtere daglige kørsler.
+
+**Resultat og overdragelse:** Kvalitetsafdelingen gik fra manuel sammenklipning af data til en fast ugentlig kørsel med færre fejl, og opgaven lagde et stærkt fundament for videre udviklingsopgaver i branchen.
+
+**Teknologier:** Python
+
+## Uddannelse og kurser
+
+* **Professionsbachelor i softwareudvikling**, Dansk erhvervsakademi, 2021
+* **Scrum Developer kursus**, 2022
+* **Introduktion til valideret softwareudvikling i pharma**, internt branchekursus, 2022
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål
+* **Engelsk:** Flydende i skrift og tale, dagligt arbejdssprog i flere pharma-projekter
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

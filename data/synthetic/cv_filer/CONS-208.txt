@@ -1,21 +1,144 @@
-Testkonsulent 208
-Testvej 208, 0000 Testby
-Telefon: +45 00 00 02 08 | Mail: konsulent208@example.com
+# CURRICULUM VITAE
 
-Præsentation
-Testkonsulent 208 er en erfaren IT-arkitekt med fjorten års arkitektarbejde i banksektoren og to forudgående år som systemudvikler i pharmabranchen. Fokus i arkitektrollen ligger på at tegne robuste, langtidsholdbare løsninger omkring centrale kerneplatforme og binde dem sammen med moderne driftsmiljøer. Metoderne i værktøjskassen omfatter TOGAF, SAFe og ITIL.
+**Navn:** Testkonsulent 208
+**E-mail:** konsulent208@example.com
+**Telefon:** +45 00 00 02 08
+**Adresse:** Testvej 208, 0000 Testby
+**Status:** Aktiv freelancekonsulent
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
+**Sprog:** Dansk (modersmål, flydende i skrift og tale)
 
-Udvalgte opdrag og erfaring
+---
 
-Kernebank og transaktionsarkitektur (banksektoren, fjorten år som arkitekt)
-* Var arkitekt for transaktionsplatforme og snitflader i CICS gennem tretten år, hvor målet var høj tilgængelighed og forudsigelig kapacitet.
-* Designede afviklingsarkitektur og jobkæder i JCL i elleve år med vægt på stramme natkørselsvinduer og enkel fejlhåndtering.
-* Fastlagde systemarkitektur og driftsmønstre på z/OS gennem elleve år i tæt parløb med bankens platformsteams og revisionsfunktioner.
-* Tegnede i de seneste tre år integrationsmønstre og målbilleder i Azure, så udvalgte banktjenester gradvist kunne flyttes ud uden at forstyrre den eksisterende kerne.
+## Personlig og faglig profil
 
-Udvikling af kvalitetssystemer (pharmabranchen, to år som udvikler)
-* Arbejdede i to år som udvikler i en medicinalvirksomhed, hvor Testkonsulent 208 i et år programmerede, opbyggede og vedligeholdt containeropsætninger i Docker til isolerede testmiljøer.
-* Deltagelse i løbende fejlretning, dokumenterede frigivelser og samarbejde med kvalitetssikringsteamet.
+Testkonsulent 208 er en erfaren IT- og løsningsarkitekt med 14 års sammenlagt arkitekterfaring fra banksektoren samt 2 års praktisk udviklererfaring fra medicinalbranchen. Gennem en lang række komplekse moderniserings- og driftskritiske opgaver har han specialiseret sig i at designe robuste transaktions- og batcharkitekturer baseret på z/OS, CICS og JCL, og gennem de seneste tre år har han tillige fastlagt målarkitekturer for gradvis udflytning og samspil med Azure.
 
-Uddannelse og formelle oplysninger
-Diplomingeniør i informationsteknologi samt certificering i TOGAF. Arbejdssprog: dansk. Ingen sikkerhedsgodkendelse.
+I det daglige samarbejde kendetegnes Testkonsulent 208 ved en rolig, grundig og struktureret tilgang. Han trives i spændingsfeltet mellem forretningens krav til stabilitet og de tekniske begrænsninger i eksisterende kernesystemer. Når komplekse beslutninger skal træffes, udarbejder han klare beslutningsoplæg uden unødigt fagsprog, så både forretningsledelse, driftsteams og udviklere kan forholde sig konkret til afhængigheder, risici og økonomi. De to år som softwareudvikler i pharma-industrien har desuden givet ham et skarpt blik for, hvordan arkitekturbeslutninger mærkes helt nede i koden og i leveranceteams, herunder ved pakning af kørselsmiljøer med Docker.
+
+---
+
+## Kompetenceoversigt
+
+| Område | Erfaring | Arbejdsform og fokus |
+|---|---|---|
+| Arkitekt (bank) | 14 år | Designede løsninger, fastlagde målarkitektur og tegnede systemlandskaber |
+| Udvikler (pharma) | 2 år | Kodede, vedligeholdt og fejlrettede interne fagsystemer og beregningsmoduler |
+| CICS | 13 år | Transaktionsarkitektur, svartidskrav, høj tilgængelighed og snitflader |
+| JCL | 11 år | Batcharkitektur, afviklingskæder, gendannelsesdesign og natkørsler |
+| z/OS | 11 år | Platformsarkitektur, kapacitetsdesign, driftsmodeller og konsolidering |
+| Azure | 3 år | Hybrid målarkitektur, integrationsmønstre og gradvis overflytning af arbejdsbyrder |
+| Docker | 1 år | Praktisk opsætning og kodning af isolerede kørselsmiljøer til beregningskomponenter |
+
+---
+
+## Kronologisk projekt- og ansættelseshistorik
+
+### Løsningsarkitekt og seniorarkitekt, Større dansk detailbank (bank)
+**Periode:** Januar 2024 til december 2026 (3 år)
+**Baggrund:** Detailbanken igangsatte et flerårigt program for at aflaste bankens centrale transaktionsplatform og koble nye kundevendte selvbetjeningsfunktioner op mod eksisterende kernefunktioner uden at sætte driftsstabiliteten over styr.
+**Opgaver og ansvar:**
+- Designede bankens overordnede hybridarkitektur mellem centrale kernefunktioner på z/OS og nye forretningskomponenter placeret i Azure.
+- Var arkitekt for afkoblingen af udvalgte kontoforespørgsler fra CICS, så spidsbelastninger kunne håndteres kontrolleret og forudsigeligt.
+- Tegnede løsningen for dataudveksling, fejltolerance og sikker afvikling på tværs af z/OS, CICS og Azure i tæt dialog med forretning og drift.
+- Fastlagde arkitekturprincipper, mønstre for skalerbarhed og overgangsplaner for seks leveranceteams.
+- Gennemførte løbende arkitekturgennemgange med tekniske specialister og udarbejdede beslutningsgrundlag til bankens arkitekturråd.
+**Resultater:** Banken opnåede en stabil overgang til den nye platform, reducerede belastningen på kerneafviklingen i myldretiden med 28 procent og gennemførte samtlige deludrulninger uden nedetid for kunderne.
+**Teknologier:** Azure, CICS, z/OS
+
+### Infrastruktur- og integrationsarkitekt, Nordisk finanskoncern (bank)
+**Periode:** Januar 2022 til december 2023 (2 år)
+**Baggrund:** Efter en sammenlægning af to kundesegmenter havde finanskoncernen behov for at ensarte natkørsler, betalingsafvikling og transaktionshåndtering på tværs af sine centrale banksystemer.
+**Opgaver og ansvar:**
+- Var arkitekt for sammenlægningen af to parallelle batchlandskaber baseret på JCL og z/OS til én fælles afviklingsmodel.
+- Designede nye transaktionsstrømme i CICS, som sikrede ensartet behandling af konto- og betalingshændelser for begge kundegrupper.
+- Fastlagde standarder for overvågning, genstart og fejlhåndtering i kritiske natkørsler, så afviklingsvinduet blev overholdt.
+- Tegnede løsningen for opdeling af ansvarsområder mellem produktionsmiljøer og præproduktionsmiljøer på z/OS.
+- Rådgav programledelsen om rækkefølge og risikoreduktion forud for de store konverteringsweekender.
+**Resultater:** Natkørselsvinduet blev forkortet med over 45 minutter, antallet af manuelle driftsindgreb faldt mærkbart, og sammenlægningen blev afsluttet til aftalt tid.
+**Teknologier:** CICS, JCL, z/OS
+
+### Softwareudvikler, International medicinalvirksomhed (pharma)
+**Periode:** Januar 2020 til december 2021 (2 år)
+**Baggrund:** Medicinalvirksomheden ønskede at styrke sine interne systemer til håndtering af produktionsbatchdata og kvalitetskontrol i produktionen, og Testkonsulent 208 trådte ind i en ren udviklerrolle for at arbejde tæt på den praktiske softwareleverance.
+**Opgaver og ansvar:**
+- Udviklede og skrev ny programlogik til opsamling, validering og eksport af kvalitetsmålinger fra virksomhedens interne produktionslinjer.
+- Programmerede moduler til automatisk sammenligning af afvigelser mod godkendte produktionsspecifikationer.
+- Vedligeholdt eksisterende applikationskomponenter og fejlrettede fejl indmeldt fra kvalitetssikring og laboratoriepersonale.
+- Skrev i projektets andet år fra januar 2021 til december 2021 konfigurationsfiler og kodede pakningen af interne beregningsmoduler i Docker for at sikre ensartet afvikling i test og produktion.
+- Deltog i daglige gennemgange af kildekode med kolleger og dokumenterede ændringer efter gældende sporbarhedskrav i medicinalbranchen.
+**Resultater:** Kvalitetssikringen fik markant hurtigere adgang til validerede måledata, antallet af fejl ved overførsel mellem test og drift faldt, og dokumentationen bestod ekstern gennemgang uden anmærkninger.
+**Teknologier:** Docker (brugt fra januar 2021 til december 2021)
+
+### Systemarkitekt, Landsdækkende pengeinstitut (bank)
+**Periode:** Januar 2018 til december 2019 (2 år)
+**Baggrund:** Pengeinstituttet stod over for skærpede krav til realtidsopdatering af kundedata og hurtigere bogføring af indenlandske overførsler, hvilket krævede en gennemgribende omlægning af kernearkitekturen.
+**Opgaver og ansvar:**
+- Designede en modulær transaktionsarkitektur i CICS, der muliggjorde straksbogføring uden at blokere sideløbende batchjobs.
+- Tegnede løsningen for en ny opdeling af eksisterende JCL-afviklingskæder, så tunge opgørelser kunne flyttes væk fra åbningstiden.
+- Fastlagde retningslinjer for ressourceforbrug og prioritering på z/OS i samarbejde med driftsafdelingen.
+- Udarbejdede detaljerede arkitekturbeskrivelser og overleverede designspecifikationer til interne udviklingsteams.
+**Resultater:** Pengeinstituttet kunne indføre straksbogføring på tværs af alle privatkonti med stabile svartider selv ved månedsskifte.
+**Teknologier:** CICS, JCL, z/OS
+
+### IT-arkitekt for kernesystemer, Regional sparekasse og kreditinstitut (bank)
+**Periode:** Januar 2016 til december 2017 (2 år)
+**Baggrund:** Sparekassen gennemførte en større opgradering af sine centrale udlåns- og kreditsystemer og havde brug for en erfaren arkitekt til at sikre sammenhæng mellem forretningskrav og drift.
+**Opgaver og ansvar:**
+- Var arkitekt for omlægningen af udlånsberegninger og rentetilskrivning i eksisterende CICS-tjenester.
+- Designede strukturen for nye batchjobstrømme i JCL til månedlig og kvartalsvis rapportering til myndigheder og ledelse.
+- Fastlagde arkitekturkrav til gendannelse og beredskab på z/OS, så genopretningstiden levede op til bestyrelsens krav.
+- Facilitere tekniske afklaringsworkshops med kreditafdelingen, eksterne leverandører og interne driftsfolk.
+**Resultater:** Rentetilskrivninger og lovpligtige indberetninger blev afviklet uden fejl i første produktionskørsel, og beredskabstesten blev gennemført hurtigere end det fastsatte mål.
+**Teknologier:** CICS, JCL, z/OS
+
+### Teknisk arkitekt, Nordisk realkredit- og bankkoncern (bank)
+**Periode:** Januar 2014 til december 2015 (2 år)
+**Baggrund:** Koncernen ønskede at reducere driftsomkostningerne på sine centrale afviklingsplatforme og samtidig skabe større gennemsigtighed i afhængighederne mellem gamle og nye moduler.
+**Opgaver og ansvar:**
+- Kortlagde samtlige centrale forretningskørsler på z/OS og designede en saneringsplan for forældede snitflader.
+- Var arkitekt for strømlining af transaktionskald i CICS med henblik på lavere ressourceforbrug pr. forretningshændelse.
+- Tegnede løsningen for forenkling af over 300 batchafhængigheder i JCL, så fejl i én kæde ikke længere bremsede øvrige områder.
+- Fastlagde arkitekturstandarder, som fremtidige projekter i koncernen skulle godkendes efter.
+**Resultater:** Det samlede ressourceforbrug på afviklingsplatformen faldt med 19 procent, og driftsafdelingen fik et langt mere overskueligt afhængighedskort.
+**Teknologier:** CICS, JCL, z/OS
+
+### Løsningsarkitekt, Større dansk erhvervsbank (bank)
+**Periode:** Januar 2012 til december 2013 (2 år)
+**Baggrund:** Erhvervsbanken lancerede nye produkter til virksomhedskunder inden for likviditetsstyring, hvilket stillede krav om nye onlineforespørgsler og daglige afstemningskørsler.
+**Opgaver og ansvar:**
+- Designede snitflade- og transaktionsstrukturen i CICS til erhvervskundernes daglige saldoforespørgsler.
+- Tegnede løsningen for daglige afstemnings- og faktureringskørsler i JCL med klare kontroller mellem hvert afviklingstrin.
+- Fastlagde krav til sporbarhed og logning i samspil med bankens interne revision.
+- Bistod forretningen med teknisk konsekvensvurdering ved ændringer i produktkrav.
+**Resultater:** De nye likviditetsprodukter blev sat i drift til planlagt lancering og håndterede kraftig vækst i transaktionsvolumen uden arkitekturændringer.
+**Teknologier:** CICS, JCL
+
+### IT-arkitekt, Specialiseret finanshus inden for værdipapirhandel (bank)
+**Periode:** Januar 2011 til december 2011 (1 år)
+**Baggrund:** Finanshuset havde behov for at strukturere og dokumentere sine natlige afviklings- og depotopdateringer for at imødekomme krav fra eksterne revisorer.
+**Opgaver og ansvar:**
+- Var arkitekt for en ny standardiseret opbygning af finanshusets batchkæder i JCL.
+- Designede kontrolpunkter og genstartsprocedurer for natlige depot- og handelsafstemninger.
+- Fastlagde navngivnings- og dokumentationsprincipper, så nye medarbejdere hurtigt kunne sætte sig ind i afviklingsflowet.
+- Præsenterede målarkitekturen for driftsledelsen og sikrede godkendelse til etapevis indførelse.
+**Resultater:** Revisionsbemærkningerne blev lukket inden årets udgang, og afviklingskæderne blev langt nemmere at vedligeholde.
+**Teknologier:** JCL
+
+---
+
+## Uddannelse, certificeringer og formelle forhold
+
+**Uddannelse:**
+- Cand.scient. i datalogi, Dansk universitet (2005 til 2010)
+
+**Certificeringer og kurser:**
+- TOGAF certificeret virksomhedsarkitekt
+- ITIL Foundation inden for it-servicestyring og driftsprocesser
+- Løbende efteruddannelse inden for forretningsdrevet løsningsarkitektur og risikoanalyse i finanssektoren
+
+**Sprog:**
+- Dansk: Modersmål, sikkert og præcist i både skriftlige arkitekturdokumenter og mundtlig formidling
+
+**Sikkerhedsgodkendelse:**
+- Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

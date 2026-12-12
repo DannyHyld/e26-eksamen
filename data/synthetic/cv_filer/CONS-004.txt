@@ -1,16 +1,92 @@
-Testkonsulent 004
-Mail: konsulent004@example.com
-Telefon: +45 00 00 00 04
-Adresse: Testvej 4, 0000 Testby
+# Curriculum Vitae: Testkonsulent 004
 
-Præsentation
-Testkonsulent 004 har arbejdet som informationssikkerhedsspecialist i energisektoren i seks år fra 2020 til 2026. Rollen kombinerer teknisk sikkerhedsarkitektur med fast deltagelse i styregruppemøder, risikofora og koordinering mellem drift og ledelse efter ITIL og TOGAF.
+**Kontakt:** konsulent004@example.com | +45 00 00 00 04 | Testvej 4, 0000 Testby
+**Profil:** Senior sikkerhedsspecialist i energisektoren (6 års erfaring)
+**Status:** Aktiv | **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-Opgave 1: Sikkerhedsprogram for forsyningsnet i energisektoren (2020 til 2026)
-Gennem alle seks år designede og fastlagde Testkonsulent 004 rammeværket for informationssikkerhed efter ISO 27001 hos en større dansk energivirksomhed. Konsulenten deltog løbende i styregruppemøder for at præsentere risikobilledet, men kernen i leverancen var arkitekturarbejdet. Fra 2021 til 2026, svarende til fem års erfaring, var konsulenten arkitekt for og tegnede løsningen til virksomhedens SIEM, så hændelser fra både administrative systemer og forsyningskritiske miljøer blev korreleret efter faste mønstre.
+## Kort profil og arbejdsform
 
-Opgave 2: Regulatorisk tilpasning i energisektoren (2023 til 2026)
-I de seneste tre år designede konsulenten den tekniske og organisatoriske målmodel for NIS2. Arbejdet indebar at fastlægge krav til logning, beredskabsplaner og leverandørstyring samt at tegne løsningen sammen med lokale driftschefer og eksterne rådgivere i et agilt leveranceforløb.
+Testkonsulent 004 er en specialiseret informationssikkerhedsspecialist med 6 års sammenhængende erfaring fra energi- og forsyningssektoren. Kernen i arbejdet er teknisk og organisatorisk sikkerhedsdesign inden for ISO 27001 (6 år), SIEM (5 år) og NIS2 (3 år). Konsulenten har gennem alle opgaver haft hovedansvaret for at designe styringssystemer, overvågningsmodeller, kontrolrammer og sammenhængende sikkerhedsarkitektur tilpasset forsyningskritisk infrastruktur.
 
-Baggrund, sprog og godkendelser
-Cand.merc.dat. med kurser i risikostyring, ITIL og beredskabsledelse. Arbejder ubesværet på dansk og engelsk. Testkonsulent 004 er sikkerhedsgodkendt.
+En væsentlig styrke i samarbejdet er evnen til at bygge bro mellem det detaljerede sikkerhedsdesign og ledelsens beslutningsbehov. Testkonsulent 004 har jævnligt deltaget i styregruppemøder, præsenteret risikobilleder for direktioner og givet faglig sparring til programledere, men selve arbejdsugen er tydeligt forankret i specialistrollen: at analysere trussels- og risikobilleder, tegne løsningsmodeller, fastlægge detektions- og kontrolkrav og sikre kvalitet i den tekniske udformning. Konsulenten har ikke rollen som projektleder og har ikke budget- eller personaleansvar, men fungerer som den faglige garant for, at de designede sikkerhedsløsninger holder i både drift og tilsyn.
+
+I pressede forløb op mod myndighedstilsyn eller stramme efterlevelsesfrister arbejder konsulenten roligt, systematisk og faktabaseret. Kommunikationen er klar og direkte, så både driftsfolk på anlæggene og beslutningstagere i styregruppen forstår, hvilke designvalg der reelt lukker risici.
+
+## Erfaring i energisektoren
+
+### Senior sikkerhedsspecialist, landsdækkende transmissions- og energiselskab (energi)
+**Periode:** Foråret 2025 til december 2026
+
+**Kontekst og sikkerhedsdesign:**
+Selskabet driver kritisk energiinfrastruktur og igangsatte et flerårigt løft af sin samlede sikkerhedsmodel for at imødekomme skærpede lovkrav og et forhøjet trusselsbillede. Som senior sikkerhedsspecialist havde konsulenten hovedansvaret for designet af den nye sammenhængende sikkerheds- og overvågningsarkitektur.
+* Designede en opdateret styrings- og kontrolmodel efter ISO 27001, som dækkede både administrative systemer og forsyningskritiske driftsmiljøer.
+* Udarbejdede det fulde krav- og designgrundlag for efterlevelse af NIS2, herunder risikostyringsprincipper, leverandørkrav og struktur for hændelsesrapportering.
+* Tegnede overvågnings- og detektionsmodellen for selskabets SIEM, hvor datakilder, logningsniveauer, korrelationsregler og eskaleringsveje blev fastlagt ud fra konkrete angrebsscenarier.
+* Fastlagde sikkerhedsprincipper for segmentering og adgangskontrol på tværs af selskabets kritiske anlæg og støttesystemer.
+
+**Samarbejde, styregruppe og udbytte:**
+Ud over det daglige designarbejde deltog konsulenten fast i månedlige styregruppemøder for at fremlægge designvalg, rest-risici og faglige anbefalinger for direktionen og programledelsen. Selskabet fik ved udgangen af 2026 et samlet, godkendt sikkerhedsdesign klar til tilsynsgennemgang, og samtlige designspecifikationer blev overdraget til den interne sikkerhedsafdeling.
+**Teknologier og standarder:** ISO 27001, NIS2, SIEM.
+
+### Informationssikkerhedsspecialist, regionalt forsynings- og energiselskab i Jylland (energi)
+**Periode:** December 2023 til foråret 2025
+
+**Kontekst og sikkerhedsdesign:**
+Forsyningsselskabet stod over for omfattende nye krav til cybersikkerhed og dokumentation på tværs af el- og varmeforsyningen og havde behov for en specialist til at designe den fremtidige sikkerhedsramme.
+* Gennemførte en tilbundsgående kortlægning af selskabets modenhed op mod NIS2 og designede et sammenhængende målbillede for efterlevelse.
+* Videreudviklede og tegnede strukturen for selskabets informationssikkerhedsledelsessystem efter ISO 27001, så årshjul, risikovurderinger og kontroller hang direkte sammen med NIS2.
+* Designede logningsarkitektur og hændelseskatalog til selskabets SIEM med tydelig prioritering af forsyningskritiske datakilder og klare kriterier for alarmering.
+* Udarbejdede skriftlige designstandarder for leverandørsikkerhed og sikkerhedskrav i nye udbud.
+
+**Samarbejde, styregruppe og udbytte:**
+Testkonsulent 004 deltog i styregruppemøder som faglig rådgiver for at give ledelsen et realistisk beslutningsgrundlag om prioriteringer og risici, mens selve hovedarbejdet lå i udarbejdelsen af modeller, krav og designbeskrivelser. Selskabet opnåede fuldt overblik over sine forpligtelser og satte et nyt overvågningsdesign i drift uden driftsforstyrrelser.
+**Teknologier og standarder:** NIS2, ISO 27001, SIEM.
+
+### Sikkerhedsspecialist, nordisk vind- og elproduktionsselskab (energi)
+**Periode:** Sommeren 2022 til november 2023
+
+**Kontekst og sikkerhedsdesign:**
+Efter en periode med hurtig vækst og opkøb af nye produktionsanlæg havde selskabet behov for at ensarte sin sikkerhedsstyring og sin hændelsesovervågning på tværs af flere driftsenheder.
+* Var arkitekt for en harmoniseret kontrol- og risikostyringsmodel baseret på ISO 27001 på tværs af de nyopkøbte og eksisterende enheder.
+* Designede den overordnede struktur for indsamling og normalisering af sikkerhedshændelser i selskabets SIEM, så driftsteamet kunne arbejde ud fra ensartede arbejdsgange.
+* Fastlagde designkrav til beredskabs- og genopretningsplaner for produktionsnære miljøer og afholdt tekniske gennemgange med driftsansvarlige.
+* Udarbejdede sikkerhedskrav ved tilslutning af nye produktionsanlæg og eksterne serviceleverandører.
+
+**Samarbejde, styregruppe og udbytte:**
+Konsulenten deltog løbende i programmets styregruppemøder med korte faglige statusindlæg om designfremdrift og væsentlige sårbarhedsområder. Selskabet fik samlet sine sikkerhedsrammer i ét overskueligt design, som forkortede tiden til integration af nye anlæg.
+**Teknologier og standarder:** ISO 27001, SIEM.
+
+### Sikkerhedsspecialist, dansk fjernvarme- og netselskab (energi)
+**Periode:** December 2021 til sommeren 2022
+
+**Kontekst og sikkerhedsdesign:**
+Netselskabet ønskede at etablere central sikkerhedsovervågning og skabe bedre sporbarhed i sine sikkerhedskontroller forud for en kommende revision.
+* Designede grundstrukturen og anvendelsesmønstrene for selskabets nye SIEM, herunder udvælgelse af kritiske logkilder, opbevaringsprincipper og eskaleringskriterier.
+* Tilpassede selskabets kontrolramme under ISO 27001, så overvågning og hændelseshåndtering blev dokumenteret sporbart.
+* Udarbejdede arkitektur- og designskitser til støtte for leverandørens tekniske opsætning og verificerede efterfølgende, at opsætningen matchede designet.
+
+**Samarbejde, styregruppe og udbytte:**
+Løsningen lukkede tidligere revisionsbemærkninger om manglende hændelsesoverblik, og det interne driftsteam overtog et veldokumenteret overvågningsdesign.
+**Teknologier og standarder:** SIEM, ISO 27001.
+
+### Sikkerhedsspecialist, kommunalt ejet forsynings- og energiselskab (energi)
+**Periode:** December 2020 til november 2021
+
+**Kontekst og sikkerhedsdesign:**
+Selskabet igangsatte opbygningen af sit første samlede informationssikkerhedsledelsessystem for at skabe en struktureret og målbar sikkerhedsindsats.
+* Designede selskabets samlede styringssystem, politikstruktur og risikovurderingsmetode i overensstemmelse med ISO 27001.
+* Kortlagde forretningskritiske aktiver og afhængigheder sammen med drifts- og forretningsenheder og fastlagde passende sikkerhedskontroller.
+* Udarbejdede årshjul for intern gennemgang, kontrolopfølgning og beredskabsøvelser samt underviste nøglemedarbejdere i de nye arbejdsgange.
+
+**Samarbejde, styregruppe og udbytte:**
+Konsulenten fremlagde de afsluttende designforslag på ledelses- og styregruppemøder og afleverede et komplet, anvendeligt styringssystem klar til intern drift.
+**Teknologier og standarder:** ISO 27001.
+
+## Uddannelse, certificeringer og sprog
+
+* **Cand.it. i informationssikkerhed og it-ledelse**, dansk universitet (afsluttet 2020).
+* **ITIL Foundation**, certificering i service- og hændelsesstyring.
+* **PRINCE2 Foundation**, grundlæggende metodeforståelse for samarbejde med projektledelse og styregrupper.
+* **Agil leverance og risikostyring**, efteruddannelsesforløb i tværfaglig sikkerhedsforankring.
+* **Sprog:** Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale på teknisk og ledelsesmæssigt niveau).
+* **Sikkerhedsgodkendelse:** Har en gyldig sikkerhedsgodkendelse.

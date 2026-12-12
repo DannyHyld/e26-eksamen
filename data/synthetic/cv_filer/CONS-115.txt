@@ -1,15 +1,96 @@
-Testkonsulent 115
-Testvej 115, 0000 Testby | +45 00 00 01 15 | konsulent115@example.com
+# CV: Testkonsulent 115
 
-Testkonsulent 115 har i otte år, fra 2018 til 2026, været projektleder i detailhandlen med særligt ansvar for komplekse infrastruktur- og platformsskift. Gennem alle opgaver har rollen været rent ledelsesmæssig med fokus på tidsplaner, budgetansvar, risikostyring og koordination af udviklings- og driftsteams.
+E-mail: konsulent115@example.com | Telefon: +45 00 00 01 15 | Adresse: Testvej 115, 0000 Testby
 
-Projektstyring af Docker- og containerprogrammer (5 år, 2021 til 2026)
-Ledte gennem fem år detailkædens overgang til Docker på tværs af lager, webshop og butikssystemer. Testkonsulent 115 styrede leveranceplanen for Docker-migreringen, koordinerede afhængigheder mellem seks Scrum-teams og rapporterede fremdrift for Docker-initiativerne til topledelsen. Alle tekniske opgaver i Docker blev løst af ingeniørerne, mens projektlederen sikrede økonomi, bemanding og forretningsaccept.
+## Nøgleoverblik
 
-Koordinering af Terraform-leverancer (3 år, 2022 til 2025)
-Var i tre år ansvarlig for styring og budgetopfølgning på et program, hvor infrastrukturen blev standardiseret med Terraform. Koordinerede leverandører, faciliterede risikoworkshops for Terraform-udrulningen og sikrede, at Terraform-milepælene fulgte kædens sæsonkalender.
+* Rolle: IT-projektleder og leveranceansvarlig (8 års samlet erfaring)
+* Branchefokus: Detailhandel, e-handel, dagligvare- og kædedrift
+* Sprog: Dansk og engelsk
+* Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
 
-Ledelse af AWS-flytning (2 år, 2024 til 2026)
-Styrede i to år et strategisk projekt for flytning af detailkædens salgsplatform til AWS. Havde kontrakt- og budgetansvar over for AWS-partnere, koordinerede beredskabsplaner for AWS-skiftet og stod for den samlede interessenthåndtering. I perioden 2018 til 2021 ledte vedkommende desuden generelle butiks- og forsyningsprojekter i samme detailkoncern.
+## Personlig og faglig profil
 
-Certificeret i PRINCE2 og SAFe. Taler og skriver flydende dansk og engelsk. Ikke sikkerhedsgodkendt.
+Testkonsulent 115 er en handlekraftig og forretningsorienteret it-projektleder med otte års uafbrudt erfaring fra detailbranchen. Gennem en række store omlægninger inden for e-handel, kampagnestyring, butiksdrift og moderne driftsplatforme har Testkonsulent 115 opbygget en skarp forståelse for detailhandlens virkelighed: spidsbelastninger omkring højtider og kampagner, stramme lanceringstidspunkter og behovet for løsninger, der fungerer fejlfrit ude i butikkerne og på lageret fra første dag.
+
+Som projektleder skaber Testkonsulent 115 tydelig retning uden at overkomplicere styringen. Arbejdsformen er tæt på både forretning og tekniske teams, hvor fokus ligger på at fjerne blokeringer, holde snor i budget og tidsplan samt sikre, at leverancer fra eksterne partnere hænger sammen med de interne teams. I pressede perioder op til store lanceringer bevarer projektlederen overblikket, prioriterer benhårdt sammen med produktejere og ledelse og sørger for, at alle involverede kender deres konkrete opgaver før, under og efter idriftsættelse.
+
+## Erhvervs- og projekthistorik
+
+### IT-projektleder for platformsflytning til AWS | Landsdækkende detailkoncern (detail)
+Periode: Fra januar 2025 til december 2026 (2 år)
+
+Detailkoncernen havde gennem flere år oplevet voksende driftsudfordringer ved store kampagnedage og ønskede at flytte sin centrale kunde- og ordreplatform til en mere skalerbar driftsopsætning i AWS med ensartet infrastrukturhåndtering og containerbaseret leverance.
+
+* Ledte det toårige transformationsprojekt med samlet ansvar for tidsplan, økonomi, risikostyring og løbende rapportering til koncernens it- og e-handelsdirektion.
+* Koordinerede arbejdet mellem tre udviklingsteams, eksterne skyspecialister og intern drift omkring etableringen af nye miljøer i AWS ved hjælp af Terraform og udrulning af tjenester i Docker.
+* Styrede faseopdelingen af migreringen, så overflytningen af trafik skete kontrolleret uden for koncernens vigtigste salgsperioder.
+* Havde budgetansvar for projektet, fulgte op på leverandørkontrakter og sikrede løbende håndtering af ændringsønsker og afhængigheder.
+* Ledte planlægningen af belastningsprøver, beredskabsplaner før omlægning samt struktureret overdragelse til det interne driftsteam.
+
+Resultat: Kunde- og ordreplatformen blev flyttet planmæssigt til AWS med automatiseret miljøopsætning i Terraform og stabil drift i Docker, hvilket gav mærkbart bedre ydeevne under årets største handelsdage.
+Teknologier i projektet: AWS, Terraform, Docker.
+
+### Projektleder for modernisering af kampagne- og prissystemer | Nordisk dagligvarekæde (detail)
+Periode: Fra januar 2024 til december 2024 (1 år)
+
+Dagligvarekæden ønskede kortere gennemløbstid fra planlægning af ugentlige tilbud til opdatering i både netbutik og fysiske varehuse. Den eksisterende opsætning krævede mange manuelle tilpasninger i test- og driftsmiljøer.
+
+* Var ansvarlig for planlægning, fremdrift og økonomi i projektet, som samlede interne forretningseksperter, udviklere og driftsleverandører i én fælles leveranceplan.
+* Styrede arbejdet med at indføre ensartet infrastrukturstyring i Terraform og containerpakning i Docker, så nye udgivelser kunne testes og sættes i drift langt hurtigere.
+* Koordinerede afhængigheder mod kasse-, lager- og markedsføringsafdelingerne og sikrede tydelig prioritering af fejlrettelser i samarbejde med produktejerne.
+* Afholdt ugentlige status- og risikomøder med leverandører og præsenterede beslutningsoplæg for styregruppen ved større skilleveje.
+* Sikrede planlagt pilotafprøvning i udvalgte butikker før fuld udrulning på tværs af kæden.
+
+Resultat: Kæden reducerede tiden til klargøring og udrulning af kampagneændringer betydeligt og opnåede en mere stabil og forudsigelig driftsrytme.
+Teknologier i projektet: Terraform, Docker.
+
+### Projektleder for ny e-handels- og butiksløsning | Dansk specialvare- og boligkæde (detail)
+Periode: I to år fra januar 2022 til december 2023
+
+Specialvarekæden iværksatte et toårigt program for at samle sin digitale kunderejse med lagerstatus og klik-og-hent på tværs af mere end 40 fysiske butikker.
+
+* Ledte det samlede it- og forretningsprojekt fra indledende afklaring til fuld lancering i både netbutik og butiksnet.
+* Styrede samarbejdet mellem interne it-folk og eksternt udviklingshus, hvor samtlige nye tjenester blev pakket og leveret i Docker for at sikre ensartet afvikling mellem test og produktion.
+* Havde ansvar for projektbudget, kontraktmæssige milepæle og tværgående koordinering med indkøb, kundeservice og butiksledelse.
+* Koordinerede omfattende brugeraccepttest, træning af butikspersonale samt fejlhåndtering i de første uger efter lanceringen.
+* Gennemførte afsluttende evaluering og overdragelse til kædens permanente forvaltningsorganisation.
+
+Resultat: Kæden lancerede den nye e-handels- og butiksløsning til tiden før julehandlen, med stabil drift baseret på Docker og tydelig stigning i gennemførte klik-og-hent-ordrer.
+Teknologier i projektet: Docker.
+
+### Projektleder for lager- og genbestillingsflow | Skandinavisk mode- og livsstilskæde (detail)
+Periode: Fra juli 2020 til december 2021 (1,5 år)
+
+Kæden havde behov for bedre sammenhæng mellem centrallager, vareallokering og automatisk genopfyldning i butikkerne for at nedbringe både udsolgte varer og overfyldte baglokaler.
+
+* Ledte kortlægning og udrulning af de nye arbejdsgange på tværs af logistik, indkøb og butiksdrift i Danmark og nabolandene.
+* Styrede eksterne systemleverandører mod aftalte leverancefrister, fulgte op på testforløb og håndterede risici omkring datakvalitet på varenumre.
+* Koordinerede træningsforløb for lager- og butiksmedarbejdere samt opbygning af en midlertidig supportfunktion under overgangen.
+* Rapporterede fremdrift, budgetforbrug og realisering af forretningsmål til styregruppen hver måned.
+
+Resultat: Projektet blev gennemført inden for den aftalte tids- og økonomiramme og skabte markant højere leveringspræcision fra centrallager til butik.
+
+### Projektleder for kasse- og kundeklubsudrulning | Dansk varehus- og detailkæde (detail)
+Periode: Fra januar 2019 til juni 2020 (1,5 år)
+
+Detailkæden gennemførte en landsdækkende udskiftning af sine kasseprocesser og en opgradering af kundeklubbens digitale fordelsprogram i over 60 butikker.
+
+* Var ansvarlig for den samlede udrulningsplan, pilotforløb i fem testbutikker og koordinering af den efterfølgende etapevise udrulning.
+* Styrede samarbejdet mellem it-afdeling, leverandører, markedsføring og distriktschefer, så omstillingen kunne ske uden lukketid i butikkerne.
+* Havde løbende budgetopfølgning, risikohåndtering og ansvar for fejlsporing i overgangsperioden.
+* Sikrede afsluttende overdragelse af driftsprocedurer og supportvejledninger til den faste butikssupport.
+
+Resultat: Samtlige butikker skiftede til den nye løsning uden nævneværdige driftsforstyrrelser, og kundeklubben oplevede højere aktivitet fra første kvartal efter lanceringen.
+
+## Uddannelse, certificeringer og metoder
+
+* Professionsbachelor i international handel og it-ledelse, dansk erhvervsakademi (afsluttet 2018)
+* PRINCE2 Practitioner
+* SAFe Agilist og Scrum Master certificering
+* ITIL Foundation med fokus på driftsoverdragelse og ændringsstyring
+
+## Sprog og sikkerhedsgodkendelse
+
+* Sprog: Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale, vant til nordiske og internationale projektteams).
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

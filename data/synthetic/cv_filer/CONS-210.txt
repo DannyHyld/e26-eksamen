@@ -1,16 +1,90 @@
-Testkonsulent 210
-Testvej 210, 0000 Testby
-Mail: konsulent210@example.com | Telefon: +45 00 00 02 10
+# Testkonsulent 210
+**IT-projektleder inden for informationssikkerhed og detailhandel**
 
-Projektportefølje og ledelsesprofil
-Testkonsulent 210 er IT-projektleder med to års fokuseret erfaring fra detailhandlen i perioden 2024 til 2026. Fokus ligger på sikkerhedsprogrammer, hvor tidsplan, budget, interessenthåndtering og stram leverancestyring afgør, om forretningen kommer sikkert i mål uden afbrydelser i butiksdriften.
+Mail: konsulent210@example.com | Telefon: +45 00 00 02 10 | Adresse: Testvej 210, 0000 Testby
+Status: Aktiv | Sprog: Dansk og engelsk | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Sikkerhedsprogram i landsdækkende detailkoncern (2024 til 2026)
-Som projektleder var Testkonsulent 210 ansvarlig for planlægning, risikostyring og fremdrift på et samlet toårigt sikkerhedsprogram med fuldt budgetansvar over for koncernens styregruppe. Opgaverne omfattede:
-* Ledte indførelsen af Zero Trust på tværs af hovedkontor, lagre og butiksnetværk gennem to år i tæt koordinering med eksterne leverandører.
-* Styrede arbejdet med certificeringsparathed efter ISO 27001 i to år, herunder milepælsplaner, ledelsesrapportering og koordinering af interne audits.
-* Koordinerede modernisering af IAM i to år, så roller og rettigheder for både faste og sæsonansatte medarbejdere blev styret efter faste forretningsgange.
-* Var ansvarlig for implementeringsplanen til NIS2 i to år, hvor krav fra ledelse, jura og drift blev samlet i en fælles leveranceplan.
+## Personlig og faglig profil
 
-Arbejdsmetoder og baggrund
-Certificeret i PRINCE2 og trænet i agil leverance samt Scrum. Uddannet cand.merc. i projektledelse og forretningsudvikling. Arbejder professionelt på både dansk og engelsk og er sikkerhedsgodkendt.
+Testkonsulent 210 er en struktureret og handlekraftig IT-projektleder med to års fokuseret erfaring med at lede sikkerheds- og complianceprojekter i detailhandlen. Hvor sikkerhedstiltag i butikskæder og handelsvirksomheder ofte støder på modstand, fordi hverdagen er præget af højt tempo, sæsonudsving og stramme marginer, ligger styrken i at oversætte tekniske og lovgivningsmæssige krav til overskuelige faser, klare roller og realistiske tidsplaner.
+
+I samarbejdet er Testkonsulent 210 lyttende, tydelig på rammerne og rolig under pres. Både på dansk og engelsk formår vedkommende at holde sammen på tekniske specialister, driftsleverandører, butikschefer og styregrupper, så beslutninger ikke strander mellem afdelinger. Møder holdes korte og beslutningsorienterede, risici bliver italesat tidligt med konkrete handlemuligheder, og økonomien følges tæt fra opstart til overdragelse.
+
+## Fokusområder som projektleder
+
+- 2 års erfaring som projektleder i detailsektoren (januar 2025 til december 2026)
+- Ledelse af projekter inden for Zero Trust (2 år), ISO 27001 (2 år), IAM (2 år) og NIS2 (2 år)
+- Styregrupperapportering, leverandørkoordinering, tidsplan, budgetansvar og forankring i drift
+
+## Udvalgte kundeprojekter i detailhandlen
+
+### Landsdækkende dansk dagligvarekoncern (Detail)
+**Periode:** Foråret 2026 til december 2026
+**Rolle:** Projektleder
+
+**Mål og baggrund:** Koncernen skulle gennemføre et samlet sikkerhedsløft på tværs af hovedkontor, lagre og butikskæder for at efterleve skærpede europæiske krav og stramme adgangen til kritiske forretningssystemer før julehandlen.
+
+**Min ledelse og opgaver:**
+- Ledte det tværgående projektteam med deltagelse af interne sikkerhedsspecialister, it-drift og eksterne rådgivere.
+- Havde budgetansvar og styrede tidsplanen, så udrulninger lå uden for kædens travleste handelsperioder.
+- Koordinerede implementeringen af nye arbejdsgange for IAM og udrulningen af Zero Trust principper for fjernadgang og leverandører.
+- Var ansvarlig for fremdrift i dokumentationssporet mod NIS2 og opdatering af ledelsesprocesser under ISO 27001.
+- Gennemførte månedlige styregruppemøder på dansk og engelsk med koncernens ledelse og eksterne partnere.
+
+**Leverance og overdragelse:** Projektet leverede alle planlagte delmål før julehandlen inden for budget, og ansvaret for de løbende kontroller blev overdraget til koncernens drifts- og sikkerhedsorganisation.
+**Teknologier og rammeværk:** Zero Trust, IAM, NIS2, ISO 27001
+
+### Nordisk detail- og kædevirksomhed (Detail)
+**Periode:** Efteråret 2025 til foråret 2026
+**Rolle:** IT-projektleder
+
+**Mål og baggrund:** Virksomheden havde behov for at samle tidligere spredte sikkerhedsinitiativer i ét styret program for at dokumentere modenhed over for bestyrelsen og eksterne forretningspartnere.
+
+**Min ledelse og opgaver:**
+- Styrede den samlede handlingsplan for NIS2-parathed og koordinerede leverancer mellem it, indkøb og jura.
+- Ledte arbejdet med at etablere faste processer for risikovurdering og opfølgning i overensstemmelse med ISO 27001.
+- Var ansvarlig for leverandørstyring i et spor, der strammede rettighedsstyringen gennem IAM på tværs af butiksledere og hovedkontor.
+- Koordinerede afprøvning og gradvis indførelse af Zero Trust regler for udvalgte administrative funktioner.
+- Håndterede eskaleringer og sikrede løbende statusopdateringer til en nordisk styregruppe på engelsk.
+
+**Leverance og overdragelse:** Bestyrelsen modtog et fuldt opdateret risikobillede og en godkendt driftsmodel, som den faste sikkerhedsansvarlige overtog ved projektets afslutning.
+**Teknologier og rammeværk:** NIS2, ISO 27001, IAM, Zero Trust
+
+### Dansk nonfood-detailkæde (Detail)
+**Periode:** Foråret 2025 til efteråret 2025
+**Rolle:** Projektleder
+
+**Mål og baggrund:** Efter hurtig udvidelse af butiksnet og netbutik stod kæden med uensartede brugerrettigheder og manglende fælles sikkerhedsdokumentation.
+
+**Min ledelse og opgaver:**
+- Ledte projektet fra opstart til afslutning med fokus på realistiske delmål for en lille intern it-afdeling.
+- Styrede indførelsen af en ny godkendelsesproces for IAM, så adgange ved personaleudskiftning i butikkerne blev lukket rettidigt.
+- Koordinerede en teknisk gennemgang og etapeplan for Zero Trust på interne systemer og leverandøradgange.
+- Var ansvarlig for planlægning af dokumentationspakker og ledelsesrapportering under ISO 27001 og NIS2.
+
+**Leverance og overdragelse:** Kæden fik styr på medarbejderadgange og et tydeligt årshjul for sikkerhedsarbejdet, som blev forankret hos it-chefen.
+**Teknologier og rammeværk:** IAM, Zero Trust, ISO 27001, NIS2
+
+### Regional detailhandelsgruppe (Detail)
+**Periode:** Januar 2025 til foråret 2025
+**Rolle:** Projektleder
+
+**Mål og baggrund:** Virksomheden ønskede en hurtig og konkret foranalyse, før større investeringer i informationssikkerhed blev sat i gang.
+
+**Min ledelse og opgaver:**
+- Ledte en tværfaglig arbejdsgruppe gennem kortlægning af nuværende modenhed mod NIS2 og ISO 27001.
+- Koordinerede workshops med it-drift og forretning om de vigtigste svagheder i eksisterende IAM praksis og mulighederne for Zero Trust.
+- Udarbejdede samlet tidsplan, risikolog og budgetoverslag til direktionens beslutningsmøde.
+- Overdrog den godkendte projektplan og opstartsstruktur til virksomhedens ledelse.
+
+**Leverance og overdragelse:** Direktionen godkendte en prioriteret gennemførelsesplan med klare milepæle og budgetrammer.
+**Teknologier og rammeværk:** NIS2, ISO 27001, IAM, Zero Trust
+
+## Uddannelse, certificeringer og praktiske oplysninger
+
+- Cand.merc. i projekt- og forandringsledelse, dansk universitet, afsluttet 2024 (tidligere studiejob som projektkoordinator i handelsvirksomhed)
+- PRINCE2 Practitioner projektledelsescertificering
+- Scrum Master certificering inden for agil leverance
+- ITIL Foundation
+- Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+- Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse

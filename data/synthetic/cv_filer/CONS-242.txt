@@ -1,15 +1,119 @@
-Testkonsulent 242
-konsulent242@example.com | +45 00 00 02 42 | Testvej 242, 0000 Testby
+# CURRICULUM VITAE: Testkonsulent 242
 
-Testkonsulent 242 arbejder som systemarkitekt i banksektoren og har samlet to års erfaring i rollen. Fokus ligger på at tegne stabile og sporbare overgangsarkitekturer mellem nyere platforme og etablerede bankkøresystemer, så forretningen kan gennemføre ændringer uden afbrydelser i den daglige drift.
+**Rolle:** IT-arkitekt og løsningsarkitekt inden for banksektoren
+**Adresse:** Testvej 242, 0000 Testby
+**Telefon:** +45 00 00 02 42
+**E-mail:** konsulent242@example.com
+**Status:** Aktiv freelancekonsulent
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse
 
-Udvalgte opgaveforløb i bankbranchen:
-* Platformarkitektur i Azure: Testkonsulent 242 har i to år været arkitekt for bankens løsningsdesign i Azure. Konsulenten designede zoneopdeling, miljøstrategi og retningslinjer for integrationer i tæt samarbejde med forretningsanalytikere og risikofunktioner.
-* Transaktionsarkitektur og kernebank: I det seneste et år har konsulenten fastlagt målarkitekturen for afviklingslag baseret på CICS samt tegnet snitflader mod eksisterende logik skrevet i COBOL. Opgaven indebar løbende workshops med produktejere om driftssikkerhed og svartider.
-* Datadesign i DB2: Over et år designede konsulenten datamodeller og adgangsmønstre mod DB2, så nye komponenter kunne hente kontodata uden at belaste nattens kørsler. Konsulenten udarbejdede arkitekturbeslutninger og dokumenterede sammenhænge til godkendelse i bankens tekniske udvalg.
+---
 
-Metoder og efteruddannelse:
-Gennemført kursus i TOGAF samt træning i agil leverance og Scrum. Vant til at formidle tekniske valg til både forretningsledelse og implementeringsteams.
+## Profil og arbejdsform
 
-Sprog: Dansk og engelsk på forhandlingsniveau.
-Sikkerhed: Testkonsulent 242 er sikkerhedsgodkendt.
+Testkonsulent 242 er en struktureret og nysgerrig IT-arkitekt med to års målrettet erfaring fra den danske og nordiske banksektor. Omdrejningspunktet i arbejdet er at tegne holdbare bindeled mellem bankers etablerede kernesystemer og moderne platforme, konkret i spændingsfeltet mellem Azure på den ene side og CICS, DB2 og COBOL på den anden.
+
+I det daglige samarbejde skaber Testkonsulent 242 overblik ved at stille præcise spørgsmål til både forretningsanalytikere, risikofolk og driftsansvarlige. Arkitekturforslag præsenteres gennem overskuelige diagrammer og kortfattede beslutningsnotater, hvor fordele, risici og afhængigheder står tydeligt frem. Det gør det lettere for udviklere og forretning at træffe fælles valg uden at miste farten.
+
+Arbejdsformen er kendetegnet ved omhyggeligt forarbejde, respekt for bankernes krav til sporbarhed og driftssikkerhed samt fokus på enkle designmønstre. Testkonsulent 242 arbejder udelukkende med arkitektur, løsningsdesign og teknisk afklaring og trives i tæt samspil med de teams, der efterfølgende bygger og drifter løsningerne.
+
+---
+
+## Erfaringsoverblik
+
+* **Arkitekt i banksektoren:** 2 år (januar 2025 til december 2026)
+* **Azure:** 2 år (platform- og løsningsarkitektur i bank)
+* **CICS:** 1 år (transaktions- og grænsefladearkitektur i bank)
+* **DB2:** 1 år (data- og lagringsarkitektur i bank)
+* **COBOL:** 1 år (applikations- og moderniseringsarkitektur i bank)
+
+---
+
+## Kundeprojekter i banksektoren
+
+### Løsningsarkitekt | Større dansk detailbank (Bank)
+**Periode:** Juli 2026 til december 2026
+
+**Forretningsmæssig baggrund:** Banken ønskede at gøre kundevendte rådgivningsværktøjer mere tidssvarende ved at flytte udvalgte digitale tjenester til Azure, samtidig med at kontobevægelser og kerneposteringer fortsat blev afviklet i eksisterende CICS-tjenester.
+
+**Arbejdsopgaver:**
+* Designede målbilledet for samspillet mellem nye kundeorienterede tjenester i Azure og bankens centrale CICS-transaktioner.
+* Tegnede løsningen for sikker adgangsstyring, netværksadskillelse og logning i Azure til brug for bankens revisionskrav.
+* Fastlagde grænsefladekontrakter og fejlmønstre mellem Azure-komponenterne og CICS, så spidsbelastninger ved månedsskifte blev håndteret stabilt.
+* Udarbejdede arkitekturdokumentation og beslutningsgrundlag til bankens interne arkitekturråd.
+* Sparrede løbende med de udførende udviklere om efterlevelse af designprincipperne under opbygningen.
+
+**Resultater:** Arkitekturen blev godkendt i bankens arkitekturråd uden bemærkninger og dannede grundlag for første produktionssætning af nye rådgivertjenester i efteråret 2026.
+
+**Teknologier:** Azure, CICS
+
+---
+
+### Teknisk arkitekt | Nordisk erhvervs- og privatbank (Bank)
+**Periode:** Januar 2026 til juni 2026
+
+**Forretningsmæssig baggrund:** Banken havde behov for hurtigere adgang til historiske kontodata til kreditvurdering og complianceopfølgning uden at belaste de transaktionskritiske systemer i dagtimerne.
+
+**Arbejdsopgaver:**
+* Var arkitekt for en dataudtræks- og replikeringsmodel fra DB2 til analytiske miljøer i Azure.
+* Designede adskillelse mellem online transaktionsafvikling i CICS og opslag mod historiske data i DB2.
+* Fastlagde krav til datakvalitet, sporbarhed og kryptering i transit og i hvile på tværs af DB2 og Azure.
+* Udarbejdede tekniske designskitser og gennemgik kapacitetsbehov med bankens drifts- og databaseansvarlige.
+* Dokumenterede fejlscenarier og genoprettelsesprocedurer, så krav til bankdrift blev overholdt.
+
+**Resultater:** Kreditafdelingen fik adgang til opdaterede data i Azure uden målbar forringelse af svartiderne i bankens centrale CICS- og DB2-miljø.
+
+**Teknologier:** Azure, CICS, DB2
+
+---
+
+### Systemarkitekt | Regional dansk sparekasse og bank (Bank)
+**Periode:** Juli 2025 til december 2025
+
+**Forretningsmæssig baggrund:** Sparekassen ønskede at forenkle sit landskab for udlåns- og pensionsprodukter, hvor forretningslogik i COBOL og datastrukturer i DB2 skulle afkobles gradvist, så nye kundeløsninger kunne etableres i Azure.
+
+**Arbejdsopgaver:**
+* Kortlagde afhængigheder mellem centrale programmer i COBOL og tabeller i DB2 på udlånsområdet.
+* Tegnede en trinvis arkitekturplan for afkobling af udvalgte beregningsfunktioner mod nye tjenester i Azure.
+* Fastlagde datamodellering og ejerforhold mellem eksisterende DB2-registre og nye datasæt i Azure.
+* Specificerede arkitekturkrav til parallelkørsel og afstemning under overgangen, så beregninger forblev ensartede.
+* Præsenterede løsningsalternativer og risikovurderinger for forretningsansvarlige og interne specialister.
+
+**Resultater:** Sparekassen fik en realistisk og godkendt etapeplan, der gjorde det muligt at flytte første produktområde mod Azure uden afbrydelse af den daglige sagsbehandling.
+
+**Teknologier:** Azure, DB2, COBOL
+
+---
+
+### IT-arkitekt | Dansk realkredit- og bankinstitut (Bank)
+**Periode:** Januar 2025 til juni 2025
+
+**Forretningsmæssig baggrund:** Instituttet skulle modernisere dokumentdannelse og udsendelse af låneoversigter, som hidtil udelukkende kørte som faste natlige kørsler i COBOL, og ønskede fleksibel afvikling i Azure.
+
+**Arbejdsopgaver:**
+* Designede løsningsarkitekturen for udtræk fra eksisterende COBOL-baserede beregningsprogrammer til en ny dokumentplatform i Azure.
+* Fastlagde krav til sikker filoverførsel, adgangskontrol og opbevaringsfrister i Azure.
+* Tegnede sammenhængen mellem afregningskørsler i COBOL og opfølgende kundekommunikation, så fejl blev opdaget før udsendelse.
+* Udarbejdede arkitekturtegninger og tekniske kravspecifikationer til leveranceteamet.
+
+**Resultater:** Det nye design gjorde det muligt for instituttet at sende opdaterede låneoversigter ud inden for få timer i stedet for næste bankdag, og Testkonsulent 242 efterlod en gennemarbejdet dokumentation til intern drift.
+
+**Teknologier:** Azure, COBOL
+
+---
+
+## Uddannelse og metodecertificeringer
+
+* **Cand.scient. i datalogi**, fokus på softwarearkitektur og distribuerede systemer (2019 til 2024)
+* **TOGAF Foundation**, certificering i arkitekturmetode
+* **Scrum Master**, certificering i agil arbejdsform
+* **ITIL Foundation**, certificering i it-serviceledelse
+
+---
+
+## Sprog og godkendelser
+
+* **Dansk:** Modersmål, sikker i skrift og tale
+* **Engelsk:** Flydende i skrift og tale, vant til at skrive arkitekturdokumentation og holde præsentationer på engelsk
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse

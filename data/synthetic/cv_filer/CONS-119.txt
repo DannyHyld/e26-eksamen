@@ -1,20 +1,51 @@
 Testkonsulent 119
-Mail: konsulent119@example.com | Telefon: +45 00 00 01 19 | Adresse: Testvej 119, 0000 Testby
+Adresse: Testvej 119, 0000 Testby
+Telefon: +45 00 00 01 19
+Mail: konsulent119@example.com
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk og engelsk
 
-TEKNOLOGIER OG ERFARING I ANTAL ÅR
-COBOL: 8 års udvikling, vedligeholdelse og fejlretning.
-DB2: 8 års arbejde med databasestrukturer, tabeller og programadgang.
-JCL: 7 års programmering og optimering af batchjobs.
-z/OS: 5 års systemnær tilpasning og fejlfinding.
+LIDT OM MIG OG HVORDAN JEG ARBEJDER
+Jeg har arbejdet som udvikler i den offentlige sektor i 8 år, fra 2018 og helt frem til december 2026. Mit fokus har hele tiden været de tunge, samfundskritiske kernesystemer, hvor udbetalinger, registre og lovændringer bare skal ramme rigtigt første gang. Jeg skriver kode, der er til at forstå for den næste udvikler, som åbner programmet om fem år, og jeg bruger hellere en time ekstra på at finde den egentlige årsag til en fejl end at lægge en hurtig lap hen over symptomet.
 
-SAMLET ERFARING I OFFENTLIG SEKTOR (8 ÅR, 2018 TIL 2026)
-Testkonsulent 119 har gennem otte år arbejdet som systemudvikler på centrale fagsystemer i den offentlige sektor, herunder udbetaling, registrering og borgerrettede kerneberegninger. Fra 2018 til 2026 har vedkommende dagligt skrevet og vedligeholdt forretningslogik i COBOL og koblet programmerne mod store datamængder i DB2.
+Kolleger og forretningskonsulenter siger typisk om Testkonsulent 119, at han er nede på jorden, nem at tale med og god til at oversætte paragraffer og bekendtgørelser til konkret programlogik. Jeg trives bedst helt tæt på koden og de daglige driftsopgaver, men jeg taler lige så gerne direkte med sagsbehandlere, jurister eller testkoordinatorer, når der skal afklares kanttilfælde før en release. Når der er kort frist på en ny lovændring eller en kritisk fejl i en natkørsel, tager jeg fat med det samme uden panik, gennemgår kørselslogger og data systematisk og sørger for, at både løsning og testspor er i orden, før noget sættes i produktion.
 
-Siden 2019, altså gennem syv år, har arbejdet desuden omfattet at skrive, tilpasse og fejlrette natlige og månedlige kørselsstrømme i JCL, så offentlige afregninger og skatteindberetninger gennemføres til tiden. I de seneste fem år, fra 2021 til 2026, har Testkonsulent 119 også vedligeholdt og fejlrettet systemnære kørselsopsætninger på z/OS i forbindelse med løbende opgraderinger.
+HVAD JEG HAR LAVET I PRAKSIS (NYESTE FØRST)
 
-Samarbejdet foregår i faste leveranceteams efter agil leverance og ITIL med tæt kontakt til sagsbehandlere, forretningsejere og drift.
+Central statslig styrelse for borgerrettede ydelser (Offentlig) | Sommeren 2024 til december 2026
+Rolle: Senior systemudvikler
+Styrelsen driver et omfattende udbetalings- og beregningssystem, der håndterer månedlige ydelser til flere hundrede tusinde borgere, og som løbende skal opdateres ved ny lovgivning og finanslovsaftaler. Her udviklede og vedligeholdt jeg centrale beregningsprogrammer i COBOL med direkte opslag og opdateringer mod store borger- og sagsdatabaser i DB2. En væsentlig del af min hverdag bestod i at skrive og optimere komplekse batchkæder i JCL, så både månedsafregning og efterreguleringer kunne afvikles sikkert inden for de stramme natlige kørselsvinduer i z/OS. Jeg fejlrettede produktionshændelser, ryddede op i tunge forespørgsler i DB2, skrev detaljerede enheds- og integrationstests og lavede grundig overlevering til styrelsens egne udviklere. Da nye satsændringer trådte i kraft ved årsskiftet, gik hele kørslen igennem uden korrektioner eller forsinkede udbetalinger, og den gennemsnitlige afviklingstid på de største natjob faldt mærkbart.
 
-UDDANNELSE OG FORMALIA
-Datamatiker samt kurser i offentlig forvaltning og testmetodik.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Offentlig register- og skattemyndighed (Offentlig) | 2022 til 2024
+Rolle: Applikationsudvikler
+Myndigheden gennemførte en gradvis oprydning og nyudvikling i et centralt grundregister, som leverer stamdata til en lang række øvrige offentlige myndigheder.
+* Udviklede nye registrerings- og valideringsmoduler i COBOL til håndtering af ændrede indberetningsregler.
+* Programmerede tabelændringer, datamigreringer og ydelsesforbedringer i DB2, herunder optimering af tunge udtræk, der tidligere blokerede øvrige kørsler.
+* Skrev og vedligeholdt produktionsjob og genstartsrutiner i JCL til daglig udveksling af filer med samarbejdende myndigheder.
+* Arbejdede direkte i z/OS-miljøet med fejlsøgning på afbrudte kørsler, håndtering af datasæt og verifikation af testkørsler.
+* Deltog i faglig sparring på engelsk med internationale leverandørspecialister ved større miljøopdateringer.
+Resultatet var en stabil dataleverance med færre driftsafbrydelser og kortere gennemløbstid fra modtaget lovændring til produktionssat kode. Alt blev dokumenteret i myndighedens driftshåndbøger og overdraget til det faste forvaltningsteam.
+
+Tværkommunalt it-fællesskab (Offentlig) | 2021 til 2022
+Rolle: Systemudvikler
+Et fællesskab for en gruppe danske kommuner havde brug for forstærkning til vedligeholdelse og tilpasning af et fælles fagsystem til opkrævning og afregning. Det var her, jeg for alvor kom dybt ned i det daglige udviklingsarbejde på z/OS, hvor jeg vedligeholdt kørselsmiljøer, fejlrettede jobafbrydelser og optimerede filhåndtering. Jeg programmerede nye afregningsregler og fejlrettelser i COBOL, udvidede eksisterende tabeller og databasekald i DB2 og omskrive ældre batchflows i JCL, så de blev lettere at genstarte ved fejl midt om natten. Undervejs arbejdede Testkonsulent 119 tæt sammen med kommunale sagsbehandlere om at afklare særlige borgersager, og ved kontraktens udløb lå der både en opdateret testpakke og færre udestående fejl i systemets opgavekø.
+
+Statslig forvaltningsmyndighed på erhvervsområdet (Offentlig) | 2019 til 2021
+Rolle: Udvikler
+Myndigheden skulle tilpasse sine centrale indberetnings- og kontrolsystemer til nye regler for virksomhedsregistrering og offentlig tilsynskontrol.
+* Skrev nye batchprogrammer og udvidelser til eksisterende forretningslogik i COBOL.
+* Byggede og justerede databasestrukturer, udtræk og opdateringsrutiner i DB2 til behandling af indberetninger fra danske virksomheder.
+* Udviklede fra 2019 nye kørselsstrømme og kontroljob i JCL til planlagt natlig behandling og udtræk af statistikgrundlag.
+* Fejlrettede historiske datafejl i tæt samarbejde med myndighedens kontorchefer og jurister, så korrektioner kunne dokumenteres fuldt ud.
+* Gennemførte systematisk test før idriftsættelse og bistod driftsafdelingen under selve produktionssætningen.
+Løsningen blev sat i drift til den lovbestemte frist uden nedetid for indberetningerne, og driften overtog en gennemtestet kodebase.
+
+Regional offentlig administrationsenhed (Offentlig) | 2018 til 2019
+Rolle: Junior udvikler (fastansættelse)
+Min indgang til offentlig systemudvikling var i en regional administrationsenhed med ansvar for centrale journal-, arkiv- og udbetalingsdata. Jeg startede med fejlretning og mindre nyudvikling i COBOL og arbejdede fra første uge med datamodeller, forespørgsler og datarensning i DB2. Jeg vedligeholdt eksisterende udtræksprogrammer, rettede fejl i månedlige opfølgningskørsler, skrev enkle tekniske beskrivelser til driften og lærte den grundlæggende disciplin omkring sporbarhed, testdata og ændringshåndtering i offentlige kernesystemer. Efter et år havde jeg fast ansvar for flere centrale programmer, som blev overdraget ordentligt til en kollega, inden jeg skiftede videre.
+
+BAGGRUND, KURSER OG DET PRAKTISKE
+* Uddannelse: Datamatiker, Dansk erhvervsakademi, afsluttet 2018.
+* Metoder og kurser: Kurser i agil leverance og Scrum (2020), ITIL Foundation (2021) samt interne kurser i offentlig forvaltningsret for it-udviklere og systematisk testdesign.
+* Sprog: Dansk er mit modersmål, og jeg begår mig ubesværet på engelsk i både skriftlig dokumentation, teknisk fejlfinding og samarbejde med internationale kolleger.
+* Sikkerhedsgodkendelse: Jeg har en gyldig sikkerhedsgodkendelse og er vant til at arbejde under skærpede krav til fortrolighed og adgangskontrol hos statslige myndigheder.

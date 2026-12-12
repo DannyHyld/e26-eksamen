@@ -1,21 +1,130 @@
-Testkonsulent 278
-Adresse: Testvej 278, 0000 Testby | Tlf.: +45 00 00 02 78 | E-mail: konsulent278@example.com
+TESTKONSULENT 278
+Senior projektleder inden for medicinal- og biotekbranchen
 
-Overblik
-Testkonsulent 278 har tretten års erfaring som IT-projektleder i medicinalbranchen (pharma) fra 2013 til 2026. Konsulenten leder projekter fra foranalyse til idriftsættelse med stram styring af budget, tidsplan, kvalitetssikring og dokumentationskrav. Arbejdet omfatter udelukkende projekt- og leveranceledelse uden praktisk udvikling eller arkitektarbejde.
+KONTAKTOPLYSNINGER OG NØGLEDATA
+Navn: Testkonsulent 278
+E-mail: konsulent278@example.com
+Telefon: +45 00 00 02 78
+Adresse: Testvej 278, 0000 Testby
+Sprog: Dansk (modersmål)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
+Status: Aktiv og tilgængelig for nye projektlederopgaver
 
-Udvalgte ledelsesforløb i pharma
+LEDELSESPROFIL
+Med 13 års samlet erfaring som projektleder i medicinal- og biotekbranchen hjælper jeg organisationer med at gennemføre forretningskritiske it-projekter sikkert inden for tid, budget og gældende kvalitetskrav. Min styrke ligger i krydsfeltet mellem produktion, kvalitetssikring og it-leverance, hvor fejl i planlægning eller dokumentation hurtigt kan koste forsinkelser i produktionsfrigivelse eller myndighedsgodkendelse.
 
-Dataplatform til kvalitetsdata (2021 til 2026)
-I fem år ledte og styrede konsulenten et større program omkring modernisering af datagrundlag bygget på MySQL. Ansvaret dækkede ressourceplanlægning, budgetopfølgning, risikostyring og løbende koordinering med produktions- og kvalitetsafdelinger.
+Som projektleder arbejder Testkonsulent 278 struktureret, synligt og tæt på både styregruppe og udførende teams. Jeg tager ejerskab for risikostyring, afhængigheder og beslutningsoplæg, så ledelsen får et realistisk billede af fremdrift og flaskehalse uden pynt. Over for udviklere, kvalitetsspecialister og forretningsbrugere lægger jeg vægt på klare aftaler, faste møderammer og respekt for den faglige hverdag i produktion og laboratorier. Når et projekt rammes af ændrede krav eller leverandørforsinkelser, skaber jeg ro ved hurtigt at opstille tydelige scenarier for økonomi, bemanding og tidsplan.
 
-Interne produktions- og laboratorieværktøjer (2018 til 2023)
-Gennem fem år havde Testkonsulent 278 det overordnede projekt- og budgetansvar for en række leverancer baseret på .NET. Opgaven bestod i at koordinere eksterne leverandører, styre godkendelsesprocesser og sikre rettidig overdragelse til drift.
+SAMMENFATNING AF ERFARING
+* Samlet erfaring som projektleder i pharmabranchen: 13 år (december 2013 til december 2026)
+* Ledelse af projekter baseret på .NET: 5 år (januar 2022 til december 2026)
+* Ledelse af projekter baseret på MySQL: 5 år (januar 2022 til december 2026)
+* Ledelse af projekter baseret på Java: 2 år (januar 2020 til december 2021)
+* Kerneopgaver: Projektledelse, programkoordinering, budget- og kontraktopfølgning, interessenthåndtering, styregrupperapportering, valideringskoordinering og leverandørstyring
+* Metoderammer: PRINCE2, SAFe, Scrum og ITIL
 
-Integrationsprojekt i forsyningskæden (2015 til 2017)
-Ledte gennem to år et projektteam, der leverede nye forretningsløsninger på Java, med fokus på interessenthåndtering, milepæle og styregrupperapportering. I de første to år i branchen (2013 til 2015) styrede konsulenten foranalyser og procesimplementeringer i kvalitetssikringen.
+PROJEKT- OG ANSÆTTELSESHISTORIK
 
-Formelle kvalifikationer
-Cand.merc. i projektledelse. Certificeret i PRINCE2 og IPMA samt kurser i agil projektstyring og forandringsledelse.
-Sprog: Dansk i skrift og tale.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+1. Dansk medicinalkoncern (Pharma)
+Periode: Januar 2025 til december 2026
+Rolle: Senior projektleder
+Forretningsmæssig baggrund: Koncernen skulle samle registrering af produktionsbatcher og afvigelseshåndtering fra tre danske produktionssteder i én samlet løsning for at nedbringe manuel dobbeltindtastning og styrke sporbarheden ved myndighedsinspektioner.
+Ansvar og udførte opgaver:
+* Ledte et tværfagligt projektteam på 14 medarbejdere fordelt på udvikling, test, produktion og kvalitetssikring.
+* Havde budgetansvar for projektets samlede ramme på 16 millioner kroner med månedlig økonomiopfølgning over for direktion og styregruppe.
+* Styrede leveranceplanen og koordinerede afhængigheder mellem leverandørens udviklingsteam og koncernens interne kvalitetsgodkendelse.
+* Var ansvarlig for risikolog, ændringsanmodninger og eskaleringer ved uklare krav mellem produktionsafdelingerne.
+* Koordinerede godkendelsestest, brugeroplæring og indfasning på alle tre produktionssteder uden stop i den løbende fremstilling.
+* Styrede overdragelsen fra projekt til fast it-drift med tydelige aftaler om vedligeholdelse og support.
+Resultater: Løsningen gik i produktion til aftalt tid og inden for budget, og den gennemsnitlige gennemløbstid for dokumentkontrol ved batchfrigivelse faldt med 22 procent.
+Teknologier i løsningen: .NET, MySQL.
+
+2. Farmaceutisk produktionsvirksomhed (Pharma)
+Periode: Januar 2023 til december 2024
+Rolle: IT-projektleder
+Forretningsmæssig baggrund: Virksomhedens eksisterende system til styring af kvalitetsafvigelser og ændringssager var forældet og skabte lange ventetider hos både produktionsledere og kvalitetssikring.
+Ansvar og udførte opgaver:
+* Ledte hele projektforløbet fra indledende kravspecifikation og leverandørvalg til fuld idriftsættelse og afsluttende evaluering.
+* Var ansvarlig for tidsplan, milepæle og budget på 9,5 millioner kroner samt kvartalsvise styregruppebeslutninger.
+* Koordinerede samarbejdet mellem interne fageksperter og eksterne udviklere, som byggede ny applikationslogik i .NET og databasestruktur i MySQL.
+* Styrede arbejdet med valideringsdokumentation, kravsporbarhed og formel testgodkendelse før produktionssætning.
+* Ledte ugentlige afklaringsmøder med kvalitetschefer og afdelingsledere for at fastholde fremdrift på tværs af to fabrikker.
+Resultater: Den nye platform erstattede det tidligere system uden afbrydelser i produktionen, og virksomheden bestod en efterfølgende kundeaudit uden anmærkninger til it-dokumentationen.
+Teknologier i løsningen: .NET, MySQL.
+
+3. Dansk biotekvirksomhed (Pharma)
+Periode: Januar 2022 til december 2022
+Rolle: Projektleder
+Forretningsmæssig baggrund: Biotekvirksomheden oplevede kraftig vækst i antallet af kliniske prøver og havde behov for en ny intern dataplatform til registrering, opfølgning og rapportering af prøveforløb.
+Ansvar og udførte opgaver:
+* Ledte et agilt projektforløb inspireret af Scrum med seks udviklere, to laboratoriekoordinatorer og en kvalitetsspecialist.
+* Havde budgetansvar og styrede timeforbrug, eksterne konsulentkontrakter og løbende prioritering af delleverancer.
+* Koordinerede datamigrering fra ældre regnearksbaserede optegnelser til en samlet database i MySQL og brugerflade udviklet i .NET.
+* Var ansvarlig for løbende forventningsafstemning med forskningsledelsen og for planlægning af brugerafprøvning i laboratorierne.
+* Sikrede rettidig opdatering af arbejdsgange og uddannelse af 45 laboratoriemedarbejdere op til skæringsdatoen.
+Resultater: Alle historiske prøvedata blev overført med fuld datakontrol, og fejlregistreringer ved modtagelse af prøver blev reduceret mærkbart fra første driftsmåned.
+Teknologier i løsningen: .NET, MySQL.
+
+4. Nordisk lægemiddelproducent (Pharma)
+Periode: Januar 2020 til december 2021
+Rolle: IT-projektleder
+Forretningsmæssig baggrund: Producenten skulle modernisere sit centrale system til ordrehåndtering, pakkestyring og sporbarhed for lægemiddelleverancer til det danske og nordiske marked.
+Ansvar og udførte opgaver:
+* Ledte et toårigt moderniseringsprojekt med 11 projektdeltagere på tværs af forsyningskæde, lagerdrift, kvalitet og it-leverandør.
+* Var ansvarlig for hovedtidsplan, økonomi og kontraktstyring over for den eksterne udviklingsleverandør.
+* Koordinerede leverancerne fra udviklingsteamet, som gennemførte ombygningen af kernetjenesterne i Java.
+* Styrede testfaser, indkøring af nye arbejdsgange på centrallageret og nødplaner for opstart.
+* Ledte den løbende rapportering til styregruppen og sikrede hurtige beslutninger ved ændrede myndighedskrav til mærkning og sporbarhed.
+Resultater: Systemet blev sat i drift efter planen uden forsinkelser i vareleverancerne til apoteker og sygehuse, og driftssikkerheden i ordreafviklingen steg markant.
+Teknologier i løsningen: Java.
+
+5. International medicinalvirksomhed, dansk produktionsafdeling (Pharma)
+Periode: Januar 2018 til december 2019
+Rolle: Projektleder
+Forretningsmæssig baggrund: Den danske afdeling gennemførte et større oprydnings- og harmoniseringsprogram for interne arbejdsgange, dokumentstyring og it-understøttelse i produktionsplanlægningen.
+Ansvar og udførte opgaver:
+* Ledte tre sammenhængende delprojekter med fokus på ensretning af produktionsplanlægning, ændringsstyring og dokumentgodkendelse.
+* Havde budgetansvar for konsulentydelser og interne projektressourcer på tværs af fire driftsafdelinger.
+* Koordinerede workshops med afdelingsledere og kvalitetsspecialister for at fastlægge nye godkendelsesveje og ansvarsfordeling.
+* Styrede risici, ressourcekonflikter og løbende fremdriftsrapportering til den lokale ledergruppe.
+* Var ansvarlig for overdragelse af nye styringsprocesser til linjeorganisationen samt opfølgning på fastsatte måltal efter idriftsættelse.
+Resultater: Gennemløbstiden for interne dokumentopdateringer blev forkortet med en tredjedel, og planlægningsafdelingen fik færre akutte omplanlægninger i produktionen.
+Teknologier i løsningen: Forretnings- og procesprojekt uden specifik programmeringsteknologi i projektlederens portefølje.
+
+6. Farmaceutisk kontraktproducent (Pharma)
+Periode: Januar 2016 til december 2017
+Rolle: Projektleder
+Forretningsmæssig baggrund: Kontraktproducenten ønskede at styrke sin projekteksekvering ved indkøb og indførelse af produktionsnære it-løsninger, så nye kundeopgaver kunne opstartes hurtigere.
+Ansvar og udførte opgaver:
+* Ledte indkøbs- og implementeringsprojekter for nye fagsystemer til vedligeholdelsesstyring og kalibrering af produktionsudstyr.
+* Styrede udbudsmateriale, leverandørvurdering og kontraktforhandling i tæt samarbejde med indkøbsafdelingen og it-chefen.
+* Koordinerede test, kvalificering og dokumentation med virksomhedens kvalitetsafdeling før ibrugtagning.
+* Var ansvarlig for projektplaner, ressourcebooking og statusmøder på tværs af produktion, vedligeholdelse og it-drift.
+* Indførte en fast projektmodel inspireret af PRINCE2, som gjorde beslutningspunkter og rollefordeling tydelige for styregrupperne.
+Resultater: Tre nye produktionsnære systemer blev leveret inden for godkendt budget, og opstartstiden for efterfølgende it-projekter blev forkortet væsentligt.
+Teknologier i løsningen: Leverandørstyret fagsystemimplementering uden specifik udviklingsteknologi.
+
+7. Dansk lægemiddelvirksomhed (Pharma)
+Periode: December 2013 til december 2015
+Rolle: Projektleder
+Forretningsmæssig baggrund: Virksomheden stod over for en nødvendig opgradering af sine interne it-systemer til laboratoriedrift og produktionsstøtte for at imødekomme stigende krav til dataintegritet og sikkerhedskopiering.
+Ansvar og udførte opgaver:
+* Ledte mindre og mellemstore opgraderingsprojekter i tæt samspil med interne it-driftsmedarbejdere og eksterne systemleverandører.
+* Koordinerede nedetidsvinduer med laboratorieledere, så kritiske analyser og prøvekørsler ikke blev forstyrret.
+* Var ansvarlig for testplaner, fejlopfølgning og samling af afsluttende godkendelsesdokumentation til kvalitetssikring.
+* Styrede projektøkonomi og timeopfølgning samt forberedte statusoplæg til it-ledelsen hver måned.
+* Medvirkede til at opbygge faste rutiner for overdragelse mellem projekt og it-drift, hvor Testkonsulent 278 fungerede som bindeled mellem forretning og teknik.
+Resultater: Alle planlagte opgraderinger blev gennemført uden uplanlagte driftsstop, og virksomheden fik et mere gennemsigtigt overblik over sin samlede projektportefølje.
+Teknologier i løsningen: Generelle it-opgraderinger og driftsprojekter uden specifik udviklingsteknologi.
+
+UDDANNELSE, CERTIFICERINGER OG KURSER
+* Cand.merc. i organisation og ledelse, Dansk Handelshøjskole, 2008 til 2013
+* PRINCE2 Practitioner, certificeret 2016 (genopfrisket 2022)
+* SAFe Agilist, certificeret 2021
+* Scrum Master-kursus, 2019
+* ITIL Foundation, 2015
+* Efteruddannelse i projektledelse og kvalitetskrav i medicinalbranchen, 2017 og 2023
+
+SPROG OG SIKKERHEDSGODKENDELSE
+* Sprog: Dansk (flydende i skrift og tale, modersmål)
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt

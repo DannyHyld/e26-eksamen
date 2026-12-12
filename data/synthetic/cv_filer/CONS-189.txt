@@ -1,20 +1,39 @@
-Navn: Testkonsulent 189
-E-mail: konsulent189@example.com
-Telefon: +45 00 00 01 89
-Adresse: Testvej 189, 0000 Testby
-Rolle: Løsningsarkitekt (3 år, 2023 til 2026)
-Branche: Banksektoren
-Sprog: Dansk og engelsk
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+Testkonsulent 189
+konsulent189@example.com | +45 00 00 01 89 | Testvej 189, 0000 Testby
+Aktiv selvstændig konsulent | Ikke sikkerhedsgodkendt
 
-ARKITEKTURARBEJDE I BANKSEKTOREN
-Testkonsulent 189 har i tre år, fra 2023 til 2026, fungeret som løsningsarkitekt i banksektoren med ansvar for at tegne sammenhængende løsninger omkring økonomistyring, rapportering og interne rådgiverværktøjer. Allerede fra opstarten i 2023 har fokus omfattet tre års arkitekturdesign af brugervendte løsninger i Fiori, hvor krav fra bankrådgivere og complianceafdelinger blev omsat til overskuelige designskitser og klare integrationssnit.
+Lidt om hvem jeg er
+Jeg er en løsningsorienteret arkitekt med tre års erfaring fra bank- og finansverdenen. Jeg trives bedst tæt på både forretningsfolk og tekniske teams, hvor jeg kan omsætte komplekse bankprocesser til overskuelige løsningsskitser og konkrete beslutninger. Mange arkitekturpapirer ender i en skuffe, fordi de bliver for teoretiske, så jeg foretrækker at arbejde tæt på de faktiske arbejdsgange hos rådgivere, økonomiafdelinger og driftsteams.
 
-Fra 2024 til 2026 blev ansvaret udvidet til også at omfatte to års arkitektarbejde på SAP S/4HANA og to år med SAP Basis. Her fastlagde Testkonsulent 189 principper for systemlandskab, driftsstabilitet, opgraderingsstier og datastrømme på tværs af bankens finansmoduler. I det seneste år, fra 2025 til 2026, har konsulenten desuden været arkitekt for udvidelsesmodeller i ABAP, hvor retningslinjer for tilpasninger og kodestandarder blev udarbejdet sammen med de udførende udviklingsteams.
+I pressede forløb omkring lanceringer eller skærpede myndighedsfrister holder jeg fokus på de få arkitekturvalg, der reelt flytter noget, og jeg siger ærligt til, hvis et ønske fra forretningen skaber unødig vedligeholdelsesbyrde senere. Kolleger plejer at sige, at Testkonsulent 189 er ligefrem, nem at sparre med og hurtig til at finde en pragmatisk vej frem, når forskellige afdelinger trækker i hver sin retning.
 
-SAMARBEJDE OG BAGGRUND
-Arbejdet er udført i tæt dialog med produktansvarlige, risikoenheder og eksterne implementeringspartnere under både Scrum og traditionel vandfaldsstyring. Relevante kurser og uddannelse omfatter:
-* Kandidatgrad i forretningsinformatik
-* Kursus i arkitekturrammeværket TOGAF
-* Certificering i ITIL Foundation og agil kravhåndtering
-* Erfaring med engelsksprogede leverandørteams såvel som danske forretningsenheder
+Projekter og ansættelser
+
+Nordisk erhvervs- og investeringsbank (bank)
+Januar 2026 til december 2026 | Løsningsarkitekt
+Banken gennemførte en større opgradering af sine centrale finans- og rapporteringsprocesser for erhvervskunder på tværs af flere nordiske enheder. Jeg trådte ind som arkitekt på tværs af brugerflade, forretningslogik og driftsfundament.
+I det daglige var jeg arkitekt for målbilledet i SAP S/4HANA for bankens koncernregnskab og erhvervsafregning. Jeg designede rollebaserede brugergrænseflader i Fiori til både finanscontrollere og kundeteams, så manuelle regneark kunne erstattes af ensartede skærmflows. Samtidig fastlagde jeg den tekniske arkitektur og opgraderingsramme omkring SAP Basis i tæt samspil med bankens driftsansvarlige for at sikre høj oppetid og kontrollerede transportveje mellem miljøerne. Da enkelte myndighedsrapporter krævede bank-specifik logik, tegnede jeg desuden udvidelsesarkitekturen i ABAP og udarbejdede klare designrammer for udviklerne.
+Resultatet blev en stabil første driftsætning i efteråret 2026 med tydelig ansvarsfordeling mellem forretning og drift, og jeg afrundede opgaven med at overdrage arkitekturdokumentation og beslutningslog til bankens faste arkitekter.
+
+Større dansk detailbank (bank)
+Januar 2025 til december 2025 | Arkitekt
+Her arbejdede jeg et helt år som arkitekt på en modernisering af bankens interne økonomi-, indkøbs- og omkostningsstyring, hvor ledelsen ønskede hurtigere månedsafslutning og bedre overblik på afdelingsniveau.
+Jeg var arkitekt for overgangen til SAP S/4HANA for bankens centrale økonomispor og tegnede løsningen for kontoplan, godkendelsesflows og datastrukturer. En stor del af min tid gik med at designe nye arbejdsflader i Fiori, så afdelingsledere og økonomimedarbejdere kunne godkende bilag og følge budgetter uden tung oplæring. Derudover fastlagde jeg systemlandskab, driftsprincipper og ændringsstyring på SAP Basis-niveau sammen med bankens interne driftsteam, så test- og produktionsmiljøer hang sammen uden manuelle nødløsninger.
+Projektet nåede sin aftalte milepæl inden årsafslutningen, og bankens økonomifunktion reducerede gennemløbstiden på månedsrapporteringen mærkbart.
+
+Dansk realkredit- og bankinstitut (bank)
+Sommeren 2024 til udgangen af 2024 | Arkitekt
+Instituttet ville samle en række spredte sagsbehandlings- og godkendelsesværktøjer til lånerådgivere og kreditmedarbejdere i en mere ensartet brugeroplevelse.
+Jeg tegnede den overordnede brugergrænsefladearkitektur i Fiori på tværs af flere sagsområder og fastlagde genbrugelige navigations- og rollemønstre. Jeg afholdt workshops med både kreditmedarbejdere og forretningsudviklere for at luge ud i overflødige klik og dobbeltindtastninger, og jeg udarbejdede løsningsbeskrivelser, som leverandørens udviklere byggede direkte ud fra.
+Resultatet blev en klar designlinje og tre nye pilotflows, som fik positiv tilbagemelding i afprøvningen hos rådgiverne.
+
+Regional dansk sparekasse (bank)
+December 2023 til foråret 2024 | Junior arkitekt
+Mit første opdrag i banksektoren handlede om at skabe bedre overblik for filialledere og kundeservice i sparekassens interne administrationsportal.
+Her designede jeg strukturen for nye overbliksskærme og simple godkendelsesflows i Fiori, kortlagde brugerroller i tæt samarbejde med to filialer og hjalp projektlederen med at omsætte forretningsønsker til afgrænsede leverancer. Selvom omfanget var mindre end i mine senere bankopdrag, gav forløbet Testkonsulent 189 en skarp forståelse for bankernes daglige drift, krav til revisionsspor og behovet for enkle brugerflader.
+
+Uddannelse, kurser og det praktiske
+Uddannelse: Cand.merc.(it.), dansk universitet, afsluttet i 2023.
+Certificeringer og kurser: Scrum og agil leverance (2024), TOGAF grundkursus i løsningsarkitektur (2025) og ITIL Foundation (2024).
+Sprog: Dansk på modersmålsniveau samt flydende engelsk i skrift og tale fra nordiske bankprojekter.
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse.

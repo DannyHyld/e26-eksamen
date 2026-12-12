@@ -1,19 +1,164 @@
-Testkonsulent 245
-Mail: konsulent245@example.com
+CURRICULUM VITAE
+
+Navn: Testkonsulent 245
+E-mail: konsulent245@example.com
 Telefon: +45 00 00 02 45
 Adresse: Testvej 245, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Nøgledata
-Rolle: IT-projektleder og programleder
-Brancher: Energi (7 år) og bank (2 år)
-Sprog: Dansk og engelsk
-Sikkerhed: Sikkerhedsgodkendt
+FAGLIG OG PERSONLIG PROFIL
 
-Sikkerhedsprojekter i energisektoren (2019 til 2026)
-Testkonsulent 245 har i syv år ledet komplekse IT-leverancer og complianceinitiativer i energibranchen med fuldt ansvar for tidsplaner, risikostyring, leverandørkoordinering og økonomi. Fra 2021 til 2026, i alt fem år, styrede konsulenten udrulning og driftsmodning af organisationens SIEM-initiativer på tværs af flere forretningsenheder. Siden 2023 har konsulenten i tre år haft budgetansvar og projektledelse for implementering af krav under NIS2 samt styret et treårigt moderniseringsprojekt inden for IAM med fokus på roller, godkendelsesgange og interessenthåndtering. I de seneste to år fra 2024 til 2026 ledte Testkonsulent 245 desuden certificeringsforløbet omkring ISO 27001, herunder styring af afvigelser, ledelsesrapportering og koordinering af eksterne revisioner.
+Erfaren IT-projektleder med 9 års samlet erfaring fra komplekse tekniske og regulatoriske leverancer i energisektoren (7 år) og banksektoren (2 år). Styrken ligger i at skabe fremdrift i programmer med mange interessenter, skarpe myndighedskrav og høje krav til driftssikkerhed. I hverdagen arbejder Testkonsulent 245 struktureret med risikostyring, budgetopfølgning og klare leveranceplaner, så både forretningsledelse, driftsteams og eksterne leverandører kender prioriteterne.
 
-Tidligere leverancer i banksektoren (2017 til 2019)
-Forud for energisektoren arbejdede konsulenten i to år som projektleder i bankbranchen. Her koordinerede konsulenten flere infrastrukturforløb og var i et år fra 2018 til 2019 ansvarlig for projektstyring, milepæle og interessentkommunikation i forbindelse med indførelsen af en ny driftsplatform baseret på Kubernetes.
+Samarbejdsformen er åben, direkte og rolig, også når tidsplaner strammes eller uforudsete afhængigheder dukker op. Kommunikationen tilpasses målgruppen: tekniske specialister får plads og tydelige rammer, mens styregrupper og direktion modtager præcise beslutningsoplæg uden unødvendig jargon. Når Testkonsulent 245 tager ansvar for et projekt, er fokus fra første uge at få forankret ejerskab i linjeorganisationen, så løsningerne fungerer stabilt længe efter overdragelse.
 
-Metoder og certificeringer
-Certificeret i PRINCE2 Practitioner, IPMA niveau C og SAFe. Erfaring med både klassisk vandfaldsstyring og agil leverance i regulerede organisationer. Testkonsulent 245 taler og skriver dansk og engelsk flydende og er sikkerhedsgodkendt.
+OVERBLIK OVER ERFARING OG TEKNOLOGIER
+
+Roller og brancher:
+- Projektleder i energisektoren: 7 år (2020 til december 2026)
+- Projektleder i banksektoren: 2 år (2018 til 2019)
+
+Teknologisk ledelseserfaring:
+- SIEM: 5 år (energi)
+- NIS2: 3 år (energi)
+- IAM: 3 år (energi)
+- ISO 27001: 2 år (energi)
+- Kubernetes: 1 år (bank)
+
+PROJEKTHISTORIK
+
+Januar 2025 til december 2026
+Kunde: Regionalt energiselskab (Energi)
+Rolle: Senior IT-projektleder
+
+Baggrund:
+Selskabet stod over for skærpede krav til kritisk infrastruktur og skulle samle sin sikkerhedsstyring, dokumentation og hændelsesovervågning på tværs af el- og varmeforsyning. Programmet havde høj bevågenhed fra bestyrelse og revision.
+
+Ansvar og opgaver:
+- Ledte det tværgående efterlevelsesprogram mod fuld overholdelse af NIS2 på tværs af fire forretningsenheder.
+- Var ansvarlig for opbygning og forankring af ledelsessystemet for informationssikkerhed efter ISO 27001 frem mod ekstern audit.
+- Styrede udbygningen af selskabets SIEM-løsning, herunder prioritering af logkilder, varslingsprocedurer og samspil med driftsvagten.
+- Havde budgetansvar for et programbudget på 14 mio. kr. samt opfølgning på eksterne konsulent- og leverandøraftaler.
+- Koordinerede månedlige styregruppemøder, risikogenemgange og beredskabsøvelser med både tekniske ledere og forretningsansvarlige.
+- Sikrede skriftlig rapportering til ledelse og revision på både dansk og engelsk.
+
+Resultater:
+Programmet afleverede alle lovpligtige kontroller til tiden. Selskabet bestod den første eksterne ISO 27001-gennemgang uden væsentlige afvigelser, og responstiden på sikkerhedshændelser via SIEM blev reduceret med 40 procent.
+
+Teknologier: ISO 27001, NIS2, SIEM
+
+Januar 2024 til december 2024
+Kunde: Landsdækkende netoperatør i energisektoren (Energi)
+Rolle: Teknisk projektleder
+
+Baggrund:
+Netoperatøren skulle gennemføre en gapanalyse og efterfølgende opgradering af tekniske sikkerhedsforanstaltninger som forberedelse til kommende europæiske krav til kritisk energiforsyning.
+
+Ansvar og opgaver:
+- Ledte projektet med at kortlægge mangler i forhold til NIS2 på tværs af centrale driftssystemer og leverandørkæden.
+- Styrede tidsplan, milepæle og leverancer for opgradering af eksisterende SIEM-overvågning i selskabets kontrolmiljøer.
+- Koordinerede arbejdsgrupper bestående af sikkerhedsspecialister, jurister og driftsansvarlige, så juridiske krav blev omsat til konkrete arbejdspakker.
+- Var ansvarlig for løbende risikostyring, eskalering af flaskehalse og forhandling af leverandørkontrakter.
+- Havde budgetansvar for projektets delspor og rapporterede ugentligt til programledelsen om fremdrift og forbrug.
+
+Resultater:
+Organisationen fik en godkendt handlingsplan for NIS2 med fuld ledelsesopbakning, og selskabets SIEM-platform dækkede ved årets udgang 95 procent af de forretningskritiske systemer.
+
+Teknologier: NIS2, SIEM
+
+Januar 2022 til december 2023
+Kunde: Nordisk energikoncern (Energi)
+Rolle: Projektleder for sikkerhedsprogrammer
+
+Baggrund:
+Efter en fusion mellem to forsyningsselskaber havde koncernen uensartede processer for brugerrettigheder og begrænset overblik over sikkerhedshændelser på tværs af landegrænser.
+
+Ansvar og opgaver:
+- Ledte to sammenhængende leverancespor med fokus på fælles IAM og central SIEM på tværs af danske og nordiske enheder.
+- Styrede udrulningen af nye roller, godkendelsesgange og halvårlige rettighedsgennemgange i koncernens IAM-løsning.
+- Koordinerede indkøring af SIEM-hændelsesregler sammen med driftsorganisationen og to eksterne sikkerhedsleverandører.
+- Var ansvarlig for interessenthåndtering hos lokale afdelingsledere, så overgangen til strammere adgangskrav ikke bremsede driften.
+- Havde budgetansvar og styrede ændringsanmodninger, ressourceplanlægning og milepælsgodkendelser i et internationalt projektmiljø.
+
+Resultater:
+Koncernen samlede brugerstyringen for 2.800 medarbejdere og eksterne partnere i én fælles IAM-model. Antallet af forældede adgange faldt med over 70 procent, og den fælles SIEM-løsning kom i stabil drift i hele koncernen.
+
+Teknologier: SIEM, IAM
+
+Januar 2020 til december 2021
+Kunde: Dansk fjernvarme- og energiselskab (Energi)
+Rolle: IT-projektleder
+
+Baggrund:
+Selskabet ønskede at professionalisere adgangsstyring, leverandørstyring og intern sikkerhedsgovernance som led i en bredere modernisering af koncernens administrative og driftsnære systemer.
+
+Ansvar og opgaver:
+- Ledte i 2020 foranalyse, kravspecificering og leverandørudbud for en kommende løsning til samlet identitets- og adgangsstyring.
+- Styrede i 2021 implementeringen af selskabets første IAM-løsning med fokus på automatiseret oprettelse og nedlæggelse af brugeradgange.
+- Koordinerede samarbejdet mellem personaleafdeling, forretningsområder og eksterne implementeringspartnere.
+- Var ansvarlig for projektplan, testkoordinering, undervisningsplan og driftsklarhed før idriftsættelse.
+- Havde budgetansvar for projektet og afholdt faste statusmøder med direktion og driftsledelse.
+
+Resultater:
+Udbuddet blev afsluttet under budgetrammen, og den efterfølgende IAM-implementering i 2021 reducerede sagsbehandlingstiden for nye medarbejderadgange fra fem arbejdsdage til samme dag.
+
+Teknologier: IAM
+
+Januar 2019 til december 2019
+Kunde: Større dansk detailbank (Bank)
+Rolle: Teknisk projektleder
+
+Baggrund:
+Banken ønskede kortere leveringstid på kundevendte digitale tjenester og igangsatte en overgang fra klassisk serverdrift til en containerbaseret driftsplatform.
+
+Ansvar og opgaver:
+- Ledte et tværfagligt implementeringsteam bestående af platformsspecialister, udviklere og driftsmedarbejdere omkring indførelsen af Kubernetes.
+- Styrede tidsplan, afhængigheder og overdragelseskrav mellem udviklingshold og bankens driftsorganisation.
+- Koordinerede risikovurderinger og ændringsgodkendelser i bankens interne sikkerheds- og ændringsudvalg.
+- Var ansvarlig for løbende leveranceopfølgning, opfølgning på driftsstabilitet og fjernelse af organisatoriske blokeringer.
+- Rapporterede ugentligt til bankens programledelse om økonomi, fremdrift og bemanding.
+
+Resultater:
+Bankens første produktionsklynger på Kubernetes blev sat i stabil drift efter planen, og de første fire kundevendte applikationer blev migreret uden driftsforstyrrelser for kunderne.
+
+Teknologier: Kubernetes
+
+Januar 2018 til december 2018
+Kunde: Nordisk erhvervsbank (Bank)
+Rolle: Projektleder
+
+Baggrund:
+Erhvervsbanken gennemførte en konsolidering af interne sagsbehandlings- og rapporteringssystemer efter ændrede interne krav til driftsansvar og leverandørstyring.
+
+Ansvar og opgaver:
+- Ledte overdragelsesprojektet fra ekstern driftsleverandør til bankens egen driftsorganisation for en portefølje af forretningskritiske systemer.
+- Styrede milepælsplan, testforløb og afhængigheder mellem seks interne afdelinger og leverandørens overdragelsesteam.
+- Koordinerede udarbejdelse af driftsaftaler, beredskabsplaner og brugerdokumentation i samarbejde med forretningsejere.
+- Var ansvarlig for risikolog, ugentlig styregrupperapportering og opfølgning på kontraktuelle leverancekrav.
+- Havde budgetansvar for projektets eksterne bistand og sikrede rettidig afslutning af overgangsaftalen.
+
+Resultater:
+Overdragelsen blev gennemført inden for den aftalte tidsramme og uden brud på bankens servicemål. De årlige driftsomkostninger blev sænket med 18 procent.
+
+Teknologier: Overordnet projekt- og leverandørstyring (uden særskilt systemteknologi)
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+Uddannelse:
+- Cand.merc.dat., Dansk handelshøjskole (2012 til 2014)
+- HA(dat.), Dansk handelshøjskole (2009 til 2012)
+
+Certificeringer og kurser:
+- PRINCE2 Practitioner
+- SAFe Agilist
+- ITIL Foundation
+- Kursus i risikostyring og kriseledelse i kritisk infrastruktur (2023)
+- Kursus i leverandørstyring og it-kontrakter (2020)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål
+- Engelsk: Flydende i skrift og tale, vant til internationale styregrupper og dokumentation
+- Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse til arbejde i kritiske og følsomme miljøer

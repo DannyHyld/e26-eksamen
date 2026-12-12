@@ -1,27 +1,143 @@
-Testkonsulent 001
-Mail: konsulent001@example.com | Telefon: +45 00 00 00 01 | Adresse: Testvej 1, 0000 Testby
+# Curriculum Vitae
 
-Profil
-Testkonsulent 001 er en erfaren cloudingeniør med tolv års praktisk arbejde i den offentlige sektor samt et års tidligere erfaring fra medicinalbranchen. Fokus ligger på stabil drift, automatisering af miljøer og tæt samarbejde med både udviklingsteams og forretningsansvarlige i agile leverancer.
+**Testkonsulent 001**
+E-mail: konsulent001@example.com
+Telefon: +45 00 00 00 01
+Adresse: Testvej 1, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
 
-Kernekompetencer
-* Azure: 12 års erfaring
-* Kubernetes: 12 års erfaring
-* AWS: 11 års erfaring
-* Terraform: 11 års erfaring
-* SAP Basis: 1 års erfaring
-* Metoder: Scrum, ITIL og agil leverance
+## Faglig og personlig profil
 
-Udvalgte projekter
-Offentlig myndighed, cloudingeniør (2014 til 2026)
-I tolv år udviklede, vedligeholdt og fejlrettede Testkonsulent 001 skymiljøer på Azure og Kubernetes til kritiske borgerrettede platforme. Fra 2015 til 2026, altså i elleve år, skrev og programmerede konsulenten infrastrukturkode i Terraform og opbyggede parallelle driftsmiljøer i AWS. Arbejdet omfattede daglig fejlretning, løbende opgraderinger og koordinering med interne driftsteams efter ITIL og Scrum.
+Testkonsulent 001 er en erfaren og praktisk orienteret cloud-ingeniør med 12 års sammenhængende erfaring fra den offentlige sektor samt 1 års forudgående teknisk erfaring fra medicinalindustrien. Arbejdet har gennem alle årene haft tyngdepunkt i direkte teknisk implementering, kodning af infrastruktur og daglig driftssikring af komplekse produktionsmiljøer.
 
-Medicinalvirksomhed i pharmasektoren, cloudingeniør (2013 til 2014)
-Gennem et år vedligeholdt og fejlrettede konsulenten driftsnære komponenter i SAP Basis. Opgaverne bestod i overvågning af systemydelse, fejlretning i testmiljøer og dokumentation til kvalitetsafdelingen.
+I samarbejdet med kunder og udviklingsteams er tilgangen rolig, systematisk og løsningsorienteret. Testkonsulent 001 trives tæt på selve teknikken, hvor der skal skrives driftsklar kode, rettes fejl i eksisterende opsætninger og skabes stabile platforme, som andre udviklere trygt kan bygge videre på. Kommunikation med både driftspersonale og forretningsansvarlige holdes konkret og uden unødigt fagsprog, så tekniske begrænsninger, afhængigheder og risici bliver tydelige i god tid.
 
-Uddannelse og kurser
-Cand.scient. i datalogi. Gennemførte løbende kurser i ITIL Foundation, Scrum og driftsdokumentation i regulerede miljøer.
+I pressede idriftsættelsesforløb og under akutte produktionshændelser bevarer konsulenten overblikket ved at arbejde metodisk med fejlsøgning, tydelig prioritering og løbende dokumentation. Der lægges stor vægt på reproducerbare miljøer, gennemsigtig konfiguration og ordentlig overdragelse, så kundens interne teams selv kan vedligeholde løsningerne, når konsulentopgaven slutter.
 
-Sprog og sikkerhedsgodkendelse
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+## Kernekompetencer
+
+* **Cloud-platforme:** 12 års praktisk kodning, konfiguration og drift i Azure og 11 års praktisk erfaring i AWS i offentlige driftsmiljøer.
+* **Infrastruktur som kode:** 11 års daglig udvikling, modulopbygning, vedligeholdelse og fejlretning i Terraform.
+* **Containerplatforme:** 12 års implementering, drift, opgradering og fejlretning af produktionsklynger i Kubernetes.
+* **Forretningsplatform og drift:** 1 års praktisk teknisk arbejde med konfiguration, vedligeholdelse og fejlretning i SAP Basis i medicinalindustrien.
+* **Samarbejde og leverance:** Agil leverance i tværfaglige produktteams, driftsmodning, automatiserede test- og udrulningsforløb samt teknisk dokumentation.
+
+## Kronologisk projekt- og ansættelseshistorik
+
+### Senior cloud-ingeniør, statslig it-drift og digitaliseringsstyrelse (offentlig sektor)
+**Periode:** Foråret 2024 til december 2026
+
+**Baggrund:** Styrelsen driver en række kritiske fællesoffentlige selvbetjenings- og fagsystemer på tværs af to cloud-udbydere. Formålet med opgaven var at ensarte den tekniske platform, reducere manuelle driftsopgaver og forbedre stabiliteten ved hyppige opdateringer.
+
+**Daglige opgaver og bidrag:**
+* Skrev og vedligeholdt genanvendelige moduler i Terraform til oprettelse af netværkszoner, lagringsressourcer og adgangsprofiler på tværs af både AWS og Azure.
+* Programmerede automatiserede udrulnings- og genopretningsrutiner for flere produktionsklynger i Kubernetes, så opgraderinger kunne gennemføres uden nedetid for borgerne.
+* Fejlrettede komplekse netværks- og skaleringsproblemer i Kubernetes under spidsbelastninger ved årsopgørelser og lovbestemte indberetningsfrister.
+* Udviklede tekniske opsætninger til central logopsamling og tilstandskontrol i både AWS og Azure, så driftsteamet fik hurtigere varsling ved afvigelser.
+* Vedligeholdt og opdaterede eksisterende Terraform-kodebaser gennem løbende versioneringsopgraderinger og fjernede forældede konfigurationer.
+* Deltog i kodereviews med interne ingeniører og skrev driftsvejledninger til overdragelse af nye plattformskomponenter.
+
+**Resultater:** Tiden til klargøring af nye test- og præproduktionsmiljøer faldt fra flere uger til under en halv dag, og antallet af manuelle konfigurationsfejl blev markant reduceret. Alle driftsrutiner blev overdraget til styrelsens faste platformsteam.
+**Teknologier:** AWS, Azure, Terraform, Kubernetes.
+
+### Cloud-ingeniør og platformudvikler, kommunalt it-fællesskab på Sjælland (offentlig sektor)
+**Periode:** 2022 til 2024
+
+**Baggrund:** Et it-fællesskab for en gruppe sjællandske kommuner skulle flytte ældre fagsystemer og borgerrettede løsninger over på en fælles moderne driftsplatform for at sikre højere oppetid og ensartet drift på tværs af medlemskommunerne.
+
+**Daglige opgaver og bidrag:**
+* Kodede infrastrukturdefinitioner i Terraform til etablering af isolerede kommunale miljøer i Azure samt udvalgte analyse- og integrationsmiljøer i AWS.
+* Implementerede og konfigurerede klynger i Kubernetes til drift af fagsystemernes tjenester med fokus på ressourcebegrænsninger og automatisk skalering.
+* Udviklede og testede opgraderingsforløb for Kubernetes, så sikkerhedsopdateringer kunne rulles ud i faste månedlige vinduer.
+* Fejlrettede ydeevneproblemer og uventede genstarter i produktionstjenester ved at gennemgå driftsmålinger, hændelseslogger og ressourceforbrug.
+* Vedligeholdt sikkerhedsgrupper, netværksregler og nøglehåndtering i både Azure og AWS gennem versionsstyrede ændringer i Terraform.
+
+**Resultater:** Mere end ti kommunale fagsystemer blev sat i stabil drift på den nye platform uden driftsafbrydelser for sagsbehandlerne. Interne medarbejdere blev trænet i daglig brug og tilretning af koden.
+**Teknologier:** Azure, AWS, Terraform, Kubernetes.
+
+### Cloud-ingeniør, regional sundheds- og it-enhed (offentlig sektor)
+**Periode:** I to år fra 2020 til 2022
+
+**Baggrund:** Den regionale it-enhed opbyggede en ny digital platform til understøttelse af administrative arbejdsgange og dataudveksling mellem hospitaler og praksissektor, hvor kravene til stabilitet og sporbarhed var høje.
+
+**Daglige opgaver og bidrag:**
+* Skrev kode i Terraform til fuld opbygning af udviklings-, test- og produktionsmiljøer i Azure og supplerende integrationsmiljøer i AWS.
+* Byggede og vedligeholdt produktionsklynger i Kubernetes med tydelig opdeling mellem følsomme tjenester og generelle støttesystemer.
+* Implementerede automatiske kontroller i udrulningsforløbet, så fejlbehæftede konfigurationer i Terraform blev opfanget før idriftsættelse.
+* Fejlrettede driftsforstyrrelser ved netværksovergange og certifikatudløb i Kubernetes og udarbejdede forebyggende rettelser.
+* Udviklede driftsscripts og tjeklister, der hjalp vagtholdet med hurtig fejlisolering uden for normal arbejdstid.
+
+**Resultater:** Platformen bestod samtlige planlagte beredskabs- og gendannelsesøvelser inden for de aftalte tidsmål, og fejlraten ved nye leverancer faldt mærkbart.
+**Teknologier:** Azure, AWS, Terraform, Kubernetes.
+
+### Cloud-ingeniør, statslig forvaltningsmyndighed (offentlig sektor)
+**Periode:** 2018 til 2020
+
+**Baggrund:** Myndigheden igangsatte en større modernisering af sine sagsbehandlingssystemer for at nedbringe driftsomkostningerne og gøre det hurtigere at idriftsætte lovændringer.
+
+**Daglige opgaver og bidrag:**
+* Programmerede infrastrukturmoduler i Terraform til opsætning af beregningsressourcer, netværk og lagring i AWS og Azure.
+* Implementerede og driftssikrede klynger i Kubernetes, hvor myndighedens nye sagsbehandlingstjenester blev afviklet.
+* Udviklede en ensartet struktur for konfigurationsstyring, så udviklingsteams selv kunne oprette midlertidige testmiljøer uden ventetid.
+* Fejlrettede problemer med belastningsfordeling og tilgængelighed i både AWS og Azure efter større trafikkampagner.
+* Vedligeholdt daglig backup-konfiguration og gennemførte løbende gendannelsestests i samarbejde med driftsafdelingen.
+
+**Resultater:** Myndigheden opnåede fuld sporbarhed i alle infrastrukturændringer og halverede gennemløbstiden fra godkendt ændringsønske til produktionssætning.
+**Teknologier:** AWS, Azure, Terraform, Kubernetes.
+
+### Cloud-ingeniør, fællesoffentlig registermyndighed (offentlig sektor)
+**Periode:** Slutningen af 2015 til 2018
+
+**Baggrund:** Registermyndigheden udvidede sin tekniske kapacitet for at kunne levere høj tilgængelighed til eksterne aftagere på tværs af stat og kommuner. Her begyndte Testkonsulent 001 at arbejde i fuld skala med både AWS og Terraform parallelt med Azure og Kubernetes.
+
+**Daglige opgaver og bidrag:**
+* Skrev de første samlede infrastrukturdefinitioner i Terraform for myndighedens nye driftsmiljøer i AWS og Azure.
+* Konfigurerede, udvidede og vedligeholdt Kubernetes-klynger til drift af opslagstjenester med høje krav til svartider.
+* Udviklede automatiserede oprydnings- og skaleringsrutiner, der tilpassede kapaciteten efter døgnrytmen og sænkede det løbende ressourceforbrug.
+* Fejlrettede fejl i netværksruting og tilgængelighedszoner på tværs af AWS og Azure i forbindelse med planlagte vedligeholdelsesvinduer.
+* Dokumenterede alle tekniske opsætninger i myndighedens driftsbibliotek og hjalp nye kolleger i gang med kodebasen.
+
+**Resultater:** Registeropslagene kørte stabilt med høj oppetid gennem hele perioden, og myndigheden fik etableret en fælles praksis for infrastruktur som kode.
+**Teknologier:** AWS, Azure, Terraform, Kubernetes.
+
+### Cloud-ingeniør, større dansk kommune (offentlig sektor)
+**Periode:** Slutningen af 2014 til slutningen af 2015
+
+**Baggrund:** Kommunen gennemførte sit første samlede skifte fra lokalt serverrum til en ny cloud-baseret driftsplatform for udvalgte borgerrettede og interne applikationer.
+
+**Daglige opgaver og bidrag:**
+* Implementerede grundlæggende netværks- og driftsmiljøer i Azure i tæt samarbejde med kommunens interne driftsfolk.
+* Opsatte og vedligeholdt kommunens første produktionsklynger i Kubernetes til udvalgte webtjenester og integrationsopgaver.
+* Skrev drifts- og overvågningskonfigurationer, der sikrede rettidig varsling ved højt ressourceforbrug eller utilgængelige tjenester.
+* Fejlrettede opstarts- og tilgængelighedsfejl i Kubernetes under pilotfasen og justerede ressourceprofilerne løbende.
+
+**Resultater:** De første seks kommunale løsninger blev idriftsat stabilt på den nye platform og dannede skabelon for kommunens videre udrulning.
+**Teknologier:** Azure, Kubernetes.
+
+### Cloud- og platformsingeniør, international medicinalvirksomhed i hovedstadsområdet (pharma)
+**Periode:** Efteråret 2013 til efteråret 2014
+
+**Baggrund:** En international medicinalvirksomhed gennemførte en teknisk konsolidering og opgradering af sine centrale forretnings- og produktionsstøttesystemer under strenge krav til dokumentation og sporbarhed.
+
+**Daglige opgaver og bidrag:**
+* Udførte daglig teknisk konfiguration, transportstyring og vedligeholdelse af drifts- og testmiljøer i SAP Basis.
+* Skrev og tilrettede driftsrutiner til overvågning af kørsler, svartider og systemtilgængelighed i SAP Basis.
+* Fejlrettede driftsproblemer i forbindelse med systemopdateringer, autorisationsfejl og udskrivningskøer i tæt samarbejde med forretningsstøtten.
+* Gennemførte tekniske forberedelser, kopi af testsystemer og dokumentation forud for godkendte produktionsændringer.
+
+**Resultater:** Samtlige planlagte vedligeholdelses- og opgraderingsforløb blev gennemført inden for de aftalte driftsvinduer med fuldstændig dokumentation klar til intern kvalitetsgennemgang.
+**Teknologier:** SAP Basis.
+
+## Uddannelse, kurser og certificeringer
+
+* **Diplomingeniør i it og datateknik**, dansk ingeniørhøjskole (afsluttet 2013).
+* **ITIL Foundation**, gennemført kursus og certificering i struktureret it-driftsstyring.
+* **Scrum og agil leverance**, certificeret i agilt samarbejde i tværfaglige udviklings- og driftsteams.
+* **Løbende faglig opdatering** gennem praktiske workshops i driftsstabilitet, hændelseshåndtering og teknisk dokumentation.
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål, flydende i skrift og tale.
+* **Engelsk:** Professionelt forhandlings- og arbejdssprog i skrift og tale, vant til internationale teams og teknisk dokumentation på engelsk.
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse på nuværende tidspunkt).

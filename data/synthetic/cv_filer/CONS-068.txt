@@ -1,20 +1,63 @@
 Testkonsulent 068
-Mail: konsulent068@example.com | Telefon: +45 00 00 00 68 | Testvej 68, 0000 Testby
+Cloud-ingeniør og platformsspecialist
 
-PRÆSENTATION
-Testkonsulent 068 er en driftssikker cloud-ingeniør med tretten års erfaring fra energisektoren samt to års tidligere erfaring fra det offentlige. Fokus ligger på praktisk implementering, automatisering og fejlretning af moderne infrastruktur, hvor tæt samarbejde med udviklingsteams og driftsledelse sikrer stabile udgivelser.
+Mail: konsulent068@example.com
+Telefon: +45 00 00 00 68
+Adresse: Testvej 68, 0000 Testby
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-ERFARING FRA ENERGISEKTOREN (2013 TIL 2026)
-I tretten år som cloud-ingeniør for energiselskaber har opgaverne været stærkt kodende og praktiske:
-* Fra 2014 til 2026 (tolv år) programmerede, opsatte og vedligeholdt konsulenten cloud-miljøer og driftsautomatisering på AWS.
-* Fra 2014 til 2026 (tolv år) skrev og fejlrettede vedkommende genbrugelige infrastrukturmoduler i Terraform.
-* Fra 2015 til 2026 (elleve år) byggede og vedligeholdt konsulenten containeropsætninger i Docker til kritiske energidata-tjenester.
-* Fra 2017 til 2026 (ni år) kodede og driftsoptimerede vedkommende klyngekonfigurationer og udrulninger i Kubernetes.
+Profil
+Testkonsulent 068 er en driftsstærk cloud-ingeniør med femten års samlet erfaring fra energi- og forsyningssektoren samt den offentlige sektor. I tretten år fra efteråret 2011 til efteråret 2024 byggede, kodede og vedligeholdt han produktionsplatforme til energihandel, måledata, produktionsstyring og kundeafregning. Fra slutningen af 2024 til efteråret 2026 har han anvendt sin erfaring i den offentlige sektor, hvor krav til driftssikkerhed, dokumentation og gradvis overdragelse til interne hold har været i centrum.
 
-ERFARING FRA OFFENTLIG SEKTOR (2011 TIL 2013)
-Testkonsulent 068 arbejdede i to år som cloud-ingeniør hos en offentlig myndighed med opbygning og drift af delte platforme. I et af disse år (2012 til 2013) vedligeholdt, fejlrettede og optimerede konsulenten løsninger knyttet til MySQL.
+I samarbejdet er Testkonsulent 068 direkte, hjælpsom og optaget af løsninger, der også er til at drive klokken tre om natten. Han kommunikerer ubesværet på både dansk og engelsk med såvel produktudviklere som forretningsansvarlige og driftsledere. I pressede driftsforløb eller tætte migreringsvinduer holder han fast i faktabaseret fejlfinding, rydder op i roden frem for at lappe symptomer og sørger for, at ændringer bliver kodet gentageligt og efterprøvet, før de rammer produktion.
 
-METODER, SPROG OG SIKKERHEDSGODKENDELSE
-Erfaren med Scrum, Kanban og ITIL i større leveranceorganisationer.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Teknisk profil og arbejdsform
+Erfaringen dækker tretten år som cloud-ingeniør i energisektoren med AWS (12 år), Terraform (12 år), Docker (11 år) og Kubernetes (9 år), suppleret med to år som cloud-ingeniør i den offentlige sektor, herunder et helt års dybt praktisk arbejde med MySQL. Arbejdsformen er udpræget hands-on: han skriver infrastrukturkode, opbygger og fejlretter kørselsplatforme, optimerer drift og overdrager veldokumenterede miljøer til kundens egne teams.
+
+Erfaring og kundeprojekter
+
+Statslig styrelse på miljø- og forsyningsområdet
+November 2024 til oktober 2026 | Offentlig sektor | Cloud-ingeniør
+Styrelsen skulle konsolidere en række ældre fagsystemer og stabilisere databaselaget bag indberetningsløsninger, som både borgere og virksomheder anvender dagligt. I projektets første tolv måneder, fra november 2024 til november 2025, fokuserede Testkonsulent 068 på databaselaget, hvor han kodede opgraderinger, opsatte replikering, optimerede tunge opslag, skrev faste sikkerhedskopierings- og gendannelsesforløb samt fejlrettede låseproblemer i MySQL. I projektets andet år, fra december 2025 til oktober 2026, fortsatte han som cloud-ingeniør med at automatisere miljøklargøring, strømline overvågning og udarbejde konkrete driftsvejledninger, så styrelsens egne medarbejdere selv kunne videreføre den daglige drift uden ekstern bistand. Resultatet blev markant færre driftsafbrydelser ved indberetningsfrister og en fuldstændig overdraget platform.
+Teknologier i projektet: MySQL.
+
+Nordisk energihandels- og forsyningskoncern
+Januar 2022 til oktober 2024 | Energi | Cloud-ingeniør
+Koncernen opererede i et hurtigt skiftende el- og gasmarked med skærpede krav til oppetid og hurtig skalering ved prisudsving. I næsten tre år kodede og vedligeholdt han centrale platformskomponenter til både prognoseberegninger og afregning på tværs af nordiske markeder. Han skrev og refaktorerede modulær infrastrukturkode i Terraform, vedligeholdt produktionsmiljøer på AWS, opgraderede og fejlrettede flere større klynger i Kubernetes og optimerede containeropbygninger i Docker for hurtigere opstart og lavere ressourceforbrug. Derudover deltog han i vagtforbedringer, skrev driftskontrolrutiner og samarbejdede på engelsk med internationale produktteams om nye udrulninger. Koncernen opnåede en mere ensartet driftsplatform på tværs af afdelinger og nedbragte tiden til oprettelse af nye test- og produktionsmiljøer fra uger til få timer.
+Teknologier i projektet: AWS, Terraform, Docker, Kubernetes.
+
+Større dansk vindenergiselskab
+Januar 2020 til december 2021 | Energi | Cloud-ingeniør
+Selskabet indsamlede løbende drifts- og måledata fra vindmølleparker til brug for vedligeholdelsesplanlægning og produktionsovervågning. Den eksisterende platform kæmpede med ustabile opdateringer og høje driftsomkostninger. Han indgik i platformsteamet, hvor han programmerede nye miljøskabeloner i Terraform, ryddede op i netværks- og kontoopsætningen i AWS, standardiserede applikationspakning i Docker og stod for løbende drift, opgraderinger og fejlretning i Kubernetes. Han kodede desuden automatiske tjek af konfigurationer før udrulning og trænede applikationsudviklerne i at fejlfinde egne containere. Platformen gik fra hyppige natlige alarmer til forudsigelig og stabil drift med tydeligt overblik over ressourceforbruget.
+Teknologier i projektet: AWS, Terraform, Docker, Kubernetes.
+
+Regionalt fjernvarme- og elnetsselskab
+Januar 2018 til december 2019 | Energi | Cloud-ingeniør
+Selskabet gennemførte en større modernisering af sine kundevendte selvbetjeningsløsninger og forbrugsoversigter, som skulle flyttes væk fra manuelt vedligeholdte servere. Han kodede infrastruktur som kode i Terraform, opsatte adskilte udviklings-, test- og produktionsmiljøer i AWS og omlagde en række nøgletjenester til at køre i Docker og Kubernetes. I hverdagen fejlrettede han skalerings- og netværksproblemer, vedligeholdt klyngernes opdateringscyklus og skrev klare arbejdsgange for idriftsættelse. Ved projektets afslutning kørte samtlige selvbetjeningsløsninger stabilt på den nye platform, og driftsteamet kunne gennemføre planlagte opdateringer i dagtimerne uden nedetid for forbrugerne.
+Teknologier i projektet: AWS, Terraform, Docker, Kubernetes.
+
+Dansk el- og gasleverandør
+Oktober 2015 til december 2017 | Energi | Cloud-ingeniør
+Virksomheden oplevede kraftig kundevækst og havde brug for en mere fleksibel afviklingsplatform til afregnings- og kundeserviceapplikationer. Her stod Testkonsulent 068 for at indføre containerorkestrering i praksis: han byggede og kodede virksomhedens første produktionsklynger i Kubernetes, videreudviklede og vedligeholdt containerbilleder i Docker, skrev genbrugelige opsætningsmoduler i Terraform og drifte og fejlrettede underliggende ressourcer i AWS. Han samarbejdede tæt med både udviklere og driftsfolk om at fastlægge faste rutiner for overvågning, fejlretning og sikker gendannelse. Indførelsen af den nye platform gjorde det muligt at udrulle rettelser flere gange om ugen i stedet for en gang om måneden.
+Teknologier i projektet: AWS, Terraform, Docker, Kubernetes.
+
+Kommunalt forsyningsselskab inden for varme og energi
+Oktober 2013 til september 2015 | Energi | Cloud-ingeniør
+Forsyningsselskabet skulle modernisere indsamlingen og behandlingen af forbrugsdata og ønskede mere ensartede kørselsmiljøer mellem udvikling og produktion. Han indførte containerisering med Docker i udviklings- og produktionskæden, skrev og vedligeholdt infrastrukturkode i Terraform og opbyggede samt fejlrettede skymiljøer i AWS. En stor del af arbejdet bestod i at fjerne manuelle serverændringer, standardisere opstartsrutiner og sikre, at nye versioner kunne testes under samme vilkår som i produktion. Over to år faldt antallet af miljørelaterede fejl ved udgivelser betydeligt, og selskabet fik et solidt fundament for senere udvidelser.
+Teknologier i projektet: AWS, Terraform, Docker.
+
+Landsdækkende energiselskab
+Oktober 2011 til september 2013 | Energi | Cloud-ingeniør
+I selskabets drifts- og udviklingsorganisation arbejdede han det første år med automatisering af eksisterende platforme, fejlretning af driftsrutiner og forberedelse af udvalgte tjenester til fremtidig skydrift. Fra oktober 2012 var han en central del af overgangen til skyen, hvor han kodede de første produktionsmiljøer i AWS og skrev automatiserede opsætninger i Terraform til test og drift. Han vedligeholdt miljøerne i det daglige, dokumenterede opbygningen og støttede interne kolleger i de nye arbejdsgange. Forløbet beviste værdien af gentagelig infrastrukturkode i energiselskabets it-organisation.
+Teknologier i projektet: AWS, Terraform (fra oktober 2012).
+
+Uddannelse, kurser og certificeringer
+- Diplomingeniør i it- og kommunikationsteknologi, dansk universitet (2011)
+- Certificering i ITIL Foundation (2016)
+- Kursus i agil leverance og Scrum i driftsteams (2018)
+- Videreuddannelse i driftsstabilitet, hændelseshåndtering og kapacitetsplanlægning
+
+Formelle oplysninger
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

@@ -1,14 +1,78 @@
-Testkonsulent 259
-Mail: konsulent259@example.com | Telefon: +45 00 00 02 59 | Adresse: Testvej 259, 0000 Testby
+# Testkonsulent 259
+It-arkitekt med fokus på kerneplatforme i banksektoren
 
-Løsningsarkitekt | Bank | SAP Basis | ABAP | Fiori | SAP S/4HANA
+Testvej 259, 0000 Testby
+konsulent259@example.com
++45 00 00 02 59
+Status: Inaktiv konsulent (afsluttet seneste opgave september 2026)
 
-Testkonsulent 259 har tre års fokuseret erfaring som løsningsarkitekt i banksektoren fra 2023 til 2026. Arbejdet handler om at fastlægge gennemtænkte tekniske rammer, reducere kompleksitet og skabe klare arkitekturbeslutninger for bankens forretningssystemer.
+## Lidt om mig og måden jeg arbejder på
 
-Fra 2023 til 2026 har Testkonsulent 259 i alle tre år været arkitekt for bankens drifts- og systemlandskab omkring SAP Basis, hvor konsulenten tegnede løsningen for miljøstruktur, opgraderingsstier og adskillelse mellem test og produktion. I samme treårige periode designede konsulenten arkitekturretningslinjer for kundetilpassede udvidelser i ABAP samt fastlagde sammenhængen og brugerrejsearkitekturen for interne sagsbehandlerflader i Fiori.
+Jeg hedder Testkonsulent 259 og har gennem de seneste tre år arbejdet som it-arkitekt for danske og nordiske banker. Min vej ind i arkitekturarbejdet kommer fra en solid teknisk uddannelse og en stor interesse for, hvordan store, regulerede økonomisystemer i pengeinstitutter hænger sammen i praksis. Jeg trives bedst, når jeg sidder tæt på både drift, udviklere og bankens økonomifolk og hjælper med at tegne løsninger, der holder i hverdagen og ikke bare ser pæne ud på en tegning.
 
-I det seneste et år fra 2025 til 2026 har Testkonsulent 259 desuden været arkitekt for bankens indledende transitionsdesign mod SAP S/4HANA, herunder afgrænsning af standardfunktionalitet, afhængigheder og overgangsplan i tæt samarbejde med økonomiafdeling og IT-ledelse.
+I samarbejdet er jeg jordnær, nysgerrig og direkte. Bankverdenen har mange hensyn til revision, sporbarhed, stabilitet og adgangskontrol, og min rolle er at oversætte de krav til klare arkitekturbeslutninger, så udviklingsholdene ved præcis, hvad de skal bygge, og hvordan løsningen skal driftes. Jeg arbejder ubesværet på både dansk og engelsk og er vant til internationale teams på tværs af Norden.
 
-Kurser og metoder: Certificeret i TOGAF og ITIL Foundation med praktisk erfaring i agil leverance og workshops med forretningsinteressenter.
-Sprog: Dansk og engelsk på forhandlingsniveau.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+## Erfaring og opgaver i banksektoren
+
+### Nordisk bankkoncern (Bank)
+Oktober 2025 til september 2026 | Teknisk løsningsarkitekt
+
+Koncernen stod midt i et stort program for at modernisere sin fælles økonomi- og regnskabsplatform på tværs af flere nordiske forretningsenheder. Det var afgørende, at overgangen skete kontrolleret uden at forstyrre den månedlige regnskabsafslutning eller lovpligtige indberetninger.
+
+Som teknisk løsningsarkitekt var Testkonsulent 259 ansvarlig for flere centrale dele af overgangsarkitekturen:
+- Designede målbilledet og systemlandskabet for bankens skifte til SAP S/4HANA med fokus på klar ansvarsfordeling mellem standardfunktioner og nødvendige tilpasninger.
+- Var arkitekt for drifts- og landskabsopsætningen i SAP Basis, herunder adskillelse af udviklings-, test- og produktionsmiljøer samt transportveje for ændringer.
+- Fastlagde retningslinjer og udvidelsesprincipper for kundespecifikke tilpasninger i ABAP, så banken undgik unødige afhængigheder ved kommende opgraderinger.
+- Tegnede løsningen for nye rollebaserede brugergrænseflader i Fiori, så økonomicontrollere fik enklere adgang til godkendelser og afstemninger.
+- Koordinerede arkitekturbeslutninger med intern revision og driftsansvarlige i et engelsksproget projektmiljø.
+
+Opgaven resulterede i en godkendt målbilledearkitektur og en gennemført første bølge af overgangen til den nye platform med færre specialtilpasninger og kortere afstemningstid ved månedsafslutning.
+
+### Større dansk detailbank (Bank)
+Oktober 2024 til september 2025 | Applikations- og platformarkitekt
+
+Detailbanken ønskede at rydde op i sine interne økonomiværktøjer og skabe bedre overblik over fakturagodkendelser, omkostningsfordeling og adgangsstyring for både afdelingsledere og stabsfunktioner.
+
+I det daglige arbejde på opgaven:
+- Designede arkitekturen for et opdateret godkendelses- og brugerfladelag i Fiori, tilpasset bankens organisatoriske roller og fuldmagtsgrænser.
+- Var arkitekt for strukturering og oprydning af eksisterende egenudviklede programmer og rapporter i ABAP, så forretningslogik blev skilt tydeligt fra præsentationslaget.
+- Fastlagde principper for ydeevneovervågning, brugeradministration og rettighedsroller i SAP Basis for at imødekomme skærpede krav fra bankens interne revision.
+- Tegnede løsningen for fejlhåndtering og genkørsel i natlige afstemningskørsler mellem bankens forsystemer og økonomimodulerne.
+- Udarbejdede beslutningsnotater til bankens arkitekturforum og gennemførte løbende gennemgang af tekniske designs med udviklerne.
+
+Resultatet var hurtigere godkendelsesgange for afdelingslederne, færre driftsalarmer i de natlige kørsler og en tydeligere dokumentation over for revisionen.
+
+### Dansk erhvervs- og investeringsbank (Bank)
+Marts 2024 til september 2024 | It-arkitekt på drift og snitflader
+
+Erhvervsbanken havde oplevet gentagne forsinkelser ved kvartalsafslutninger på grund af flaskehalse i udtræk og uklare snitflader mellem regnskabssystemet og bankens øvrige enheder.
+
+Opgaverne omfattede:
+- Analyserede systemlandskabet og fastlagde en ny arkitektur for planlægning og afvikling af tunge baggrundskørsler i SAP Basis.
+- Designede modulære snitflader og datastrukturer i ABAP til udveksling af regnskabs- og omkostningsdata uden manuelle mellemled.
+- Tegnede løsningen for en enkel brugerflade i Fiori, hvor regnskabsteamet selv kunne følge status på vigtige kørsler og se eventuelle afvisninger.
+- Fastlagde krav til logning, sporbarhed og rolleopdeling i samarbejde med bankens sikkerhedsansvarlige.
+
+Resultatet blev en stabil kvartalsafslutning uden manuelle nødløsninger og et klart overblik over afhængigheder i platformen.
+
+### Regional bank og sparekasse (Bank)
+Oktober 2023 til februar 2024 | Junior it-arkitekt
+
+Min første rene arkitektopgave i banksektoren foregik hos en regional sparekasse, der ønskede bedre styr på ændringshåndtering og ensartede designprincipper for sine interne økonomiløsninger.
+
+Her bidrog jeg med følgende:
+- Fastlagde et forenklet transport- og testlandskab i SAP Basis, så ændringer kunne afprøves ensartet før produktionssætning.
+- Designede skabeloner og arkitekturkrav til nye egenudviklinger i ABAP, så dokumentation og fejlhåndtering fulgte samme linje.
+- Tegnede forslag til en samlet brugeroplevelse i Fiori for udvalgte interne selvbetjeningsopgaver i økonomiafdelingen.
+- Deltog i ugentlige afklaringer med forretningsejere og driftsfolk om prioritering af tekniske forbedringer.
+
+Resultatet var færre fejl efter ændringsvinduer og en fælles designstandard, som det interne hold kunne bygge videre på.
+
+## Uddannelse, kurser og praktisk info
+
+- Cand.scient. i datalogi, Dansk Universitet (2021 til 2023)
+- Bachelor i datalogi, Dansk Universitet (2018 til 2021)
+- Kurser og certificeringer: ITIL Foundation, Scrum grundkursus og TOGAF introduktion.
+- Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse.
+- Tilgængelighed: Aktuelt inaktiv.

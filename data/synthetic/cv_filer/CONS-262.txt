@@ -1,10 +1,112 @@
-Testkonsulent 262
-konsulent262@example.com, +45 00 00 02 62, Testvej 262, 0000 Testby
+# CV: Testkonsulent 262
+**IT-projektleder og leveranceleder med speciale i banksektoren**
 
-Testkonsulent 262 har gennem ni år, fra 2017 til 2026, arbejdet som IT-projektleder i banksektoren. Fokus har udelukkende ligget på projektstyring, interessenthåndtering, tidsplaner, risikostyring og budgetansvar i komplekse leveranceforløb. Rollen har indebåret tæt koordinering mellem forretningsområder, udviklingsteams og leverandører uden egen deltagelse i kodning eller teknisk arkitektur.
+**Kontaktoplysninger:** konsulent262@example.com | +45 00 00 02 62 | Testvej 262, 0000 Testby
+**Tilgængelighed:** Aktiv | **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt | **Sprog:** Dansk og engelsk
 
-I de seneste fire år, fra 2022 til 2026, ledte Testkonsulent 262 en række større digitaliseringsprojekter i banken, hvor leverancerne byggede på .NET. Her lå ansvaret på økonomistyring, ressourceplanlægning, milepælsopfølgning og afrapportering til styregruppen. Forud for dette, i perioden 2020 til 2022, styrede konsulenten et toårigt program med fokus på interne analyseværktøjer, hvor udviklingsteamet leverede løsninger i Python og Flask. Det gav to års erfaring med at lede Python-projekter og to års projektledelseserfaring med Flask-leverancer.
+---
 
-I begyndelsen af perioden i banksektoren, fra 2017 til 2019, koordinerede og ledte konsulenten et toårigt moderniseringsforløb omkring bankens løsninger baseret på Java, efterfulgt af et år med foranalyse, gevinstrealisering og overdragelse til drift frem mod 2020. På tværs af alle opgaver er arbejdet gennemført efter PRINCE2, SAFe og agil leverance, suppleret med løbende kursusforløb i forandringsledelse og leverandørstyring.
+## Ledelsesprofil og arbejdsmetode
 
-Uddannelsesmæssigt har konsulenten en kandidatgrad i erhvervsøkonomi og IT samt certificering i PRINCE2 Practitioner. Konsulenten begår sig sikkert på både dansk og engelsk i skrift og tale og har ingen sikkerhedsgodkendelse.
+Testkonsulent 262 er en resultatorienteret IT-projektleder med 9 års erfaring fra bank- og finanssektoren. Han har gennem hele sin karriere ledet komplekse udviklings-, moderniserings- og forretningsprojekter, hvor krav til overholdelse af tidsplaner, budgetter, regulatoriske rammer og tæt interessentstyring har været helt centrale. Han arbejder udelukkende i ledelses-, styrings- og koordineringsroller og har gennem årene haft det samlede leveranceansvar for teams, der har bygget og vedligeholdt løsninger baseret på .NET, Java, Python og Flask.
+
+I samarbejdet med styregrupper, forretningsejere og udviklingsteams er Testkonsulent 262 kendt for at skabe ro og retning, når projekter bliver komplekse eller pressede. Han sørger for tydelige roller, realistiske milepæle og en åben dialog om risici, så udfordringer løses i tide i stedet for at vokse sig store. Han kommunikerer sikkert på både dansk og engelsk, både over for direktionsniveau i forretningen og i den daglige koordinering med eksterne leverandører og interne specialister.
+
+---
+
+## Erfaringsoverblik
+
+- **Projektledelse i banksektoren:** 9 år (budgetansvar, tids- og ressourcestyring, interessentledelse, risikostyring og leverandørkoordinering)
+- **Teknologiske leveranceområder (ledet som projektleder):**
+  - .NET: 4 års projektledelse af forretningskritiske leverancer
+  - Java: 2 års projektledelse af kerne- og integrationsprojekter
+  - Python: 2 års projektledelse af data- og automatiseringsprojekter
+  - Flask: 2 års projektledelse af webtjeneste- og portalprojekter
+- **Metoder og rammeværk:** PRINCE2, SAFe og Scrum
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Senior IT-projektleder, Større dansk pengeinstitut (bank)
+**Januar 2025 til december 2026 (2 år)**
+
+Pengeinstituttet igangsatte et strategisk initiativ for at etablere en ny intern analyse- og sagsbehandlingsportal til bankens kredit- og produktområder. Løsningen blev udviklet af interne og eksterne udviklere med Python og Flask som teknisk fundament.
+
+**Ansvar og leverancer:**
+- Ledte et tværfagligt projektteam på 14 medarbejdere fordelt på forretningsanalytikere, testere, arkitekter og udviklere.
+- Havde budgetansvar for en samlet projektramme på over 12 millioner kroner samt løbende prognose- og ressourcestyring.
+- Styrede samarbejdet med styregruppen, udarbejdede månedlige statusrapporter og sikrede rettidige beslutninger ved scopeændringer.
+- Koordinerede afhængigheder mellem leveranceteamets arbejde på Python- og Flask-tjenesterne og bankens driftsorganisation.
+- Var ansvarlig for risikostyring, accepttestplaner og den endelige overdragelse til stabil drift.
+
+**Resultater:** Portalen blev leveret inden for budget og til aftalt tidsplan, og mere end 350 interne medarbejdere tog løsningen i brug i løbet af det første kvartal efter idriftsættelse.
+**Teknologier i projektet:** Python, Flask
+
+### Teknisk projektleder og leveranceleder, Nordisk finanskoncern (bank)
+**Januar 2023 til december 2024 (2 år)**
+
+Finanskoncernen gennemførte en omfattende udskiftning af sine centrale betalings- og afregningsmoduler på tværs af flere lande. Projektet havde engelsk som koncernsprog, og den tekniske leverance blev gennemført af udviklingsteams med fokus på Java.
+
+**Ansvar og leverancer:**
+- Ledte den daglige fremdrift på tværs af tre udviklingsteams og to eksterne leverandører i et internationalt samarbejde.
+- Styrede tidsplan, milepæle og leverancekontrakter samt fulgte tæt op på kvalitet og aftalte acceptkriterier.
+- Koordinerede afklaringer mellem forretningsrepræsentanter i tre lande og de tekniske ansvarlige for Java-platformen.
+- Var ansvarlig for risikolog, eskaleringer og kvartalsvis rapportering til programledelsen.
+- Sikrede struktureret udrulningsplanlægning og beredskab ved overgangen fra det gamle til det nye betalingssystem.
+
+**Resultater:** Samtlige tre markeder kom i produktion uden alvorlige driftsforstyrrelser, og koncernen opnåede en mere ensartet og omkostningseffektiv afvikling.
+**Teknologier i projektet:** Java
+
+### IT-projektleder, Landsdækkende privat- og erhvervsbank (bank)
+**Januar 2021 til december 2022 (2 år)**
+
+Banken skulle modernisere sit samlede rådgiver- og kundehåndteringssystem for både privat- og erhvervskunder. Udviklingsarbejdet foregik i bankens interne udviklingsafdeling baseret på .NET.
+
+**Ansvar og leverancer:**
+- Ledte moderniseringsprojektet fra foranalyse og udbud af ekstern bistand til fuld idriftsættelse i filialnettet.
+- Havde budgetansvar og styrede både interne timer og eksterne konsulentleverancer gennem hele forløbet.
+- Koordinerede kravprioritering mellem forretningsejere, juridisk afdeling og udviklingsteamet bag .NET-løsningen.
+- Styrede gennemførelsen af brugeraccepttest, pilottest i udvalgte afdelinger samt undervisning af superbrugerne.
+- Var ansvarlig for løbende interessentkommunikation til bankens afdelingsledere og direktion.
+
+**Resultater:** Systemet blev rullet ud til over 800 rådgivere til aftalt dato, og brugertilfredsheden steg mærkbart i den efterfølgende måling.
+**Teknologier i projektet:** .NET
+
+### Projektleder, Regionalt pengeinstitut (bank)
+**Januar 2019 til december 2020 (2 år)**
+
+Pengeinstituttet ønskede at samle en række mindre interne fagsystemer til dokumenthåndtering og kundekommunikation i én samlet løsning bygget på .NET.
+
+**Ansvar og leverancer:**
+- Ledte projektteamet gennem analyse, planlægning, opbygning, test og implementering.
+- Styrede projektets tidsplan, leveranceliste og løbende ændringshåndtering i tæt samspil med forretningsejeren.
+- Koordinerede datamigrering og kvalitetssikring mellem forretningsafdelingerne og de tekniske udviklere på .NET-platformen.
+- Havde budgetansvar for projektet og sikrede gennemsigtighed i forbrug og forventet restarbejde.
+- Var ansvarlig for forankring i organisationen og overlevering til den interne supportfunktion.
+
+**Resultater:** Fire ældre systemer blev udfaset som planlagt, driftsomkostningerne faldt, og sagsbehandlerne fik én samlet arbejdsgang.
+**Teknologier i projektet:** .NET
+
+### Projektleder, Specialiseret realkredit- og bankvirksomhed (bank)
+**Januar 2018 til december 2018 (1 år)**
+
+Virksomheden gennemførte et tværorganisatorisk projekt for at strømline interne arbejdsgange, kundemodtagelse og overleveringer mellem rådgivning, sagsbehandling og drift.
+
+**Ansvar og leverancer:**
+- Ledte arbejdsgrupper på tværs af forretning, kundeservice og it-drift med fokus på klare snitflader og kortere gennemløbstid.
+- Styrede projektplan, risici og løbende statusmøder med afdelingsledelsen.
+- Koordinerede udarbejdelsen af nye forretningsgange, vejledninger og interne træningsforløb.
+- Var ansvarlig for gevinstopfølgning efter implementeringen og overdragelse til linjeorganisationen.
+
+**Resultater:** Gennemløbstiden på nye kundesager blev reduceret med 22 procent, og overdragelsen mellem afdelingerne blev væsentligt mere ensartet.
+**Teknologier i projektet:** Proces- og organisationsimplementering (ingen særskilt softwareplatform i scope)
+
+---
+
+## Uddannelse, certificeringer og formelle forhold
+
+- **Uddannelse:** Cand.merc. i økonomistyring og projektledelse, Dansk handelshøjskole (2012 til 2017)
+- **Certificeringer:** PRINCE2 Practitioner, SAFe Agilist, Scrum Master (Scrum)
+- **Sprog:** Dansk (modersmål) og engelsk (flydende i tale og skrift, herunder styregruppepræsentationer og kontraktdialog)
+- **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)

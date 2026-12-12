@@ -1,18 +1,173 @@
-Testkonsulent 071
-Mail: konsulent071@example.com | Telefon: +45 00 00 00 71 | Testvej 71, 0000 Testby
+CURRICULUM VITAE
 
-Testkonsulent 071 er en alsidig softwareudvikler med tretten års samlet erfaring fordelt på først tre år i banksektoren og derefter ti år i pharmabranchen. Nedenfor vises forløbet i kronologisk rækkefølge fra de tidligste til de nyeste opgaver.
+Navn: Testkonsulent 071
+E-mail: konsulent071@example.com
+Telefon: +45 00 00 00 71
+Adresse: Testvej 71, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-BANKSEKTOREN: UDVIKLER (2013 TIL 2016)
-Gennem tre år arbejdede konsulenten som udvikler i et finansielt it-miljø med fokus på rapportering, dataflows og intern forretningslogik. I det sidste år af perioden (2015 til 2016) kodede, testede og fejlrettede konsulenten datatransformationer i dbt i tæt samarbejde med forretningens analytikere.
 
-PHARMABRANCHEN: SENIORUDVIKLER (2016 TIL 2026)
-Siden 2016 har Testkonsulent 071 været tilknyttet pharmasektoren i ti år som udvikler på både produktionsnære og administrative løsninger:
-* .NET: Otte års praktisk udvikling (2018 til 2026), hvor konsulenten programmerede og vedligeholdt forretningsapplikationer og integrationer.
-* Python: Syv års erfaring (2019 til 2026) med at skrive, fejlrette og udvide beregnings- og automatiseringsløsninger.
-* Java: Syv års erfaring (2019 til 2026) med kodning og løbende vedligeholdelse af kernetjenester i regulerede miljøer.
+PERSONLIG OG FAGLIG PROFIL
 
-UDDANNELSE, METODER OG PRAKTISK INFO
-Datamatiker med efterfølgende kurser i Scrum, Kanban og kvalitetsprocesser til reguleret udvikling.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Testkonsulent 071 er en erfaren softwareudvikler med 13 års sammenhængende praksis inden for regulerede it-miljøer, fordelt på 10 år i medicinalbranchen og de seneste 3 år i banksektoren. Arbejdet har hele vejen igennem været forankret i direkte kodning, vedligeholdelse og fejlretning af forretningskritiske systemer, hvor sporbarhed, dokumentation og stabil drift er ufravigelige krav.
+
+I det daglige samarbejde arbejder Testkonsulent 071 roligt, grundigt og pragmatisk. Der bliver stillet de nødvendige afklarende spørgsmål til produktansvarlige, kvalitetsfolk og fagspecialister, før koden skrives, så forretningsregler og lovkrav ikke overses undervejs. Når fejl opstår tæt på en produktionssætning eller i en kritisk indberetningsperiode, holder konsulenten overblikket, isolerer rodårsagen systematisk og kommunikerer klart om både midlertidige afbødninger og varige rettelser.
+
+Den faglige kerne ligger i backendløsninger, datanær programmering og automatiseret test. Fra årene i medicinalbranchen medbringer konsulenten solid rutine i validerede miljøer med .NET gennem 8 år, Python gennem 7 år og Java gennem 7 år. I de seneste 3 år i banksektoren har fokus flyttet sig mod finansielle kernekomponenter og datatransformationer, senest med 1 års intensivt kodearbejde i dbt. Testkonsulent 071 trives bedst i tværfaglige udviklingsteams, hvor faglig sparring, kodegennemgange og delt ejerskab over kvaliteten er en fast del af ugen.
+
+
+KOMPETENCEOVERBLIK
+
+Roller og brancheerfaring:
+* Softwareudvikler og senior udvikler i medicinalbranchen (pharma), 10 år
+* Softwareudvikler og senior udvikler i banksektoren, 3 år
+
+Teknologier og erfaring:
+* .NET: 8 år (udvikling, vedligeholdelse og fejlretning i medicinalbranchen)
+* Python: 7 år (udvikling, databehandling og automatisering i medicinalbranchen)
+* Java: 7 år (backendudvikling, integrationer og forretningslogik i medicinalbranchen)
+* dbt: 1 år (udvikling og test af datatransformationsmodeller i banksektoren)
+
+Metoder og arbejdsformer:
+* Agil leverance i Scrum og Kanban, kodegennemgang, testdrevet udvikling og fejlfinding i produktion
+* Arbejde under skærpede dokumentations-, sporbarheds- og valideringskrav inden for pharma og bank
+
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+December 2025 til december 2026 (1 år)
+Kunde: Større dansk detailbank (bank)
+Rolle: Senior softwareudvikler
+
+Baggrund: Banken gennemførte en større oprydning og standardisering af sit rapporteringslag til kreditrisiko og lovpligtige myndighedsindberetninger. Tidligere lå forretningsregler spredt på tværs af ældre batchjobs, hvilket gav lange køretider og manuelle efterkontroller ved månedsafslutning.
+
+Opgaver:
+* Udviklede modulære transformationsmodeller i dbt til beregning af eksponeringer, nedskrivninger og nøgletal på tværs af privatområdet og erhvervsområdet.
+* Skrev automatiserede datakvalitets- og afstemningstest i dbt, så uoverensstemmelser mellem kildesystemer og rapportering blev fanget før frigivelse.
+* Vedligeholdt og dokumenterede afhængighedsgrafer og feltdefinitioner i dbt i tæt samarbejde med finansielle controllere og forretningsanalytikere.
+* Fejlrettede fejlslagne nattelige datakørsler og optimerede tunge modeller, så køreplanen overholdt bankens interne tidsfrister.
+* Udførte kodegennemgange for teamets øvrige udviklere og udarbejdede faste konventioner for navngivning og testdækning i dbt.
+
+Resultat og overdragelse: Rapporteringsforløbet blev forkortet med over en tredjedel, og antallet af manuelle korrektioner ved kvartalsafslutning faldt mærkbart. Alle modeller og test blev overdraget til bankens faste udviklingsteam med fuld dokumentation.
+Teknologier: dbt.
+
+
+November 2023 til november 2025 (2 år)
+Kunde: Nordisk erhvervsbank (bank)
+Rolle: Softwareudvikler
+
+Baggrund: Banken moderniserede sin interne platform for erhvervsafregning og kundeovervågning som led i en bredere oprydning i ældre bankkomponenter. Målet var færre manuelle arbejdsgange og hurtigere gennemløbstid fra transaktion til endelig bogføring.
+
+Opgaver:
+* Programmerede nye forretningsregler til automatisk afstemning af indbetalinger, gebyrberegninger og valutaomregning i bankens afregningsplatform.
+* Vedligeholdt eksisterende beregnings- og indberetningsmoduler, der kørte dagligt som del af bankens kerneproduktion.
+* Fejlrettede komplekse afvigelser i transaktionshistorik og rettede regnefejl i ældre renteberegningsrutiner efter skærpede revisionsbemærkninger.
+* Skrev omfattende automatiserede enheds- og integrationstest, som dækkede både standardforløb og sjældne randtilfælde ved årsskifte.
+* Deltog i daglige standups og ugentlige forfinelsesmøder med bankens produktansvarlige for at nedbryde regulatoriske krav i konkrete udviklingsopgaver.
+* Udarbejdede driftsvejledninger og fejlfindingsguides til bankens første- og andenniveausupport.
+
+Resultat og overdragelse: Platformen opnåede højere stabilitet i spidsbelastningsperioder ved månedsskifte, og fejlrettelsestiden på indmeldte afvigelser blev nedbragt betydeligt. Løsningen blev overdraget til interne udviklere gennem fælles parprogrammering i de sidste to måneder.
+Teknologier: Ingen specifikke navngivne teknologier fra profilens kernestak i denne overgangsperiode; fokus på bankens egne afregnings- og rapporteringskomponenter.
+
+
+November 2021 til oktober 2023 (2 år)
+Kunde: International medicinalvirksomhed (pharma)
+Rolle: Senior udvikler
+
+Baggrund: Virksomheden havde behov for at samle og kvalitetssikre data fra flere produktionslinjer og analyselaboratorier på tværs af to europæiske fabrikker. Systemet indgik i et strengt reguleret kvalitetsmiljø med fuld ændringslogning.
+
+Opgaver:
+* Udviklede nye indlæsnings- og valideringstjenester i Python til automatisk kontrol af måledata fra laboratorieudstyr før lagring.
+* Programmerede centrale forretningstjenester og udvekslingsmoduler i Java til kobling mellem produktionsstyring og kvalitetssikring.
+* Skrev automatiserede testpakker i både Python og Java som dokumentation til virksomhedens formelle valideringsrapporter.
+* Fejlrettede tidskritiske hændelser i produktionen, hvor manglende dataoverførsler ellers kunne forsinke frigivelsen af lægemiddelpartier.
+* Vedligeholdt eksisterende Java-komponenter og opdaterede ældre Python-scripts, så de levede op til nye interne sikkerhedskrav.
+* Sparrede løbende med kvalitetssikringsafdelingen om sporbarhed fra kravspecifikation til kørende kode og testresultater.
+
+Resultat og overdragelse: Tiden fra afsluttet laboratorieanalyse til godkendt batchdokumentation blev reduceret væsentligt, og samtlige udviklede komponenter bestod ekstern kvalitetsaudit uden anmærkninger.
+Teknologier: Python, Java.
+
+
+November 2019 til oktober 2021 (2 år)
+Kunde: Dansk biotekselskab (pharma)
+Rolle: Systemudvikler
+
+Baggrund: Biotekselskabet udvidede sin portefølje af kliniske studier og manglede en mere robust platform til håndtering af forsøgsdata, prøveregistrering og statusrapportering til kliniske projektledere.
+
+Opgaver:
+* Udviklede applikationsmoduler i .NET til registrering af prøver, ændringshistorik og elektroniske godkendelsesflows.
+* Skrev dataparsere og kvalitetstjek i Python, der opsporede manglende målepunkter og formateringsfejl i indsendte forsøgsfiler.
+* Programmerede udvekslingskomponenter i Java, der sendte anonymiserede data videre til eksterne samarbejdspartnere og analyseafdelinger.
+* Vedligeholdt og fejlrettede eksisterende produktionskode på tværs af .NET, Java og Python i tæt dialog med kliniske dataansvarlige.
+* Delte viden gennem faste kodegennemgange og hjalp nyansatte udviklere ind i virksomhedens udviklings- og teststandarder.
+
+Resultat og overdragelse: Platformen understøttede tre nye kliniske programmer uden behov for ekstra manuel databehandling. Ved afslutning blev samtlige kildekodekomponenter og kørselsvejledninger overdraget til det interne udviklingsteam.
+Teknologier: .NET, Python, Java.
+
+
+November 2017 til oktober 2019 (2 år)
+Kunde: Global lægemiddelproducent (pharma)
+Rolle: Udvikler
+
+Baggrund: Koncernen samlede planlægnings- og batchfrigivelsesværktøjer på tværs af flere pakkerier. Fokus var høj driftssikkerhed, ensartet logning og minimering af fejl ved skift mellem produktionsserier.
+
+Opgaver:
+* Programmerede nye planlægnings- og kontrolfunktioner i .NET til brug for produktionsledere og kvalitetskontrollanter.
+* Udviklede integrationskomponenter i Java, som synkroniserede ordrestatus og varenumre mellem produktionsgulv og hovedsystemer.
+* Skrev hjælpeprogrammer og datakontrolværktøjer i Python til afstemning af historiske batchregistre ved migrering fra ældre systemer.
+* Fejlrettede ydeevneproblemer i tunge opslag, som tidligere gav ventetid ved vagtskifte i produktionen.
+* Vedligeholdt eksisterende applikationslag og gennemførte løbende refaktorering for at mindske teknisk gæld.
+
+Resultat og overdragelse: De nye moduler blev sat i drift på fire pakkelinjer uden driftsstop, og afstemningsværktøjerne sikrede dokumenteret dataintegritet under hele migreringen.
+Teknologier: .NET, Java, Python.
+
+
+November 2015 til oktober 2017 (2 år)
+Kunde: Nordisk medicinalkoncern (pharma)
+Rolle: Softwareudvikler
+
+Baggrund: Virksomheden opgraderede sine interne systemer til afvigelseshåndtering og dokumentstyring for at leve op til skærpede myndighedskrav på tværs af de nordiske lande.
+
+Opgaver:
+* Udviklede nye brugerrettede arbejdsgange og forretningsregler i .NET til oprettelse, eskalering og lukning af kvalitetsafvigelser.
+* Fra efteråret 2016 programmerede konsulenten tillige baggrundstjenester i Java til automatisk arkivering og udveksling af godkendte dokumenter.
+* Fra efteråret 2016 skrev konsulenten desuden automatiserings- og verifikationsscripts i Python til kontrol af eksportfiler og testdata.
+* Vedligeholdt ældre moduler i .NET og fejlrettede fejl indmeldt fra både produktion og kvalitetssikring.
+* Bidrog til udarbejdelse af testprotokoller og gennemførte formelle accepttest sammen med forretningsbrugere.
+
+Resultat og overdragelse: Systemet gik i drift til tiden på tværs af tre afdelinger med markant færre overskredne tidsfrister i afvigelsesbehandlingen.
+Teknologier: .NET (hele perioden), Java (fra efteråret 2016), Python (fra efteråret 2016).
+
+
+November 2013 til oktober 2015 (2 år)
+Kunde: Dansk farmaceutisk virksomhed (pharma)
+Rolle: Udvikler
+
+Baggrund: Fastansættelse i virksomhedens interne it-afdeling med ansvar for løbende udvikling og driftssikring af forretningsapplikationer til lagerstyring, prøvehåndtering og intern rapportering.
+
+Opgaver:
+* Kodede nye funktioner og brugerformularer i .NET til intern varemodtagelse og karantænestyring af råvarer.
+* Vedligeholdt virksomhedens eksisterende .NET-applikationer og stod for fejlretning ved brugerhenvendelser.
+* Skrev enhedstest og opdaterede teknisk dokumentation i forbindelse med planlagte frigivelser.
+* Deltagelse i løbende opgraderinger af systemets forretningslogik i samarbejde med lager- og produktionskoordinatorer.
+
+Resultat og overdragelse: Lagde et solidt fundament for arbejde i regulerede medicinalmiljøer og efterlod veldokumenterede applikationer med lav fejlrate.
+Teknologier: .NET.
+
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+* Cand.scient. i datalogi, Dansk Universitet (2013)
+* Certificeret Scrum Developer (2018)
+* Kursus i validering og god dokumentationspraksis i medicinalbranchen (2015)
+* Kursus i testdrevet udvikling og vedligeholdelsesvenlig kode (2020)
+* Intern efteruddannelse i datamodellering og kvalitetsstyring i finansielle organisationer (2024)
+
+
+FORMALIA
+
+* Sprog: Dansk på modersmålsniveau samt engelsk på højt forhandlings- og arbejdssprogsniveau i både skrift og tale.
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+* Tilgængelighed: Aktiv freelancekonsulent med base i Danmark, vant til både fremmøde hos kunden og hybridt samarbejde.

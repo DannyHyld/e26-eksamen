@@ -1,25 +1,174 @@
+CURRICULUM VITAE
+
 Testkonsulent 260
+Senior løsnings- og enterprisearkitekt i den offentlige sektor
+
+Fakta og kontaktoplysninger:
+Navn: Testkonsulent 260
 Mail: konsulent260@example.com
 Telefon: +45 00 00 02 60
 Adresse: Testvej 260, 0000 Testby
+Status: Aktiv konsulent
+Branchefokus: Offentlig sektor (stat, regioner og kommuner)
+Sprog: Dansk (modersmål) og engelsk (flydende på professionelt niveau)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-Kort præsentation
-Testkonsulent 260 er løsnings- og enterprisearkitekt med fjorten års erfaring i den offentlige sektor fra 2012 til 2026. Konsulenten har gennem hele forløbet hjulpet styrelser og kommunale fællesskaber med at fastlægge langtidsholdbare arkitekturer, der understøtter ny lovgivning og stabil drift.
+## Sammendrag og arbejdsform
 
-Teknisk spændvidde
-Som arkitekt har Testkonsulent 260 tolv års erfaring med at designe løsninger på .NET (2014 til 2026) og tolv års erfaring med løsningsdesign baseret på Python (2014 til 2026). Derudover har konsulenten elleve års erfaring med at fastlægge dataarkitektur i MySQL (2015 til 2026) samt ti års erfaring med at tegne forretningskritiske systemer baseret på Java (2016 til 2026).
+Testkonsulent 260 har 14 års erfaring som it-arkitekt i den offentlige sektor og har gennem hele karrieren arbejdet med komplekse borger- og myndighedsløsninger i styrelser, kommuner, regioner og ministerielle departementer. Fokus har været at designe sammenhængende, lovmedholdelige og driftssikre systemer, hvor retssikkerhed, datakvalitet, tilgængelighed og gennemsigtighed i sagsbehandlingen er helt centrale krav.
 
-Opgaveoversigt fra den offentlige sektor
+I arbejdet lægger Testkonsulent 260 vægt på at skabe fælles sprog mellem jurister, sagsbehandlere, projektledere og tekniske teams. Offentlige projekter kendetegnes ofte af mange afhængigheder til fællesoffentlige registre, skiftende lovgivning og flerårige udbudsforløb. Konsulenten bidrager med rolige og velbegrundede arkitekturbeslutninger, klare beslutningsoplæg til styregrupper og en solid forståelse for både overordnet enterprisearkitektur og de konkrete tekniske valg, der afgør, om en løsning fungerer i praksis.
 
-Enterprisearkitekt, tværoffentlig digitalisering (2018 til 2026)
-Tegnede løsningen for fælles offentlige registre og datadeling på tværs af flere myndigheder.
-* Fastlagde overordnede integrationsprincipper mellem komponenter i .NET, Java og Python.
-* Designede datamodeller og skaleringsprincipper for MySQL til høj belastning.
+Teknisk spænder arkitekturerfaringen over 12 år med .NET, 12 år med Python, 11 år med MySQL og 10 år med Java. Erfaringen dækker både nyudvikling, modernisering af ældre myndighedssystemer, datamigrering og opstilling af tekniske krav i offentlige udbud.
 
-Systemarkitekt, offentlig styrelse (2012 til 2018)
-Var arkitekt for moderniseringen af ældre sagsbehandlingssystemer i samarbejde med produktledelse og leverandører.
-* Introducerede struktureret arkitekturdokumentation for .NET og Python fra 2014 samt MySQL fra 2015.
-* Fastlagde fra 2016 fælles designprincipper for nye fagmoduler i Java.
+## Uddannelse og metodecertificeringer
 
-Praktiske oplysninger og efteruddannelse
-Certificeret i TOGAF, SAFe og ITIL med flere kurser i Scrum og offentlig udbudsstyring. Dansk og engelsk flydende i skrift og tale. Ikke sikkerhedsgodkendt.
+Uddannelse:
+- Cand.it. i softwareudvikling og systemarkitektur, Dansk IT-Universitet (2010 til 2012)
+- Bachelor i it og samfund, Dansk Universitet (2007 til 2010)
+
+Certificeringer og efteruddannelse:
+- TOGAF certificeret arkitekt
+- PRINCE2 Foundation
+- ITIL Foundation
+- SAFe for Architects
+- Scrum kursus til offentlige udviklingsprojekter
+- Efteruddannelse i offentlig digitaliseringsarkitektur og databeskyttelse
+
+## Teknisk og arkitekturmæssig kompetenceprofil
+
+- Arkitekturdiscipliner: Enterprisearkitektur, løsningsarkitektur, integrationsarkitektur, datamodellering, udbudsarkitektur, legacy-modernisering og teknisk rådgivning i den offentlige sektor (14 år).
+- Teknologier: .NET (12 år), Python (12 år), MySQL (11 år), Java (10 år).
+- Offentlige fagområder: Digital sagsbehandling, borgerbetjening, tilskudsadministration, tilsyn og kontrol, sundhedsadministration, uddannelsesdata og kommunale fællesløsninger.
+
+## Detaljeret opgaveoversigt i den offentlige sektor
+
+### Statslig styrelse inden for erhverv og tilsyn (Offentlig sektor)
+Periode: Januar 2025 til december 2026
+Rolle: Chefarkitekt og ledende løsningsarkitekt
+
+Baggrund: Styrelsen skulle samle tre ældre tilsyns- og registreringssystemer på én fælles platform for at nedbringe driftsomkostningerne, understøtte ny lovgivning og give virksomheder én samlet digital indgang til indberetninger.
+
+Arkitekturopgaver i hverdagen:
+- Var arkitekt for det samlede målbillede og overgangsplanen fra tre adskilte fagsystemer til én modulopbygget platform.
+- Designede kernekomponenterne for sagsbehandling og virksomhedsrettede indberetninger baseret på .NET og Java.
+- Fastlagde arkitekturen for datavalidering, risikoscoring og automatiseret udvælgelse af tilsynssager opbygget med Python.
+- Tegnede løsningen for den centrale datamodel, historiklagring og adskillelse af drifts- og analysedata i MySQL.
+- Definerede integrationsprincipper mod eksisterende offentlige registre og fastlagde krav til logning af alle sagsbehandlerslag.
+- Repræsenterede arkitekturområdet i styrelsens styregruppe og bistod med tekniske vurderinger af leverandørernes løsningsforslag.
+
+Resultat: De første to tilsynsområder gik i drift til tiden med fuld sporbarhed i sagsbehandlingen, og virksomhedernes gennemsnitlige indberetningstid blev reduceret mærkbart.
+Teknologier i projektet: .NET, Java, Python, MySQL.
+
+### Fællesoffentligt it-fællesskab for kommuner (Offentlig sektor)
+Periode: Januar 2023 til december 2024
+Rolle: Enterprise- og løsningsarkitekt
+
+Baggrund: En kreds af kommuner samarbejdede om en fælles løsning til deling af borgerrettede henvendelser, aftalebooking og opfølgning på tværs af forvaltninger, så borgerne ikke skulle aflevere de samme oplysninger flere steder.
+
+Arkitekturopgaver i hverdagen:
+- Designede den tværkommunale arkitektur med klar opdeling mellem fælles kernetjenester og den enkelte kommunes lokale opsætning.
+- Fastlagde løsningsdesignet for sags- og aftalekomponenter i Java samt integrationsmoduler til kommunale fagsystemer i .NET.
+- Tegnede løsningen for konverterings- og datakvalitetsværktøjer i Python, som kontrollerede stamdata før indlæsning fra tilsluttede kommuner.
+- Udarbejdede databasestrukturer, adgangsgrænser per kommune og arkiveringsprincipper i MySQL.
+- Faciliterede arkitekturforum med repræsentanter fra deltagende kommuner og sikrede enighed om fælles snitflader og datastandarder.
+
+Resultat: Flere end tyve kommuner tog løsningen i brug uden lokale særudviklinger, og samarbejdet etablerede en fælles skabelon for kommende tværkommunale digitale løsninger.
+Teknologier i projektet: Java, .NET, Python, MySQL.
+
+### Regional forvaltning og sundhedsadministration (Offentlig sektor)
+Periode: Januar 2021 til december 2022
+Rolle: Løsningsarkitekt
+
+Baggrund: Regionen havde behov for en ny planlægnings- og kapacitetsløsning til tværgående koordinering af ikke-akutte forløb, lokaler og støttefunktioner på tværs af flere hospitaler og klinikker.
+
+Arkitekturopgaver i hverdagen:
+- Var arkitekt for planlægningsplatformen og fastlagde snitflader til regionens øvrige administrative systemer.
+- Designede applikationsarkitekturen for planlægnings- og kalenderdelen i .NET med tydelig adskillelse af forretningsregler og brugergrænseflade.
+- Tegnede løsningen for prognose- og kapacitetsberegninger i Python, der hjalp afdelingsledelserne med at forudse spidsbelastninger.
+- Fastlagde datamodel, transaktionssikkerhed og adgangsstyring for følsomme forløbsdata i MySQL.
+- Gennemførte tætte afklaringer med planlæggere og kliniske koordinatorer for at sikre, at systemets regler afspejlede virkelighedens vagt- og lokaleforhold.
+
+Resultat: Regionen fik et samlet overblik over ledig kapacitet på tværs af matrikler og opnåede en mere jævn udnyttelse af både lokaler og personale.
+Teknologier i projektet: .NET, Python, MySQL.
+
+### Statslig myndighed for borger- og tilskudsadministration (Offentlig sektor)
+Periode: Januar 2019 til december 2020
+Rolle: Integrations- og systemarkitekt
+
+Baggrund: Efter en lovændring skulle myndigheden etablere en ny digital ansøgnings- og udbetalingsløsning til en landsdækkende tilskudsordning med skarpe krav til dokumentation, klageadgang og hurtig sagsbehandling.
+
+Arkitekturopgaver i hverdagen:
+- Designede den gennemgående arkitektur fra borgerens digitale ansøgning til automatisk kontrol, afgørelse og udbetalingsgrundlag.
+- Fastlagde ansvarsfordelingen mellem sagsbehandlingskomponenter i .NET og bagvedliggende integrationskomponenter i Java.
+- Tegnede løsningen for regelkontrol og dokumentverifikation i Python for at opfange mangelfulde ansøgninger tidligt i forløbet.
+- Udarbejdede databasemodellen i MySQL med fuld revisionshistorik over enhver ændring i en sag og tilhørende afgørelser.
+- Udarbejdede arkitekturdokumentation og bidrog med tekniske vurderinger under myndighedens godkendelsesproces for informationssikkerhed.
+
+Resultat: Løsningen blev sat i drift til lovens ikrafttræden og behandlede titusindvis af ansøgninger med høj automatiseringsgrad og få fejludbetalinger.
+Teknologier i projektet: .NET, Java, Python, MySQL.
+
+### Større dansk kommune (Offentlig sektor)
+Periode: Januar 2017 til december 2018
+Rolle: It-arkitekt
+
+Baggrund: Kommunen ønskede at modernisere sin tekniske platform for borgerhenvendelser, byggesagsbehandling og dokumenthåndtering, så sagsbehandlerne fik kortere ventetid og borgerne kunne følge deres sager digitalt.
+
+Arkitekturopgaver i hverdagen:
+- Var arkitekt for fornyelsen af kommunens sags- og dokumentplatform på tværs af teknik-, miljø- og borgerserviceområdet.
+- Designede sagsbehandlings- og arbejdsgangstjenester i .NET og fastlagde udvekslingsgrænseflader mod eksisterende fagsystemer i Java.
+- Fastlagde designet for konvertering og kvalitetssikring af historiske sagsakter ved hjælp af Python.
+- Tegnede løsningen for den fælles sagsdatabase i MySQL med fokus på hurtige søgninger og sikker adgangskontrol mellem forvaltninger.
+- Deltagelse i udbuds- og tilbudsgennemgang med fokus på arkitekturkvalitet, vedligeholdelsesomkostninger og leverandøruafhængighed.
+
+Resultat: Kommunen reducerede sagsbehandlingstiden på udvalgte sagstyper og fik samlet dokumentation på én fælles platform med tydelige ejerskaber.
+Teknologier i projektet: .NET, Java, Python, MySQL.
+
+### Statslig uddannelses- og forskningsinstitution (Offentlig sektor)
+Periode: Januar 2016 til december 2016
+Rolle: Systemarkitekt
+
+Baggrund: Institutionen skulle samle administrationen af studieforløb, eksamensregistrering og tilskudsindberetning i en mere tidssvarende løsning med høj stabilitet omkring eksamens- og optagelsesperioder.
+
+Arkitekturopgaver i hverdagen:
+- Designede systemarkitekturen for den nye studie- og eksamensplatform i tæt samarbejde med studieadministrationen.
+- Fastlagde opbygningen af centrale registrerings- og indberetningsmoduler i Java og .NET.
+- Tegnede løsningen for udtræk, kontrolkørsler og lovpligtige statistikindberetninger i Python.
+- Udarbejdede databasestrukturer og konsistensregler i MySQL for studerende, hold og bedømmelser.
+
+Resultat: Institutionen kom igennem både sommeroptag og vintereksamen uden nedbrud og med markant færre manuelle fejlrettelser i indberetningerne til ministeriet.
+Teknologier i projektet: .NET, Java, Python, MySQL.
+
+### Offentlig tilsyns- og kontrolmyndighed (Offentlig sektor)
+Periode: Januar 2015 til december 2015
+Rolle: Systemarkitekt
+
+Baggrund: Myndigheden havde behov for at samle planlægning af fysiske kontrolbesøg og efterfølgende sagsopfølgning i en sammenhængende løsning, der også kunne anvendes ude i marken.
+
+Arkitekturopgaver i hverdagen:
+- Var arkitekt for opbygningen af en ny sags- og kontrolplatform til myndighedens inspektører.
+- Designede centrale tjenester i .NET og integrationskomponenter mod nationale registre i Java.
+- Fastlagde arkitekturen for dataforberedelse og kontrolrapportering opbygget i Python.
+- Tegnede løsningen for synkronisering af kontrolskemaer mellem feltarbejde og hovedkontorets sagsbehandlingssystem.
+
+Resultat: Inspektørerne fik hurtigere registrering af kontrolbesøg og færre dobbeltindtastninger ved hjemkomst til kontoret.
+Teknologier i projektet: .NET, Java, Python.
+
+### Ministerielt departement (Offentlig sektor)
+Periode: December 2012 til december 2014
+Rolle: It-arkitekt (fastansat)
+
+Baggrund: Departementet koordinerede flere store digitaliseringsprogrammer på tværs af underliggende styrelser og havde behov for fælles arkitekturprincipper, bedre sammenhæng i udbudsmateriale og styrket porteføljeoverblik.
+
+Arkitekturopgaver i hverdagen:
+- Udarbejdede koncernfælles arkitekturprincipper og referencebilleder for digitale selvbetjenings- og sagsbehandlingssystemer.
+- Kortlagde systemafhængigheder og livscyklus på tværs af departementets og styrelsernes portefølje.
+- Fastlagde arkitekturkrav til nye offentlige udbud og deltog i evaluering af indkomne løsningsbeskrivelser.
+- Rådgav kontorchefer og projektledere om tekniske risici, overgangsstrategier og sammenhæng med fællesoffentlige standarder.
+
+Resultat: Departementet fik et fælles sprog for arkitekturstyring på tværs af koncernen og et bedre beslutningsgrundlag for prioritering af nye it-investeringer.
+
+## Sprog og sikkerhedsforhold
+
+Sprog: Dansk (modersmål i skrift og tale) og engelsk (flydende i skrift og tale, vant til internationale standarder og samarbejde med udenlandske leverandører).
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

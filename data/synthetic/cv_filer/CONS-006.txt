@@ -1,23 +1,147 @@
-Testkonsulent 006
-konsulent006@example.com | +45 00 00 00 06 | Testvej 6, 0000 Testby
+# CV: Testkonsulent 006
 
-Hovedprofil
-Testkonsulent 006 er en grundig softwareudvikler med ni års samlet erfaring fra banksektoren. Arbejdet har strakt sig fra klassiske transaktionssystemer til moderne skymiljøer, altid med fokus på stabil kode, ordentlig fejlretning og godt samarbejde med forretning og drift.
+**Kontakt og stamdata**
+Navn: Testkonsulent 006
+E-mail: konsulent006@example.com
+Telefon: +45 00 00 00 06
+Adresse: Testvej 6, 0000 Testby
+Status: Aktuelt inaktiv efter afsluttet konsulentopgave i efteråret 2026
+Sprog: Dansk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Bankprojekter
-I ni år, fra 2017 til 2026, udviklede og vedligeholdt konsulenten kernefunktioner i bankens transaktionsmiljø på z/OS og CICS. Arbejdet indebar daglig overvågning af kørsler, rettelse af produktionsfejl og optimering af svartider i tæt samarbejde med forretningsanalytikere.
+---
 
-Fra 2019 til 2026, gennem syv år, programmerede og skrev Testkonsulent 006 forretningslogik i COBOL til konto- og betalingssystemer, hvor krav til sporbarhed og høj oppetid var afgørende.
+## Personlig og faglig profil
 
-Siden 2021, i alt fem år, har konsulenten desuden udviklet, skrevet og fejlrettet nye snitflader og driftstjenester i Azure som led i bankens gradvise modernisering. Opgaverne blev gennemført i agile teams efter Scrum og SAFe.
+Testkonsulent 006 er en erfaren og driftsbevidst systemudvikler med 9 års samlet erfaring fra banksektoren. Arbejdet har gennem hele karrieren ligget helt tæt på bankernes forretningskritiske kernefunktioner, hvor stabil afvikling, høj sporbarhed og fejlfri transaktionsbehandling er afgørende i hverdagen.
 
-Teknisk værktøjskasse
-* CICS (9 år)
-* z/OS (9 år)
-* COBOL (7 år)
-* Azure (5 år)
+I samarbejdet er han rolig, metodisk og ligefrem. Når en fejl opstår i en produktionskørsel eller i forbindelse med en større ændring af betalingsflowet, holder han hovedet koldt, analyserer årsagen grundigt og kommunikerer klart med både forretningsansvarlige, testere og driftsfolk. Han foretrækker at forstå det forretningsmæssige formål bag hvert krav, før koden skrives, så løsningen bliver enkel at vedligeholde for det næste hold, der overtager ansvaret.
 
-Formalia
-Uddannet datamatiker med efteruddannelse i agil leverance og ITIL.
-Sprog: Dansk, flydende i skrift og tale.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Han trives i tværfaglige udviklingsteams med faste leverancerytmer, kodegennemgang og løbende test, men arbejder også selvstændigt med afgrænsede moduler og teknisk oprydning. Gennem de seneste fem år har fokus i høj grad været at kombinere solid erfaring med bankernes klassiske stormaskinemiljøer med moderne udvikling og sammenkobling mod Azure, så eksisterende forretningslogik kan genbruges uden at gå på kompromis med stabiliteten.
+
+---
+
+## Erfarings- og teknologioversigt
+
+- **Rolle:** Udvikler og systemudvikler (9 år, september 2017 til september 2026)
+- **Branche:** Banksektoren (detailbanker, erhvervsbanker, pengeinstitutter og nordisk bankkoncern)
+- **Arbejdsform:** Praktisk softwareudvikling, kodning, vedligeholdelse, fejlretning og teknisk test
+- **Teknologier:**
+  - CICS: 9 år (2017 til 2026)
+  - z/OS: 9 år (2017 til 2026)
+  - COBOL: 7 år (2019 til 2026)
+  - Azure: 5 år (2021 til 2026)
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Større dansk detailbank
+**Periode:** Efteråret 2024 til september 2026 (2 år)
+**Rolle:** Seniorudvikler
+**Branche:** Bank (detailbank)
+
+**Baggrund:** Banken gennemførte en flerårig modernisering af sine konto- og transaktionssystemer for at afkorte svartider i kundevendte løsninger og gøre nye betalingsprodukter hurtigere at sætte i drift.
+
+**Opgaver udført i hverdagen:**
+- Udviklede nye transaktionsprogrammer i COBOL til behandling af straksoverførsler og udvidede kontobevægelser.
+- Skrev og optimerede online-transaktioner i CICS for at nedbringe svartider under spidsbelastning ved månedsskifte.
+- Vedligeholdt og tilpassede kørsler og driftsopsætning på z/OS i tæt samarbejde med bankens driftsgruppe.
+- Programmerede integrationskomponenter og dataudveksling mellem kernebankens transaktionslag og tjenester placeret i Azure.
+- Fejlrettede komplekse afvigelser i afstemning mellem daglige transaktioner og natlige bogføringskørsler.
+- Udarbejdede enhedstest og teknisk dokumentation, så interne udviklere kunne overtage vedligeholdelsen uden vidensgab.
+
+**Resultater og overdragelse:** De nye transaktionsmoduler blev sat i fuld drift uden planlagte driftsstop, og behandlingshastigheden på centrale kundeopslag blev mærkbart forbedret. Ved opgavens afslutning i september 2026 afleverede Testkonsulent 006 gennemgået kode, testcases og driftsvejledninger til bankens faste team.
+**Teknologier:** CICS, z/OS, COBOL, Azure.
+
+---
+
+### Nordisk bankkoncern
+**Periode:** Foråret 2023 til efteråret 2024 (1,5 år)
+**Rolle:** Systemudvikler
+**Branche:** Bank (nordisk bankkoncern)
+
+**Baggrund:** Koncernen samlede flere nationale betalingsflows på en fælles platform for at reducere dobbelt vedligeholdelse og sikre ensartet rapportering på tværs af markeder.
+
+**Opgaver udført i hverdagen:**
+- Programmerede forretningslogik i COBOL til håndtering af nye gebyrregler og valutakonvertering i betalingsafviklingen.
+- Udviklede og tilrettede skærmbilleder og programkald i CICS til brug for bankens interne rådgivere og kundeservice.
+- Skrev hjælpeprogrammer og gennemførte fejlretning i daglige og månedlige kørsler under z/OS.
+- Udviklede mindre moduler i Azure til udstilling af udvalgte konto- og betalingsstatusser til nyere digitale kanaler.
+- Deltog i fælles kodegennemgang med andre udviklere for at sikre ensartet kodestandard og lav fejlrate.
+
+**Resultater og overdragelse:** Betalingsmodulerne blev leveret til tiden inden koncernens skæringsdato, og antallet af manuelle efterbehandlinger i kundeservice faldt tydeligt. Al ny kode blev fuldt overdraget til koncernens interne udviklingsafdeling.
+**Teknologier:** CICS, z/OS, COBOL, Azure.
+
+---
+
+### Landsdækkende pengeinstitut
+**Periode:** Sommeren 2021 til foråret 2023 (knap 2 år)
+**Rolle:** Udvikler
+**Branche:** Bank (detail- og erhvervsbank)
+
+**Baggrund:** Pengeinstituttet ønskede at koble udvalgte rådgiverværktøjer op mod nye cloudbaserede funktioner, samtidig med at kerneforretningen fortsat afvikledes stabilt på den eksisterende platform.
+
+**Opgaver udført i hverdagen:**
+- Udviklede og udvidede centrale COBOL-programmer til beregning af renter, kredittilsagn og kundelimit.
+- Implementerede nye kald og udvekslinger i CICS til understøttelse af realtidsopslag fra rådgiverfladen.
+- Vedligeholdt kørselssekvenser og afviklingsjob på z/OS samt rettede fejl fundet under systemtest og brugeraccepttest.
+- Skrev og testede løsningsdele i Azure, som modtog opdaterede stamdata fra kerneplatformen og gjorde dem tilgængelige for bankens interne værktøjer.
+- Støttede testteamet med fejlanalyse og hurtige rettelser i de afsluttende faser før idriftsættelse.
+
+**Resultater og overdragelse:** Løsningen gav rådgiverne opdaterede kundedata uden manuelle opslag i flere systemer. Projektet blev afsluttet med stabil drift og struktureret overdragelse til drift og vedligeholdelse.
+**Teknologier:** CICS, z/OS, COBOL, Azure.
+
+---
+
+### Dansk erhvervs- og investeringsbank
+**Periode:** Efteråret 2019 til sommeren 2021 (knap 2 år)
+**Rolle:** Programudvikler
+**Branche:** Bank (erhvervsbank)
+
+**Baggrund:** Banken udvidede sine udlåns- og kreditprodukter til mellemstore erhvervskunder og havde behov for at tilpasse den eksisterende kernebank til nye produktregler og myndighedskrav.
+
+**Opgaver udført i hverdagen:**
+- Skrev ny programkode i COBOL til opsætning af nye udlånstyper, afdragsprofiler og kontrolrutiner.
+- Vedligeholdt og fejlrettede eksisterende transaktioner i CICS, der blev benyttet af kreditmedarbejdere i dagligdagen.
+- Udførte fejlfinding, ydelsestjek og løbende vedligeholdelse af programkørsler på z/OS.
+- Gennemgik ældre programkomponenter og forenklede forretningslogik for at mindske risikoen for følgefejl ved fremtidige ændringer.
+- Dokumenterede programændringer og deltog i afprøvning sammen med bankens fagspecialister.
+
+**Resultater og overdragelse:** De nye kreditprodukter kom i produktion efter planen med høj datakvalitet i den lovpligtige rapportering. Bankens faste udviklere overtog modulerne uden behov for efterfølgende konsulentbistand.
+**Teknologier:** CICS, z/OS, COBOL.
+
+---
+
+### Regionalt pengeinstitut
+**Periode:** September 2017 til efteråret 2019 (2 år)
+**Rolle:** Udvikler (fastansat)
+**Branche:** Bank (regionalt pengeinstitut)
+
+**Baggrund:** Fastansættelse i pengeinstituttets centrale udviklingsafdeling med ansvar for løbende drift, vedligeholdelse og mindre nyudviklinger på den forretningskritiske transaktionsplatform.
+
+**Opgaver udført i hverdagen:**
+- Udviklede, vedligeholdt og fejlrettede transaktionskomponenter i CICS til daglig ekspedition i filialer og kundecenter.
+- Arbejdede med opsætning, overvågning og fejlretning af produktions- og testkørsler på z/OS.
+- Deltog i fejlfinding ved driftsforstyrrelser, herunder analyse af kørelogs og hurtig udbedring i tæt samspil med driftsafdelingen.
+- Tilpassede eksisterende funktioner ved årlige lovændringer og produktjusteringer samt skrev testbeskrivelser for gennemførte ændringer.
+
+**Resultater og overdragelse:** Bidrog til høj oppetid og færre tilbagevendende driftsfejl i de daglige afviklinger, hvilket dannede et stærkt fagligt fundament for de efterfølgende års konsulentopgaver i banksektoren.
+**Teknologier:** CICS, z/OS.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+- **Professionsbachelor i softwareudvikling**, dansk erhvervsakademi, afsluttet 2017.
+- **Certificeret Scrum Developer (agil leverance)**, gennemført 2020.
+- **ITIL Foundation** (service- og ændringsstyring i driftsmiljøer), gennemført 2019.
+- Løbende interne kurser i kvalitetssikring, testdrevet udvikling og ændringshåndtering i regulerede bankmiljøer.
+
+---
+
+## Sprog og formelle forhold
+
+- **Sprog:** Dansk (modersmål, flydende i skrift og tale).
+- **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse.
+- **Tilgængelighed:** Aktuelt inaktiv efter endt opgave i september 2026.

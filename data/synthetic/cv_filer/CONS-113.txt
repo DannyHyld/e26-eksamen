@@ -1,18 +1,81 @@
-Testkonsulent 113
-konsulent113@example.com | +45 00 00 01 13 | Testvej 113, 0000 Testby
+# Testkonsulent 113
+Cloud-ingeniør | Bank og finans
+E-mail: konsulent113@example.com | Telefon: +45 00 00 01 13 | Adresse: Testvej 113, 0000 Testby
 
-KORT OM MIG
-Jeg arbejder som cloud-ingeniør i banksektoren, hvor jeg siden 2024 til 2026 har opbygget to års praktisk erfaring med moderne infrastruktur og driftsautomatisering. Testkonsulent 113 trives i tværfaglige teams med agil leverance og kort vej fra udvikling til sikker drift.
+## Profil
 
-HVAD JEG HAR ARBEJDET MED I BANKSEKTOREN (2 ÅR)
-Azure (1 år, 2025 til 2026): Skrev opsætninger, vedligeholdt skymiljøer og fejlrettede netværks- og rettighedsproblemer for bankens interne applikationer.
-Terraform (1 år, 2025 til 2026): Programmerede og vedligeholdt infrastrukturkode med Terraform, så nye test- og driftsmiljøer kunne oprettes ensartet og sporbart.
-Docker (1 år, 2024 til 2025): Udviklede containeropsætninger i Docker, fejlrettede opstartsproblemer og vedligeholdt standardbilleder i samarbejde med applikationsudviklere.
+Testkonsulent 113 er en praktisk anlagt cloud-ingeniør med to års målrettet erfaring fra den danske og nordiske banksektor. Hverdagen handler om at skrive ren, genanvendelig infrastrukturkode, pakke applikationer stabilt i containere og fejlrette driftsmiljøer, så udviklingsteams kan udrulle ændringer hurtigt og sikkert.
 
-ARBEJDSFORM OG SAMARBEJDE
-I banken indgår Testkonsulent 113 i et Scrum-team sammen med driftsspecialister og forretningsrepræsentanter. Fokus har været på dokumentation, ændringskontrol efter ITIL og hurtig fejlretning i testmiljøer, så bankens krav til stabilitet og sporbarhed overholdes.
+I samarbejdet med mere erfarne arkitekter, driftsfolk og forretningsnære produktteams er Testkonsulent 113 kendt for at stille de konkrete spørgsmål tidligt, dokumentere sine løsninger grundigt og tage ejerskab for fejlretning, når noget ikke opfører sig som forventet i test eller produktion. Tilgangen er systematisk: hellere små, afprøvede ændringer med tydelig sporbarhed end manuelle rettelser i driftsmiljøerne.
 
-UDDANNELSE OG PRAKTISK INFO
-Bachelor i datalogi, afsluttet 2024, suppleret med interne kurser i finansiel compliance og agil leverance.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+## Projekterfaring i banksektoren
+
+### Cloud-ingeniør | Større dansk detailbank (bank)
+Periode: Fra juli 2026 til december 2026 (6 måneder)
+
+Banken var i gang med at standardisere sine netværkszoner og testmiljøer på tværs af flere digitale kundeplatforme for at reducere ventetiden, når udviklingsteams bestilte nye miljøer.
+
+* Skrev og vedligeholdt infrastrukturmoduler i Terraform til automatiseret oprettelse af miljøer, rettighedsgrænser og netværksopsætninger i Azure.
+* Udviklede parameteriserede skabeloner, så udvikling, test og produktion fulgte samme grundstruktur uden manuelle tilpasninger.
+* Fejlrettede opstartsproblemer og afvigelser mellem miljøkonfigurationer i Azure efter større opdateringer.
+* Gennemførte daglige kodegennemgange med teamets øvrige ingeniører og opdaterede driftsvejledninger løbende.
+* Leverede færdigtestede moduler og overleverede driftsrutinerne til bankens faste platformsteam.
+
+Resultat: Oprettelse af nye testmiljøer faldt fra flere dage til under en time med markant færre konfigurationsfejl.
+Teknologier: Azure, Terraform.
+
+### Platformsingeniør | Nordisk erhvervsbank (bank)
+Periode: Fra januar 2026 til juni 2026 (6 måneder)
+
+Erhvervsbanken ønskede at gøre sine interne rapporterings- og sagsapplikationer mere ensartede i drift ved at samle udrulningen omkring containere og kodebaseret infrastrukturstyring.
+
+* Programmerede og tilpassede containeropsætninger i Docker for en række interne banktjenester, så de kørte identisk på udviklernes maskiner og i fælles testmiljøer.
+* Skrev moduler i Terraform til styring af underliggende kørselsmiljøer, lagerressourcer og miljøvariable.
+* Vedligeholdt og optimerede eksisterende containerbilleder i Docker for at nedbringe opstartstid og ressourceforbrug.
+* Fejlrettede netværks- og rettighedsfejl i testmiljøer i tæt samarbejde med de ansvarlige applikationsudviklere.
+* Dokumenterede opsætningsmønstre og hjalp udviklingsteamet med at fejlfinde lokale kørsler.
+
+Resultat: Applikationsteamene fik en ensartet og reproducerbar kørselsmodel, der gjorde det hurtigere at teste og frigive nye versioner.
+Teknologier: Terraform, Docker.
+
+### Cloud-ingeniør | Dansk realkredit- og bankkoncern (bank)
+Periode: Fra juli 2025 til december 2025 (6 måneder)
+
+Koncernen flyttede en række selvstændige kundevendte tjenester væk fra ældre fysiske servere og over til en moderne skybaseret driftsplatform i Azure med containerbaseret afvikling.
+
+* Udviklede containerdefinitioner i Docker til de udvalgte tjenester og sikrede korrekt håndtering af konfiguration og logning ved kørsel.
+* Kodede og tilpassede opsætninger til afvikling af containerne i Azure i overensstemmelse med koncernens sikkerheds- og driftskrav.
+* Fejlrettede fejl under belastningstest og tilpassede skaleringsparametre i samarbejde med driftsafdelingen.
+* Vedligeholdt kørselsopsætninger under pilotperioden og bistod med overdragelse til det permanente driftsteam.
+
+Resultat: Samtlige planlagte tjenester blev sat stabilt i drift i Azure uden uplanlagte afbrydelser under overgangen.
+Teknologier: Docker, Azure.
+
+### Junior cloud-ingeniør | Regional dansk lokalbank (bank)
+Periode: Fra januar 2025 til juni 2025 (6 måneder)
+
+Som del af bankens første skridt mod en mere automatiseret it-drift deltog konsulenten i opbygningen af standardiserede arbejdsgange for testmiljøer og versionsstyret driftsopsætning.
+
+* Kodede mindre hjælpeopsætninger til klargøring af testmiljøer og automatiseret kontrol af miljøparametre.
+* Vedligeholdt konfigurationsfiler og ryddede op i forældede miljøer for at reducere fejl ved nye idriftsættelser.
+* Fejlrettede afvigelser i samarbejde med bankens udviklere og dokumenterede gentagne fejlmønstre i fælles driftsnoter.
+* Deltog i daglige tavlemøder og sprintplanlægning i et agilt leveranceteam.
+
+Resultat: Bankens platformsteam fik en mere ensartet opsætning af testmiljøer og bedre dokumentation til det videre arbejde.
+
+## Teknisk opsummering
+
+* Erfaring som cloud-ingeniør i banksektoren: 2 år (2025 til 2026)
+* Docker: 1 år (udvikling, vedligeholdelse og fejlretning af containeropsætninger)
+* Terraform: 1 år (kodning og vedligeholdelse af infrastrukturmoduler)
+* Azure: 1 år (opsætning, tilpasning og fejlretning af skybaserede driftsmiljøer)
+
+## Uddannelse, kurser og rammer
+
+* Professionsbachelor i softwareudvikling, dansk erhvervsakademi (afsluttet 2024)
+* Kurser i agil leverance, Scrum og struktureret driftsoverdragelse (ITIL-grundprincipper)
+
+## Sprog og sikkerhedsgodkendelse
+
+* Sprog: Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale, dagligt arbejdssprog på teknisk dokumentation).
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

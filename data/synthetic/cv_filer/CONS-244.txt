@@ -1,12 +1,177 @@
-Testkonsulent 244
-E-mail: konsulent244@example.com
-Tlf.: +45 00 00 02 44
-Adresse: Testvej 244, 0000 Testby
+# KONSULENTPROFIL: Testkonsulent 244
 
-Testkonsulent 244 har i ti år fra 2016 til 2026 fungeret som IT-arkitekt i den offentlige sektor. Arbejdet foregår i krydsfeltet mellem lovgivningskrav, forretningsprocesser og langtidsholdbare systemlandskaber, hvor konsulenten løbende har deltaget i sparringsmøder med projektledelsen, bidraget med beslutningsoplæg til styregrupper og afholdt afklaringsworkshops med sagsbehandlere.
+## Stamdata
+* **Navn:** Testkonsulent 244
+* **Titel:** Enterprise- og løsningsarkitekt med fokus på den offentlige sektor
+* **Adresse:** Testvej 244, 0000 Testby
+* **Telefon:** +45 00 00 02 44
+* **E-mail:** konsulent244@example.com
+* **Status:** Aktiv freelancekonsulent
+* **Sprog:** Dansk (modersmål, flydende i skrift og tale)
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-Gennem alle ti år siden 2016 har Testkonsulent 244 været arkitekt for centrale offentlige registre og afviklingsmiljøer bygget på z/OS samt fastlagt datastruktur, kapacitetsprincipper og adgangsdesign for løsninger baseret på DB2. Opgaven har bestået i at tegne løsningen på tværs af flere myndighedsområder, vurdere konsekvenser af ny lovgivning og sikre sammenhængende dokumentation til tekniske råd.
+---
 
-Fra 2018 til 2026, svarende til otte års erfaring, designede Testkonsulent 244 derudover modulopdelingen og integrationsmønstrene for de centrale forretningsregler i COBOL, så udviklingsteams fik klare rammer for videreudvikling uden unødig kobling mellem fagsystemer. I de seneste to år fra 2024 til 2026 har konsulenten desuden tegnet løsningen for udvalgte offentlige selvbetjeningskomponenter i Azure og fastlagt samspillet mellem Azure og de etablerede systemer på z/OS og DB2.
+## Fagligt resumé og arbejdsform
 
-Testkonsulent 244 er certificeret i TOGAF og ITIL og har gennemført efteruddannelse i PRINCE2 for at understøtte et gnidningsfrit samarbejde med projektorganisationer. Arbejdssproget er dansk i både skrift og tale. Konsulenten er sikkerhedsgodkendt.
+Testkonsulent 244 har ti års sammenhængende erfaring som IT-arkitekt i den offentlige sektor, fordelt på statslige styrelser, kommunale it-fællesskaber og regionale myndigheder. Fagområdet dækker samfundskritiske register-, udbetalings- og forvaltningssystemer bygget på z/OS, DB2 og COBOL samt de seneste to år tillige moderne målarkitekturer i Azure.
+
+Kerneopgaven i samtlige ansættelser og konsulentopgaver har været arkitektur og teknisk løsningsdesign: at tegne sammenhængende løsninger, fastlægge arkitekturprincipper, kortlægge datamodeller og afhængigheder samt sikre, at komplekse offentlige krav fra lovgivning og revision omsættes til holdbare systemdesigns. Som en naturlig del af rollen som erfaren arkitekt har Testkonsulent 244 løbende deltaget i styregruppemøder for at fremlægge tekniske løsningsvalg, risici og afhængigheder på et klart og forståeligt grundlag, mens projektstyring, tidsplaner og budgetansvar har ligget hos projektledelsen.
+
+I samarbejdet er Testkonsulent 244 rolig, grundig og direkte. Der lægges vægt på at lytte til både sagsbehandlere, driftsansvarlige og udviklere, før løsningen låses fast. Beslutninger dokumenteres tydeligt, så myndigheden står tilbage med et gennemsigtigt og vedligeholdelsesvenligt arkitekturgrundlag, også efter konsulentopgaven er afsluttet.
+
+---
+
+## Kompetenceoversigt
+
+* **Rolle:** Arkitekt (enterprisearkitekt, løsningsarkitekt, teknisk arkitekt, systemarkitekt, applikationsarkitekt), 10 år i den offentlige sektor
+* **Arbejdsform:** Arkitekturdesign, målbilleder, datamodellering, tekniske specifikationer, arkitekturgennemgange og rådgivning til beslutningsfora
+* **z/OS:** 10 år i den offentlige sektor
+* **DB2:** 10 år i den offentlige sektor
+* **COBOL:** 8 år i den offentlige sektor
+* **Azure:** 2 år i den offentlige sektor
+
+---
+
+## Kronologisk oversigt over offentlige opgaver
+
+### Enterprisearkitekt | Statslig styrelse inden for skat og afgifter (Offentlig)
+**Periode:** Januar 2025 til december 2026
+
+**Baggrund:** Styrelsen igangsatte en etapevis modernisering af udvalgte borger- og virksomhedsrettede indberetningstjenester, hvor nye komponenter skulle placeres i Azure, mens centrale beregnings- og registerdata fortsat boede på z/OS og i DB2.
+
+**Arkitekturarbejde:**
+* Designede den overordnede målarkitektur for samspillet mellem nye selvbetjeningstjenester i Azure og myndighedens centrale miljø på z/OS.
+* Fastlagde dataejerskab, replikeringsmønstre og adgangsregler mellem kernetabeller i DB2 og driftsmiljøet i Azure.
+* Tegnede sikkerheds- og logningsarkitekturen på tværs af Azure og z/OS, så styrelsens skærpede krav til sporbarhed og revision blev opfyldt.
+* Udarbejdede arkitekturprincipper og tekniske designoplæg, som de udførende udviklingsteams arbejdede direkte ud fra.
+* Deltog i styregruppemøder for at præsentere tekniske løsningsalternativer, afhængigheder og arkitekturrisici, så ledelsen kunne træffe oplyste beslutninger.
+* Gennemførte faste arkitekturgennemgange af leverancer fra interne og eksterne leverandører før godkendelse til test.
+
+**Resultater:** Styrelsen fik et godkendt målbillede og en gennemtestet sammenkobling mellem Azure, z/OS og DB2, hvor de første to indberetningsområder kom i stabil drift inden for den aftalte tidsramme.
+
+**Anvendte teknologier:** Azure, z/OS, DB2
+
+---
+
+### Løsningsarkitekt | Kommunalt it-fællesskab (Offentlig)
+**Periode:** Juli 2023 til december 2024
+
+**Baggrund:** Det kommunale it-fællesskab drev en række fælles løsninger til udbetaling og ydelsesberegning for et stort antal danske kommuner og skulle gennemføre en større strukturel oprydning for at nedbringe driftsomkostninger og fejl i månedlige kørsler.
+
+**Arkitekturarbejde:**
+* Var arkitekt for forenklingen af forretningslogik og kørselsafhængigheder på tværs af centrale COBOL-programmer på z/OS.
+* Designede en opdateret datamodel i DB2, som samlede spredte ydelsestabeller i en entydig og dokumenteret struktur.
+* Fastlagde regler for adskillelse mellem fælles regelmotorer og kommunespecifikke parametre i løsningen.
+* Tegnede genoprettelses- og fejlhåndteringsmønstre for månedens hovedudbetaling på z/OS, så fejl kunne isoleres uden at standse øvrige kommuner.
+* Deltog i styregruppemøder med repræsentanter fra medlemskommunerne for at gennemgå tekniske konsekvenser af lovændringer og større arkitekturvalg.
+* Specificerede krav til testdækning og afstemning forud for hver hovedrelease.
+
+**Resultater:** Antallet af driftsforstyrrelser ved månedlige udbetalinger blev mere end halveret, og leverancetiden for nye lovændringer i COBOL og DB2 blev mærkbart kortere.
+
+**Anvendte teknologier:** z/OS, DB2, COBOL
+
+---
+
+### Teknisk arkitekt | Statsligt register- og myndighedsområde (Offentlig)
+**Periode:** Januar 2022 til juni 2023
+
+**Baggrund:** Myndigheden forvaltede et landsdækkende grundregister, hvor stigende opslagsmængder fra kommuner og andre statslige enheder begyndte at presse svartider og driftsvinduer på det centrale miljø.
+
+**Arkitekturarbejde:**
+* Analyserede belastningsmønstre og designede en ny teknisk arkitektur for adskillelse af tunge udtræk og daglige opslag i DB2 på z/OS.
+* Tegnede opdelingen af store sammenhængende COBOL-moduler i mindre, velafgrænsede komponenter med klare grænseflader.
+* Fastlagde indekserings- og arkiveringsprincipper i DB2 til håndtering af flere årtiers historiske registerdata.
+* Udarbejdede tekniske designspecifikationer til udviklere og driftsfolk og fulgte op på efterlevelse gennem hele forløbet.
+* Rådgav myndighedens arkitekturforum om kapacitetsbehov og håndtering af teknisk gæld på z/OS.
+
+**Resultater:** Svartiderne for daglige myndighedsopslag blev stabiliseret under spidsbelastning, og de natlige opdateringskørsler holdt sig sikkert inden for det fastsatte driftsvindue.
+
+**Anvendte teknologier:** z/OS, DB2, COBOL
+
+---
+
+### Systemarkitekt | Regional sundheds- og administrationsmyndighed (Offentlig)
+**Periode:** Juli 2020 til december 2021
+
+**Baggrund:** Regionen skulle konsolidere flere ældre administrative støttesystemer til økonomi, afregning og personaleadministration på en fælles og mere sikker driftsplatform.
+
+**Arkitekturarbejde:**
+* Designede målarkitekturen for samlingen af tre regionale afregningssystemer på en fælles platform baseret på z/OS og DB2.
+* Kortlagde forretningsregler i eksisterende COBOL-applikationer og udarbejdede designforslag til ensretning på tværs af afdelinger.
+* Fastlagde rettigheds- og sporbarhedskrav for adgang til følsomme borger- og medarbejderdata i DB2.
+* Deltog i styregruppemøder som arkitekturfaglig rådgiver og fremlagde status på tekniske afhængigheder, mens hovedarbejdet i hverdagen lå i udarbejdelse af løsningsdesign og datamodeller.
+* Tegnede migreringsarkitekturen for sikker overflytning og afstemning af historiske datamængder uden datatab.
+
+**Resultater:** Konsolideringen blev gennemført i tre kontrollerede etaper, hvilket gav regionen færre systemer at vedligeholde og en ensartet datamodel på tværs af administrationen.
+
+**Anvendte teknologier:** z/OS, DB2, COBOL
+
+---
+
+### Applikationsarkitekt | Statslig styrelse inden for arbejdsmarked og ydelser (Offentlig)
+**Periode:** Januar 2019 til juni 2020
+
+**Baggrund:** Nye lovkrav på arbejdsmarkedsområdet stillede krav om hurtigere sagsbehandling, tydeligere dokumentation af beregningsgrundlag og tættere udveksling af oplysninger med kommuner og a-kasser.
+
+**Arkitekturarbejde:**
+* Var arkitekt for udbygningen af styrelsens sags- og beregningssystem bygget i COBOL og DB2 på z/OS.
+* Designede en klar opdeling mellem selve beregningslogikken i COBOL og de bagvedliggende sats- og regelregistre i DB2.
+* Fastlagde strukturen for indgående og udgående dataudveksling med eksterne offentlige aktører, inklusive validering og fejllister.
+* Udarbejdede detaljerede løsningsbeskrivelser til udviklingsholdet og gennemgik kritiske afsnit sammen med forretningsjurister.
+* Kvalitetssikrede arkitekturdokumentationen, så både interne teknikere og eksterne revisorer kunne følge beregningsvejen fra start til slut.
+
+**Resultater:** Lovændringerne blev indarbejdet til ikrafttrædelsesdatoen, og styrelsen fik en langt mere gennemsigtig beregningsarkitektur, som lettede senere satsreguleringer.
+
+**Anvendte teknologier:** z/OS, DB2, COBOL
+
+---
+
+### Løsningsarkitekt | Tværkommunal it-driftsorganisation (Offentlig)
+**Periode:** Januar 2018 til december 2018
+
+**Baggrund:** Driftsorganisationen ønskede at styrke beredskab, fejlsøgning og ændringshåndtering på tværs af en portefølje af offentlige fagsystemer på z/OS for at leve op til skærpede krav til oppetid.
+
+**Arkitekturarbejde:**
+* Designede fælles arkitekturmønstre for logning, afbrydelseshåndtering og genstart af batchkørsler på z/OS.
+* Fastlagde standarder for databaseadgang og transaktionsafgrænsning i DB2 på tværs af fælles fagsystemer.
+* Kortlagde tekniske afhængigheder i udvalgte COBOL-systemer og tegnede en plan for at fjerne uønskede sideeffekter mellem kørsler.
+* Gennemgik ændringsforslag fra leverandører for at sikre overholdelse af driftsorganisationens arkitekturkrav.
+
+**Resultater:** Testkonsulent 244 leverede et samlet sæt arkitekturstandarder, som gjorde fejlsøgning hurtigere og reducerede antallet af afbrudte natkørsler.
+
+**Anvendte teknologier:** z/OS, DB2, COBOL
+
+---
+
+### IT-arkitekt | Statslig myndighed inden for transport og infrastruktur (Offentlig)
+**Periode:** Januar 2017 til december 2017
+
+**Baggrund:** Myndigheden drev et centralt registrerings- og afgiftssystem og havde brug for at dokumentere systemets samlede opbygning og designe udvidelser til nye køretøjs- og afgiftskategorier.
+
+**Arkitekturarbejde:**
+* Kortlagde og dokumenterede den samlede applikations- og dataarkitektur på tværs af z/OS, DB2 og COBOL.
+* Designede udvidelser til datamodellen i DB2, så nye afgiftsregler kunne indføres uden at ændre eksisterende historik.
+* Specificerede tilpasninger i forretningslogikken i COBOL og fastlagde grænsefladekrav mod eksterne indberetningskanaler.
+* Afholdt afklaringsmøder med forretningskonsulenter og driftsansvarlige for at sikre fælles forståelse af løsningen før udviklingsstart.
+
+**Resultater:** Myndigheden fik et opdateret arkitekturoverblik og kunne indføre de nye afgiftskategorier uden driftsafbrydelser.
+
+**Anvendte teknologier:** z/OS, DB2, COBOL
+
+---
+
+## Uddannelse og metodecertificeringer
+
+* **Cand.it. i softwarekonstruktion**, fokus på systemarkitektur og offentlig digitalisering (2011 til 2016)
+* **TOGAF**, certificering i rammeværk for enterprisearkitektur
+* **PRINCE2**, grundcertificering i struktureret projektmodel til samarbejde med offentlige projekter og styregrupper
+* **ITIL**, grundcertificering i it-driftsprocesser og ændringsstyring
+* **SAFe**, kursus i tværgående arkitektur i større udviklingsprogrammer
+
+---
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål, flydende i skrift og tale
+* **Sikkerhedsgodkendelse:** Indehaver af gyldig sikkerhedsgodkendelse til arbejde med klassificerede offentlige opgaver

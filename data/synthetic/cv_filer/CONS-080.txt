@@ -1,23 +1,118 @@
-Testkonsulent 080
-Mail: konsulent080@example.com | Telefon: +45 00 00 00 80 | Adresse: Testvej 80, 0000 Testby
+CV: Testkonsulent 080
+Seniorudvikler med speciale i forretningssystemer til detailhandlen
 
-OPGAVEKATALOG I DETAILBRANCHEN
-Testkonsulent 080 har arbejdet fjorten år som udvikler i detailbranchen fra 2012 til 2026 med vægt på forretningskritisk kodning, vedligeholdelse og fejlretning i store handels- og logistikmiljøer.
+Kontaktoplysninger
+Navn: Testkonsulent 080
+E-mail: konsulent080@example.com
+Telefon: +45 00 00 00 80
+Adresse: Testvej 80, 0000 Testby
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-1. Videreudvikling af vareflow og butiksopfyldning (2022 til 2026)
-Programmerede komplekse udvidelser i ABAP, udviklede brugergrænseflader i Fiori og tilpassede centrale moduler i SAP S/4HANA. Samarbejdede tæt med driftsgruppen om fejlretning og opgraderinger i SAP Basis i et agilt Scrum-setup.
+Nøgleoverblik
+Samlet erfaring som udvikler i detailbranchen: 14 år (2012 til december 2026)
+ABAP: 14 år (udvikling, tilretning, fejlretning og ydeevneoptimering i detail)
+SAP S/4HANA: 12 år (implementering, udvidelse og vedligeholdelse i detail)
+Fiori: 10 år (udvikling og tilpasning af brugerflader til butik, lager og hovedkontor)
+SAP Basis: 10 år (teknisk opsætning, transportstyring, opgraderinger og fejlretning)
 
-2. Konvertering og stabilisering af økonomisystemer (2018 til 2022)
-Kodede tilpasninger og datamigreringsprogrammer i ABAP, byggede nye medarbejderapps i Fiori og vedligeholdt driftskritiske funktioner i SAP S/4HANA og SAP Basis for en større detailkoncern.
+Faglig og personlig profil
+Testkonsulent 080 er en erfaren og praktisk orienteret softwareudvikler med 14 års uafbrudt erfaring i detailbranchen. Gennem hele karrieren har fokus været at udvikle, vedligeholde og stabilisere kernefunktioner omkring vareflow, indkøb, prissætning, kampagner, lageropfyldning og butikssalg. Kombinationen af 14 års kodning i ABAP, 12 år på SAP S/4HANA samt 10 år med både Fiori og SAP Basis betyder, at jeg kan følge en løsning hele vejen fra brugerflade og forretningslogik ned til den tekniske systemafvikling.
 
-3. Modernisering af indkøb og lagerstyring (2014 til 2018)
-Skrev ny funktionalitet i ABAP og indgik fra 2014 i udviklingen på SAP S/4HANA. Fra 2016 omfattede den daglige kodning og fejlretning desuden både Fiori og SAP Basis.
+I samarbejdet med indkøbere, butikskonsulenter, logistikfolk og produktejere lægger jeg vægt på at forstå selve hverdagen i butikken og på lageret, før jeg skriver første linje kode. Jeg kommunikerer ligefremt om tekniske afvejninger og gør opmærksom på det i god tid, hvis et ønske vil skabe unødig kompleksitet eller belaste de natlige kørsler. Under store kampagner, sæsonskift og systemopgraderinger bevarer jeg overblikket, arbejder systematisk med fejlsøgning og sørger for, at rettelser er gennemtestede, før de flyttes i produktion. Jeg arbejder rutineret på både dansk og engelsk i nordiske og internationale detailkoncerner.
 
-4. Grundlæggende forretningstilpasninger (2012 til 2014)
-Testkonsulent 080 udviklede, testede og fejlrettede rapporter og stamdatarutiner i ABAP i tæt dialog med detailkædens indkøbere.
+Projekt- og ansættelseshistorik
 
-SAMLET ERFARINGSOVERBLIK
-ABAP: 14 år (2012 til 2026). SAP S/4HANA: 12 år (2014 til 2026). Fiori: 10 år (2016 til 2026). SAP Basis: 10 år (2016 til 2026).
+Siden foråret 2024 til december 2026: Større nordisk detailkoncern (Detail)
+Rolle: Seniorudvikler på varedisponering og prissætning
+Forretningsmæssig baggrund: Koncernen skulle modernisere sin automatiske varebestilling og kampagneprissætning på tværs af flere hundrede dagligvare- og nonfood-butikker for at mindske madspild og fejlprisninger.
+Udførte opgaver:
+* Udviklede og programmerede nye beregningsmoduler i ABAP på SAP S/4HANA til automatisk genbestilling baseret på butikssalg og kampagneplaner.
+* Byggede og tilpassede brugerflader i Fiori, så butikschefer og disponenter hurtigt kunne godkende eller justere ordreforslag på håndholdte enheder og pc.
+* Vedligeholdt og fejlrettede tekniske kørsler, transportveje og systemparametre i SAP Basis i tæt samspil med driftsorganisationen.
+* Optimerede tunge natlige prisberegningsjobs i ABAP, så prisændringer nåede ud til samtlige kasser før åbningstid.
+* Gennemførte kodegennemgange og hjalp yngre udviklere med opbygning af rene udvidelser i SAP S/4HANA.
+* Udarbejdede teknisk dokumentation og bistod ved test og produktionssætning på tværs af nordiske markeder.
+Resultat: Butikkerne fik hurtigere og mere præcise vareforslag, og antallet af forsinkede prisopdateringer blev bragt ned til nul i de seneste fire kvartaler.
+Teknologier: SAP S/4HANA, ABAP, Fiori, SAP Basis.
 
-KURSER, SPROG OG SIKKERHEDSGODKENDELSE
-Kurser i Scrum, ITIL og agil test. Sprog: Dansk og engelsk. Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+2022 til foråret 2024: Landsdækkende dansk dagligvarekæde (Detail)
+Rolle: Senior systemudvikler
+Forretningsmæssig baggrund: Dagligvarekæden gennemførte en større opgradering af sit centrale forretningssystem og ønskede samtidig at udskifte ældre skærmbilleder for kampagnestyring og leverandørreklamationer.
+Udførte opgaver:
+* Programmerede tilretninger og nye forretningsregler i ABAP til håndtering af flerstyksrabatter, pant og medlemstilbud i SAP S/4HANA.
+* Udviklede og vedligeholdt applikationer i Fiori til indkøbsafdelingen og kædens reklamationsteam.
+* Stod for fejlretning, ydeevnetuning og opfølgning på tekniske opgraderingsopgaver i SAP Basis under flere testcyklusser.
+* Skrev udtræks- og afstemningsprogrammer i ABAP til kontrol af daglige kassesalgstal mod hovedbogen.
+* Koordinerede fejlløsning med både interne testansvarlige og forretningsbrugere op til produktionssætning.
+Resultat: Opgraderingen blev gennemført efter planen over en enkelt weekend uden salgsstop, og de nye brugerflader reducerede indtastningstiden i indkøbsafdelingen væsentligt.
+Teknologier: SAP S/4HANA, ABAP, Fiori, SAP Basis.
+
+2020 til 2022: Skandinavisk byggemarkeds- og detailkæde (Detail)
+Rolle: Seniorudvikler
+Forretningsmæssig baggrund: Kæden oplevede stærkt stigende salg på både private kunder og håndværkere og havde brug for bedre overblik over lagerbeholdning, restordrer og varemodtagelse i butikkerne.
+Udførte opgaver:
+* Udviklede løsninger i ABAP på SAP S/4HANA til håndtering af dellagring, kundeordrer og overflytning af varer mellem butikker.
+* Programmerede brugervenlige opslags- og modtagelsesvisninger i Fiori til lager- og butikspersonale.
+* Vedligeholdt og fejlrettede tekniske systemopsætninger, baggrundsjobs og autorisationsfejl i SAP Basis.
+* Fejlrettede snitflader mellem hovedkontorets varestyring og kædens fysiske varehuse.
+* Deltog i overdragelse og oplæring af kædens interne udviklingsteam på både dansk og engelsk.
+Resultat: Lagerafvigelser mellem system og hylde faldt mærkbart, og ekspeditionstiden på udlevering af forudbestilte varer blev forkortet.
+Teknologier: SAP S/4HANA, ABAP, Fiori, SAP Basis.
+
+2018 til 2020: Dansk detailhandelskoncern inden for bolig og livsstil (Detail)
+Rolle: Systemudvikler
+Forretningsmæssig baggrund: Koncernen samlede sin indkøbs- og sortimentsstyring for flere butikskæder på en fælles løsning for at opnå stordriftsfordele og ensartede stamdata.
+Udførte opgaver:
+* Skrev og vedligeholdt kode i ABAP til samling af varenummerstrukturer, sæsonsortimenter og leverandøraftaler i SAP S/4HANA.
+* Udviklede skræddersyede Fiori-apps til hurtig godkendelse af sortimentsændringer og prisnedsættelser.
+* Udførte tekniske systemopgaver i SAP Basis, herunder transportstyring, systemkopier til test og fejlfinding ved langsomme transaktioner.
+* Gennemførte systematisk fejlsøgning under brugeraccepttest og rettede kritiske fejl med kort varsel.
+* Dokumenterede udviklingsstandarder og koderetningslinjer for teamet.
+Resultat: Koncernen fik én fælles sortimentsplatform for alle kæder og en mere ensartet vedligeholdelse af varedata.
+Teknologier: SAP S/4HANA, ABAP, Fiori, SAP Basis.
+
+2016 til 2018: Nordisk detailkæde med fysiske butikker og netbutik (Detail)
+Rolle: Udvikler
+Forretningsmæssig baggrund: Kæden skulle binde sin voksende netbutik tættere sammen med centrallageret og de fysiske butikker, så kunder kunne se aktuel lagerstatus og afhente varer i lokal butik.
+Udførte opgaver:
+* Programmerede ordre- og reservationslogik i ABAP på SAP S/4HANA, så varebeholdning blev opdateret løbende mellem netbutik og fysiske butikker.
+* Udviklede de første brugerflader i Fiori til plukning og udlevering af netordrer i butikkerne.
+* Deltog i teknisk drift, opsætning af testmiljøer og fejlretning i SAP Basis.
+* Fejlrettede fejl i returvareflow og kreditnotaer i samarbejde med kundeservice og regnskab.
+* Understøttede udrulning til pilotbutikker og rettede til på baggrund af tilbagemeldinger fra butikspersonalet.
+Resultat: Afhentning i butik blev rullet ud til hele kæden og blev en stabil salgskanal allerede inden for det første driftsår.
+Teknologier: SAP S/4HANA, ABAP, Fiori, SAP Basis.
+
+2014 til 2016: Større dansk supermarkedskæde (Detail)
+Rolle: Udvikler på platformsomlægning
+Forretningsmæssig baggrund: Supermarkedskæden indledte en tidlig omlægning af sine centrale vare- og økonomifunktioner til SAP S/4HANA for at øge hastigheden på lageropgørelser og salgsanalyser.
+Udførte opgaver:
+* Tilpassede, omskrev og fejlrettede eksisterende egenudviklede programmer i ABAP til afvikling på SAP S/4HANA.
+* Udviklede nye udtræk og hjælpeværktøjer til datarensning og afstemning under konverteringen.
+* Arbejdede tæt sammen med funktionelle konsulenter om at forenkle ældre specialtilretninger, som ikke længere var nødvendige.
+* Deltog i generalprøver og løste fejl hurtigt under overgangen til produktion.
+Resultat: Testkonsulent 080 bidrog til en vellykket tidlig idriftsættelse på SAP S/4HANA med mærkbart kortere kørselstider på kædens daglige salgsopgørelser.
+Teknologier: SAP S/4HANA, ABAP.
+
+2012 til 2014: Mellemstor dansk detailkæde (Detail)
+Rolle: Systemudvikler
+Forretningsmæssig baggrund: Kæden havde behov for faste udviklerkræfter til at vedligeholde og udbygge sine interne programmer til rabatstyring, leverandørordrer og kasseafstemning.
+Udførte opgaver:
+* Udviklede og vedligeholdt rapporter, udskrifter og forretningslogik i ABAP til indkøb og økonomi.
+* Fejlrettede fejl i daglige kasseafstemninger og leverandørfakturaer.
+* Implementerede mindre brugerønsker fra butiksdrift og bogholderi samt skrev testvejledninger.
+* Deltog i løbende opdateringer og dokumentation af kædens egenudviklede programportefølje.
+Resultat: Stabil daglig afstemning af omsætning på tværs af kædens butikker og markant færre manuelle korrektioner i bogholderiet.
+Teknologier: ABAP.
+
+Uddannelse og metodekurser
+* Datamatiker, dansk erhvervsakademi (2012)
+* Kurser i Scrum og Kanban til agile udviklingsteams
+* ITIL Foundation
+* Løbende kurser i systematisk test, kodningsstandarder og driftsstabilitet
+
+Sprog og sikkerhedsgodkendelse
+* Dansk: Modersmål
+* Engelsk: Flydende i skrift og tale
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

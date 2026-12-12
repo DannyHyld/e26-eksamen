@@ -1,14 +1,90 @@
-Testkonsulent 194
-konsulent194@example.com | +45 00 00 01 94 | Testvej 194, 0000 Testby
+# CV: Testkonsulent 194
 
-Testkonsulent 194 har arbejdet syv år som softwareudvikler i banksektoren fra 2019 til 2026. Hele forløbet har fundet sted i danske pengeinstitutter med fokus på kernebank, betalingsafvikling og modernisering af driftskritiske funktioner. Arbejdet har hele tiden været praktisk udvikling, fejlfinding og vedligeholdelse i tæt samarbejde med driftsafdelinger og forretningskonsulenter.
+**Stamdata**
+Navn: Testkonsulent 194
+Mail: konsulent194@example.com
+Telefon: +45 00 00 01 94
+Adresse: Testvej 194, 0000 Testby
+Status: Inaktiv (holder p.t. pause fra nye konsulentopgaver efter afslutning ved udgangen af 2025)
 
-* 2023 til 2026 (tre år): Udviklede nye integrationer og tjenester i Azure som led i bankens gradvise åbning af kernefunktioner, samtidig med at konsulenten programmerede og fejlrettede onlinetransaktioner i CICS. Sideløbende fortsatte det faste arbejde med udvikling og vedligeholdelse i z/OS, DB2 og JCL.
-* 2019 til 2023 (fire år): Skrev og vedligeholdt natlige afviklingskørsler i JCL, byggede og optimerede databaseløsninger i DB2 og fejlrettede driftskritiske programmer under z/OS. Deltog i løbende opgraderinger og gennemførte systematisk fejlfinding i tæt samspil med bankens testkoordinatorer.
+## Personlig og faglig profil
 
-Samlet teknisk erfaringsgrundlag i banksektoren: syv år med z/OS, syv år med DB2, syv år med JCL, tre år med CICS og tre år med Azure.
+Testkonsulent 194 er en driftssikker og teknisk stærk systemudvikler med syv års sammenhængende erfaring fra banksektoren. Kernen i arbejdet har gennem alle syv år været praktisk programmering, vedligeholdelse og fejlretning på bankernes forretningskritiske platforme med z/OS, DB2 og JCL, suppleret i de seneste tre år med transaktionsudvikling i CICS samt integrations- og driftskomponenter i Azure.
 
-Fakta om Testkonsulent 194:
-Uddannelse og kurser: Datamatiker, kursus i ITIL-ændringsstyring og agil arbejdsform efter Kanban.
-Sprog: Dansk i skrift og tale.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Hverdagen for Testkonsulent 194 foregår tæt på koden, testmiljøerne og natkørslerne. Samtidig har konsulenten opbygget stor erfaring i at forklare komplekse tekniske afhængigheder til ledere og forretningsansvarlige. I de seneste større bankprojekter har konsulenten derfor også deltaget i styregruppemøder som teknisk repræsentant for udviklingsteamet, hvor konsulenten fremlagde status på testresultater, fejlretning, kørselsvinduer og tekniske risici før produktionssætninger. Konsulenten har dog aldrig haft projektlederrollen eller budgetansvar; den primære opgave og langt den største del af arbejdstiden har altid været selv at skrive, tilrette, teste og fejlrette kode.
+
+I samarbejdet er konsulenten direkte, pålidelig og grundig. Når fejl opstår i tunge batchkørsler eller i samspillet mellem kerneplatformen og nyere komponenter i Azure, arbejder konsulenten roligt og systematisk med logfiler, datagrundlag og kode, indtil fejlen er forstået og rettet fra bunden.
+
+## Kronologisk ansættelses- og projekthistorik
+
+### Større dansk detailbank (Banksektoren)
+**Periode:** Foråret 2024 til slutningen af 2025
+**Rolle:** Systemudvikler
+
+Banken gennemførte en gradvis modernisering af udvalgte betalings- og kontoopslag, hvor eksisterende kernefunktioner under z/OS skulle udveksle data hurtigere og mere pålideligt med kundevendte komponenter i Azure. Opgaven stillede høje krav til oppetid, da selv korte afbrydelser rammer daglige betalinger og kundeservice.
+
+I hverdagen programmerede og vedligeholdt Testkonsulent 194 online-transaktioner i CICS samt tilhørende dataadgang og tabeller i DB2 på z/OS. Konsulenten skrev og tilpassede natlige batchjob i JCL, så afregningsfiler og kontrolkørsler blev afviklet inden for det stramme driftsvindue, og udviklede og fejlrettede samtidige udvekslingskomponenter i Azure, der modtog og klargjorde hændelser fra kerneplatformen. En fast del af arbejdet var desuden fejlfinding på ydelsesflaskehalse i DB2 og gennemførelse af fulde regressionstest forud for månedlige udgivelser. Ved siden af det daglige udviklingsarbejde deltog konsulenten i månedlige styregruppemøder for at give ledelsen et retvisende billede af tekniske afhængigheder, fejlstatus og parathed før produktionssætning.
+
+**Resultat og overdragelse:** Banken fik indført mere stabile opslag mellem kerneplatformen og Azure med færre afbrudte natkørsler. Ved afslutningen i slutningen af 2025 blev alle programmer, kørselsvejledninger og testcases overdraget til bankens faste udviklere.
+
+**Teknologier anvendt i opgaven:** z/OS, DB2, CICS, JCL, Azure.
+
+### Nordisk bank- og kreditkoncern (Banksektoren)
+**Periode:** Slutningen af 2022 til foråret 2024
+**Rolle:** Udvikler
+
+Koncernen ønskede at reducere svartiderne på kreditopslag og samtidig flytte udvalgte opfølgnings- og delingsfunktioner ud i Azure, mens selve bogførings- og engagementsmotoren fortsat kørte under z/OS.
+
+Hovedopgaven var daglig kodning og vedligeholdelse på tværs af de to miljøer. Konsulenten udviklede og tilrettede transaktionsprogrammer i CICS, optimerede adgang og opdateringer i DB2 samt skrev og fejlrettede styrekort og batchkæder i JCL under z/OS. Parallelt hermed programmerede og vedligeholdt konsulenten mindre tjenester og dataoverførsler i Azure, så nye forretningsmoduler kunne hente opdaterede engagementsdata uden at overbelaste kerneplatformen. Når større driftsætninger nærmede sig, deltog konsulenten i styregruppemøder sammen med teamets arkitekt og projektleder for at besvare tekniske spørgsmål om snitflader og afviklingsrisici, hvorefter konsulenten vendte tilbage til kode, test og fejlretning i teamet.
+
+**Resultat og overdragelse:** Svartiderne på de mest anvendte kreditopslag faldt mærkbart, og de nye udvekslinger mellem z/OS og Azure kom sikkert i drift. Løsningen blev dokumenteret og overdraget til koncernens interne vedligeholdelsesteam.
+
+**Teknologier anvendt i opgaven:** z/OS, DB2, CICS, JCL, Azure.
+
+### Landsdækkende realkredit- og bankinstitution (Banksektoren)
+**Periode:** Sommeren 2021 til slutningen af 2022
+**Rolle:** Udvikler
+
+Institutionen skulle tilpasse sine centrale termins- og rentekørsler til ændrede produktvilkår og nye krav til løbende kontrolrapportering. Kørslerne behandlede store datamængder i korte natlige vinduer, og selv små fejl kunne forsinke morgenens kundedata.
+
+Konsulenten kodede ændringer til de berørte batchforløb under z/OS, skrev og tilrettede jobstrømme i JCL og udviklede nye tabeller, indekser og udtræk i DB2. En stor del af tiden gik med at fejlrette eksisterende kørsler, fjerne flaskehalse i databaselæsninger og køre gentagne paralleltest mod tidligere terminsdata for at dokumentere, at samtlige beregninger stemte ned til øren. Konsulenten deltog også i enkelte styregruppemøder forud for selve terminskørslen for at gennemgå testdækningen og beredskabsplanen, mens selve styringen af projektet lå hos en særskilt projektleder.
+
+**Resultat og overdragelse:** Termins- og rentekørslerne blev afviklet uden fejl og inden for tidsgrænsen, og driften overtog et strømlinet sæt af JCL-job og DB2-strukturer.
+
+**Teknologier anvendt i opgaven:** z/OS, DB2, JCL.
+
+### Mellemstor dansk erhvervsbank (Banksektoren)
+**Periode:** Foråret 2020 til sommeren 2021
+**Rolle:** Udvikler
+
+Erhvervsbanken havde behov for løbende videreudvikling og stabilisering af sit afregnings- og gebyrområde, hvor gentagne afbrydelser i nattens batchkørsler skabte ekstraarbejde for både drift og bogholderi.
+
+Testkonsulent 194 fejlsøgte og rettede fejlbehæftede job i JCL, ryddede op i afhængigheder mellem natlige kørsler under z/OS og vedligeholdt samt forbedrede udtræk og opdateringer mod DB2. Derudover skrev konsulenten nye kontrolkørsler, der verificerede filstørrelser og afstemningssummer, før afregningsdata blev sendt videre til efterfølgende systemer. Arbejdet foregik i tæt samspil med bankens driftsoperatører og forretningsfolk fra bogholderiet.
+
+**Resultat og overdragelse:** Antallet af nattelige driftsalarmer på gebyr- og afregningskørslerne blev nedbragt markant, og driftsgruppen fik klare fejlbeskrivelser og genstartsrutiner for de mest kritiske job.
+
+**Teknologier anvendt i opgaven:** z/OS, DB2, JCL.
+
+### Regional sparekasse og bankforretning (Banksektoren)
+**Periode:** Slutningen af 2018 til foråret 2020
+**Rolle:** Udvikler
+
+Sparekassen havde brug for udviklingskapacitet til vedligeholdelse af sine centrale konto- og kundekørsler samt klargøring af datagrundlaget til årlige regnskabs- og revisionsudtræk.
+
+I denne opgave skrev og vedligeholdt konsulenten batchjob i JCL på z/OS, udviklede og rettede forespørgsler samt opdateringsprogrammer mod DB2 og deltog i afvikling af testkørsler ved kvartals- og årsafslutninger. Konsulenten fejlsøgte manglende poster i revisionsudtræk, rettede fejl i datahåndteringen og opdaterede den tekniske driftsdokumentation i takt med ændringerne.
+
+**Resultat og overdragelse:** Sparekassen fik mere pålidelige revisionsudtræk med færre manuelle genkørsler, og løsningerne blev løbende forankret hos det faste interne team.
+
+**Teknologier anvendt i opgaven:** z/OS, DB2, JCL.
+
+## Uddannelse, kurser og certificeringer
+
+- Datamatiker, dansk erhvervsakademi (2016 til 2018)
+- Diplommoduler i systemudvikling og databasestyring (2020 til 2021)
+- ITIL Foundation (drifts- og hændelseshåndtering)
+- Kursus i agil arbejdsform og Scrum i udviklingsteams
+
+## Sprog og sikkerhedsgodkendelse
+
+- Sprog: Dansk, modersmål, flydende i skrift og tale.
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse.

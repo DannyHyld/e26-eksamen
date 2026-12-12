@@ -1,21 +1,147 @@
-Testkonsulent 023
-Mail: konsulent023@example.com
-Telefon: +45 00 00 00 23
-Adresse: Testvej 23, 0000 Testby
+# Testkonsulent 023
+Senior data- og løsningsarkitekt med dyb erfaring i medicinalbranchen
 
-OVERBLIK OVER KOMPETENCER
-- IT-arkitekt i 14 år inden for pharma, med ansvar for at designe og fastlægge dataplatforme og analysearkitektur.
-- Python: 11 års arkitekturerfaring i pharmabranchen.
-- Spark: 11 års erfaring med at tegne løsninger til storskala databehandling.
-- dbt: 11 års erfaring med at designe strukturerede datatransformationer og dokumentation.
-- Systemudvikler i 3 år i den offentlige sektor, herunder 2 års praktisk kodning i Java.
+Mail: konsulent023@example.com | Telefon: +45 00 00 00 23 | Adresse: Testvej 23, 0000 Testby
+Status: Inaktiv i nuværende opgaveportefølje (seneste kundeforløb afsluttet i efteråret 2026)
+Sprog: Dansk på modersmålsniveau i skrift og tale
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
 
-KARRIEREFORLØB (KRONOLOGISK)
-Offentlig myndighed, 2009 til 2012 (Systemudvikler)
-Begyndte karrieren i den offentlige sektor gennem tre år. I to af årene programmerede og vedligeholdt konsulenten sagsbehandlingssystemer i Java, fejlrettede eksisterende moduler og arbejdede i et Scrum-team med faste udgivelser.
+## Karriereoverblik
 
-Pharmavirksomhed, 2012 til 2026 (IT-arkitekt)
-I 14 år var Testkonsulent 023 arkitekt for virksomhedens centrale datamiljøer til forskning, produktion og myndighedsrapportering. Over 11 år designede og fastlagde Testkonsulent 023 den samlede arkitektur omkring Python, Spark og dbt, så forskningsdata kunne valideres ensartet og sporbarheden overholdt branchens strenge kvalitetskrav. Tegnede løsninger på tværs af flere forretningsområder og faciliterede arkitekturråd med udgangspunkt i TOGAF og SAFe.
+* 14 års erfaring som løsnings- og dataarkitekt i medicinal- og life science-branchen (2012 til 2026), hvor arbejdet har været fokuseret på at designe skalerbare dataplatforme, dataarkitekturer og regulatorisk sporbare analysemodeller.
+* Heraf 11 års sammenhængende arkitektur- og designarbejde baseret på Python, Spark og dbt (2015 til 2026).
+* 3 års indledende karriere som systemudvikler i den offentlige sektor (2009 til 2012), heraf 2 års konkret programudvikling og vedligeholdelse i Java (2010 til 2012).
 
-UDDANNELSE, SPROG OG SIKKERHED
-Kandidatgrad i datalogi samt kurser i TOGAF og kvalitetsstyring i regulerede miljøer. Arbejdssprog er udelukkende dansk. Ikke sikkerhedsgodkendt.
+## Personlig og faglig profil
+
+Testkonsulent 023 er en erfaren og pragmatisk arkitekt med 17 års samlet erfaring i krydsfeltet mellem komplekse forretningsdata, stramme kvalitetskrav og langsigtet teknisk sammenhæng. De seneste fjorten år har fokus ligget i medicinalbranchen, hvor konsulenten har tegnet målarkitekturer, datamodeller og styrende principper for store data- og analyseplatforme til produktion, klinisk dokumentation og forsyningskæde.
+
+Baggrunden fra tre år som praktisk udvikler i offentlige systemer giver Testkonsulent 023 en stærk jordforbindelse i arkitekturarbejdet. Designbeslutninger bliver aldrig teoretiske skrivebordstegninger: der tages altid højde for testbarhed, vedligeholdelse, sporbarhed og hvordan udviklingsteams faktisk arbejder i hverdagen. Samtidig er rollefordelingen knivskarp i arkitektrollerne, hvor konsulenten koncentrerer sig om at fastlægge arkitektur, datastrukturer, designmønstre og kvalitetsstandarder, mens implementeringsholdene står for selve opbygningen efter de udarbejdede specifikationer.
+
+I samarbejdet med både forskningsafdelinger, kvalitetsorganisationer og it-ledelse udmærker profilen sig ved ro, tålmodighed og skarp formidling. Under krævende forløb, for eksempel når nye produktionslinjer eller myndighedskrav ændrer datagrundlaget med kort varsel, holder konsulenten fokus på rene snitflader og dokumenterede valg, så løsningerne forbliver gennemskuelige ved senere inspektioner.
+
+## Kronologisk projekthistorik
+
+### International medicinalvirksomhed med dansk hovedsæde
+Periode: 2024 til efteråret 2026
+Branche: Medicinal og pharma
+Rolle: Ledende data- og løsningsarkitekt
+
+Virksomheden skulle udskifte en række spredte rapporterings- og udtræksløsninger på tværs af flere produktionssteder med én samlet, validerbar dataplatform til kvalitetsopfølgning og kapacitetsstyring. Testkonsulent 023 blev hentet ind som overordnet arkitekt for at sikre sammenhæng mellem forretningens sporbarhedskrav og den tekniske målarkitektur.
+
+Væsentligste designopgaver:
+* Designede den overordnede lagdeling af dataplatformen fra rå produktionsdata til godkendte kvalitets- og ledelsesdatasæt.
+* Fastlagde arkitekturprincipper og designmønstre for databehandling med Spark og datatransformation i dbt, så al forretningslogik kunne versioneres og dokumenteres entydigt.
+* Tegnede designet for udvidelige analyse- og beregningskomponenter baseret på Python til afvigelseskontrol og procesovervågning.
+* Udarbejdede godkendte arkitekturbeskrivelser og valideringsgrundlag til kvalitetsafdelingen, så løsningen levede op til medicinalindustriens dokumentationskrav.
+* Gennemførte løbende designgennemgange med udviklingsteams for at sikre ensartet efterlevelse af datamodeller og navngivningsstandarder.
+
+Resultat og overdragelse: Platformens kernearkitektur blev sat i drift på fire produktionssteder og overdraget med fuld arkitekturdokumentation til kundens interne arkitektgruppe ved forløbets afslutning i efteråret 2026.
+Teknologier: Python, Spark, dbt.
+
+### Større dansk biotek- og medicinalkoncern
+Periode: I tre år fra 2021 til 2024
+Branche: Medicinal og pharma
+Rolle: Løsningsarkitekt
+
+Koncernen oplevede kraftig vækst i mængden af data fra kliniske studier og samarbejdspartnere og havde behov for en ny samlet dataarkitektur, der kunne håndtere store datamængder uden at gå på kompromis med datasporbarhed.
+
+Væsentligste designopgaver:
+* Var arkitekt for koncernens kliniske datahub, herunder design af datamodeller, kvalitetstjek og fuld historik fra kilde til færdig analysemodel.
+* Fastlagde standarder for, hvordan store batchkørsler og datastrømme blev opbygget med Spark, samt hvordan forretningsregler blev struktureret i modulære lag med dbt.
+* Designede arkitekturen for specialiserede databehandlingsmoduler i Python til harmonisering af dataformater fra eksterne laboratorier.
+* Udarbejdede referencearkitekturer og styrende principper for adgangsopdeling mellem forskningsgrupper og kvalitetskontrol.
+* Indgik i virksomhedens arkitekturråd og godkendte løsningsdesign for tilgrænsende projekter på tværs af forskningsorganisationen.
+
+Resultat og overdragelse: Gennemløbstiden for samling af nye kliniske datasæt blev reduceret markant, og arkitekturen blev gjort til koncernstandard for efterfølgende forskningsprogrammer.
+Teknologier: Python, Spark, dbt.
+
+### Dansk virksomhed inden for medicinsk udstyr og lægemidler
+Periode: 2018 til 2021
+Branche: Medicinal og pharma
+Rolle: Dataarkitekt
+
+For at forbedre leveringssikkerheden og overblikket over råvarer og færdigvarer igangsatte virksomheden en modernisering af datagrundlaget mellem produktion, lager og kvalitetssikring.
+
+Væsentligste designopgaver:
+* Tegnede målarkitekturen for samling af produktions- og forsyningsdata i et fælles analytisk datagrundlag.
+* Designede transformationsarkitekturen i dbt med tydelig adskillelse mellem rådata, rensede kernetabeller og forretningsvendte dataprodukter.
+* Fastlagde skalerings- og beregningsprincipper for tunge datakørsler med Spark samt rammerne for analytiske beregningsforløb i Python.
+* Definerede fælles datakontrakter og ejerskabsmodeller mellem produktionsplanlægning, indkøb og it.
+* Løste arkitekturafklaringer ved løbende udvidelser af nye fabrikker uden afbrydelse af eksisterende leverancer.
+
+Resultat og overdragelse: Virksomheden opnåede et ensartet datagrundlag på tværs af forsyningskæden, og de udarbejdede designprincipper blev overtaget af to nyansatte interne dataarkitekter.
+Teknologier: Python, Spark, dbt.
+
+### Nordisk medicinalproducent
+Periode: Fra 2015 til 2018
+Branche: Medicinal og pharma
+Rolle: It-arkitekt
+
+Virksomheden stod over for et markant skifte fra manuelle dataudtræk til en samlet, automatiseret analyseplatform til støtte for både produktionsoptimering og regulatorisk rapportering.
+
+Væsentligste designopgaver:
+* Var arkitekt for første generation af virksomhedens skalerbare dataplatform baseret på Spark, dbt og Python.
+* Designede overordnede principper for datakvalitet, fejlsøgning og sporbarhed gennem hele datakæden.
+* Fastlagde arbejdsdelingen mellem dataindhentning, modellering i dbt og statistisk bearbejdning i Python.
+* Afholdt arkitekturworkshops med forretningsrepræsentanter fra kvalitet, logistik og økonomi for at afstemme fælles begrebsmodeller.
+
+Resultat og overdragelse: Platformen erstattede over tyve lokale udtræksløsninger og lagde fundamentet for virksomhedens efterfølgende dataorganisation.
+Teknologier: Python, Spark, dbt.
+
+### Specialiseret dansk medicinalvirksomhed
+Periode: 2012 til 2015 (tre år)
+Branche: Medicinal og pharma
+Rolle: Løsningsarkitekt
+
+Baggrund: Virksomheden udvidede sin produktionskapacitet og skulle skabe bedre sammenhæng mellem dokumenthåndtering, laboratorieprocesser og intern kvalitetssikring.
+
+Væsentligste designopgaver:
+* Designede virksomhedens samlede informations- og integrationsarkitektur mellem kerneprocesser i produktion og kvalitet.
+* Fastlagde principper for masterdata, ændringsstyring og revisionsspor på tværs af centrale fagsystemer.
+* Tegnede målbilleder og løsningsforslag til ledelsens beslutningsgrundlag forud for udbud af nye fagsystemer.
+* Sikrede sammenhæng mellem forretningskrav og leverandørernes løsningsbeskrivelser gennem hele anskaffelsesforløbet.
+
+Resultat og overdragelse: Virksomheden gennemførte systemanskaffelserne på et gennemarbejdet arkitekturgrundlag og reducerede manuelle genindtastninger mellem afdelingerne betydeligt.
+
+### Statslig styrelse
+Periode: To år fra 2010 til 2012
+Branche: Offentlig sektor
+Rolle: Systemudvikler
+
+Baggrund: Styrelsen moderniserede dele af sine centrale sagsbehandlings- og beregningsfunktioner som følge af ny lovgivning og øgede krav til stabil afvikling.
+
+Væsentligste udviklingsopgaver:
+* Udviklede og programmerede nye forretningsmoduler og beregningsregler i Java til brug i styrelsens daglige sagsbehandling.
+* Skrev automatiserede enhedstests og gennemførte systematisk fejlretning under systemtest og efter produktionssætning.
+* Vedligeholdt og forbedrede eksisterende programkode i Java med fokus på læsbarhed, stabilitet og svartider.
+* Deltog i kodegennemgange i udviklingsteamet og samarbejdede tæt med juridiske sagsbehandlere om afklaring af regelfordelinger.
+
+Resultat og overdragelse: De nye beregningsmoduler blev sat i produktion rettidigt ved lovens ikrafttræden med lav fejlrate og overdraget til styrelsens faste vedligeholdelsesteam.
+Teknologier: Java.
+
+### Kommunalt it-fællesskab
+Periode: 2009 til 2010
+Branche: Offentlig sektor
+Rolle: Udvikler
+
+Baggrund: Det kommunale samarbejde drev og videreudviklede fælles borgerrettede administrations- og sagsbehandlingssystemer for en række danske kommuner.
+
+Væsentligste udviklingsopgaver:
+* Programmerede løbende tilpasninger, skemaer og valideringsregler i fællesskabets eksisterende fagsystemer.
+* Fejlrettede indmeldte driftsproblemer og vedligeholdt produktionsprogrammer i tæt kontakt med kommunale superbrugere.
+* Udarbejdede teknisk driftsdokumentation og testbeskrivelser til støtte for nye frigivelser.
+
+Resultat og overdragelse: Leverede stabile opdateringer gennem flere kommunale driftsrunder og opbyggede et solidt praktisk fundament inden for offentlig systemudvikling.
+
+## Uddannelse og metodecertificeringer
+
+* Cand.scient. i datalogi, dansk universitet (afsluttet 2009)
+* TOGAF certificeret arkitekt
+* Certificeret i SAFe og agil leverance samt kendskab til Scrum og ITIL
+* Efteruddannelse i kvalitetsstyring og dokumentationskrav i medicinalindustrien
+
+## Sprog og sikkerhedsgodkendelse
+
+* Sprog: Dansk (modersmål, flydende i skrift og tale).
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

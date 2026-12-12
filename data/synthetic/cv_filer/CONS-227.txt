@@ -1,19 +1,168 @@
-Testkonsulent 227
-Testvej 227, 0000 Testby
-Telefon: +45 00 00 02 27
-E-mail: konsulent227@example.com
+# CV: Testkonsulent 227
 
-KARRIEREFORLØB I BANKSEKTOREN (2015 TIL 2026)
-Testkonsulent 227 har elleve års sammenhængende erfaring som projektleder i bankverdenen. Arbejdet har spændt fra mindre forretningsprojekter til flerårige programleverancer med budgetansvar, leverandørkoordinering og tæt kontakt til ledelse og compliance.
+**Senior it-projektleder og programleder i banksektoren**
 
-2015 til 2019: Projektleder for interne kundesystemer
-Var ansvarlig for tidsplaner, økonomi og interessentstyring i en række leverancer til filialnet og rådgivning. I perioden 2016 til 2019 ledte vedkommende blandt andet en udskiftning af komponenter baseret på Java (tre år i denne periode) og koordinerede testforløb sammen med forretningen.
+**Kontakt:** konsulent227@example.com | +45 00 00 02 27 | Testvej 227, 0000 Testby
+**Tilgængelighed:** Aktiv og tilgængelig for nye opgaver
+**Sprog:** Dansk (modersmål, flydende i skrift og tale)
+**Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
 
-2019 til 2022: Projektleder for betalings- og kreditløsninger
-Styrede udviklingsteams og eksterne samarbejdspartnere på tværs af flere projekter. Havde budget- og leveranceansvar for initiativer baseret på .NET (tre år her) samt yderligere to år med Java, og koordinerede datamigreringer og leverancer omkring MySQL i tre år fra 2019 til 2022.
+---
 
-2022 til 2026: Seniorprojektleder for digitale banktjenester
-Ledte i fire år (2022 til 2026) produkt- og projektleverancer på Flask med fokus på tidsplan, risikostyring og godkendelser. Styrede desuden opgraderinger af platforme på .NET (to år, samlet fem års ledelseserfaring) samt MySQL (to år, samlet fem års ledelseserfaring). Samlet set dækker porteføljen fem år med Java, fem år med .NET, fem år med MySQL og fire år med Flask.
+## Lederprofil og arbejdsform
 
-CERTIFICERINGER OG STAMDATA
-Testkonsulent 227 er certificeret i PRINCE2 og Scrum Master. Sprog: Dansk i skrift og tale. Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Testkonsulent 227 er en struktureret og resultatorienteret it-projektleder med 11 års uafbrudt erfaring fra bank- og finanssektoren. Gennem de seneste fem år har opgaverne i stigende grad omfattet ledelse af komplekse udviklings- og moderniseringsprojekter med tekniske leverancer baseret på Java, .NET, MySQL og Flask. De foregående seks år har givet en stærk forretningsmæssig ballast inden for regulatoriske programmer, organisatorisk implementering og driftsmodning i pengeinstitutter.
+
+Som projektleder skaber Testkonsulent 227 tydelige rammer, klare ansvarsfordelinger og en forudsigelig styringsrytme. Arbejdsformen bygger på tæt opfølgning på risici, afhængigheder, økonomi og bemanding kombineret med en direkte og tillidsfuld dialog med både styregrupper, produktejere, arkitekter og udviklingsteams. Problemer bliver løftet tidligt og præsenteret sammen med konkrete handlemuligheder, så beslutninger træffes i tide i stedet for under pres kort før idriftsættelse.
+
+## Nøgleområder inden for projektledelse
+
+- **Projekt- og programstyring:** 11 års erfaring som projektleder i banksektoren med ansvar for tidsplan, budget, leverancer, risikostyring og gevinstrealisering.
+- **Teknisk leveranceledelse:** Ledte tværfaglige teams og leverandører på løsninger bygget med MySQL (5 år), Java (5 år), .NET (5 år) og Flask (4 år).
+- **Interessenthåndtering og styregrupper:** Erfaren i ledelsesrapportering, forretningsforankring og koordinering mellem it, jura, risiko, compliance og drift.
+- **Metodekendskab:** Kombinerer klassisk styring efter PRINCE2 og ITIL med agil eksekvering efter Scrum og SAFe alt efter opgavens karakter.
+
+---
+
+## Projektoversigt
+
+| Periode | Kundetype (branche) | Rolle | Teknologiramme |
+|---|---|---|---|
+| Jan 2025 til dec 2026 | Større dansk detailbank (Bank) | Senior it-projektleder | Java, .NET, MySQL, Flask |
+| Jan 2023 til dec 2024 | Nordisk finanskoncern (Bank) | Program- og projektleder | Java, .NET, MySQL, Flask |
+| Jan 2022 til dec 2022 | Landsdækkende pengeinstitut (Bank) | It-projektleder | Java, .NET, MySQL |
+| Jan 2020 til dec 2021 | Bank- og realkreditkoncern (Bank) | Teknisk projektleder | Regulatorisk og forretningsnær leverance |
+| Jan 2018 til dec 2019 | Regionalt pengeinstitut (Bank) | Projektleder | Proces- og forandringsprojekt |
+| Jan 2016 til dec 2017 | Fælles it-servicecenter for pengeinstitutter (Bank) | It-projektleder | Drifts- og releaseforvaltning |
+
+---
+
+## Detaljeret projekthistorik
+
+### 1. Ny digital låne- og rådgivningsportal
+**Periode:** Januar 2025 til december 2026 (2 år)
+**Kunde:** Større dansk detailbank (Bank)
+**Rolle:** Senior it-projektleder
+
+**Baggrund:** Detailbanken igangsatte et strategisk initiativ for at samle ansøgning, kreditvurdering og dokumentunderskrift for privatlån i én fælles digital løsning, så sagsbehandlingstiden kunne nedbringes betydeligt.
+
+**Mine leverancer og ansvar:**
+- Ledte et tværfagligt leveranceprojekt med 18 medarbejdere fordelt på to agile teams, interne fagspecialister og en ekstern leverandør.
+- Havde budgetansvar på et tocifret millionbeløb, udarbejdede månedlige prognoser og rapporterede direkte til bankens direktionsforankrede styregruppe.
+- Styrede tidsplan, milepæle og afhængigheder på tværs af udviklingsspor baseret på Java og .NET samt tilhørende støttekomponenter i Flask og dataplatform i MySQL.
+- Koordinerede kravsprioritering mellem forretning, kreditafdeling, compliance og arkitekter for at sikre klar afgrænsning for hver leverancefase.
+- Var ansvarlig for planlægning af brugertest, pilotafprøvning i udvalgte filialer samt struktureret overdragelse til drift og support.
+- Håndterede projektets risikolog og gennemførte tidlige afværgehandlinger ved flaskehalse i testdata og eksterne godkendelser.
+
+**Effekt:** Løsningen gik i fuld produktion til planlagt dato inden for det godkendte budget, og den gennemsnitlige gennemløbstid for standardlånesager blev reduceret med over 40 procent.
+**Teknologiramme i projektet:** Java, .NET, MySQL, Flask
+
+---
+
+### 2. Modernisering af kreditgodkendelse og risikorapportering
+**Periode:** Januar 2023 til december 2024 (2 år)
+**Kunde:** Nordisk finanskoncern (Bank)
+**Rolle:** Program- og projektleder
+
+**Baggrund:** Finanskoncernen skulle udskifte flere ældre kredit- og rapporteringsværktøjer for at sikre højere datakvalitet, hurtigere kreditbeslutninger og bedre overholdelse af finansielle rapporteringskrav.
+
+**Mine leverancer og ansvar:**
+- Ledte programmet fra opstart og foranalyse til fuld udrulning på tværs af tre danske forretningsenheder.
+- Havde budgetansvar og ressourcestyring for både interne udviklere, eksterne konsulenter og forretningsrepræsentanter.
+- Styrede leverancer fra udviklingsteams, som byggede nye forretningsservices i Java og .NET, rapporteringsmoduler i Flask samt en fælles kredithistorik i MySQL.
+- Koordinerede løbende afklaringer med intern revision, risikostyring og it-sikkerhed for at sikre rettidig godkendelse før hver deludrulning.
+- Var ansvarlig for leverandørkontrakter, milepælsgodkendelser og opfølgning på aftalte kvalitetsmål.
+- Etablerede en fast styringsrytme efter SAFe og PRINCE2 med gennemsigtig fremdriftsrapportering til programledelsen.
+
+**Effekt:** Koncernen fik én samlet kredit- og rapporteringsløsning, lukkede tre forældede systemer og reducerede manuelle afstemningsopgaver i risikoafdelingen væsentligt.
+**Teknologiramme i projektet:** Java, .NET, MySQL, Flask
+
+---
+
+### 3. Sammenlægning af kundedatabaser og transaktionsservices efter opkøb
+**Periode:** Januar 2022 til december 2022 (1 år)
+**Kunde:** Landsdækkende pengeinstitut (Bank)
+**Rolle:** It-projektleder
+
+**Baggrund:** Efter overtagelsen af en lokal bank skulle kundedata, kontohistorik og udvalgte selvbetjeningsfunktioner samles på pengeinstituttets hovedplatform inden udgangen af året.
+
+**Mine leverancer og ansvar:**
+- Ledte det tekniske sammenlægningsprojekt og koordinerede samarbejdet mellem seks interne afdelinger og to eksterne driftspartnere.
+- Styrede udviklings- og datakonverteringsaktiviteter på løsninger baseret på Java, .NET og MySQL.
+- Var ansvarlig for den samlede konverteringsplan, herunder tre fulde generalprøver med datakvalitetskontrol og godkendelseskriterier.
+- Koordinerede kommunikation og beredskabsplan for selve konverteringsweekenden med tydelige beslutningspunkter og tilbagerulningsplan.
+- Havde budgetansvar for projektets it-leverancer og fulgte tæt op på eksterne timeforbrug og ændringsanmodninger.
+
+**Effekt:** Alle overtagne kundedata blev konverteret i første forsøg inden for det planlagte weekendvindue uden driftsafbrydelser ved bankens åbning mandag morgen.
+**Teknologiramme i projektet:** Java, .NET, MySQL
+
+---
+
+### 4. Regulatorisk program for hvidvaskkontrol og kundekendskab
+**Periode:** Januar 2020 til december 2021 (2 år)
+**Kunde:** Bank- og realkreditkoncern i Danmark (Bank)
+**Rolle:** Teknisk projektleder
+
+**Baggrund:** Skærpet lovgivning på hvidvaskområdet krævede nye forretningsgange, styrket dokumentation af kundekendskab og strammere opfølgning på tværs af både privat- og erhvervsområdet.
+
+**Mine leverancer og ansvar:**
+- Ledte projektsporet for forretningsprocesser, datakvalitetskrav og myndighedsdokumentation i tæt samarbejde med juridisk afdeling og compliance.
+- Styrede tidsplan, afhængigheder og milepæle mod faste lovgivningsmæssige skæringsdatoer.
+- Koordinerede kravindsamling, accepttest og uddannelse af over 400 medarbejdere i rådgivning og kundeservice.
+- Var ansvarlig for risikostyring, eskaleringer og månedlig statusrapportering til direktionen.
+- Havde budgetansvar for delprojektets konsulent- og uddannelsesomkostninger.
+
+**Effekt:** Alle lovpligtige krav blev implementeret før fristen, og efterfølgende intern revision godkendte både forretningsgange og dokumentationsniveau.
+
+---
+
+### 5. Digital kundemodtagelse og nyt sagsbehandlingsspor for erhvervsrådgivere
+**Periode:** Januar 2018 til december 2019 (2 år)
+**Kunde:** Regionalt pengeinstitut (Bank)
+**Rolle:** Projektleder
+
+**Baggrund:** Pengeinstituttet ønskede at forkorte tiden fra første kundemøde til oprettelse af nye erhvervskunder ved at samle indhentning af dokumentation og interne godkendelser i ét sammenhængende forløb.
+
+**Mine leverancer og ansvar:**
+- Ledte projektet fra indledende proceskortlægning til fuld ibrugtagning i samtlige erhvervsafdelinger.
+- Styrede arbejdsgrupper på tværs af erhvervsrådgivning, kredit, drift og it-support.
+- Koordinerede leverancer med en ekstern softwareleverandør og var ansvarlig for kontraktuel opfølgning på tidsplan og kvalitet.
+- Var ansvarlig for forandringsledelse, brugermanualer, superbrugeruddannelse og måling af vedtagelsesgrad efter idriftsættelse.
+- Havde budgetansvar og styrede løbende prioritering af ændringsønsker fra forretningen.
+
+**Effekt:** Gennemløbstiden for oprettelse af nye erhvervskunder faldt fra flere uger til få arbejdsdage, og medarbejdertilfredsheden med de interne arbejdsgange steg mærkbart.
+
+---
+
+### 6. Etablering af fælles drifts- og releaseproces
+**Periode:** Januar 2016 til december 2017 (2 år)
+**Kunde:** Fælles it-servicecenter for pengeinstitutter (Bank)
+**Rolle:** It-projektleder
+
+**Baggrund:** Hyppige systemopdateringer skabte ustabilitet og uklar ansvarsfordeling mellem udviklingsprojekter og den daglige it-drift hos servicecentrets tilsluttede pengeinstitutter.
+
+**Mine leverancer og ansvar:**
+- Ledte projektet for indførelse af en fælles ændrings- og releaseproces baseret på ITIL og PRINCE2.
+- Koordinerede afklaring af serviceaftaler, godkendelsesporte og overleveringskriterier mellem udviklingsafdelinger og driftsteams.
+- Styrede udrulningen af nye arbejdsgange i fire på hinanden følgende bølger med løbende opsamling af erfaringer.
+- Var ansvarlig for rapportering af nøgletal for fejlrate ved releases og gennemløbstid på ændringsanmodninger.
+
+**Effekt:** Antallet af fejlforårsagede tilbagerulninger efter produktionssætning blev mere end halveret inden for projektets andet år.
+
+---
+
+## Metodecertificeringer, uddannelse og praktiske oplysninger
+
+### Certificeringer
+- **PRINCE2 Practitioner** (Struktureret projekt- og styringsledelse)
+- **SAFe Release Train Engineer / Agilist** (Ledelse af større agile leverancer)
+- **Scrum Master** (Agil teamledelse og facilitering)
+- **ITIL Foundation** (Driftsforvaltning og ændringsstyring)
+
+### Uddannelse
+- **2010 til 2015:** Cand.merc. med fokus på organisation, projektledelse og forretningsudvikling, dansk universitet
+
+### Praktiske oplysninger
+- **Sprog:** Dansk (modersmål, flydende i skrift og tale)
+- **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
+- **Status:** Aktiv konsulent

@@ -1,16 +1,144 @@
-Testkonsulent 008
-Mail: konsulent008@example.com | Telefon: +45 00 00 00 08 | Adresse: Testvej 8, 0000 Testby
+TESTKONSULENT 008
+Senior sikkerhedsspecialist og sikkerhedsarkitekt inden for detailhandel
 
-Kort om konsulenten
-Testkonsulent 008 er cybersikkerhedsspecialist med ti års erfaring fra detailbranchen. Arbejdet handler om at tegne realistiske sikkerhedsløsninger, som både beskytter butikskæder, logistik og e-handel og samtidig fungerer i en travl hverdag.
+KONTAKTOPLYSNINGER
+Navn: Testkonsulent 008
+E-mail: konsulent008@example.com
+Telefon: +45 00 00 00 08
+Adresse: Testvej 8, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk (modersmål)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Ti år i detailbranchen
-Siden 2016 har Testkonsulent 008 haft ansvaret for teknisk sikkerhedsdesign hos større aktører i detailhandlen. Gennem alle ti år fastlagde konsulenten krav, kontroller og arkitekturrammer i tråd med NIS2, så beredskab, leverandørkrav og risikostyring hang sammen på tværs af organisationen. Over ni år, fra 2017 til 2026, designede konsulenten en sammenhængende Zero Trust-model for adgang mellem butikker, hovedkontor og lagre.
+PERSONLIG OG FAGLIG PROFIL
+Testkonsulent 008 er en erfaren sikkerhedsspecialist med 10 års sammenhængende erfaring fra detailhandlen, hvor arbejdet konsekvent har været koncentreret om at designe sammenhængende sikkerhedsarkitekturer og tekniske kontrolrammer. Gennem et årti har konsulenten hjulpet dagligvarekoncerner, byggemarkedskæder, boligkæder og specialvareforhandlere med at omsætte lovkrav og forretningsrisici til konkrete, gennemførbare sikkerhedsdesigns.
 
-Fra 2018 til 2026, i otte år, var konsulenten arkitekt for detailvirksomhedernes SIEM og tegnede løsningen for central logindsamling, hændelsesregler og samarbejde med driftsteamet. I de seneste seks år, siden 2020, designede og fastlagde konsulenten desuden virksomhedens IAM-arkitektur med tydelige rollemodeller og periodiske adgangsgennemgange. Arbejdet foregår i tæt samspil med forretningsledelse og it-drift med støtte i ITIL og Scrum.
+I samarbejdet med både ledelse, forretningsenheder og tekniske driftsteams er tilgangen rolig, systematisk og tydelig. Konsulenten oversætter komplekse sikkerhedskrav til et klart dansk fagsprog, så både indkøb, butiksdrift, økonomi og it-organisation kan træffe beslutninger på et oplyst grundlag. Styrken ligger i at stille skarpe spørgsmål tidligt i forløbet, afdække skjulte afhængigheder mellem butikker, lagre og hovedkontor og udarbejde designs, som driftsteams reelt kan overtage og vedligeholde uden flaskehalse.
 
-Overblik over erfaring
-* Rolle: Cybersikkerhedsspecialist i detailbranchen (10 år)
-* Teknologier: NIS2 (10 år), Zero Trust (9 år), SIEM (8 år), IAM (6 år)
-* Sprog: Dansk (flydende i skrift og tale)
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Testkonsulent 008 arbejder primært med arkitektur, kravspecifikation og design på tværs af NIS2, Zero Trust, SIEM og IAM og har gyldig sikkerhedsgodkendelse til opgaver med skærpede fortrolighedskrav.
+
+KERNEKOMPETENCER OG ERFARINGSOVERBLIK
+* Rolle: Sikkerhedsspecialist / sikkerhedsarkitekt (10 år, december 2016 til december 2026)
+* Branchefokus: Detailhandel (dagligvarer, byggemarkeder, elektronik, bolig, tekstil og specialvarer)
+* Arbejdsform: Sikkerhedsdesign, målarkitektur, kontrolmodeller, risikovurdering og teknisk kravspecifikation
+* NIS2: 10 år (2016 til 2026)
+* Zero Trust: 9 år (2017 til 2026)
+* SIEM: 8 år (2018 til 2026)
+* IAM: 6 år (2020 til 2026)
+
+KRONOLOGISK PROJEKTHISTORIK
+
+1. Landsdækkende dansk dagligvarekoncern (Detailhandel)
+Periode: April 2025 til december 2026
+Rolle: Lead sikkerhedsspecialist
+Forretningsmæssig baggrund:
+Koncernen driver flere hundrede fysiske butikker, centrale distributionscentre og en stor digital dagligvarehandel. Efter skærpede krav til forsyningssikkerhed og hændelsesrapportering havde direktionen behov for en samlet sikkerhedsarkitektur på tværs af hovedkontor, lagre og butiksdrift.
+Opgaver:
+* Designede den samlede målarkitektur for efterlevelse af NIS2 på tværs af centrale butikssystemer, lagerstyring og leverandørkoblinger.
+* Var arkitekt for en opdelt Zero Trust-model mellem butiksnetværk, distributionscentre og administrative miljøer, så et lokalt nedbrud ikke kunne sprede sig til koncernens kernefunktioner.
+* Tegnede løsningen for central logindsamling og hændelseskorrelation i SIEM med klare regler for prioritering, eskalering og myndighedsrapportering.
+* Fastlagde en ensartet IAM-designmodel med livscyklusregler for både fastansatte, sæsonmedarbejdere i butikker og eksterne leverandører.
+* Udarbejdede arkitekturbeslutninger og designpakker, som blev gennemgået og godkendt i koncernens arkitekturråd før implementering.
+* Sparrede løbende med de udførende driftsteams om fortolkning af designkrav og håndtering af tekniske undtagelser.
+Resultater:
+Koncernen fik en godkendt og gennemgående sikkerhedsarkitektur for alle fire hovedområder, reducerede antallet af uafklarede revisionspunkter markant og forkortede tiden fra registreret hændelse til kvalificeret vurdering i driften.
+Teknologier: NIS2, Zero Trust, SIEM, IAM
+
+2. Nordisk detailkæde for bolig og interiør (Detailhandel)
+Periode: November 2023 til marts 2025
+Rolle: Senior it-sikkerhedsspecialist
+Forretningsmæssig baggrund:
+Kæden havde oplevet kraftig vækst i antallet af butikker og udvidet samarbejdet med eksterne logistikpartnere. Det skabte behov for strammere styring af adgange og en mere moden overvågning af kritiske transaktionssystemer.
+Opgaver:
+* Designede en ny IAM-rollemodel for butikschefer, lagerpersonale, indkøbere og it-administratorer med adskillelse af kritiske rettigheder.
+* Var arkitekt for indførelsen af Zero Trust-principper for eksterne konsulenter og logistikpartnere, som tidligere havde haft brede netværksadgange.
+* Fastlagde logningskrav og alarmscenarier til kædens SIEM-opsætning med fokus på uautoriserede rettighedsændringer og afvigelser i kasse- og betalingssystemer.
+* Tegnede løsningen for dokumentation, risikostyring og ledelsesrapportering under NIS2, så sikkerhedsniveauet kunne følges månedligt af direktionen.
+* Gennemførte designworkshops med forretningsejere for at balancere sikkerhedskrav mod hurtig åbning af nye butikker i højsæsonen.
+Resultater:
+Designet gjorde det muligt at fjerne forældede fælleskonti i over hundrede butikker, skabte entydige alarmprocedurer og etablerede en fast metode til løbende vurdering af leverandørsikkerhed.
+Teknologier: NIS2, Zero Trust, SIEM, IAM
+
+3. Større dansk byggemarkedskæde (Detailhandel)
+Periode: Maj 2022 til oktober 2023
+Rolle: Sikkerhedsspecialist
+Forretningsmæssig baggrund:
+Byggemarkedskæden var i gang med at modernisere sin digitale kundeportal til erhvervskunder samtidig med en større konsolidering af bagvedliggende varestyringssystemer. Sikkerhedsarkitekturen skulle opdateres fra bunden, før de nye løsninger gik i drift.
+Opgaver:
+* Var arkitekt for sikkerhedsdesignet omkring kundeportal, prisberegning og lagerintegrationer med fokus på Zero Trust mellem interne og eksterne zoner.
+* Designede hændelsesmodeller og datakildekortlægning til SIEM, så kritiske fejl og angrebsforsøg kunne adskilles fra normal belastning under kampagner.
+* Fastlagde tekniske krav til IAM ved oprettelse, ændring og nedlæggelse af brugerkonti for både håndværkskunder og interne salgsmedarbejdere.
+* Tegnede løsningen for beredskabs- og genoprettelseskrav knyttet til NIS2 for kædens forretningskritiske systemer.
+* Udarbejdede detaljerede designdokumenter og tjeklister, som eksterne leverandører skulle efterleve ved overlevering til drift.
+Resultater:
+Moderniseringen blev sat i produktion uden sikkerhedsmæssige blokeringer, og kæden opnåede fuldt overblik over adgangsrettigheder og hændelseslogning på tværs af både erhvervs- og privatforretning.
+Teknologier: NIS2, Zero Trust, SIEM, IAM
+
+4. Dansk detailkoncern inden for forbrugerelektronik (Detailhandel)
+Periode: December 2020 til april 2022
+Rolle: It-sikkerhedsspecialist
+Forretningsmæssig baggrund:
+En høj andel af salget foregik gennem netbutik kombineret med afhentning i fysiske varehuse. Koncernen ønskede en mere ensartet adgangskontrol og bedre beskyttelse mod misbrug af privilegerede konti i spidsbelastningsperioder.
+Opgaver:
+* Designede koncernens første sammenhængende IAM-arkitektur med krav til stærk brugerverifikation og tidsbegrænsede rettigheder for driftspersonale.
+* Var arkitekt for segmenterings- og adgangsmodeller efter Zero Trust på tværs af netbutik, lagerterminaler og administrationsmiljøer.
+* Fastlagde struktur for overvågningsregler og opbevaring af sikkerhedslogs i SIEM, så hændelser kunne spores entydigt tilbage til handling og tidspunkt.
+* Tegnede løsningen for risikovurderinger og leverandørkrav efter NIS2-principper i tæt dialog med juridisk afdeling og it-ledelsen.
+* Evaluerede eksisterende systemdesigns og foreslog konkrete arkitekturjusteringer for at fjerne sårbare genveje mellem kontornetværk og produktionsmiljøer.
+Resultater:
+Testkonsulent 008 leverede en samlet IAM- og overvågningsarkitektur, som halverede behandlingstiden ved adgangsgennemgange og styrkede sporbarheden ved sikkerhedshændelser.
+Teknologier: NIS2, Zero Trust, SIEM, IAM
+
+5. Landsdækkende kæde af specialvarebutikker (Detailhandel)
+Periode: December 2018 til november 2020
+Rolle: Sikkerhedsspecialist
+Forretningsmæssig baggrund:
+Efter sammenlægning af to mindre butikskæder stod virksomheden med uensartede sikkerhedsopsætninger, manglende overblik over logdata og forskellige adgangsregler i butikkerne.
+Opgaver:
+* Designede en fælles SIEM-målarkitektur, der samlede sikkerhedshændelser fra begge tidligere kæders centrale systemer og butiksforbindelser.
+* Fastlagde en trinvis plan for overgang til Zero Trust, begyndende med beskyttelse af de mest kritiske økonomi- og lagersystemer.
+* Tegnede løsningen for fælles sikkerhedspolitikker, kontrolrammer og hændelseshåndtering forankret i NIS2.
+* Gennemførte gennemgange af netværks- og systemtegninger sammen med it-driften og dokumenterede arkitektoniske mangler med prioriterede tiltag.
+* Udarbejdede beslutningsoplæg til forretningsledelsen om risikoniveau og rækkefølge i udrulningen af nye sikkerhedstiltag.
+Resultater:
+De to sammenlagte kæder fik én fælles sikkerhedsarkitektur og et ensartet beslutningsgrundlag for sikkerhedsovervågning og beredskab.
+Teknologier: NIS2, Zero Trust, SIEM
+
+6. Dansk mode- og tekstildetailkæde (Detailhandel)
+Periode: December 2017 til november 2018
+Rolle: Sikkerhedsspecialist
+Forretningsmæssig baggrund:
+Kæden udvidede sit netværk af konceptbutikker og mobile salgsenheder og havde brug for et nyt designprincip for sikker kommunikation mellem butikker, hovedkontor og lager.
+Opgaver:
+* Var arkitekt for kædens første Zero Trust-referencearkitektur med fokus på verifikation af enheder og adskillelse af gæstenetværk fra forretningsnetværk.
+* Designede rammerne for kontinuerlig risikovurdering og beredskabsplanlægning inspireret af kravene i NIS2.
+* Fastlagde tekniske sikkerhedskrav til nye butiksåbninger, så sikkerhedsdesignet kunne genbruges som standardpakke.
+* Rådgav projektteams om arkitekturvalg ved udskiftning af kasse- og lagerudstyr i butikkerne.
+Resultater:
+Standardiseringen reducerede fejlkonfigurationer ved nye butiksåbninger og gav kæden et dokumenteret udgangspunkt for videre sikkerhedsarbejde.
+Teknologier: NIS2, Zero Trust
+
+7. Regional supermarkedskæde (Detailhandel)
+Periode: December 2016 til november 2017
+Rolle: Sikkerhedsspecialist
+Forretningsmæssig baggrund:
+Supermarkedskæden stod over for øgede krav fra både bestyrelse og eksterne samarbejdspartnere om systematisk dokumentation af it-sikkerhed, forsyningsberedskab og risikostyring.
+Opgaver:
+* Designede kædens grundlæggende struktur for risikostyring, klassificering af kritiske systemer og beredskabsdesign rettet mod NIS2.
+* Tegnede løsningen for klare ansvarslinjer ved alvorlige drifts- og sikkerhedshændelser mellem butiksledelse, hovedkontor og ekstern it-drift.
+* Fastlagde sikkerhedskrav til leverandørkontrakter og gennemførte arkitekturgennemgang af centrale varestyrings- og kassesystemer.
+* Udarbejdede overskuelige arkitekturdiagrammer og sikkerhedsmanualer til ledelsen og systemejere.
+Resultater:
+Kæden gik fra spredte ad hoc-procedurer til en samlet, reviderbar sikkerhedsstruktur for sine mest kritiske detailfunktioner.
+Teknologier: NIS2
+
+UDDANNELSE, CERTIFICERINGER OG KURSER
+* Cand.it. i informationssikkerhed og it-arkitektur, dansk universitet (2016)
+* Professionsbachelor i it og forretningsforståelse (2014)
+* TOGAF-certificering inden for forretnings- og løsningsarkitektur
+* ITIL-certificering inden for driftsprocesser og hændelseshåndtering
+* Kurser i trusselsmodellering, sikkerhedsarkitektur for kritiske forsyningskæder og ledelseskommunikation
+
+SPROG OG SIKKERHEDSGODKENDELSE
+* Sprog: Dansk (modersmål)
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

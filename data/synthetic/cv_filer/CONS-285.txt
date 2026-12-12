@@ -1,22 +1,113 @@
-Testkonsulent 285
-konsulent285@example.com
-+45 00 00 02 85
-Testvej 285, 0000 Testby
+CURRICULUM VITAE
 
-Projekterfaring fra detailbranchen
+Navn: Testkonsulent 285
+E-mail: konsulent285@example.com
+Telefon: +45 00 00 02 85
+Adresse: Testvej 285, 0000 Testby
+Rolle: Data Engineer (4 års erfaring)
+Branchefokus: Detailhandel
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Lager- og salgsanalyse for detailkæde (2024 til 2026)
-Som dataingeniør udviklede og vedligeholdt Testkonsulent 285 datamodeller i SQL til opgørelse af dagsomsætning og varebeholdning. Konsulenten byggede og fejlrettede desuden salgsrapporter i Power BI over de to år, så indkøbere og butikschefer fik et samlet overblik. Sideløbende med dette arbejde programmerede konsulenten gennem et år (2025 til 2026) hjælpescripts og datavalideringer i Python til kontrol af indkommende varedata.
+FAGLIG OG PERSONLIG PROFIL
 
-Databehandling af transaktionsstrømme i detailhandlen (2023 til 2026)
-Programmerede og optimerede daglige datakørsler i Spark over tre år. Arbejdet bestod i at kode datarensning, håndtere ændringer i kildesystemer og rette fejl i produktionskørsler i et agilt team med tæt opfølgning med forretningen.
+Testkonsulent 285 er en grundig og pragmatisk Data Engineer med 4 års samlet erfaring fra detailbranchen. Arbejdet tager udgangspunkt i tæt samarbejde med indkøbsafdelinger, lagerstyring, kategoriindkøbere og økonomiafdelinger, hvor driftsdata fra kassesystemer, varebeholdninger og kundeklubber omsættes til pålidelige datagrundlag og overskuelige rapporter.
 
-Introduktionsstilling som dataingeniør i handelsvirksomhed (2022 til 2023)
-Startede karrieren i detailsektoren med dataforberedelse, kvalitetstjek, test og dokumentation af leverancer til analyseafdelingen i samarbejde med mere erfarne udviklere.
+I hverdagen arbejder Testkonsulent 285 struktureret med selve kodningen og vedligeholdelsen af datastrømme og rapporteringsmodeller. En opgave betragtes først som løst, når data er afstemt mod kilderne, kørslerne er stabile i drift, og forretningen kan stole på tallene uden manuelle efterreguleringer. Kommunikationen med forretningsejere og kolleger i udviklingsteamet er direkte og jordnær, med fokus på at afklare definitioner af nøgletal tidligt i forløbet, så fejl og misforståelser ikke opstår sent i leverancen.
 
-Faglig profil og uddannelse
-Testkonsulent 285 har i alt fire års erfaring som dataingeniør fra 2022 til 2026, udelukkende i detailbranchen. Uddannet professionsbachelor i dataanalyse i 2022 og har gennemført kurser i agil leverance og Scrum.
+KOMPETENCEOVERSIGT
 
-Formelle oplysninger
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+- Rolle: Data Engineer / Dataingeniør (4 år inden for detail)
+- Spark: 3 års praktisk udviklingserfaring
+- SQL: 2 års praktisk udviklingserfaring
+- Power BI: 2 års praktisk udviklingserfaring
+- Python: 1 års praktisk udviklingserfaring
+- Arbejdsmetoder: Scrum og agil opgavestyring i tværfaglige datateams
+
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Januar 2026 til december 2026
+Kunde: Landsdækkende dagligvarekæde (detail)
+Rolle: Data Engineer
+
+Forretningsmæssig baggrund:
+Dagligvarekæden havde behov for hurtigere og mere ensartet opfølgning på daglig omsætning, svind og kampagneeffekt på tværs af flere hundrede fysiske butikker. De eksisterende udtræk var langsomme og krævede hyppig manuel rettelse fra controllere.
+
+Daglige opgaver og leverancer:
+- Skrev og vedligeholdt dataindhentnings- og rensningsscripts i Python til daglig behandling af bonlinjer, prisændringer og leverandørdata.
+- Udviklede automatiserede kvalitetstjek i Python, der fangede manglende butiksfiler og dubletter, før data blev stillet til rådighed for rapportering.
+- Programmerede nye datamodeller og interaktive ledelsesrapporter i Power BI til regionschefer og butikschefer.
+- Fejlrettede uoverensstemmelser mellem lagerbevægelser og økonomiske afstemningstal i tæt dialog med forretningsanalytikere.
+- Vedligeholdt eksisterende Power BI-rapporter ved ændringer i varehierarkier og sæsonkampagner.
+
+Resultater:
+Opdateringstiden for morgenrapporter til butiksdriften blev reduceret fra over tre timer til under 25 minutter, og antallet af manuelle efterberegninger i økonomiafdelingen faldt mærkbart.
+
+Teknologier: Python, Power BI
+
+Januar 2025 til december 2025
+Kunde: Nordisk bolig- og indretningskæde (detail)
+Rolle: Data Engineer
+
+Forretningsmæssig baggrund:
+Kæden samlede salgs- og lagerdata fra butikker i Danmark og nabolandene for at forbedre vareallokering mellem centrallager og lokale varehuse. De voksende datamængder gav ustabile natkørsler.
+
+Daglige opgaver og leverancer:
+- Udviklede og programmerede skalerbare transformationsjobs i Spark til samling af transaktionsdata, lagerbeholdninger og forsendelseslinjer.
+- Fejlrettede ydeevneproblemer i eksisterende Spark-kørsler ved at omskrive tunge sammenkoblinger og optimere partitionering af historiske tabeller.
+- Skrev datamodeller og måltal i Power BI til opfølgning på omsætningshastighed, udsolgte varer og dækningsbidrag pr. varegruppe.
+- Vedligeholdt løbende opsætning af opdateringsplaner i Power BI og dokumenterede beregningsregler for indkøbsteamet.
+- Deltog i daglige standups og kodegennemgange med teamets øvrige dataingeniører.
+
+Resultater:
+Natlige kørsler opnåede en stabilitet over 99 procent, og indkøbsafdelingen fik et fælles overblik over lagerbinding på tværs af alle markeder.
+
+Teknologier: Spark, Power BI
+
+Januar 2024 til december 2024
+Kunde: Dansk elektronik- og husholdningskæde (detail)
+Rolle: Data Engineer
+
+Forretningsmæssig baggrund:
+Virksomheden ønskede et samlet datagrundlag for garantihenvendelser, reklamationer og salg på tværs af fysiske butikker og netbutik for at nedbringe returudgifter.
+
+Daglige opgaver og leverancer:
+- Programmerede dataflows i Spark til indlæsning og standardisering af ordrelinjer, retursager og produktstammer.
+- Skrev og optimerede komplekse forespørgsler og visninger i SQL til afstemning af daglige salgstal og rabatkoder.
+- Vedligeholdt og udbyggede eksisterende SQL-procedurer til periodiske regnskabsafslutninger og momskontrol.
+- Fejlrettede databrud i Spark-jobs ved ændringer i kildesystemernes filformater og leverede faste testdata til verifikation.
+- Udviklede strukturerede fejllogs, så driftsvagten hurtigt kunne lokalisere afviste poster.
+
+Resultater:
+Kundeservice og indkøb kunne for første gang følge reklamationsrater på produktniveau uge for uge, hvilket gav et klart grundlag for leverandørforhandlinger.
+
+Teknologier: Spark, SQL
+
+Januar 2023 til december 2023
+Kunde: Specialiseret dansk detailkæde (detail)
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund:
+Detailkæden var i gang med at erstatte spredte lokale dataudtræk med et samlet datalager til analyse af kundeloyalitet, åbningstider og varesortiment.
+
+Daglige opgaver og leverancer:
+- Udviklede grundlæggende indlæsnings- og rensningsjobs i Spark til historiske salgsdata og medlemsregistreringer.
+- Skrev tabeller, sammenkoblinger og kontrolforespørgsler i SQL til validering af produktpriser og butikskoder.
+- Fejlrettede indlæsningsfejl og manglende nøgler i samarbejde med kildesystemernes administratorer.
+- Vedligeholdt teknisk dokumentation for tabelstrukturer, kørselsrækkefølge og datakvalitetsregler i SQL.
+
+Resultater:
+Kæden fik samlet fem års historiske transaktioner i en ensartet datastruktur, som dannede fundament for løbende sortimentsstyring.
+
+Teknologier: Spark, SQL
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+- Professionsbachelor i softwareudvikling, dansk professionshøjskole (2019 til 2022)
+- Certificering: Professional Scrum Developer (Scrum) (2024)
+- Kursus: Praktisk datamodellering og kvalitetssikring i detailhandlen (2023)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, flydende i skrift og tale
+- Engelsk: Flydende i skrift og tale, vant til teknisk dokumentation og samarbejde i nordiske teams
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

@@ -1,17 +1,166 @@
-Testkonsulent 058
-Mail: konsulent058@example.com
-Telefon: +45 00 00 00 58
-Adresse: Testvej 58, 0000 Testby
+# Testkonsulent 058
+**Senior it-projektleder | Banksektoren (12 år) og detailhandel (3 år)**
 
-Nøglekompetencer som projektleder
-* 12 års erfaring som projektleder i banksektoren (2014 til 2026)
-* 3 års erfaring som projektleder i detailhandlen (2011 til 2014)
-* Certificeret i PRINCE2 og Scrum samt erfaring med SAFe og ITIL
-* Dansk og engelsk på forretningsniveau
-* Gyldig sikkerhedsgodkendelse
+* **E-mail:** konsulent058@example.com
+* **Telefon:** +45 00 00 00 58
+* **Adresse:** Testvej 58, 0000 Testby
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i tale og skrift)
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-Banksektoren (2014 til 2026)
-Testkonsulent 058 har i tolv år ledet IT-projekter i danske banker med ansvar for tidsplaner, økonomi, risikostyring og leverandørkoordinering. I fem år (2021 til 2026) styrede vedkommende udrulnings- og brugerfladeprojekter omkring Fiori, herunder forretningsafklaring og testledelse på tværs af rådgiverenheder. Fra 2018 til 2021 ledte vedkommende gennem tre år projektleverancer med tilpasninger i ABAP, hvor fokus var på bemanding, scope og milepælsopfølgning. Derudover var Testkonsulent 058 i to år (2016 til 2018) ansvarlig for projektstyringen i et drifts- og opgraderingsforløb omkring SAP Basis. I alle opgaver har rollen været styring og koordinering, ikke teknisk udvikling.
+---
 
-Detailhandlen (2011 til 2014)
-Forud for banksektoren arbejdede vedkommende tre år som projektleder i detailbranchen. Her koordinerede og styrede Testkonsulent 058 i to år (2012 til 2014) leveranceprojekter omkring nye analyse- og planlægningsværktøjer baseret på Python, med ansvar for budget, interessenter og udrulning til butiksledelsen.
+## Ledelsesprofil
+
+Med 15 års samlet erfaring som it-projektleder og programleder har jeg opbygget en solid værktøjskasse til at styre forretningskritiske forandrings- og implementeringsprojekter sikkert i mål. Tolv af årene har jeg tilbragt i bank- og finanssektoren, hvor høje myndighedskrav, streng risikostyring og komplekse systemlandskaber er hverdag. De seneste tre år har jeg overført den samme disciplin til detailbranchen, hvor højt tempo, korte sæsonvinduer og tæt kobling mellem butik, indkøb og it stiller skarpe krav til prioritering.
+
+Som projektleder skaber jeg fremdrift gennem tydelige roller, realistiske tidsplaner og tidlig eskalering af risici, før de vokser sig store. Jeg trives i krydsfeltet mellem direktion, styregrupper, forretningsenheder og tekniske leveranceteams. Mine styrker viser sig særligt i pressede forløb med mange leverandører og stramme deadlines, hvor jeg holder fokus på forretningsværdi, aftalt scope og klar kommunikation. Interessenter og kolleger kender Testkonsulent 058 for en rolig, beslutningsdygtig og transparent ledelsesstil, hvor både budget og kvalitet følges tæt fra opstart til driftsoverdragelse.
+
+---
+
+## Overblik over erfaring og ledelsesområder
+
+* **Projektledelse i banksektoren (12 år, slutningen af 2011 til slutningen af 2023):** Ledelse af moderniserings-, regulerings-, opgraderings- og driftsprojekter med styring af leverancer inden for Fiori (5 år), ABAP (3 år) og SAP Basis (2 år).
+* **Projektledelse i detailhandlen (3 år, slutningen af 2023 til december 2026):** Ledelse af tværgående automatiserings-, vareflow- og procesprojekter, herunder to års ledelse af leveranceteams og forløb baseret på Python.
+* **Kerneroller i leverancen:** Projektleder, senior projektleder, teknisk projektleder og programleder med fuldt ansvar for budget, leverandørstyring, styregrupperapportering, forandringsledelse og overdragelse til drift.
+* **Metoder og governance:** PRINCE2, SAFe, Scrum, ITIL, gevinstrealisering, risikostyring og kontrakt- og leverandørstyring.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Senior projektleder, landsdækkende dansk detailkoncern (detailhandel)
+**Periode:** Slutningen af 2024 til december 2026 (2 år)
+
+**Forretningsmål:** Koncernen ønskede at reducere madspild, nedbringe lagerbinding og forbedre varetilgængeligheden i over 180 butikker gennem automatiserede prognose- og genbestillingsværktøjer.
+
+**Ledelsesansvar og leverancer:**
+* Ledte et tværgående program med 16 deltagere fordelt på indkøb, forsyningskæde, butiksdrift og et dedikeret udviklingsteam.
+* Havde fuldt budgetansvar på et tocifret millionbeløb og rapporterede månedligt om fremdrift, risici og gevinster til koncernens direktionsstyregruppe.
+* Styrede kravprioritering, leveranceplaner og milepæle for koncernens nye prognose- og automatiseringsløsninger bygget i Python.
+* Koordinerede pilotforløb i udvalgte varegrupper og sikrede tæt feedback fra kategorichefer og butikschefer, før løsningen blev rullet ud til hele kæden.
+* Var ansvarlig for leverandørkoordinering, godkendelse af accepttest samt planlægning af træning og overgang til intern driftsorganisation.
+* Indførte en fast ugentlig risikogennemgang, som afværgede forsinkelser op til koncernens to største højsæsoner.
+
+**Effekt og teknologisk ramme:** Programmet blev leveret inden for godkendt budget og tidsplan og skabte mærkbart lavere spildprocenter i de første ni måneder efter fuld udrulning. Teknologisk ramme for leverancen: Python.
+
+---
+
+### Projektleder, nordisk non-food detailkæde (detailhandel)
+**Periode:** Slutningen af 2023 til slutningen af 2024 (1 år)
+
+**Forretningsmål:** Detailkæden skulle samle og ensarte sortimentsstyring, kampagneplanlægning og prisændringer på tværs af to lande for at fjerne manuelle fejl i butikkerne.
+
+**Ledelsesansvar og leverancer:**
+* Var ansvarlig for projektets tidsplan, ressourcestyring og løbende økonomiopfølgning fra opstart til afslutning.
+* Ledte arbejdsgrupper med repræsentanter fra indkøb, marketing, butiksdrift og it for at fastlægge en fælles fremtidig driftsmodel.
+* Koordinerede samarbejdet med eksterne rådgivere og styrede godkendelsesforløb for nye arbejdsgange og datastandarder.
+* Sikrede struktureret forandringsledelse og udrulning af undervisningsmateriale til både hovedkontor og butikspersonale.
+* Stod i spidsen for foranalysen og forretningsgrundlaget for kædens efterfølgende automatiseringsinitiativer.
+
+**Effekt og teknologisk ramme:** Gennemløbstiden fra kampagnebeslutning til klarmelding i butikkerne blev forkortet betydeligt, og antallet af manuelle prisfejl faldt fra første måned efter idriftsættelse.
+
+---
+
+### Program- og projektleder, større dansk detailbank (banksektoren)
+**Periode:** 2021 til slutningen af 2023 (knap 3 år)
+
+**Forretningsmål:** Banken ønskede at modernisere rådgiveres og kreditmedarbejderes daglige arbejdsflader for at nedbringe sagsbehandlingstiden og skabe en mere sammenhængende brugeroplevelse på tværs af erhvervs- og privatsegmentet.
+
+**Ledelsesansvar og leverancer:**
+* Ledte et flerårigt moderniseringsprogram med tre parallelle leveranceteams og fuldt budget- og fremdriftsansvar.
+* Styrede design-, udviklings- og udrulningsforløb for en ny generation af interne rådgiverapplikationer baseret på Fiori.
+* Koordinerede brugerinvolvering, pilotafprøvning og brugeraccepttest med repræsentanter fra bankens filialnet og rådgivningscentre.
+* Var ansvarlig for efterlevelse af bankens interne styringsmodel, dokumentation til intern revision og koordinering med complianceafdelingen.
+* Ledte månedlige styregruppemøder med forretningsdirektører og sikrede klare prioriteringer, når nye myndighedskrav påvirkede køreplanen.
+* Stod for overdragelse af applikationsporteføljen til bankens faste forvaltnings- og supportteams.
+
+**Effekt og teknologisk ramme:** Mere end 1.200 rådgivere tog de nye flader i brug i fire planlagte udrulningsbølger med høj brugertilfredshed og kortere gennemløbstid på standardsager. Teknologisk ramme for leverancen: Fiori.
+
+---
+
+### Senior projektleder, nordisk finanskoncern (banksektoren)
+**Periode:** Slutningen af 2018 til begyndelsen af 2021 (lidt over 2 år)
+
+**Forretningsmål:** Finanskoncernen skulle indføre nye digitale godkendelses- og selvbetjeningsforløb for interne økonomi- og finansfunktioner på tværs af tre nordiske markeder.
+
+**Ledelsesansvar og leverancer:**
+* Styrede det samlede leveranceforløb mellem interne udviklere, eksterne konsulenter og koncernens procesejere i Danmark, Sverige og Norge.
+* Ledte koordineringen mellem nye brugerflader i Fiori og den nødvendige videreudvikling af tilhørende forretningslogik i ABAP (ABAP-sporet blev afsluttet i begyndelsen af 2020, hvorefter fokus var på yderligere Fiori-udrulning).
+* Havde budgetansvar for projektet, godkendte leverandørleverancer og håndterede kontraktændringer gennem hele forløbet.
+* Planlagde og ledte en etapevis go-live i tre lande med dedikeret hypercare og daglig fejltriagering i de første uger efter opstart.
+* Sikrede fælles teststrategi, sporbarhed i fejlretning og formel ledelsesgodkendelse før hvert idriftsættelsestrin.
+
+**Effekt og teknologisk ramme:** Koncernen fik én fælles nordisk arbejdsgang med ensartet intern kontrol og færre manuelle godkendelsestrin. I den afsluttende projektreview fremhævede styregruppen, at Testkonsulent 058 holdt tre nationale organisationer samlet om samme tidsplan trods stramme frister. Teknologisk ramme for leverancen: Fiori og ABAP.
+
+---
+
+### Projektleder, regional dansk sparekasse og bankkoncern (banksektoren)
+**Periode:** 2017 til slutningen af 2018 (knap 2 år)
+
+**Forretningsmål:** Nye regulatoriske rapporterings- og gennemsigtighedskrav gjorde det nødvendigt at udvide bankens centrale gebyr-, kunde- og kontrolfunktioner inden en ufravigelig myndighedsfrist.
+
+**Ledelsesansvar og leverancer:**
+* Var ansvarlig for planlægning, scope-afgrænsning, risikostyring og ugentlig statusrapportering til bankens projektkontor og ledelse.
+* Ledte et leveranceteam af forretningsanalytikere, testere og specialister, som gennemførte de nødvendige tilpasninger og udvidelser i ABAP.
+* Koordinerede samarbejdet med juridisk afdeling og risikostyring for at sikre entydig fortolkning af myndighedskravene.
+* Styrede testfasen med flere planlagte testcyklusser og sikrede fuld dokumentation til ekstern revision.
+* Planlagde produktionssætning og beredskab i tæt samarbejde med bankens driftsorganisation.
+
+**Effekt og teknologisk ramme:** Alle lovkrav blev opfyldt inden fristen uden revisionsbemærkninger, og løsningen blev efterfølgende overdraget gnidningsfrit til fast drift. Teknologisk ramme for leverancen: ABAP.
+
+---
+
+### Teknisk projektleder, dansk realkredit- og bankinstitution (banksektoren)
+**Periode:** 2015 til 2017 (2 år)
+
+**Forretningsmål:** Institutionen skulle gennemføre en større teknisk platformopgradering, konsolidere driftsmiljøer og styrke sit nødberedskab på tværs af kernefunktioner.
+
+**Ledelsesansvar og leverancer:**
+* Ledte et toårigt stabilitets- og opgraderingsprojekt centreret om den tekniske drift og arkitekturramme i SAP Basis.
+* Styrede planlægningen af vedligeholdelsesvinduer, tekniske prøveopgraderinger og gennemførelse af årlige nødplanstest.
+* Koordinerede leverandøraftaler, eskaleringer og samarbejde mellem intern it-drift og eksterne driftsleverandører.
+* Havde ansvar for projektets økonomi, risikolog og afstemning med bankens ændringsråd før hver teknisk ændring i produktion.
+* Sikrede struktureret overdragelse af opdaterede driftsmanualer, ansvarsfordeling og overvågningsrutiner til driftsafdelingen.
+
+**Effekt og teknologisk ramme:** Opgraderingen blev gennemført inden for de aftalte weekendvinduer uden uplanlagt nedetid for kunderne, og driftens genopretningstid ved beredskabstest blev reduceret mærkbart. Teknologisk ramme for leverancen: SAP Basis.
+
+---
+
+### Projektleder, mellemstor dansk erhvervsbank (banksektoren)
+**Periode:** 2013 til 2015 (2 år)
+
+**Forretningsmål:** Banken ønskede at harmonisere sine kredit- og bevillingsprocesser efter en fusion mellem to regionale enheder.
+
+**Ledelsesansvar og leverancer:**
+* Ledte projektet for sammenlægning af arbejdsgange, dokumentationskrav og interne kontrolpunkter på tværs af erhvervscentre.
+* Koordinerede forandringsledelse, interessentmøder og undervisning for rådgivere og kreditchefer.
+* Styrede tidsplan, afhængigheder og afrapportering til bankens direktion.
+* Var ansvarlig for implementering af nye opfølgningsmålinger, så ledelsen løbende kunne følge gennemløbstider og datakvalitet.
+
+**Effekt og teknologisk ramme:** Banken opnåede én samlet kreditproces med ensartet risikovurdering og højere kvalitet i dokumentationsgrundlaget.
+
+---
+
+### Projektleder, dansk investerings- og forvaltningsbank (banksektoren)
+**Periode:** Slutningen af 2011 til 2013 (2 år)
+
+**Forretningsmål:** Bankens it-afdeling havde vokseværk og manglede en fælles projektstyringsmodel til at styre prioritering, test og idriftsættelse på tværs af mindre forretningsprojekter.
+
+**Ledelsesansvar og leverancer:**
+* Var ansvarlig for opbygning og udrulning af en ensartet projektmodel med klare faseovergange og beslutningspunkter.
+* Ledte den månedlige porteføljeopfølgning på tværs af 10 til 15 samtidige forretningsinitiativer.
+* Koordinerede teststyring og afklaring af leveranceafhængigheder mellem forretning og interne teams.
+* Introducerede faste risikovurderinger og overdragelsestjeklister ved afslutning af hvert projekt.
+
+**Effekt og teknologisk ramme:** Ledelsen fik et samlet overblik over ressourcer og fremdrift, og andelen af projekter leveret til aftalt tid steg tydeligt over toårsperioden.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+* **Cand.merc. i projektledelse og forretningsudvikling**, dansk handelshøjskole (2011)
+* **PRINCE2 Practitioner**, certificeret projektleder (senest opdateret 2022)
+* **SAFe Program Consultant (SPC) / SAFe Agilist**, certificeret (2021)
+* **Certified ScrumMaster (CSM)**, agil leverance og teamledelse (2019)
+* **ITIL 4 Foundation**, it-servicestyring og driftsoverdragelse (2016)
+* **Efteruddannelse i forhandlingsteknik, leverandørstyring og forandringsledelse** (2018 og 2024)

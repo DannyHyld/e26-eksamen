@@ -1,16 +1,189 @@
-Testkonsulent 247
-konsulent247@example.com
-+45 00 00 02 47
-Testvej 247, 0000 Testby
+TESTKONSULENT 247
+Senior IT-projektleder i banksektoren
 
-Ledelsesprofil
-Testkonsulent 247 er IT-projektleder med ti års erfaring i banksektoren fra 2016 til 2026. Konsulenten har speciale i at lede forretningskritiske moderniseringsprojekter med mange afhængigheder, stramme myndighedsfrister og tydeligt budgetansvar. Gennem hele karrieren har fokus været på styring, risikohåndtering, leverandørkontrakter og rapportering til styregrupper.
+KONTAKTOPLYSNINGER OG NØGLEFAKTA
+Navn: Testkonsulent 247
+E-mail: konsulent247@example.com
+Telefon: +45 00 00 02 47
+Adresse: Testvej 247, 0000 Testby
+Status: Aktiv konsulent
+Erfaring: 10 år som projektleder i banksektoren (2017 til december 2026)
+Sprog: Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Styrede programmer og tekniske domæner i bankbranchen
-* Kernebank og forretningslogik (2021 til 2026, fem år): Ledte større forandringsprojekter med omfattende ændringer i COBOL. Havde ansvar for tidsplan, ressourceallokering, testkoordinering og løbende afstemning med bankens forretningsområder.
-* Transaktionsafvikling (2021 til 2026, fem år): Var ansvarlig for leveranceplanlægning og fremdriftsstyring på projekter omkring CICS, herunder koordinering af produktionssætninger i weekender og beredskabsplaner.
-* Datamigrering og opgradering (2024 til 2026, to år): Styrede et tværgående projektforløb rettet mod omlægning og oprydning i DB2. Koordinerede afhængigheder mellem driftsorganisation, forretning og eksterne konsulenter.
-* Batchafvikling (2024 til 2026, to år): Ledte planlægningen og gennemsigtigheden omkring produktionskørsler og omlægning af jobkæder i JCL i samarbejde med driftschefer.
+1. LEDELSESPROFIL
 
-Metoder, sprog og godkendelse
-Testkonsulent 247 er certificeret i PRINCE2, ITIL og SAFe og har gennemført flere interne lederkurser i konflikthåndtering og forretningsstyring. Sprog: Dansk og engelsk på højt niveau i både skrift og tale. Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Erfaren og driftsvant projektleder med 10 års uafbrudt erfaring fra den danske og nordiske banksektor. Kernen i profilen er styring af forretningskritiske projekter i bankernes kerneforretning, hvor nedetid ikke er en mulighed, og hvor myndighedsfrister, revisionskrav og tekniske afhængigheder skal balanceres stramt.
+
+Testkonsulent 247 arbejder tæt sammen med både forretningsdirektører, produktejere, driftsansvarlige og dybt specialiserede kernebankudviklere. Styrken ligger i at skabe et fælles sprog mellem forretning og teknik, så komplekse afhængigheder i transaktionssystemer, databaser og natkørsler bliver tydelige i beslutningsgrundlaget. Ledelsesstilen er rolig, faktabaseret og vedholdende. Når et projekt rammer modstand eller skiftende krav fra tilsynsmyndigheder, holder Testkonsulent 247 overblikket, strammer op på scope og risici og sikrer, at alle parter træffer oplyste valg i rette tid.
+
+2. KOMPETENCER OG STYRINGSERFARING
+
+Roller og branchefokus:
+- IT-projektleder, teknisk projektleder og programleder i banksektoren: 10 år
+
+Teknologisk ledelseserfaring:
+- COBOL: 5 år (bank)
+- CICS: 5 år (bank)
+- DB2: 2 år (bank)
+- JCL: 2 år (bank)
+
+Ledelsesdiscipliner:
+- Projekt- og programledelse, styregrupperapportering, budget- og økonomistyring
+- Leverandør- og kontraktstyring, risikostyring og revisionsparathed
+- Release- og implementeringsplanlægning for forretningskritiske banksystemer
+- Tværgående koordinering mellem udvikling, drift, test og forretningsenheder
+
+3. KRONOLOGISK OPDRAGSOVERSIGT
+
+Opdrag 3.1: Større dansk detailbank (Bank)
+Periode: Januar 2025 til december 2026
+Rolle: Senior IT-projektleder
+
+Opgavens formål:
+Detailbanken gennemførte en omfattende modernisering af sine kernebankmoduler for konto- og betalingsafvikling for at kunne håndtere skærpede krav til realtidsafvikling og revisionsspor uden at kompromittere driftssikkerheden.
+
+Ledelse i hverdagen:
+- Ledte et leveranceprogram med 24 interne specialister og eksterne konsulenter fordelt på tre udviklings- og testteams.
+- Var ansvarlig for den samlede tidsplan, afhængighedsstyring og kvalitetssikring af ændringer i bankens centrale COBOL-programmer og CICS-transaktioner.
+- Havde budgetansvar for en årlig ramme på 22 mio. kr. med månedlig prognoseopfølgning over for bankens direktion.
+- Styrede planlægningen af fire weekendidriftsættelser med detaljerede køreplaner, tilbagerulningsprocedurer og beredskabsbemanding.
+- Koordinerede løbende afklaringer mellem forretningsansvarlige, juridisk afdeling, intern revision og driftsledelsen.
+- Sikrede struktureret risikostyring og tidlig eskalering af flaskehalse i bankens testmiljøer.
+
+Opnåede resultater:
+Alle fire hovedleverancer blev sat i produktion til aftalt tid og inden for budget. Banken overholdt samtlige eksterne myndighedsfrister og oplevede nul forretningskritiske fejl i de nye CICS-transaktionsforløb efter idriftsættelse.
+
+Anvendte teknologier: COBOL, CICS
+
+Opdrag 3.2: Nordisk erhvervs- og investeringsbank (Bank)
+Periode: Januar 2024 til december 2024
+Rolle: Teknisk projektleder
+
+Opgavens formål:
+Erhvervsbanken skulle ombygge sit kredit- og engagementssystem for erhvervskunder for at give hurtigere risikorapportering på tværs af nordiske markeder.
+
+Ledelse i hverdagen:
+- Ledte det tekniske leverancespor omfattende tilpasninger i forretningslogik i COBOL samt ændringer i underliggende datastrukturer i DB2.
+- Styrede samarbejdet mellem bankens interne kernebankteam i Danmark og engelsktalende forretningsanalytikere på nordisk niveau.
+- Var ansvarlig for tværgående testplanlægning, herunder volumen- og afstemningstests af dataudtræk fra DB2.
+- Koordinerede ugentlige fremdriftsmøder, fejlprioritering og godkendelse af ændringsanmodninger med bankens produktejere.
+- Havde budgetansvar for de eksterne konsulentressourcer i delprojektet og leverede månedlig afrapportering til programstyregruppen.
+
+Opnåede resultater:
+Projektet blev gennemført tre uger før den lovbestemte frist. Den månedlige kreditrapportering blev afkortet fra fire arbejdsdage til én arbejdsdag, og samtlige afstemningskontroller bestod ekstern revision.
+
+Anvendte teknologier: COBOL, DB2
+
+Opdrag 3.3: Dansk realkredit- og bankkoncern (Bank)
+Periode: Januar 2023 til december 2023
+Rolle: Projektleder for kernebankdata
+
+Opgavens formål:
+Koncernen stod over for nye datakvalitetskrav til indberetning af udlån og sikkerheder og skulle gennemføre en målrettet oprydning og tilpasning af centrale beregnings- og databasemoduler.
+
+Ledelse i hverdagen:
+- Ledte projektteamet bestående af otte specialister på tværs af forretningsanalyse, udvikling og test.
+- Var ansvarlig for leveranceplan og styring af ændringer i eksisterende COBOL-beregningsmoduler og relaterede tabeller i DB2.
+- Koordinerede datamigrering, prøvekørsler og forretningsmæssige godkendelser med økonomiafdelingen og koncernens risikofunktion.
+- Styrede afhængigheder til koncernens øvrige kvartalsvise releasemilepæle, så løsningen ikke kolliderede med rentetilpasningsperioder.
+- Havde budgetansvar og rapporterede fast på både økonomi, risici og datakvalitetsmål til styregruppen.
+
+Opnåede resultater:
+Fejlprocenten i koncernens myndighedsindberetninger blev reduceret med 85 procent ved første ordinære indberetning efter idriftsættelse, og hele projektet landede 6 procent under budget.
+
+Anvendte teknologier: COBOL, DB2
+
+Opdrag 3.4: Regional sparekasse og bankfællesskab (Bank)
+Periode: Januar 2022 til december 2022
+Rolle: IT-projektleder
+
+Opgavens formål:
+Et fællesskab af regionale pengeinstitutter ønskede at samle kundevendte rådgiverfunktioner og skabe hurtigere svartider på konto- og låneforespørgsler i filialnettet.
+
+Ledelse i hverdagen:
+- Ledte projektet fra opstart og løsningsafklaring til endelig ibrugtagning på tværs af pengeinstitutternes drifts- og udviklingsenheder.
+- Styrede prioritering og gennemførelse af ydelsesforbedringer i centrale COBOL-programmer og CICS-transaktioner.
+- Koordinerede brugertests med udvalgte rådgivere fra seks filialer for at sikre, at de ændrede arbejdsgange gav mærkbar værdi.
+- Var ansvarlig for håndtering af fejlister, leverandøropfølgning og udarbejdelse af idriftsættelsesplaner.
+- Rapporterede løbende til en fælles styregruppe med repræsentanter fra flere banker.
+
+Opnåede resultater:
+Gennemsnitlig svartid på rådgivernes hyppigste forespørgsler faldt med 30 procent, og løsningen blev udrullet i samtlige tilknyttede filialer uden uplanlagt nedetid.
+
+Anvendte teknologier: COBOL, CICS
+
+Opdrag 3.5: Nordisk betalings- og bankkoncern (Bank)
+Periode: Januar 2020 til december 2021
+Rolle: Projektleder for transaktionssystemer
+
+Opgavens formål:
+Koncernen gennemførte et toårigt stabiliserings- og kapacitetsprogram på sin betalings- og kortplatform for at modstå kraftig vækst i antallet af daglige transaktioner.
+
+Ledelse i hverdagen:
+- Ledte flere delprojekter med fokus på kapacitetsudvidelse, fejlrobusthed og opdeling af belastningen i CICS-miljøerne.
+- Havde budgetansvar på tværs af to regnskabsår og styrede ressourcer fra både interne hold og nordiske samarbejdspartnere.
+- Var ansvarlig for planlægning af belastningstests og beredskabsøvelser op til årets største handelsdage.
+- Koordinerede tæt samarbejde mellem driftsafdeling, forretningsansvarlige for betalingsområdet og eksterne leverandører.
+- Styrede månedlig leveranceopfølgning, hændelsesevalueringer og handlingsplaner efter mindre driftsforstyrrelser.
+
+Opnåede resultater:
+Platformens gennemløbskapacitet blev øget med 55 procent, og antallet af driftsforstyrrelser i spidsbelastningsperioder faldt fra syv hændelser året før til nul i 2021.
+
+Anvendte teknologier: CICS
+
+Opdrag 3.6: Dansk datacentral for pengeinstitutter (Bank)
+Periode: Januar 2018 til december 2019
+Rolle: Projektleder for batch- og driftsoptimering
+
+Opgavens formål:
+Datacentralen oplevede stigende pres på nattens afviklingsvinduer for medlemsbankernes bogføring, renteberegning og kontoudskrifter og igangsatte et toårigt optimeringsprogram.
+
+Ledelse i hverdagen:
+- Ledte et tværgående optimeringsteam bestående af driftsplanlæggere, specialister og testkoordinatorer.
+- Styrede kortlægning, omlægning og rækkefølgeoptimering af kritiske natkørsler og afhængigheder i JCL.
+- Koordinerede prøveafviklinger og godkendelser med repræsentanter fra medlemsbankerne før ændringer blev sat i drift.
+- Var ansvarlig for risikostyring, afvigelseshåndtering og løbende kommunikation til kundebankernes driftsansvarlige.
+- Havde budgetansvar for projektet og sikrede stram styring af eksterne specialister.
+
+Opnåede resultater:
+Det samlede natlige afviklingsvindue blev reduceret med 95 minutter i gennemsnit, hvilket gav medlemsbankerne øget driftsmargin og færre forsinkede morgendata.
+
+Anvendte teknologier: JCL
+
+Opdrag 3.7: Mellemstor dansk lokalbank (Bank)
+Periode: Januar 2017 til december 2017
+Rolle: Projektleder
+
+Opgavens formål:
+Lokalbanken skulle gennemføre et struktureret skifte af drifts- og forvaltningsprocedurer i forbindelse med udskiftning af ekstern samarbejdspartner på udvalgte administrative bankprocesser.
+
+Ledelse i hverdagen:
+- Ledte overgangsprojektet fra kontraktindgåelse til afsluttet driftsmodning i tæt samarbejde med bankens direktion.
+- Styrede tidsplan, dokumentationskrav og overdragelsesmøder mellem afgivende og modtagende leverandør.
+- Koordinerede brugeraccepttests og uddannelse af bankens administrative nøglemedarbejdere.
+- Var ansvarlig for projektets risikolog, budgetopfølgning og endelig overdragelsesgodkendelse.
+
+Opnåede resultater:
+Leverandørskiftet blev gennemført til tiden uden tab af data og uden mærkbare gener for bankens kunder eller filialmedarbejdere.
+
+Anvendte teknologier: Generel projekt- og leverandørstyring i banksektoren
+
+4. UDDANNELSE OG METODECERTIFICERINGER
+
+Uddannelse:
+- Cand.oecon., Dansk universitet (2010 til 2012)
+- B.Sc. i erhvervsøkonomi, Dansk universitet (2007 til 2010)
+
+Metodecertificeringer og kurser:
+- PRINCE2 Practitioner
+- SAFe Program Consultant (SAFe)
+- TOGAF Foundation
+- ITIL Foundation
+- Kursus i programledelse og risikostyring i den finansielle sektor (2022)
+- Kursus i kontraktstyring og leverandørforhandling (2019)
+
+Sprog og sikkerhedsgodkendelse:
+- Dansk: Modersmål
+- Engelsk: Flydende i skrift og tale på direktions- og projektniveau
+- Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse

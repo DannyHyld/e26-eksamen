@@ -1,22 +1,116 @@
-Testkonsulent 047
-Mail: konsulent047@example.com
+# Testkonsulent 047
+Senior systemudvikler til den offentlige sektor
+
+E-mail: konsulent047@example.com
 Telefon: +45 00 00 00 47
 Adresse: Testvej 47, 0000 Testby
 
-Teknisk profil
-Systemudvikler med lang og solid erfaring fra den offentlige sektor. Testkonsulent 047 trives med at skrive ren, vedligeholdelsesvenlig kode, fejlrette komplekse produktionssager og samarbejde direkte med sagsbehandlere og produktejere i agile teams.
+---
 
-Samlet teknisk erfaring (kodning og vedligeholdelse)
-* MySQL: 10 år (2016 til 2026)
-* .NET: 9 år (2017 til 2026)
-* Python: 7 år (2019 til 2026)
-* Java: 7 år (2019 til 2026)
-* ABAP: 1 år (2015 til 2016)
+## Profil
 
-Opgavehistorik i den offentlige sektor
-Fra 2016 til 2026 har Testkonsulent 047 i ti år arbejdet som udvikler på flere store offentlige forvaltningssystemer. Opgaverne har spændt fra udvikling af nye borgervendte funktioner i .NET og Java til automatiseringsscripts og databehandling skrevet i Python. Samtidig har vedkommende gennem alle ti år vedligeholdt og optimeret databaseløsninger i MySQL samt stået for løbende fejlretning og teknisk dokumentation.
+Jeg er en erfaren systemudvikler med 13 års samlet erfaring fra den offentlige sektor i Danmark. De seneste ti år fra 2016 til december 2026 har jeg primært arbejdet som udvikler på moderne sagsbehandlings-, register- og borgerløsninger med .NET, Java, Python og MySQL. Før det tilbragte jeg tre år fra 2013 til 2016 som udvikler på offentlige økonomi- og forvaltningssystemer, hvor jeg blandt andet havde et år med konkret kodning og vedligeholdelse i ABAP.
 
-Forud for dette arbejdede vedkommende i tre år som udvikler i den offentlige sektor fra 2013 til 2016. Her indgik et års praktisk kodning i ABAP i forbindelse med vedligeholdelse og tilpasning af et offentligt økonomisystem.
+I dagligdagen trives jeg bedst helt nede i koden, tæt på sagsbehandlere, forretningsanalytikere og driftsfolk. Jeg er pragmatisk i min tilgang: når lovgivningen ændrer sig med kort varsel, handler det om at skrive overskuelig, veltestet kode, som kolleger kan forstå og overtage bagefter. Jeg siger til i god tid, hvis et krav er uklart eller risikerer at skabe følgevirkninger i eksisterende datagrundlag, og jeg hjælper gerne nyere udviklere på holdet med at finde rundt i store kodebaser.
 
-Kurser, sprog og godkendelse
-Gennemførte kurser i Scrum, Kanban og testdrevet udvikling. Taler og skriver både dansk og engelsk. Ingen sikkerhedsgodkendelse.
+Testkonsulent 047 er vant til både store flerårige moderniseringsprogrammer i statslige styrelser og mindre, tætte udviklingsteams i kommunale it-fællesskaber. Jeg sætter en ære i at efterlade kodebasen i bedre stand, end da jeg mødte ind, med stabile automatiserede test og klar dokumentation af forretningsreglerne.
+
+## Overblik over erfaring
+
+Roller og brancher:
+Udvikler i den offentlige sektor i ti år (2016 til 2026) inden for applikations- og registerudvikling, samt tidligere tre års erfaring (2013 til 2016) som udvikler på offentlige økonomi- og administrationssystemer.
+
+Teknologisk spændvidde opgjort i år:
+MySQL: 10 år (2016 til 2026)
+.NET: 9 år (2017 til 2026)
+Python: 7 år (2019 til 2026)
+Java: 7 år (2018 til 2025)
+ABAP: 1 år (2015 til 2016)
+
+---
+
+## Ansættelser og konsulentopgaver
+
+### Statslig styrelse under skatte- og afgiftsområdet
+Periode: Foråret 2025 til december 2026
+Branche: Offentlig sektor
+Rolle: Seniorudvikler
+Teknologier: .NET, Python, MySQL
+
+Styrelsen var i gang med at udskifte flere ældre indberetnings- og beregningsmoduler til erhvervsdrivende, som tidligere krævede omfattende manuel kontrol ved årsopgørelsen. Jeg blev tilknyttet et tværfagligt udviklingsteam med ansvar for selve kernen i beregnings- og indlæsningsmotoren.
+
+I hverdagen udviklede og vedligeholdt jeg forretningslogik og valideringstjenester i .NET, så ændringer i afgiftssatser kunne rulles ud uden driftsstop. Jeg skrev desuden datakonverterings- og afstemningsprogrammer i Python, der sammenlignede udfald mellem det gamle og det nye system på flere millioner historiske sager. På databaseniveau programmerede jeg tabeller, skemaændringer og ydelsesoptimeringer i MySQL, og jeg fejlrettede løbende komplekse kantsager, som sagsbehandlerne fandt under pilottesten. Ved overdragelsen af første etape i efteråret 2026 kørte begge systemer parallelt med over 99,8 procent sammenfald, og teamet kunne sætte løsningen i fuld drift uden forsinkelse.
+
+### Kommunalt it-fællesskab på tværs af flere danske kommuner
+Periode: 2023 til foråret 2025
+Branche: Offentlig sektor
+Rolle: Systemudvikler
+Teknologier: Java, .NET, Python, MySQL
+
+Fællesskabet drev en fælles digital platform til sagsbehandling, breve og borgerhenvendelser for en kreds af medlemskommuner. Opgaven gik ud på at samle flere ældre fagmoduler og forbedre driftssikkerheden i spidsbelastningsperioder.
+
+Jeg programmerede nye sagsbehandlingskomponenter i .NET og vedligeholdt de eksisterende centrale dokumenttjenester, som var bygget i Java. For at lette oprydningen i gamle sagsarkiver skrev jeg kørsler og kontrolværktøjer i Python, som identificerede mangelfulde metadata og klargjorde data til migrering. Jeg udviklede og optimerede forespørgsler og datastrukturer i MySQL, fejlrettede hændelser direkte fra andenniveau-supporten og deltog i faste frigivelsesvinduer hver tredje uge. Da jeg afsluttede opgaven i foråret 2025, var antallet af driftsfejl i brevforsendelsen mere end halveret, og de faste udviklere i fællesskabet havde overtaget hele testsuiten.
+
+### Regional sundheds- og driftsorganisation
+Periode: 2021 til 2023
+Branche: Offentlig sektor
+Rolle: Applikationsudvikler
+Teknologier: Java, .NET, Python, MySQL
+
+Organisationen havde brug for en samlet løsning til vagtplanlægning, ressourcefordeling og indberetning af driftsstatus mellem lokale afdelinger og den centrale driftsledelse. Det var et miljø med høje krav til oppetid og korte fejlretningstider.
+
+Jeg udviklede tjenester til indsamling og fordeling af driftsmeldinger i Java samt udbyggede sagsbehandlingsfladen og administrative moduler i .NET. Samtidig skrev jeg mindre automatiserings- og rapportscripts i Python til kontrol af daglige overførsler mellem regionens delsystemer. Jeg vedligeholdt databaselaget i MySQL, hvor jeg blandt andet rettede låseproblemer, der tidligere havde givet lange svartider ved vagtskifte. Jeg deltog i tætte brugerafprøvninger sammen med driftskoordinatorer og rettede fejl hurtigt mellem hver sprint. Løsningen blev udrullet til samtlige planlagte afdelinger inden for den aftalte tidsramme.
+
+### Statslig forvaltningsmyndighed på beskæftigelsesområdet
+Periode: 2019 til 2021
+Branche: Offentlig sektor
+Rolle: Softwareudvikler
+Teknologier: Python, Java, .NET, MySQL
+
+Myndigheden skulle gennemføre omfattende regelændringer i sagsbehandlingen som følge af ny lovgivning og samtidig forbedre udvekslingen af sagsdata med kommunale aktører. Testkonsulent 047 arbejdede i et agilt team på otte personer med både interne medarbejdere og eksterne konsulenter.
+
+I dette forløb startede jeg for alvor med at kode i Python, hvor jeg udviklede kontrol- og analyseprogrammer til at teste nye lovgivningsregler på anonymiserede testdatasæt. Derudover programmerede jeg løbende opdateringer i kerneapplikationerne i Java og .NET, vedligeholdt integrationspunkter og skrev nye enhedstest for hver regelændring. Jeg vedligeholdt og udvidede datamodellen i MySQL i takt med nye sagsfelter og fejlrettede afvigelser, som opstod under de fælles offentlige afprøvninger. Lovændringerne gik i luften til skæringsdatoen uden udskydelse, og fejlraten i de første måneder efter driftsstart lå langt under forventet niveau.
+
+### Større dansk kommune, borgerservice og ydelsesforvaltning
+Periode: 2017 til 2019
+Branche: Offentlig sektor
+Rolle: Udvikler
+Teknologier: .NET, Java, MySQL
+
+Kommunen ønskede at digitalisere en række ansøgningsgange inden for borgerservice og reducere sagsbehandlingstiden ved at samle opslag i interne registre i ét sammenhængende arbejdsredskab.
+
+Jeg programmerede brugerflader og forretningslag i .NET til sagsbehandlerne og begyndte i 2018 også at udvikle og vedligeholde tilknyttede baggrundstjenester i Java. Jeg skrev databasestrukturer, tabeller og udtræk i MySQL, fejlrettede eksisterende overførsler og deltog i ugentlige prioriteringer med fagkonsulenter fra borgerservice. Ved projektets afslutning kunne over halvdelen af de mest almindelige ansøgninger behandles hurtigere, og kommunens eget it-team overtog løsningen med opdateret driftsdokumentation.
+
+### Offentlig uddannelses- og forskningsinstitution
+Periode: 2016 til 2017
+Branche: Offentlig sektor
+Rolle: Systemudvikler
+Teknologier: MySQL, .NET
+
+Institutionen skulle erstatte et ældre studieadministrativt støttesystem, som ikke længere kunne håndtere stigende optag og nye krav til indberetning af karakterer og eksamensplaner.
+
+Jeg udviklede databaselaget i MySQL til registrering af forløb, tilmeldinger og eksamensdata og skrev migreringsrutiner, som flyttede data fra de tidligere registre. I den sidste del af forløbet programmerede jeg de første nye sagsbehandlingsmoduler i .NET og fejlrettede overgangsfejl i tæt samarbejde med studieadministrationen. Systemet kom stabilt igennem første eksamensperiode uden tab af data.
+
+### Statsligt økonomi- og administrationscenter
+Periode: 2013 til 2016 (tre år, heraf et år med ABAP i 2015 til 2016)
+Branche: Offentlig sektor
+Rolle: Udvikler
+Teknologier: ABAP
+
+Min første ansættelse efter studiet var i et større offentligt administrationscenter, der varetog bogføring, fakturahåndtering og økonomisk afrapportering for flere offentlige institutioner.
+
+De første to år arbejdede jeg som udvikler på tilretninger af interne forvaltningssystemer, batchkørsler og automatiserede kontroludtræk til økonomimedarbejdere. I det tredje år fra 2015 til 2016 kodede jeg direkte i ABAP på centrets centrale økonomisystem, hvor jeg udviklede kundespecifikke udvidelser, tilrettede standardrapporter, vedligeholdt konteringskontroller og fejlrettede fejl i månedlige afregningskørsler. Arbejdet gav mig en solid forståelse for offentlig økonomistyring, revisionsspor og struktureret ændringshåndtering, som jeg har taget med videre i alle senere udviklingsopgaver.
+
+---
+
+## Uddannelse, certificeringer og kurser
+
+* Professionsbachelor i softwareudvikling, dansk erhvervsakademi, afsluttet 2013
+* Scrum Developer kursus og praktisk erfaring med agile teams samt SAFe i større offentlige programmer
+* ITIL Foundation kursus i drifts- og hændelseshåndtering
+* Kurser i testdrevet udvikling, kodereview og offentlig digitaliseringspraksis
+
+## Sprog og sikkerhedsgodkendelse
+
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale, vant til engelsksproget dokumentation og samarbejde med internationale leverandører).
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

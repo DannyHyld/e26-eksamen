@@ -1,20 +1,123 @@
-Testkonsulent 238
+CV: TESTKONSULENT 238
+Senior cloud-ingeniør med fokus på medicinalindustrien
+
+Kontaktdata
+Navn: Testkonsulent 238
 Mail: konsulent238@example.com
 Telefon: +45 00 00 02 38
 Adresse: Testvej 238, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-PROFIL
-Testkonsulent 238 er en teknisk stærk cloud-ingeniør med tretten års erfaring fra medicinalindustrien (pharma). Arbejdet koncentrerer sig om automatiseret infrastruktur, stabil drift og kodebaseret opsætning af platforme under skrappe kvalitetskrav.
+PROFIL OG ARBEJDSFORM
 
-ERFARING I TAL
-* Cloud-ingeniør i pharmasektoren: tretten år
-* Azure: tolv års praktisk kodning og drift
-* Terraform: elleve års praktisk kodning og vedligeholdelse
-* Docker: ti års praktisk udvikling og fejlretning
-* AWS: ni års praktisk kodning og drift
+Jeg har 13 års praktisk erfaring som cloud-ingeniør og infrastrukturudvikler i medicinalindustrien (pharma), hvor jeg bygger, automatiserer og vedligeholder driftsklare cloud-platforme under strenge krav til dokumentation, sporbarhed og stabilitet. Min styrke ligger i det konkrete tekniske håndværk: jeg skriver reproducerbar infrastrukturkode, pakker applikationer i ensartede containermiljøer og fejlretter komplekse drifts- og netværksproblemer tæt på produktionen.
 
-KONKRETE LEVERANCER I MEDICINALINDUSTRIEN
-Gennem de seneste mange år har Testkonsulent 238 skrevet og vedligeholdt infrastrukturkode i Terraform til opbygning af reproducerbare udviklings-, test- og produktionsmiljøer. Vedkommende har kodet og vedligeholdt platformskomponenter på både Azure og AWS, fejlrettet netværks- og rettighedskonfigurationer samt skrevet og optimeret opsætninger i Docker til forsknings- og produktionsapplikationer. Opgaverne løses i tværfaglige teams med tæt samarbejde til kvalitetssikring og udviklere, hvor leverancerne styres med Scrum, Kanban og ITIL-processer.
+I projekter samarbejder Testkonsulent 238 tæt med både udviklingsteams, driftsfolk og kvalitetssikringsafdelinger. Jeg er vant til at oversætte valideringskrav til praktisk kode og automatiserede kontroller, så teams kan levere hyppigt uden at gå på kompromis med sporbarhed. Når der opstår akutte driftsforstyrrelser eller snævre afleveringsfrister før kliniske milepæle, arbejder jeg systematisk, deler status åbent og sikrer, at fejlrettelser bliver dokumenteret og indbygget i kodebasen frem for løst med manuelle genveje. Jeg arbejder ubesværet på både dansk og engelsk i internationale teams.
 
-METODER OG STAMDATA
-Uddannet diplomingeniør i IT og har kurser i ITIL 4, Scrum og GxP-dokumentation. Taler og skriver dansk og engelsk flydende. Testkonsulent 238 er sikkerhedsgodkendt.
+TEKNISKE PLATFORME OG ERFARING
+
+Rolle: Cloud-ingeniør, senior cloud-ingeniør og infrastrukturudvikler (13 år, 2013 til december 2026)
+Branche: Medicinalindustri, biotek og life science (pharma)
+Teknologier:
+- Azure: 12 år (2014 til december 2026)
+- Terraform: 11 år (2015 til december 2026)
+- Docker: 10 år (2016 til december 2026)
+- AWS: 9 år (2017 til december 2026)
+
+PROJEKTER OG ANSÆTTELSER
+
+Senior cloud-ingeniør | Global medicinalkoncern med forskningscentre i Danmark (pharma)
+Periode: Fra efteråret 2024 til december 2026
+Opgave og forretningskontekst: Koncernens forsknings- og udviklingsenhed skulle etablere en fælles, skalerbar cloud-platform til beregningskrævende analyser i kliniske studier på tværs af flere lande. Platformen skulle understøtte både Azure og AWS med fuld sporbarhed på alle miljøændringer.
+Mit daglige arbejde:
+- Udviklede og vedligeholdt et bibliotek af standardiserede Terraform-moduler til oprettelse af netværk, rettighedsroller, lagerområder og isolerede projektmiljøer i både Azure og AWS.
+- Skrev og optimerede Docker-konfigurationer til forskningsværktøjer, så samme beregningsmiljø kunne afvikles ensartet under udvikling, verifikation og produktion.
+- Programmerede automatiserede tjek af infrastrukturændringer, så afvigelser fra koncernens sikkerheds- og valideringsregler blev opdaget før udrulning.
+- Fejlrettede ydeevneproblemer og netværksbegrænsninger ved overførsel af store datasæt mellem afdelinger.
+- Bistod udviklings- og analysehold med hurtig fejlfinding ved miljøopgraderinger og gennemførte parprogrammering på nye infrastrukturkomponenter.
+Leverance og teknologier: Mere end 35 validerede projektmiljøer blev sat i drift med markant kortere oprettelsestid end tidligere, og samtlige moduler og driftsmanualer blev overdraget til koncernens interne platformsteam.
+Teknologier: Azure, AWS, Terraform, Docker.
+
+Cloud-ingeniør | Nordisk biotekvirksomhed (pharma)
+Periode: 2022 til efteråret 2024
+Opgave og forretningskontekst: Virksomheden overgik fra forskning til opskaleret produktion og havde brug for ensartede, automatiserede udviklings-, test- og produktionsmiljøer til interne kvalitetssystemer og datatjenester.
+Mit daglige arbejde:
+- Skrev infrastrukturkode i Terraform for hele miljøkæden i Azure og AWS, så nye testmiljøer kunne bygges fra bunden på under en time.
+- Byggede og vedligeholdt Docker-images med stram kontrol af pakkeversioner og minimalt angrebsareal til brug i validerede miljøer.
+- Implementerede automatiseret overvågning, backupopsætning og gendannelsestests på tværs af begge cloud-platforme.
+- Fejlrettede opstartsfejl, rettighedskonflikter og ustabile udrulninger i samarbejde med applikationsudviklere.
+- Vedligeholdt dokumentation af alle miljøkonfigurationer, så ændringer kunne spores direkte tilbage til godkendte opgaver ved interne revisioner.
+Leverance og teknologier: Antallet af manuelle konfigurationsfejl mellem test og produktion faldt næsten til nul, og virksomhedens driftsgruppe overtog en fuldt dokumenteret kodebase.
+Teknologier: Azure, AWS, Terraform, Docker.
+
+Cloud-specialist og infrastrukturudvikler | International lægemiddelproducent (pharma)
+Periode: 2020 til 2022
+Opgave og forretningskontekst: En række forretningskritiske laboratorie- og dokumentationsapplikationer kørte på ældre, dyre serverløsninger med lange nedetider ved opdateringer. Virksomheden besluttede at flytte løsningerne til moderne cloud-drift.
+Mit daglige arbejde:
+- Pakkede eksisterende applikationer i Docker og tilpassede opstarts- og logningsopsætninger til stabil containerdrift.
+- Programmerede genanvendelige Terraform-konfigurationer til udrulning af applikationsmiljøer i Azure og supplerende analysetjenester i AWS.
+- Udviklede automatiserede udrulningsforløb, der gjorde det muligt at rulle fejlbehæftede ændringer sikkert tilbage uden datatab.
+- Fejlrettede flaskehalse i belastningstests og justerede skaleringsregler før overgang til fuld drift.
+- Trænede tre nyansatte driftsmedarbejdere i daglig fejlfinding, vedligeholdelse af moduler og sikker opdatering af containere.
+Leverance og teknologier: Alle tolv planlagte applikationer blev migreret inden for tidsplanen med kortere vedligeholdelsesvinduer og lavere løbende driftsomkostninger.
+Teknologier: Docker, Terraform, Azure, AWS.
+
+Cloud-ingeniør | Dansk life science-virksomhed inden for diagnostik (pharma)
+Periode: 2018 til 2020
+Opgave og forretningskontekst: Virksomheden lancerede en ny generation af diagnostiske løsninger og skulle opbygge en stabil multi-cloud driftsplatform til bearbejdning af laboratoriedata og sporbarhed til kunder.
+Mit daglige arbejde:
+- Skrev og testede infrastrukturkode i Terraform til opbygning af adskilte kundemiljøer i AWS og centrale driftstjenester i Azure.
+- Byggede Docker-opsætninger til virksomhedens behandlings- og rapporteringstjenester for at sikre hurtige og forudsigelige frigivelser.
+- Vedligeholdt sikkerhedsopsætning, netværksadskillelse og nøglehåndtering i både AWS og Azure.
+- Fejlrettede driftsalarmer og gennemførte teknisk årsagsanalyse efter hændelser, så lignende fejl blev forhindret gennem forbedret kode.
+- Deltagelse i løbende opgradering af underliggende cloud-komponenter uden afbrydelse for laboratorier i drift.
+Leverance og teknologier: Platformen bestod kundernes tekniske sikkerhedsvurderinger og kørte stabilt gennem hele udrulningen til de første ti klinikker.
+Teknologier: AWS, Azure, Terraform, Docker.
+
+Cloud-ingeniør | Europæisk farmaceutisk koncern (pharma)
+Periode: 2017 til 2018
+Opgave og forretningskontekst: Koncernen ønskede at supplere sit eksisterende Azure-fundament med AWS til internationale forskningsprojekter og samtidig indføre en mere ensartet arbejdsgang for miljøopsætning.
+Mit daglige arbejde:
+- Implementerede koncernens første produktionsklare AWS-miljøer og forbandt dem sikkert med eksisterende tjenester i Azure.
+- Udviklede fælles Terraform-skabeloner til standardiseret oprettelse af netværk, logning og adgangsstyring på tværs af begge platforme.
+- Konverterede udvalgte interne værktøjer til Docker for at fjerne forskelle mellem udviklernes egne maskiner og fælles testmiljøer.
+- Fejlrettede integrations- og navneopslagsproblemer mellem nye og eksisterende driftsmiljøer.
+Leverance og teknologier: Forskningsholdene fik hurtigere adgang til godkendte miljøer i AWS, og standardiseringen skabte et fælles udgangspunkt for de efterfølgende års cloud-drift.
+Teknologier: AWS, Azure, Terraform, Docker.
+
+Cloud-ingeniør | Større dansk medicinalvirksomhed (pharma)
+Periode: 2015 til 2017
+Opgave og forretningskontekst: Virksomheden oplevede, at manuel opsætning af test- og kvalitetssikringsmiljøer i Azure skabte forsinkelser og uforklarlige forskelle mellem miljøer.
+Mit daglige arbejde:
+- Indførte infrastruktur som kode med Terraform i 2015 og omsatte eksisterende manuelle opsætninger i Azure til versionsstyrede skabeloner.
+- Begyndte fra 2016 at opbygge og vedligeholde Docker-containere til interne støttetjenester og testværktøjer.
+- Programmerede automatiserede oprettelses- og oprydningsrutiner, der reducerede forbruget på ubenyttede testmiljøer.
+- Fejlrettede konfigurationer og vedligeholdt overvågningsopsætningen i tæt samarbejde med den lokale driftsafdeling.
+Leverance og teknologier: Miljøoprettelse blev reduceret fra dage til timer, og Testkonsulent 238 efterlod et samlet katalog af gennemtestede skabeloner til driftsorganisationen.
+Teknologier: Azure, Terraform, Docker (fra 2016).
+
+Cloud-ingeniør | Dansk lægemiddel- og biotekvirksomhed (pharma)
+Periode: 2013 til 2015
+Opgave og forretningskontekst: Virksomheden tog de første skridt fra lokalt serverrum mod cloud-baseret infrastruktur for at give forskere og projektgrupper hurtigere adgang til regnekraft og testmiljøer.
+Mit daglige arbejde:
+- Opsatte, vedligeholdt og fejlrettede virtuelle drifts- og testmiljøer samt automatiserede gentagne vedligeholdelsesopgaver.
+- Byggede fra 2014 virksomhedens første udviklings- og testmiljøer i Azure og etablerede grundlæggende netværks- og rettighedsopsætning.
+- Udviklede dokumentation og tjeklister for sikker opsætning, backup og adgangskontrol til brug for interne driftsfolk.
+- Supporterede udviklingsteams ved udrulninger og fejlfinding i forbindelse med opgraderinger.
+Leverance og teknologier: De første pilotprojekter blev flyttet stabilt til Azure i 2014 og 2015, og erfaringerne lagde grunden for virksomhedens videre cloud-strategi.
+Teknologier: Azure (fra 2014).
+
+UDDANNELSE OG KURSER
+
+Diplomingeniør i it og kommunikation, Dansk ingeniørhøjskole (afsluttet 2013)
+Certificeret Scrum Master
+ITIL Foundation
+Kursus i agil leverance og dokumentationspraksis i regulerede medicinalmiljøer
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+Dansk: Modersmål
+Engelsk: Flydende i skrift og tale
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

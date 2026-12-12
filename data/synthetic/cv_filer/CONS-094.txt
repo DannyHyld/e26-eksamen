@@ -1,21 +1,134 @@
-Testkonsulent 094
-konsulent094@example.com | +45 00 00 00 94 | Testvej 94, 0000 Testby
+# CV: Testkonsulent 094
 
-OVERSIGT
-Erfaren softwareudvikler i detailbranchen med elleve års solid erfaring på virksomhedskritiske forretningssystemer (2015 til 2026) kombineret med tre års erfaring som udvikler i et særskilt cloud-spor i detailhandlen (2023 til 2026). Testkonsulent 094 arbejder struktureret med kodekvalitet, test og driftssikkerhed tæt på lager, logistik og butikskæder.
+**Navn:** Testkonsulent 094  
+**Mail:** konsulent094@example.com  
+**Telefon:** +45 00 00 00 94  
+**Adresse:** Testvej 94, 0000 Testby  
+**Sprog:** Dansk og engelsk (begge på professionelt forhandlings- og arbejdsniveau)  
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse  
 
-TEKNISK ERFARING I ÅR
-* Fiori: ti års udvikling og vedligeholdelse (2016 til 2026)
-* SAP Basis: ti års teknisk vedligeholdelse og fejlretning (2016 til 2026)
-* ABAP: syv års programmering og tilpasning (2019 til 2026)
-* AWS: to års praktisk udvikling og fejlretning (2024 til 2026)
+---
 
-ERHVERVSFORLØB I DETAILHANDLEN
-2015 til 2026: Seniorudvikler på detailkædes hovedplatform (elleve år). Testkonsulent 094 udviklede brugerflader til butikspersonale i Fiori, programmerede vare- og afregningslogik i ABAP og vedligeholdt systemlandskabet i SAP Basis, herunder fejlretning i spidsbelastningsperioder og løbende opgraderinger efter ITIL og Kanban.
+## Personlig og faglig profil
 
-2023 til 2026: Udvikler i særskilt digitalt kundespor i detailbranchen (tre år). Deltog i et dedikeret udviklingsteam med fokus på kundevendte tjenester, hvor konsulenten i to år (2024 til 2026) skrev, vedligeholdt og fejlrettede driftskomponenter på AWS i tæt samarbejde med produktejere og forretningsanalytikere.
+Testkonsulent 094 er en garvet system- og seniorudvikler med 11 års sammenhængende erfaring fra detailbranchen i perioden december 2015 til december 2026. Hovedarbejdet har hele vejen igennem været praktisk kodning, vedligeholdelse, teknisk opsætning og fejlretning i forretningskritiske løsninger til butiksdrift, vareflow, lager og nethandel. Gennem karrieren har konsulenten opbygget ti års erfaring med Fiori, ti års erfaring med SAP Basis og syv års erfaring med ABAP. I de seneste tre års moderniseringsforløb som udvikler i detailhandlen har arbejdet desuden omfattet nyere drifts- og integrationsopgaver, herunder to års konkret udvikling i AWS.
 
-CERTIFICERINGER OG BASISOPLYSNINGER
-Datamatiker samt kurser i agil leverance og Scrum.
-Sprog: Dansk og engelsk på højt niveau.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Selvom den daglige arbejdstid overvejende bruges i koden, på fejlfinding og på leverancer i udviklingsteamet, har Testkonsulent 094 på grund af sin brede erfaring ofte været den tekniske repræsentant, der deltager i styregruppemøder. Her bidrager konsulenten med realistiske vurderinger af teknisk fremdrift, teststatus og risici fra udviklingsholdet, uden selv at indtage rollen som projektleder. Det giver ledelsen et nøgternt billede af den tekniske virkelighed, mens konsulenten bevarer fokus på at skrive og kvalitetssikre kode.
+
+I samarbejdet er konsulenten ligefrem, grundig og løsningsorienteret. Detailbranchen er præget af korte frister op til sæsonskifte, udsalg og højtider, og her er konsulentens styrke at bevare roen, skære igennem støj og få fejlrettelser sikkert i produktion. Konsulenten trives både i selvstændige udviklingsopgaver og som faglig sparringspartner for yngre udviklere.
+
+## Kompetenceoversigt
+
+- **Rolle:** Seniorudvikler og systemudvikler (11 års samlet erfaring som udvikler i detailbranchen, herunder de seneste 3 års moderniseringsopgaver som udvikler).
+- **Teknologier:** Fiori (10 år), SAP Basis (10 år), ABAP (7 år), AWS (2 år).
+- **Branche:** Detailhandel (dagligvarer, byggemarkeder, bolig og isenkram, beklædning og specialbutikker).
+- **Arbejdsform:** Praktisk kodning, fejlretning, ydeevneoptimering, vedligeholdelse, releaseforberedelse samt teknisk afrapportering ved deltagelse i styregruppemøder.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### December 2024 til december 2026 | Landsdækkende dansk dagligvarekoncern (detail)
+**Rolle:** Seniorudvikler  
+**Teknologier:** Fiori, ABAP, SAP Basis, AWS  
+
+Dagligvarekoncernen skulle modernisere udvekslingen af vare-, pris- og kampagnedata mellem hovedsystemerne og flere hundrede fysiske butikker samt en voksende netbutik. Opgaven stillede høje krav til oppetid og hurtig fejlretning i spidsbelastningsperioder.
+
+- Programmerede nye integrationskomponenter og kørselsrutiner i AWS til behandling af løbende prisopdateringer og ordrestatus fra netbutikken.
+- Udviklede og tilpassede brugergrænseflader i Fiori til butikschefers daglige varebestilling og svindregistrering.
+- Skrev forretningslogik, valideringer og fejlrettelser i ABAP for at sikre ensartet prissætning på tværs af salgskanaler.
+- Vedligeholdt kørselsmiljøer, rettelser og systemkonfiguration i SAP Basis i forbindelse med løbende opdateringer.
+- Optimerede tunge natkørsler ved at gennemgå og omskrive langsomme ABAP-rutiner.
+- Deltog i månedlige styregruppemøder for at fremlægge teknisk status, testdækning og kritiske fejl fra udviklingsteamet, mens hovedarbejdet lå i daglig kodning og produktionsrettelser.
+
+**Resultat:** Hurtigere og mere stabil prisopdatering i butikkerne, færre driftsfejl under spidsbelastning og gennemført overlevering til koncernens interne udviklere.
+
+### December 2023 til november 2024 | Nordisk detailhandelskæde inden for bolig og isenkram (detail)
+**Rolle:** Senior systemudvikler  
+**Teknologier:** Fiori, ABAP, SAP Basis  
+
+Kæden gennemførte en konsolidering af sine nordiske vare- og lagerprocesser for at skabe ensartede arbejdsgange på tværs af markederne. Der var brug for en stabil udvikler, der både kunne kode nye funktioner og rydde op i eksisterende fejl.
+
+- Udviklede nye skærmbilleder i Fiori til varemodtagelse, lageroptælling og reklamationshåndtering i butikkerne.
+- Skrev og vedligeholdt forretningslogik i ABAP til fordeling af sæsonvarer mellem centrallager og butiksnet.
+- Håndterede transportpakker, systemjusteringer og teknisk fejlfinding i SAP Basis på tværs af test- og produktionsmiljøer.
+- Fejlrettede indmeldte produktionsfejl under overgangen til fælles varekatalog og sikrede fuld sporbarhed i testforløbet.
+- Deltog i udvalgte styregruppemøder som teknisk sparringspartner på frigivelsesparathed, mens den helt overvejende del af arbejdstiden gik med programmering og fejlretning.
+
+**Resultat:** Ensartede butiksapplikationer i hele kæden og markant færre manuelle genbestillinger på lagrene.
+
+### Januar 2022 til november 2023 | Større dansk byggemarkedskæde (detail)
+**Rolle:** Systemudvikler  
+**Teknologier:** Fiori, ABAP, SAP Basis  
+
+Byggemarkedskæden ønskede at forbedre understøttelsen af både privat- og erhvervskunder ved at samle ordrebehandling, tilbudsgivning og lageropslag i mere overskuelige løsninger for butikspersonalet.
+
+- Kodede nye funktioner og tilpasninger i ABAP til beregning af mængderabatter, kundeaftaler og leveringstider.
+- Udviklede applikationer i Fiori, som gav sælgere direkte adgang til lagerstatus og ordrehistorik.
+- Udførte løbende driftstilpasninger, fejlfinding og opdateringer i SAP Basis i tæt samarbejde med den interne driftsgruppe.
+- Gennemførte kodegennemgang for kolleger og rettede fejl opdaget under brugertests i udvalgte pilotbutikker.
+- Deltog i kvartalsvise styregruppemøder for at gennemgå tekniske risici og testresultater, samtidig med at konsulentens primære leverance var konkret udvikling i koden.
+
+**Resultat:** Hurtigere tilbudsgivning i butikkerne og stabil idriftsættelse i samtlige afdelinger uden driftsstop.
+
+### I to år fra december 2019 til december 2021 | Dansk detailkæde inden for beklædning og sko (detail)
+**Rolle:** Applikationsudvikler  
+**Teknologier:** Fiori, ABAP, SAP Basis  
+
+Detailkæden havde mange sæsonskift om året og oplevede hyppige fejl ved oprettelse af nye varevarianter i størrelser og farver. Opgaven gik ud på at stabilisere eksisterende programmer og bygge en enklere arbejdsgang for indkøberne.
+
+- Programmerede nye oprettelses- og vedligeholdelsesrutiner i ABAP til håndtering af sæsonkollektioner og varianter.
+- Udviklede brugerflader i Fiori, der gjorde det hurtigere for indkøbere at rette stamdata og priser.
+- Vedligeholdt systemmiljøer, brugeropsætning og tekniske opgraderinger i SAP Basis.
+- Fejlrettede fejlbehæftede eksportkørsler til butikkernes kassesystemer, så prisændringer slog igennem til tiden.
+- Dokumenterede ny kode og deltog i oplæring af interne udviklere før afslutning.
+
+**Resultat:** Betydeligt færre stamdatafejl ved kollektionsskifte og kortere tid fra vareoprettelse til salgsklar vare.
+
+### Maj 2018 til november 2019 | Landsdækkende specialbutikskæde (detail)
+**Rolle:** Udvikler  
+**Teknologier:** Fiori, SAP Basis  
+
+Specialbutikskæden ønskede at erstatte ældre, tungt betjente skærmbilleder med nyere brugerflader til butikspersonalet og samtidig skabe mere styr på driften af testmiljøerne.
+
+- Udviklede brugervenlige visninger og arbejdsgange i Fiori til daglig varebestilling og returnering.
+- Udførte teknisk opsætning, rettelser og vedligeholdelse i SAP Basis for at sikre ensartede miljøer fra udvikling til produktion.
+- Fejlrettede rettigheds- og visningsproblemer i samarbejde med kædens lokale superbrugere.
+- Skrev testbeskrivelser og gennemførte teknisk verifikation før hver frigivelse.
+
+**Resultat:** Enklere betjening i butikkerne og mere forudsigelige opdateringer i driftsmiljøet.
+
+### December 2016 til april 2018 | Nordisk detailhandelsvirksomhed med butiksnet i Danmark (detail)
+**Rolle:** Udvikler  
+**Teknologier:** Fiori, SAP Basis  
+
+Virksomheden igangsatte en gradvis modernisering af sine interne butiksværktøjer og havde brug for en praktisk udvikler til både frontvendte løsninger og teknisk vedligeholdelse.
+
+- Kodede tilpasninger og mindre applikationer i Fiori til opfølgning på butiksopgaver og varelager.
+- Bistod med løbende vedligeholdelse, overvågning af kørsler og fejlretning i SAP Basis.
+- Testede ændringer i tæt samarbejde med driftsafdelingen og rettede fejl inden idriftsættelse.
+- Udarbejdede teknisk dokumentation for opsætning og fejlsøgning.
+
+**Resultat:** Flere nye butiksapplikationer i stabil drift og færre tilbagevendende driftsfejl.
+
+### December 2015 til november 2016 | Regional dagligvarekæde (detail)
+**Rolle:** Juniorudvikler  
+
+I sit første år i detailbranchen indgik Testkonsulent 094 i kædens interne udviklingsteam med fokus på vedligeholdelse og løbende fejlretning i butiks- og lagerrelaterede programmer.
+
+- Skrev mindre udvidelser og rettede fejl i interne programmer til varestyring og daglig lageropfølgning.
+- Gennemførte systematiske funktionstests før opdateringer til butikkerne og dokumenterede fundne fejl.
+- Arbejdede tæt sammen med erfarne kolleger om kodegennemgang, fejlfinding og indføring i detailhandlens arbejdsgange.
+- Vedligeholdt tekniske vejledninger og hjalp med løbende oprydning i ældre programkode.
+
+**Resultat:** Solidt kendskab til detailbranchens daglige drift og en hurtig udvikling mod selvstændige udviklingsopgaver.
+
+---
+
+## Uddannelse, certificeringer og øvrige oplysninger
+
+- **Professionsbachelor i softwareudvikling**, dansk erhvervsakademi (2015), oven på uddannelse som datamatiker.
+- **PRINCE2 Foundation**, anvendt til at forstå styringsrammer og bidrage konstruktivt ved deltagelse i styregruppemøder.
+- **Certified ScrumMaster** og **ITIL Foundation**, anvendt i det daglige samarbejde omkring agile releases og kontrolleret overdragelse til drift.
+- **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale).
+- **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse.

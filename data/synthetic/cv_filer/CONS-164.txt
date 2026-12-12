@@ -1,17 +1,124 @@
-Testkonsulent 164
-konsulent164@example.com
-+45 00 00 01 64
-Testvej 164, 0000 Testby
+CV: Testkonsulent 164
+Senior it-projektleder og programleder | Bank- og finanssektoren
 
-Profil og arbejdsområde
-IT-projektleder og leveranceleder med fjorten års sammenhængende erfaring fra banksektoren fra 2012 til 2026. Testkonsulent 164 er specialiseret i at styre teknisk tunge moderniseringsprogrammer, hvor mange leverandører, compliancekrav og stramme tidsplaner skal forenes.
+PERSONOPLYSNINGER
+Navn: Testkonsulent 164
+E-mail: konsulent164@example.com
+Telefon: +45 00 00 01 64
+Adresse: Testvej 164, 0000 Testby
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Projektforløb i banksektoren
-I perioden 2024 til 2026 styrede konsulenten et toårigt transitionsprogram, hvor en nordisk bank flyttede udvalgte kernetjenester til Azure. Opgaven omfattede fuldt budgetansvar, risikostyring og ugentlig fremdriftsopfølgning over for styregruppen. Undervejs koordinerede vedkommende tre leveranceteams, der arbejdede med Azure, Kubernetes og Terraform, og sikrede, at tidsplaner for miljøetablering i Azure og afprøvning på Kubernetes blev overholdt.
+FAGLIG OG PERSONLIG PROFIL
+Testkonsulent 164 er en erfaren it-projektleder med 14 års sammenhængende erfaring fra bank- og finanssektoren. Gennem hele karrieren har rollen været rent ledende og styrende: budgetansvar, tidsplaner, leverandørkontrakter, risikostyring, interessenthåndtering og styregrupperapportering i stærkt regulerede pengeinstitutter.
 
-Fra 2023 til 2026, i alt tre år, ledte Testkonsulent 164 et parallelt platformsprogram med fokus på containerisering og automatiseret infrastruktur. Her var konsulenten projektleder for udrulningen af Kubernetes og Terraform på tværs af bankens udviklingsafdelinger. Ansvaret bestod udelukkende i prioritering, leverandørstyring, bemanding og eskalering af blokeringer omkring Kubernetes-miljøer og Terraform-leverancer, mens de tekniske hold stod for design og opsætning.
+I de seneste fem år har Testkonsulent 164 ledet en række store infrastruktur-, container- og skymoderniseringsprogrammer, hvor bankernes udviklings- og platformsteams har arbejdet med Docker (5 år), Kubernetes (3 år), Terraform (3 år) og Azure (2 år). Det skal understreges tydeligt, at Testkonsulent 164 aldrig selv koder, skriver infrastrukturscripts eller opsætter tekniske miljøer. Alle tekniske opgaver i Azure, Kubernetes, Docker og Terraform udføres udelukkende af ingeniører, arkitekter og specialister i projektteamene. Styrken ligger derimod i at forstå nok om afhængigheder, driftssikkerhed, compliance og revisionskrav til at kunne stille de rigtige styringsspørgsmål, udfordre tidsestimater og sikre, at tekniske leverancer lander til tiden og i overensstemmelse med bankens forretningsmål.
 
-Allerede fra 2021 til 2026 har konsulenten gennem fem år koordineret indførelsen af Docker i bankens leveranceorganisation. Arbejdet indebar planlægning af pilotforløb, interessenthåndtering og opfølgning på driftsklarhed omkring Docker-baserede applikationer. Fra 2012 til 2021 styrede konsulenten desuden flere regulatoriske bankprojekter efter PRINCE2, SAFe og ITIL.
+I samarbejdet fremstår Testkonsulent 164 rolig, direkte og forudsigelig. Han opbygger hurtigt tillid hos både forretningsdirektører, intern revision og tekniske teamledere ved at skære igennem uklarheder, synliggøre risici i god tid og fastholde klare ansvarsfordelinger. Når projekter kommer under pres fra stramme regulatoriske deadlines eller forsinkede leverancer fra eksterne parter, samler han beslutningstagerne om konkrete handlemuligheder og holder fast i fremdrift og budgetdisciplin. Han arbejder lige så sikkert på engelsk i nordiske styregrupper som på dansk i lokale bankorganisationer og besidder gyldig sikkerhedsgodkendelse.
 
-Formelle forhold
-Certificeret i PRINCE2 og Scrum. Taler og skriver dansk og engelsk flydende. Konsulenten er sikkerhedsgodkendt.
+LEDELSESOMRÅDER
+- Program- og projektledelse i banksektoren (14 år)
+- Budgetansvar, business cases, udbud og ekstern leverandørstyring
+- Styring af komplekse skymigrerings- og platformsprojekter med Azure (2 år), Kubernetes (3 år), Terraform (3 år) og Docker (5 år) uden egen kodning eller teknisk konfiguration
+- Regulatoriske leverancer, revisionsspor, driftsmodenhed og styregrupperapportering
+- Metoder: PRINCE2, SAFe, Scrum og ITIL
+
+PROJEKTHISTORIK
+
+Nordisk finans- og bankkoncern (bank)
+Rolle: Senior it-projektleder
+Periode: Fra december 2024 til december 2026 (2 år)
+Baggrund: Koncernen besluttede at flytte udvalgte kundevendte rådgivnings- og betalingsløsninger fra interne datacentre til Azure på en ny standardiseret containerplatform baseret på Kubernetes, Docker og Terraform. Programmet involverede flere forretningsområder, compliance, it-sikkerhed og eksterne konsulenthuse.
+Ledelsesmæssigt ansvar og hverdagsopgaver:
+- Havde det samlede projekt-, tidsplans- og budgetansvar for migreringen til Azure og styrede løbende en projektorganisation på over 40 personer fordelt på fire teams.
+- Koordinerede samarbejdet mellem bankens forretningsejere, drift og de tekniske specialister, som byggede selve miljøerne i Azure, opsatte klynger i Kubernetes, pakkede applikationer i Docker og skrev skabeloner i Terraform. Testkonsulent 164 rørte aldrig selv kode eller konfiguration, men styrede leverancerne mod godkendte milepæle.
+- Ledte ugentlige afhængigheds- og risikomøder, hvor blokeringer omkring godkendelse af Terraform-standarder, adgangsmodeller i Azure og netværksgrænser i Kubernetes blev afklaret med intern revision og sikkerhedsafdelingen.
+- Stod for kontrakt- og bemandingsstyring over for to eksterne leverandører, der leverede specialister til Kubernetes, Docker og Azure.
+- Udarbejdede månedlige styregruppepakker på engelsk og dansk med opdateret prognose for økonomi, risici og migreringsbølger.
+- Styrede planlægningen af overgangsweekender, nødplaner og formel driftsoverdragelse, så applikationerne i Docker på Kubernetes i Azure overholdt bankens beredskabskrav.
+Resultat: Alle planlagte løsninger i første og anden bølge blev overført til Azure inden for budgetrammen og bestod efterfølgende intern revisionsgennemgang uden kritiske bemærkninger.
+Teknologier i de ledede teams: Azure, Kubernetes, Docker, Terraform (udelukkende ledet og styret).
+
+Større dansk detailbank (bank)
+Rolle: Projektleder
+Periode: Fra januar 2024 til november 2024 (knap 1 år)
+Baggrund: Banken ønskede at etablere en fælles intern driftsplatform til hurtigere og mere ensartede frigivelser af nye funktioner i netbank og kreditbehandling ved hjælp af Kubernetes, Docker og Terraform.
+Ledelsesmæssigt ansvar og hverdagsopgaver:
+- Ledte hele etableringsprojektet fra godkendt projektgrundlag til produktionsklar platform med fuldt ansvar for økonomi, plan og leverancegodkendelser.
+- Styrede afklaringen af forretningsmæssige og regulatoriske krav til den kommende platform, mens platformsteamet selv stod for al opsætning og kodning i Kubernetes, Docker og Terraform.
+- Koordinerede pilotforløb med to udviklingsteams for at sikre, at overgangen til Docker og Kubernetes ikke forsinkede planlagte forretningsleverancer i kreditområdet.
+- Holdt styr på godkendelsesprocesser og dokumentationskrav fra bankens risikofunktion omkring automatiseret klargøring via Terraform og containerdrift i Kubernetes.
+- Faciliterede ugentlige statusmøder med områdeledere, styrede ændringsanmodninger og eskalationspunkter samt sikrede bemanding i nøgleperioder.
+- Afviklede formel overdragelse til bankens faste it-driftsorganisation inklusive driftsaftaler og træningsplaner.
+Resultat: Den fælles platform baseret på Kubernetes, Docker og Terraform blev godkendt til produktionsbrug tre uger før deadline, og de første pilotapplikationer kom i stabil drift.
+Teknologier i de ledede teams: Kubernetes, Docker, Terraform (udelukkende ledet og styret).
+
+Landsdækkende dansk pengeinstitut (bank)
+Rolle: Program- og projektleder
+Periode: I to år fra januar 2022 til december 2023
+Baggrund: Pengeinstituttet stod over for lange frigivelsescyklusser og forskelligartede driftsmiljøer for sine udlåns- og rådgivningssystemer og igangsatte et moderniseringsprojekt, hvor applikationerne skulle standardiseres i Docker.
+Ledelsesmæssigt ansvar og hverdagsopgaver:
+- Var ansvarlig for programstyring, tidsplan og et samlet budget på 18 mio. kr. fordelt på fire tværfaglige leveranceteams.
+- Ledte dialogen mellem it-ledelse, forretningsområder og tekniske teamledere om rækkefølgen for omlægning af bankens applikationer til Docker. Selve opbygningen og testningen af Docker-containere blev udført af udviklere og driftsingeniører, aldrig af Testkonsulent 164.
+- Styrede samarbejdet med ekstern konsulentleverandør, godkendte milepælsfakturaer og fulgte op på aftalte leverancekriterier for hver bølge af Docker-leverancer.
+- Koordinerede testplaner, sikkerhedsgodkendelser og dokumentation til ekstern revision for samtlige systemer, der overgik til Docker.
+- Rapporterede fremdrift, ressourcebehov og gevinstrealisering til bankens direktionsstyregruppe hver måned.
+Resultat: Over tyve centrale applikationer blev overført til ensartede leverancer i Docker uden afbrydelser i rådgivernes daglige kundearbejde, og tiden fra godkendt ændring til produktionssætning blev forkortet væsentligt.
+Teknologier i de ledede teams: Docker (udelukkende ledet og styret).
+
+Dansk realkredit- og bankkoncern (bank)
+Rolle: Senior projektleder
+Periode: Fra januar 2020 til december 2021 (2 år)
+Baggrund: Skærpede myndighedskrav til indberetning af udlånsporteføljer og sikkerhedsstillelser gjorde det nødvendigt at gennemføre et tværgående projekt for datakvalitet og nye rapporteringsprocesser.
+Ledelsesmæssigt ansvar og hverdagsopgaver:
+- Ledte projektet på tværs af kreditafdeling, økonomi, jura og it-udvikling med ansvar for tidsplan, budget og leverancekvalitet.
+- Prioriterede krav og afklarede fortolkningsspørgsmål mellem risikostyring og forretningsanalytikere.
+- Styrede eksterne leverancer, milepælsopfølgning og godkendelsesrunder op mod faste indberetningsfrister.
+- Koordinerede brugeraccepttests og dialogen med intern revision for at sikre fuld sporbarhed i data.
+- Sikrede overlevering til forretningsansvarlige og driftsorganisation.
+Resultat: Samtlige myndighedsindberetninger blev afleveret rettidigt uden anmærkninger, og projektet blev afsluttet under det vedtagne budget.
+
+Nordisk erhvervsbank (bank)
+Rolle: Projektleder
+Periode: Fra januar 2018 til december 2019 (2 år)
+Baggrund: Efter sammenlægning af to forretningsenheder skulle banken samle sine kundeoprettelses- og kreditbevillingsforløb for erhvervskunder i én fælles proces på tværs af Danmark og nabolandene.
+Ledelsesmæssigt ansvar og hverdagsopgaver:
+- Var ansvarlig for planlægning, fremdrift og koordinering af projektspor i både Danmark og Sverige.
+- Ledte forandringsledelse, kommunikation og undervisningsforløb for erhvervsrådgivere og kreditmedarbejdere.
+- Styrede budgetopfølgning, risikolog og beslutningsoplæg til nordisk styregruppe på engelsk.
+- Koordinerede testforløb og pilotafprøvning i udvalgte erhvervscentre før fuld udrulning.
+Resultat: Erhvervskunder oplevede kortere sagsbehandlingstid ved oprettelse, og banken opnåede ensartet dokumentation på tværs af enhederne.
+
+Regional sparekasse og bank (bank)
+Rolle: It-projektleder
+Periode: I tre år fra januar 2015 til december 2017
+Baggrund: Banken skulle udskifte en ældre løsning til intern sags- og dokumenthåndtering for rådgivere i hele filialnettet for at styrke både kundeservice og overholdelse af dokumentationskrav.
+Ledelsesmæssigt ansvar og hverdagsopgaver:
+- Styrede udbudsforløb, kravspecifikation, leverandørevaluering og kontraktforhandling sammen med indkøb og jura.
+- Ledte implementeringsfasen med ansvar for tidsplan, økonomi, datamigreringsplan og leverandøropfølgning.
+- Koordinerede lokale ambassadører i filialerne og planlagde træning for over 300 medarbejdere.
+- Sikrede systematisk opfølgning på fejl og mangler frem til endelig godkendelse af leverancen.
+Resultat: Systemet blev taget i brug i alle filialer til tiden og gav rådgiverne markant hurtigere adgang til kunde- og lånedokumenter.
+
+Dansk pengeinstitut (bank)
+Rolle: Projektleder
+Periode: Fra december 2012 til december 2014 (2 år)
+Baggrund: Pengeinstituttet havde behov for en dedikeret projektleder til at styre en portefølje af mindre og mellemstore ændrings- og afviklingsprojekter i betalings- og kontoområdet.
+Ledelsesmæssigt ansvar og hverdagsopgaver:
+- Ledte løbende projekter fra opstart til afslutning med fokus på tidsplan, bemanding og budgetoverholdelse.
+- Koordinerede prioritering af opgaver mellem forretningsansvarlige i betalingsafdelingen og interne it-ressourcer.
+- Udarbejdede beslutningsoplæg, risikovurderinger og statusrapporter til it-ledelsen.
+- Sikrede ordentlig testplanlægning og driftsoverdragelse for hver enkelt ændringspakke.
+Resultat: Porteføljen opnåede høj leveringssikkerhed og langt bedre gennemsigtighed i ressourceforbruget på tværs af området.
+
+UDDANNELSE OG CERTIFICERINGER
+- Cand.polit., dansk universitet, afsluttet 2011
+- PRINCE2 Practitioner certificering
+- SAFe certificeret agil programleder
+- Scrum Master certificering
+- ITIL grundlæggende certificering i it-serviceledelse
+
+SPROG OG SIKKERHEDSGODKENDELSE
+- Dansk: Modersmål
+- Engelsk: Flydende i skrift og tale, herunder bestyrelses- og styregrupperapportering
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

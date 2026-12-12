@@ -1,23 +1,143 @@
-Testkonsulent 130
-Mail: konsulent130@example.com
-Telefon: +45 00 00 01 30
-Adresse: Testvej 130, 0000 Testby
+TESTKONSULENT 130
+Dataingeniør | Offentlig sektor | Aktiv konsulent
 
+Mail: konsulent130@example.com | Telefon: +45 00 00 01 30 | Adresse: Testvej 130, 0000 Testby
+Sprog: Dansk | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+
+------------------------------------------------------------------------
 PROFIL
-Dataingeniør med fem års erfaring fra den offentlige sektor i perioden 2021 til 2026. Testkonsulent 130 bygger, skriver og vedligeholder robuste dataløsninger, der giver offentlige myndigheder pålidelige tal til styring og opfølgning.
+------------------------------------------------------------------------
 
-PROJEKTER I DEN OFFENTLIGE SEKTOR
+Testkonsulent 130 er dataingeniør med fem års erfaring i den offentlige sektor fra januar 2022 til december 2026. Han har specialiseret sig i at udvikle, modellere og kvalitetssikre datagrundlag for statslige styrelser, kommuner, kommunale it-fællesskaber og regionale forvaltninger, hvor korrekte tal, sporbarhed og gennemsigtighed i beregninger er helt centrale.
 
-Statslig styrelse, dataingeniør (2025 til 2026)
-I det seneste år udviklede og fejlrettede Testkonsulent 130 nye datapipelines med fokus på store datamængder. Konsulenten skrev behandlingskode i Python og Spark for at sikre hurtig indlæsning og validering, samtidig med at eksisterende datatransformationer i dbt og udtræk i SQL blev vedligeholdt og optimeret.
+I det daglige samarbejde er han nysgerrig, grundig og nem at tale med. Han bruger tid på at forstå, hvordan sagsbehandlere, økonomer og analytikere rent faktisk anvender data, så modellerne afspejler forretningens virkelighed og ikke blot tekniske antagelser. Når fejl i kildedata opstår kort før vigtige offentliggørelser eller budgetopfølgninger, arbejder Testkonsulent 130 roligt og struktureret med at isolere fejlårsagen, rette datastrømmen og indbygge automatiske kontroller, så fejlen ikke gentager sig.
 
-Offentlig forvaltning, dataingeniør (2024 til 2025)
-Programmerede og vedligeholdt strukturerede datamodeller i dbt samt komplekse forespørgsler og visninger i SQL. Samarbejdede tæt med forretningsanalytikere om datakvalitet og dokumenterede ændringer løbende i et agilt team efter Scrum.
+Teknisk står han stærkest i SQL med fem års daglig praksis gennem alle ansættelser og opgaver. De seneste to år har han desuden opbygget solid praktisk erfaring med moderne datamodellering og test i dbt, og gennem det seneste år i 2026 har han udvidet værktøjskassen med kodebaseret databehandling i Python og distribueret behandling af store datamængder i Spark.
 
-Kommunalt datasamarbejde, dataingeniør (2021 til 2024)
-Skrev, testede og vedligeholdt udtræk, sammenstillinger og datakvalitetstjek i SQL i tre år, hvilket lagde fundamentet for konsulentens samlede fem års praktiske erfaring med SQL. Deltagelse i faste sprintplanlægninger og tværfaglig sparring med fagkontorer.
+------------------------------------------------------------------------
+ERFARINGSOVERBLIK
+------------------------------------------------------------------------
 
-KURSER OG FORMALIA
-Kurser i Scrum, agil leverance og offentlig forvaltningspraksis.
-Sprog: Dansk i skrift og tale.
-Sikkerhedsgodkendelse: Testkonsulent 130 er sikkerhedsgodkendt.
+Rolle: Dataingeniør i den offentlige sektor (5 år, januar 2022 til december 2026)
+Teknologier (udvikling, kodning, vedligeholdelse og fejlretning):
+- SQL: 5 år (2022 til december 2026)
+- dbt: 2 år (2025 til december 2026)
+- Spark: 1 år (2026)
+- Python: 1 år (2026)
+
+------------------------------------------------------------------------
+PROJEKTER OG ANSÆTTELSER
+------------------------------------------------------------------------
+
+Statslig forvaltnings- og analysestyrelse | Offentlig sektor
+Periode: Januar 2026 til december 2026 (1 år)
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund:
+Styrelsen modtager store, løbende indberetninger fra landets kommuner og flere centrale registre og havde brug for at omlægge sin databehandling, så sammenkørsler kunne afvikles hurtigere og med langt højere datakvalitet til støtte for ministerbetjening og lovforberedende analyser.
+
+Fokus og leverance i hverdagen:
+- Programmerede databehandlingsjob til store datamængder i Spark og Python, så tunge sammenkørsler på tværs af flere årgange kunne afvikles stabilt inden for natvinduet.
+- Udviklede strukturerede transformationslag og automatiske kvalitetstests i dbt oven på indlæste grunddata.
+- Skrev komplekse datamodeller, beregningslogik og afstemningsforespørgsler i SQL til verifikation mod forretningens nøgletal.
+- Fejlrettede fejlbehæftede indberetningsfiler og skrev kontroller i Python, der fangede manglende felter og forkerte formater ved indgangen.
+- Vedligeholdt daglige kørsler og dokumenterede datalinjer og definitioner sammen med styrelsens analytikere.
+
+Resultat og overdragelse:
+Kørselstiden på de største kvartalsvise sammenkørsler blev reduceret markant, og datakvalitetsfejl blev opdaget automatisk, før tallene nåede ud til sagsbehandlere og analytikere. Koden og modellerne blev overdraget til styrelsens interne datateam.
+Teknologier: Spark, Python, dbt, SQL.
+
+------------------------------------------------------------------------
+
+Kommunalt data- og it-fællesskab | Offentlig sektor
+Periode: Januar 2025 til december 2025 (1 år)
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund:
+Et fælleskommunalt it-selskab skulle bygge et fælles, gennemsigtigt datagrundlag for ledelses- og økonomiinformation på tværs af deltagende kommuner, så nøgletal blev opgjort efter de samme definitioner.
+
+Fokus og leverance i hverdagen:
+- Udviklede hele transformationslaget fra rå udtræk til færdige forretningsmodeller i dbt.
+- Skrev genanvendelige forespørgsler, datarengøringsregler og forretningsberegninger i SQL.
+- Programmerede automatiske datatests i dbt for unikke nøgler, manglende relationer og brud på gyldige værdiområder.
+- Fejlrettede uoverensstemmelser mellem kommunernes lokale kildesystemer og det fælles datagrundlag i tæt dialog med økonomikonsulenter.
+- Vedligeholdt dokumentation af felter og beregningsregler direkte i projektet og gennemgik ændringer med kolleger før idriftsættelse.
+
+Resultat og overdragelse:
+Kommunerne fik ensartede og dokumenterede nøgletal med hurtig fejlsøgning ved afvigelser. Løsningen blev overdraget til fællesskabets faste dataforvaltningsgruppe.
+Teknologier: dbt, SQL.
+
+------------------------------------------------------------------------
+
+Regional sundheds- og driftsforvaltning | Offentlig sektor
+Periode: Foråret 2024 til december 2024
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund:
+Forvaltningen oplevede stigende kørselstider og tilbagevendende afvigelser i de daglige datagrundlag, der blev brugt til kapacitetsplanlægning og driftsopfølgning på tværs af afdelinger.
+
+Fokus og leverance i hverdagen:
+- Vedligeholdt og omskrev eksisterende, tunge dataindlæsninger og sammenstillinger i SQL for at forbedre hastighed og læsbarhed.
+- Udviklede nye visninger og afstemningstabeller i SQL til daglig kontrol af indlæste poster.
+- Fejlrettede fejl i historiske dataopdateringer og lukkede huller i håndteringen af rettede sager.
+- Programmerede oprydnings- og kontrolrutiner i SQL, som gjorde det nemt for driftsgruppen at se årsagen ved fejlslagne kørsler.
+
+Resultat og overdragelse:
+De daglige kørsler blev mere stabile og færdige før normal arbejdstids begyndelse, og ansvaret blev overdraget til forvaltningens interne datagruppe.
+Teknologier: SQL.
+
+------------------------------------------------------------------------
+
+Statslig kontrol- og tilsynsmyndighed | Offentlig sektor
+Periode: 2023 til foråret 2024
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund:
+Myndigheden ønskede at styrke sit datagrundlag for risikobaseret udvælgelse af tilsynssager ved at samle data fra flere interne fagsystemer i én ensartet datamodel.
+
+Fokus og leverance i hverdagen:
+- Udviklede sammenstillinger, datamodeller og udsøgningsregler i SQL i tæt samarbejde med tilsynsmedarbejdere.
+- Skrev kontrolforespørgsler i SQL til at opdage dubletter, manglende stamdata og ulogiske datointervaller.
+- Fejlrettede dataindlæsninger, der tidligere gav skæve opgørelser ved skift mellem regnskabsår.
+- Vedligeholdt faste datatabeller og leverede ad hoc udtræk til interne evalueringer og opfølgning.
+
+Resultat og overdragelse:
+Tilsynsmedarbejderne fik et pålideligt og opdateret udsøgningsgrundlag, som reducerede manuel kontroltid i hverdagen. Dokumentation og scripts blev overdraget til myndighedens faste it-afdeling.
+Teknologier: SQL.
+
+------------------------------------------------------------------------
+
+Større dansk kommune | Offentlig sektor
+Periode: Januar 2022 til december 2022 (1 år)
+Rolle: Dataingeniør
+
+Forretningsmæssig baggrund:
+Kommunen samlede sine dataopgaver i en ny tværgående enhed med mål om at erstatte manuelle udtræk med faste, ensartede datatabeller til borgerservice og økonomi.
+
+Fokus og leverance i hverdagen:
+- Programmerede faste datatabeller, sammenstillinger og månedlige opgørelsesgrundlag i SQL.
+- Vedligeholdt de daglige datakørsler og fulgte op på afvigelser indmeldt fra forvaltningerne.
+- Fejlrettede fejl i eksisterende udtræk og fjernede forældede specialforespørgsler, der gav modstridende tal.
+- Skrev enkle beskrivelser af datadefinitioner, så sagsbehandlere og økonomer kendte grundlaget for tallene.
+
+Resultat og overdragelse:
+Flere centrale månedsopgørelser blev samlet på ét fælles datagrundlag med færre manuelle fejl, og arbejdet blev overdraget til kommunens interne dataenhed.
+Teknologier: SQL.
+
+------------------------------------------------------------------------
+UDDANNELSE, CERTIFICERINGER, SPROG OG SIKKERHEDSGODKENDELSE
+------------------------------------------------------------------------
+
+Uddannelse:
+- Professionsbachelor i it og datavidenskab, dansk professionshøjskole (2021)
+
+Kurser og metodecertificeringer:
+- Scrum Developer
+- ITIL Foundation
+- Kursus i agil leverance og datakvalitet i den offentlige sektor
+
+Sprog:
+- Dansk (modersmål, flydende i skrift og tale)
+
+Sikkerhedsgodkendelse:
+- Gyldig sikkerhedsgodkendelse til arbejde med fortrolige offentlige data og systemer.

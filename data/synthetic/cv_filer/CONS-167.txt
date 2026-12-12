@@ -1,12 +1,75 @@
+CURRICULUM VITAE
+
 Testkonsulent 167
-Mail: konsulent167@example.com
+E-mail: konsulent167@example.com
 Telefon: +45 00 00 01 67
 Adresse: Testvej 167, 0000 Testby
+Status: Midlertidigt inaktiv efter afsluttet projektforløb i efteråret 2026
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse
 
-Testkonsulent 167 har arbejdet som IT-projektleder i den offentlige sektor i tre år fra 2023 til 2026. Fokus har ligget på styring af driftskritiske forvaltningssystemer, hvor stram opfølgning på tidsplaner, økonomi og interessenter er afgørende for borgerbetjeningen.
+PROFIL
 
-I perioden 2023 til 2026 har vedkommende været ansvarlig for et løbende moderniserings- og stabiliseringsforløb hos en offentlig styrelse. Her styrede konsulenten tværfaglige teams og eksterne leverandører, som arbejdede med kernekomponenter på z/OS, databasemiljøer i DB2 og transaktionsafvikling i CICS. Opgaven indebar budgetopfølgning, risikolog, ugentlig rapportering til direktionen og koordinering af testvinduer med forretningskontorerne. Gennem alle tre år har arbejdet været forankret i PRINCE2 og ITIL med klare beslutningspunkter og formel overdragelse til drift.
+Testkonsulent 167 er en rolig, handlingsorienteret it-projektleder med tre års fokuseret erfaring fra den offentlige sektor. Erfaringen stammer fra store, samfundskritiske forvaltningssystemer, hvor stramme lovfrister, mange myndighedsinteressenter og krav om stabil drift stiller høje krav til både planlægning og kommunikation.
 
-Fra 2024 til 2026, altså gennem to år, ledte Testkonsulent 167 desuden et delprojekt omkring vedligeholdelse og dokumentation af forretningsregler i COBOL på samme platform. Rollen bestod i at afstemme prioriteringer mellem jurister, produktejere og tekniske specialister, planlægge udgivelser og håndtere afhængigheder til både z/OS, DB2 og CICS uden selv at udføre teknisk udvikling.
+I projektarbejdet lægger Testkonsulent 167 vægt på klare aftaler, synlig risikostyring og tæt kontakt til både forretningsejere, leverandører og tekniske specialister. Når et projekt rammer uforudsete afhængigheder eller ændrede politiske deadlines, skaber konsulenten overblik ved at skille væsentligt fra uvæsentligt, samle de rigtige beslutningstagere og få aftalt realistiske delmål. Samarbejdet er direkte og tillidsskabende, uden unødigt bureaukrati, men med respekt for de styringsmodeller og revisionskrav, der gælder i statslige, regionale og kommunale organisationer.
 
-Konsulenten har gennemført kurser i PRINCE2 Foundation, offentlig projektmodel og agil leverance. Begår sig sikkert på både dansk og engelsk i skrift og tale. Har en gyldig sikkerhedsgodkendelse.
+Ud over projektledelse på dansk arbejder konsulenten ubesværet på engelsk i dialogen med internationale drifts- og udviklingsleverandører.
+
+FAGLIGT OVERBLIK
+
+- Rolle: Projektleder, it-projektleder og leveranceprojektleder (3 års samlet erfaring, november 2023 til oktober 2026).
+- Branche: Offentlig sektor (statslige styrelser, offentlige myndigheder, kommunale fællesskaber og regional forvaltning).
+- Teknologisk domæne i ledede projekter: z/OS (3 år), DB2 (3 år), CICS (3 år) og COBOL (2 år).
+- Styrker: Budget- og tidsplansstyring, leverandørkoordinering, styregrupperapportering, test- og idriftsættelsesledelse samt overdragelse til stabil drift.
+
+PROJEKTHISTORIK
+
+Statslig forvaltningsstyrelse (offentlig sektor)
+Periode: November 2025 til oktober 2026
+Rolle: It-projektleder
+
+Styrelsen skulle gennemføre et større lovændrings- og moderniseringsspor i et centralt udbetalings- og sagsbehandlingssystem med meget stramme ikrafttrædelsesdatoer. Testkonsulent 167 ledte projektet fra opstart og afklaring til produktionssætning og efterfølgende stabiliseringsperiode.
+
+I hverdagen styrede konsulenten tidsplan, økonomi og risikolog for et tværfagligt hold bestående af forretningsspecialister, testere og tekniske teams hos en ekstern leverandør. Konsulenten koordinerede ændringsleverancer på tværs af kerneplatformen på z/OS, databaselaget i DB2, transaktionsafviklingen i CICS samt de forretningskritiske programmer i COBOL. Der blev gennemført ugentlige statusmøder med leverandøren på både dansk og engelsk, udarbejdet beslutningsoplæg til styregruppen og sikret fuld sporbarhed i godkendelsestest før overgang til drift. Projektet blev leveret til tiden inden for det aftalte budget og overdraget med nul kritiske driftsfejl ved opstart.
+
+Landsdækkende offentlig it-myndighed (offentlig sektor)
+Periode: November 2024 til oktober 2025
+Rolle: Leveranceprojektleder
+
+Myndigheden stod over for en omfattende opdatering af centrale borger- og registerfunktioner, hvor tidligere projekter havde haft udfordringer med sene fejlfund og uklare snitflader mellem interne teams og leverandør.
+
+Konsulenten var ansvarlig for at lede den samlede leveranceplan, havde delansvar for projektets budget og koordinerede afhængigheder mellem tre delprojekter. Arbejdet omfattede styring af leverancer i et klassisk stormaskinemiljø baseret på z/OS, DB2, CICS og COBOL, herunder stram koordinering af testdata, godkendelsestest og fejlrettelsesrunder. Konsulenten indførte faste milepælsgennemgange og tydelige acceptkriterier før hver overdragelse til test, hvilket reducerede antallet af afviste leverancer mærkbart og gav ledelsen et mere retvisende billede af fremdriften.
+
+Kommunalt it-fællesskab (offentlig sektor)
+Periode: Maj 2024 til oktober 2024
+Rolle: Projektleder
+
+Det kommunale it-fællesskab ønskede at nedbringe driftsforstyrrelser og skabe en mere forudsigelig frigivelsesproces for et fælles kerneregister, som blev anvendt af en lang række kommuner hver dag.
+
+Som projektleder ledte konsulenten et målrettet stabiliserings- og procesprojekt i tæt samarbejde med driftsansvarlige, kommunale repræsentanter og tekniske eksperter. Konsulenten koordinerede ændringsvinduer, prioriterede indsatsområder i samarbejde med produktansvarlige og fulgte op på tekniske indsatser rettet mod z/OS, DB2 og CICS. Der blev udarbejdet en ny drifts- og beredskabsplan, som blev forankret i organisationen inden projektets afslutning.
+
+Regionalt offentligt myndighedscenter (offentlig sektor)
+Periode: November 2023 til april 2024
+Rolle: Projektleder
+
+I forbindelse med øget datamængde og skærpede krav til svartider i regionale kernesystemer havde myndigheden behov for at styre et samlet kapacitets- og opgraderingsprojekt.
+
+Konsulenten planlagde og styrede projektets faser, holdt styr på leverandørkontrakter og koordinerede tekniske afprøvninger på z/OS, DB2 og CICS. Opgaven indebar tæt dialog med både interne systemejere og eksterne driftspartnere for at sikre, at planlagte omlægninger blev gennemført i aftalte weekendvinduer uden påvirkning af den daglige sagsbehandling. Projektet blev afsluttet planmæssigt med fuld dokumentation til driftsorganisationen.
+
+UDDANNELSE, CERTIFICERINGER OG PRAKTISKE FORHOLD
+
+Uddannelse:
+- Cand.merc. i projektledelse og forretningsudvikling, dansk handelshøjskole (2023)
+- HA i erhvervsøkonomi, dansk handelshøjskole (2021)
+
+Certificeringer og kurser:
+- PRINCE2 Practitioner
+- IPMA niveau D
+- Scrum og agil projektstyring i offentlige it-projekter
+- Kursus i offentlig udbuds- og leverandørstyring
+
+Sprog og sikkerhedsgodkendelse:
+- Dansk: Modersmål.
+- Engelsk: Flydende i skrift og tale, anvendt løbende i internationalt leverandørsamarbejde.
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

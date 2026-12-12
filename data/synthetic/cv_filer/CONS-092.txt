@@ -1,20 +1,54 @@
-Testkonsulent 092
-konsulent092@example.com | +45 00 00 00 92 | Testvej 92, 0000 Testby
+# Testkonsulent 092
 
-FAKTABOKS
-Rolle: Sikkerheds- og IT-arkitekt (to års erfaring, 2024 til 2026)
-Branche: Offentlig sektor
-Sprog: Dansk og engelsk
-Status på sikkerhedsgodkendelse: Sikkerhedsgodkendt
+**Kontakt:** konsulent092@example.com | +45 00 00 00 92 | Testvej 92, 0000 Testby  
+**Fagområde:** Sikkerheds- og it-arkitekt i den offentlige sektor  
+**Sprog:** Dansk og engelsk  
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse  
 
-ARKITEKTURERFARING
-Testkonsulent 092 har siden 2024 arbejdet som arkitekt i den offentlige sektor med fokus på informationssikkerhed og robust it-arkitektur. Konsulenten tegner løsninger, der forener lovkrav med praktisk drift, og samarbejder tæt med jurister, driftsansvarlige og projektledere om at omsætte krav til konkrete arkitekturbeslutninger.
+---
 
-UDVALGTE LEVERANCER (2024 TIL 2026)
-* ISO 27001 (to år): Fastlagde arkitekturkrav, kontrolrammer og dokumentationsstruktur til styrelsens informationssikkerhedsledelsessystem.
-* Zero Trust (to år): Designede målarkitektur for identitetsbaseret adgangsstyring og netværkssegmentering på tværs af offentlige fagsystemer.
-* NIS2 (et år, 2025 til 2026): Var arkitekt for tekniske sikkerhedstiltag, beredskabsdesign og leverandørkrav i forberedelsen til NIS2-efterlevelse.
-* SIEM (et år, 2025 til 2026): Tegnede løsningen for central logopsamling, hændelseskorrelation og overvågningsarkitektur i samarbejde med sikkerhedsdriften.
+## Profil og arbejdsform
 
-UDDANNELSE OG CERTIFICERINGER
-Testkonsulent 092 er uddannet cand.it. og har gennemført kurser i TOGAF, ITIL samt offentlig risikostyring.
+Testkonsulent 092 er sikkerhedsarkitekt med to års fokuseret erfaring fra december 2024 til december 2026 i den offentlige sektor. Arbejdet har gennem begge år koncentreret sig om at designe sammenhængende sikkerhedsarkitekturer, fastlægge målarkitektur og omsætte myndighedskrav til klare tekniske principper, som både ledelse, drift og leverandører kan styre efter. Konsulenten har to års praktisk arkitekterfaring med ISO 27001 og Zero Trust samt et års målrettet erfaring med NIS2 og SIEM.
+
+I samarbejdet er Testkonsulent 092 rolig, struktureret og konkret. Offentlige projekter rummer ofte mange interessenter med forskellige hensyn, fra jurister og informationssikkerhedskoordinatorer til driftsansvarlige og systemejere. Konsulentens styrke er at skære igennem uklarheder, tegne overskuelige arkitekturmodeller og sikre, at sikkerhedskrav ikke ender som ubrugelige papirøvelser, men bliver indarbejdet i konkrete designbeslutninger. Når tidsplaner presses af tilsyn, revision eller politiske deadlines, holder konsulenten fokus på risikobaseret prioritering og tydelige beslutningsoplæg. Kommunikation foregår ubesværet på både dansk og engelsk i både skriftlige arkitekturdokumenter og workshops.
+
+---
+
+## Kundeopgaver i den offentlige sektor
+
+### Sikkerhedsarkitekt hos statslig styrelse med samfundskritisk drift (offentlig)
+**Juni 2026 til december 2026**
+
+Styrelsen stod over for skærpede krav til modstandskraft, hændelseshåndtering og dokumentation af sikkerhedskontroller på tværs af flere centrale fagsystemer. Opgaven handlede om at skabe en fælles arkitekturramme, der samlede både lovkrav og den tekniske sikkerhedsretning for de kommende år.
+
+Som sikkerhedsarkitekt designede konsulenten styrelsens målarkitektur for efterlevelse af NIS2 og koblede kravene direkte til eksisterende ledelsessystemer under ISO 27001. Derudover tegnede konsulenten referencearkitekturen for overgangen mod Zero Trust med tydelige principper for segmentering, adgangskontrol og løbende verifikation mellem fagsystemer og brugere. I tæt dialog med sikkerhedsdriften fastlagde konsulenten desuden arkitekturkravene til central logopsamling og korrelation i en SIEM-løsning, herunder hvilke hændelsestyper der skulle indgå for at understøtte rettidig indberetning under NIS2. Arbejdet omfattede også arkitekturgennemgang af nye leverandørleverancer og udarbejdelse af beslutningsoplæg til arkitekturrådet.
+
+Ved opgavens afslutning forelå en godkendt målarkitektur, opdaterede sikkerhedsprincipper og et prioriteret implementeringsspor, som styrelsens interne arkitekter overtog. Teknologier og rammeværk i opgaven: NIS2, ISO 27001, Zero Trust og SIEM.
+
+### It-arkitekt for informationssikkerhed hos kommunalt it-fællesskab (offentlig)
+**December 2025 til maj 2026**
+
+Det kommunale it-fællesskab betjente en række kommuner med delte platforme og fagsystemer og havde brug for at løfte det fælles sikkerhedsniveau i takt med nye krav til kritisk infrastruktur og overvågning.
+
+Testkonsulent 092 var arkitekt for et sammenhængende design, der forbandt organisatoriske kontroller fra ISO 27001 med de tekniske krav i NIS2. Konsulenten designede de overordnede principper for netværks- og adgangsarkitektur efter Zero Trust, så kompromittering i en del af miljøet ikke frit kunne sprede sig til fælles borgersystemer. Samtidig tegnede konsulenten den arkitektoniske opsætning af logkilder, alarmeringsniveauer og ansvarsfordeling omkring fællesskabets SIEM-platform, så hændelser kunne opsamles ensartet på tværs af de tilknyttede kommuner. Undervejs blev der afholdt workshops med systemejere og driftsansvarlige for at afklare tekniske grænseflader og leverandørkrav i kommende udbud.
+
+Leverancen resulterede i en vedtaget referencearkitektur, kravspecifikationer til fremtidige anskaffelser og en konkret plan for indfasning. Teknologier og rammeværk i opgaven: NIS2, ISO 27001, Zero Trust og SIEM.
+
+### Løsnings- og sikkerhedsarkitekt hos regional offentlig myndighed (offentlig)
+**I et år fra december 2024 til november 2025**
+
+Myndigheden ønskede at styrke sin modenhed inden for informationssikkerhed og erstatte historiske tillidsmodeller med en mere struktureret og ensartet tilgang på tværs af afdelinger og eksterne leverandører.
+
+I denne opgave var konsulenten arkitekt for myndighedens tekniske kontrolramme forankret i ISO 27001 og designede et trinvist skifte mod Zero Trust på centrale arbejdsgange og fagsystemer. Konsulenten fastlagde arkitekturstandarder for klassificering af systemer, opdeling i sikkerhedszoner og krav til adgangsstyring for både interne medarbejdere og eksterne konsulenter. Derudover udarbejdede konsulenten arkitekturvurderinger ved indkøb og opgradering af fagsystemer, deltog i opfølgning på revisionsbemærkninger og hjalp projektteams med at indbygge sikkerhed fra opstartsfasen.
+
+Ved afslutningen havde myndigheden etableret faste arkitekturprincipper, et opdateret kontrolkatalog og en fælles skabelon for sikkerhedsvurderinger, som blev forankret i den interne it-organisation. Teknologier og rammeværk i opgaven: ISO 27001 og Zero Trust.
+
+---
+
+## Uddannelse, certificeringer og øvrige oplysninger
+
+Konsulenten er uddannet **cand.merc.(it)** fra et dansk universitet (2024) med speciale i it-styring og informationssikkerhed i offentlige organisationer. Derudover har konsulenten gennemført generelle metodecertificeringer i **TOGAF Foundation**, **ITIL Foundation** samt kurser i **agil leverance** og offentlig udbudspraksis.
+
+**Sprog:** Dansk på modersmålsniveau og engelsk på forhandlingsniveau i skrift og tale.  
+**Sikkerhedsgodkendelse:** Indehaver af gyldig sikkerhedsgodkendelse.

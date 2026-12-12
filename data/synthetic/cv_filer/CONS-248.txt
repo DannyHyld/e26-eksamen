@@ -1,22 +1,183 @@
-Testkonsulent 248
+Konsulentprofil: Testkonsulent 248
+
+Stamdata og status
+Navn: Testkonsulent 248
 Mail: konsulent248@example.com
 Telefon: +45 00 00 02 48
 Adresse: Testvej 248, 0000 Testby
+Tilgængelighedsstatus: Frameldt (pt. ikke aktivt søgende efter nye konsulentopgaver)
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Hovedpunkter
-* 15 års erfaring som systemudvikler i den offentlige sektor.
-* 14 års praktisk programmering og vedligeholdelse på z/OS.
-* 12 års erfaring med at skrive, tilrette og fejlrette kørsler i JCL.
-* 11 års kodning af forretningslogik og lovændringer i COBOL.
-* Sikkerhedsgodkendt, taler og skriver dansk og engelsk.
+Kort om profilen og arbejdsformen
 
-Udvalgte opgaveforløb
+Specialiseret seniorudvikler med 15 års sammenhængende erfaring fra store, samfundskritiske fagsystemer i den offentlige sektor. Gennem hele karrieren har omdrejningspunktet været stabil og veldokumenteret udvikling på stormaskineplatformen med z/OS, JCL og COBOL. Opgaverne har spændt fra lovpligtige årsopdateringer og nyudvikling af komplekse beregningsregler til dybdegående fejlretning og strømlining af tunge batchkørsler.
 
-Driftssikre offentlige udbetalingssystemer
-Gennem en længere årrække i den offentlige forvaltning har Testkonsulent 248 arbejdet som fast tilknyttet udvikler på centrale register- og udbetalingsløsninger. Konsulenten programmerede lovbestemte satsændringer og nye beregningsregler i COBOL over elleve år, hvor præcision og sporbarhed var afgørende for rettidige udbetalinger. Parallelt hermed skrev og vedligeholdt konsulenten natlige batchforløb i JCL gennem tolv år samt fejlrettede komplekse afbrydelser i tæt samarbejde med driftsoperatører og forretningseksperter.
+I dagligdagen er Testkonsulent 248 kendetegnet ved stor grundighed, ro under pres og evnen til at sætte sig hurtigt ind i store, ældre kodebaser med mangelfuld dokumentation. Samarbejdet med sagsbehandlere, jurister, testere og driftsfolk fungerer gnidningsfrit, fordi tekniske konsekvenser forklares i et klart og konkret dansk sprog. Når kritiske kørsler stopper om natten eller nye lovkrav skal i drift med kort frist, arbejder Testkonsulent 248 metodisk, dokumenterer alle ændringer og afleverer kode, der kan vedligeholdes sikkert i mange år frem.
 
-Videreudvikling af offentlig værtsplatform
-I fjorten år ud af de i alt femten år som offentlig udvikler har Testkonsulent 248 kodet, testet og vedligeholdt applikationskomponenter i miljøer baseret på z/OS. Arbejdet omfattede løbende optimering af kørselstider, fejlfinding i produktionshændelser og dokumentation af tekniske ændringer efter ITIL-retningslinjer.
+Kompetenceoversigt
 
-Kurser og samarbejde
-Har gennemført kurser i Scrum, ITIL Foundation og struktureret systemtest. Testkonsulent 248 indgår naturligt i tværfaglige teams og formidler tekniske problemstillinger klart på både dansk og engelsk. Aktiv sikkerhedsgodkendelse foreligger.
+Rolle og branche:
+- Udvikler i den offentlige sektor: 15 år (januar 2012 til december 2026)
+
+Teknologisk erfaring:
+- z/OS: 14 år (offentlig)
+- JCL: 12 år (offentlig)
+- COBOL: 11 år (offentlig)
+
+Kerneområder i det daglige udviklingsarbejde:
+- Nyudvikling, videreudvikling og refaktorering af forretningslogik i COBOL
+- Opsætning, vedligeholdelse og fejlretning af batchkørsler og jobstrømme i JCL
+- Arbejde i drifts- og udviklingsmiljøer på z/OS, herunder ydeevneoptimering og fejlanalyse
+- Lovændringer, årsafslutninger, datakontrol og afstemning i statslige, regionale og kommunale systemer
+
+Projekt- og ansættelseshistorik (2012 til 2026)
+
+[Januar 2025 til december 2026] Statslig skatte- og inddrivelsesmyndighed (Offentlig) | Senior systemudvikler
+Myndigheden skulle gennemføre omfattende lovtilpasninger i beregnings- og inddrivelsessystemer med millioner af årlige borger- og virksomhedssager på z/OS.
+
+Hverdagsopgaver som udvikler:
+- Udviklede nye beregnings- og afstemningsprogrammer i COBOL på baggrund af detaljerede lov- og forretningsspecifikationer.
+- Skrev og tilpassede omfattende jobstrømme i JCL til månedlige og årlige massekørsler med strenge krav til afviklingsrækkefølge.
+- Vedligeholdt eksisterende opkrævningsmoduler på z/OS og gennemgik kodeændringer sammen med yngre udviklere i teamet.
+- Fejlrettede afvigelser opstået under integreret systemtest og efter produktionssætning af nye regler.
+- Programmerede kontrol- og fejlrapporter, som gav forretningen dagligt overblik over afviste poster.
+
+Effekt:
+Samtlige lovændringer blev sat i produktion til årsskiftet uden forsinkelser, og afviklingstiden på den månedlige hovedkørsel blev forkortet med 25 procent.
+
+Teknologier: z/OS, JCL, COBOL
+
+[Januar 2023 til december 2024] Offentlig pensions- og udbetalingsinstitution (Offentlig) | Specialistudvikler
+Institutionen varetog månedlige udbetalinger til hundredtusindvis af borgere og havde brug for høj driftssikkerhed i forbindelse med ny lovgivning om regulering og efterbetaling.
+
+Hverdagsopgaver som udvikler:
+- Programmerede nye moduler i COBOL til automatisk efterregulering af udbetalinger ved ændrede borgergrunddata.
+- Skrev nye og opdaterede eksisterende JCL-jobs til styring af forberedelseskørsler, udbetalingsfiler og kontroludtræk.
+- Vedligeholdt kritiske afviklingsrutiner på z/OS og deltog i vagtberedskab ved de månedlige hovedudbetalinger.
+- Fejlrettede komplekse fejl i historiske beregningsprogrammer, hvor fejl kun opstod for sjældne sagskombinationer.
+- Udviklede testdataopstillinger og gennemførte omfattende regressionstests før hver produktionssætning.
+
+Effekt:
+Andelen af sager, der krævede manuel genberegning hos sagsbehandlerne, faldt med 45 procent, og samtlige månedlige udbetalinger gennemførtes fejlfrit.
+
+Teknologier: z/OS, JCL, COBOL
+
+[Januar 2021 til december 2022] Statslig register- og datastyrelse (Offentlig) | Senior applikationsudvikler
+Styrelsen skulle styrke datakvaliteten og opdateringshastigheden i et landsdækkende grundregister, som forsynede både statslige og kommunale aftagere med daglige udtræk.
+
+Hverdagsopgaver som udvikler:
+- Udviklede nye validerings- og berigelsesprogrammer i COBOL til behandling af daglige indberetninger til registeret.
+- Skrev og optimerede JCL-afviklingskæder, så udtræk til eksterne offentlige aftagere blev leveret tidligere på natten.
+- Vedligeholdt programmer og fildefinitioner på z/OS i tæt samarbejde med styrelsens driftsgruppe.
+- Fejlrettede inkonsistenser i leverede udtræksfiler og indførte skærpede afstemningskontroller i natkørslerne.
+- Programmerede særlige oprydningskørsler til håndtering af historiske dataafvigelser i registeret.
+
+Effekt:
+Leveringssikkerheden for de daglige dataudtræk steg til 99,8 procent, og antallet af fejlmeldinger fra aftagermyndigheder blev mere end halveret.
+
+Teknologier: z/OS, JCL, COBOL
+
+[Januar 2019 til december 2020] Kommunalt it-fællesskab for borgerservice (Offentlig) | Systemudvikler
+Det kommunale fællesskab vedligeholdt og videreudviklede centrale sags- og udbetalingssystemer på vegne af en større kreds af danske kommuner.
+
+Hverdagsopgaver som udvikler:
+- Udviklede nye funktioner i COBOL til håndtering af ændrede takster, beløbsgrænser og oplysningskrav over for borgerne.
+- Skrev og opdaterede JCL-jobs til periodiske massekørsler, herunder årsbreve og automatiske kontroludtræk.
+- Fejlrettede produktionsfejl indmeldt fra kommunale sagsbehandlere og dokumenterede årsag samt rettelse i sagsloggen.
+- Vedligeholdt eksisterende programmer på z/OS med fokus på at bevare bagudkompatibilitet med tilstødende systemer.
+- Programmerede hjælperutiner til afstemning af testresultater mellem udviklings- og testmiljøer.
+
+Effekt:
+Årets to store lovpakker blev leveret rettidigt til alle tilsluttede kommuner, og sagsbehandlingstiden for tekniske fejlhenvendelser blev reduceret markant.
+
+Teknologier: z/OS, JCL, COBOL
+
+[Januar 2017 til december 2018] Statslig styrelse på transport- og registreringsområdet (Offentlig) | Senior udvikler
+Styrelsen gennemførte en opgradering af sit centrale registrerings- og afgiftsgrundlag for at understøtte nye beregningsmodeller og mere effektiv masseudsendelse af opkrævninger.
+
+Hverdagsopgaver som udvikler:
+- Programmerede nye afgifts- og opkrævningsregler i COBOL efter tæt afklaring med styrelsens fagkonsulenter.
+- Skrev nye JCL-kørselsplaner til ugentlige og månedlige massekørsler på z/OS.
+- Vedligeholdt og moderniserede ældre programmoduler for at mindske afhængigheder og gøre fremtidige ændringer hurtigere.
+- Fejlrettede fejl i udtræks- og afstemningsprogrammer efter ændringer i eksterne dataleverancer.
+- Udviklede strukturerede testforløb og bidrog til dokumentation af systemets samlede afviklingsflow.
+
+Effekt:
+De nye afgiftsmodeller blev indført uden afbrydelser i den daglige registrering, og fejlraten i de udsendte opkrævninger lå under 0,1 procent.
+
+Teknologier: z/OS, JCL, COBOL
+
+[Januar 2016 til december 2016] Regional sundheds- og patientadministrationsenhed (Offentlig) | Systemudvikler
+Enheden havde behov for vedligeholdelse og udvidelse af eksisterende afregnings- og rapporteringsprogrammer på z/OS for at leve op til nye nationale indberetningskrav.
+
+Hverdagsopgaver som udvikler:
+- Udviklede udvidede udtræks- og afregningsprogrammer i COBOL til månedlig indberetning af aktivitetsdata.
+- Skrev og tilpassede JCL-procedurer til styring af kørsler, sortering og filoverførsler i test- og driftsmiljøet på z/OS.
+- Fejlrettede afvigelser i eksisterende indberetningsfiler før afsendelse til centrale sundhedsmyndigheder.
+- Vedligeholdt eksisterende batchmoduler og udarbejdede klare driftsvejledninger til operatørerne.
+
+Effekt:
+Regionens månedlige indberetninger blev godkendt i første forsøg, og driftsafdelingen fik færre manuelle genkørsler.
+
+Teknologier: z/OS, JCL, COBOL
+
+[Januar 2015 til december 2015] Offentlig driftscentral for statslige fagsystemer (Offentlig) | Batch- og systemudvikler
+Driftscentralen havde mange forældede og uensartede kørselsopsætninger på tværs af flere statslige kunder og igangsatte et samlet oprydnings- og stabiliseringsforløb.
+
+Hverdagsopgaver som udvikler:
+- Skrev standardiserede JCL-procedurer til erstatning for manuelle og fejlbehæftede kørselsopsætninger på z/OS.
+- Vedligeholdt og ryddede op i afhængigheder mellem hundredvis af natlige batchjobs på tværs af flere fagsystemer.
+- Fejlrettede afbrudte natkørsler og udarbejdede faste genstartsanvisninger til driftsoperatørerne.
+- Programmerede automatiske kontroltrin i JCL, som stoppede fejlbehæftede kørsler tidligt, før følgesystemer blev påvirket.
+
+Effekt:
+Antallet af natlige jobafbrydelser blev reduceret med 40 procent, og den gennemsnitlige tid til genopretning faldt betydeligt.
+
+Teknologier: z/OS, JCL
+
+[Januar 2013 til december 2014] Større dansk kommune (Offentlig) | Systemudvikler
+Kommunen skulle overtage den daglige vedligeholdelse og videreudvikling af flere administrative systemer på z/OS efter udløb af en ældre driftsaftale.
+
+Hverdagsopgaver som udvikler:
+- Vedligeholdt og fejlrettede driftskritiske afviklingsrutiner og hjælpeprogrammer i kommunens z/OS-miljø.
+- Skrev teknisk dokumentation for eksisterende systemafhængigheder, filstrukturer og driftskørsler under overtagelsen.
+- Udviklede mindre kontrol- og overvågningsrutiner på z/OS til brug ved månedlige og kvartalsvise kørsler.
+- Deltagelse i løbende fejlsporing sammen med driftsafdelingen og kommunens systemforvaltere.
+
+Effekt:
+Kommunen gennemførte overtagelsen uden afbrydelser i den daglige drift og opbyggede et stabilt internt vedligeholdelsesteam.
+
+Teknologier: z/OS
+
+[Januar 2012 til december 2012] Offentlig uddannelses- og tilskudsmyndighed (Offentlig) | Udvikler
+Myndigheden havde brug for ekstra udviklingskapacitet til løbende fejlretning, vedligeholdelse og afklaring af fejl i eksisterende tilskuds- og beregningsrutiner ved ansøgningsrunder.
+
+Hverdagsopgaver som udvikler:
+- Fejlrettede fejl i beregnings- og sagsbehandlingsrutiner indmeldt af myndighedens sagsbehandlere i højsæsonen.
+- Vedligeholdt eksisterende programmoduler og opdaterede forretningsregler i takt med årlige satsændringer.
+- Skrev testscenarier og afstemte testkørsler mod fagafdelingens manuelle kontrolberegninger.
+- Dokumenterede rettelser og kendte afhængigheder til støtte for det øvrige udviklingshold.
+
+Effekt:
+Ansøgningsrunderne i 2012 blev afviklet inden for fastsatte sagsbehandlingsfrister og med høj datakvalitet.
+
+Teknologier: Vedligeholdelse og fejlretning i eksisterende offentlige fagsystemer
+
+Uddannelse, efteruddannelse og godkendelser
+
+Uddannelse:
+- Datamatiker, Dansk erhvervsakademi (2009 til 2011)
+
+Kurser og metodecertificeringer:
+- ITIL Foundation
+- Professional Scrum Developer (Scrum)
+- Kursus i effektiv fejlfinding og ydeevneoptimering i stormaskinemiljøer (2022)
+- Kursus i struktureret test og vedligeholdelse af kritiske offentlige systemer (2018)
+
+Sprog:
+- Dansk: Modersmål
+- Engelsk: Flydende i skrift og tale, vant til teknisk dokumentation og internationale leverandører
+
+Sikkerhedsgodkendelse:
+- Har gyldig sikkerhedsgodkendelse til arbejde med fortrolige og samfundskritiske offentlige systemer

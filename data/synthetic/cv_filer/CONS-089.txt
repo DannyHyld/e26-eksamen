@@ -1,23 +1,41 @@
 Testkonsulent 089
-E-mail: konsulent089@example.com
-Tlf.: +45 00 00 00 89
-Adresse: Testvej 89, 0000 Testby
+Testvej 89, 0000 Testby
+konsulent089@example.com | +45 00 00 00 89
 
-INDLEDNING
-Softwareudvikler med fire års erfaring i banksektoren (2022 til 2026). Testkonsulent 089 trives i krydsfeltet mellem etablerede bankplatforme og nyere miljøer, hvor stabilitet, test og grundig fejlretning er afgørende.
+Lidt om hvem jeg er og hvordan jeg arbejder
+Jeg hedder Testkonsulent 089, og jeg har de sidste 4 år arbejdet som udvikler udelukkende i banksektoren. Det startede helt nede i maskinrummet hos en dansk bankcentral, hvor jeg lærte at respektere driftsstabilitet, stramme afviklingsvinduer og præcis databehandling, og siden har jeg bevæget mig videre over i nyere skymiljøer og sammenkoblingen mellem den tunge kernebank og moderne kundevendte bankløsninger.
 
-PROJEKTLISTE I BANKSEKTOREN
+Jeg skriver ikke de pæneste salgspræsentationer, men jeg møder op, sætter mig grundigt ind i eksisterende kode og får tingene til at køre. Kolleger og forretningsejere beskriver mig som ligefrem og nem at arbejde sammen med. Hvis et krav ikke hænger sammen med de data, der rent faktisk ligger i bankens systemer, siger jeg det højt med det samme, så vi ikke spilder to uger på en omvej. I pressede perioder op til produktionssætninger eller ved fejl i natkørsler holder jeg hovedet koldt, følger sporene i loggene og retter roden til problemet i stedet for at lappe på symptomerne. Jeg har i øvrigt ingen aktiv sikkerhedsgodkendelse.
 
-2025 til 2026: Systemudvikler på transaktions- og kontosystem i dansk bank.
-Testkonsulent 089 udviklede og fejlrettede programmer i CICS (et års praktisk erfaring), vedligeholdt og skrev batchjobs i JCL samt optimerede databasekald i DB2 på z/OS. Parallelt fortsatte vedligeholdelsen af bankens integrationskomponenter i Azure.
+Hvad jeg har lavet fra slutningen af 2022 til december 2026
 
-2024 til 2025: Udvikler i bankens kernebank-team.
-Programmerede og vedligeholdt kørsler på z/OS (samlet to års erfaring fra 2024 til 2026), skrev jobstrømme i JCL (i alt to år) og fejlrettede forespørgsler og tabelændringer i DB2 (i alt to år). Bidrog til teknisk dokumentation og faste releases efter ITIL.
+Større dansk detailbank (december 2025 til december 2026)
+Udvikler i bankens team for kundeløsninger og rådgiverværktøjer.
+Baggrunden for opgaven var, at banken ville samle flere ældre kundehenvendelses- og lånesagsforløb på en nyere platform, så rådgivere i filialerne og kunderne selv fik hurtigere svar på ansøgninger. Jeg sad som fast udvikler i et team på seks personer, hvor vi arbejdede i korte iterationer tæt på produktledelsen og kreditafdelingen.
+I hverdagen udviklede og programmerede jeg forretningstjenester og datastrømme i Azure, som håndterede indsendte kundeoplysninger, statusopdateringer og dokumentflow. Jeg skrev automatiserede test omkring de nye moduler, vedligeholdt eksisterende tjenester i Azure og fejlrettede indmeldte problemer fra både brugertest og produktion. En del af tiden gik også med at rydde op i teknisk gæld fra tidligere faser, så overvågning og fejlmeddelelser blev lettere at forstå for driftsvagten.
+Resultatet var, at to gamle sagsgange kunne lukkes ned inden efteråret 2026, og svartiden for rådgiverne faldt tydeligt. Inden min kontrakt udløb, overleverede jeg driftsoverblik og kodegennemgang til to fastansatte udviklere i teamet.
 
-2022 til 2024: Udvikler på digital kundeløsning i bankbranchen.
-Skrev, vedligeholdt og fejlrettede applikationskomponenter i Azure (samlet tre års erfaring fra 2023 til 2026 efter et indledende år med indkøring, test og vedligeholdelse i bankens udviklingsteam). Samarbejdede dagligt med forretningsanalytikere i Scrum.
+Dansk erhvervsbank (december 2024 til november 2025)
+Softwareudvikler på bankens løsninger til erhvervskunder og betalingsopfølgning.
+Erhvervsbanken havde brug for at udvide sine digitale selvbetjeningsfunktioner til mindre og mellemstore virksomheder, særligt omkring overblik over betalinger, likviditet og fuldmagter. Testkonsulent 089 trådte ind i et igangværende udviklingsteam for at få afsluttet en længere bunke forretningskrav inden årets udgang.
+Jeg udviklede nye applikationskomponenter og baggrundstjenester i Azure, programmerede valideringslogik mod bankens interne regelmotor og vedligeholdt opsætningen af miljøer til test og produktion i Azure. Når erhvervsrådgivere eller supporten meldte uoverensstemmelser ind på kontoudtog og betalingsstatus, fejlrettede jeg hurtigt koden og fik rettelserne igennem bankens ændringsproces. Derudover deltog jeg i ugentlige afklaringer med forretningen for at skære uklare krav til, før de blev sat i gang.
+Da opgaven sluttede i november 2025, var den nye fuldmagts- og betalingsoversigt rullet ud til bankens erhvervskunder med meget få efterfølgende fejlmeldinger, og løsningen kørte videre i det interne teams regi.
 
-UDDANNELSE OG FORMALIA
-Datamatiker samt interne bankkurser i sikker udvikling og ændringsstyring.
-Sprog: Dansk.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Regional dansk sparekasse og bankfællesskab (december 2023 til november 2024)
+Udvikler på overgangs- og integrationsprojekt mellem kernebank og nye skytjenester.
+Her handlede opgaven om at bygge bro mellem sparekassens eksisterende kernebank og nye kundevendte tjenester, så data fra natlige og løbende kørsler kunne gøres tilgængelige uden at overbelaste de centrale systemer.
+Det var et år med fødderne i begge verdener. På den nye side udviklede og programmerede jeg integrations- og databehandlingstjenester i Azure, som tog imod udtræk fra kernebanken og klargjorde dem til rådgivervisninger. På kernebankssiden vedligeholdt og skrev jeg tilpasninger i miljøet på z/OS, justerede natlige kørselsjob i JCL og udviklede samt optimerede databaseudtræk mod DB2. Når natkørsler fejlede eller forsinkede morgenens dataopdatering til filialerne, fejlrettede jeg årsagen i både JCL-kæderne, DB2-forespørgslerne og modtagelsen i Azure.
+Projektet betød, at sparekassen kom i mål med daglig opdateret kundeinformation på de nye platforme uden at skulle udskifte kernebanken i samme ombæring. Alle kørselsbeskrivelser og fejlretninger blev overdraget til det fælles drifts- og udviklingsteam.
+
+Dansk bankcentral for pengeinstitutter (december 2022 til november 2023)
+Kernebanksudvikler i afdelingen for betalinger og kontodrift.
+Min første stilling efter uddannelsen var hos en dansk bankcentral, der driver it-systemer for en kreds af danske pengeinstitutter. Afdelingen havde ansvar for løbende vedligeholdelse, lovpligtige ændringer og høj driftssikkerhed i de centrale kontosystemer.
+I det daglige programmerede og vedligeholdt jeg transaktionsprogrammer i CICS, så forespørgsler og posteringer fra filialer og netbank blev afviklet hurtigt og sikkert. Jeg arbejdede direkte i drifts- og udviklingsmiljøet på z/OS, skrev og rettede batchkørsler i JCL til natlig afvikling og bogføring samt vedligeholdt og fejlrettede dataudtræk og tabeller i DB2. En fast del af jobbet var at fejlrette afbrudte kørsler, deltage i test før månedlige produktionssætninger og sikre, at ændringer ikke påvirkede øvrige pengeinstitutter på den fælles platform.
+Året hos bankcentralen gav mig et solidt håndværk i bankens kerneteknik og resulterede i flere vellykkede lovpligtige leverancer uden driftsforstyrrelser.
+
+Uddannelse, kurser og det praktiske
+- Datamatiker, dansk erhvervsakademi, afsluttet i 2022.
+- Kurser i agil udvikling efter Scrum samt grundlæggende drifts- og ændringsstyring efter ITIL.
+- Sprog: Dansk (modersmål, arbejder og dokumenterer på dansk).
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse.
+- Status: Aktiv og klar til nye udviklingsopgaver i banksektoren.

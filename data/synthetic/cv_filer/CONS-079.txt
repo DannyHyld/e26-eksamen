@@ -1,19 +1,56 @@
 Testkonsulent 079
-Mail: konsulent079@example.com | Telefon: +45 00 00 00 79 | Adresse: Testvej 79, 0000 Testby
+Dataingeniør i medicinal- og life science-branchen
 
-PROFIL
-Dataingeniør med fire års erfaring fra pharmabranchen i perioden 2022 til 2026. Testkonsulent 079 bygger, vedligeholder og fejlretter datapipelines og rapporteringsgrundlag i tæt samarbejde med kvalitetsafdelinger, forretningsanalytikere og produktionsplanlæggere.
+Mail: konsulent079@example.com
+Telefon: +45 00 00 00 79
+Adresse: Testvej 79, 0000 Testby
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk og engelsk
 
-UDVALGTE LEVERANCER I PHARMA (2022 TIL 2026)
-I et reguleret pharmamiljø har arbejdet spændt over klargøring af data, fejlretning af daglige indlæsninger og udvikling af nye analyseflows:
-* SQL (2 år, 2024 til 2026): Skrev, optimerede og vedligeholdt forespørgsler, tabeller og datavalideringer til produktions- og kvalitetsoverblik.
-* Power BI (1 år, 2025 til 2026): Udviklede og fejlrettede rapporter og datamodeller til løbende opfølgning i forretningen.
-* Python (1 år, 2025 til 2026): Programmerede scripts til indsamling, rensning og kontrol af rådata fra laboratorie- og produktionssystemer.
-* Spark (1 år, 2024 til 2025): Kodede og vedligeholdt datatransformationer til behandling af større datamængder.
+Lid om mig og hvordan jeg arbejder
+Jeg er Testkonsulent 079, en dataingeniør med fire års praktisk erfaring udelukkende fra medicinal- og biotekselskaber. Jeg arbejder mest i den tekniske ende af dataarbejdet, hvor rå data fra produktion, kvalitetssikring og kliniske processer skal gøres pålidelige, sporbare og brugbare for både analytikere og ledelse.
 
-Derudover indgik konsulenten i de første to år af perioden (2022 til 2024) i forberedelse af datakvalitet, test og dokumentation sammen med et agilt data-team.
+I medicinalbranchen er der ikke plads til gætterier eller hurtige genveje uden dokumentation. Det passer godt til min måde at arbejde på. Jeg sætter mig grundigt ind i, hvor data stammer fra, stiller spørgsmål til forretningen når tallene ikke stemmer, og foretrækker enkel, læsbar kode frem for unødigt indviklede løsninger. Jeg arbejder roligt under tidspres, fx op til interne audits eller myndighedsinspektioner, og samarbejder dagligt med både danske kolleger og internationale teams på engelsk.
 
-KURSER, SPROG OG SIKKERHED
-Kurser i Scrum, datakvalitet og agil leverance.
-Sprog: Dansk og engelsk på højt niveau.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Hvor jeg har arbejdet og hvad jeg har lavet
+
+International medicinalvirksomhed (Medicinalbranchen)
+Fra foråret 2025 til efteråret 2026
+Rolle: Dataingeniør på produktions- og batchdata
+
+Her indgik jeg i et data- og analyseteam, der understøttede flere europæiske produktionssteder med samlede datagrundlag om batchudbytte, afvigelser og procesparametre. Tidligere blev data trukket ud manuelt fra lokale produktionssystemer, hvilket gav forsinkelser og uensartede opgørelser.
+
+I løbet af et år udviklede og programmerede jeg nye datapipelines i Python og Spark til indlæsning, rensning og sammenstilling af produktionsdata. Jeg skrev automatiske datavalideringstjek i Python, der fangede manglende målepunkter og formatfejl, før data nåede videre til analyseholdet. Derudover optimerede og fejlrettede jeg større aggregeringskørsler i Spark, så de natlige datakørsler kørte stabilt inden for tidsrammen. En vigtig del af hverdagen var også at gennemgå dataregler med kvalitetsingeniører og produktionsledere, så beregningerne svarede til gældende kvalitetssikringskrav. Løsningen blev afleveret med fuld kørselsdokumentation og testcases, så teamet let kunne køre videre med den daglige drift.
+
+Dansk lægemiddelproducent (Medicinalbranchen)
+2024 til foråret 2025
+Rolle: Dataingeniør med fokus på rapporteringsgrundlag
+
+Virksomheden havde brug for et samlet og opdateret overblik over leveringssikkerhed, produktionsplanlægning og kvalitetsafvigelser på tværs af afdelingerne. Jeg blev tilknyttet som udførende dataingeniør for et etårigt projekt med tæt kontakt til både produktion og økonomi.
+
+* Udviklede og vedligeholdt datamodeller, tabeller og forespørgsler i SQL til samling af data fra produktion og forsyningskæde.
+* Byggede, tilpassede og vedligeholdt ledelses- og driftsrapporter i Power BI i løbet af et år, herunder beregningsmål og adgangsafgrænsning pr. afdeling.
+* Fejlrettede uoverensstemmelser mellem rå produktionstal og rapporterede nøgletal i tæt dialog med kvalitetssikringen.
+* Dokumenterede datadefinitioner, så afdelingerne begyndte at måle afvigelser og gennemløbstid på samme måde.
+* Afholdt korte gennemgange for nøglebrugere, så de selv kunne anvende filtre og udtræk i Power BI i det daglige.
+
+Resultatet blev et fælles datagrundlag, der erstattede flere lokale regneark og gav ledelsen opdaterede tal hver morgen.
+
+Nordisk medicinalkoncern (Medicinalbranchen)
+2023 til 2024
+Rolle: Dataingeniør i klinisk og regulatorisk datastyring
+
+I dette etårige forløb hos en nordisk medicinalkoncern arbejdede Testkonsulent 079 med at samle og kvalitetssikre studiedata og dokumentationsgrundlag til brug for interne kontroller og myndighedsrapportering.
+
+Arbejdet bestod i høj grad af praktisk kode- og datakvalitetsarbejde. Jeg skrev, optimerede og fejlrettede komplekse forespørgsler og datatransformationer i SQL for at sammenholde studieoplysninger fra flere kilder og afdække dubletter og manglende felter. Jeg udarbejdede faste kontrolforespørgsler, som datakoordinatorerne kunne køre før aflevering af milepælsrapporter, og rettede ydeevneproblemer i langsomme udtræk. Alt arbejde blev gennemført med skarp ændringsdokumentation og sporbarhed i tråd med branchens regler, og ved afslutningen overtog det interne datateam en samling veldokumenterede scripts og kontrolrutiner.
+
+Mellemstor dansk biotek- og medicinalvirksomhed (Medicinalbranchen)
+Efteråret 2022 til 2023
+Rolle: Junior dataingeniør
+
+Min første rolle efter studiet lå i en dansk biotekvirksomhed i vækst, hvor stamdata om prøver, råvarer og laboratorieresultater skulle bringes i bedre orden. Jeg kortlagde eksisterende dataflow mellem laboratorie- og kvalitetsafdelingen, skrev enkle datakvalitetstjek, ryddede op i inkonsistente stamdata og hjalp med at etablere klare navngivnings- og registreringsregler. Selvom opgaven var bred og uden større specialplatforme, gav den et godt blik for, hvordan fejl opstår tidligt i datakæden, og hvordan man samarbejder tæt med fagfolk i en reguleret medicinalvirksomhed.
+
+Uddannelse, kurser og praktisk
+Jeg er uddannet cand.merc.(dat.) / kandidat i datalogi og forretningsdata fra et dansk universitet i 2022. Undervejs har jeg taget kurser i Scrum, agil leverance samt god dokumentationspraksis og dataintegritet i medicinalbranchen.
+
+Jeg taler og skriver flydende dansk og engelsk og har en gyldig sikkerhedsgodkendelse.

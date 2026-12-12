@@ -1,10 +1,115 @@
+IT-SIKKERHEDSSPECIALIST OG SIKKERHEDSARKITEKT
+
 Testkonsulent 118
-Adresse: Testvej 118, 0000 Testby | Telefon: +45 00 00 01 18 | Mail: konsulent118@example.com
+E-mail: konsulent118@example.com | Telefon: +45 00 00 01 18
+Adresse: Testvej 118, 0000 Testby
+Status: Aktiv konsulent | Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Testkonsulent 118 er sikkerhedsspecialist med elleve års samlet erfaring fordelt mellem den offentlige sektor og pharmabranchen. De seneste otte år, fra 2018 til 2026, har arbejdet ligget hos statslige og kommunale myndigheder, hvor vedkommende har haft ansvaret for at designe sammenhængende sikkerhedsarkitekturer og omsætte lovkrav til konkrete tekniske mønstre. I den offentlige sektor har Testkonsulent 118 været arkitekt for segmentering og adgangsmodeller efter Zero Trust i syv år fra 2019 til 2026, designet overvågnings- og logningsarkitektur omkring SIEM i seks år fra 2020 til 2026 samt fastlagt tekniske krav og kontroller til efterlevelse af NIS2 gennem fire år fra 2022 til 2026.
+PROFIL OG SAMARBEJDSFORM
 
-Forud for tiden i det offentlige arbejdede vedkommende i tre år, fra 2015 til 2018, som sikkerhedsspecialist i pharmabranchen. Her tegnede løsningen og fastlagde sikkerhedsprincipper, adgangskontroller og revisionsspor for produktionskritiske miljøer på z/OS i to år fra 2016 til 2018, mens det første år fokuserede på risikovurderinger og sikkerhedsdesign af interne forretningsprocesser.
+Jeg har 11 års erfaring som it-sikkerhedsspecialist med fokus på sikkerhedsarkitektur og design i regulerede organisationer: de seneste 8 år i den offentlige sektor og forinden 3 år i pharmabranchen. Mit kerneområde er at omsætte myndighedskrav, ledelsesbeslutninger og konkrete risikobilleder til holdbare sikkerhedsløsninger, som både driftsfolk og forretning kan arbejde med i praksis.
 
-Arbejdsformen bygger på TOGAF, ITIL og tæt sparring med både forretningsejere, jurister og tekniske teams. Uddannelsesbaggrunden er en kandidatgrad i it-sikkerhed suppleret med løbende efteruddannelse i risikostyring.
+I hverdagen arbejder jeg struktureret og udramatisk. Sikkerhed skaber kun værdi, når den bliver forstået af de mennesker, der skal bruge og drifte systemerne. Derfor lægger Testkonsulent 118 vægt på at forklare baggrunden for arkitekturvalg i et klart sprog uden unødig fagsnak, hvad enten dialogen foregår i en direktionsgruppe, i et arkitekturråd eller sammen med tekniske specialister. Jeg tager ejerskab for hele designprocessen fra tidlig afdækning og risikovurdering til færdigt løsningsdesign og overlevering til implementering.
 
-Fakta: Taler og skriver dansk og engelsk. Ikke sikkerhedsgodkendt.
+SPECIALER OG ERFARING
+
+Offentlig sektor (8 år som it-sikkerhedsspecialist, 2019 til 2026):
+- Zero Trust: 7 års erfaring med design af verifikationsprincipper, segmentering og adgangsarkitektur.
+- SIEM: 6 års erfaring med design af logstrategi, overvågningsarkitektur og hændelsesmønstre.
+- NIS2: 4 års erfaring med fortolkning af direktivkrav, mangelanalyser og design af tekniske og organisatoriske sikkerhedstiltag.
+
+Pharma (3 år som it-sikkerhedsspecialist, 2016 til 2018):
+- z/OS: 2 års erfaring med sikkerhedsarkitektur, adgangskontroller og revisionsdesign for centrale forretningssystemer.
+
+Arbejdsform: Arkitektur, løsningsdesign, kravspecifikation og teknisk sikkerhedsrådgivning.
+
+PROJEKT- OG OPGAVEOVERSIGT
+
+Senior it-sikkerhedsspecialist, Statslig styrelse (offentlig sektor)
+Periode: januar 2025 til december 2026 (2 år)
+Kontekst: Styrelsen administrerer samfundsvigtige borger- og erhvervsregistre og skulle styrke sin modstandskraft samt dokumentere fuld efterlevelse af nye lovkrav for cybersikkerhed på tværs af både interne fagsystemer og eksterne leverandører.
+Arkitektur og design:
+- Var arkitekt for styrelsens samlede indsats under NIS2 og designede et kontrolrammeværk, der forbandt risikostyring, hændelsesrapportering og leverandørkrav.
+- Tegnede løsningen for næste fase af styrelsens Zero Trust-arkitektur med tydelig opdeling mellem brugeradgang, driftsadgang og følsomme datazoner.
+- Fastlagde krav til risikovurdering, beredskabsplaner og teknisk segmentering for styrelsens mest kritiske fagsystemer.
+- Udarbejdede beslutningsgrundlag til direktionen om prioritering af investeringer, tidsplan og ansvarsfordeling mellem forretning og it-drift.
+- Sparrede løbende med jurister og systemejere om oversættelse af kravene i NIS2 til målbare tekniske kontroller.
+Værdi for kunden: Styrelsen gennemførte en uafhængig parathedsvurdering med høj modenhedsscore og fik en samlet plan, som reducerede overlappende sikkerhedsprojekter.
+Fokusområder: Zero Trust, NIS2.
+
+Cybersikkerhedsspecialist, Tværkommunalt it-fællesskab (offentlig sektor)
+Periode: januar 2023 til december 2024 (2 år)
+Kontekst: It-fællesskabet leverer fælles infrastruktur og fagsystemer til en større kreds af kommuner og havde brug for at løfte overvågningen af sikkerhedshændelser samtidig med, at organisationen forberedte sig på kommende krav til net- og informationssikkerhed.
+Arkitektur og design:
+- Designede en fælles målarkitektur for SIEM på tværs af medlemskommunerne, herunder valg af logkilder, opbevaringskrav og varslingsregler.
+- Fastlagde overgangsarkitekturen for Zero Trust, så adgang til fælles driftsmiljøer fremover byggede på entydig verifikation og mindst mulige rettigheder.
+- Udarbejdede mangelanalyse og løsningsdesign for efterlevelse af NIS2 med særligt fokus på forsyningskæde, beredskab og ledelsesrapportering.
+- Tegnede løsningen for samarbejdet mellem it-fællesskabets driftsteam og medlemskommunernes lokale sikkerhedskoordinatorer ved sikkerhedshændelser.
+- Specificerede sikkerhedskrav til nye udbud og gennemgik leverandørernes tekniske løsningsbeskrivelser.
+Værdi for kunden: Fællesskabet fik fuldt overblik over kritiske loghændelser og en fælles køreplan mod NIS2, som alle medlemskommuner tilsluttede sig.
+Fokusområder: Zero Trust, NIS2, SIEM.
+
+Sikkerhedsarkitekt og specialist, Regional forvaltning (offentlig sektor)
+Periode: januar 2021 til december 2022 (2 år)
+Kontekst: Den regionale forvaltning oplevede stigende krav til beskyttelse af følsomme borger- og driftsdata på tværs af mange decentrale lokationer og ønskede en mere sammenhængende sikkerhedsarkitektur.
+Arkitektur og design:
+- Var arkitekt for omlægningen fra traditionel perimetersikring til en trinvis Zero Trust-model for både interne medarbejdere og eksterne konsulenter.
+- Designede en ny hændelses- og logarkitektur omkring SIEM, så kritiske advarsler fra forvaltningens hovedsystemer blev samlet og prioriteret ensartet.
+- Fastlagde retningslinjer for klassificering af systemer og krav til logning ved oprettelse af nye regionale løsninger.
+- Tegnede løsningen for eskalering og håndtering af alvorlige hændelser mellem sikkerhedsteamet og forvaltningens it-drift.
+- Rådgav projektledere og systemejere om sikkerhed ved design i nye digitaliseringsinitiativer.
+Værdi for kunden: Tiden fra mistænkelig aktivitet til opdagelse blev reduceret markant, og adgangsmodellen på tværs af de regionale enheder blev væsentligt forenklet.
+Fokusområder: Zero Trust, SIEM.
+
+It-sikkerhedsspecialist, Offentlig myndighed og driftscenter (offentlig sektor)
+Periode: januar 2019 til december 2020 (2 år)
+Kontekst: Driftscentret varetog it-driften for flere offentlige enheder og manglede et ensartet design for sikkerhedsovervågning samt en langsigtet retning for mere moderne adgangs- og netværkssikkerhed.
+Arkitektur og design:
+- Designede fra 2019 en samlet overvågningsmodel for SIEM med fokus på kritiske servere, brugerrettigheder og administrative handlinger.
+- Fastlagde krav til logkvalitet, tidssynkronisering og dokumentation af overvågningsregler til brug for den årlige revision.
+- Fra januar 2020 tegnede jeg løsningen for organisationens første Zero Trust-målbillede og udarbejdede en flerarig indfasningsplan sammen med driftsledelsen.
+- Definerede tekniske sikkerhedskrav til leverandører af nye fagsystemer før tilslutning til driftscentrets netværk.
+Værdi for kunden: Driftscentret lukkede flere gentagne revisionsbemærkninger om manglende sporbarhed og fik vedtaget en klar arkitekturretning for de efterfølgende år.
+Fokusområder: SIEM (2019 til 2020), Zero Trust (fra januar 2020).
+
+It-sikkerhedsspecialist, International medicinalvirksomhed (pharma)
+Periode: januar 2017 til december 2018 (2 år)
+Kontekst: Medicinalvirksomheden drev kritiske kernefunktioner for produktionsplanlægning og økonomisk rapportering på en central stormaskineplatform under strenge internationale myndigheds- og revisionskrav.
+Arkitektur og design:
+- Var arkitekt for opdateringen af sikkerheds- og adgangsdesignet på z/OS med fokus på funktionsadskillelse og skærpet kontrol med privilegerede brugere.
+- Fastlagde krav til sporbarhed, loggennemgang og periodisk rettighedskontrol på z/OS for at leve op til eksterne revisionskrav.
+- Tegnede løsningen for sikker udveksling af data mellem z/OS-miljøet og omkringliggende planlægnings- og kvalitetssystemer.
+- Udarbejdede arkitekturdokumentation og risikovurderinger til brug ved årlige inspektioner og intern kvalitetssikring.
+Værdi for kunden: Virksomheden bestod to på hinanden følgende eksterne revisioner uden væsentlige anmærkninger på stormaskineområdet og fik en langt tydeligere ansvarsfordeling for brugerrettigheder.
+Fokusområder: z/OS.
+
+Informationssikkerhedsspecialist, Nordisk lægemiddelproducent (pharma)
+Periode: januar 2016 til december 2016 (1 år)
+Kontekst: Producenten udvidede sin produktionskapacitet og skulle sikre, at nye støtteprocesser og leverandørsamarbejder levede op til koncernens krav til informationssikkerhed og driftskontinuitet.
+Arkitektur og design:
+- Designede koncernens risikovurderingsmodel for nye it-løsninger i samarbejde med kvalitetssikring og it-ledelse.
+- Fastlagde overordnede krav til adgangsstyring, ændringskontrol og beredskabsplaner for forretningskritiske systemer.
+- Tegnede løsningen for en fast sikkerhedsgodkendelsesproces, før nye eksterne leverandører fik adgang til interne driftsmiljøer.
+- Gennemførte sikkerhedsgennemgange af projekter og udarbejdede konkrete anbefalinger til risikoreduktion.
+Værdi for kunden: Organisationen fik en ensartet arbejdsgang for sikkerhedsvurdering ved indkøb og systemændringer, hvilket fjernede ad hoc-beslutninger i projekterne.
+Fokusområder: Overordnet sikkerhedsarkitektur, risikovurdering og forretningskontinuitet.
+
+UDDANNELSE, CERTIFICERINGER OG FORMELLE OPLYSNINGER
+
+Uddannelse:
+- Cand.it. med speciale i informationssikkerhed og it-styring, dansk universitet, afsluttet 2015.
+- Bachelor i erhvervsøkonomi og informationsteknologi, dansk universitet, afsluttet 2013.
+
+Metodecertificeringer og kurser:
+- TOGAF Foundation og Certified, 2021.
+- ITIL Foundation, 2017.
+- PRINCE2 Practitioner, 2019.
+- Scrum Foundation, 2020.
+- Kurser i risikostyring, kriseberedskab og ledelseskommunikation, 2022 og 2024.
+
+Sprog og sikkerhedsgodkendelse:
+- Dansk: Modersmål, flydende i skrift og tale.
+- Engelsk: Flydende på forhandlings- og arbejdsniveau i skrift og tale.
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt).
+
+Testkonsulent 118 er tilgængelig for rådgivnings- og designopgaver inden for it-sikkerhed i både offentlige organisationer og regulerede virksomheder.

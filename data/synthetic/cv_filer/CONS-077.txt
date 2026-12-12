@@ -1,21 +1,165 @@
-Testkonsulent 077
-Mail: konsulent077@example.com | Tlf.: +45 00 00 00 77 | Testvej 77, 0000 Testby
+# Konsulentprofil: Testkonsulent 077
 
-ERFARINGSOVERSIGT
-* Detailbranchen (7 år, 2019 til 2026): Cloud-ingeniør med fokus på kodning, automatisering og stabil drift.
-* Offentlig sektor (3 år, 2016 til 2019): Cloud-ingeniør med fokus på platformsimplementering og løbende fejlretning.
+| Felt | Oplysning |
+|---|---|
+| Navn | Testkonsulent 077 |
+| Rolle | Cloud-ingeniør / Cloud Engineer |
+| E-mail | konsulent077@example.com |
+| Telefon | +45 00 00 00 77 |
+| Adresse | Testvej 77, 0000 Testby |
+| Status | Aktiv konsulent |
+| Sprog | Dansk (modersmål) og engelsk (flydende) |
+| Sikkerhedsgodkendelse | Ikke sikkerhedsgodkendt |
 
-TEKNISK PRAKSIS
-I detailhandlen har Testkonsulent 077 gennem syv år bygget og vedligeholdt moderne driftsmiljøer til e-handel og forsyningskæde. I de seneste tre år fra 2023 til 2026 har konsulenten direkte kodet og fejlrettet infrastruktur og applikationsdrift på tværs af tre centrale områder:
-* AWS: Tre års praktisk kodning, netværksopsætning og driftsautomatisering (2023 til 2026).
-* Terraform: Tre års udvikling og vedligeholdelse af modulær infrastrukturkode (2023 til 2026).
-* Kubernetes: Tre års opsætning, fejlretning og opdatering af klyngeplatforme (2023 til 2026).
+---
 
-Tidligere, i tre år som cloud-ingeniør i den offentlige sektor fra 2016 til 2019, arbejdede konsulenten med drift og teknisk vedligeholdelse af offentlige platforme, herunder to år (2017 til 2019) med kodning, opgraderinger og fejlretning inden for SAP Basis.
+## Profil og arbejdsform
 
-METODER OG SAMARBEJDE
-Arbejder hjemmevant i Scrum- og Kanban-teams med løbende sparring med forretningsejere og driftskoordinatorer. Kurser i ITIL og agil driftsstyring.
+Testkonsulent 077 er en praktisk orienteret cloud-ingeniør med 10 års samlet erfaring fordelt på 7 år i detailhandlen og 3 år i den offentlige sektor. Min styrke ligger i at omsætte forretningskrav og driftsbehov til konkret, vedligeholdelsesvenlig kode, så platforme kører stabilt både i daglig drift og under store belastningsspidser.
 
-PRAKTISK INFO
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Jeg arbejder metodisk og tæt sammen med både udviklere, produktansvarlige og driftsfolk. I en travl hverdag foretrækker jeg små, testbare leverancer frem for store ombygninger, der låser teamet i månedsvis. Når der opstår fejl i produktionen, tager jeg ansvar for fejlfindingen hele vejen fra første alarm til blivende rettelse i koden og opdateret dokumentation. Mine erfaringer fra både offentlig forvaltning og kommerciel detailhandel gør, at jeg bevæger mig sikkert mellem formelle krav til dokumentation og sporbarhed på den ene side og behovet for hurtige, forretningsnære leverancer på den anden side. Jeg kommunikerer klart på både dansk og engelsk.
+
+---
+
+## Branche- og teknologioverblik
+
+**Detailhandel (7 år, 2019 til 2026) som Cloud-ingeniør:**
+- AWS: 3 år (december 2023 til december 2026)
+- Terraform: 3 år (december 2023 til december 2026)
+- Kubernetes: 3 år (december 2023 til december 2026)
+- Øvrige 4 år (2019 til 2023): Praktisk cloud-udvikling, driftsautomatisering, skaleringsrutiner og miljøstyring i detailhandlen.
+
+**Offentlig sektor (3 år, 2016 til 2019) som Cloud-ingeniør:**
+- SAP Basis: 2 år (december 2017 til november 2019)
+- Øvrige 1 år (2016 til 2017): Driftsautomatisering, fejlretning og klargøring af skymiljøer i kommunalt regi.
+
+---
+
+## Udvalgte kundeopgaver og ansættelser
+
+### 1. Cloud-ingeniør | Landsdækkende dagligvarekæde (Detailhandel)
+**Periode:** Juni 2025 til december 2026  
+
+**Baggrund:**  
+Dagligvarekæden udbyggede sin digitale kundeplatform og online bestillingstjeneste for at håndtere stigende ordrevolumen på tværs af hele landet samt hurtigere lancering af kampagner.
+
+**Konkrete opgaver:**
+- Udviklede og vedligeholdt infrastrukturmoduler i Terraform til oprettelse af netværk, adgangsstyring og driftsmiljøer i AWS.
+- Programmerede udrulnings- og skaleringsopsætninger i Kubernetes for ordre- og prisberegningstjenester.
+- Skrev automatiserede rutiner til opdatering og sikkerhedstjek af klynger i Kubernetes, så opgraderinger kunne gennemføres i dagtimerne uden nedetid.
+- Fejlrettede svartidsproblemer under fredagens og månedsskiftets spidsbelastning ved at justere ressourcer og autoskalering i AWS og Kubernetes.
+- Vedligeholdt driftsalarmer, backup-rutiner og teknisk dokumentation for produktteamet.
+
+**Resultat:**  
+Oprettelsen af nye testmiljøer faldt fra fem arbejdsdage til under en time, og bestillingsplatformen kørte gennem årets største kampagneperioder uden driftsstop.  
+**Teknologier:** AWS, Terraform, Kubernetes
+
+---
+
+### 2. Cloud Engineer | Nordisk bolig- og detailkoncern (Detailhandel)
+**Periode:** December 2023 til maj 2025  
+
+**Baggrund:**  
+Detailkoncernen samlede sin netbutik og lagerstyring for tre nordiske lande på en fælles platform i AWS for at skabe ensartet drift og hurtigere udgivelser på tværs af markederne.
+
+**Konkrete opgaver:**
+- Skrev infrastruktur som kode i Terraform til opbygning af udviklings-, test- og produktionsmiljøer i AWS.
+- Udviklede klyngeopsætninger og serviceregler i Kubernetes til håndtering af indkøbskurv, søgning og lageropslag.
+- Programmerede skaleringspolitikker i Kubernetes, så kapaciteten automatisk blev udvidet forud for udsalg og skruet ned igen om natten.
+- Fejlrettede netværks- og rettighedsfejl mellem landespecifikke tjenester i et nordisk team med engelsk som arbejdssprog.
+- Vedligeholdt løbende omkostningskontrol og opdaterede Terraform-moduler ved nye versioner i AWS.
+
+**Resultat:**  
+Platformen blev taget i brug i alle tre lande inden for tidsplanen, og driftsomkostningerne i AWS blev reduceret med 18 procent gennem automatiseret nedskalering uden for spidsbelastning.  
+**Teknologier:** AWS, Terraform, Kubernetes
+
+---
+
+### 3. Cloud-ingeniør | Dansk specialvarekæde med nethandel (Detailhandel)
+**Periode:** Oktober 2021 til november 2023  
+
+**Baggrund:**  
+Specialvarekæden oplevede vækst i antallet af online ordrer og havde behov for at udskifte manuelle driftsrutiner med automatiserede arbejdsgange for prisopdateringer og varekatalog.
+
+**Konkrete opgaver:**
+- Udviklede automatiseringsrutiner til daglig synkronisering af lager- og produktdata mellem centrallager og netbutik.
+- Skrev overvågnings- og alarmregler, der gav driftsteamet tidlig besked ved forsinkede filoverførsler eller fejlslagne kørsler.
+- Fejlrettede tilbagevendende driftsstop ved kampagneskift og indførte automatisk genkørsel af fejlede job.
+- Vedligeholdt test- og præproduktionsmiljøer, så nye funktioner i netbutikken kunne afprøves under realistiske forhold.
+- Programmerede værktøjer til oprydning og arkivering af ældre transaktionsdata efter gældende opbevaringsregler.
+
+**Resultat:**  
+Antallet af manuelle driftsindgreb i weekender faldt med over 60 procent, og produktkataloget blev opdateret på få minutter frem for flere timer.  
+**Teknologier:** Cloud-driftsautomatisering og miljøstyring
+
+---
+
+### 4. Cloud-udvikler | Skandinavisk beklædningskæde (Detailhandel)
+**Periode:** December 2019 til september 2021  
+
+**Baggrund:**  
+Beklædningskæden konsoliderede sine digitale kundeløsninger på tværs af flere butikskoncepter. Testkonsulent 077 indgik i et nyetableret driftsteam med opgave at stabilisere leverancekæden og mindske fejl ved idriftsættelse.
+
+**Konkrete opgaver:**
+- Programmerede ensartede udrulningsforløb, så nye versioner af kundeportal og loyalitetsprogram blev frigivet på samme måde hver gang.
+- Udviklede rutiner til automatisk kontrol af miljøkonfigurationer inden produktionssætning.
+- Fejlrettede ydeevneflaskehalse ved sæsonstart og samarbejdede med udviklingsteamet om bedre fordeling af baggrundsjob.
+- Vedligeholdt driftsvejledninger og deltog i løbende forbedring af hændelseshåndtering efter ITIL-principper.
+
+**Resultat:**  
+Fejlraten ved nye udgivelser blev reduceret markant, og teamet gik fra sjældne, risikofyldte opdateringer til faste ugentlige frigivelser.  
+**Teknologier:** Driftsplatforme og udrulningsautomatisering
+
+---
+
+### 5. Cloud-ingeniør med fokus på SAP Basis | Statslig forvaltningsstyrelse (Offentlig sektor)
+**Periode:** December 2017 til november 2019  
+
+**Baggrund:**  
+Styrelsen drev centrale økonomi- og tilskudssystemer med strenge krav til stabilitet, sporbarhed og sikkerhed ved opdateringer og revisionskontrol.
+
+**Konkrete opgaver:**
+- Vedligeholdt og fejlrettede driftsmiljøer i SAP Basis på tværs af udviklings-, test- og produktionssystemer.
+- Programmerede og tilpassede rutiner til transportstyring, jobplanlægning og løbende sundhedstjek i SAP Basis.
+- Skrev dokumentation og afviklede planlagte vedligeholdelsesvinduer med fejlrettelser og sikkerhedsopdateringer i SAP Basis.
+- Fejlrettede ydeevneproblemer under månedlige og årlige regnskabsafslutninger i tæt samarbejde med styrelsens økonomifolk.
+- Udviklede enkle tjeklister og overvågningsrutiner, som gjorde det lettere for det interne driftshold at håndtere daglige alarmer.
+
+**Resultat:**  
+Styrelsen opnåede stabil drift gennem to årsregnskaber uden uplanlagte driftsstop, og tiden til at gennemføre planlagte opdateringer i SAP Basis blev forkortet med en tredjedel.  
+**Teknologier:** SAP Basis
+
+---
+
+### 6. Cloud-ingeniør | Kommunalt it-fællesskab (Offentlig sektor)
+**Periode:** December 2016 til november 2017  
+
+**Baggrund:**  
+Et tværkommunalt it-fællesskab samlede driften af borgervendte selvbetjeningsløsninger for flere medlemskommuner for at opnå højere oppetid og ensartet sikkerhed.
+
+**Konkrete opgaver:**
+- Udviklede driftsrutiner til daglig kontrol af sikkerhedskopier og tilgængelighed på tværs af kommunernes løsninger.
+- Skrev konfigurationsændringer og rettelser ved opsætning af nye test- og kursusmiljøer til sagsbehandlere.
+- Fejlrettede driftsforstyrrelser i selvbetjeningsløsninger i samarbejde med leverandører og kommunal support.
+- Vedligeholdt overvågningsopsætning og deltog i opbygningen af fælles driftsprocedurer.
+
+**Resultat:**  
+Fællesskabet fik et samlet dagligt driftsbillede på tværs af medlemskommunerne og nedbragte reaktionstiden ved fejl.  
+**Teknologier:** Kommunal skydrift og driftsautomatisering
+
+---
+
+## Uddannelse og metodekurser
+
+**Uddannelse:**  
+- Professionsbachelor i it-udvikling og systemdrift, dansk erhvervsakademi (2013 til 2016)
+
+**Metodecertificeringer og kurser:**  
+- ITIL Foundation (struktureret drift, ændrings- og hændelseshåndtering)
+- Scrum Master og agil leverancemetode
+- PRINCE2 Foundation (projektstyring i offentlige og større organisationer)
+
+**Sprog og sikkerhed:**  
+- Dansk: Modersmål  
+- Engelsk: Flydende i skrift og tale  
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse

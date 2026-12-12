@@ -1,17 +1,118 @@
-Testkonsulent 040
-Mail: konsulent040@example.com | Telefon: +45 00 00 00 40 | Adresse: Testvej 40, 0000 Testby
+# CV: Testkonsulent 040
 
-BAGGRUND OG TEKNISK PROFIL
-Testkonsulent 040 er systemudvikler med ni års samlet erfaring fra banksektoren i perioden 2017 til 2026. Gennem hele karrieren har hovedvægten ligget på pålidelig kode, grundig fejlretning og høj ydeevne i forretningskritiske transaktionssystemer.
+| Felt | Oplysning |
+|---|---|
+| Navn | Testkonsulent 040 |
+| Rolle | Senior systemudvikler (9 års erfaring i banksektoren) |
+| Adresse | Testvej 40, 0000 Testby |
+| Telefon | +45 00 00 00 40 |
+| Mail | konsulent040@example.com |
+| Sprog | Dansk |
+| Sikkerhedsgodkendelse | Gyldig sikkerhedsgodkendelse |
+| Status | Aktiv freelancekonsulent |
 
-Konsulenten arbejder struktureret i tværfaglige teams sammen med forretningsanalytikere, testere og driftsansvarlige. Arbejdsformen bygger på Scrum og ITIL, så ændringer leveres forudsigeligt og med fuld dokumentation.
+---
 
-ERFARINGSFORLØB I BANKSEKTOREN
-Større dansk bank, 2021 til 2026 (fem år)
-Udviklede, vedligeholdt og fejlrettede centrale betalings- og kontofunktioner i COBOL og CICS. Skrev og optimerede samtidig databasemoduler i DB2 for at forkorte svartider under spidsbelastning. Denne periode udgør fem års praktisk udviklingserfaring med både COBOL og DB2 samt en fortsættelse af arbejdet i CICS.
+## Profil
 
-Finansielt pengeinstitut, 2017 til 2021 (fire år)
-Programmerede og vedligeholdt online-transaktioner i CICS til rådgivning og kundebetjening, fejlrettede produktionshændelser og deltog i løbende performanceforbedringer. Sammen med den efterfølgende ansættelse giver det ni års samlet kodningserfaring i CICS.
+Testkonsulent 040 er en driftssikker og grundig systemudvikler med 9 års erfaring fra banker, sparekasser og finansielle datacentraler. Mit arbejde har gennem alle årene ligget helt tæt på de forretningskritiske transaktionssystemer, hvor hver eneste ændring skal afvikles hurtigt, præcist og uden fejl i kundernes konti, kortbetalinger og overførsler.
 
-KURSER, SPROG OG GODKENDELSE
-Kurser i agil leverance, testdrevet udvikling og bankregulering. Testkonsulent 040 arbejder udelukkende på dansk. Er sikkerhedsgodkendt.
+Jeg trives med at sætte mig dybt ind i eksisterende programkode, forstå forretningsreglerne bag og levere ændringer, der er lette at læse, teste og vedligeholde for den næste udvikler. I samarbejdet med forretningsspecialister, testere og driftsfolk kommunikerer jeg direkte og nøgternt, og jeg siger hurtigt til, hvis en kravspecifikation rummer skjulte kanttilfælde eller risiko for svartidsproblemer. Når kritiske produktionsfejl opstår midt i en travl afviklingsperiode, arbejder jeg systematisk fra fejlsymptomer og logudtræk ind til rodårsagen, får rettelsen sikkert igennem test og følger op, så samme fejl ikke gentager sig.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Efteråret 2024 til december 2026: Større dansk detailbank
+**Rolle:** Senior systemudvikler | **Branche:** Bank
+**Forretningsmæssig baggrund:** Banken gennemførte løbende lovpligtige og forretningsdrevne udvidelser i sin kort- og betalingsafvikling, hvor stigende transaktionsvolumener og krav til hurtigere kontobogføring stillede store krav til stabilitet og svartider.
+
+**Udførte opgaver:**
+* Udviklede nye transaktionsprogrammer og udvidelser til eksisterende afviklingsrutiner i COBOL.
+* Skrev og tilpassede online transaktionsmoduler i CICS til realtidsvalidering af kontooplysninger, beløbsgrænser og spærringer.
+* Vedligeholdt og optimerede databasekald og tabelopslag i DB2 for at holde svartiderne nede ved høj belastning omkring lønudbetalinger og månedsskift.
+* Fejlrettede komplekse produktionssager i tæt samarbejde med bankens driftsvagter og dokumenterede både årsag og rettelse.
+* Gennemførte grundig enheds- og integrationstest samt deltog i kodegennemgang med teamets øvrige udviklere før produktionssætning.
+* Sparrede med forretningsanalytikere om afgrænsning af nye betalingsregler, så ændringerne kunne implementeres rent uden at bryde eksisterende snitflader.
+
+**Resultat og overdragelse:** Alle planlagte lov- og forretningsændringer gik i drift til fristen med stabile svartider, og bankens interne betalingsgruppe overtog løbende dokumentation og driftsvejledninger.
+**Teknologier:** COBOL, DB2, CICS.
+
+---
+
+### 2023 til sommeren 2024: Nordisk finanskoncern
+**Rolle:** Systemudvikler | **Branche:** Bank
+**Forretningsmæssig baggrund:** Koncernen samlede og forenklede beregningen af renter, gebyrer og afdrag på privat- og erhvervslån efter flere års knopskydning i forskellige produktvarianter.
+
+**Udførte opgaver:**
+* Programmerede nye beregningsmoduler i COBOL til ensartet håndtering af variabel rente, tillæg og rentetilskrivning.
+* Skrev online forespørgsels- og opdateringstransaktioner i CICS, så rådgivere og bagland fik øjeblikkeligt overblik over ændrede lånevilkår.
+* Tilpassede databasetabeller, søgeveje og datakontroller i DB2 til understøttelse af historiske rentesatser og revisionsspor.
+* Fejlrettede afvigelser fundet under parallelkørsler mod de gamle beregningsrutiner, indtil alle kontrolsummer stemte.
+* Vedligeholdt eksisterende batchkørsler for månedlige afregningsoversigter og udtræk til myndighedsrapportering.
+
+**Resultat og overdragelse:** Koncernen fik samlet låneberegningerne i en mere overskuelig kodebase med færre manuelle efterreguleringer. Al kildekode og testmateriale blev overdraget til det faste vedligeholdelsesteam.
+**Teknologier:** COBOL, DB2, CICS.
+
+---
+
+### 2022 til 2023: Dansk bankfællesskab og datacentral for pengeinstitutter
+**Rolle:** Udvikler | **Branche:** Bank
+**Forretningsmæssig baggrund:** Datacentralen skulle udbygge fælles konto- og overførselsfunktioner, som blev anvendt af en lang række danske pengeinstitutter, med særligt fokus på skærpet kontrol af overførsler og bedre fejlbeskeder.
+
+**Udførte opgaver:**
+* Udviklede forretningslogik og valideringsrutiner i COBOL for indenlandske og tilbagevendende kontooverførsler.
+* Programmerede ændringer i transaktionsstrømme og skærm- og servicekald i CICS med fokus på høj tilgængelighed.
+* Udarbejdede og finjusterede dataudtræk og opdateringer mod DB2, så låsekonflikter ved samtidige posteringer blev minimeret.
+* Fejlrettede indmeldte fejl fra medlemsbankernes testmiljøer og udarbejdede klare tekniske beskrivelser til frigivelsesnoter.
+* Deltog i afklaring af tekniske krav sammen med produktansvarlige og testere i faste leverancecyklusser.
+
+**Resultat og overdragelse:** De udvidede overførselskontroller blev sat i produktion hos samtlige tilsluttede banker uden driftsafbrydelser, og løsningen overgik smidigt til den faste forvaltning.
+**Teknologier:** COBOL, DB2, CICS.
+
+---
+
+### 2020 til 2021: Landsdækkende pengeinstitut
+**Rolle:** Systemudvikler | **Branche:** Bank
+**Forretningsmæssig baggrund:** Pengeinstituttet oplevede periodiske svartidsudfordringer i kundevendte og interne kontoforespørgsler under spidsbelastning og iværksatte en målrettet stabiliseringsindsats på transaktionslaget.
+
+**Udførte opgaver:**
+* Analyserede transaktionsforløb, flaskehalse og fejlhåndtering i bankens centrale CICS-miljø.
+* Skrev og rettede transaktionsprogrammer i CICS for at reducere unødige kald og forbedre gennemstrømningen i spidsperioder.
+* Vedligeholdt eksisterende transaktionsopsætninger og udbyggede logningen, så driftsvagten hurtigere kunne lokalisere afbrudte kald.
+* Fejlrettede periodiske tidsudløb og hjalp testteamet med at opbygge realistiske belastningsscenarier før produktionssætning.
+* Dokumenterede foretagne rettelser og delte viden med bankens egne udviklere.
+
+**Resultat og overdragelse:** Antallet af svartidshændelser ved månedsskifte blev kraftigt nedbragt, og Testkonsulent 040 overleverede opdaterede fejlfindingsvejledninger til drifts- og udviklingsafdelingen.
+**Teknologier:** CICS.
+
+---
+
+### 2018 til 2019: Regional dansk sparekasse og bankkoncern
+**Rolle:** Udvikler | **Branche:** Bank
+**Forretningsmæssig baggrund:** I forbindelse med løbende udbygning af filial- og kontofunktioner havde it-afdelingen behov for ekstra udviklingskraft til daglig vedligeholdelse, mindre udvidelser og fejlretning i det centrale transaktionssystem.
+
+**Udførte opgaver:**
+* Udviklede mindre tilføjelser og vedligeholdt eksisterende kontotransaktioner i CICS.
+* Fejlrettede brugerindmeldte sager fra filialer og kundeservice inden for aftalte svartider.
+* Skrev testdata og gennemførte funktionelle afprøvninger i tæt samarbejde med forretningens nøglebrugere.
+* Opdaterede teknisk dokumentation for ældre transaktioner, så fremtidige ændringer blev hurtigere at overskue.
+
+**Resultat og overdragelse:** Fejlpuklen på filialtransaktioner blev afviklet, og de nyudviklede funktioner blev overdraget til den interne applikationsgruppe.
+**Teknologier:** CICS.
+
+---
+
+## Teknisk erfaringsoversigt
+
+* **CICS:** 9 år (online transaktionsudvikling, fejlretning, vedligeholdelse og svartidsoptimering i banksektoren).
+* **COBOL:** 5 år (nyudvikling, beregningsmoduler, vedligeholdelse og fejlretning af kernebankfunktioner).
+* **DB2:** 5 år (databaseopslag, optimering, tilpasning af tabeller og datakontroller).
+
+## Uddannelse, kurser og praktiske oplysninger
+
+* **Datamatiker**, dansk erhvervsakademi, afsluttet 2017.
+* **ITIL Foundation**, gennemført 2020.
+* **Agil leverance og Scrum**, kursus gennemført 2022.
+* **Sprog:** Dansk på modersmålsniveau i skrift og tale.
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse.

@@ -1,10 +1,110 @@
-Testkonsulent 095
-Mail: konsulent095@example.com
-Telefon: +45 00 00 00 95
-Adresse: Testvej 95, 0000 Testby
+# Testkonsulent 095
 
-Testkonsulent 095 har elleve års sammenhængende erfaring som systemudvikler i energisektoren fra 2015 til 2026. Gennem hele perioden har konsulenten haft fast sæde i udviklingsteams hos store forsynings- og energiselskaber, hvor ansvaret både har omfattet daglig programmering og hyppig sparring med forretningsledelsen. Som erfaren teknisk nøgleperson har Testkonsulent 095 ofte deltaget i styregruppemøder, fremlagt tekniske konsekvensvurderinger for projektledelsen og hjulpet med at afstemme prioriteringer i SAFe- og Scrum-forløb, alt imens hovedindsatsen hver uge har været praktisk udvikling og fejlretning i selve koden.
+**E-mail:** konsulent095@example.com  
+**Telefon:** +45 00 00 00 95  
+**Adresse:** Testvej 95, 0000 Testby  
+**Sprog:** Dansk og engelsk  
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse  
 
-Fra 2015 til 2026, svarende til alle elleve år, har konsulenten programmeret, vedligeholdt og fejlrettet forretningskritiske transaktionsprogrammer i CICS på z/OS til målerdata, netafregning og kundehåndtering. Fra 2016 til 2026 (ti år) har vedkommende desuden udviklet, optimeret og fejlrettet databaserutiner og adgangslogik i DB2, så natlige og løbende afregningskørsler overholder faste tidsfrister. Siden 2017, i alt ni år, har konsulenten skrevet nye forretningsmoduler og vedligeholdt eksisterende programkode i COBOL i tæt samarbejde med testere, forretningseksperter og driftsorganisationen efter ITIL.
+---
 
-Konsulenten er uddannet datalog med supplerende kurser i kvalitetssikring og agil leverance. Arbejdssprogene er både dansk og engelsk i skrift og tale. Testkonsulent 095 er sikkerhedsgodkendt.
+## Personlig og faglig profil
+
+Testkonsulent 095 har 11 års uafbrudt erfaring som udvikler på forretningskritiske kernesystemer i energisektoren fra december 2015 til december 2026. Arbejdet har gennem alle årene drejet sig om praktisk programmering, optimering, fejlretning og vedligeholdelse i store transaktions- og afregningssystemer. Erfaringen omfatter 11 år i z/OS og CICS, 10 år med DB2 samt 9 år med COBOL.
+
+Energisektoren stiller store krav til korrekt afregning, præcis håndtering af målerdata og høj driftsstabilitet i døgnets 24 timer. Testkonsulent 095 er kendt for en rolig, analytisk og grundig arbejdsform, hvor ændringer i gammel og kompleks kode bliver gennemtænkt og gennemtestet, før de rammer produktion. Konsulenten sætter sig hurtigt ind i store eksisterende programpakker, finder årsagen til svære produktionsfejl og skriver ren, vedligeholdelsesvenlig kode.
+
+I samarbejdet med forretningseksperter, afregningsspecialister og driftsfolk lægger konsulenten vægt på åben og præcis kommunikation. Komplekse afhængigheder i natlige batchkørsler eller online-transaktioner bliver forklaret uden unødigt fagsprog, så forretningen forstår konsekvenserne af ændrede tariffer, nye lovkrav eller omlagte afregningsperioder. Når tidsfrister omkring lovændringer eller årsafregninger strammer til, bevarer konsulenten overblikket og leverer stabilt til tiden.
+
+---
+
+## Kronologisk projekthistorik i energisektoren
+
+### Landsdækkende dansk energikoncern med el- og gasdistribution (energi)
+**Siden foråret 2025 til december 2026 (maj 2025 til december 2026)** | **Rolle:** Senior mainframe-udvikler
+
+Koncernen gennemførte omfattende ændringer i afregnings- og tariffunktionaliteten som følge af nye tidsdifferentierede nettariffer og hyppigere opgørelser af forbrugsdata. De centrale afregningssystemer skulle tilpasses uden at forringe svartiderne i kundeservice eller forlænge natkørslerne.
+
+Testkonsulent 095 udviklede og tilpassede centrale beregningsprogrammer i COBOL til håndtering af de nye tarifmodeller og forbrugsintervaller. I DB2 udvidede og optimerede konsulenten tabeller, indekser og tunge forespørgsler, så de store mængder målerdata kunne behandles inden for det fastlagte natvindue. Derudover programmerede og fejlrettede konsulenten online-transaktioner i CICS, som kundeservicemedarbejdere brugte til opslag og korrektioner på kundeforhold. Alt arbejde blev kørt, testet og vedligeholdt i drifts- og testmiljøer under z/OS, hvor konsulenten også bistod med gennemgang af fejludskrifter og stabilisering efter større releases.
+
+Ved udgangen af 2026 kørte de opdaterede tarifberegninger stabilt i produktion med uændrede kørselstider og gennemført dokumentation til koncernens faste vedligeholdelsesteam. Anvendte teknologier: COBOL, DB2, z/OS og CICS.
+
+### Nordisk elhandels- og energiselskab (energi)
+**Fra januar 2024 til april 2025** | **Rolle:** Seniorudvikler på kernesystemer
+
+Energiselskabet oplevede kraftig vækst i antallet af både privat- og erhvervskunder med variable elaftaler. Det skabte pres på faktureringssystemet og medførte flaskehalse i de månedlige afregningskørsler.
+
+I denne opgave programmerede konsulenten nye moduler i COBOL til automatisk validering af prisfiler og beregning af variable elpriser på kundeniveau. Der blev gennemført en systematisk optimering af tunge databasekald og låseproblemer i DB2, hvilket reducerede ventetiderne i både natkørsler og online-opslag markant. Konsulenten vedligeholdt og fejlrettede transaktionsprogrammer i CICS, der understøttede fakturakorrektioner og kreditnotaer, og tilpassede kørselsopsætninger og testdata under z/OS. Samarbejdet foregik på både dansk og engelsk med afregningsafdelinger i flere nordiske lande.
+
+Indsatsen halverede kørselstiden på den månedlige hovedfakturering og nedbragte antallet af fejlede kundefakturaer væsentligt. Anvendte teknologier: COBOL, DB2, z/OS og CICS.
+
+### Regionalt dansk energiselskab inden for elnet og fjernvarme (energi)
+**Fra maj 2022 til december 2023** | **Rolle:** Systemudvikler
+
+Selskabet skulle samle kunde- og måleradministration for elnet og fjernvarme i en mere ensartet teknisk løsning, samtidig med at nye krav til forbrugerinformation og gebyrberegning skulle indarbejdes i eksisterende systemer.
+
+- Udviklede nye batchprogrammer og beregningsrutiner i COBOL til samlet opgørelse af varme- og elforbrug.
+- Designet og vedligeholdt datastrukturer og forespørgsler i DB2 med fokus på dataintegritet og hurtige opslag ved kundesamtaler.
+- Programmerede og rettede online-skærmbilleder og transaktioner i CICS til sagsbehandlere i kundecenteret.
+- Fejlrettede fejlbehæftede kørsler og gennemførte regressionstests under z/OS op til hver planlagt produktionssætning.
+- Gennemførte teknisk sparring og kodegennemgang med to nyansatte udviklere i selskabet.
+
+Projektet blev afleveret til tiden med stabil samkøring af de to forsyningsområder og opdaterede driftsbeskrivelser. Anvendte teknologier: COBOL, DB2, z/OS og CICS.
+
+### Dansk forsynings- og energikoncern med fokus på målerdata og afregning (energi)
+**2020 til 2022 (oktober 2020 til april 2022)** | **Rolle:** Systemudvikler
+
+Koncernen stod over for en større udskiftning til fjernaflæste målere, hvilket mangedoblede datamængden, der dagligt skulle indlæses, kontrolleres og gemmes til brug for både fakturering og netplanlægning.
+
+Testkonsulent 095 skrev nye indlæsnings- og kontrolprogrammer i COBOL til håndtering af store daglige serier af målerværdier samt automatisk udpegning af afvigende målinger. I DB2 optimerede konsulenten indsættelses- og arkiveringsrutiner, så databasen kunne rumme den øgede datavækst uden tab af ydeevne. Samtidig vedligeholdt og udvidede konsulenten CICS-transaktioner til teknisk opfølgning på defekte målere og fejlrettede driftsproblemer i det daglige kørselsmiljø under z/OS.
+
+Løsningen håndterede overgangen til daglige måleraflæsninger uden afbrydelser i kundernes afregning og blev overdraget med fuld testdokumentation. Anvendte teknologier: COBOL, DB2, z/OS og CICS.
+
+### Større energiproducent og distributionsselskab (energi)
+**I knap tre år fra december 2017 til september 2020** | **Rolle:** Udvikler
+
+Virksomheden havde en stor, velfungerende men alderspræget kerneplatform til afregning, aftalestyring og produktionsopgørelse, hvor løbende lovændringer og nye produktpakker krævede stabil vedligeholdelse og nyudvikling.
+
+- Begyndte fra december 2017 at udvikle og vedligeholde forretningslogik i COBOL til aftalestyring, acontoberegning og årsopgørelser.
+- Skrev og optimerede forespørgsler samt vedligeholdt tabeller i DB2 til understøttelse af både afregning og økonomisk rapportering.
+- Udviklede, vedligeholdt og fejlrettede online-transaktioner i CICS, så sagsbehandlere kunne håndtere flytninger og ejerskifter uden ventetid.
+- Arbejdede dagligt med testkørsler, fejlanalyse og vedligeholdelse af programbiblioteker under z/OS.
+- Deltog i fejlretning ved årsskifte- og takstændringer, hvor præcis timing og fejlfri gennemførelse var afgørende.
+
+Over de næsten tre år blev både nye afregningsprodukter og flere lovpligtige ændringer sat sikkert i drift med færre produktionshændelser år for år. Anvendte teknologier: COBOL, DB2, z/OS og CICS.
+
+### Regionalt forsyningsselskab i energisektoren (energi)
+**Fra december 2016 til november 2017** | **Rolle:** Systemudvikler
+
+Forsyningsselskabet havde brug for at forbedre datakvaliteten og svartiderne i sit kunde- og afregningssystem, som oplevede tiltagende flaskehalse ved høj belastning omkring kvartalsfakturering.
+
+Konsulenten arbejdede fra december 2016 intensivt med vedligeholdelse og ydeevneoptimering i DB2, herunder oprydning i langsomme udtræk, gennemgang af tabelstrukturer og fejlretning af datainkonsistenser. Parallelt udviklede og vedligeholdt konsulenten transaktionsprogrammer i CICS til opslag på kundehistorik og rykkerforløb samt bistod med daglig fejlfinding, test og vedligeholdelse i kørselsmiljøet under z/OS.
+
+Arbejdet førte til mærkbart hurtigere skærmbilleder for kundeservice og færre manuelle datarettelser ved fakturering. Anvendte teknologier: DB2, z/OS og CICS.
+
+### Kommunalt ejet energiselskab (energi)
+**Fra december 2015 til november 2016** | **Rolle:** Juniorudvikler på kernesystemer
+
+I sin første rolle i energisektoren indgik konsulenten i det interne drift- og udviklingsteam med ansvar for vedligeholdelse og mindre tilpasninger i selskabets centrale kundesystem.
+
+- Vedligeholdt og fejlrettede eksisterende online-transaktioner og skærmbilleder i CICS i tæt samarbejde med erfarne kolleger.
+- Arbejdede dagligt i z/OS med overvågning af testkørsler, håndtering af fejlbeskeder, opdatering af driftsvejledninger og forberedelse af mindre rettelsespakker.
+- Gennemførte tekniske tests ved mindre regelændringer i kundehåndteringen og dokumenterede resultaterne før godkendelse.
+- Opbyggede grundlæggende forståelse for energisektorens afregningsprocesser, målerdata og krav til høj tilgængelighed.
+
+Opgaven gav et stærkt praktisk fundament på mainframe-platformen og blev afsluttet med god overlevering til teamet. Anvendte teknologier: z/OS og CICS.
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+- **Cand.scient. i datalogi**, dansk universitet (afsluttet 2015).
+- **ITIL Foundation**, praktisk anvendt i ændringsstyring, fejlhåndtering og planlagte produktionssætninger i energisektoren.
+- **Scrum og agil leverance**, erfaring med tværfaglige udviklingsteams og iterativ leverance på kernesystemer.
+- **PRINCE2 Foundation**, kendskab til projektstruktur og styring i større forsynings- og energiprojekter.
+
+## Sprog og sikkerhedsgodkendelse
+
+- **Dansk:** Modersmål, vant til både teknisk dokumentation og tæt samarbejde med danske energiselskaber.
+- **Engelsk:** Flydende i skrift og tale, anvendt i nordiske samarbejder og engelsksproget teknisk dokumentation.
+- **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse.

@@ -1,25 +1,146 @@
-Testkonsulent 246
-Mail: konsulent246@example.com
-Telefon: +45 00 00 02 46
-Adresse: Testvej 246, 0000 Testby
+# Testkonsulent 246 | Senior systemudvikler
 
-Kort profil
-Systemudvikler med ni års praktisk erfaring i den offentlige sektor fra 2017 til 2026. Testkonsulent 246 fokuserer på stabil backendudvikling, løbende vedligeholdelse og fejlretning i tværfaglige Scrum-teams.
+E-mail: konsulent246@example.com | Telefon: +45 00 00 02 46 | Adresse: Testvej 246, 0000 Testby
+Status: Aktiv konsulent | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse | Sprog: Dansk og engelsk
 
-Erfaringsforløb (kronologisk)
+## Profil og samarbejdsform
 
-2017 til 2020: Udvikler, offentlig forvaltning
-* Startede i 2017 i et offentligt udviklingsteam med fokus på dataindsamling og sagsbehandling.
-* Fra 2018 begyndte konsulenten at kode interne tjenester og webgrænseflader i Flask, et spor der har løbet uafbrudt i otte år frem til 2026.
-* Vedligeholdt eksisterende funktionalitet, skrev automatiske test og fejlrettede driftsfejl i tæt dialog med fagspecialister.
+Systemudvikler med 9 års erfaring i den offentlige sektor, hvor hele karrieren har handlet om at bygge, vedligeholde og forbedre driftssikre fagsystemer og borgervendte løsninger. Det tekniske tyngdepunkt ligger i .NET, Flask og Python, hvor fokus altid er enkel, læsbar kode og løsninger, som det næste hold af udviklere kan overtage uden bøvl.
 
-2020 til 2026: Systemudvikler, statslig styrelse
-* Siden 2020 har Testkonsulent 246 i seks år programmeret, udbygget og fejlrettet centrale sagsbehandlingssystemer i .NET.
-* Fra 2021 til 2026, i alt fem år, har konsulenten desuden skrevet datapipelines, integrationsscripts og baggrundsjob i Python.
-* Fortsatte gennem hele perioden med at udvikle og vedligeholde fagspecifikke tjenester i Flask som en del af den samlede offentlige løsning.
+I det daglige samarbejde er Testkonsulent 246 en pragmatisk sparringspartner for både produktansvarlige, sagsbehandlere og kolleger i udviklingsteamet. Krav og lovændringer bliver brudt ned i små, overskuelige leverancer, så usikkerheder bliver afklaret tidligt i forløbet. Når fejl opstår i produktion, arbejder Testkonsulent 246 systematisk fra symptom til rodårsag, retter problemet grundigt og skriver automatiske tests, så den samme fejl ikke vender tilbage.
 
-Kurser og arbejdsmetoder
-Kurser i Scrum, agil leverance og systematisk kvalitetssikring. Vant til at arbejde med produktbacklogs, sprintplanlægning og løbende overdragelse til drift.
+## Teknisk profil og branchefokus
 
-Sprog og sikkerhedsgodkendelse
-Behersker dansk og engelsk i skrift og tale. Testkonsulent 246 er sikkerhedsgodkendt.
+- Samlet rolleanciennitet: 9 år som udvikler i den offentlige sektor (januar 2018 til december 2026)
+- Flask: 8 år (udvikling og vedligeholdelse af letvægts webtjenester og fagsystemer)
+- .NET: 6 år (udvikling af kerneapplikationer, sagsbehandling og dataintegrationer)
+- Python: 5 år (udvikling af databehandling, regelmotorer og baggrundstjenester)
+- Brancheerfaring: Statslige styrelser, kommunale it-fællesskaber, regioner og kommuner
+
+## Udvalgte kundeopgaver
+
+### Statslig styrelse på borger- og tilskudsområdet (Offentlig)
+Januar 2025 til december 2026 | Rolle: Senior systemudvikler
+
+Forretningsmæssig ramme:
+Styrelsen skulle modernisere sit centrale udbetalings- og ansøgningssystem som følge af ny lovgivning og stigende ansøgningsmængder. Løsningen bestod af både ældre .NET-moduler og nyere tjenester bygget med Python og Flask.
+
+Udførte udviklingsopgaver:
+- Udviklede nye beregnings- og valideringsmoduler i Python og Flask til behandling af borgeransøgninger i spidsbelastningsperioder.
+- Skrev og udvidede centrale sagsbehandlingskomponenter i .NET, som håndterede afgørelser, partshøring og journalisering.
+- Programmerede dataudveksling mellem styrelsens eksisterende .NET-kerne og de nye Flask-baserede tjenester.
+- Vedligeholdt eksisterende beregningsregler ved løbende takst- og lovændringer og gennemførte kodegennemgang for kolleger i teamet.
+- Fejlrettede komplekse afvigelser i sagsafviklingen på baggrund af hændelseslogger og indmeldinger fra sagsbehandlerne.
+- Skrev dækkende enheds- og integrationstests, så ændringer kunne sættes i drift med kort varsel.
+
+Leverede resultater:
+Behandlingstiden på standardansøgninger faldt med 35 procent, og antallet af manuelle efterbehandlinger blev halveret efter første hele driftsår.
+
+Teknologier i opgaven: .NET, Flask, Python
+
+### Kommunalt it-fællesskab (Offentlig)
+Januar 2023 til december 2024 | Rolle: Systemudvikler
+
+Forretningsmæssig ramme:
+Et tværkommunalt it-fællesskab udviklede en fælles datadelings- og indberetningsløsning til 18 medlemskommuner, så medarbejdere kunne indhente opdaterede sagsdata uden dobbeltindtastning.
+
+Udførte udviklingsopgaver:
+- Programmerede nye webtjenester i Flask til modtagelse, validering og videresendelse af kommunale indberetninger.
+- Udviklede baggrundsjobs i Python til planlagt indlæsning, rensning og afstemning af daglige dataleverancer fra kommunerne.
+- Skrev moduler til rettighedskontrol og sporbarhed, så alle opslag i borgerdata blev logget efter gældende krav.
+- Vedligeholdt de kørende Flask-tjenester på tværs af løbende versionsopdateringer og krav fra medlemskommunerne.
+- Fejlrettede fejlbehæftede filindlæsninger og optimerede svartider på de tungeste søgefunktioner.
+
+Leverede resultater:
+Alle 18 kommuner blev tilkoblet inden for projektets tidsplan. Løsningen behandlede over 1,2 mio. opslag om måneden med en oppetid på 99,9 procent.
+
+Teknologier i opgaven: Flask, Python
+
+### Regional forvaltningsenhed (Offentlig)
+Januar 2022 til december 2022 | Rolle: Backend- og applikationsudvikler
+
+Forretningsmæssig ramme:
+Enheden havde brug for at samle indberetninger fra flere decentrale institutioner i et fælles overblikssystem, som skulle spille sammen med eksisterende administrative løsninger i .NET.
+
+Udførte udviklingsopgaver:
+- Udviklede en ny selvbetjenings- og indberetningstjeneste i Python og Flask til decentrale sagsbehandlere.
+- Programmerede snitflader i .NET, der modtog og omsatte indberetninger til den regionale administrationskerne.
+- Skrev automatiske valideringsregler i Python, der fangede mangelfulde indberetninger allerede ved indsendelse.
+- Fejlrettede datakonflikter og fejl i eksisterende overførsler mellem regionens delsystemer.
+- Vedligeholdt den tekniske dokumentation og deltog aktivt i ugentlige afklaringer med forretningsejere.
+
+Leverede resultater:
+Kvaliteten i de indsendte data steg markant, og de månedlige afstemningsopgaver hos regionens controllere tog fremover to dage mindre.
+
+Teknologier i opgaven: .NET, Flask, Python
+
+### Statslig tilsynsmyndighed (Offentlig)
+Januar 2020 til december 2021 | Rolle: Applikationsudvikler
+
+Forretningsmæssig ramme:
+Tilsynsmyndigheden skulle udskifte en forældet sagsplatform til planlægning og gennemførelse af fysiske og digitale tilsyn hos virksomheder og institutioner.
+
+Udførte udviklingsopgaver:
+- Udviklede forretningslogik og sagsflow i .NET til oprettelse af tilsynssager, risikoscoring og udstedelse af påbud.
+- Programmerede letvægtstjenester i Flask til indsamling af eksterne bilag og statusopdateringer fra de tilsynsførende i felten.
+- Skrev automatiserede testforløb, der kontrollerede sagsstatus og fristberegninger på tværs af komplekse tilsynstyper.
+- Vedligeholdt eksisterende .NET-komponenter under den etapevise udfasning af det gamle system.
+- Fejlrettede fejl indmeldt fra både pilotbrugere og driftsorganisationen i perioden omkring idriftsættelse.
+
+Leverede resultater:
+Det nye tilsynssystem blev taget i brug af 340 sagsbehandlere uden driftsstop, og sagsgennemløbstiden for rutinetilsyn faldt med 22 procent.
+
+Teknologier i opgaven: .NET, Flask
+
+### Større dansk kommune (Offentlig)
+Januar 2019 til december 2019 | Rolle: Udvikler
+
+Forretningsmæssig ramme:
+Kommunen ønskede at digitalisere en række interne bestillings- og godkendelsesgange på tværs af teknik, miljø og borgerservice, som tidligere foregik via manuelle blanketter.
+
+Udførte udviklingsopgaver:
+- Udviklede seks interne selvbetjeningsformularer og tilhørende baggrundstjenester i Flask.
+- Skrev forretningsregler til automatisk fordeling af henvendelser til rette kommunale sagsbehandlerteam.
+- Programmerede eksport- og statusmoduler, så afdelingsledere kunne følge sagsmængde og ventetider.
+- Vedligeholdt løsningerne gennem tre runder med brugerfeedback fra kommunens medarbejdere.
+- Fejlrettede fejl i formularvalidering og sagsfordeling inden fuld udrulning i forvaltningen.
+
+Leverede resultater:
+Over 80 procent af de berørte interne arbejdsgange blev fuldt digitaliseret, hvilket frigjorde estimeret 1.400 arbejdstimer om året i kommunen.
+
+Teknologier i opgaven: Flask
+
+### Offentlig infrastruktur- og datamyndighed (Offentlig)
+Januar 2018 til december 2018 | Rolle: Systemudvikler
+
+Forretningsmæssig ramme:
+Myndigheden skulle stabilisere og videreudvikle et centralt register- og opslagssystem i .NET, som blev anvendt dagligt af både offentlige sagsbehandlere og eksterne samarbejdspartnere.
+
+Udførte udviklingsopgaver:
+- Udviklede nye søge- og udtræksfunktioner i .NET på baggrund af ønsker fra myndighedens brugergrupper.
+- Vedligeholdt og ryddede op i eksisterende kildekode for at fjerne teknisk gæld i de mest belastede programmoduler.
+- Fejlrettede genstridige produktionsfejl, som tidligere havde krævet manuelle genstarter af delsystemer.
+- Skrev tekniske vejledninger og testcases til støtte for løbende fejlfinding og driftsafvikling.
+
+Leverede resultater:
+Antallet af akutte driftsfejl faldt med 60 procent i løbet af året, og stabiliteten i de daglige opslag blev mærkbart forbedret.
+
+Teknologier i opgaven: .NET
+
+## Baggrund og formelle oplysninger
+
+Uddannelse:
+- Professionsbachelor i softwareudvikling, Dansk erhvervsakademi (2014 til 2017)
+
+Kurser og certificeringer:
+- Professional Scrum Developer (Scrum)
+- ITIL Foundation
+- Kursus i sikker kodeudvikling og databeskyttelse i offentlige løsninger (2024)
+- Kursus i testdrevet udvikling og vedligeholdelsesvenlig arkitektur (2021)
+
+Sprog:
+- Dansk: Modersmål, vant til tæt samarbejde med offentlige sagsbehandlere og ledelse
+- Engelsk: Flydende i skrift og tale, vant til teknisk dokumentation og internationale leverandører
+
+Sikkerhedsgodkendelse:
+- Har gyldig sikkerhedsgodkendelse til opgaver i den offentlige sektor

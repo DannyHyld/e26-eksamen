@@ -1,20 +1,206 @@
-Testkonsulent 233
-Mail: konsulent233@example.com
-Mobil: +45 00 00 02 33
+# Testkonsulent 233
+**Senior it-projektleder | Bank og Energi**
+
 Adresse: Testvej 233, 0000 Testby
+Telefon: +45 00 00 02 33
+E-mail: konsulent233@example.com
+Sprog: Dansk (modersmål), Engelsk (flydende)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-SEKTORERFARING
-Testkonsulent 233 har seksten års erfaring som IT-projektleder: fjorten år i banksektoren (2010 til 2024) efterfulgt af to år i energisektoren (2024 til 2026). Styrken ligger i at skabe ro, overblik og fremdrift i teknisk tunge programmer med mange afhængigheder.
+---
 
-UDVALGTE PROJEKTER
+## Ledelsesprofil
 
-Energiselskab, projektleder (2024 til 2026)
-Ledte i to år et platforms- og automatiseringsprojekt i energisektoren baseret på Terraform. Havde budgetansvar, styrede eksterne leverandører, koordinerede samarbejdet mellem drift og udvikling og sikrede en kontrolleret overdragelse efter aftalte milepæle.
+Testkonsulent 233 er en erfaren it-projektleder med 16 års samlet erfaring fra komplekse og samfundskritiske it-leverancer: 14 år i banksektoren og de seneste 2 år i energisektoren. Profilen kendetegnes ved rolig og tydelig styring i miljøer med høje krav til oppetid, myndighedsoverholdelse, økonomisk transparens og tæt koordinering mellem forretning, drift og eksterne leverandører.
 
-Nordisk bank, program- og projektleder (2010 til 2024)
-Var gennem fjorten år ansvarlig for en række større drifts-, compliance- og moderniseringsprojekter. I perioden 2019 til 2024 (fem år) styrede Testkonsulent 233 opgraderings- og stabilitetsprojekter omkring z/OS med fokus på tidsplaner, risikostyring og driftsvinduer. Fra 2018 til 2022 (fire år) ledte konsulenten leverancer knyttet til DB2, og mellem 2016 og 2020 (fire år) koordinerede vedkommende større omlægninger og optimeringsprojekter omkring batchafvikling i JCL.
+I praksis arbejder Testkonsulent 233 udelukkende i ledelses- og styringsrollen. Konsulenten skriver ikke kode og udfører ikke teknisk udvikling, men har opbygget en solid teknisk forståelse gennem mange års ansvar for leverancer på både centrale stormaskineplatforme (z/OS, DB2 og JCL) i finanssektoren og moderne infrastrukturautomatisering med Terraform i energisektoren. Denne baggrund gør det muligt at stille skarpe spørgsmål til estimater, afdække skjulte afhængigheder tidligt og omsætte tekniske risici til klare beslutningsoplæg for styregrupper og direktioner.
 
-METODER, SPROG OG SIKKERHEDSGODKENDELSE
-Certificeret i PRINCE2 Practitioner, IPMA niveau C og ITIL. Uddannet HD i organisation og ledelse.
-Sprog: Dansk og engelsk flydende i skrift og tale.
-Sikkerhedsgodkendelse: Er sikkerhedsgodkendt.
+Samarbejdsformen bygger på tydelige roller, faste opfølgningsrytmer og ærlig rapportering om fremdrift, økonomi og risici. Leveranceteams får arbejdsro og klare prioriteringer, mens forretningsejere og styregrupper får forudsigelige planer og veldokumenterede beslutningsgrundlag.
+
+---
+
+## Nøglekompetencer opdelt efter domæne
+
+**Projekt- og programledelse (16 år i alt):**
+- 14 års erfaring som projektleder i banksektoren (2011 til 2024)
+- 2 års erfaring som projektleder i energisektoren (2025 til 2026)
+- Budgetansvar, leverandørstyring, kontraktforhandling, risikostyring, styregrupperapportering og gevinstrealisering
+
+**Teknologisk ledelseserfaring (styring og leveranceansvar, ikke kodning):**
+- z/OS (5 år, bank): Projektledelse af modernisering, opgraderinger og driftskritiske ændringer
+- DB2 (4 år, bank): Styring af databasemigreringer, kapacitetsprojekter og datakonsolidering
+- JCL (4 år, bank): Projektledelse af batchoptimering, omlægning af natkørsler og afhængighedsanalyser
+- Terraform (2 år, energi): Ledelse af infrastrukturstandardisering og automatiserede driftsmiljøer
+
+**Metoder og styring:**
+- PRINCE2, SAFe, Scrum og ITIL
+
+---
+
+## Erfaringsoversigt og projektportefølje
+
+### 1. Infrastrukturstandardisering og miljøautomatisering
+**Kunde og branche:** Større regionalt energiselskab (Energi)
+**Periode:** Januar 2025 til december 2026 (2 år)
+**Rolle:** Senior it-projektleder
+**Anvendte teknologier i projektet:** Terraform
+
+**Baggrund:** Energiselskabet stod over for stigende krav til leveringstid, sporbarhed og ensartethed på tværs af sine tekniske driftsmiljøer, efter at flere forretningsenheder var blevet lagt sammen.
+
+**Ansvar og opgaver:**
+- Ledte et tværgående program på 18 medarbejdere fordelt på interne driftsfolk, arkitekter og eksterne konsulenter.
+- Havde budgetansvar for projektets samlede økonomi og fulgte månedligt op på forbrug, prognoser og leverandørfakturaer.
+- Styrede tidsplan, milepæle og afhængigheder i overgangen til ensartet og gentagelig opsætning af driftsmiljøer via Terraform.
+- Koordinerede sikkerhedsgodkendelser, ændringsprocesser og overdragelse til den faste driftsorganisation.
+- Udarbejdede månedlige statusrapporter, risikologge og beslutningsoplæg til direktion og styregruppe.
+- Sikrede, at arbejdsgange omkring Terraform-skabeloner blev forankret i eksisterende drifts- og forandringsprocedurer.
+
+**Resultater:** Projektet blev leveret til aftalt tid og inden for det godkendte budget. Etableringstiden for nye test- og driftsmiljøer blev reduceret betydeligt, og driftsorganisationen overtog løsningen med fuld dokumentation.
+
+---
+
+### 2. Modernisering af kernebankplatform og databasekapacitet
+**Kunde og branche:** Nordisk finanskoncern og detailbank (Bank)
+**Periode:** Januar 2023 til december 2024 (2 år)
+**Rolle:** Program- og projektleder
+**Anvendte teknologier i projektet:** z/OS, DB2
+
+**Baggrund:** Banken skulle gennemføre en større opgradering af sine centrale bankplatforme for at sikre fremtidig skalerbarhed, lavere driftsrisiko og fortsat overholdelse af finansielle tilsynskrav.
+
+**Ansvar og opgaver:**
+- Var ansvarlig for den samlede gennemførelse af opgraderingsprojektet på tværs af fire tekniske teams og tre forretningsområder.
+- Havde budgetansvar og styrede både interne timer og eksterne driftsleverandører mod aftalte leverancekrav.
+- Koordinerede omfattende generalprøver, nødprocedurer og produktionssætningsvinduer for opgraderinger på z/OS og DB2.
+- Ledte ugentlige risikogenemgange med driftsansvarlige, sikkerhedsfolk og forretningsrepræsentanter.
+- Styrede kommunikationen mod styregruppen og sikrede rettidige godkendelser før hvert idriftsættelsesvindue.
+
+**Resultater:** Alle planlagte opgraderinger på z/OS og DB2 blev gennemført i de aftalte weekendvinduer uden uplanlagt nedetid for bankens kunder.
+
+---
+
+### 3. Konsolidering af natkørsler og datastrømme i erhvervsbank
+**Kunde og branche:** Større dansk erhvervs- og detailbank (Bank)
+**Periode:** Januar 2021 til december 2022 (2 år)
+**Rolle:** Senior it-projektleder
+**Anvendte teknologier i projektet:** z/OS, DB2, JCL
+
+**Baggrund:** Bankens natlige bogførings- og rapporteringskørsler var blevet sårbare over for forsinkelser, hvilket pressede morgenens åbningstider for filialer og erhvervsrådgivere.
+
+**Ansvar og opgaver:**
+- Ledte et tværfagligt optimeringsprojekt med fokus på at forkorte gennemløbstiden i bankens natlige afviklinger på z/OS.
+- Styrede planlægning og prioritering af de tekniske omlægninger inden for DB2 og JCL sammen med drifts- og applikationsansvarlige.
+- Koordinerede testforløb, fejlhåndtering og forretningsgodkendelser på tværs af bogføring, risiko og kundeservice.
+- Var ansvarlig for leverandøropfølgning, ressourceplanlægning og eskalering af tekniske flaskehalse.
+- Rapporterede løbende på gennemløbstider, fejlrate og budgetstatus til programmets styregruppe.
+
+**Resultater:** Natkørslerne blev gjort væsentligt mere stabile, og antallet af forsinkede morgenleverancer faldt markant i løbet af projektperioden.
+
+---
+
+### 4. Regulatorisk tilpasning og omlægning af batchafvikling
+**Kunde og branche:** Dansk bank- og realkreditinstitut (Bank)
+**Periode:** Januar 2020 til december 2020 (1 år)
+**Rolle:** Projektleder
+**Anvendte teknologier i projektet:** z/OS, JCL
+
+**Baggrund:** Nye myndighedskrav til daglig rapportering gjorde det nødvendigt at omlægge dele af instituttets eksisterende kørselsplaner og kontrolrutiner.
+
+**Ansvar og opgaver:**
+- Ledte projektet fra kravindhentning og foranalyse til endelig produktionssætning og overdragelse til drift.
+- Koordinerede arbejdet mellem forretningsanalytikere, compliance og driftsspecialister på z/OS og JCL.
+- Styrede ændringsanmodninger, testplaner og dokumentation til brug for intern revision.
+- Havde budgetansvar for projektet og sikrede tæt opfølgning på bemanding og leverancefrister.
+- Afholdt faste statusmøder med forretningsejere for at afklare grænseflader og prioriteringer.
+
+**Resultater:** Rapporteringskravene blev opfyldt før myndighedens skæringsdato, og intern revision godkendte den samlede kontrol- og projektdokumentation uden bemærkninger.
+
+---
+
+### 5. Stabilisering af driftskørsler efter bankfusion
+**Kunde og branche:** Regional dansk sparekasse og bank (Bank)
+**Periode:** Januar 2019 til december 2019 (1 år)
+**Rolle:** It-projektleder
+**Anvendte teknologier i projektet:** JCL
+
+**Baggrund:** Efter en sammenlægning af to pengeinstitutter opstod der gentagne afbrydelser i de samlede daglige kørselsplaner, som krævede en målrettet stabiliseringsindsats.
+
+**Ansvar og opgaver:**
+- Ledte en taskforce med ansvar for at kortlægge årsager til driftsfejl og genoprette stabil afvikling af de sammenlagte JCL-kørsler.
+- Koordinerede fejlretning, test og godkendelse mellem interne driftsansvarlige og en ekstern datacentral.
+- Styrede prioritering af fejlrettelser efter forretningsmæssig kritikalitet.
+- Indførte faste overdragelsesrutiner og forbedret hændelsesopfølgning efter ITIL-principper.
+- Rapporterede ugentligt til bankens it-direktion om fremdrift og fald i antallet af driftsforstyrrelser.
+
+**Resultater:** Driftsstabiliteten blev genoprettet inden for seks måneder, og de resterende måneder blev brugt til at forankre faste driftsrutiner og overvågning.
+
+---
+
+### 6. Gennemførelse af kunde- og complianceprogram
+**Kunde og branche:** Landsdækkende dansk pengeinstitut (Bank)
+**Periode:** Januar 2017 til december 2018 (2 år)
+**Rolle:** Projektleder
+**Fokusområde:** Kernebankprocesser, regulatorisk compliance og leverandørstyring
+
+**Baggrund:** Nye lovkrav til kundekendskab, dokumentation og opbevaring af kundeoplysninger krævede tilpasning af både forretningsprocesser og interne it-systemer.
+
+**Ansvar og opgaver:**
+- Var ansvarlig for styring af tre sammenhængende delprojekter på tværs af juridisk afdeling, rådgiverorganisation og it.
+- Havde budgetansvar og styrede både leverandørkontrakter og interne ressourceallokeringer.
+- Koordinerede brugeraccepttest, træning af rådgivere og implementeringsplaner for samtlige filialer.
+- Ledte styregruppemøder og sikrede hurtige afklaringer af regel- og procesfortolkninger.
+
+**Resultater:** Alle delprojekter gik i drift til fristen med høj anvendelse blandt bankens rådgivere og fuld dokumentation over for tilsynsmyndighederne.
+
+---
+
+### 7. Program for betalingsformidling og driftsstabilitet
+**Kunde og branche:** Nordisk bankkoncern (Bank)
+**Periode:** Januar 2014 til december 2016 (3 år)
+**Rolle:** Projektleder
+**Fokusområde:** Betalingsformidling, testledelse og overdragelse til drift
+
+**Baggrund:** Koncernen samlede flere nationale betalingsflows under fælles drifts- og kontrolstandarder for at styrke leveringssikkerheden og reducere driftsomkostningerne.
+
+**Ansvar og opgaver:**
+- Ledte planlægning og gennemførelse af overgangsprojekter på tværs af danske og nordiske forretningsenheder.
+- Koordinerede testcyklusser, driftsprøver og nødberedskabsøvelser med både interne teams og eksterne betalingspartnere.
+- Styrede tidsplaner, risikobilleder og afhængigheder på tværs af over ti berørte afdelinger.
+- Var ansvarlig for løbende leverandøropfølgning og månedlig økonomirapportering til programledelsen.
+
+**Resultater:** Betalingsflows blev samlet under fælles driftsstandarder med markant færre manuelle indgreb og en mere forudsigelig driftsøkonomi.
+
+---
+
+### 8. Udrulning af interne rådgiver- og sagsstyringssystemer
+**Kunde og branche:** Mellemstor dansk forretningsbank (Bank)
+**Periode:** Januar 2011 til december 2013 (3 år)
+**Rolle:** Projektleder
+**Fokusområde:** Forretningsprojekter, kravstyring og implementering
+
+**Baggrund:** Banken ønskede at forenkle sagsbehandlingen for erhvervs- og privatkunderådgivere gennem nye arbejdsgange og opdaterede fagsystemer.
+
+**Ansvar og opgaver:**
+- Ledte projekterne fra indledende business case og kravspecifikation til udrulning i organisationen.
+- Styrede samarbejdet med eksterne systemleverandører, herunder tidsplan, acceptkriterier og fejlopfølgning.
+- Koordinerede forretningsmæssige arbejdsgrupper, undervisning og lokal forankring i afdelingerne.
+- Rapporterede løbende på fremdrift, økonomi og risici til bankens ledelse.
+
+**Resultater:** Sagsbehandlingstiden på udvalgte kundeområder blev forkortet, og medarbejderne fik mere ensartede arbejdsgange på tværs af bankens afdelinger.
+
+---
+
+## Certificeringer, efteruddannelse og akademisk baggrund
+
+- **Cand.merc. i Økonomi og Virksomhedsledelse**, Dansk handelshøjskole (afsluttet 2010)
+- **PRINCE2 Practitioner**, certificeret projektleder
+- **SAFe Agilist (Leading SAFe)**, certificeret i skaleret agil projekt- og programstyring
+- **Scrum Master certificering**, erfaring med agil leveranceledelse
+- **ITIL Foundation**, certificeret i drifts- og serviceledelse
+
+---
+
+## Formelle forhold: Sprog og sikkerhedsgodkendelse
+
+- **Dansk:** Modersmål, vant til ledelseskommunikation, kontraktgennemgang og bestyrelsesoplæg.
+- **Engelsk:** Flydende i skrift og tale fra internationale og nordiske bank- og energiprojekter.
+- **Sikkerhedsgodkendelse:** Testkonsulent 233 har gyldig sikkerhedsgodkendelse.

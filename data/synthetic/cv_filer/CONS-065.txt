@@ -1,24 +1,160 @@
-Testkonsulent 065
-Testvej 65, 0000 Testby | +45 00 00 00 65 | konsulent065@example.com
+# Testkonsulent 065
+**E-mail:** konsulent065@example.com | **Telefon:** +45 00 00 00 65 | **Adresse:** Testvej 65, 0000 Testby
+**Status:** Aktiv | **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse | **Sprog:** Dansk og engelsk
 
-OVERBLIK
-Senior IT-arkitekt med seksten års erfaring fra energisektoren (2010 til 2026) kombineret med to års tidlig udviklererfaring fra den offentlige sektor (2008 til 2010). Testkonsulent 065 er sikkerhedsgodkendt og vant til at arbejde på både dansk og engelsk i komplekse tekniske miljøer.
+---
 
-KARRIEREFORLØB
+## Arkitektprofil
 
-Løsningsarkitekt, energisektoren (2010 til 2026)
-I seksten år har Testkonsulent 065 haft rollen som arkitekt for centrale it-platforme hos danske og internationale energiselskaber.
-* Fastlagde fra 2013 til 2026 (tretten år) arkitekturprincipper og standardmønstre for infrastruktur som kode baseret på Terraform.
-* Tegnede fra 2013 til 2026 (tretten år) containerplatforme og skalerbare driftsmiljøer med Kubernetes.
-* Designede fra 2014 til 2026 (tolv år) virksomhedsdækkende cloud-landskaber og landingszoner i Azure.
-* Udarbejdede løsningsbeskrivelser og beslutningsoplæg til arkitekturboards samt sparrede med forretningsenheder under SAFe og TOGAF.
+Testkonsulent 065 er en erfaren it- og løsningsarkitekt med 18 års samlet erfaring i it-branchen. De seneste 16 år (fra slutningen af 2010 til december 2026) har konsulenten arbejdet som arkitekt i energisektoren på tværs af elnet, fjernvarme, vedvarende energi og energihandel. Her har hovedopgaven været at designe skalerbare, sikre og driftsstabile platforme baseret på Terraform (13 år), Kubernetes (13 år) og Azure (12 år). Karrieren begyndte før dette med 2 år som systemudvikler i den offentlige sektor, herunder 1 års praktisk udviklingsarbejde med IAM, hvilket stadig giver et stærkt teknisk fundament i samarbejdet med udviklings- og driftsteams.
 
-Systemudvikler, offentlig sektor (2008 til 2010)
-Arbejdede i to år som udvikler i en offentlig it-organisation, hvor opgaverne omfattede kodning og vedligeholdelse af brugerstyring og interne moduler. Heraf kodede og fejlrettede konsulenten løsninger inden for IAM i et år (2009 til 2010) i et tværfagligt driftsteam.
+I samarbejdet er Testkonsulent 065 lyttende, tydelig og beslutningsstærk. Energisektoren er kendetegnet ved kritisk infrastruktur, stramme krav til forsyningssikkerhed og store datamængder fra produktion og måling. Her formår konsulenten at skabe en klar rød tråd fra forretningens strategiske mål og driftskrav til konkrete arkitekturtegninger, standarder og styringsmodeller. Kommunikation tilpasses modtageren, uanset om dialogen foregår med direktion, driftsledelse eller dybt specialiserede platformsingeniører på dansk eller engelsk. I pressede overgangsforløb og under kritiske platformsskift fastholdes roen gennem klare beslutningsprincipper, synlige risikovurderinger og tæt opfølgning på arkitekturkravene.
 
-CERTIFICERINGER OG METODER
-TOGAF Certified, SAFe Architect samt kursus i ITIL og agil porteføljestyring.
+---
 
-FAKTABOKS
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Aktiv sikkerhedsgodkendelse.
+## Kompetenceoverblik
+
+**Arkitektur i energisektoren (16 år, 2010 til 2026):**
+* Målarkitektur, platformsdesign, infrastrukturstandarder og arkitekturstyring
+* **Terraform:** 13 år (2013 til 2026), design af modulære infrastrukturrammer og skabelonarkitektur
+* **Kubernetes:** 13 år (2013 til 2026), design af containerplatforme, klyngestruktur og driftsmodeller
+* **Azure:** 12 år (2014 til 2026), design af skylandskaber, landingszoner og sikkerhedsarkitektur
+
+**Systemudvikling i den offentlige sektor (2 år, 2008 til 2010):**
+* Applikationsudvikling, vedligeholdelse og fejlretning i borgerrettede og interne fagsystemer
+* **IAM:** 1 år (2009 til 2010), kodning og vedligeholdelse af moduler til bruger- og rettighedsstyring
+
+---
+
+## Kundeopgaver og ansættelser
+
+### Løsnings- og chefarkitekt, Nordisk el- og energikoncern (energi)
+**Periode:** Siden foråret 2024 til december 2026
+
+Koncernen ønskede at samle flere nationale drifts- og analyseplatforme i én fælles nordisk platformsarkitektur, der kunne håndtere kraftig vækst i produktionsdata fra vedvarende energianlæg og samtidig leve op til skærpede krav til robusthed.
+
+* Var arkitekt for koncernens fælles nordiske landingszone og netværksstruktur i Azure på tværs af både forretnings- og driftsmiljøer.
+* Designede en standardiseret multi-klynge arkitektur i Kubernetes med tydelig opdeling mellem kritiske produktionsapplikationer og analysearbejdsbelastninger.
+* Fastlagde en koncernfælles modularkitektur i Terraform, så nye miljøer kunne klargøres ensartet, sporbart og med indbyggede sikkerhedskrav.
+* Tegnede løsningen for nødberedskab og geografisk redundans i Azure og Kubernetes på tværs af nordiske driftslokationer.
+* Ledte arkitekturgennemgange i arkitekturrådet på både dansk og engelsk og godkendte tekniske designforslag fra leverandører og interne teams.
+
+**Resultat og overdragelse:** Tre landeenheder migrerede til den fælles platform med markant lavere driftskompleksitet og ensartet dokumentation overdraget til det nordiske platformsteam.
+**Teknologier:** Azure, Terraform, Kubernetes
+
+---
+
+### Platformsarkitekt, Regionalt dansk energiselskab inden for elnet og fjernvarme (energi)
+**Periode:** 2022 til foråret 2024
+
+Energiselskabet stod over for øget digitalisering af både elnet og fjernvarmestyring, hvor måledata og prognosesystemer stillede højere krav til skalerbarhed og adskillelse af driftsmiljøer.
+
+* Designede en ny samlet sky- og platformsarkitektur i Azure målrettet indsamling og behandling af måle- og forbrugsdata.
+* Tegnede løsningen for containerbaseret afvikling i Kubernetes med fokus på høj tilgængelighed, kontrollerede opdateringer og klar ansvarsdeling mellem drift og udvikling.
+* Fastlagde designprincipper og skabelonstruktur for automatiseret infrastruktur i Terraform, som sikrede fuld sporbarhed ved miljøændringer.
+* Var arkitekt for sammenhængen mellem eksisterende lokale driftsmiljøer og nye tjenester i Azure under hensyntagen til strenge krav til forsyningssikkerhed.
+* Udarbejdede beslutningsoplæg og arkitekturroadmap til selskabets it-ledelse og driftsansvarlige.
+
+**Resultat og overdragelse:** Selskabet etablerede en driftssikker og skalerbar platform, som blev overdraget til et nyopbygget internt platformsteam via faste arkitekturworkshops.
+**Teknologier:** Azure, Terraform, Kubernetes
+
+---
+
+### Infrastruktur- og løsningsarkitekt, International vind- og vedvarende energiproducent (energi)
+**Periode:** I tre år fra 2019 til 2022
+
+Virksomheden udbyggede sin internationale portefølje af vind- og solparker og havde brug for en ensartet global it-platform til overvågning, vedligeholdelsesplanlægning og produktionsrapportering.
+
+* Var arkitekt for den globale driftsplatform i Azure med ensartede sikkerheds- og styringsprincipper på tværs af europæiske og oversøiske anlæg.
+* Designede skalerings- og isolationsmodeller i Kubernetes til globale applikationsteams med forskellig frigivelsesrytme.
+* Fastlagde en fælles kode- og modulstruktur i Terraform, som reducerede opsætningstiden for nye regionale miljøer fra måneder til dage.
+* Tegnede løsningen for central overvågning, kapacitetsstyring og omkostningsopfølgning på tværs af platformens miljøer.
+* Samarbejdede tæt med internationale produkt- og driftsorganisationer på engelsk om arkitekturstandarder og teknisk kvalitetssikring.
+
+**Resultat og overdragelse:** Den globale platform understøttede idriftsættelsen af flere nye energiparker uden forsinkelser og blev forankret i virksomhedens faste arkitekturfunktion.
+**Teknologier:** Azure, Terraform, Kubernetes
+
+---
+
+### It-arkitekt, Dansk forsynings- og energiselskab (energi)
+**Periode:** 2017 til 2019
+
+Selskabet gennemførte en modernisering af sine kunde-, afregnings- og forbrugsportaler og ønskede at bevæge sig væk fra manuelle driftsopsætninger mod en ensartet og reproducerbar platform.
+
+* Designede målarkitekturen for flytning af selskabets digitale kundetjenester til Azure.
+* Var arkitekt for opsætning af standardiserede driftsmiljøer i Kubernetes til afvikling af selskabets nyudviklede tjenester.
+* Fastlagde arkitekturregler for miljøopbygning og konfigurationsstyring i Terraform, så udviklings-, test- og produktionsmiljøer altid var identiske.
+* Tegnede løsningen for kontrolleret adgang, netværksopdeling og driftsdokumentation på tværs af de nye systemer.
+
+**Resultat og overdragelse:** De nye kundeløsninger blev sat i stabil drift med færre miljøfejl ved frigivelser, og selskabets interne arkitekter overtog vedligeholdelsen af standarderne.
+**Teknologier:** Azure, Terraform, Kubernetes
+
+---
+
+### Løsningsarkitekt, Energihandels- og balanceansvarlig virksomhed (energi)
+**Periode:** Slutningen af 2014 til 2017
+
+Virksomheden opererede i et volatilt nordisk energimarked, hvor hurtig tilpasning af beregningskapacitet til pris- og balanceprognoser var afgørende for konkurrenceevnen.
+
+* Designede den første skalerbare skyarkitektur i Azure til tidsfølsomme markeds- og porteføljeberegninger.
+* Tegnede løsningen for kørsel af dynamiske beregningskomponenter i Kubernetes for at kunne skalere kapaciteten op ved spidsbelastning.
+* Fastlagde en tidlig, struktureret infrastrukturmodel i Terraform, som muliggjorde hurtig genetablering af test- og beregningsmiljøer.
+* Var arkitekt for sammenhængen mellem handelsafdelingens forretningskrav og it-driftens krav til stabilitet og sporbarhed.
+
+**Resultat og overdragelse:** Virksomheden opnåede markant højere fleksibilitet i beregningskapaciteten og overtog en gennemdokumenteret arkitektur ved projektets afslutning.
+**Teknologier:** Azure, Terraform, Kubernetes
+
+---
+
+### It-arkitekt, Regional energidistributør (energi)
+**Periode:** Slutningen af 2013 til slutningen af 2014
+
+Distributøren havde behov for at modernisere sin interne applikationsplatform og gøre klargøringen af nye driftsmiljøer mere ensartet og mindre afhængig af manuelt arbejde.
+
+* Var arkitekt for indførelsen af containerbaseret afvikling med Kubernetes i selskabets centrale driftsplatform.
+* Designede de første standardiserede infrastrukturskabeloner i Terraform til opbygning af ensartede test- og produktionsmiljøer.
+* Fastlagde arkitekturprincipper for adskillelse af applikationer, opdateringsstrategi og driftsansvar.
+* Gennemførte tekniske sparringssessioner med drifts- og udviklingsgrupper for at sikre forankring af de nye designprincipper.
+
+**Resultat og overdragelse:** Selskabet fik en moderne og reproducerbar platformsmodel, som dannede grundlag for de efterfølgende års digitalisering.
+**Teknologier:** Terraform, Kubernetes
+
+---
+
+### It-arkitekt, Dansk varme- og elforsyningsvirksomhed (energi)
+**Periode:** Slutningen af 2010 til slutningen af 2013
+
+Efter samling af flere lokale forsyningsenheder stod virksomheden med et fragmenteret systemlandskab, hvor både måledata, kundesystemer og driftsstøtte skulle bindes bedre sammen.
+
+* Designede en samlet målarkitektur for virksomhedens centrale forretnings- og forsyningssystemer på tværs af varme og el.
+* Fastlagde integrationsprincipper og datastrømme mellem måleindsamling, afregning og kundeservice.
+* Tegnede løsningen for konsolidering af driftsmiljøer og sikker netværksopdeling mellem forsyningsdrift og administration.
+* Var arkitekt for beslutningsgrundlag ved indkøb af nye fagsystemer og deltog i teknisk evaluering af leverandørtilbud.
+
+**Resultat og overdragelse:** Virksomheden fik et samlet arkitekturoverblik og en flerårig moderniseringsplan, som blev gennemført i etaper af den interne it-organisation.
+
+---
+
+### Systemudvikler, Statslig styrelse inden for borgerrettede selvbetjeningsløsninger (offentlig)
+**Periode:** Slutningen af 2008 til slutningen af 2010
+
+I de første to år af karrieren arbejdede Testkonsulent 065 som systemudvikler i en statslig styrelse, der udbyggede sine digitale selvbetjenings- og sagsbehandlingsløsninger til borgere og interne sagsbehandlere.
+
+* Udviklede, programmerede og vedligeholdt forretningsmoduler og brugerfunktioner i styrelsens interne sagsbehandlingssystemer.
+* Fejlrettede drifts- og valideringsfejl indmeldt fra sagsbehandlere samt skrev tekniske test til nye frigivelser.
+* Fra slutningen af 2009 til slutningen af 2010 (1 år) kodede og vedligeholdt integrations- og rettighedskomponenter i IAM til automatiseret oprettelse, opdatering og lukning af medarbejder- og sagsbehandleradgange.
+* Programmerede kontrolrutiner mod IAM for at sikre korrekt synkronisering mellem organisationsændringer og systemrettigheder.
+
+**Resultat og overdragelse:** Løsningerne blev sat i stabil produktion med markant færre manuelle brugeroprettelser og overdraget til styrelsens faste udviklingsteam.
+**Teknologi (2009 til 2010):** IAM
+
+---
+
+## Uddannelse, certificeringer og rammevilkår
+
+* **Cand.polyt. i software- og systemteknologi**, Dansk teknisk universitet, afsluttet 2008
+* **TOGAF certificering** i virksomheds- og løsningsarkitektur
+* **SAFe for Architects** samt kurser i agil skalering og arkitekturstyring
+* **ITIL Foundation** i struktureret drifts- og ændringsstyring
+* **Sprog:** Flydende dansk og engelsk i skrift og tale
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse

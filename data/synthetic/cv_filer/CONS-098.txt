@@ -1,19 +1,95 @@
-Testkonsulent 098
+TESTKONSULENT 098
+IT-projektleder inden for bank- og finanssektoren
+
+Navn: Testkonsulent 098
 Mail: konsulent098@example.com
 Telefon: +45 00 00 00 98
 Adresse: Testvej 98, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-ROLLE OG PROFIL
-* IT-projektleder med syv års erfaring fra banksektoren (2019 til 2026).
-* Testkonsulent 098 styrer komplekse leverancer, leverandørkontrakter, budgetter og styregrupper i tæt samspil med bankens forretning og compliance.
+LEDELSESPROFIL
+Jeg er en struktureret og resultatorienteret it-projektleder med syv års fokuseret erfaring fra bank- og finanssektoren. Gennem mine opgaver har jeg ledet komplekse opgraderinger, moderniseringer og forretningskritiske leverancer i tæt samspil med både økonomi, drift, risikostyring og eksterne leverandører. Jeg har særlig erfaring med at styre projekter, hvor SAP S/4HANA, Fiori, ABAP og SAP Basis indgår i bankens kerne- og støtteprocesser.
 
-LEVERANCER I BANKSEKTOREN
-* 2023 til 2026 (tre år): Ledte et centralt transformationsprogram på SAP S/4HANA i større dansk bank. Havde samlet budgetansvar, styrede tidsplaner og koordinerede forretningsaccepttests samt driftsoverdragelse efter ITIL.
-* 2021 til 2026 (fem år): Var ansvarlig for flere parallelle opgraderings- og vedligeholdelsesprojekter omkring SAP Basis og ABAP. Styrede bemanding, risikolog og leverandørleverancer uden selv at udføre kodning.
-* 2022 til 2026 (fire år): Koordinerede udrulning af nye rådgiver- og kundeværktøjer bygget på Fiori på tværs af bankens filialer og erhvervscentre, herunder interessenthåndtering og undervisningsplaner.
-* 2019 til 2021: Projektleder for forberedende foranalyser, udbud og proceskortlægning i bankens økonomi- og afregningsområde.
+Som projektleder skaber jeg fremdrift gennem tydelige rammer, ærlig risikostyring og en praktisk tilgang til samarbejde. Jeg ved, at komplekse bankprojekter sjældent strander på manglende ambitioner, men på uklare snitflader, sene beslutninger eller manglende afstemning mellem forretning og teknik. Derfor bruger jeg aktivt tid i maskinrummet sammen med arkitekter, specialister og forretningsejere, så afhængigheder og blokeringer kommer på bordet i tide. Når en milepæl er under pres, eller når uforudsete fund i testfasen kræver omprioritering, bevarer Testkonsulent 098 overblikket, fremlægger konkrete scenarier for styregruppen og sikrer en kontrolleret beslutning.
 
-METODER, SPROG OG SIKKERHED
-* Testkonsulent 098 er cand.merc. og certificeret i PRINCE2, Scrum og SAFe.
-* Sprog: Dansk og engelsk flydende i skrift og tale.
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+KOMPETENCEOMRÅDER
+- Projekt- og programledelse i banksektoren: 7 års erfaring (2019 til december 2026) med styring af tværfaglige teams, budgetansvar, leverandørstyring, gevinstrealisering og go-live-beredskab.
+- SAP Basis: 5 års erfaring som projektleder for driftsnære opgraderinger, systemkopier, performancetiltag og miljøstyring.
+- ABAP: 5 års erfaring med planlægning og styring af kundespecifikke tilpasninger, oprydning i ældre kode og testforløb.
+- Fiori: 4 års erfaring med ledelse af udrulning af nye brugerflader, brugerinddragelse og forandringsledelse i bankens afdelinger.
+- SAP S/4HANA: 3 års erfaring med ledelse af overgangs-, migrerings- og opgraderingsprojekter på bankens centrale økonomiske og administrative platforme.
+
+PROJEKT- OG LEVERANCEHISTORIK
+
+Senior it-projektleder, Nordisk finanskoncern med fokus på erhvervsbank (Banksektoren)
+Periode: Januar 2025 til december 2026
+Baggrund: Finanskoncernen gennemførte en flertrins modernisering af sin centrale økonomi- og rapporteringsplatform for at samle nordiske datterselskaber på ét fælles grundlag og reducere manuel afstemning ved kvartalslukning.
+Ledelsesopgaver i hverdagen:
+- Ledte et tværfagligt leveranceteam på atten personer fordelt på interne forretningsspecialister og to eksterne leverandører.
+- Havde budgetansvar for projektets samlede leveranceramme og styrede månedlige prognoser, ændringsanmodninger og ressourceallokering.
+- Koordinerede planlægning af datamigrering, generalprøver og godkendelsesporte for overgangen til SAP S/4HANA.
+- Styrede leverancerne inden for SAP Basis, herunder nedetidsvinduer, miljøklargøring og beredskabsplaner op til idriftsættelse.
+- Koordinerede tilpasning og afvikling af eksisterende kundespecifikke løsninger i ABAP samt prioritering af fejlrettelser under brugeraccepttest.
+- Var ansvarlig for forretningsmæssig implementering og udrulning af nye arbejdsgange i Fiori til økonomi- og controllingafdelingerne.
+Resultat og overdragelse: Platformen gik i drift på den aftalte weekend inden for budget og med høj brugertilfredshed i første kvartalsafslutning. Drifts- og vedligeholdelsesansvaret blev overdraget gennem en fire ugers hypercare-periode med fuld dokumentation.
+Teknologier i projektet: SAP S/4HANA, Fiori, ABAP, SAP Basis.
+
+Projektleder for kerneopgradering, Større dansk detailbank (Banksektoren)
+Periode: November 2023 til december 2024
+Baggrund: Banken skulle løfte sin økonomiske og administrative kerneplatform til SAP S/4HANA for at understøtte strammere lovgivningskrav til finansiel rapportering og samtidig give medarbejderne mere intuitive arbejdsgange.
+Ledelsesopgaver i hverdagen:
+- Var ansvarlig for den samlede projektplan, risiko- og handlingslog samt rapportering til bankens direktionsforankrede styregruppe.
+- Styrede samarbejdet mellem bankens interne driftsteam og den eksterne implementeringspartner omkring hele SAP Basis-sporet.
+- Koordinerede analysen af eksisterende kundekode i ABAP og ledede prioriteringen mellem konvertering, omskrivning og afvikling.
+- Ledte udrulningen af nye rollebaserede brugergrænseflader i Fiori, herunder pilotafprøvning og træningsforløb for nøglebrugere.
+- Havde budgetansvar for konsulentforbrug og forhandlede leverancepakker og milepælsbetalinger med leverandørerne.
+Resultat og overdragelse: Banken gennemførte første bølge af overgangen til SAP S/4HANA uden forstyrrelse af kundevendte bankfunktioner. Testkonsulent 098 overdrog efterfølgende projektets restlog og driftsrutiner til bankens permanente forvaltningsorganisation.
+Teknologier i projektet: SAP S/4HANA, Fiori, ABAP, SAP Basis.
+
+It-projektleder, Dansk realkredit- og bankkoncern (Banksektoren)
+Periode: September 2022 til oktober 2023
+Baggrund: Koncernen ønskede at forenkle brugeroplevelsen for interne sagsbehandlere og økonomimedarbejdere og samtidig skabe større stabilitet i den tekniske drift af kerneapplikationerne.
+Ledelsesopgaver i hverdagen:
+- Ledte et kombineret forbedrings- og stabiliseringsprojekt med fokus på brugervenlighed, hurtigere sagsbehandling og færre driftsafbrydelser.
+- Styrede design- og implementeringssporet for nye arbejdsflader i Fiori i tæt samarbejde med forretningsrepræsentanter.
+- Koordinerede udviklings- og testleverancer i ABAP samt frigivelsesplanlægning på tværs af koncernens test- og produktionsmiljøer.
+- Var ansvarlig for planlægning og opfølgning på tekniske vedligeholdelsesvinduer og opgraderinger i SAP Basis.
+- Gennemførte ugentlige status- og risikogennemgange med afdelingsledere og sikrede tydelige acceptkriterier før hver delleverance.
+Resultat og overdragelse: De nye arbejdsflader reducerede sagsbehandlingstiden på udvalgte godkendelsesflows, og antallet af driftsrelaterede fejl faldt markant. Alle leverancer blev afsluttet og overdraget til linjeorganisationen.
+Teknologier i projektet: Fiori, ABAP, SAP Basis.
+
+Projektleder, Regional sparekasse og lokalbank (Banksektoren)
+Periode: September 2021 til august 2022
+Baggrund: Efter et opkøb af en mindre lokalbank skulle interne økonomi- og indkøbsprocesser harmoniseres, og den tekniske platform skulle konsolideres.
+Ledelsesopgaver i hverdagen:
+- Var ansvarlig for styring af projektets tidsplan, leveranceafhængigheder og løbende økonomi.
+- Koordinerede den tekniske sammenlægning og driftsklargøring inden for SAP Basis sammen med eksterne driftsspecialister.
+- Ledte planlægningen af nødvendige tilretninger og datatilpasninger i ABAP til de sammenlagte forretningsenheder.
+- Styrede brugeraccepttest, fejlprioritering og go-live-koordinering på tværs af økonomi, revision og it-drift.
+Resultat og overdragelse: Sammenlægningen blev gennemført inden for den fastsatte frist før årsafslutning, og den konsoliderede drift blev overdraget uden kritiske fejl.
+Teknologier i projektet: ABAP, SAP Basis.
+
+Projektleder, Nordisk investerings- og formuebank (Banksektoren)
+Periode: November 2019 til august 2021
+Baggrund: Banken gennemførte et større program for procesforbedring, skærpet kontrol i interne godkendelsesflows og bedre leverandørstyring på tværs af backoffice-funktioner.
+Ledelsesopgaver i hverdagen:
+- Ledte flere delprojekter inden for procesdigitalisering, forretningskrav og implementering af nye interne kontrolrutiner.
+- Havde budgetansvar for delprojekternes eksterne bistand og rapporterede månedligt til programledelsen.
+- Koordinerede samarbejdet mellem forretning, compliance, intern revision og it-afdeling fra analyse til idriftsættelse.
+- Styrede udbudsmateriale, leverandørvurdering og kontraktuel opfølgning på tværs af tre leverancepartnere.
+- Tilrettelagde træning, kommunikation og forankring i driften efter afsluttede leverancer.
+Resultat og overdragelse: Samtlige delprojekter blev afleveret til tiden og skabte mere gennemsigtige godkendelsesgange samt bedre dokumentation over for revisionen.
+Teknologier i projektet: Generel projekt- og leverancestyring på bankens forretningsplatforme.
+
+UDDANNELSE OG CERTIFICERINGER
+- Cand.merc. i økonomistyring og ledelse, Dansk handelshøjskole, 2018
+- PRINCE2 Practitioner, 2020
+- SAFe Agilist, 2022
+- Professional Scrum Master, 2021
+- ITIL 4 Foundation, 2020
+
+SPROG OG SIKKERHEDSGODKENDELSE
+- Sprog: Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale, vant til koncernsprog og internationale styregrupper)
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

@@ -1,13 +1,119 @@
-Testkonsulent 191 | konsulent191@example.com | +45 00 00 01 91 | Testvej 191, 0000 Testby
+# CV: Testkonsulent 191
 
-Testkonsulent 191 har gennem ni år, fra 2017 til 2026, arbejdet som dataingeniør i banksektoren. Hverdagen har hele vejen igennem været præget af praktisk kodning, datapipelines og fejlretning i store finansielle datamiljøer, hvor nøjagtighed og tidsfrister til myndighedsrapportering ikke kan diskuteres.
+**Kontaktoplysninger**
+Navn: Testkonsulent 191
+Mail: konsulent191@example.com
+Telefon: +45 00 00 01 91
+Adresse: Testvej 191, 0000 Testby
+Status: Aktiv konsulent
 
-I begyndelsen af bankkarrieren bestod opgaverne i datakvalitet, klargøring af kildefiler og løbende vedligeholdelse af indlæsningsjob. Fra 2019 tog arbejdet for alvor fart med syv års fokuseret udvikling i SQL, hvor konsulenten skrev komplekse forespørgsler, udbyggede datamodeller og rettede flaskehalse i eksisterende datavarehuse. Siden 2020 har Testkonsulent 191 dertil opbygget seks års praktisk kodning i Spark til behandling af store transaktionsmængder samt seks års udvikling og vedligeholdelse af rapporter og semantiske modeller i Power BI til bankens kredit- og økonomiafdelinger.
+## Personlig og faglig profil
 
-Typiske opgaver i hverdagen:
-* Programmering og fejlretning af skalerbare dataflows i Spark (seks år).
-* Skrivning, test og optimering af transformationer og datastrukturer i SQL (syv år).
-* Opbygning, tilretning og driftssikring af forretningsrapporter i Power BI (seks år).
-* Deltagelse i Scrum-teams sammen med dataanalytikere, forretningsejere og controllere.
+Testkonsulent 191 er en erfaren dataingeniør med ni års samlet erfaring fra banksektoren. I hverdagen arbejder Testkonsulent 191 tæt sammen med både it-teams, regnskabsfolk, risikomedarbejdere og forretningsansvarlige for at sikre, at bankens datagrundlag er korrekt, rettidigt og til at stole på. Tilgangen til opgaverne er rolig, systematisk og praktisk. Når en datakørsel fejler tæt på en månedsafslutning eller en myndighedsfrist, holder konsulenten overblikket, finder rodårsagen i koden og får rettelsen testet og sat i drift uden unødig støj.
 
-Baggrunden omfatter en bachelor i erhvervsøkonomi og datalogi samt kurser i datamodellering og agil leverance. Kommunikation og dokumentation foregår på dansk. Konsulenten har ingen sikkerhedsgodkendelse.
+I samarbejdet lægger konsulenten vægt på klare aftaler og ærlig dialog. Hvis et forretningskrav er uklart eller bygger på modstridende definitioner i kildesystemerne, bliver det rejst tidligt, så misforståelser ikke ender i forkerte nøgletal. Gennem de seneste syv år har SQL været et fast arbejdsredskab, mens Spark og Power BI gennem de seneste seks år har udgjort kernen i det daglige udviklingsarbejde med store datamængder og ledelsesrapportering.
+
+## Kernekompetencer
+
+- Rolle: Dataingeniør og dataudvikler i banksektoren (9 år, 2017 til 2026)
+- Teknologier: SQL (7 år), Spark (6 år), Power BI (6 år)
+- Arbejdsform: Praktisk udvikling, programmering, datatransformation, fejlretning, test og vedligeholdelse
+- Fagområder: Kreditdata, risikorapportering, månedsafslutning, kundedata, datakvalitet og afstemning
+
+## Projekthistorik og erfaring
+
+### Større dansk detailbank (Banksektoren)
+**Periode:** Siden foråret 2025 til december 2026
+**Rolle:** Dataingeniør
+
+**Baggrund:** Banken ønskede at samle sine data fra udlån, indlån og korttransaktioner i en fælles analyseplatform, så både kreditafdelingen og økonomifunktionen kunne trække på de samme godkendte tal ved månedlige opgørelser og løbende opfølgning.
+
+**Opgaver i hverdagen:**
+- Udviklede og vedligeholdt daglige datakørsler i Spark til indlæsning og berigelse af transaktionsdata fra bankens kernesystemer.
+- Skrev og optimerede komplekse forespørgsler og datamodeller i SQL til brug for kreditopfølgning og restanceanalyser.
+- Programmerede faste datakvalitetstjek og afstemningsregler i SQL, som fangede manglende poster før morgenens leverancer til forretningen.
+- Udviklede og vedligeholdt rapporter og datamodeller i Power BI i tæt dialog med analytikere i kreditafdelingen.
+- Fejlrettede driftsproblemer i eksisterende datastrømme og gennemførte ændringer ved nye produktkoder og regnskabsregler.
+- Udarbejdede driftsdokumentation og gennemgik kode med øvrige udviklere i teamet for at holde løsningen overskuelig.
+
+**Resultat:** Banken fik en mere stabil natkørsel med færre manuelle efterrettelser ved månedsafslutning, og rapportopdateringerne lå klar til forretningen før normal mødestart. Løsningen blev løbende overdraget til bankens interne team gennem fælles gennemgange.
+
+**Anvendte teknologier:** Spark, SQL, Power BI.
+
+### Nordisk erhvervsbank (Banksektoren)
+**Periode:** 2023 til foråret 2025
+**Rolle:** Dataingeniør
+
+**Baggrund:** Som følge af skærpede krav til indberetning af erhvervsengagementer og sikkerhedsstillelser havde banken brug for at omskrive ældre rapporteringskørsler, der var blevet langsomme og vanskelige at vedligeholde.
+
+**Opgaver i hverdagen:**
+- Skrev nye transformationsjob i Spark, der samlede kunde- og engagementsdata på tværs af erhvervsbankens enheder.
+- Udviklede og fejlrettede mellemlag og beregningstabeller i SQL med fokus på sporbarhed helt tilbage til kildedata.
+- Vedligeholdt og udbyggede eksisterende rapporter i Power BI, så erhvervsrådgivere og risikocontrollere fik overblik over bevillinger og træk.
+- Gennemførte fejlfinding på afvigelser mellem regnskabstal og risikorapporter sammen med forretningsrepræsentanter.
+- Optimerede tunge beregninger i Spark og SQL, så afviklingstiden blev bragt ned inden for bankens driftsvindue.
+
+**Resultat:** Afviklingstiden på de centrale månedskørsler blev reduceret mærkbart, og afstemningerne mellem økonomi og risiko krævede langt færre manuelle opslag. Testkonsulent 191 overdragede alle job, testdata og kørselsbeskrivelser til bankens faste udviklere ved opgavens afslutning.
+
+**Anvendte teknologier:** Spark, SQL, Power BI.
+
+### Landsdækkende realkredit- og bankkoncern (Banksektoren)
+**Periode:** 2021 til 2023
+**Rolle:** Dataingeniør
+
+**Baggrund:** Koncernen igangsatte et flerårigt arbejde med at ensarte datagrundlaget for privatkunder på tværs af bank og realkredit for at give rådgivere og ledelse et samlet billede af kundelønsomhed og porteføljeudvikling.
+
+**Opgaver i hverdagen:**
+- Programmerede datapipelines i Spark til håndtering af historiske låne- og kundedata over flere regnskabsår.
+- Skrev datamodeller, visninger og afstemningsudtræk i SQL til støtte for både månedlig og kvartalsvis opfølgning.
+- Udviklede, fejlrettede og vedligeholdt faste ledelsesrapporter og opfølgningsvisninger i Power BI.
+- Tilrettelagde og kørte test mod godkendte kontroltal før hver planlagt udgivelse.
+- Deltog i daglige tavlemøder og faste afklaringer med produktejer og dataejere om definitioner af nøgletal.
+
+**Resultat:** Koncernen fik et samlet og ensartet rapporteringsgrundlag for privatkundeporteføljen, og driftsgruppen overtog et veldokumenteret sæt af kørsler med tydelige fejlmeldinger.
+
+**Anvendte teknologier:** Spark, SQL, Power BI.
+
+### Regional sparekasse og bankforretning (Banksektoren)
+**Periode:** I to år fra foråret 2019 til foråret 2021
+**Rolle:** Dataingeniør
+
+**Baggrund:** Sparekassen var i gang med at modernisere sin interne rapportering og flytte gradvist fra ældre enkeltopgaver til mere strukturerede datakørsler og visuel opfølgning til filialledere og økonomiafdeling.
+
+**Opgaver i hverdagen:**
+- Udviklede, vedligeholdt og fejlrettede faste dataudtræk, lagrede procedurer og opdateringsjob i SQL.
+- Deltagelse i opbygningen af de første databehandlingsforløb i Spark fra slutningen af 2020 til håndtering af større transaktionsmængder.
+- Skrev og tilpassede de første rapporteringsmodeller og nøgletalsvisninger i Power BI fra slutningen af 2020.
+- Afstemte daglige og månedlige opgørelser mod hovedbogen sammen med økonomimedarbejdere.
+- Rettede fejl i dataindlæsninger efter ændringer i eksterne dataleverancer.
+
+**Resultat:** Filialledere og økonomifunktionen fik hurtigere adgang til opdaterede salgs- og porteføljetal, og sparekassen fik etableret et solidt fundament for det videre arbejde med databehandling og rapportering.
+
+**Anvendte teknologier:** SQL (hele perioden), Spark og Power BI (fra slutningen af 2020).
+
+### Mellemstor dansk privatbank (Banksektoren)
+**Periode:** Slutningen af 2017 til foråret 2019
+**Rolle:** Junior dataingeniør
+
+**Baggrund:** Banken havde behov for ekstra hænder til at skabe orden i eksisterende dataleverancer, rydde op i dubletter og sikre faste rutiner for kontrol af kundedata og kontobevægelser.
+
+**Opgaver i hverdagen:**
+- Vedligeholdt og kontrollerede faste dataleverancer mellem bankens afdelinger og rapporteringsenhed.
+- Kortlagde datakilder, feltdefinitioner og sammenhænge i samarbejde med erfarne udviklere og forretningsfolk.
+- Fejlsøgte uoverensstemmelser i månedlige kontrolopgørelser og rettede fejl i dataopsætningen.
+- Udarbejdede oversigter over datakvalitet og hjalp med at gøre dokumentationen brugbar for nye kolleger.
+
+**Resultat:** Antallet af gentagne datafejl i månedsrapporteringen faldt mærkbart, og afdelingen fik et bedre overblik over afhængighederne i bankens datastrømme.
+
+## Uddannelse, kurser og certificeringer
+
+- Cand.merc. i økonomistyring og it, dansk universitet (2015 til 2017)
+- HA i erhvervsøkonomi, dansk universitet (2012 til 2015)
+- Scrum Master certificering (agil leverance og teamarbejde)
+- ITIL Foundation (drifts- og ændringsstyring)
+- Kurser i datamodellering, datakvalitet og styring af finansielle data
+
+## Sprog og sikkerhedsgodkendelse
+
+- Sprog: Dansk, modersmål, flydende i skrift og tale.
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse.

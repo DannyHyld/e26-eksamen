@@ -1,25 +1,115 @@
-Testkonsulent 063
+# Testkonsulent 063
 Mail: konsulent063@example.com
 Telefon: +45 00 00 00 63
 Adresse: Testvej 63, 0000 Testby
+Status: Aktiv konsulent
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
+Sprog: Dansk og engelsk
 
-KORT RESUMÉ
-Erfaren systemudvikler med femten års praktisk kodning i den offentlige sektor. Testkonsulent 063 har bygget, vedligeholdt og fejlrettet centrale sagsbehandlingssystemer og registre, hvor høj driftssikkerhed og præcis lovgivningsmæssig efterlevelse er afgørende.
+## Profil og fagligt ståsted
 
-KOMPETENCER OG ERFARINGSLÆNGDE
-* z/OS: Femten års erfaring med udvikling, fejlfinding og vedligeholdelse af driftskritiske miljøer.
-* DB2: Femten års erfaring med programmering af dataadgang, ydeevnetuning og fejlretning i store offentlige databaser.
-* COBOL: Fjorten års erfaring med at skrive ny forretningslogik, tilpasse eksisterende programmer og gennemføre lovændringer.
-* JCL: Fjorten års erfaring med opbygning og vedligeholdelse af natlige kørsler og batchafvikling.
+Testkonsulent 063 er en erfaren mainframe- og systemudvikler med 15 års sammenhængende erfaring fra den offentlige sektor i Danmark. Siden slutningen af 2011 har arbejdet ligget dybt i de store, samfundskritiske register-, udbetalings- og forvaltningssystemer, hvor stabilitet, præcision og lovmedholdelighed er afgørende hver eneste dag. Konsulenten har 15 års praktisk udviklingserfaring med z/OS og DB2 samt 14 års erfaring med COBOL og JCL.
 
-UDVALGTE OPGAVER I OFFENTLIG SEKTOR
-Videreudvikling af offentligt udbetalingssystem
-Programmerede komplekse beregningsrutiner i COBOL, skrev nye kørselsstrømme i JCL og vedligeholdt databaselaget i DB2 på z/OS. Deltog i et agilt team med tæt sparring med jurister og sagsbehandlere.
+I samarbejdet med forretning, jurister, sagsbehandlere og driftsfolk lægger Testkonsulent 063 vægt på klarhed og grundighed. Offentlige it-systemer rummer ofte årtiers lovgivning og komplekse undtagelsesregler, og derfor er evnen til at læse eksisterende kode grundigt og stille de rigtige spørgsmål til fagpersoner lige så vigtig som selve kodningen. Kolleger kender konsulenten som tålmodig, hjælpsom ved videndeling og særdeles driftsbevidst. Når en lovændring skal i produktion til en fast skæringsdato, eller når en natlig batchkørsel fejler midt i en travl udbetalingsperiode, arbejder konsulenten roligt, systematisk og målrettet på at finde rodårsagen og levere en ren rettelse.
 
-Stabilisering og lovopdatering af borgerregister
-Fejlrettede kritiske kørsler under z/OS, optimerede tunge opslag mod DB2 og udbyggede eksisterende programmer i COBOL samt afviklingsjobs i JCL. Samarbejdede tæt med testkoordinatorer under ITIL-baserede ændringsprocesser.
+Alle opgaver har haft selve udviklingshåndværket som omdrejningspunkt: at skrive ny kode, vedligeholde eksisterende programmer, optimere databasekald, opbygge og rette batchjob samt gennemføre grundig test og fejlretning før idriftsættelse.
 
-KURSER, SPROG OG SIKKERHED
-Har gennemført kurser i ITIL, Scrum og agil kravhåndtering.
-Sprog: Dansk og engelsk på højt niveau.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+## Projekt- og ansættelseshistorik
+
+### Statslig styrelse med ansvar for nationale borgerregistre (offentlig)
+**Rolle:** Senior mainframeudvikler
+**Periode:** Fra foråret 2024 til december 2026
+
+Styrelsen gennemførte en omfattende modernisering og lovtilpasning af centrale registerfunktioner, der dagligt leverer opdaterede stamdata til kommuner, regioner og andre statslige myndigheder. Kravene til oppetid og datakonsistens var meget strenge, og ændringerne skulle udrulles trinvist sideløbende med normal drift.
+
+I den daglige opgave løste konsulenten følgende hovedopgaver: udviklede nye forretningsprogrammer i COBOL til håndtering af ændrede registreringsregler og særskilte borgerforhold, skrev og optimerede komplekse databasekald samt tabelændringer i DB2 for at holde svartiderne lave ved spidsbelastning, programmerede og tilpassede natlige batchjob i JCL til udsendelse af opdateringsfiler til aftagende myndigheder, vedligeholdt eksisterende kerneprogrammer på z/OS og ryddede op i forældet logik, fejlrettede hændelser fra både systemtest og produktionskørsler samt deltog i afklaringer med forretningsspecialister om datakvalitet. Løsningerne blev sat i drift til de fastsatte lovdatoer uden driftsafbrydelser, og kildekode samt kørselsvejledninger blev løbende overdraget til styrelsens interne udviklingsgruppe.
+
+*Anvendte teknologier:* z/OS, DB2, COBOL, JCL
+
+---
+
+### Offentlig udbetalingsmyndighed (offentlig)
+**Rolle:** Systemudvikler
+**Periode:** 2022 til foråret 2024
+
+Myndigheden skulle indføre nye beregningsregler for en række borgerrettede ydelser samt stramme op på kontrol og efterregulering af udbetalinger. Projektet involverede tæt koordinering mellem lovfortolkere, testspecialister og udviklingsteams under snævre politisk fastsatte tidsfrister.
+
+Konsulenten programmerede centrale beregnings- og afstemningsprogrammer i COBOL, som håndterede både løbende udbetalinger og bagudrettede efterreguleringer. Samtidig skrev og tilpassede konsulenten JCL jobstrømme til månedlige massekørsler på z/OS, så kørslen kunne færdiggøres inden for det fastsatte natvindue. Derudover udviklede og vedligeholdt konsulenten adgangslag og databasestrukturer i DB2, fejlrettede afvigelser konstateret under parallelkørsler mod gamle beregningsresultater og gennemførte grundig performanceoptimering på tunge udtræk. Ved overgangen til drift forløb de første store udbetalingskørsler uden fejl, og dokumentation samt fejlretningsprocedurer blev overdraget til myndighedens drifts- og vedligeholdelsesteam.
+
+*Anvendte teknologier:* z/OS, DB2, COBOL, JCL
+
+---
+
+### Kommunalt it-fællesskab på tværs af danske kommuner (offentlig)
+**Rolle:** Mainframeudvikler
+**Periode:** 2020 til 2022
+
+Det kommunale it-fællesskab driftende fælles løsninger til sagsbehandling, opkrævning og arkivering for en stor gruppe danske kommuner. Formålet med opgaven var at stabilisere eksisterende batchkørsler og udbygge løsningerne med nye kommunale krav og kontrolrapporter.
+
+I opgaven udviklede konsulenten nye udtræks- og afstemningsmoduler i COBOL til brug for kommunernes økonomistyring, skrev og restrukturerede komplekse JCL jobkæder på z/OS for at fjerne unødige afhængigheder og gøre genstart enklere ved fejl, vedligeholdt og optimerede DB2 forespørgsler der tidligere havde skabt låsekonflikter i dagtimerne, fejlrettede akutte driftsfejl indmeldt fra kommunale sagsbehandlere og udarbejdede testdata til verifikation af særlige kommunale forretningsregler. Stabiliteten i de natlige kørsler steg markant, og antallet af manuelle indgreb i driften faldt gennem hele perioden, inden opgaven blev overdraget til fællesskabets egne udviklere.
+
+*Anvendte teknologier:* z/OS, DB2, COBOL, JCL
+
+---
+
+### Statslig myndighed inden for skatte- og indkomstforvaltning (offentlig)
+**Rolle:** Seniorudvikler
+**Periode:** Fra efteråret 2017 til 2020
+
+Myndigheden gennemførte en række årlige lovpakker samt teknisk konsolidering af ældre opkrævnings- og indkomstsystemer. Opgaverne krævede høj nøjagtighed i både datamodellering og batchafvikling, da systemerne behandlede millioner af borger- og virksomhedsposter.
+
+Testkonsulent 063 skrev nye og opdaterede forretningsmoduler i COBOL i takt med årlige sats- og regelændringer, udviklede og vedligeholdt databaseobjekter, indekser og datamigreringer i DB2, programmerede nye batchforløb og kontroljob i JCL til årsopgørelse og forskudsregistrering på z/OS samt fejlrettede komplekse indberetningsafvigelser i samarbejde med myndighedens fagspecialister. Derudover bistod konsulenten med tekniske gennemgange af kode leveret af nyere kolleger i teamet. Samtlige årlige frigivelser blev leveret til tiden med fuld sporbarhed i testresultaterne.
+
+*Anvendte teknologier:* z/OS, DB2, COBOL, JCL
+
+---
+
+### Regional offentlig sundheds- og patientadministration (offentlig)
+**Rolle:** Systemudvikler
+**Periode:** 2015 til efteråret 2017
+
+Organisationen havde behov for løbende videreudvikling og fejlretning af centrale administrative systemer til afregning, registrering og udveksling af patientadministrative grunddata mellem hospitaler og centrale myndigheder.
+
+I det daglige arbejde udviklede og vedligeholdt konsulenten COBOL programmer til validering og udveksling af indberetningsdata, skrev og tilpassede databaseforespørgsler og udtræk mod DB2, programmerede og vedligeholdt natlige og ugentlige batchjob i JCL på z/OS samt fejlrettede datakonverteringsfejl mellem forskellige regionale registreringspraksisser. Desuden udarbejdede konsulenten tekniske testcases og deltog i afprøvninger sammen med lokale systemadministratorer. Opgaven resulterede i højere datakvalitet i de centrale indberetninger og færre afviste registreringer.
+
+*Anvendte teknologier:* z/OS, DB2, COBOL, JCL
+
+---
+
+### Statslig styrelse for erhvervs- og tilskudsordninger (offentlig)
+**Rolle:** Udvikler
+**Periode:** Slutningen af 2012 til 2015
+
+Styrelsen administrerede en række tilskuds- og erhvervsordninger, hvor nye politiske aftaler løbende medførte ændringer i ansøgningskontrol, udbetaling og efterkontrol. Her påbegyndte konsulenten systematisk programmering i både COBOL og JCL som fast del af hverdagen.
+
+Konsulenten programmerede nye kontrol- og beregningsrutiner i COBOL, skrev og vedligeholdt batchjob i JCL til daglig indlæsning og kontrol af ansøgningsdata på z/OS, udviklede tabeller og databaselogik i DB2 samt fejlrettede indberetnings- og afstemningsfejl i forbindelse med regnskabsafslutninger. Løsningerne blev idriftsat løbende over tre budgetår og overdraget med opdateret teknisk systemdokumentation til styrelsens faste team.
+
+*Anvendte teknologier:* z/OS, DB2, COBOL, JCL
+
+---
+
+### Offentlig pensions- og ydelsesadministration (offentlig)
+**Rolle:** Junior systemudvikler
+**Periode:** Slutningen af 2011 til slutningen af 2012
+
+I den første ansættelse i den offentlige sektor arbejdede konsulenten med drift, vedligeholdelse og dataudtræk omkring centrale pensions- og ydelsesregistre på mainframeplatformen.
+
+I hverdagen udviklede og vedligeholdt konsulenten databaseforespørgsler, datakontroller og opdateringsrutiner i DB2, arbejdede dagligt i drifts- og testmiljøer på z/OS, fejlrettede datainkonsistenser i historiske ydelsesregistre samt understøttede teamets seniorudviklere med klargøring af testmiljøer og verifikation af datamigreringer. Indsatsen gav et stærkt fundament i offentlige datastrukturer og stabil drift, før konsulenten gik videre til fuld applikationsudvikling.
+
+*Anvendte teknologier:* z/OS, DB2
+
+---
+
+## Samlet erfaringsoversigt
+
+Samlet set råder konsulenten over 15 års udviklererfaring i den offentlige sektor, fordelt på 15 år med z/OS, 15 år med DB2, 14 år med COBOL og 14 år med JCL.
+
+## Uddannelse, kurser og certificeringer
+
+* Datamatiker, Dansk erhvervsakademi, afsluttet 2011
+* Certificeret i ITIL Foundation med fokus på ændringshåndtering og stabil drift
+* Kurser i agil leverance, Scrum og struktureret systemtest i offentlige it-projekter
+
+## Sprog og formalia
+
+Dansk flydende i skrift og tale samt engelsk på professionelt arbejdsniveau, særligt i forbindelse med teknisk dokumentation og samarbejde med internationale leverandører. Ikke sikkerhedsgodkendt.

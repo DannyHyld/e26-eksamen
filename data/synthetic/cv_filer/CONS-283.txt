@@ -1,19 +1,107 @@
+CURRICULUM VITAE
+
 Testkonsulent 283
-E-mail: konsulent283@example.com
-Telefon: +45 00 00 02 83
+It-sikkerhedsspecialist | Detailbranchen
+Mail: konsulent283@example.com | Telefon: +45 00 00 02 83
 Adresse: Testvej 283, 0000 Testby
 
-Sikkerhedsspecialist med to års erfaring fra detailbranchen (2024 til 2026). Testkonsulent 283 arbejder med at omsætte krav til tydelige sikkerhedsdesigns, som både forretning og drift kan arbejde efter i en hverdag med mange butikker og eksterne samarbejdspartnere.
+1. Profil og arbejdsform
 
-Udvalgte opgaver og ansvarsområder
-- Fastlagde over to år en samlet ramme og kontrolstruktur for ISO 27001 hos en landsdækkende detailkæde, herunder risikovurderinger og design af årshjul for opfølgning.
-- Designede i et år løsningsprincipper og organisatorisk model for efterlevelse af NIS2, så ledelsesrapportering og hændelseshåndtering hang sammen med den øvrige styring.
-- Var arkitekt for opsætning og regeldesign i SIEM over et år, med fokus på hvilke hændelser fra detailforretningens systemer der skulle overvåges og eskaleres.
-- Tegnede gennem et år en ny rollemodel og rettighedsstruktur for IAM, så adgange for fastansatte, sæsonmedarbejdere og leverandører blev styret ensartet.
+Testkonsulent 283 er en struktureret og analytisk it-sikkerhedsspecialist med 2 års målrettet erfaring inden for detailbranchen. Gennem fire konkrete kundeopgaver i 2025 og 2026 har vedkommende fokuseret på at designe sikkerhedsløsninger, kontrolrammeværk og målbilleder inden for ISO 27001, NIS2, SIEM og IAM.
 
-Samarbejde og metode
-I projekterne deltager Testkonsulent 283 i workshops med driftsfolk, compliance-medarbejdere og forretningsenheder. Arbejdet tager afsæt i strukturerede metoder fra ITIL og agil leverance samt en bacheloruddannelse i informationssikkerhed fra 2024.
+Arbejdet kendetegnes ved en tydelig design- og arkitekturtilgang. Når en detailvirksomhed skal løfte sit sikkerhedsniveau uden at bremse den daglige drift i butikker, på lagre og i nethandlen, starter Testkonsulent 283 med at kortlægge forretningens kritiske processer og omsætte krav til konkrete, gennemførlige designs. Vedkommende formidler tekniske og regulatoriske emner i et klart sprog, så både driftsfolk, sikkerhedsledere og forretningsansvarlige forstår baggrunden for de valgte sikkerhedskontroller og designprincipper.
 
-Praktiske oplysninger
-Sprog: Taler og skriver dansk og engelsk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+I samarbejdet er konsulenten lyttende, velforberedt og grundig i sin dokumentation. Designbeslutninger afstemmes altid med de teams, der efterfølgende skal implementere og drive løsningerne, så dokumenterne ikke ender i en skuffe, men danner et brugbart fundament for driften.
+
+2. Faglige styrker og kernekompetencer
+
+- Rolle: Sikkerhedsspecialist / informationssikkerhedsspecialist (2 år i detailbranchen, 2025 til 2026)
+- ISO 27001: 2 års erfaring (2025 til 2026) med design af ledelsessystemer, kontrolkataloger og risikometoder
+- NIS2: 1 års erfaring (2026) med udarbejdelse af sikkerhedsarkitektur, hændelsesprocesser og efterlevelsesrammer
+- SIEM: 1 års erfaring (2026) med design af logstrategi, overvågningsarkitektur og alarmkataloger
+- IAM: 1 års erfaring (2025) med design af rollemodeller, adgangsprincipper og livscyklusprocesser for brugeridentiteter
+
+3. Kundeprojekter (nyeste øverst)
+
+Juli 2026 til december 2026
+Kunde: Landsdækkende supermarkedskæde (Detail)
+Rolle: It-sikkerhedsspecialist
+
+Baggrund:
+Supermarkedskæden ønskede at styrke evnen til at opdage sikkerhedshændelser på tværs af hovedkontor, varelagre og butiksdrift og samtidig dokumentere efterlevelse af NIS2 inden for eksisterende ISO 27001-rammer.
+
+Hvad konsulenten udførte:
+- Designede koncernens samlede målbillede for sikkerhedsovervågning og fastlagde krav til datakilder og logopsamling i SIEM.
+- Udarbejdede design af korrelationsregler og prioriteringsniveauer i SIEM, så kritiske afvigelser i forsynings- og butikssystemer blev fanget tidligt.
+- Tegnede løsningen for sammenhængen mellem SIEM-alarmer, eskalationsveje og rapporteringsfrister under NIS2.
+- Fastlagde opdaterede tekniske og organisatoriske kontroller i ISO 27001-rammeværket for at lukke identificerede mangler.
+- Dokumenterede designvalg og overleverede færdige arkitekturbeskrivelser til implementeringsteamet.
+
+Resultat:
+Kæden fik et godkendt og sammenhængende overvågningsdesign, som reducerede støj i fremtidige alarmer og skabte klar sporbarhed mellem daglig overvågning, ISO 27001 og NIS2.
+Teknologier og rammeværk: NIS2, SIEM, ISO 27001
+
+Januar 2026 til juni 2026
+Kunde: Nordisk elektronik- og hvidevarekæde (Detail)
+Rolle: Informationssikkerhedsspecialist
+
+Baggrund:
+Kæden stod foran nye lovkrav til forsyningssikkerhed og hændelseshåndtering og havde brug for et samlet design til at koble risikostyring, sikkerhedsovervågning og leverandørkrav sammen på tværs af de nordiske lande.
+
+Hvad konsulenten udførte:
+- Var arkitekt for tilpasningen af virksomhedens ISO 27001-kontrolrammeværk, så det direkte understøttede kravene i NIS2.
+- Designede en fælles log- og overvågningsmodel for SIEM med fokus på kritiske forretningsprocesser inden for e-handel og vareforsyning.
+- Fastlagde standardiserede sikkerhedskrav til leverandører og samarbejdspartnere med udgangspunkt i NIS2.
+- Tegnede målbilledet for klassificering af sikkerhedshændelser og ledelsesrapportering ved driftsforstyrrelser.
+- Afholdt designgennemgange på dansk og engelsk med interne drifts- og sikkerhedsansvarlige.
+
+Resultat:
+Ledelsen godkendte en samlet implementeringsplan baseret på det nye design, hvilket gav en ensartet sikkerhedsstruktur på tværs af markederne.
+Teknologier og rammeværk: NIS2, SIEM, ISO 27001
+
+Juli 2025 til december 2025
+Kunde: Dansk mode- og livsstilskæde med netbutik (Detail)
+Rolle: Sikkerhedsspecialist
+
+Baggrund:
+Med mange sæsonansatte og hyppige skift mellem butikker havde kæden udfordringer med for brede rettigheder og manglende overblik over aktive brugerkonti.
+
+Hvad konsulenten udførte:
+- Designede en ny rolle- og rettighedsmodel for IAM på tværs af butiksansatte, distriktschefer og medarbejdere på hovedkontoret.
+- Tegnede løsningen for hele identitetens livscyklus fra ansættelse og stillingsskift til fratrædelse og periodisk rettighedsgennemgang.
+- Fastlagde principper for adskillelse af særligt privilegerede adgange i overensstemmelse med ISO 27001.
+- Udarbejdede kravspecifikation og designskitser til brug for den efterfølgende tekniske opsætning.
+
+Resultat:
+Kæden opnåede et overskueligt IAM-design, som nedbragte antallet af unødvendige brugerroller og dannede grundlag for dokumenterede adgangskontroller under ISO 27001.
+Teknologier og rammeværk: IAM, ISO 27001
+
+Januar 2025 til juni 2025
+Kunde: Regional detailkoncern med distributionscentre (Detail)
+Rolle: Sikkerhedsspecialist
+
+Baggrund:
+Koncernen igangsatte arbejdet med at indføre en struktureret sikkerhedsstyring efter ISO 27001 og ønskede samtidig at få styr på principperne for adgangsstyring på lagre og kontorer.
+
+Hvad konsulenten udførte:
+- Designede strukturen for koncernens ledelsessystem for informationssikkerhed efter ISO 27001, herunder risikovurderingsmetode og kontroloversigt.
+- Fastlagde designprincipper for fremtidig IAM-styring for både fastansatte og eksterne vikarer på distributionscentrene.
+- Tegnede overordnede processer for tildeling, godkendelse og lukning af brugeradgange.
+- Sparrede med interne it-folk om praktisk indretning af kontroller, så de passede til lagerets døgndrift.
+
+Resultat:
+Koncernen fik et færdigdesignet og ledelsesgodkendt grundlag for arbejdet med ISO 27001 og en klar arkitekturretning for IAM.
+Teknologier og rammeværk: IAM, ISO 27001
+
+4. Uddannelse og metodecertificeringer
+
+- Kandidatgrad i it-sikkerhed og informationssystemer, dansk universitet (2024)
+- TOGAF Foundation (2025)
+- ITIL 4 Foundation (2025)
+- Kursus i risikovurdering og kontrolrammeværk i detailsektoren (2025)
+
+5. Praktiske oplysninger
+
+- Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+- Sikkerhedsgodkendelse: Testkonsulent 283 har en gyldig sikkerhedsgodkendelse.
+- Status: Aktiv freelancekonsulent, tilgængelig efter aftale.

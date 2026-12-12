@@ -1,23 +1,170 @@
-Testkonsulent 287
-konsulent287@example.com | +45 00 00 02 87 | Testvej 287, 0000 Testby
+CURRICULUM VITAE
 
-Kort præsentation
-Med 15 års sammenhængende erfaring som udvikler i detailbranchen hjælper Testkonsulent 287 handelsvirksomheder med at bygge og holde driftskritiske løsninger kørende. Arbejdet foregår tæt på produktejere og driftsteams med korte feedbacksløjfer og fokus på fejlfri kode.
+FAKTABOKS
+Navn: Testkonsulent 287
+E-mail: konsulent287@example.com
+Telefon: +45 00 00 02 87
+Adresse: Testvej 287, 0000 Testby
+Erfaring: 15 år som udvikler i detailbranchen
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Teknisk erfaring i tal
-- Java: 15 år
-- Python: 14 år
-- .NET: 14 år
-- Flask: 11 år
+OM TESTKONSULENT 287
 
-Udvalgte opgaver i detailsektoren
-Kædeplatform for større detailkoncern
-Over en årrække programmerede og vedligeholdt Testkonsulent 287 ordre- og lagertjenester i Java og .NET. Konsulenten stod samtidig for at skrive og fejlrette mindre servicemoduler i Python og Flask, som forbandt butikssystemer med hovedkontorets planlægning. Opgaven indebar løbende fejlretning ved høj belastning i udsalgsperioder og tæt samarbejde med interne testfolk.
+Testkonsulent 287 er en erfaren og driftsbevidst seniorudvikler med 15 års sammenhængende erfaring fra detailbranchen. Gennem hele karrieren har fokus været på at udvikle, vedligeholde og forbedre forretningskritiske systemer inden for ordrehåndtering, prissætning, lagerstyring, kasseintegration og kundeloyalitet i større danske, nordiske og internationale detailkoncerner.
 
-Kampagne- og prissystem til dagligvarehandel
-I et tidligere flerårigt forløb udviklede konsulenten beregningsmoduler i Python og byggede tilhørende webtjenester i Flask. Samtidig vedligeholdt og omskrivede konsulenten ældre prisrutiner i Java og .NET, så nye kampagneregler kunne rulles ud uden nedetid.
+I samarbejdet er Testkonsulent 287 kendt som en rolig og hjælpsom holdspiller, der trives i både store tværfaglige programmer og mindre, fokuserede udviklingsteams. Styrken ligger i solidt softwarehåndværk: læsbar kode, grundige tests, tydelig fejlhåndtering og respekt for, at detailhandelens systemer skal køre stabilt under spidsbelastninger som højtider, kampagneuger og sæsonudsalg. Kommunikation med produktejere, butikschefer og driftsfolk holdes konkret og fri for unødvendig teknisk jargon, så prioriteringer og risici står klart for alle parter.
 
-Kurser og praktisk information
-Datamatiker samt efteruddannelse i Scrum og agil leverance.
-Sprog: Dansk og engelsk på forhandlingsniveau.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+TEKNISK PROFIL OG BRANCHEERFARING
+
+- Rolle: Udvikler / Senior Systemudvikler (15 år i detailbranchen)
+- Java: 15 års udviklingserfaring
+- Python: 14 års udviklingserfaring
+- .NET: 14 års udviklingserfaring
+- Flask: 11 års udviklingserfaring
+- Branchekendskab: Dagligvarer, byggemarkeder, bolig og møbler, tekstil og mode, elektronik, sport samt specialvarer
+
+UDVALGTE PROJEKTER OG ANSÆTTELSER
+
+Januar 2025 til december 2026 (2 år)
+Landsdækkende dagligvarekoncern (detail)
+Rolle: Senior Systemudvikler
+
+Opgave og forretningskontekst:
+Koncernen moderniserede sine bagvedliggende prissætnings- og kampagnesystemer, så nye priser, mængderabatter og medlemstilbud kunne beregnes ensartet på tværs af fysiske butikker og digital handel uden forsinkelser.
+
+Udviklingsarbejde:
+- Udviklede og programmerede kernetjenester til realtidsberegning af kampagnepriser og kurvrabatter i Java.
+- Skrev mindre, fokuserede servicemoduler i Flask og Python til validering af leverandørprislister og automatisk kontrol af prisfald.
+- Vedligeholdt og udbyggede forretningskritiske integrationskomponenter i .NET mod kædens kasse- og regnskabssystemer.
+- Fejlrettede komplekse afrundings- og valutaafvigelser i tæt samarbejde med indkøbs- og økonomiafdelingen.
+- Skrev omfattende enheds- og integrationstests samt deltog aktivt i daglige kodegennemgange i udviklingsteamet.
+
+Opnåede resultater:
+Prisopdateringer til mere end 400 butikker blev gennemført uden nedetid under julehandel og større tilbudsuger, og antallet af prisfejl ved kassen faldt med over 60 procent.
+
+Teknologier: Java, Python, .NET, Flask
+
+Januar 2023 til december 2024 (2 år)
+Nordisk byggemarkedskæde (detail)
+Rolle: Senior Softwareudvikler
+
+Opgave og forretningskontekst:
+Byggemarkedskæden skulle samle ordre- og lagerreservationer for både erhvervskunder og private kunder på tværs af centrallagre og lokale trælastafdelinger i Norden.
+
+Udviklingsarbejde:
+- Programmerede ordrebehandlings- og lagerreservationsmoduler i .NET til håndtering af delleverancer og klik-og-hent-ordrer.
+- Udviklede bagvedliggende synkroniseringstjenester i Java mellem kædens centrallager og lokale varehusbeholdninger.
+- Skrev interne administrations- og fejlsøgningsværktøjer i Python og Flask til brug for kundeservice og lagerkoordinatorer.
+- Fejlrettede låsnings- og tidsstyringsfejl i travle morgentimer, hvor håndværkskunder bestilte materialer til afhentning samme dag.
+- Vedligeholdt eksisterende bestillingsstrømme og hjalp nye kolleger i teamet godt ind i kodebasen.
+
+Opnåede resultater:
+Andelen af annullerede ordrer som følge af forkerte lagerstatusser blev næsten halveret, og kundeservice sparede dagligt adskillige timers manuel ordreopfølgning.
+
+Teknologier: Java, Python, .NET, Flask
+
+Januar 2021 til december 2022 (2 år)
+International bolig- og møbelkæde (detail)
+Rolle: Senior Udvikler
+
+Opgave og forretningskontekst:
+Kæden udvidede sin digitale tilstedeværelse på flere europæiske markeder og havde brug for en samlet håndtering af produktstamdata, variantkombinationer og leveringsberegninger.
+
+Udviklingsarbejde:
+- Udviklede centrale stamdatakomponenter i Java til håndtering af varebeskrivelser, mål, vægtklasser og landespecifikke sortimenter.
+- Skrev berigelses- og importtjenester i Python og Flask, der omsatte leverandørkataloger til kædens interne vareformat.
+- Programmerede og vedligeholdt tilpasninger i kædens ordre- og faktureringskomponenter bygget i .NET.
+- Fejlrettede fejl i fragtberegning og leveringstidspunkter for store møbelkolli på tværs af landegrænser.
+- Skrev automatiserede testpakker til at verificere pris- og momsregler ved lancering på nye markeder.
+
+Opnåede resultater:
+Tiden fra oprettelse af en ny varekollektion til synlighed i samtlige salgskanaler blev skåret ned fra to uger til to hverdage.
+
+Teknologier: Java, Python, .NET, Flask
+
+Januar 2018 til december 2020 (3 år)
+Nordisk tekstil- og modekoncern (detail)
+Rolle: Senior Applikationsudvikler
+
+Opgave og forretningskontekst:
+Koncernen drev flere selvstændige tøjmærker med fælles logistik og kundeklub, men havde teknisk gæld i ældre retur- og gavekortssystemer, som bremsede udrulningen af nye kundefordele.
+
+Udviklingsarbejde:
+- Programmerede en ny fælles gavekorts- og tilgodebevistjeneste i Java med støtte for både fysiske butikker og netbutikker.
+- Udviklede medlems- og pointberegningsmoduler i .NET til koncernens nordiske kundeklub.
+- Skrev letvægtstjenester i Flask og Python til håndtering af returlabels, reklamationskoder og lagerreturmeldinger.
+- Vedligeholdt forretningslogik ved sæsonskift og udsalgsperioder med meget høj transaktionsvolumen.
+- Fejlrettede sager indmeldt fra butikssupporten og reducerede den løbende fejlophobning gennem systematisk oprydning i ældre kode.
+
+Opnåede resultater:
+Koncernen kunne indføre tværgående ombytning og kundeklubfordele på tværs af samtlige brands med stabil drift under alle spidsbelastningsperioder.
+
+Teknologier: Java, Python, .NET, Flask
+
+Januar 2016 til december 2017 (2 år)
+Dansk elektronik- og hvidevarekæde (detail)
+Rolle: Softwareudvikler
+
+Opgave og forretningskontekst:
+Kæden ønskede at binde salg af tillægsydelser som levering, montering og udvidet garanti tættere sammen med ordreforløbet i både butik og webhandel.
+
+Udviklingsarbejde:
+- Udviklede beregnings- og bookingmoduler i .NET til planlægning af hjemmelevering og installation af hvidevarer.
+- Programmerede integrationstjenester i Java til udveksling af ordredata med eksterne fragt- og montørpartnere.
+- Skrev interne servicetjenester i Python og Flask til overvågning af forsinkede leverancer og automatisk varsling til kundeservice.
+- Fejlrettede fejl i ordrestatusopdateringer og vedligeholdt eksisterende salgsmoduler under løbende driftsopgraderinger.
+
+Opnåede resultater:
+Kæden opnåede en højere leveringspræcision på planlagte monteringsbesøg og markant færre henvendelser til kundeservice om manglende leveringsstatus.
+
+Teknologier: Java, Python, .NET, Flask
+
+Januar 2013 til december 2015 (3 år)
+Landsdækkende sports- og fritidskæde (detail)
+Rolle: Systemudvikler
+
+Opgave og forretningskontekst:
+Sportskæden samlede sin varegenbestilling og butiksfordeling for at undgå skæv fordeling af størrelser og sæsonvarer mellem store og små butikker.
+
+Udviklingsarbejde:
+- Udviklede automatiserede genbestillingsrutiner i Java baseret på dagligt salg, minimumsbeholdninger og leveringstider.
+- Skrev analyse- og forbehandlingsscripts i Python til rengøring af historiske salgsserier og størrelsesfordelinger.
+- Programmerede og vedligeholdt butiksrettede administrationsfunktioner i .NET til håndtering af vareoverførsler mellem filialer.
+- Fejlrettede dataafvigelser i natlige lagerkørsler og forbedrede logningen, så fejl hurtigt kunne opklares.
+
+Opnåede resultater:
+Tilgængeligheden af populære skostørrelser og sæsonvarer steg i butikkerne, samtidig med at antallet af manuelle vareflytninger faldt.
+
+Teknologier: Java, Python, .NET
+
+Januar 2012 til december 2012 (1 år)
+Dansk specialvare- og isenkramkæde (detail)
+Rolle: Udvikler
+
+Opgave og forretningskontekst:
+Kæden opgraderede sit centrale kasse- og varemodtagelsessystem for at få hurtigere opdatering af varepriser og stregkoder i butikkerne.
+
+Udviklingsarbejde:
+- Udviklede og programmerede moduler i Java til indlæsning af nye stregkoder, leverandørvarer og kampagnepriser.
+- Vedligeholdt eksisterende varemodtagelsesfunktioner og rettede fejl indberettet fra kædens butikker.
+- Skrev automatiserede testtilfælde i Java for at sikre korrekt prisberegning ved kombinerede tilbud.
+- Deltog i fejlfinding ved udrulning af nye systemversioner i butikkerne.
+
+Opnåede resultater:
+Butikkerne fik en hurtigere og mere stabil opdatering af varekartoteket, og fejl ved varemodtagelse blev nedbragt betydeligt.
+
+Teknologier: Java
+
+UDDANNELSE, KURSER OG METODECERTIFICERINGER
+
+- Cand.scient. i datalogi, dansk universitet (2006 til 2011)
+- Certificering: Professional Scrum Master I (Scrum) (2019)
+- Certificering: SAFe Practitioner (2022)
+- Kursus: Testdrevet udvikling og vedligeholdelse af større kodebaser (2017)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Dansk: Modersmål, flydende i skrift og tale
+- Engelsk: Flydende i skrift og tale, vant til dagligt samarbejde i nordiske og internationale udviklingsteams
+- Sikkerhedsgodkendelse: Konsulenten har gyldig sikkerhedsgodkendelse

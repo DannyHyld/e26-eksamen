@@ -1,24 +1,171 @@
-CV: Testkonsulent 223
-Adresse: Testvej 223, 0000 Testby
-E-mail: konsulent223@example.com
-Telefon: +45 00 00 02 23
+# Testkonsulent 223
 
-Testkonsulent 223 har gennem fjorten år, fra 2012 til 2026, virket som løsningsarkitekt i banksektoren. Fokus er at tegne robuste og sporbare systemlandskaber, der lever op til skrappe finansielle krav til driftssikkerhed, oppetid og dokumentation.
+**It- og løsningsarkitekt med speciale i banksektoren**
 
-SENESTE OPDRAG I BANKSEKTOREN
+- **E-mail:** konsulent223@example.com
+- **Telefon:** +45 00 00 02 23
+- **Adresse:** Testvej 223, 0000 Testby
+- **Status:** Inaktiv (aktuelt ikke tilgængelig til nye opgaver)
+- **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
+- **Sprog:** Dansk (modersmål)
 
-Kernebank og rådgivningsplatform (2019 til 2026)
-Var arkitekt for moderniseringen af interne sagsbehandlingssystemer og eksterne kundeportaler. Testkonsulent 223 fastlagde snitflader og domæneopdeling for tjenester baseret på .NET og Java, mens udvalgte interne værktøjer blev designet på Flask. Sideløbende tegnede konsulenten datamodeller og replikeringsprincipper på MySQL til rapportering og sagslogning. Samarbejdede tæt med forretningsområder, compliance og udviklingsteams under SAFe.
+---
 
-Kredit- og betalingsløsninger (2012 til 2019)
-Designede integrationsarkitektur og fælles standarder på tværs af flere forretningsenheder i en større dansk bank. Fastlagde tekniske retningslinjer for løsninger bygget i .NET, Java og Flask, og indførte fra 2016 fælles arkitekturprincipper for anvendelsen af MySQL.
+## Faglig profil
 
-SAMLET ERFARING
-* Løsningsarkitekt i bank: 14 år
-* .NET: 13 års arkitekterfaring (siden 2013)
-* Flask: 13 års arkitekterfaring (siden 2013)
-* Java: 12 års arkitekterfaring (siden 2014)
-* MySQL: 10 års arkitekterfaring (siden 2016)
+Testkonsulent 223 har 14 års sammenhængende erfaring som it-arkitekt i banksektoren og har gennem en lang række store programmer designet forretningskritiske løsninger inden for kundevendte portaler, kreditstyring, betalinger, rapportering og interne rådgivningsplatforme. Erfaringen dækker både overordnet enterprise-arkitektur og detaljeret løsnings- og applikationsdesign baseret på .NET, Java, Flask og MySQL.
 
-METODER, SPROG OG GODKENDELSE
-Certificeret i TOGAF 9 og uddannet i ITIL samt agil arkitekturstyring. Arbejdssprog er dansk i både skrift og tale. Testkonsulent 223 er sikkerhedsgodkendt.
+Gennem arbejdet i stærkt regulerede finansielle miljøer har Testkonsulent 223 opbygget en praksisnær tilgang til arkitektur: En god løsning skal være til at forstå for forretningen, til at bygge for udviklingsteamet og til at drive sikkert for forvaltningen. I hverdagen arbejder konsulenten tæt sammen med produktejere, risikostyrere, sikkerhedsansvarlige og udviklere. Dialogen holdes konkret og faktabaseret, og væsentlige designvalg dokumenteres med klare konsekvensvurderinger, så organisationen bevarer overblikket længe efter projektets afslutning.
+
+## Arkitekturmetode og branchekendskab
+
+Med 14 år i bank- og finanssektoren kender konsulenten samspillet mellem forretningskrav, myndighedsrapportering, revision, it-sikkerhed og driftsstabilitet. Arbejdsformen er konsekvent designorienteret: fra tidlig domæneafgrænsning og målarkitektur over principper for datamodellering til tæt arkitektstøtte gennem implementering og idriftsættelse. Testkonsulent 223 har desuden gyldig sikkerhedsgodkendelse og er vant til at arbejde med fortrolige data og skærpede adgangskrav.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Chefløsningsarkitekt, Større dansk detailbank (Bank)
+**Periode:** November 2024 til oktober 2026 (2 år)
+
+Detailbanken gennemførte en samlet fornyelse af sin rådgivnings- og kundeplatform til både privat- og erhvervskunder. Formålet var at samle kundedata, låneberegning og dokumenthåndtering i en mere sammenhængende løsning med højere ændringshastighed.
+
+**Hvad jeg udførte:**
+- Var arkitekt for den samlede løsningsarkitektur på tværs af fem leveranceteams og fastlagde snitflader mellem eksisterende kernekomponenter og nye kundetjenester.
+- Designede fordelingen af ansvar mellem forretningsservices baseret på .NET og Java samt letvægtstjenester til intern dataprocessering i Flask.
+- Fastlagde den logiske og fysiske datamodel i MySQL for rådgivningsdata, sagsstatus og revisionsspor med fokus på dataintegritet og ydeevne.
+- Tegnede løsningen for fejltolerant kommunikation mellem komponenterne, så delvise driftsudfald ikke stoppede kundevendt rådgivning.
+- Ledte bankens ugentlige arkitekturforum for programmet og sikrede godkendelse af løsningsbeskrivelser i overensstemmelse med koncernens sikkerhedskrav.
+- Sparrede direkte med forretningsledelsen om fasedeling, afvikling af forældede systemer og risikoreduktion ved idriftsættelse.
+
+**Resultater:** Rådgiverplatformen blev rullet ud til over 1.200 bankrådgivere i to planlagte faser uden kritiske produktionsfejl, og tiden til at oprette nye lånesager faldt markant.
+**Anvendte teknologier:** .NET, Java, Flask, MySQL
+
+---
+
+### Enterprise- og løsningsarkitekt, Nordisk finanskoncern (Bank)
+**Periode:** November 2022 til oktober 2024 (2 år)
+
+Koncernen stod over for skærpede krav til transaktionsovervågning, kundekendskab og løbende indberetning til finansielle myndigheder. Eksisterende løsninger var spredt på flere afdelinger med uens datakvalitet.
+
+**Hvad jeg udførte:**
+- Designede målarkitekturen for en ny central platform til overvågning af kundetransaktioner og håndtering af advarsler.
+- Var arkitekt for adskillelsen mellem sagsbehandlingssystemet i .NET, kerneberegningstjenester i Java og specialiserede analyse- og rapporteringskomponenter i Flask.
+- Tegnede løsningen for lagring af sagsdata, historik og revisionsspor i MySQL med tydelige regler for datatilbageholdelse og sletning.
+- Fastlagde arkitekturprincipper for sporbarhed, logning og rettighedsstyring, så både intern og ekstern revision kunne følge alle beslutninger.
+- Udarbejdede sammenlignende designoplæg ved valg af integrationsmønstre og afklarede tekniske afhængigheder med tre eksterne leverandører.
+
+**Resultater:** Koncernen fik én samlet platform til compliance-sagsbehandling, reducerede antallet af manuelle datakorrektioner og bestod efterfølgende myndighedsgennemgang uden anmærkninger.
+**Anvendte teknologier:** .NET, Java, Flask, MySQL
+
+---
+
+### Løsningsarkitekt, Landsdækkende pengeinstitut (Bank)
+**Periode:** November 2020 til oktober 2022 (2 år)
+
+Pengeinstituttet ønskede at styrke sin digitale selvbetjening for erhvervskunder med hurtigere kreditvurdering, fuldmagtsstyring og samlet overblik over konti og garantier.
+
+**Hvad jeg udførte:**
+- Designede løsningsarkitekturen for erhvervsportalen med klare domænegrænser mellem brugerstyring, kontooverblik og kreditprocesser.
+- Fastlagde komponentarkitekturen i .NET til den kundevendte sagsstyring og i Java til tunge beregnings- og afstemningsforløb.
+- Var arkitekt for interne støttetjenester bygget i Flask til dokumentgenerering og indledende datavalidering.
+- Tegnede løsningen for den relationelle datastruktur i MySQL med fokus på hurtige søgninger på tværs af store erhvervskoncerners kontostrukturer.
+- Gennemførte løbende designgennemgange med udviklingsteams og hjalp med at afvikle teknisk gæld i tilstødende systemer.
+
+**Resultater:** Andelen af erhvervskunder, der selv gennemførte fuldmagtsændringer og standardansøgninger digitalt, steg betydeligt det første år efter lancering.
+**Anvendte teknologier:** .NET, Java, Flask, MySQL
+
+---
+
+### Systemarkitekt, Regional sparekasse og bankkoncern (Bank)
+**Periode:** November 2018 til oktober 2020 (2 år)
+
+Efter en fusion mellem to regionale pengeinstitutter skulle kundedata, rådgiverværktøjer og interne rapporteringssystemer samles i én fælles arkitektur uden afbrydelse af den daglige kundebetjening.
+
+**Hvad jeg udførte:**
+- Var arkitekt for sammenlægningen af de to bankers digitale rådgivnings- og produktionssystemer.
+- Designede en samlet integrations- og domænemodel, hvor eksisterende tjenester i Java og .NET gradvist blev konsolideret.
+- Tegnede løsningen for konverterings- og afstemningstjenester i Flask, som sikrede kontrol af datakvalitet under sammenlægningen.
+- Fastlagde ny databasestruktur i MySQL for fælles produktkatalog, prismodeller og kundesegmentering.
+- Fastlagde krav til testdækning, ydelsestest og tilbagerulningsplaner i samarbejde med testledelsen.
+
+**Resultater:** Fusionens it-sammenlægning blev gennemført til tiden, og koncernen kunne lukke fire overlappende systemer inden for tolv måneder efter overgangen.
+**Anvendte teknologier:** .NET, Java, Flask, MySQL
+
+---
+
+### Applikationsarkitekt, Fælles it-leverandør for banksektoren (Bank)
+**Periode:** November 2016 til oktober 2018 (2 år)
+
+It-leverandøren udviklede fælles digitale services til en række mindre og mellemstore pengeinstitutter i Danmark og havde behov for en mere skalerbar arkitektur til håndtering af flere bankkunder på samme platform.
+
+**Hvad jeg udførte:**
+- Designede arkitekturen for flerkunde-adskillelse, så hvert tilsluttet pengeinstitut kunne få egne forretningsregler på en fælles teknisk kerne.
+- Var arkitekt for kernetjenester i Java og .NET samt konfigurations- og hjælpetjenester i Flask.
+- Fastlagde principper for databaseopdeling, indeksering og sikkerhedskopiering i MySQL.
+- Tegnede løsningen for overvågning af svartider og fejlmeldinger pr. tilsluttet pengeinstitut.
+- Sparrede med produktejere og arkitektkolleger om standardisering af nye moduler på tværs af organisationen.
+
+**Resultater:** Tiden til at tilslutte et nyt pengeinstitut til platformen blev halveret, og driftsomkostningerne pr. aktiv kunde faldt.
+**Anvendte teknologier:** .NET, Java, Flask, MySQL
+
+---
+
+### It-arkitekt, Specialiseret erhvervs- og investeringsbank (Bank)
+**Periode:** November 2014 til oktober 2016 (2 år)
+
+Banken udvidede sit forretningsområde inden for porteføljeoverblik og kundespecifik investeringsrapportering og skulle etablere en moderne applikationsarkitektur til nye rådgivningsprodukter.
+
+**Hvad jeg udførte:**
+- Designede applikationsarkitekturen til bankens nye rapporterings- og porteføljesystemer.
+- Var arkitekt for opdelingen mellem forretningslogik i Java, brugerrettede applikationstjenester i .NET og specialiserede rapporttjenester i Flask.
+- Fastlagde retningslinjer for modulopbygning, fejlhåndtering og sikker dataudveksling med interne kildesystemer.
+- Tegnede løsningsdiagrammer og beslutningsoplæg til bankens it-styregruppe og risikokomité.
+
+**Resultater:** Banken lancerede en ny digital rapporteringspakke til formuekunder, som afløste tidskrævende manuelle kvartalsrapporter.
+**Anvendte teknologier:** .NET, Java, Flask
+
+---
+
+### Teknisk arkitekt, Mindre dansk pengeinstitut (Bank)
+**Periode:** November 2012 til oktober 2014 (2 år)
+
+Pengeinstituttet igangsatte en trinvis fornyelse af sine interne sagsbehandlings- og støttesystemer for at nedbringe manuelle arbejdsgange og skabe bedre datagrundlag for ledelsen.
+
+**Hvad jeg udførte:**
+- I det første år (november 2012 til oktober 2013) var jeg arkitekt for kortlægning af bankens eksisterende systemlandskab, domæneopdeling og overordnede arkitekturprincipper.
+- I det andet år (november 2013 til oktober 2014) designede jeg konkrete applikationsløsninger baseret på .NET og Flask til intern sagsstyring og dokumentkontrol.
+- Fastlagde krav til sikker adgangsstyring, logning og vedligeholdelsesvenlig dokumentation.
+- Tegnede løsningsforslag til gradvis udfasning af forældede interne værktøjer uden at forstyrre den daglige drift.
+
+**Resultater:** Pengeinstituttet fik etableret et klart arkitekturfundament og satte to nye interne sagsbehandlingssystemer i stabil drift.
+**Anvendte teknologier:** .NET (1 år), Flask (1 år)
+
+---
+
+## Teknologisk overblik med anciennitet
+
+- **Arkitekt i banksektoren:** 14 år (designede målarkitektur, løsningsdesign og systemintegrationer)
+- **.NET:** 13 år (bank, designede)
+- **Flask:** 13 år (bank, designede)
+- **Java:** 12 år (bank, designede)
+- **MySQL:** 10 år (bank, designede)
+
+---
+
+## Uddannelse, certificeringer og kurser
+
+### Uddannelse
+- **2007 til 2012:** Civilingeniør i softwareteknologi (cand.polyt.), dansk universitet
+
+### Certificeringer og kurser
+- **TOGAF Certified** (Enterprise-arkitektur)
+- **SAFe Architect** (Arkitektur i skalerede agile organisationer)
+- **ITIL Foundation** (It-serviceforvaltning og driftsmodenhed)
+- **PRINCE2 Foundation** (Projektstyring og ledelsesforankring)
+- Videreuddannelse i informationssikkerhed og regulatoriske krav i den finansielle sektor
+
+### Praktiske oplysninger
+- **Sprog:** Dansk (modersmål, flydende i skrift og tale)
+- **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
+- **Status:** Inaktiv (aktuelt ikke ledig til nye opgaver)

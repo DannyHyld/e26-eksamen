@@ -1,23 +1,120 @@
-Testkonsulent 021
-Mail: konsulent021@example.com | Telefon: +45 00 00 00 21 | Adresse: Testvej 21, 0000 Testby
+# Testkonsulent 021
+Sikkerhedsspecialist og it-sikkerhedsarkitekt med speciale i banksektoren
 
-PROFIL
-Erfaren it-sikkerhedsspecialist med syv års samlet erfaring fra banksektoren fra 2019 til 2026. Testkonsulent 021 arbejder med at omsætte regulatoriske krav og forretningsrisici til konkrete sikkerhedsdesigns, som både driftsteams og ledelse kan arbejde efter i hverdagen.
+Kontakt: konsulent021@example.com | +45 00 00 00 21 | Testvej 21, 0000 Testby
+Status: Aktiv konsulent (senest opdateret december 2026)
+Sprog: Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-KERNEKOMPETENCER
-- ISO 27001: syv års erfaring (2019 til 2026) med at designe ledelsessystemer for informationssikkerhed og risikorammer.
-- Zero Trust: fire års erfaring (2022 til 2026) med at fastlægge adgangsprincipper og segmenteringsmodeller.
-- NIS2: tre års erfaring (2023 til 2026) med at tegne løsninger til efterlevelse, hændelsesrapportering og leverandørkrav.
+## Personlig og faglig profil
 
-UDVALGTE PROJEKTER
-Bankkoncern, 2023 til 2026
-Var arkitekt for bankens samlede NIS2-program og fastlagde de tekniske og organisatoriske sikkerhedskontroller på tværs af forretningsenheder. Samtidig videreudviklede og tegnede Testkonsulent 021 målbilledet for Zero Trust i samarbejde med netværksansvarlige og compliance.
+Testkonsulent 021 er en erfaren sikkerhedsspecialist med syv års sammenhængende erfaring fra danske og nordiske banker. Kernekompetencen ligger i at designe sammenhængende sikkerhedsarkitekturer, kontrolrammer og ledelsessystemer, som både lever op til skærpede tilsynskrav og kan driftes i en travl bankforretning uden at bremse leverancerne. Gennem alle syv år har arbejdet haft tyngde i design og arkitektur omkring ISO 27001, suppleret med fire års specialiseret arkitekturarbejde med Zero Trust og tre års målrettet design af styring og beredskab efter NIS2.
 
-Regional bank, 2019 til 2023
-Designede bankens rammeværk efter ISO 27001 fra bunden og fastlagde politikker, årshjul og kontrolstrukturer. Påbegyndte fra 2022 designet af bankens første Zero Trust-arkitektur for at styrke beskyttelsen af interne systemer. Arbejdede tæt sammen med interne revisorer og ledelsen under hele forløbet.
+I samarbejdet er Testkonsulent 021 rolig, struktureret og tydelig i sine anbefalinger. Når banker står midt i større revisionsforløb, stramme myndighedsfrister eller sammenlægninger af forretningsområder, bidrager profilen ved at omsætte komplekse krav til konkrete designvalg, som både bestyrelse, risikochefer og driftsorganisationer kan tage stilling til. Kommunikationsformen er direkte og fri for unødig fagsnak: forretningen får klare billeder af risiko og konsekvens, mens de tekniske teams får entydige arkitekturprincipper og designspecifikationer at bygge videre på.
 
-KURSER OG METODER
-Certificeret Lead Implementer inden for ledelsessystemer, kurser i ITIL og TOGAF samt erfaring med agil leverance i tværfaglige teams.
+Fagligt arbejder profilen udelukkende med analyse, arkitektur og design af sikkerhedsløsninger. Det omfatter fastlæggelse af målarkitekturer, kontrolkataloger, segmenteringsmodeller og godkendelsesprocesser, hvor overdragelsen til interne drifts- og udviklingsteams altid prioriteres højt, så designet holder i praksis længe efter konsulentens afslutning.
 
-SPROG OG SIKKERHEDSGODKENDELSE
-Taler og skriver flydende dansk og engelsk. Er sikkerhedsgodkendt.
+## Kernekompetencer
+
+* Sikkerhedsarkitektur og måldesign for banker og realkreditinstitutter (7 år)
+* Design og forankring af ledelsessystemer efter ISO 27001 (7 år)
+* Arkitekturprincipper, adgangsmodeller og netværksopdeling efter Zero Trust (4 år)
+* Gapanalyser, risikostyringsdesign og ledelsesforankring under NIS2 (3 år)
+* Tilsynsdialog, forberedelse til ekstern revision og leverandørvurderinger i finanssektoren
+* Brobygning mellem risikostyring, jura, forretningsledelse og it-drift
+
+## Erfaring og kundeprojekter
+
+### Landsdækkende dansk detailbank
+Periode: Fra foråret 2025 til december 2026 (igangværende)
+Branche: Bank
+Rolle: Senior sikkerhedsspecialist
+
+Baggrund: Banken gennemførte et koncernprogram for at bringe kernebankens kontrolmiljø, leverandørstyring og beredskabsdesign på linje med NIS2 og samtidig forenkle vedligeholdelsen af koncernens certificerede ledelsessystem.
+
+Design og leverancer:
+* Designede bankens overordnede målarkitektur for efterlevelse af NIS2 på tværs af privatkundeområdet, erhvervsforretningen og de centrale driftsenheder.
+* Tegnede opdaterede adgangs- og segmenteringsprincipper efter Zero Trust for kritiske kundesystemer og interne sagsbehandlingsplatforme.
+* Fastlagde en fælles kontrolramme, der koblede nye tilsynskrav direkte ind i bankens eksisterende ISO 27001 struktur, så dobbeltarbejde ved årlige revisioner blev fjernet.
+* Udarbejdede beslutningsoplæg til direktion og risikokomité om risikotolerance, hændelsesrapportering og kritiske underleverandører.
+* Faciliterede designworkshops med interne arkitekter og driftsansvarlige for at sikre, at alle nye sikkerhedskrav kunne omsættes i faste driftsprocesser.
+
+Resultat: Banken godkendte målarkitekturen uden anmærkninger fra intern revision, og overdragelsen til den faste sikkerhedsorganisation forløb planmæssigt med klare ansvarsmatricer.
+Anvendte rammeværk og områder: NIS2, ISO 27001, Zero Trust.
+
+### Nordisk erhvervs- og investeringsbank
+Periode: 2024 til foråret 2025
+Branche: Bank
+Rolle: Informationssikkerhedsspecialist
+
+Baggrund: Efter opkøb af en mindre finansiel aktør manglede banken et ensartet sikkerhedsdesign for betalingsformidling og erhvervsportaler på tværs af to tidligere adskilte miljøer.
+
+Design og leverancer:
+* Var arkitekt for sammenlægningen af de to enheders sikkerhedskontroller i én samlet ramme under ISO 27001.
+* Designede målbilledet for Zero Trust omkring adgang til følsomme kunde- og transaktionsdata, herunder klare tillidsgrænser mellem interne enheder og eksterne samarbejdspartnere.
+* Fastlagde designkrav til kriseberedskab, leverandørovervågning og hændelseshåndtering i overensstemmelse med NIS2.
+* Gennemgik forretningskritiske leverandørkontrakter og opstillede standardiserede sikkerhedskrav til fremtidige udbud.
+* Udarbejdede løbende afvigelsesvurderinger og hjalp projektledelsen med at prioritere de væsentligste sikkerhedstiltag før sammenkobling af forretningsområderne.
+
+Resultat: Sammenlægningen blev gennemført til tiden, og ekstern revisor fremhævede det ensartede kontrolgrundlag og den tydelige dokumentation.
+Anvendte rammeværk og områder: NIS2, ISO 27001, Zero Trust.
+
+### Dansk realkredit- og bankkoncern
+Periode: Fra efteråret 2023 til sommeren 2024
+Branche: Bank
+Rolle: Sikkerhedsspecialist
+
+Baggrund: Koncernen igangsatte et tidligt forberedelsesforløb mod de kommende krav i NIS2 og ønskede samtidig at modne sin interne arkitektur mod moderne adgangsprincipper.
+
+Design og leverancer:
+* Gennemførte en systematisk kortlægning af koncernens modenhed op imod NIS2 og designede en flerårig indfasningsplan for de berørte forretningsområder.
+* Tegnede referencearkitektur og designprincipper for Zero Trust til adskillelse af administrative adgange fra almindelig medarbejderdrift.
+* Justerede risikovurderingsmetoden og kontrolkataloget i koncernens ISO 27001 ramme, så tekniske risici og forretningsmæssige konsekvenser blev opgjort på samme skala.
+* Sparrede med interne projektledere om sikkerhedskrav i nye udviklingsinitiativer fra første idéskitse.
+* Overdrog færdige designskabeloner og beslutningsgrundlag til koncernens interne sikkerhedsafdeling.
+
+Resultat: Koncernledelsen fik et præcist investerings- og prioriteringsoverblik, som dannede direkte grundlag for budgettet i de efterfølgende to år.
+Anvendte rammeværk og områder: NIS2, ISO 27001, Zero Trust.
+
+### Regional dansk detailbank
+Periode: Fra slutningen af 2022 til efteråret 2023
+Branche: Bank
+Rolle: Sikkerhedsspecialist
+
+Baggrund: Banken ønskede at reducere risikoen for uautoriseret sideværts bevægelse mellem filialnetværk, eksterne partnere og centrale banksystemer.
+
+Design og leverancer:
+* Designede bankens første samlede arkitektur for Zero Trust med fokus på løbende verifikation, opdeling i sikkerhedszoner og tildeling af mindst mulige rettigheder.
+* Fastlagde arkitekturkrav til godkendelse af nye integrationer mod bankens kerneforretning.
+* Knyttede de nye designprincipper op mod bankens politikker og årlige kontrolcyklus i ISO 27001.
+* Udarbejdede forståelige retningslinjer og tjeklister til bankens interne it-afdeling, så sikkerhedsvurderinger kunne gennemføres hurtigere ved ændringer i driften.
+
+Resultat: Antallet af brede standardrettigheder i bankens interne miljø blev markant reduceret i gennemførelsesfasen, og de nye principper blev gjort obligatoriske ved alle større forandringer.
+Anvendte rammeværk og områder: Zero Trust, ISO 27001.
+
+### Specialiseret dansk erhvervs- og kapitalbank
+Periode: I tre år fra slutningen af 2019 til slutningen af 2022
+Branche: Bank
+Rolle: Sikkerhedsspecialist
+
+Baggrund: Banken voksede hurtigt inden for erhvervsfinansiering og skulle opbygge et formelt, reviderbart ledelsessystem for informationssikkerhed fra bunden.
+
+Design og leverancer:
+* Designede hele strukturen i bankens ledelsessystem for informationssikkerhed efter ISO 27001, herunder politikramme, risikoregister, aktivoversigt og kontrolplan.
+* Fastlagde klare roller og beslutningsveje for risikoejerskab mellem direktion, forretningsområder og eksterne driftsleverandører.
+* Udarbejdede dokumentation til ledelsens evaluering, beredskabsøvelser og årlige interne audits.
+* Støttede banken gennem både prærevison og hovedrevision samt designede opfølgningsprocessen for løbende forbedringer.
+
+Resultat: Banken opnåede fuld certificering uden større afvigelser og beholdt strukturen som fast rygrad i den videre vækst.
+Anvendte rammeværk og områder: ISO 27001.
+
+## Uddannelse og certificeringer
+
+* Cand.merc.it, dansk handelshøjskole (afsluttet 2018)
+* TOGAF certificeret i virksomhedsarkitektur
+* ITIL Foundation inden for it-service og driftsstyring
+* Kurser i risikostyring i den finansielle sektor, revisionsmetodik og agil leverance
+
+## Sprog og sikkerhed
+
+Testkonsulent 021 taler og skriver flydende dansk og engelsk og arbejder ubesværet med dokumentation, workshops og ledelsespræsentationer på begge sprog. Konsulenten har gyldig sikkerhedsgodkendelse.

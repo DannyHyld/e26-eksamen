@@ -1,18 +1,105 @@
-Testkonsulent 264
+KONSULENTDOSSIER: Testkonsulent 264
+Sikkerheds- og løsningsarkitekt med udviklerbaggrund
+
+1. STAMDATA OG FAGLIG PROFIL
+Navn: Testkonsulent 264
 Mail: konsulent264@example.com
-Tlf.: +45 00 00 02 64
-Testvej 264, 0000 Testby
+Telefon: +45 00 00 02 64
+Adresse: Testvej 264, 0000 Testby
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
 
-Kort introduktion
-Testkonsulent 264 arbejder i krydsfeltet mellem sikkerhedsarkitektur og forretningskrav og har i alt seks års konsulenterfaring fordelt på detailhandlen og banksektoren. Konsulenten trives i omskiftelige miljøer med mange interessenter og kommunikerer ubesværet på både dansk og engelsk. Konsulenten er ikke sikkerhedsgodkendt.
+Jeg er sikkerheds- og løsningsarkitekt med fem års erfaring i detailbranchen samt et års forudgående erfaring som udvikler i banksektoren. Min styrke ligger i at tegne sammenhængende, gennemførbare sikkerhedsarkitekturer, der fungerer i virkeligheden på tværs af hovedkontor, lagre, netbutik og fysiske butikker. I mit daglige arbejde designer jeg målbilleder, fastlægger principper for adgangsstyring og netværkssegmentering og omsætter myndighedskrav til konkrete tekniske mønstre, som drift og udviklingsteams kan bygge efter.
 
-Opgavehistorik
+Gennem mine arkitektopgaver har jeg jævnligt deltaget i styregruppemøder for at fremlægge arkitekturvalg, vurdere tekniske risici og give ledelsen et klart beslutningsgrundlag, mens hovedvægten af min arbejdstid ligger i selve arkitekturdesignet, løsningsbeskrivelser og tæt faglig sparring med de udførende teams. Testkonsulent 264 kombinerer derfor det tekniske blik fra egen kodeerfaring med evnen til at forklare konsekvenserne af designvalg i et sprog, som både forretningsansvarlige og driftsfolk kan handle på.
 
-Detailkæde i Danmark, arkitekt gennem fem år (2021 til 2026)
-Fra 2021 til 2026 fungerede Testkonsulent 264 som løsnings- og sikkerhedsarkitekt på tværs af koncernens butiks- og hovedkontorssystemer i detailbranchen. Gennem fire år fra 2022 til 2026 tegnede konsulenten målbilledet og fastlagde de overordnede principper for virksomhedens overgang til Zero Trust, samtidig med at konsulenten i samme fireårige periode designede hele strukturen for adgangsstyring omkring IAM. Fra 2023 til 2026, altså i tre år, var konsulenten arkitekt for det nye overvågningsdesign baseret på SIEM, hvor datastrømme og ansvarsfordeling mellem drift og sikkerhedsteam blev fastlagt. I de seneste to år fra 2024 til 2026 designede konsulenten desuden den tekniske og organisatoriske ramme, som sikrede efterlevelse af NIS2 på tværs af koncernen. Arbejdet skete i tæt samarbejde med forretningen efter TOGAF og SAFe.
+2. FAGLIGE KERNEOMRÅDER
+Roller og brancheerfaring:
+- Sikkerheds- og løsningsarkitekt i detailbranchen: 5 år (januar 2022 til december 2026)
+- Udvikler i banksektoren: 1 år (januar 2021 til december 2021)
 
-Nordisk bank, udvikler i ét år (2020 til 2021)
-Inden skiftet til detailhandlen arbejdede konsulenten et år som udvikler i banksektoren. På opgaven deltog konsulenten jævnligt i styregruppemøder og hjalp med statusoverblik til afdelingsledelsen, mens hovedopgaven i dagligdagen var rent teknisk implementering: vedkommende skrev, programmerede, fejlrettede og vedligeholdt infrastrukturkode i Terraform gennem hele året.
+Teknologi- og fagområder:
+- Zero Trust: 4 år som arkitekt (2023 til 2026)
+- IAM: 4 år som arkitekt (2022 til 2023 samt 2025 til 2026)
+- SIEM: 3 år som arkitekt (2022 til 2024)
+- NIS2: 2 år som arkitekt (2025 til 2026)
+- Terraform: 1 år som udvikler (2021)
 
-Uddannelse og kurser
-Cand.scient. i datalogi, suppleret med kurser i TOGAF og forretningsdrevet arkitektur.
+3. PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Projekt 1: Landsdækkende detailkoncern (detail)
+Periode: Januar 2025 til december 2026 (2 år)
+Rolle: Ledende sikkerhedsarkitekt
+Sammenhæng: Detailkoncernen skulle opbygge en samlet sikkerhedsarkitektur på tværs af centrallagre, butiksnet og e-handelsplatform, der både levede op til NIS2 og fjernede forældede netværks- og adgangsmønstre.
+Hovedopgaver i hverdagen:
+- Designede koncernens samlede målbillede for Zero Trust på tværs af hovedkontor, lagre, butikker og eksterne leverandøradgange.
+- Var arkitekt for en ny rolle- og rettighedsmodel i IAM, som adskilte privilegerede driftsadgange fra almindelige medarbejderkonti.
+- Fastlagde tekniske arkitekturkrav og kontrolmønstre for efterlevelse af NIS2 i både centrale systemer og forsyningskædens leverandørkoblinger.
+- Tegnede løsningen for trinvise segmenteringszoner mellem kassesystemer, lagerstyring og administrative netværk, så fejl eller angreb ikke kunne brede sig.
+- Deltog i styregruppemøder hver måned for at præsentere arkitekturbeslutninger, gennemgå risikobilledet og afstemme rækkefølgen for de tekniske leverancer.
+- Gennemgik løsningsforslag fra eksterne leverandører og kvalitetssikrede, at nye projekter fulgte koncernens fastlagte arkitekturprincipper.
+Effekt: Koncernen fik en samlet og dokumenteret sikkerhedsarkitektur klar til NIS2, og alle højrisikoadgange i IAM blev strammet op efter principperne i Zero Trust.
+Teknologier: NIS2, Zero Trust, IAM
+
+Projekt 2: Nordisk dagligvarekæde (detail)
+Periode: Januar 2024 til december 2024 (1 år)
+Rolle: Sikkerhedsarkitekt
+Sammenhæng: Dagligvarekæden ønskede bedre overblik over sikkerhedshændelser i driften og en klar arkitektur for adskillelse af butiks- og hovedkontorsmiljøer på tværs af Danmark og øvrige nordiske markeder.
+Hovedopgaver i hverdagen:
+- Tegnede løsningen for den fremtidige logarkitektur til kædens SIEM med fastlæggelse af kritiske logkilder, datastrømme og opbevaringskrav.
+- Designede arkitekturprincipper og segmenteringsregler efter Zero Trust for adgang fra leverandører, servicepartnere og mobile enheder i butikkerne.
+- Fastlagde krav til detektionsscenarier og eskalationskæder i SIEM i tæt samarbejde med kædens sikkerheds- og driftsansvarlige på både dansk og engelsk.
+- Deltog i styregruppemøder for at fremlægge tekniske forudsætninger, anbefale løsningsvalg og synliggøre konsekvenser ved udskydelse af sikkerhedstiltag.
+- Udarbejdede arkitekturskitser og beslutningsoplæg til brug for implementeringsteams i de enkelte lande.
+Effekt: Kæden fik dækket samtlige centrale systemer med struktureret logindsamling i SIEM og indførte ensartede adgangsprincipper under Zero Trust på tværs af landegrænser.
+Teknologier: SIEM, Zero Trust
+
+Projekt 3: Skandinavisk detailkæde inden for bolig og livsstil (detail)
+Periode: Januar 2023 til december 2023 (1 år)
+Rolle: Løsningsarkitekt
+Sammenhæng: Efter hurtig vækst i både netbutik og fysiske varehuse havde kæden behov for at stramme styringen af brugeridentiteter, adgangsveje og sikkerhedslogning uden at bremse den daglige varehusdrift.
+Hovedopgaver i hverdagen:
+- Var arkitekt for samspillet mellem kædens IAM, overvågningen i SIEM og den gradvise indførelse af Zero Trust i butiks- og kontormiljøet.
+- Designede livscyklusmodeller i IAM til håndtering af fastansatte, sæsonmedarbejdere i varehusene og eksterne samarbejdspartnere.
+- Fastlagde hvilke hændelser fra IAM og centrale forretningssystemer der skulle indgå i SIEM for at opdage uautoriserede rettighedsændringer tidligt.
+- Tegnede løsningen for sikker fjernadgang efter principperne i Zero Trust til brug for både interne supportere og eksterne teknikere.
+- Deltog i styregruppemøder sammen med projektlederen for at gennemgå tekniske afhængigheder og sikre opbakning til overgangsarkitekturen.
+Effekt: Kæden opnåede hurtigere og mere sikker nedlukning af udløbne adgange for sæsonpersonale samt samlet sporbarhed mellem IAM og SIEM.
+Teknologier: SIEM, Zero Trust, IAM
+
+Projekt 4: Dansk detailhandelskoncern (detail)
+Periode: Januar 2022 til december 2022 (1 år)
+Rolle: Sikkerheds- og løsningsarkitekt
+Sammenhæng: Detailhandelskoncernen skulle udskifte en forældet, manuel adgangsforvaltning og etablere centraliseret sikkerhedsovervågning som fundament for fremtidig vækst.
+Hovedopgaver i hverdagen:
+- Designede målarkitekturen for koncernens nye IAM med klare snitflader til løn-, personale- og butikssystemer.
+- Var arkitekt for indsamling og strukturering af hændelsesdata til SIEM, så drifts- og sikkerhedsteamet fik et brugbart overblik uden støj.
+- Fastlagde standarder for rettighedsroller, godkendelsesniveauer og periodisk adgangskontrol i IAM.
+- Udarbejdede løsningsbeskrivelser og arkitekturdiagrammer, som de udførende specialister byggede efter under implementeringen.
+- Gennemførte tekniske gennemgange med driftsorganisationen for at sikre, at overvågningsreglerne i SIEM matchede hverdagens reelle trusler.
+Effekt: Testkonsulent 264 leverede et gennemarbejdet arkitekturgrundlag, der gjorde det muligt for koncernen at idriftsætte både IAM og SIEM uden større arkitekturændringer undervejs.
+Teknologier: SIEM, IAM
+
+Projekt 5: Større dansk detailbank (bank)
+Periode: Januar 2021 til december 2021 (1 år)
+Rolle: Infrastrukturudvikler
+Sammenhæng: Banken ønskede at gøre opbygningen af test- og produktionsmiljøer ensartet og gentagelig ved at beskrive og udrulle infrastrukturen som kode i Terraform.
+Hovedopgaver i hverdagen:
+- Udviklede og skrev genanvendelige moduler i Terraform til standardiseret oprettelse af netværks-, sikkerheds- og serverkomponenter.
+- Programmerede skabeloner og parameterfiler i Terraform, så nye testmiljøer kunne opbygges hurtigt med ensartede sikkerhedsindstillinger.
+- Vedligeholdt eksisterende Terraform-kodebase, opdaterede moduler ved kravændringer og fejlrettede uoverensstemmelser mellem kode og kørende miljøer.
+- Skrev grundig teknisk dokumentation og gennemførte kodegennemgange sammen med bankens øvrige infrastrukturudviklere.
+- Testede ændringer i isolerede sandkassemiljøer før udrulning til bankens fælles test- og driftsmiljøer.
+Resultat: Klargøringstiden for nye testmiljøer blev reduceret fra flere uger til få timer, og manuelle opsætningsfejl mellem miljøer blev markant nedbragt.
+Teknologi: Terraform
+
+4. UDDANNELSE OG METODECERTIFICERINGER
+- Cand.scient. i datalogi, Dansk universitet, 2015 til 2020
+- TOGAF 9 Certified, 2023
+- ITIL 4 Foundation, 2022
+- Kursus i forretningsorienteret it-arkitektur og styregruppekommunikation, 2024
+
+5. SPROG OG FORMELLE OPLYSNINGER
+- Dansk: Modersmål, både i skrift og tale
+- Engelsk: Flydende på forretnings- og projektniveau
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)

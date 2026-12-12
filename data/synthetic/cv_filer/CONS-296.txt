@@ -1,26 +1,72 @@
-Testkonsulent 296
-Mail: konsulent296@example.com
-Telefon: +45 00 00 02 96
-Adresse: Testvej 296, 0000 Testby
+Testkonsulent 296 | Cloud Engineer
+Testvej 296, 0000 Testby | +45 00 00 02 96 | konsulent296@example.com
+Status: Aktiv | Sprog: Dansk og engelsk | Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Kompetenceoversigt
-Rolle: Cloud-ingeniør med fire års erfaring i den offentlige sektor (2022 til 2026)
-- Kubernetes: 3 års praktisk erfaring (2023 til 2026)
-- AWS: 3 års praktisk erfaring (2023 til 2026)
-- Azure: 2 års praktisk erfaring (2024 til 2026)
-- Docker: 1 års praktisk erfaring (2025 til 2026)
+PROFIL OG SAMARBEJDSSTIL
 
-Udvalgte opgaver i det offentlige
-Platformsteam hos offentlig styrelse (2023 til 2026)
-- Kodede og vedligeholdt opsætninger til drift og skalering af containerklynger i Kubernetes.
-- Udviklede og fejlrettede automatiserede udrulnings- og driftskonfigurationer i AWS over tre år.
-- Skrev og vedligeholdt fra 2024 tilsvarende driftskode og netværksopsætning i Azure i forbindelse med styrelsens to-leverandør-strategi.
-- Programmerede og tilrettede det seneste år containerbilleder og byggefiler i Docker til interne fagsystemer.
+Testkonsulent 296 er Cloud Engineer med fire års praktisk erfaring i den offentlige sektor. Fokus ligger på at opbygge, kode, drifte og vedligeholde skalerbare skymiljøer og containerplatforme i Kubernetes, AWS, Azure og Docker. Arbejdet foregår tæt på udviklingsteams og driftsorganisationer, hvor målbar stabilitet, sikker opsætning og enkel vedligeholdelse vægtes højere end unødig kompleksitet.
 
-Drift og udvikling i kommunalt IT-fællesskab (2022 til 2023)
-- Indgik som junior cloud-ingeniør i et agilt team, hvor Testkonsulent 296 skrev hjælpescripts til overvågning, rettede fejl i testmiljøer og dokumenterede arbejdsgange efter ITIL.
+I det daglige samarbejde er Testkonsulent 296 pragmatisk, hjælpsom og klar i mælet. Offentlige projekter stiller strenge krav til sporbarhed, adgangsstyring, driftsstabilitet og dokumentation, og erfaringen fra både statslige, kommunale og regionale miljøer gør det let at tale samme sprog som både udviklere, arkitekter og driftsansvarlige. Når fejl opstår i produktion eller testmiljøer, går tilgangen ud på systematisk fejlfinding, varige rettelser i koden og klar deling af læring med resten af teamet.
 
-Uddannelse og formalia
-Testkonsulent 296 er uddannet diplomingeniør i IT (2022) og har deltaget i kurser i Scrum.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+TEKNISK PROFIL OG ANCIENNITET
+
+- Rolle: Cloud Engineer og cloud-ingeniør (4 år, 2023 til 2026)
+- Branche: Offentlig sektor (statslige myndigheder, kommunale fællesskaber og regionale it-enheder)
+- Kubernetes: 3 år (udvikling, opsætning, vedligeholdelse og fejlretning)
+- AWS: 3 år (udvikling, opsætning, vedligeholdelse og fejlretning)
+- Azure: 2 år (udvikling, opsætning, vedligeholdelse og fejlretning)
+- Docker: 1 år (udvikling, pakning, vedligeholdelse og fejlretning)
+
+PROJEKTERFARING FRA DEN OFFENTLIGE SEKTOR
+
+Januar 2026 til december 2026 | Statslig styrelse (Offentlig sektor) | Cloud Engineer
+Kontekst: Styrelsen drev flere borger- og erhvervsrettede digitale løsninger på tværs af to skyleverandører og havde brug for at ensarte drift, opgraderinger og adgangsstyring for at mindske driftsrisikoen.
+Arbejdsopgaver:
+- Udviklede og vedligeholdt opsætning og skaleringsregler for produktionsklynger i Kubernetes på tværs af test-, præproduktions- og produktionsmiljøer.
+- Skrev og opdaterede skymiljøkonfigurationer i AWS og Azure med fokus på netværksadskillelse, sikker adgangsstyring og logopsamling.
+- Fejlrettede driftsforstyrrelser, netværksproblemer og opgraderingsfejl i Kubernetes samt underliggende ressourcer i AWS og Azure.
+- Programmerede og forbedrede gentagelige klargøringsforløb til nye miljøer, så udviklingsteams hurtigt kunne få ensartede testmiljøer.
+- Samarbejdede tæt med styrelsens sikkerhedsfunktion om løbende hærdning, rettighedsgennemgang og dokumentation af driftsmiljøerne.
+Resultat: Tiden til klargøring af nye miljøer blev reduceret fra flere dage til få timer, og styrelsen gennemførte planlagte opgraderinger af Kubernetes uden brugervendt nedetid.
+Teknologier: Kubernetes, AWS, Azure.
+
+Januar 2025 til december 2025 | Kommunalt it-fællesskab (Offentlig sektor) | Cloud-ingeniør
+Kontekst: It-fællesskabet skulle flytte en række kommunale sagsbehandlings- og integrationsløsninger til moderne skydrift med bedre oppetid og ensartet overvågning.
+Arbejdsopgaver:
+- Udviklede klyngeopsætning og driftsregler i Kubernetes til afvikling af fælleskommunale applikationer med krav om høj tilgængelighed.
+- Opsatte, kodede og vedligeholdt skymiljøer i både AWS og Azure, herunder opdeling af miljøer, sikkerhedspolitikker og backupprocedurer.
+- Fejlrettede kapacitetsproblemer og ustabile opstarter i Kubernetes efter overflytning af de første kommunale moduler.
+- Skrev driftsvejledninger og fejlfindingsguides til it-fællesskabets faste driftsteknikere, så overleveringen til daglig drift gik smidigt.
+- Deltog i faste sprintplanlægninger med udviklere for at tilpasse skymiljøet i AWS og Azure til nye funktionelle krav.
+Resultat: Otte kommunale fagsystemer blev sat i stabil drift i de nye miljøer med markant færre driftsalarmer uden for normal arbejdstid.
+Teknologier: Kubernetes, AWS, Azure.
+
+Januar 2024 til december 2024 | Offentlig digitaliseringsmyndighed (Offentlig sektor) | Cloud Engineer
+Kontekst: Myndigheden udbyggede en central selvbetjeningsplatform med markante sæsonudsving i borgertrafikken og havde behov for elastisk skalering og stabil drift.
+Arbejdsopgaver:
+- Udviklede opsætning af automatisk skalering, sundhedstjek og rullende opdateringer i Kubernetes for at håndtere spidsbelastninger.
+- Skrev og vedligeholdt infrastrukturkonfigurationer i AWS til netværk, lagring, adgangsstyring og sikkerhedskopiering.
+- Fejlrettede belastningsflaskehalse i tæt samarbejde med applikationsudviklere efter gennemførte stresstests.
+- Vedligeholdt løbende opdateringer og sikkerhedsrettelser i både Kubernetes og AWS i faste månedlige servicevinduer.
+- Dokumenterede miljøopsætning og gendannelsesprocedurer som del af myndighedens beredskabskrav.
+Resultat: Selvbetjeningsplatformen håndterede årets største borgertrafik uden nedetid og med stabil svartid gennem hele spidsbelastningsperioden.
+Teknologier: Kubernetes, AWS.
+
+Januar 2023 til december 2023 | Regional offentlig it-enhed (Offentlig sektor) | Cloud-ingeniør
+Kontekst: Enheden ønskede at gøre sine interne fagsystemer lettere at teste, pakke og udrulle på tværs af udviklings- og driftsmiljøer, hvor forskelle i opsætning tidligere skabte gentagne fejl ved idriftsættelse.
+Arbejdsopgaver:
+- Udviklede og skrev containerdefinitioner i Docker til fjorten interne fagsystemer og tilhørende hjælpetjenester.
+- Fejlrettede afhængighedsproblemer og uensartede kørselsmiljøer, så applikationerne kørte identisk i udvikling, test og produktion via Docker.
+- Vedligeholdt basebilleder i Docker med fokus på små billedstørrelser, hurtig opstart og løbende sikkerhedsopdateringer.
+- Hjælp udviklingsteams i gang med lokal afvikling og test i Docker gennem praktisk sparring og korte arbejdsgange.
+Resultat: Antallet af fejl forårsaget af forskelle mellem test- og produktionsmiljøer faldt mærkbart, og udrulning af nye versioner blev mere forudsigelig.
+Teknologier: Docker.
+
+UDDANNELSE, CERTIFICERINGER OG RAMMEVILKÅR
+
+- Professionsbachelor i it-infrastruktur og systemudvikling, dansk erhvervsakademi (afsluttet 2022)
+- ITIL Foundation (2024)
+- Scrum Foundation (2023)
+- Kurser i driftssikkerhed, beredskab og offentlig it-forvaltning (2025)
+- Sprog: Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale)
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse

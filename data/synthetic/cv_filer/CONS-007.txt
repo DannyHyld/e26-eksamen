@@ -1,17 +1,46 @@
-Testkonsulent 007
-Testvej 7, 0000 Testby | Mail: konsulent007@example.com | Tlf.: +45 00 00 00 07
+# Testkonsulent 007
+**IT-arkitekt med fokus på cloud og containerplatforme i banksektoren**
 
-Kort profil
-It-arkitekt med to års erfaring i banksektoren fra 2024 til 2026. Testkonsulent 007 samarbejder tæt med udviklingsteams, produktledere og risikofunktioner om at omsætte forretningskrav til klare tekniske beslutninger.
+E-mail: konsulent007@example.com | Telefon: +45 00 00 00 07 | Adresse: Testvej 7, 0000 Testby
+Status: Aktiv konsulent (i opgave frem til december 2026) | Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
+Sprog: Dansk (flydende i skrift og tale) og engelsk (flydende i skrift og tale)
 
-Arkitekturopgaver i banksektoren (2024 til 2026)
-I det første år som it-arkitekt i banken fastlagde konsulenten fælles arkitekturprincipper for dokumentation, testmiljøer og overdragelse til drift i tråd med TOGAF og Scrum. I det seneste år, fra 2025 til 2026, har opgaverne haft et konkret teknisk tyngdepunkt:
-* Designede containerbaseret driftsarkitektur med Docker (1 års erfaring) og tegnede løsningen for orkestrering og skalerbarhed i Kubernetes (1 års erfaring).
-* Var arkitekt for hybrid skyudrulning, hvor konsulenten fastlagde netværksopdeling og ansvarsgrænser på både Azure (1 års erfaring) og AWS (1 års erfaring).
-* Sparrede løbende med arkitekturboardet om omkostningskontrol, leverandørvalg og risikovurdering på tværs af bankens afdelinger.
+---
 
-Kurser og certificeringer
-Kandidat i softwareteknologi. Certificeret i TOGAF Foundation og kursus i agil arkitekturstyring.
+## Profil
 
-Sprog og godkendelser
-Testkonsulent 007 arbejder på både dansk og engelsk i tale og skrift. Ikke sikkerhedsgodkendt.
+Testkonsulent 007 er en struktureret og forretningsorienteret IT-arkitekt med 2 års dedikeret erfaring inden for banksektoren (december 2024 til december 2026). På trods af en relativt kort karriere som rådgivende arkitekt har han opbygget solid erfaring fra fire afgrænsede arkitekturopgaver i forskellige typer pengeinstitutter, fra mindre lokalbanker til store danske og nordiske bankkoncerner.
+
+I hverdagen lægger han vægt på at skabe tydelige beslutningsgrundlag, som både ledelse, forretning og udviklingsteams kan forstå og handle på. Han tegner løsninger, der balancerer regulatoriske krav i bankverdenen med behovet for hurtige og overskuelige leverancer. Når meningerne brydes mellem driftshensyn og udviklingshastighed, skaber han fremdrift ved at stille skarpe spørgsmål, synliggøre konsekvenser og samle parterne om konkrete arkitekturprincipper.
+
+Arbejdsformen er udpræget rådgivende og designende: han fastlægger målarkitektur, udarbejder referencearkitekturer, vurderer løsningsalternativer og sikrer, at valgene hænger sammen på tværs af både forretning og teknik. På teknologisiden har han arbejdet 1 år med hver af følgende platforme i praktiske arkitekturprojekter: Kubernetes, Azure, AWS og Docker. Han arbejder lige ubesværet på dansk og engelsk i både skriftlige arkitekturdokumenter og workshops med internationale samarbejdspartnere.
+
+---
+
+## Projekthistorik
+
+### Løsningsarkitekt, Større dansk detailbank (juni 2026 til december 2026, igangværende)
+Banken igangsatte et initiativ for at samle flere kundevendte digitale selvbetjeningsløsninger på en ny, ensartet platformsarkitektur med klar ansvarsdeling mellem produktholdene. Testkonsulent 007 blev tilknyttet som løsningsarkitekt med ansvar for at tegne den overordnede applikations- og driftsarkitektur. I løbet af forløbet fastlagde han principper for isolering af kundevendte komponenter, skalerbarhed ved spidsbelastning og løbende opgradering uden nedetid. Han designede samspillet mellem bankens nye applikationslag i Kubernetes og de underliggende cloudtjenester i Azure, ligesom han udarbejdede arkitekturbeskrivelser og gennemførte beslutningsworkshops med både produktansvarlige og driftsledelse. Foreløbige resultater omfatter et godkendt målbillede i bankens arkitekturråd samt en konkret plan for de første tre teams, der er ved at tage platformen i brug.
+Anvendte teknologier: Kubernetes, Azure.
+
+### Cloud- og infrastrukturarkitekt, Nordisk bank- og realkreditkoncern (december 2025 til maj 2026)
+Koncernen ønskede at flytte en række interne beregnings- og analysekomponenter væk fra manuelle driftsopsætninger til en mere standardiseret cloudmodel på tværs af nordiske afdelinger. I rollen som arkitekt designede han en sammenhængende målarkitektur, der samlede pakketering, orkestrering og drift i et overskueligt mønster. Han var arkitekt for retningslinjerne for, hvordan applikationer pakkes i Docker, afvikles i Kubernetes og understøttes af centrale tjenester i AWS. Undervejs udarbejdede han arkitekturdiagrammer, vurderede risici sammen med interne compliance-medarbejdere og holdt løbende sparringsmøder på både dansk og engelsk med de nordiske udviklingsteams. Leverancen blev afsluttet med godkendte standarder, gennemgået referencearkitektur og en tydelig overdragelse til koncernens faste arkitekter.
+Anvendte teknologier: Kubernetes, AWS, Docker.
+
+### Teknisk arkitekt, Specialiseret dansk erhvervsbank (juni 2025 til november 2025)
+Erhvervsbanken havde behov for en fælles teknisk retning for sine nye digitale løsninger til erhvervskunder, da tidligere projekter var blevet løst forskelligt fra team til team. Testkonsulent 007 fastlagde bankens referencearkitektur for nye applikationer og tegnede de overordnede principper for samspillet mellem udvikling, test og drift. Han designede løsningsmønstre for ensartet pakketering med Docker samt placering og afvikling af tjenester i Azure. Derudover udarbejdede han praktiske tjeklister til brug ved arkitekturgennemgang og rådgav projektledere om tekniske afhængigheder og overholdelse af bankens interne krav. Resultatet blev en vedtaget referencearkitektur, der forkortede opstartsfasen på bankens efterfølgende projekter og blev overdraget til den interne IT-ledelse.
+Anvendte teknologier: Azure, Docker.
+
+### Junior løsningsarkitekt, Mindre dansk lokalbank i vækst (december 2024 til maj 2025)
+Lokalbanken stod foran sit første strukturerede skridt mod cloud og ønskede et klart beslutningsgrundlag, før der blev igangsat konkrete udviklingsprojekter. Som ny arkitekt på opgaven udarbejdede han en analyse af bankens nuværende applikationslandskab, fastlagde overordnede designprincipper og designede et målbillede for gradvis flytning af udvalgte funktioner til AWS. Han faciliterede workshops med forretningsansvarlige og driftsmedarbejdere, opstillede scenarier for økonomi og driftsansvar og udarbejdede det afsluttende beslutningsoplæg til direktionen. Bestyrelse og ledelse godkendte den foreslåede retning, og materialet dannede grundlag for bankens videre udbud og planlægning.
+Anvendte teknologier: AWS.
+
+---
+
+## Uddannelse, certificeringer og rammevilkår
+
+- **Kandidatgrad i IT og organisation**, dansk universitet, afsluttet 2024.
+- **TOGAF Foundation** (arkitekturmetode og styring), 2025.
+- **Certificeret Scrum Master (agil leverance)**, 2024.
+- **Sprog:** Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale).
+- **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt.

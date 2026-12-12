@@ -1,20 +1,113 @@
-Testkonsulent 059
-Mail: konsulent059@example.com
+# Testkonsulent 059
+
+**Kontaktoplysninger**
+Testvej 59, 0000 Testby
 Telefon: +45 00 00 00 59
-Adresse: Testvej 59, 0000 Testby
+Mail: konsulent059@example.com
 
-Specialiseret udvikler i medicinalbranchen
-Testkonsulent 059 har tolv års erfaring som udvikler i pharma-sektoren fra 2014 til 2026. Vedkommende har stor praktisk rutine i at skrive, teste og vedligeholde forretningskritisk kode i validerede produktions- og forsyningsmiljøer.
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale, brugt dagligt i internationale projekter).
+**Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse.
 
-Teknisk erfaring
-* ABAP: 10 års udviklingserfaring (2016 til 2026)
-* SAP Basis: 10 års praktisk erfaring (2016 til 2026)
-* SAP S/4HANA: 9 års udviklingserfaring (2017 til 2026)
+---
 
-Udvalgte pharma-opgaver
-Fra 2017 til 2026 har Testkonsulent 059 udviklet og fejlrettet løsninger på SAP S/4HANA i forbindelse med produktionsplanlægning, sporbarhed og kvalitetskontrol i medicinalvirksomheder. Arbejdet omfattede løbende programmering af tilpasninger i ABAP samt teknisk vedligeholdelse, opsætning og fejlsøgning inden for SAP Basis, så systemerne levede op til strenge krav til dokumentation og stabilitet.
+## Lidt om hvem jeg er, og hvordan jeg arbejder
 
-I perioden 2014 til 2017 indgik vedkommende som udvikler i en dansk medicinalvirksomheds interne IT-afdeling med fokus på fejlretning og vedligeholdelse af produktionsnære systemer, hvor det daglige arbejde fra 2016 omfattede både ABAP og SAP Basis.
+Jeg har nu arbejdet som udvikler i medicinal- og life science-branchen i tolv år, fra slutningen af 2014 og frem til i dag i december 2026. Jeg er aldrig blevet projektleder eller PowerPoint-arkitekt, for jeg trives bedst helt nede i koden, i logfilerne og i de driftskritiske miljøer, hvor en lille ændring skal gennemtænkes ordentligt, testes grundigt og dokumenteres, så den holder til både produktion og myndighedsinspektion.
 
-Kurser, sprog og sikkerhedsgodkendelse
-Kurser i ITIL, agil leverance, Scrum og kvalitetssikring i regulerede miljøer. Arbejder ubesværet på dansk og engelsk i internationale projekter. Testkonsulent 059 er sikkerhedsgodkendt.
+Når jeg træder ind i en ny medicinalvirksomhed, bruger jeg gerne den første uge på at tale med både de folk, der drifter produktionen, kvalitetssikringsafdelingen og de interne udviklere. I regulerede produktionsmiljøer nytter det ikke at lave smarte genveje, hvis ingen kan vedligeholde koden om tre år, eller hvis en ændring bryder valideringsgrundlaget. Jeg siger tingene ligeud, også når en tidsplan er urealistisk eller en fejl bunder i gammel teknisk gæld, og jeg bliver hængende, indtil problemet rent faktisk er løst i produktion. I pressede go-live-weekender og under kritiske driftsstop er Testkonsulent 059 kendt for at bevare hovedet koldt, finde rodårsagen frem for at lappe på symptomerne og få styr på dokumentationen bagefter.
+
+Jeg har ingen pyntet kompetencematrix i toppen af dette CV. Det giver efter min mening et langt mere ærligt billede at læse direkte i projekterne nedenfor, hvad jeg rent faktisk har kodet, vedligeholdt og fejlrettet år for år gennem hele min karriere i pharmabranchen.
+
+---
+
+## Projekter og ansættelser (nyeste først)
+
+### International medicinalvirksomhed med global produktion (pharma)
+**Rolle:** Seniorudvikler | **Periode:** Foråret 2025 til december 2026
+
+Jeg kom ind i koncernens globale forsynings- og produktionsprogram på et tidspunkt, hvor flere fabrikker skulle kobles tættere sammen omkring batchfrigivelse, sporbarhed og kvalitetskontrol. Kompleksiteten var høj, fordi produktionen kørte i døgndrift, og alle ændringer skulle leve op til strenge validerings- og dokumentationskrav.
+
+* Programmerede nye udvidelser og kontrolfunktioner i ABAP til håndtering af batchfrigivelse, spærrekoder og automatisk sporing af råvarer på tværs af produktionssteder i SAP S/4HANA.
+* Fejlrettede komplekse låse- og gennemløbsproblemer i produktionsrapporteringen i SAP S/4HANA, som tidligere gav forsinkelser i varemodtagelsen.
+* Udviklede og vedligeholdt tekniske overvågningsrutiner, transportsekvenser og adgangsopsætninger i SAP Basis på tværs af udviklings-, test-, validerings- og produktionssystemer.
+* Kodede værktøjer til datakontrol og afstemning før og efter større frigivelser, så kvalitetssikringen fik entydig dokumentation for hver ændring.
+* Gennemførte tekniske kodegennemgange for koncernens interne udviklere og bistod under to eksterne kvalitetsaudits med gennemgang af ændringshistorik og tekniske specifikationer.
+
+Arbejdet resulterede i en stabil udrulning på tre europæiske produktionssteder uden afbrydelser i batchfrigivelsen, og alle nye komponenter blev overdraget med opdaterede drifts- og valideringsdokumenter.
+
+---
+
+### Dansk børsnoteret lægemiddelproducent (pharma)
+**Rolle:** Senior systemudvikler | **Periode:** 2023 til foråret 2025
+
+Her var jeg en central del af et længerevarende program, hvor virksomheden byggede en ny generation af produktions- og lagerstyring på SAP S/4HANA. Baggrunden var kraftig vækst i produktionsvolumen kombineret med krav om hurtigere sporbarhed ved tilbagekaldelser og myndighedskontrol.
+
+I dagligdagen udviklede og skrev jeg omfattende forretningslogik i ABAP til styring af fremstillingsordrer, prøveudtagning og lagerbevægelser direkte i SAP S/4HANA. Samtidig havde jeg en bred teknisk rolle i SAP Basis, hvor jeg vedligeholdt systemlandskaber, kørte og fejlrettede transportkøer, justerede baggrundsjobafvikling og overvågede ydeevnen under fuld belastningstest. Flere af de største knaster opstod i snitfladen mellem gamle vaner og den nye datastruktur i SAP S/4HANA, og jeg brugte derfor en del tid på at omskrive tunge udtræk i ABAP, så afviklingstiden på natlige kørsler faldt fra timer til få minutter.
+
+Ud over selve kodningen lavede jeg fejlanalyse på kritiske produktionshændelser, rettede fejl i godkendelsesflow for kvalitetsafdelingen og overdragede løbende viden til virksomhedens interne driftsteam, som skulle overtage den daglige pasning efter go-live.
+
+---
+
+### Nordisk biotek- og medicinalkoncern (pharma)
+**Rolle:** Teknisk udvikler | **Periode:** 2021 til 2023
+
+Koncernen havde netop konsolideret to datterselskaber og stod med et broget systembillede, hvor produktionsplanlægning, indkøb og kvalitetsfrigivelse skulle samles i én fælles løsning på SAP S/4HANA. Der var et stort behov for en erfaren udvikler, der både kunne skrive robust forretningskode og tage fat i de dybere drifts- og landskabsproblemer.
+
+* Udviklede skræddersyede produktions- og kvalitetsrapporter i ABAP til brug for både fabrikkernes planlæggere og koncernens kvalitetssikring.
+* Programmerede tilpasninger til eksisterende standardforløb i SAP S/4HANA, så kliniske og kommercielle produktionsbatcher blev holdt skarpt adskilt.
+* Vedligeholdt og fejlrettede natlige baggrundsjobs, fejludskrifter, køer og transportstyring i SAP Basis.
+* Optimerede ressourcekrævende programmer i ABAP og hjalp med at rydde op i forældede tilpasninger, der skabte ustabilitet ved opdateringer.
+* Skrev teknisk dokumentation og testprotokoller efter gældende kvalitetsprocedurer og gennemførte fejlretning under hele brugeraccepttesten.
+
+Efter to år kørte begge datterselskaber på samme fælles platform med markant færre manuelle genindtastninger og færre afbrudte natkørsler.
+
+---
+
+### Specialiseret europæisk farma- og diagnostikvirksomhed med dansk hovedkontor (pharma)
+**Rolle:** Systemudvikler | **Periode:** 2019 til 2021
+
+Virksomheden stod midt i en større overgang fra et ældre forretningssystem til SAP S/4HANA og havde brug for ekstra kræfter til både selve datakonverteringen og den tekniske stabilisering af de nye miljøer. Projektet var præget af stramme internationale deadlines og tæt samarbejde på engelsk med kolleger i både Danmark og udlandet.
+
+Jeg programmerede datakonverterings-, rensnings- og valideringsprogrammer i ABAP, som håndterede stamdata, styklister, leverandørdata og åbne produktionsordrer ind i SAP S/4HANA. Ved hver af de fire prøvekonverteringer sad jeg med helt fremme for at fejlrette afvigelser, omskrive fejlbehæftede konverteringsregler og sikre fuld afstemning mod regnskab og kvalitet. Ved siden af konverteringsarbejdet stod jeg for teknisk vedligehold, systemkopiering, overvågning af hukommelses- og kørselsforbrug samt fejlretning af transportfejl i SAP Basis. Da den endelige cutover blev gennemført i en forlænget weekend, var datakvaliteten så høj, at driften kunne genoptage vareudlevering til hospitaler og grossister allerede mandag morgen uden forsinkelse.
+
+---
+
+### Kontraktsproducent i medicinalindustrien (pharma)
+**Rolle:** Udvikler | **Periode:** Slutningen af 2017 til 2019
+
+En dansk kontraktsproducent i pharmasektoren tog de første skridt mod en ny forretningsplatform på SAP S/4HANA for at kunne dokumentere kundespecifik produktion hurtigere og mere præcist. Jeg blev tilknyttet som udvikler helt fra den første tekniske opbygning og fulgte løsningen gennem de første driftsmåneder.
+
+Mine opgaver omfattede blandt andet følgende (flere af opgaverne løb sideløbende uden skarp tidsopdeling på tværs af projektfaserne):
+* Kodede indkøbs-, modtagelses- og kvalitetskontroltilpasninger i ABAP til virksomhedens nye løsning i SAP S/4HANA.
+* Skrev udskrifts- og mærkningsprogrammer i ABAP til paller og råvarebeholdere i produktionen.
+* Vedligeholdt og fejlrettede tekniske systemparametre, brugerroller, udskriftskøer og baggrundskørsler i SAP Basis.
+* Fejlrettede uoverensstemmelser mellem lageroptællinger og produktionsmeldinger under både test og tidlig produktion.
+* Udarbejdede tekniske ændringsnoter og hjalp med oplæring af lokale superbrugere på dansk og engelsk.
+
+Projektet gav kontraktsproducenten en langt mere strømlinet håndtering af kundeaudits og lagde fundamentet for de næste års produktionsvækst.
+
+---
+
+### Dansk lægemiddeldistributør og pharmavirksomhed (pharma)
+**Rolle:** Udvikler | **Periode:** Slutningen af 2016 til slutningen af 2017
+
+Før skiftet til nyere generationer af forretningssystemer arbejdede jeg et helt år som udvikler hos en dansk lægemiddeldistributør med høje krav til udløbsdato- og partistyring. Her fik jeg for alvor fingrene i dybdegående udvikling og teknisk drift side om side.
+
+Jeg vedligeholdt og fejlrettede eksisterende forretningsprogrammer i ABAP til ordrestyring, partispærring og returhåndtering, og jeg udviklede nye kontrolprogrammer, der fangede fejl i leverandørfiler, før de nåede lageret. Samtidig tog jeg medansvar for den daglige tekniske pasning i SAP Basis, hvor jeg håndterede transporter mellem miljøer, rettede fejlede baggrundsjobs, opdaterede tekniske patchniveauer efter godkendt ændringsplan og hjalp med fejlsøgning ved pludselige svartidsproblemer. Det var i denne ansættelse, at Testkonsulent 059 opbyggede vanen med altid at tænke ydeevne og driftsvenlighed ind i hver enkelt linje kode.
+
+---
+
+### Mellemstor dansk medicinalvirksomhed (pharma)
+**Rolle:** Juniorudvikler | **Periode:** Slutningen af 2014 til slutningen af 2016
+
+Mine første to år efter studiet var som fastansat juniorudvikler i en mellemstor dansk medicinalvirksomhed med egen produktion og eget kvalitetslaboratorium. Jeg indgik i en mindre it-afdeling, hvor jeg udviklede mindre interne støtteværktøjer til produktions- og kvalitetsopfølgning, skrev testcases og fejlrettede rapporteringsrutiner, som blev brugt ved månedlige kvalitetsgennemgange. Jeg lærte håndværket omkring struktureret ændringshåndtering, sporbarhed, valideret softwareudvikling og tæt samarbejde med kvalitetsafdelingen, hvilket har præget hele min senere karriere i pharmabranchen.
+
+---
+
+## Uddannelse, kurser og baggrund i øvrigt
+
+* **Diplomuddannelse i softwareteknologi** (dansk professionshøjskole, afsluttet 2014).
+* **GAMP og valideret it-udvikling i medicinalindustrien**, flere interne og eksterne kurser i 2015, 2019 og 2023.
+* **Agil leverance og Scrum i regulerede miljøer**, praksiskursus (2020).
+* **ITIL Foundation**, gennemført med fokus på ændrings- og hændelseshåndtering (2018).
+* **Løbende faglige workshops** om driftssikkerhed, opgraderingsforberedelse og ydeevneoptimering i medicinalbranchen.

@@ -1,19 +1,124 @@
-Testkonsulent 106
-Mail: konsulent106@example.com | Telefon: +45 00 00 01 06 | Adresse: Testvej 106, 0000 Testby
+# Testkonsulent 106
 
-RESUMÉ
-Løsningsarkitekt med fire års målrettet erfaring i banksektoren fra 2022 til 2026. Testkonsulent 106 rådgiver ledelse og projekter om sammenhængende applikationslandskaber, standardisering og tekniske overgange uden at miste grebet om forretningens driftskrav.
+**Løsningsarkitekt og teknisk SAP-arkitekt i banksektoren**  
+E-mail: konsulent106@example.com  
+Telefon: +45 00 00 01 06  
+Adresse: Testvej 106, 0000 Testby  
+Status: Aktiv konsulent  
+Sprog: Dansk (modersmål)  
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt  
 
-DOKUMENTERET ARKITEKTURERFARING
-Periode: 2022 til 2026 (4 år) | Branche: Bank | Rolle: Arkitekt
-SAP S/4HANA (4 år): Var arkitekt for overgangen fra ældre økonomisystemer til en samlet kerneplatform. Fastlagde integrationsprincipper og tegnede løsningen på tværs af regnskab og controlling.
-SAP Basis (4 år): Designede driftsarkitektur, miljøstrategi og opgraderingsplaner for landskabet samt fastlagde retningslinjer for overvågning og beredskab.
-Fiori (2 år, 2024 til 2026): Tegnede løsningen for brugervendte selvbetjeningsflader, fastlagde rolle- og adgangsstrukturer og afstemte designet med bankens forretningsenheder.
+---
 
-METODER OG SAMARBEJDE
-Testkonsulent 106 arbejder efter TOGAF og ITIL i tæt samspil med projektledere, forretningsanalytikere og leverandører. Er vant til at præsentere arkitekturbeslutninger i arkitekturråd, udarbejde beslutningsoplæg og sikre sporbarhed i dokumentationen. Har desuden gennemført kurser i agil leverance og risikostyring i den finansielle sektor.
+## Faglig profil som arkitekt
 
-UDDANNELSE OG PRAKTISKE FORHOLD
-Cand.it. i forretningsorienteret IT-arkitektur.
-Sprog: Dansk.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Testkonsulent 106 har 4 års målrettet erfaring som arkitekt i banksektoren med fokus på moderne økonomi-, kerne- og forretningsplatforme bygget på SAP S/4HANA, SAP Basis og Fiori. Min opgave i projekter er at skabe klarhed i komplekse systemlandskaber, så forretningsmæssige beslutninger, regulatoriske krav og teknisk drift hænger sammen fra starten.
+
+I samarbejdet med ledelse, forretningsområder og tekniske leveranceteams arbejder jeg struktureret og direkte. Jeg sætter mig grundigt ind i både regnskabsmæssige arbejdsgange, risikostyring og driftskrav, før jeg tegner målbilledet. Når der skal træffes svære arkitekturvalg om systemgrænser, opgraderingsveje eller brugerflader, lægger jeg valgmuligheder, afhængigheder og konsekvenser åbent frem i et sprog, som både styregrupper og specialister kan tage stilling til. Jeg lægger vægt på gennemarbejdet arkitekturdokumentation, tydelige designprincipper og tæt opfølgning under implementeringen, så de besluttede løsninger også holder i praksis efter idriftsættelse.
+
+---
+
+## Arkitekturerfaring og teknologier
+
+- **Rolle:** Løsningsarkitekt, Teknisk arkitekt, IT-arkitekt (4 år, 2022 til 2026)
+- **Branche:** Banksektoren (4 år i erhvervsbanker, detailbanker, sparekasser og realkredit- og bankkoncerner)
+- **Teknologier:**
+  - SAP Basis: 4 år (december 2022 til december 2026)
+  - SAP S/4HANA: 4 år (december 2022 til december 2026)
+  - Fiori: 2 år (december 2024 til december 2026)
+- **Arbejdsform:** Målbilleder, teknisk løsningsdesign, arkitekturbeslutninger, systemlandskaber, kravomsætning og arkitekturgennemgang.
+
+---
+
+## Arkitekturopgaver i banksektoren
+
+### Teknisk arkitekt | Nordisk detail- og erhvervsbank (Banksektoren)
+**Periode:** Januar 2026 til december 2026  
+
+**Forretningsmæssig baggrund:**  
+Banken skulle konsolidere sine økonomi- og indkøbsprocesser på én samlet platform i SAP S/4HANA og samtidig give rådgivere og økonomimedarbejdere en enklere, rollebaseret adgang i dagligdagen med høj sporbarhed over for intern og ekstern revision.
+
+**Arkitekturopgaver:**
+- Designede det samlede tekniske målbillede for platformen i SAP S/4HANA med klar opdeling mellem kernefunktioner, rapportering og eksterne snitflader.
+- Var arkitekt for systemlandskabet i SAP Basis, herunder miljøstruktur, opdateringsstrategi, adgangsprincipper og krav til nødgenopretning.
+- Tegnede løsningen for de nye brugerflader i Fiori, så godkendelsesgange for indkøb og omkostninger blev samlet i ensartede, rollebaserede skærmbilleder.
+- Fastlagde arkitekturprincipper for adskillelse af funktioner og sporbarhed i tæt samarbejde med bankens risikostyring og compliance.
+- Gennemførte løbende designgennemgange med implementeringsteamet for at sikre, at tilpasninger fulgte de aftalte principper.
+
+**Resultater:**  
+Banken fik et godkendt og samlet arkitekturfundament, som reducerede antallet af specialtilpasninger og forkortede godkendelsestiden i økonomiafdelingen.  
+**Teknologier:** SAP S/4HANA, SAP Basis, Fiori
+
+---
+
+### Løsningsarkitekt | Regional sparekasse og finanskoncern (Banksektoren)
+**Periode:** December 2024 til december 2025  
+
+**Forretningsmæssig baggrund:**  
+Efter sammenlægningen med et mindre pengeinstitut stod sparekassen med to parallelle økonomisystemer og manuelle arbejdsgange ved månedsafslutning. Her indgik Testkonsulent 106 som løsningsarkitekt på samlingen af økonomistyringen.
+
+**Arkitekturopgaver:**
+- Var arkitekt for sammenlægningsdesignet på SAP S/4HANA, herunder struktur for regnskabskredse, kontoplan og datamigreringsprincipper.
+- Designede brugerrejsen og den rollebaserede indgang i Fiori for sagsbehandlere, ledere og controllere i hele koncernen.
+- Tegnede løsningen for den tekniske drift i SAP Basis med fokus på stabilitet, backup-krav, transportveje og håndtering af revisionsspor.
+- Fastlagde integrationsmønstre mellem SAP S/4HANA og koncernens eksisterende bank- og bogføringssystemer.
+- Præsenterede arkitekturvalg og risikovurderinger for programledelse og styregruppe ved de centrale beslutningspunkter.
+
+**Resultater:**  
+Sparekassen gennemførte sammenlægningen til planlagt termin og nedbragte tiden til månedsafslutning med tre arbejdsdage.  
+**Teknologier:** SAP S/4HANA, SAP Basis, Fiori
+
+---
+
+### IT-arkitekt | Landsdækkende realkredit- og bankkoncern (Banksektoren)
+**Periode:** Januar 2024 til november 2024  
+
+**Forretningsmæssig baggrund:**  
+Koncernen stod foran en større teknisk opgradering og modernisering af sine centrale økonomisystemer for at leve op til skærpede krav til driftsrobusthed og dokumentation i finanssektoren.
+
+**Arkitekturopgaver:**
+- Designede opgraderings- og overgangsarkitekturen for SAP S/4HANA, så koncernen kunne flytte trinvis uden afbrydelse af den daglige bogføring.
+- Var arkitekt for målopsætningen i SAP Basis, herunder adskillelse mellem udviklings-, test-, præproduktions- og produktionsmiljøer.
+- Fastlagde krav til kapacitet, oppetid og periodiske genopretningstest på tværs af SAP Basis og SAP S/4HANA.
+- Tegnede løsningen for rettigheds- og rollemodellen i samarbejde med bankens sikkerhedsansvarlige.
+
+**Resultater:**  
+Opgraderingsplanen blev godkendt uden anmærkninger fra intern revision, og efterfølgende testforløb bekræftede, at nødgenopretningskravene kunne overholdes.  
+**Teknologier:** SAP S/4HANA, SAP Basis
+
+---
+
+### Løsningsarkitekt | Mellemstor erhvervsbank (Banksektoren)
+**Periode:** December 2022 til december 2023  
+
+**Forretningsmæssig baggrund:**  
+Erhvervsbanken påbegyndte udskiftningen af et ældre økonomisystem til en ny platform baseret på SAP S/4HANA og havde behov for et gennemarbejdet teknisk design for selve overgangen.
+
+**Arkitekturopgaver:**
+- Var arkitekt for foranalysen og det indledende løsningsdesign for overgangen til SAP S/4HANA.
+- Designede den grundlæggende landskabs- og driftsarkitektur i SAP Basis, herunder retningslinjer for ændringsstyring og miljøkopiering.
+- Tegnede løsningen for samspillet mellem hovedbog, omkostningsstyring og bankens øvrige forretningssystemer.
+- Fastlagde sammen med forretningen de tekniske afgrænsninger for første fase, så projektet kunne leveres inden for aftalt tid og budget.
+
+**Resultater:**  
+Banken fik et klart beslutningsgrundlag for hovedprojektet og undgik dyre omvalg i selve implementeringsfasen.  
+**Teknologier:** SAP Basis, SAP S/4HANA
+
+---
+
+## Uddannelse, metodecertificeringer og nøgleoplysninger
+
+**Uddannelse:**  
+- Cand.merc. i it og forretningsudvikling, dansk universitet (2020 til 2022)
+- HA i erhvervsøkonomi, dansk universitet (2017 til 2020)
+
+**Metodecertificeringer:**  
+- TOGAF Foundation (virksomheds- og it-arkitektur)
+- PRINCE2 Foundation (struktureret projektstyring)
+- ITIL Foundation (it-driftsprocesser og ændringsstyring)
+
+**Sprog:**  
+- Dansk: Modersmål
+
+**Sikkerhedsgodkendelse:**  
+- Ikke sikkerhedsgodkendt

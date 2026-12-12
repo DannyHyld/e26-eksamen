@@ -1,21 +1,95 @@
-Testkonsulent 037
-konsulent037@example.com | +45 00 00 00 37 | Testvej 37, 0000 Testby
+# Testkonsulent 037
+**Senior it-arkitekt med 11 års erfaring i energisektoren**
 
-ARKITEKTURPROFIL
-Testkonsulent 037 er løsnings- og enterprisearkitekt med 11 års erfaring i energisektoren fra 2015 til 2026. Gennem hele karrieren har fokus været at tegne langtidsholdbare og overskuelige arkitekturer til handel, produktionsplanlægning og dataindsamling i energivirksomheder.
+Testvej 37, 0000 Testby | Telefon: +45 00 00 00 37 | Mail: konsulent037@example.com
+Sprog: Dansk | Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse | Status: Aktiv freelancekonsulent
 
-TEKNISK FUNDAMENT (ARKITEKTUR OG DESIGN)
-- Python: 11 års erfaring (2015 til 2026) med at designe analyse- og integrationsløsninger.
-- .NET: 10 års erfaring (2016 til 2026) med at fastlægge arkitektur for kerneapplikationer og kundevendte platforme.
-- Flask: otte års erfaring (2018 til 2026) med at tegne letvægtige tjenestelag og interne snitflader.
-- MySQL: otte års erfaring (2018 til 2026) med at designe datamodeller og strukturer til høj belastning.
+---
 
-UDVALGTE DESIGNOPGAVER
-Energihandelsselskab, 2018 til 2026
-Var arkitekt for en samlet platform til prognoser og markedsopfølgning. Designede samspillet mellem komponenter baseret på .NET, Python, Flask og MySQL og fastlagde retningslinjer for skalerbarhed, dokumentation og overdragelse til driftsteams. Arbejdede efter TOGAF og SAFe på tværs af flere leveranceteams.
+## Personlig og faglig profil
 
-Forsyningsselskab, 2015 til 2018
-Tegnede løsningen for indsamling og kvalitetssikring af målerdata med Python samt fastlagde fra 2016 arkitekturen for nye kundeportaler bygget på .NET.
+Gennem 11 år som it-arkitekt i den danske og nordiske energisektor har Testkonsulent 037 hjulpet forsyningsselskaber, netselskaber, energiproducenter og handelsselskaber med at omsætte komplekse forretningskrav og forsyningssikkerhed til holdbare tekniske løsninger. Energiområdet er præget af stramme myndighedskrav, store datamængder fra målere og produktionsanlæg samt kritiske driftsvinduer, hvor fejl mærkes direkte i forretningen. Netop i den hverdag trives jeg bedst.
 
-FORMELLE OPLYSNINGER
-Testkonsulent 037 er certificeret i TOGAF og ITIL. Arbejdssprog er dansk. Er sikkerhedsgodkendt.
+Min tilgang til arkitektur er praktisk og jordnær. En arkitekturtegning har kun værdi, hvis udviklingsteams kan bygge efter den, driftspersonale kan overvåge den, og forretningens ledelse forstår de afvejninger, der ligger bag. Derfor bruger jeg lige så meget tid på at lytte til driftsingeniører, afregningsmedarbejdere og produktchefer, som jeg bruger på at fastlægge datamodeller, grænseflader og serviceopdeling. Når et projekt løber ind i uforudsete flaskehalse eller skiftende lovkrav, holder jeg roen, skaber et fælles faktuelt billede af valgmulighederne og sørger for, at beslutninger bliver truffet og dokumenteret i tide. Kunder vender ofte tilbage til Testkonsulent 037, fordi jeg tager ansvar for sammenhængen på tværs af systemlandskabet uden at gøre løsningerne mere indviklede end nødvendigt.
+
+---
+
+## Faglige tyngdepunkter
+
+Min erfaring som arkitekt spænder over 11 år i energibranchen med fokus på at designe forretningskritiske platforme, datapipelines, interne tjenester og integrationslag. Jeg har i 11 år designet løsninger baseret på Python, i 10 år udarbejdet løsnings- og applikationsarkitektur på .NET, i 8 år fastlagt opbygningen af letvægts webtjenester og interne snitflader i Flask samt i 8 år tegnet datamodeller og driftsmønstre til MySQL. Jeg arbejder hjemmevant inden for rammerne af struktureret enterprise-arkitektur, agil leverance og formel ændringsstyring.
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Siden foråret 2025 til december 2026: Nationalt elnet- og transmissionsselskab
+**Rolle:** Lead løsningsarkitekt | **Branche:** Energi | **Teknologier:** Python, .NET, Flask, MySQL
+
+Selskabet igangsatte et større moderniseringsprogram for at samle indsamling, kvalitetssikring og fordeling af netdata fra transformatorstationer og balanceringsmarkeder i en mere overskuelig og skalerbar platform. Jeg indtrådte som ledende arkitekt på tværs af tre leveranceteams og fik ansvaret for at fastlægge målbilledet for datamodtagelse, beregningsmotorer og eksponering mod interne og eksterne aktører.
+
+I hverdagen tegnede jeg den samlede komponentarkitektur, hvor datatunge beregningsforløb blev forankret i Python, mens de centrale afregnings- og forretningskomponenter blev designet til .NET. Jeg fastlagde en stram opdeling af mindre webtjenester i Flask til validering og udstilling af måledata og designede databasestrukturen samt arkiveringsstrategien i MySQL, så historiske tidsserier og daglige opslag ikke bremsede hinanden. Derudover udarbejdede jeg arkitekturbeslutninger, gennemførte faste designgennemgange med teamets udviklere og afstemte tekniske risici med selskabets sikkerheds- og driftsansvarlige. Arbejdet førte til en samlet referencearkitektur og en vellykket idriftsættelse af første produktionsfase i efteråret 2026, hvor svartiderne på centrale opslag faldt mærkbart, og det interne arkitektkontor overtog en fuldt dokumenteret løsning.
+
+---
+
+### Fra 2023 til foråret 2025: Regionalt energiselskab med elsalg og fjernvarme
+**Rolle:** It-arkitekt | **Branche:** Energi | **Teknologier:** .NET, Python, Flask, MySQL
+
+Efter en sammenlægning af to regionale forsyninger stod selskabet med dublerede kundesystemer, forskellige afregningsregler og et stigende antal manuelle rettelser ved flytninger og årsopgørelser. Jeg blev hentet ind som it-arkitekt for at designe en fælles platform, der kunne samle kundeforløb, forbrugsoverblik og afregningsdata på tværs af el og varme.
+
+Jeg var arkitekt for målbilledet for kundedata og forbrugsafregning, hvor jeg designede de centrale forretningstjenester i .NET og fastlagde de analytiske forbrugsberegninger i Python. Til sagsbehandling og selvbetjeningsopslag tegnede jeg lette snitflader i Flask, og jeg designede en fælles relationsmodel i MySQL med klar adskillelse mellem rå måleraflæsninger og godkendte fakturagrundlag. En væsentlig del af min hverdag bestod i at koordinere grænseflader med eksterne leverandører, lede tekniske afklaringsmøder med kundeservice og afregningsafdelingen samt sikre, at overgangen fra de gamle systemer kunne ske i kontrollerede etaper uden afbrydelser for forbrugerne. Projektet mundede ud i en trinvis migrering af hele kundebasen og en samlet driftshåndbog, som selskabets faste arkitekter og driftsfolk arbejder videre på i dag.
+
+---
+
+### 2022 til 2023: Dansk vindenergiproducent
+**Rolle:** Applikationsarkitekt | **Branche:** Energi | **Teknologier:** Python, Flask, MySQL, .NET
+
+Producenten oplevede vækst i antallet af vindmølleparker og havde brug for et bedre overblik over produktionsprognoser, nedetider og vedligeholdelsesplaner. Det hidtidige setup bestod af spredte værktøjer uden fælles datagrundlag, hvilket gjorde det svært for driftscentralen at reagere hurtigt ved afvigelser.
+
+Som applikationsarkitekt designede jeg en ny overvågnings- og prognosearkitektur. Jeg fastlagde en struktur i Python til indlæsning og bearbejdning af produktions- og vejrdata samt til sammenligning af forventet og faktisk ydelse. Til driftscentralens interne visninger og planlægningsværktøjer tegnede jeg et sæt overskuelige webtjenester i Flask, mens rapporterings- og vedligeholdelsesmodulerne blev designet i .NET omkring en fælles database i MySQL. Jeg udarbejdede detaljerede integrationskontrakter, sikrede ensartet fejlhåndtering på tværs af modulerne og hjalp projektledelsen med at prioritere leverancerne i overskuelige udgivelser. Løsningen gav driftscentralen et samlet dagligt billede af anlæggenes tilstand og blev overdraget til producentens interne udviklingsgruppe med gennemgåede arkitekturdiagrammer.
+
+---
+
+### 2020 til 2022: Kommunalt forsyningsselskab på varme- og energiområdet
+**Rolle:** Løsningsarkitekt | **Branche:** Energi | **Teknologier:** .NET, Python, Flask, MySQL
+
+Forsyningsselskabet skulle modernisere håndteringen af fjernvarmemålere, fejlalarmer og tilskudsordninger for at imødekomme nye krav til hyppigere forbrugsdata til borgerne. Opgaven krævede en arkitektur, som både kunne håndtere store mængder daglige målerværdier og være enkel at vedligeholde for en mindre intern it-afdeling.
+
+Jeg designede den samlede løsningsarkitektur fra modtagelse af målerdata til visning og faktureringsgrundlag. Jeg fastlagde opdelingen mellem forretningslogik i .NET, datavalidering og afvigelsesdetektering i Python samt letvægts datatjenester i Flask, alle med lagring i en stramt struktureret MySQL-database. Derudover udarbejdede jeg krav til ydeevne, sporbarhed og adgangsstyring, gennemførte workshops med forsyningens driftsmestre for at afdække særregler ved målerskift og kvalitetssikrede leverandørens tekniske design før hver milepæl. Resultatet blev en stabil løsning med markant hurtigere opsporing af defekte målere og en smidig overdragelse til den interne drift.
+
+---
+
+### 2019 til 2020: Nordisk energihandelsselskab
+**Rolle:** Teknisk arkitekt | **Branche:** Energi | **Teknologier:** Python, Flask, MySQL, .NET
+
+Handelsselskabet ønskede at styrke den daglige opfølgning på porteføljepositioner, prisrisici og afregningskontroller på elmarkedet. De eksisterende processer krævede for meget manuel dataindsamling før markedets åbning.
+
+Jeg var arkitekt for et nyt internt kontrol- og opfølgningslag, hvor jeg designede dataindsamling og risikoberegninger i Python samt udstilling af nøgletal gennem en række afgrænsede tjenester i Flask. Jeg tegnede snitfladerne til selskabets eksisterende handels- og afregningssystemer i .NET og fastlagde datamodellen i MySQL, så revisionsspor og historiske priskurver altid kunne genskabes. I samarbejde med analytikere og it-ledelse opstillede jeg klare principper for testbarhed og datakvalitet. Ved afslutningen havde selskabet halveret tiden på den daglige morgenkontrol, og arkitekturen blev overtaget af det faste udviklingsteam.
+
+---
+
+### 2017 til 2018: Større dansk eldistributionsselskab
+**Rolle:** Løsningsarkitekt | **Branche:** Energi | **Teknologier:** .NET, Python
+
+Distributionsselskabet stod over for omfattende tilpasninger i forbindelse med nye markedsregler for udveksling af måler- og stamdata mellem aktører på elmarkedet. Jeg fik ansvaret for at designe ændringerne i selskabets centrale forretningsapplikationer.
+
+Jeg tegnede udvidelserne til den eksisterende systemportefølje i .NET og designede supplerende kontrol- og konverteringskomponenter i Python til afstemning af data før indsendelse til fælles markedsregistre. Jeg fastlagde fejlhåndteringsforløb, udarbejdede løsningsforslag til styregruppen og sikrede gennem tæt dialog med forretningens fagspecialister, at særtilfælde i nettariffer og kundeskift blev tænkt ind fra start. Alle lovpligtige milepæle blev nået til tiden, og dokumentationen dannede grundlag for den efterfølgende drift.
+
+---
+
+### 2016 til 2017: Dansk måler- og energirådgivningsvirksomhed
+**Rolle:** Arkitekt | **Branche:** Energi | **Teknologier:** Python
+
+Virksomheden leverede energirapportering og forbrugsanalyser til erhvervskunder og ønskede at erstatte flere manuelle analyseforløb med en mere ensartet teknisk platform.
+
+Jeg designede strukturen for indlæsning, rensning og sammenstilling af energidata i Python, fastlagde modulopdeling og datakvalitetsregler og udarbejdede retningslinjer for, hvordan nye kundetyper og målerformater kunne tilføjes uden at ændre kernen. Jeg gennemgik designet løbende med både energirådgivere og udviklere, så beregningsreglerne stemte overens med praksis. Ved afleveringen stod virksomheden med en samlet arkitektur, der gjorde det muligt at producere kunderapporter langt hurtigere og mere ensartet.
+
+---
+
+## Uddannelse, certificeringer og øvrige oplysninger
+
+* **Civilingeniør i softwareteknologi**, dansk teknisk universitet, afsluttet 2015.
+* **TOGAF Certified**, gennemført 2020.
+* **SAFe for Architects**, gennemført 2022.
+* **ITIL Foundation**, gennemført 2018.
+* **Sprog:** Dansk på modersmålsniveau i tale og skrift.
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse, vedligeholdt gennem arbejde med kritisk energiinfrastruktur.

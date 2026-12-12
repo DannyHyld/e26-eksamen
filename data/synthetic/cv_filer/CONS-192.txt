@@ -1,22 +1,52 @@
-Testkonsulent 192
-E-mail: konsulent192@example.com
+# Testkonsulent 192
+**It-projektleder med fokus på dataleverancer i detailbranchen**
+
+Mail: konsulent192@example.com
 Telefon: +45 00 00 01 92
 Adresse: Testvej 192, 0000 Testby
+Status: Aktiv konsulent
 
-LEDELSESPROFIL
-Sikkerhedsgodkendt it-projektleder med to års fokuseret ledelseserfaring i detailbranchen fra 2024 til 2026. Testkonsulent 192 styrer datadrevne leveranceprojekter fra opstart til ibrugtagning med stram opfølgning på budget, milepæle, risici og forretningsgevinster. Rollen har udelukkende omfattet ledelse og koordinering af udviklings- og analyseteams, ikke egen programmering.
+## Profil og arbejdsform
 
-GENNEMFØRTE LEVERANCER I DETAILHANDLEN
-2024 til 2026: Projektleder, kommerciel data- og rapporteringsplatform
-* Ledte et tværfagligt program for en dansk detailkæde med ansvar for tidsplan, økonomi og interessenthåndtering på tværs af indkøb, salg og it.
-* Var ansvarlig for to års samlet leverance af nye salgs- og lageroversigter i Power BI, hvor forretningskrav og prioriteringer blev afstemt med kædens ledelse.
-* Styrede arbejdet med datatransformation i dbt gennem to år og koordinerede afhængigheder mellem dataansvarlige og forretningens controllere.
-* Koordinerede sideløbende et toårigt udviklingsspor omkring prognosemodeller i Python, hvor Testkonsulent 192 havde budgetansvar, håndterede risici og sikrede rettidige godkendelser ved hver faseovergang.
+Testkonsulent 192 er en struktureret og nærværende projektleder med to års fokuseret erfaring fra detailbranchen. Gennem de seneste to år har konsulenten styret og koordineret projekter, hvor datateams har opbygget analyse- og rapporteringsløsninger baseret på Power BI, dbt og Python. Konsulenten koder ikke selv, men sætter sig grundigt ind i sammenhængen mellem forretningsbehov, datagrundlag og leveranceplan, så både udviklere og butiksorganisation arbejder efter de samme prioriteringer.
 
-STYRINGSMETODER OG KURSER
-* Certificeret i PRINCE2 Practitioner
-* Kursus i agil projektledelse og Scrum Master-metodik
-* Kandidatgrad i projektledelse og organisationsudvikling
+I en travl detailforretning med korte sæsoner, kampagneskift og mange interessenter er tydelig kommunikation afgørende. Testkonsulent 192 er vant til at lede både ugentlige fremdriftsmøder, styregrupper og afklaringsworkshops med indkøb, økonomi og butiksdrift. Når tidsplaner presses, eller når afhængigheder til leverandører skaber forsinkelser, skærer konsulenten opgaverne skarpt til, synliggør konsekvenser for budget og leverance og sikrer hurtige beslutninger. Kolleger og sponsorer fremhæver især evnen til at skabe ro om prioriteterne og holde fast i aftalte milepæle uden at miste blikket for dagligdagens drift i butikkerne.
 
-SPROG OG SIKKERHED
-Taler og skriver både dansk og engelsk på forretningsniveau. Sikkerhedsgodkendt.
+## Projekter og ledelseserfaring
+
+### Landsdækkende dagligvarekæde (Detailhandel)
+**Periode:** Siden foråret 2026 til december 2026
+**Rolle:** Projektleder
+
+Dagligvarekæden igangsatte et fælles projekt for at give kædeledelse, indkøbere og butikschefer et samlet og rettidigt billede af omsætning, svind og lagerbeholdning på tværs af alle butikker. Tidligere byggede opfølgningen på spredte manuelle opgørelser med forskellige definitioner, hvilket gjorde ugentlige indkøbsbeslutninger langsomme og usikre.
+
+Som projektleder var Testkonsulent 192 ansvarlig for den samlede projektplan, budgetopfølgning, risikostyring og koordination mellem forretningen og et tværfagligt datateam. Konsulenten styrede leverancerne fra de tekniske specialister, der byggede datatransformationer i dbt, indlæsningsforløb i Python og butiks- og ledelsesrapporter i Power BI. I hverdagen planlagde konsulenten sprintleverancer, faciliterede kravprioritering med indkøbsdirektionen, fulgte op på testforløb med udvalgte butikschefer og rapporterede månedligt til styregruppen. Projektet nåede de aftalte leverancemilepæle inden for budgettet, og ved udgangen af 2026 anvendes de nye visninger i Power BI fast i kædens ugentlige driftsmøder, mens ansvaret for videreudvikling er ved at blive forankret i kædens interne analyseafdeling.
+
+**Teknologier i projektets leverancer (ledt og koordineret):** Power BI, dbt, Python.
+
+### Nordisk bolig- og livsstilskæde (Detailhandel)
+**Periode:** Fra sommeren 2025 til foråret 2026
+**Rolle:** It-projektleder
+
+Bolig- og livsstilskæden ønskede bedre sammenhæng mellem kampagneplanlægning, kundeklubdata og salgsopfølgning i fysiske butikker og netbutik. Formålet var at give markedsførings- og indkøbsafdelingerne et ensartet grundlag for at vurdere effekten af sæsonkampagner og prisnedsættelser.
+
+Testkonsulent 192 ledte projektet fra opstart til overdragelse med ansvar for tidsplan, økonomi, bemanding og interessenthåndtering på tværs af danske og nordiske nøglepersoner. Konsulenten koordinerede arbejdet i udviklingsteamet, som stod for databehandling i Python, fælles datamodeller i dbt og kampagnerapporter i Power BI. I den daglige ledelse håndterede konsulenten ændringsanmodninger, afklarede datadefinitioner mellem økonomi og markedsføring, styrede afhængigheder til eksterne dataleverandører og sikrede en struktureret brugeraccepttest før ibrugtagning. Projektet blev afleveret til tiden med tydelig ansvarsfordeling for den efterfølgende drift, og markedsføringsafdelingen fik markant hurtigere overblik efter afsluttede kampagner.
+
+**Teknologier i projektets leverancer (ledt og koordineret):** Python, dbt, Power BI.
+
+### Dansk specialvarekæde (Detailhandel)
+**Periode:** Slutningen af 2024 til sommeren 2025
+**Rolle:** Projektleder
+
+Specialvarekæden stod over for vækst i antallet af varenumre og salgskanaler og havde brug for at samle salgs-, retur- og lagerdata i en mere stabil rapporteringsstruktur. Opgaven krævede tæt samspil mellem kædens økonomiafdeling, lagerdrift og en mindre gruppe eksterne dataudviklere.
+
+Her havde Testkonsulent 192 det daglige ledelses- og koordinationsansvar for første fase af initiativet. Konsulenten lagde den overordnede milepælsplan, havde budgetansvar for projektets timer, styrede ugentlige statusmøder og sikrede, at udviklernes arbejde med Python, dbt og Power BI hele tiden hang sammen med forretningens vigtigste spørgsmål. Desuden koordinerede konsulenten undervisning af nøglebrugere i de nye Power BI-rapporter og planlagde overdragelsen til den interne forretningsansvarlige. Ved afslutningen havde kæden fået sine første automatiserede ugerapporter i drift og en klar prioritetsliste for næste etape.
+
+**Teknologier i projektets leverancer (ledt og koordineret):** dbt, Python, Power BI.
+
+## Uddannelse, certificeringer og rammeoplysninger
+
+Testkonsulent 192 er uddannet cand.merc. i projektledelse og forretningsudvikling fra et dansk universitet (afsluttet 2024) efter en bachelor i erhvervsøkonomi. Derudover har konsulenten opnået certificeringer i PRINCE2 Practitioner samt Scrum Product Owner og har gennemført kurser i agil leverance, interessentstyring og gevinstrealisering.
+
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale, vant til nordiske og internationale projektmøder).
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse.

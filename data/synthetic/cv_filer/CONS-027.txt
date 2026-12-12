@@ -1,21 +1,117 @@
-Testkonsulent 027
-Testvej 27, 0000 Testby | +45 00 00 00 27 | konsulent027@example.com
+CV FOR TESTKONSULENT 027
 
-RESUMÉ
-Senior softwareudvikler med 14 års erfaring i detailbranchen fra 2012 til 2026 samt et års nyere udviklingserfaring i pharmaindustrien fra 2025 til 2026. Testkonsulent 027 kombinerer mange års praktisk kodning i stabile driftssystemer med en struktureret tilgang til automatisering og kvalitetssikring.
+Navn: Testkonsulent 027
+E-mail: konsulent027@example.com
+Telefon: +45 00 00 00 27
+Adresse: Testvej 27, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sprog: Dansk (modersmål, flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-OPGAVER
-Pharmavirksomhed, 2025 til 2026 (1 år)
-Udviklede og vedligeholdt infrastrukturkode i Terraform til produktions- og testmiljøer i pharmasektoren. Skrev genanvendelige moduler, fejlrettede opsætninger og samarbejdede tæt med valideringsteams under skrappe dokumentationskrav.
+PROFIL OG ARBEJDSFORM
 
-Detailhandelskoncern, 2012 til 2026 (14 år)
-I hele 14 år programmerede og vedligeholdt Testkonsulent 027 virksomhedens forretningskritiske salgs-, lager- og afregningssystemer i CICS. Sideløbende fejlrettede og udviklede konsulenten databasekomponenter i DB2 gennem 13 år og skrev samt optimerede driftssikre løsninger på z/OS i 10 år. Arbejdet fandt sted i faste leveranceteams med fokus på høj tilgængelighed i travle handelsperioder.
+Med femten års praktisk erfaring som systemudvikler har jeg bygget min karriere på stabil, gennemtestet kode i forretningskritiske miljøer. Fjorten af årene har ligget i detailbranchen, hvor store transaktionsmængder, stramme åbningstider og skarpe krav til lager, priser og afregning har præget min hverdag. Det seneste år har jeg arbejdet som udvikler i medicinalbranchen med fokus på automatiseret opbygning af infrastruktur som kode.
 
-TEKNISK OVERBLIK
-- CICS: 14 års kodning og vedligeholdelse (detail)
-- DB2: 13 års udvikling og fejlretning (detail)
-- z/OS: 10 års praktisk systemudvikling (detail)
-- Terraform: 1 års kodning af opsætninger (pharma)
+Jeg er en praktisk og vedholdende udvikler, der trives bedst med hænderne nede i løsningen. Når der opstår fejl i en vigtig natkørsel eller uforklarlige svartider under en travl handelsweekend, bevarer jeg overblikket, sporer årsagen systematisk og får rettet problemet ordentligt i stedet for at lappe på symptomerne. Kolleger og projektledere oplever Testkonsulent 027 som en stabil holdspiller, der siger til i tide, hvis et krav er uklart, og som altid efterlader koden i en bedre stand, end jeg fandt den. Jeg kommunikerer ligefremt med både forretningsfolk og driftspersonale og kan oversætte tekniske fejl og flaskehalse til et sprog, som beslutningstagere kan handle på.
 
-CERTIFICERINGER OG PRAKTISKE FORHOLD
-Kurser i Scrum, ITIL og agil leverance. Taler og skriver dansk. Er sikkerhedsgodkendt.
+ERFARING I HOVEDTRÆK
+
+Systemudvikler i detailbranchen: 14 år (december 2011 til november 2025)
+Systemudvikler i medicinalbranchen: 1 år (december 2025 til december 2026)
+
+Teknologier og erfaringsår
+CICS: 14 år (detail)
+DB2: 13 år (detail)
+z/OS: 10 år (detail)
+Terraform: 1 år (pharma)
+
+ANSÆTTELSER OG KUNDEPROJEKTER
+
+December 2025 til december 2026
+International medicinalvirksomhed (Pharma)
+Rolle: Udvikler
+
+Virksomheden ønskede at standardisere oprettelsen af test-, validerings- og produktionsmiljøer på tværs af flere forretningsenheder, så ændringer kunne dokumenteres ensartet og gentages uden manuelle fejl i et strengt reguleret miljø.
+
+I dette etårige forløb kodede og vedligeholdt jeg modulære skabeloner i Terraform til provisionering af miljøer, netværkssegmenter og grundlæggende driftsressourcer. Jeg skrev genbrugelige moduler med tydelig variabelstyring, så nye miljøer kunne sættes op ensartet på tværs af teams. En stor del af arbejdet gik på at fejlrette eksisterende konfigurationer, afvikle kontrollerede ændringsplaner og sikre, at tilstandsfiler og adgangsgrænser blev håndteret sikkert ved hver udrulning. Jeg programmerede automatiserede tjek i vores arbejdsgange, så uønskede miljøafvigelser blev opdaget tidligt, og jeg deltog i peer reviews med de øvrige udviklere for at holde kodebasen ensartet. Derudover skrev jeg praktiske brugervejledninger, så drifts- og kvalitetsteams kunne verificere hver leverance i forbindelse med godkendelsesprocedurer.
+
+Resultatet blev en markant kortere klargøringstid for nye valideringsmiljøer samt færre manuelle konfigurationsfejl under test. Ved afslutningen blev modulsamlingen og dokumentationen overdraget til virksomhedens interne platformsteam.
+Anvendt teknologi: Terraform.
+
+Juni 2023 til november 2025
+Landsdækkende detailkoncern (Detail)
+Rolle: Seniorudvikler
+
+Detailkoncernen drev flere hundrede butikker med konstant behov for præcis lageropdatering, automatisk varegenbestilling og hurtig prissætning under landsdækkende kampagner. De eksisterende transaktioner var under stigende pres på grund af vækst i antallet af varenumre og hyppigere prisjusteringer.
+
+Som seniorudvikler programmerede og optimerede jeg centrale online-transaktioner i CICS på z/OS med direkte kobling til koncernens omfattende tabeller i DB2. Jeg udviklede nye programmer til håndtering af kampagnerabatter og delvise vareleverancer, hvor flere butikker og lagre skulle opdateres synkront uden låsekonflikter. Jeg gennemgik og omskræddersyede tunge databaseforespørgsler i DB2, tilpassede indeksering i samarbejde med databaseadministratorer og fjernede flaskehalse i hukommelses- og køhåndtering under CICS. I hverdagen fejlrettede jeg desuden driftsproblemer fra butiksnettet, deltog i skiftende vagtunderstøttelse ved større udgivelser og skrev testscenarier, der sikrede, at eksisterende kasse- og lagerflows ikke blev ramt af følgeskader.
+
+Projektet gav mærkbart lavere svartider ved spidsbelastning og reducerede antallet af afbrudte lageropdateringer i butikkerne. Løsningen blev løbende overdraget til koncernens faste vedligeholdelsesteam med opdaterede driftsbeskrivelser.
+Anvendte teknologier: z/OS, CICS, DB2.
+
+Juni 2021 til maj 2023
+Større nordisk dagligvarekæde (Detail)
+Rolle: Systemudvikler
+
+Dagligvarekæden skulle modernisere sin afregning over for leverandører og strømline kontrol af fakturaafvigelser på tværs af ferskvarer og kolonialvarer. Fejl i mængde- og prisafstemninger havde tidligere skabt stort manuelt efterarbejde i økonomiafdelingen.
+
+Jeg udviklede og vedligeholdt afregnings- og kontrolmoduler i CICS mod DB2 på z/OS. I praksis kodede jeg nye valideringsregler, som automatisk opfangede uoverensstemmelser mellem indkøbsordrer, modtagelsesregistreringer og leverandørafregninger. Jeg opbyggede nye skærmdialoger og transaktionsforløb i CICS til sagsbehandlerne i vareafregningen, så de hurtigere kunne godkende eller afvise afvigelser. Samtidig vedligeholdt jeg datastrukturer og historiktabeller i DB2 og rettede fejl i overførsler mellem natlige opgørelser og daglige forespørgsler under z/OS. Jeg arbejdede tæt sammen med forretningens nøglebrugere under accepttest og justerede løsningen hurtigt ud fra deres daglige arbejdsgange.
+
+Den nye afregningsløsning reducerede antallet af manuelle bilagsrettelser betydeligt og gav økonomiafdelingen et mere retvisende månedsregnskab. Testkonsulent 027 stod for fuld teknisk overdragelse og oplæring af to interne udviklere inden skiftet til næste opgave.
+Anvendte teknologier: z/OS, CICS, DB2.
+
+Juni 2018 til maj 2021
+Dansk detail- og grossistvirksomhed (Detail)
+Rolle: Udvikler
+
+Virksomheden udvidede sit sortiment og åbnede nye distributionscentre, hvilket stillede krav om bedre styring af varemodtagelse, pallemærkning og dagsafslutning i kasserne.
+
+Over tre år kodede jeg løbende udvidelser og vedligeholdelse på virksomhedens kerneapplikationer under z/OS, CICS og DB2. Jeg skrev ny funktionalitet til rabatberegning på storkøbsordrer, tilpassede eksisterende transaktioner i CICS til at understøtte flere lagerlokationer og gennemførte udvidelser af vare- og prisdatabaser i DB2. En vigtig del af mit daglige arbejde bestod i at fejlfinde og fejlrette afvigelser mellem fysisk lageroptælling og bogført beholdning samt at optimere kørselstider i travle sæsonperioder op mod jul og udsalg. Jeg udarbejdede enheds- og integrationstests for hver ændring og koordinerede udrulningsvinduer med driftsgruppen, så ændringer ramte produktion uden nedetid for varehusene.
+
+Løsningerne understøttede en problemfri idriftsættelse af to nye distributionscentre og gav butikkerne mere præcise oplysninger om varetilgængelighed.
+Anvendte teknologier: z/OS, CICS, DB2.
+
+December 2015 til maj 2018
+Landsdækkende byggemarkedskæde (Detail)
+Rolle: Systemudvikler
+
+Byggemarkedskæden havde brug for en mere ensartet ordrestyring til både erhvervskunder og private kunder, især ved bestillingsvarer og delvise leverancer fra centrallageret.
+
+Jeg programmerede ordre- og prisberegningsfunktioner i CICS med lagring i DB2 på z/OS. Jeg kodede nye funktioner til håndtering af kundespecifikke rabataftaler, kreditkontrol ved ordreoprettelse og opdatering af restordrer ved varemodtagelse. Derudover vedligeholdt jeg eksisterende transaktionsprogrammer, ryddede op i forældet fejlhåndtering og sikrede bedre logning, så supportteamet hurtigere kunne identificere årsager til afviste ordrer. Jeg deltog fast i fejlretning efter produktionssætninger og samarbejdede med forretningskonsulenter om at afklare grænsetilfælde i momsberegning og returvarer.
+
+Resultatet var færre fejl på erhvervsordrer og en mere stabil daglig afvikling i butikkernes ekspeditionssystemer.
+Anvendte teknologier: z/OS, CICS, DB2.
+
+December 2012 til november 2015
+Dansk specialvare- og detailkæde (Detail)
+Rolle: Udvikler
+
+Kæden voksede gennem opkøb af mindre butikker og havde behov for at samle varekartotek, leverandørdata og indkøbsstyring i én fælles løsning.
+
+I denne treårige ansættelse udviklede og vedligeholdt jeg programmer til indkøb og varekartotek i CICS og DB2. Jeg skrev funktioner til oprettelse og masseediting af varenumre, prishistorik og sæsonkoder i DB2 samt brugervendte transaktioner i CICS til kædens indkøbere. Jeg gennemførte datarensning og kodede konverteringsrutiner, når nye butikker skulle indlemmes i det fælles varekartotek, og jeg rettede løbende fejl indmeldt fra butiks- og hovedkontorbrugere. Arbejdet indebar desuden tæt samarbejde med testere om opbygning af faste testdatasæt før hver udgivelse.
+
+Kæden fik samlet alle butikker på ét fælles varekartotek, hvilket forenklede både indkøb og prisvedligeholdelse på tværs af organisationen.
+Anvendte teknologier: CICS, DB2.
+
+December 2011 til november 2012
+Regional detailhandelskæde (Detail)
+Rolle: Udvikler
+
+Kæden ønskede at forbedre sine interne rutiner for butiksadministration, reklamationer og returvarehåndtering, hvor flere trin fortsat krævede manuel indtastning i flere skærmbilleder.
+
+Som nyuddannet udvikler kodede, testede og fejlrettede jeg transaktionsforløb og skærmbilleder i CICS. Jeg udbyggede eksisterende funktioner til registrering af returvarer, tilføjede feltvalideringer for at nedbringe tastefejl i butikkerne og rettede mindre fejl i daglige statusopslag. Jeg dokumenterede alle ændringer i kædens interne ændringssystem og støttede seniorudviklerne med regressionstest ved månedlige opdateringer.
+
+Tilpasningerne gav hurtigere ekspedition af reklamationer og lagde fundamentet for min videre specialisering i transaktionssystemer til detailhandlen.
+Anvendt teknologi: CICS.
+
+UDDANNELSE OG KURSER
+
+2009 til 2011: Datamatiker, dansk erhvervsakademi
+2025: Kursus i kvalitetssikring og ændringskontrol i regulerede miljøer
+2022: Agil udvikling og Scrum i praksis
+2019: ITIL grundkursus i drifts- og hændelseshåndtering
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+Sprog: Dansk, flydende i skrift og tale.
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

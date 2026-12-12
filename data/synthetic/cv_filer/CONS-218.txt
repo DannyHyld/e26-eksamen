@@ -1,24 +1,163 @@
-Testkonsulent 218
-Adresse: Testvej 218, 0000 Testby
-Telefon: +45 00 00 02 18 | Mail: konsulent218@example.com
+# Testkonsulent 218
+Senior kernebankudvikler
 
-Profilresumé
-Systemudvikler med elleve års sammenhængende erfaring fra banksektoren fra 2015 til 2026. Testkonsulent 218 kombinerer dyb praktisk kodning i klassiske stormaskinesystemer med nyere skyudvikling og trives i miljøer, hvor stabilitet, præcision og sporbarhed vægtes højt.
+## Nøgleoplysninger
 
-Nøglekompetencer
-* DB2: elleve års kodning og vedligeholdelse (2015 til 2026)
-* z/OS: ti års udvikling og driftstilpasning (2016 til 2026)
-* CICS: ti års transaktionsudvikling og fejlretning (2016 til 2026)
-* JCL: ni års programmering af batchkørsler (2017 til 2026)
-* Azure: to års udvikling af nye integrationstjenester (2024 til 2026)
+* **Navn:** Testkonsulent 218
+* **E-mail:** konsulent218@example.com
+* **Telefon:** +45 00 00 02 18
+* **Adresse:** Testvej 218, 0000 Testby
+* **Status:** Aktiv freelancekonsulent
+* **Erfaring:** 11 år som udvikler i banksektoren
+* **Sprog:** Dansk (modersmål), engelsk (flydende i skrift og tale)
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-Udvalgte opgaver i banksektoren
+---
 
-Hybrid kerneplatform i dansk storbank (2024 til 2026)
-Fortsatte udviklingen og vedligeholdelsen af centrale bankfunktioner på z/OS, CICS, JCL og DB2, mens vedkommende samtidig programmerede nye integrationsmoduler i Azure gennem de seneste to år. Opgaverne omfattede kodeændringer ved lovkrav, fejlretning i produktion samt tæt samarbejde med forretningsejere i et SAFe- og Scrum-setup.
+## Faglig og personlig profil
 
-Kernebank, betalinger og afvikling (2015 til 2024)
-Testkonsulent 218 startede i 2015 med kodning og optimering mod DB2 til konti og posteringer. Fra 2016 blev opgaverne udvidet med programmering og fejlretning på z/OS og i CICS til online transaktioner, og fra 2017 med opbygning og vedligeholdelse af natlige afviklingskæder i JCL.
+Testkonsulent 218 er en erfaren udvikler med 11 års uafbrudt virke i bank- og finanssektoren. Hovedfokus ligger på transaktionskritiske kernebanksystemer, hvor oppetid, datakonsistens og sporbarhed er afgørende for både kunders daglige betalinger og bankens myndighedsrapportering.
 
-Uddannelse, metoder og formelle forhold
-Datamatiker samt kurser i ITIL og agil leverance. Arbejder på dansk og engelsk i skrift og tale. Sikkerhedsgodkendt.
+I det daglige samarbejde kendetegnes konsulenten ved grundighed og ro. Når en natkørsel fejler, eller en reguleringsændring skal indføres under tidspres, går Testkonsulent 218 systematisk til værks: årsagen findes i data og afviklingslog, rettelsen skrives rent, og alle afhængige kørsler testes igennem, før der frigives. Kommunikation med produktejere, driftsafdelinger og andre udviklingsteams holdes konkret og faktabaseret, så forretningen altid ved, hvad der kan leveres, og hvilke risici der skal tages højde for.
+
+De seneste to år har arbejdet også omfattet udvikling i Azure, hvor eksisterende kernebankdata og forretningshændelser gøres tilgængelige for nye digitale kanaler i bankerne, uden at der gås på kompromis med stabiliteten i de bagvedliggende systemer.
+
+---
+
+## Teknisk overblik
+
+* **DB2:** 11 år (udvikling, vedligeholdelse, datamodellering og optimering af tunge udtræk i banksektoren)
+* **z/OS:** 10 år (daglig udvikling, fejlsøgning og afvikling på central driftsplatform)
+* **CICS:** 10 år (udvikling og vedligeholdelse af online-transaktioner med høje krav til svartid)
+* **JCL:** 9 år (skrivning, optimering og fejlretning af komplekse natkørsler og afstemningsjob)
+* **Azure:** 2 år (udvikling af skybaserede integrations- og udvekslingskomponenter koblet til kernebank)
+
+---
+
+## Projekt- og ansættelseshistorik
+
+### Nordisk finanskoncern (Bank)
+**Periode:** 2025 til december 2026 (2 år)
+**Rolle:** Seniorudvikler
+
+**Baggrund:** Koncernen åbnede sine centrale konto- og betalingsdata op mod nye rådgiver- og kundeløsninger i skyen. Målet var at reducere forsinkelsen på saldi og posteringer fra natlige opdateringer til næsten øjeblikkelig visning.
+
+**Opgaver:**
+* Udviklede nye skymoduler i Azure til modtagelse, validering og videresendelse af kontohændelser fra kernebankplatformen.
+* Programmerede og tilpassede online-transaktioner i CICS på z/OS, så kontoændringer blev klargjort til synkronisering uden øgede svartider.
+* Skrev og vedligeholdt tilhørende kørselsforløb i JCL til daglig genopretning og kontrolafstemning mellem kernebank og Azure.
+* Optimerede centrale tabeller og adgangsveje i DB2, så den øgede læsebelastning ikke påvirkede øvrige betalingstransaktioner.
+* Fejlrettede fejlscenarier ved netværksudfald og sikrede, at ingen posteringer gik tabt eller blev sendt dobbelt.
+* Sparrede med engelsktalende kolleger på tværs af koncernens nordiske kontorer om testscenarier og frigivelsesplaner.
+
+**Resultat:** Nye digitale rådgiverværktøjer i Azure kom i stabil produktion med opdaterede kontodata, mens belastningen på kernebanken i CICS og DB2 forblev inden for de fastsatte rammer.
+**Teknologier:** z/OS, JCL, CICS, DB2, Azure
+
+### Større dansk detailbank (Bank)
+**Periode:** Foråret 2023 til udgangen af 2024
+**Rolle:** Kernebankudvikler
+
+**Baggrund:** Banken indførte skærpede regler for betalingsovervågning og straksoverførsler og skulle udvide sine eksisterende transaktionsprogrammer og afstemningskørsler.
+
+**Opgaver:**
+* Udviklede udvidelser i CICS til realtidskontrol af beløbsgrænser og kontospærringer ved straksoverførsler.
+* Skrev nye opslag og opdateringsrutiner i DB2 med fokus på lave låsetider under spidsbelastning omkring lønudbetaling.
+* Programmerede og testede nye natkørsler i JCL til daglig kontrolrapportering til bankens complianceafdeling.
+* Vedligeholdt kørselsafhængigheder på z/OS og gennemførte ydeevnetests med realistiske transaktionsvolumener.
+* Fejlrettede fejl opstået i integrationstesten og udarbejdede detaljerede driftsvejledninger til overvågningsteamet.
+
+**Resultat:** De udvidede kontroller gik i produktion før myndighedsfristen med stabile svartider på under et halvt sekund i spidsperioder.
+**Teknologier:** z/OS, JCL, CICS, DB2
+
+### Dansk realkredit- og bankkoncern (Bank)
+**Periode:** 2021 til foråret 2023
+**Rolle:** Systemudvikler
+
+**Baggrund:** Koncernen samlede administrationen af boliglån og prioritetskonti på én fælles datamodel i DB2 for at afvikle dobbeltregistreringer på tværs af forretningsenheder.
+
+**Opgaver:**
+* Udviklede konverterings- og afstemningsjob i JCL til sikker flytning af flere hundrede tusinde lånekonti på z/OS.
+* Skrev nye skærm- og baggrundstransaktioner i CICS til beregning af indfrielsesbeløb og renteændringer.
+* Tilpassede datastrukturer og forespørgsler i DB2 i tæt samarbejde med databaspecialister.
+* Fejlrettede afvigelser i renteberegninger under gentagne prøvekørsler op mod overgangsweekenden.
+* Vedligeholdt de nye programmer i efterbehandlingsperioden og sikrede stabil afvikling gennem første kvartalsafslutning.
+
+**Resultat:** Låneporteføljen blev samlet uden tab af historik og med kortere afviklingstid på de månedlige rentekørsler.
+**Teknologier:** z/OS, JCL, CICS, DB2
+
+### Nordisk erhvervsbank (Bank)
+**Periode:** 2020 til 2021
+**Rolle:** Udvikler
+
+**Baggrund:** Erhvervsbanken moderniserede sin likviditets- og koncernkontoplatform for store erhvervskunder med konti i flere lande.
+
+**Opgaver:**
+* Programmerede transaktionslogik i CICS til automatisk nulstilling og samling af saldi mellem tilknyttede erhvervskonti.
+* Skrev natlige afviklingskæder i JCL på z/OS, der afstemte valutabevægelser inden morgenåbning.
+* Vedligeholdt og fejlrettede tunge udtræk i DB2, som leverede grundlag til bankens daglige likviditetsrapportering.
+* Deltog i engelsksprogede test- og afklaringsmøder med forretningsrepræsentanter i de nordiske søsterselskaber.
+
+**Resultat:** Natkørslerne blev reduceret med over en time, så erhvervsrådgiverne havde opdaterede likviditetsoversigter klar fra dagens start.
+**Teknologier:** z/OS, JCL, CICS, DB2
+
+### Regional sparekasse og bankfællesskab (Bank)
+**Periode:** 2018 til 2020
+**Rolle:** Udvikler
+
+**Baggrund:** Bankfællesskabet gennemførte et toårigt oprydnings- og effektiviseringsprogram på sin kernebankplatform for at sænke driftsomkostningerne og fjerne ustabile kørsler.
+
+**Opgaver:**
+* Omskrev forældede kørselsstrømme i JCL på z/OS, så gentagne datagennemløb blev fjernet.
+* Fejlrettede og optimerede eksisterende transaktioner i CICS, som tidligere havde skabt kø og forsinkelser midt på dagen.
+* Optimerede indeksering og adgangsmønstre i DB2 på baggrund af produktionsmålinger.
+* Vedligeholdt programmer og skrev enhedstests for samtlige ændringer før levering til accepttest.
+
+**Resultat:** Antallet af natlige driftsalarmer faldt mærkbart, og afviklingsvinduet fik igen en sikker buffer før bankens åbningstid.
+**Teknologier:** z/OS, JCL, CICS, DB2
+
+### Dansk finanshus og betalingsbank (Bank)
+**Periode:** 2017 til 2018
+**Rolle:** Udvikler
+
+**Baggrund:** Finanshuset udvidede sin betalingsafvikling for kort- og kontooverførsler og havde brug for ekstra udviklingskapacitet til transaktionslaget og databasen.
+
+**Opgaver:**
+* Udviklede nye online-rutiner i CICS på z/OS til opslag i betalingsstatus og fejlårsager for kundeservice.
+* Skrev opdaterings- og oprydningsprogrammer mod DB2 for at holde historiktabellerne hurtige og overskuelige.
+* Fejlrettede fejl i transaktionshåndteringen ved samtidige opdateringer på samme konto.
+* Dokumenterede programflow og støttede testteamet med opbygning af faste testscenarier.
+
+**Resultat:** Kundeservice fik direkte indsigt i betalingsstatus uden manuelle opslag i flere systemer, og fejlraten ved samtidige opdateringer blev fjernet.
+**Teknologier:** z/OS, CICS, DB2
+
+### Mellemstor dansk lokalbank (Bank)
+**Periode:** Slutningen af 2015 til udgangen af 2016 (1 år)
+**Rolle:** Juniorudvikler
+
+**Baggrund:** Lokalbanken gennemførte en oprensning af kundestamdata og udvidede sine kontroludtræk til myndighedsrapportering.
+
+**Opgaver:**
+* Programmerede og vedligeholdt databaseforespørgsler og kontroltabeller i DB2 til identifikation af dubletter og mangelfulde kundeoplysninger.
+* Skrev dataudtræk fra DB2 til brug for månedlige afstemninger i bankens økonomiafdeling.
+* Fejlrettede mindre rapporteringsfejl og deltog i gennemgang af testresultater sammen med erfarne kolleger.
+* Udarbejdede enkel teknisk dokumentation for de nye kontrolrutiner.
+
+**Resultat:** Datakvaliteten i kunderegistret blev løftet målbart forud for bankens årsregnskab.
+**Teknologier:** DB2
+
+---
+
+## Uddannelse og metodecertificeringer
+
+* **Datamatiker**, Dansk erhvervsakademi, 2015
+* **Certificeret i agil leverance og Scrum**, 2020
+* **ITIL Foundation**, 2018
+* **Intern efteruddannelse i finansiel afregning og transaktionssikkerhed**, 2022
+
+---
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Dansk:** Modersmål
+* **Engelsk:** Flydende i skrift og tale, rutineret i nordiske og internationale bankprojekter
+* **Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse

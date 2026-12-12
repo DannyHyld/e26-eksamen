@@ -1,21 +1,79 @@
-Testkonsulent 292
-Mail: konsulent292@example.com
-Telefon: +45 00 00 02 92
+TESTKONSULENT 292
+Systemudvikler | Den offentlige sektor
+Mail: konsulent292@example.com | Telefon: +45 00 00 02 92
 Adresse: Testvej 292, 0000 Testby
+Status: Aktiv freelancekonsulent
 
-Kort om konsulenten
-Testkonsulent 292 er softwareudvikler med to års praktisk erfaring i den offentlige sektor fra 2024 til 2026. Fokus ligger på driftssikker kodning, grundig fejlretning og stabil vedligeholdelse af samfundskritiske registre og sagsbehandlingssystemer.
+PROFIL
 
-Teknisk arbejde siden 2024
-I de to år hos en offentlig myndighed har Testkonsulent 292 indgået i et fast udviklingsteam omkring borger- og ydelsessystemer:
-- Programmerede og vedligeholdt forretningslogik i COBOL gennem to år, herunder tilpasninger ved nye lovændringer.
-- Skrev og fejlrettede transaktionsprogrammer i CICS i to år, så svartider og stabilitet blev overholdt under høj daglig belastning.
-- Udviklede og tilrettede dataadgang og tabelændringer mod DB2 gennem to år i tæt samarbejde med driftsansvarlige.
-- Arbejdede over to år med kodning, fejlfinding og batchafvikling i miljøer på z/OS.
+Jeg er en grundig og driftssikker udvikler med to års intensiv og fuldtidserfaring med nyudvikling, vedligeholdelse og fejlretning i samfundskritiske offentlige systemer. Jeg trives med at arbejde tæt på koden og sætte mig ordentligt ind i komplekse forretningsregler, så lovændringer og borgerrettede beregninger fungerer præcist første gang.
 
-Arbejdsgange og uddannelse
-Professionsbachelor i softwareudvikling fra 2024 samt intern oplæring i agil leverance og Scrum. Vant til parprogrammering, kodegennemgang og tæt dialog med forretningsanalytikere.
+I hverdagen lægger Testkonsulent 292 vægt på klar og enkel kode, grundig afprøvning og åben dialog med både sagsbehandlere, testere og erfarne arkitekter. Jeg er ikke bange for at spørge ind til detaljerne, når en kravspecifikation er uklar, og jeg deler gerne min viden i teamet gennem løbende kodegennemgang og god dokumentation. Min arbejdsform er struktureret og rolig, også når der opstår kritiske fejl i driften, som skal undersøges og løses hurtigt uden at skabe følgeskader.
 
-Formelle oplysninger
-Sprog: Dansk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+TEKNISKE KOMPETENCER
+
+- COBOL (2 år): Programmering, vedligeholdelse, nyudvikling og fejlretning af batch- og onlineprogrammer
+- DB2 (2 år): Opbygning af databaseforespørgsler, tabeller, fejlretning og ydeevneoptimering i daglig udvikling
+- CICS (2 år): Udvikling og fejlretning af transaktionsprogrammer til sagsbehandling med høje krav til svartider
+- z/OS (2 år): Dagligt arbejde med udvikling, testafvikling, fejlfinding og kørsler på platformen
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+- Professionsbachelor i softwareudvikling, dansk erhvervsakademi (afsluttet 2024)
+- Scrum Developer certificering (2025)
+- ITIL Foundation kursus i it-drift og ændringshåndtering (2025)
+- Praktisk efteruddannelse i stabil programudvikling og fejlfinding i offentlige kernesystemer (2025)
+
+KUNDEPROJEKTER I DEN OFFENTLIGE SEKTOR (NYESTE ØVERST)
+
+Statslig udbetalings- og forvaltningsmyndighed (Offentlig sektor)
+Maj 2026 til december 2026 (8 måneder) | Systemudvikler
+
+Forretningsmæssig baggrund: Myndigheden skulle tilpasse sine centrale beregnings- og udbetalingsprogrammer til nye satser og regler vedtaget i finansloven samt nedbringe mængden af manuelle efterreguleringer i sagsbehandlingen.
+
+Hvad jeg udførte i hverdagen:
+- Udviklede nye beregningsmoduler i COBOL til automatisk håndtering af opdaterede tilskudssatser og modregningsregler.
+- Skrev og optimerede databaseforespørgsler mod DB2, så opslag i historiske udbetalingstabeller kørte hurtigere under månedens spidsbelastning.
+- Programmerede nye og opdaterede transaktionsprogrammer i CICS, så sagsbehandlerne straks kunne se konsekvensberegninger i skærmbillederne.
+- Vedligeholdt og testede natlige massekørsler på z/OS i tæt samarbejde med driftsafdelingen før hver planlagt lovrelease.
+- Fejlrettede fejlindberetninger fra test og produktion ved systematisk gennemgang af kørselslogge og programforløb på z/OS.
+- Deltog i daglige tavlemøder og kodegennemgange med teamets øvrige udviklere for at holde en høj og ensartet kodekvalitet.
+
+Resultater: Lovændringerne kom i drift til den fastsatte skæringsdato uden afbrydelser i udbetalingerne, og antallet af sager til manuel efterbehandling faldt mærkbart.
+Anvendte teknologier: COBOL, DB2, CICS, z/OS.
+
+Kommunalt it-fællesskab (Offentlig sektor)
+September 2025 til april 2026 (8 måneder) | Udvikler
+
+Forretningsmæssig baggrund: Fællesskabet drev fælles borger- og opkrævningssystemer for en række danske kommuner og havde behov for at afvikle teknisk gæld, rette langvarige fejl og udvide datavalideringen i opkrævningsflowet.
+
+Hvad jeg udførte i hverdagen:
+- Vedligeholdt eksisterende opkrævnings- og rykkerprogrammer i COBOL og forenklede uoverskuelige forretningsregler i koden.
+- Fejlrettede periodiske låseproblemer og langsomme opslag i DB2 ved at omskrive tunge datakald og gennemgå adgangsmønstre.
+- Udviklede udvidede valideringsrutiner i CICS, der fangede ugyldige borger- og kontooplysninger allerede ved indtastning.
+- Skrev testdataforløb og afprøvede ændringer på z/OS, så både normale forløb og sjældne særtilfælde blev dokumenteret før overlevering til brugertest.
+- Programmerede nye afstemningsprogrammer i COBOL til daglig kontrol mellem opkrævningsregistre og kommunernes bogføring.
+- Arbejdede tæt sammen med kommunale fagkonsulenter om at afklare tvivlstilfælde i sagsgangene og omsætte dem til præcis programlogik.
+
+Resultater: Antallet af fejlbehæftede opkrævningskørsler blev reduceret tydeligt, og sagsbehandlerne oplevede mere stabile svartider i CICS i travle perioder.
+Anvendte teknologier: COBOL, DB2, CICS, z/OS.
+
+Statsligt register- og borgerservicecenter (Offentlig sektor)
+Januar 2025 til august 2025 (8 måneder) | Udvikler
+
+Forretningsmæssig baggrund: Centret skulle udvide sit centrale borgerregister med nye oplysningsfelter og sikre mere pålidelig daglig datadistribution til tilknyttede offentlige myndigheder.
+
+Hvad jeg udførte i hverdagen:
+- Programmerede nye felter, indlæsningsrutiner og udtræksprogrammer i COBOL efter centrets faste kodestandarder.
+- Udviklede og tilpassede tabelopslag og opdateringsrutiner i DB2, så nye registeroplysninger blev gemt konsistent på tværs af tilknyttede tabeller.
+- Vedligeholdt og tilpassede onlinetransaktioner i CICS, så medarbejdere i borgerservice kunne søge og rette i de nye registeroplysninger.
+- Fejlrettede eksisterende batchprogrammer på z/OS, der tidligere gav unødige afbrydelser ved mangelfulde inddata fra eksterne registre.
+- Skrev grundige enheds- og regressionstests på z/OS for at sikre, at eksisterende myndighedsudtræk fortsat fungerede uændret.
+
+Resultater: Udvidelsen af borgerregistret blev sat i drift som planlagt, og stabiliteten i de daglige myndighedsudtræk blev forbedret fra første måned.
+Anvendte teknologier: COBOL, DB2, CICS, z/OS.
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+- Sprog: Dansk (flydende i skrift og tale).
+- Sikkerhedsgodkendelse: Testkonsulent 292 har gyldig sikkerhedsgodkendelse til arbejde med offentlige systemer og fortrolige data.

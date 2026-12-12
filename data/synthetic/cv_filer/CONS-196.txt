@@ -1,20 +1,111 @@
-Testkonsulent 196
-Adresse: Testvej 196, 0000 Testby
-Telefon: +45 00 00 01 96
-E-mail: konsulent196@example.com
+# CV: Testkonsulent 196
 
-FOKUSOMRÅDE
-Løsningsarkitekt med to års erfaring fra banksektoren i perioden 2024 til 2026. Testkonsulent 196 hjælper bankens forretningsområder og udviklingsteams med at tegne overskuelige applikations- og dataarkitekturer, der lever op til interne krav om stabilitet, sporbarhed og vedligeholdelse.
+**Navn:** Testkonsulent 196
+**Mail:** konsulent196@example.com
+**Telefon:** +45 00 00 01 96
+**Adresse:** Testvej 196, 0000 Testby
+**Rolle:** Løsnings- og applikationsarkitekt (banksektoren)
+**Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
 
-ARKITEKTUROPGAVER I BANKSEKTOREN
-* 2024 til 2026 (to år): Fastlagde løsningsarkitektur for analyse- og sagsunderstøttende systemer baseret på Python samt tilhørende databasestrukturer i MySQL. Udarbejdede principper for datadeling, snitfladedokumentation og levetidsstyring.
-* 2025 til 2026 (ét år): Var arkitekt for nye webtjenester i Flask og tegnede samtidig integrationsarkitektur for kernetjenester bygget på .NET. Sikrede ensartede mønstre for fejlhåndtering, logning og overdragelse til drift, uden selv at indgå som fuldtidsudvikler.
+---
 
-ARBEJDSFORM OG SAMARBEJDE
-Testkonsulent 196 arbejder tæt sammen med forretningsanalytikere, risikokoordinatorer og tekniske teamleads. Arbejdet følger arkitekturprincipper inspireret af TOGAF og understøtter agile Scrum-teams med afklarede beslutningsoplæg før opstart af nye leverancer.
+## Personlig og faglig profil
 
-UDDANNELSE, SPROG OG GODKENDELSER
-* Kandidatgrad i datalogi og økonomi
-* Introduktionskursus i TOGAF og Scrum
-* Sprog: Dansk og engelsk i skrift og tale
-* Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+Testkonsulent 196 er løsnings- og applikationsarkitekt med 2 års fokuseret erfaring fra banksektoren. Arbejdet tager afsæt i en struktureret og konkret tilgang, hvor tekniske valg altid kobles direkte til forretningskrav, sporbarhed og langsigtet vedligeholdelse. I hverdagen trives konsulenten i krydsfeltet mellem kreditafdelinger, risikofunktioner og udviklingsteams, hvor komplekse regulatoriske krav skal omsættes til overskuelige løsningsdesign.
+
+I samarbejdet er kommunikationen rolig, direkte og blottet for unødig jargon. Når tidsplaner presses op mod lovpligtige indberetninger eller releasevinduer, holder Testkonsulent 196 fast i de vigtigste arkitekturbeslutninger, dokumenterer fravalg tydeligt og sørger for, at udviklere og forretningsansvarlige har samme billede af afhængigheder og risici. En særlig styrke er evnen til at skabe enkle datamodeller og klare snitflader mellem nye tjenester og eksisterende kernebankssystemer.
+
+---
+
+## Kernekompetencer
+
+* **Arkitektur og løsningsdesign (2 år, banksektoren):** Målarkitektur, domæneopdeling, datamodellering, snitfladedesign og arkitekturdokumentation.
+* **Teknologier:** Python (2 år), MySQL (2 år), Flask (1 år), .NET (1 år).
+* **Metoder og rammeværker:** TOGAF, agil leverance og Scrum.
+
+---
+
+## Udvalgte kundeprojekter i banksektoren
+
+### Større dansk detailbank
+**Periode:** Fra juni 2026 til december 2026 (6 måneder)
+**Branche:** Bank
+**Rolle:** Løsningsarkitekt
+
+**Baggrund:** Banken ønskede at erstatte flere regnearksbaserede beregningsværktøjer i bolig- og erhvervsrådgivningen med én samlet, sporbar kreditvurderingstjeneste, der kunne håndtere hyppige regelændringer uden lange udgivelsesforløb.
+
+**Ansvar og opgaver:**
+* Designede den overordnede applikations- og datamodel for kreditvurderingstjenesten med udgangspunkt i bankens eksisterende forretningsregler.
+* Fastlagde en modulær opbygning i Python og Flask, så beregningsmoduler og valideringsregler kunne opdateres uafhængigt af hinanden.
+* Tegnede databasestrukturen i MySQL med fokus på historik, revisionsspor og hurtige opslag ved rådgivermøder.
+* Udarbejdede arkitekturbeslutningslog og grænsefladebeskrivelser til bankens interne udviklingsteams og forretningsanalytikere.
+* Faciliterede tekniske afklaringsworkshops med kreditchefer og teamleads for at sikre enighed om fejlhåndtering og datakvalitet.
+
+**Resultat og overdragelse:** Løsningsarkitekturen blev godkendt i bankens arkitekturråd uden anmærkninger og dannet som fast fundament for to udviklingsteams. Første version gik i produktion i november 2026 med fuld overdragelse til interne arkitekter.
+**Anvendte teknologier:** Python, Flask, MySQL.
+
+---
+
+### Nordisk finanskoncern
+**Periode:** Fra december 2025 til juni 2026 (6 måneder)
+**Branche:** Bank
+**Rolle:** Applikationsarkitekt
+
+**Baggrund:** Efter en organisatorisk sammenlægning af to kundeserviceenheder stod finanskoncernen med overlappende sagsbehandlingssystemer og uensartet datakvalitet på tværs af kundegrupper.
+
+**Ansvar og opgaver:**
+* Var arkitekt for en samlet målarkitektur, der samlede centrale sagsbehandlingskomponenter i .NET med eksisterende analysemotorer i Python.
+* Designede datamigrationsstrategien og det fælles dataskema i MySQL, så historiske kundesager kunne bevares uden nedetid.
+* Fastlagde klare ansvarsgrænser mellem sagsbehandling, datavalidering og dokumentarkivering på tværs af fire leveranceteams.
+* Gennemførte løbende arkitekturreviews af centrale designforslag for at forebygge teknisk gæld og tætte koblinger.
+* Udarbejdede beslutningsoplæg til styregruppen om faseopdeling, afvikling af forældede komponenter og driftsmæssige risici.
+
+**Resultat og overdragelse:** Koncernen fik en godkendt tretrinsplan for afvikling af dobbeltfunktioner samt et fælles datagrundlag for kundeservice. Arkitekturdokumentationen blev forankret i koncernens faste arkitekturteam.
+**Anvendte teknologier:** .NET, Python, MySQL.
+
+---
+
+### Regionalt pengeinstitut
+**Periode:** Fra juni 2025 til december 2025 (6 måneder)
+**Branche:** Bank
+**Rolle:** Løsningsarkitekt
+
+**Baggrund:** Pengeinstituttet havde behov for bedre sammenhæng mellem rådgivernes interne kundeplatform og de interne risikoberegninger, hvor manuelle dataudtræk skabte ventetid og fejl.
+
+**Ansvar og opgaver:**
+* Tegnede løsningen for en ny integrationsarkitektur mellem pengeinstituttets .NET-baserede rådgiverplatform og beregningskomponenter i Python.
+* Designede en normaliseret rapporterings- og driftsdatabase i MySQL med tydelig opdeling mellem rådata og godkendte nøgletal.
+* Fastlagde krav til logning, datakonsistens og fejlsikring, så afvigelser i dataoverførsler blev opdaget tidligt.
+* Rådgav produktejere og udviklere om nedbrydning af komplekse forretningskrav i mindre, testbare leverancer.
+* Dokumenterede målarkitektur, dataflow og roller til brug for både intern revision og den efterfølgende drift.
+
+**Resultat og overdragelse:** Manuel datahåndtering i rådgivningsprocessen blev reduceret mærkbart, og pengeinstituttet opnåede højere ensartethed i kundegrundlaget. Alle tegninger og principper blev overdraget til pengeinstituttets IT-afdeling.
+**Anvendte teknologier:** .NET, Python, MySQL.
+
+---
+
+### Dansk erhvervsbank
+**Periode:** Fra december 2024 til juni 2025 (6 måneder)
+**Branche:** Bank
+**Rolle:** Løsningsarkitekt
+
+**Baggrund:** Erhvervsbanken skulle etablere en ny intern platform til løbende overvågning af låneporteføljer og brancheeksponering, så ledelse og risikoudvalg kunne følge udviklingen ugentligt frem for kvartalsvist.
+
+**Ansvar og opgaver:**
+* Var arkitekt for den samlede løsning bestående af en dataplatform i MySQL samt letvægtsservicekomponenter i Python og Flask.
+* Designede datamodellen og lagdelingen for porteføljedata, så beregninger kunne genskabes bagudrettet ved kontrolbesøg.
+* Fastlagde tekniske retningslinjer for versionsstyring af dataskemaer, adgangskontrol i applikationslaget og dokumentation af forretningslogik.
+* Sparrede tæt med bankens risikoanalytikere om afgrænsning af nøgletal og prioritering af første leverance.
+* Udarbejdede arkitekturoverblik og driftsbeskrivelse til overdragelse ved projektets afslutning.
+
+**Resultat og overdragelse:** Banken fik sat første version af overvågningsplatformen i drift til tiden, hvilket gav risikoudvalget et langt hurtigere beslutningsgrundlag.
+**Anvendte teknologier:** Python, Flask, MySQL.
+
+---
+
+## Uddannelse, certificeringer og sprog
+
+* **Uddannelse:** Cand.scient. i datalogi, Dansk universitet, afsluttet 2024.
+* **Certificeringer og kurser:** TOGAF Foundation (2025), Scrum og agil leverance (2024).
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale).
+* **Sikkerhedsgodkendelse:** Ikke sikkerhedsgodkendt.

@@ -1,28 +1,163 @@
-Testkonsulent 249
-Mail: konsulent249@example.com
-Telefon: +45 00 00 02 49
-Adresse: Testvej 249, 0000 Testby
+TESTKONSULENT 249
+Selvstændig IT- og løsningsarkitekt i medicinalbranchen
+Mail: konsulent249@example.com | Telefon: +45 00 00 02 49 | Adresse: Testvej 249, 0000 Testby
 
-Overblik
-Testkonsulent 249 er enterprise- og løsningsarkitekt med femten års erfaring i pharmabranchen fra 2011 til 2026. Konsulenten har specialiseret sig i at designe skalerbare og revisionsklare platforme i stærkt regulerede medicinalvirksomheder, hvor dokumentationskrav, sporbarhed og driftsstabilitet vejer tungt.
+OM MIG OG MIN MÅDE AT ARBEJDE PÅ
 
-Teknisk profil
-* AWS: 14 års erfaring (2012 til 2026)
-* Kubernetes: 13 års erfaring (2013 til 2026)
-* Azure: 13 års erfaring (2013 til 2026)
-* Terraform: 11 års erfaring (2015 til 2026)
+Jeg har arbejdet som IT-arkitekt og løsningsarkitekt i medicinal- og lægemiddelindustrien i 15 år, fra efteråret 2011 til december 2026. Jeg har bevidst fravalgt den klassiske nøgleordsliste øverst i dette CV. Min erfaring siger mig, at navnet på en platform betyder meget lidt, hvis man ikke kan se den sammenhæng, de regulatoriske krav og de arkitekturvalg, den blev brugt i. Alt, hvad jeg arbejder med teknisk, står derfor direkte i de enkelte projekter herunder.
 
-Opgavehistorik (nyeste øverst)
+I hverdagen fungerer Testkonsulent 249 som det samlende bindeled mellem forretningsledelse, kvalitetssikring, driftsorganisationer og udviklingsteams. I regulerede miljøer, hvor dokumentationskrav, sporbarhed og driftsstabilitet vejer tungt, handler god arkitektur om at skære kompleksitet fra og gøre beslutninger gennemskuelige. Jeg foretrækker at tegne løsningerne i tæt dialog med de mennesker, der senere skal bygge, validere og drifte dem. Når jeg træder ind i et projekt, bruger jeg den første tid på at lytte, afklare afhængigheder og skabe et fælles sprog mellem forretning og teknik, så beslutninger ikke strander mellem afdelingerne.
 
-Ledende løsningsarkitekt, International pharmavirksomhed (2018 til 2026)
-Var arkitekt for koncernens globale driftsplatform på tværs af AWS og Azure. Testkonsulent 249 fastlagde referencearkitekturer for orkestrering i Kubernetes og designede standardiserede skabeloner og styringsprincipper baseret på Terraform. Arbejdet skete i tæt samarbejde med kvalitetssikring, produktionsområder og globale udviklingsteams inden for rammerne af SAFe.
+Jeg trives bedst i længerevarende forløb, hvor der både skal lægges en holdbar retning på tværs af koncernen og tages stilling til konkrete mønstre for netværk, adgangskontrol, isolering af miljøer og gentagelig opsætning. Kolleger og styregrupper beskriver mig som rolig, direkte og grundig. Jeg siger fra i god tid, hvis en løsning ikke holder til revision eller skalerer dårligt, og jeg har altid et realistisk alternativ med til bordet.
 
-Systemarkitekt, Medicinalproducent i pharmasektoren (2011 til 2018)
-Tegnede løsningen for nye forsknings- og produktionsnære platforme. Fra 2012 designede konsulenten koncernens første strukturerede miljøer i AWS, og fra 2013 fastlagde konsulenten arkitekturen for parallel brug af Azure samt klyngeopsætninger i Kubernetes. Fra 2015 blev infrastrukturdesignet systematiseret gennem arkitekturprincipper i Terraform.
+UDVALGTE OPGAVER OG ANSÆTTELSER
 
-Kurser og rammeværk
-Certificeret i TOGAF og ITIL samt trænet i SAFe og agil leverance.
+Januar 2025 til december 2026 (2 år)
+International medicinalvirksomhed (pharma)
+Rolle: Lead cloud- og løsningsarkitekt
 
-Formelle forhold
-Sprog: Dansk og engelsk på forhandlingsniveau i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Baggrund: Virksomheden stod over for at samle sin globale forsknings- og produktionsplatform på tværs af flere regioner, samtidig med at skærpede kvalitets- og revisionskrav krævede ensartet adskillelse mellem udviklings-, validerings- og produktionsmiljøer.
+
+Hvad jeg udførte:
+- Var arkitekt for en ny fælles målarkitektur, der samlede både globale forskningsapplikationer og lokale produktionsnære systemer på AWS og Azure.
+- Designede en standardiseret opbygning af containerplatforme på Kubernetes med faste zoner til validerede og ikke-validerede arbejdsbelastninger.
+- Fastlagde retningslinjer og modulstruktur for infrastruktur som kode i Terraform, så nye miljøer kunne oprettes sporbart og med fast godkendelsesgang.
+- Tegnede løsningen for tværgående netværkstopologi, kryptering, logopsamling og nødberedskab på tværs af de to skyplatforme.
+- Afholdt ugentlige arkitekturgennemgange med kvalitetssikring, sikkerhedsgruppen og fem leveranceteams på både dansk og engelsk.
+- Udarbejdede beslutningsnotater og arkitekturdokumentation til styregruppen samt til eksterne myndighedsinspektioner.
+
+Resultat: Koncernen reducerede gennemløbstiden for klargøring af validerede miljøer fra seks uger til under tre dage og bestod to uafhængige kvalitetsrevisioner uden afvigelser på infrastrukturarkitekturen.
+Anvendte teknologier: AWS, Azure, Kubernetes, Terraform.
+
+Marts 2023 til december 2024 (1 år og 10 måneder)
+Dansk biotek- og lægemiddelproducent (pharma)
+Rolle: Enterprise- og infrastrukturarkitekt
+
+Baggrund: Efter en periode med hurtig vækst havde selskabet fået en fragmenteret IT-platform med manuelle opsætninger og uens sikkerhedsniveau mellem kliniske systemer og forretningsapplikationer.
+
+Hvad jeg udførte:
+- Designede en samlet cloud-platform i Azure med klar opdeling af konti, netværkszoner og adgangsroller til henholdsvis kliniske data og administrativ drift.
+- Var arkitekt for overgangen fra klassiske virtuelle servere til en samlet klyngearkitektur i Kubernetes for selskabets interne data- og analysesystemer.
+- Fastlagde principper for ensartet provisionering og konfigurationsstyring i Terraform, så manuelle ændringer i produktionsmiljøet blev udfaset.
+- Tegnede løsningen for backup, genetablering og ændringskontrol i tæt samarbejde med den interne kvalitetsafdeling.
+- Støttede indkøbs- og driftsafdelingen i vurdering af nye løsningsforslag fra eksterne leverandører mod de vedtagne arkitekturprincipper.
+
+Resultat: Driftsomkostningerne på udvalgte forskningsmiljøer faldt med knap en fjerdedel, og antallet af fejl ved nye miljøopsætninger faldt markant.
+Anvendte teknologier: Azure, Kubernetes, Terraform.
+
+Januar 2021 til februar 2023 (2 år og 2 måneder)
+Nordisk medicinalkoncern (pharma)
+Rolle: Platformarkitekt
+
+Baggrund: Koncernen ønskede at etablere en fælles digital produktplatform til håndtering af produktionsdata, batchdokumentation og kvalitetsopfølgning på tværs af tre fabrikker i Norden.
+
+Hvad jeg udførte:
+- Var arkitekt for den overordnede platform på AWS, herunder kontoopdeling, netværksforbindelser til produktionsstederne og sikker datatransport.
+- Designede en skalerbar opstilling på Kubernetes, så de enkelte applikationsteams kunne køre isolerede tjenester uden at forstyrre hinandens driftsvinduer.
+- Fastlagde standardmoduler og navngivningskonventioner i Terraform, som samtlige teams brugte ved opsætning af nye ressourcer.
+- Tegnede løsningen for overvågning, hændelseshåndtering og sporbar logning, så kravene til god fremstillingspraksis blev dokumenteret løbende.
+- Ledte faglige workshops med fabrikschefer, kvalitetsansvarlige og tekniske projektledere for at afklare driftskrav og afhængigheder.
+
+Resultat: Alle tre produktionssteder blev løftet over på den fælles platform inden for den aftalte tidsramme, og den nye platform dannede skabelon for koncernens øvrige fabrikker.
+Anvendte teknologier: AWS, Kubernetes, Terraform.
+
+Maj 2019 til december 2020 (1 år og 8 måneder)
+Europæisk life science-virksomhed med dansk produktion (pharma)
+Rolle: Cloud-løsningsarkitekt
+
+Baggrund: Efter opkøb af to mindre lægemiddelproducenter skulle selskabet samle infrastruktur og applikationsdrift fra tre forskellige IT-landskaber til én fælles ramme.
+
+Hvad jeg udførte:
+- Kortlagde eksisterende systemer og afhængigheder på tværs af de tre selskaber og fastlagde en trinvis sammenlægningsplan.
+- Designede en dobbelt skyarkitektur på AWS og Azure, hvor udvalgte globale tjenester kørte i Azure, mens produktions- og forskningsplatforme blev placeret i AWS.
+- Tegnede løsningen for fælles infrastrukturstyring i Terraform, så både det danske og det europæiske driftsteam arbejdede ud fra de samme skabeloner.
+- Fastlagde krav til adgangsstyring, netværksafskærmning og valideringsdokumentation i samarbejde med koncernens sikkerhedsansvarlige.
+- Bistod forretningen med tekniske konsekvensvurderinger ved udfasning af ældre lokale serverrum.
+
+Resultat: To ældre lokale serverrum blev lukket planmæssigt ned uden driftsstop i produktionen, og koncernen fik et ensartet overblik over drift og udgifter.
+Anvendte teknologier: AWS, Azure, Terraform.
+
+Februar 2017 til april 2019 (2 år og 3 måneder)
+Mellemstor dansk medicinalvirksomhed (pharma)
+Rolle: Løsningsarkitekt
+
+Baggrund: Virksomheden skulle modernisere sine digitale løsninger til håndtering af kliniske forsøgsdata og samarbejde med eksterne forskningscentre.
+
+Hvad jeg udførte:
+- Var arkitekt for flytningen af centrale forsknings- og rapporteringsløsninger fra lokale servere til AWS og Azure.
+- Designede containerbaseret afvikling i Kubernetes, så beregningsintensive analyser kunne skalere op ved afslutning af forsøgsfaser og ned igen efterfølgende.
+- Fastlagde strukturen for automatiseret miljøopsætning i Terraform, hvilket sikrede identiske test-, validerings- og produktionsmiljøer.
+- Tegnede løsningen for sikker dataudveksling med eksterne samarbejdspartnere under hensyntagen til gældende krav om databeskyttelse og sporbarhed.
+- Sparrede løbende med produktansvarlige og kvalitetssikring om håndtering af ændringsanmodninger og risikovurderinger.
+
+Resultat: Selskabet forkortede klargøringstiden for nye kliniske studiemiljøer væsentligt og opnåede fuld ensartethed mellem test og produktion.
+Anvendte teknologier: AWS, Kubernetes, Azure, Terraform.
+
+August 2015 til januar 2017 (1 år og 6 måneder)
+Global forskningsbaseret lægemiddelvirksomhed (pharma)
+Rolle: Infrastruktur- og cloudarkitekt
+
+Baggrund: Forskningsdivisionen havde behov for en mere fleksibel infrastruktur til nye digitale værktøjer i præklinisk og klinisk udvikling, hvor tidligere leveringstider bremsede projekterne.
+
+Hvad jeg udførte:
+- Designede de første standardiserede landingszoner i AWS og Azure til forskningsafdelingens nye applikationer.
+- Var arkitekt for en tidlig udrulning af Kubernetes som fælles afviklingsplatform for interne forskningsværktøjer.
+- Fastlagde første generation af virksomhedens kodebaserede infrastrukturbeskrivelser i Terraform som erstatning for manuelle installationsvejledninger.
+- Tegnede løsningen for adskillelse mellem åbne udviklingsmiljøer og lukkede validerede miljøer.
+- Gennemførte tekniske gennemgange med eksterne leverandører for at sikre efterlevelse af virksomhedens arkitekturkrav.
+
+Resultat: Forskningsafdelingen fik et dokumenteret fundament for fremtidige cloud-projekter og halverede ventetiden på nye testmiljøer.
+Anvendte teknologier: AWS, Azure, Kubernetes, Terraform.
+
+September 2013 til juli 2015 (1 år og 11 måneder)
+Nordisk medicinal- og diagnostikvirksomhed (pharma)
+Rolle: IT-arkitekt
+
+Baggrund: Virksomheden ønskede at reducere afhængigheden af fysiske serverhaller og samtidig afprøve nye måder at pakke og afvikle forretningsapplikationer på.
+
+Hvad jeg udførte:
+- Var arkitekt for overgangen af udvalgte ikke-kritiske og senere forretningskritiske applikationer til AWS og Azure.
+- Designede de første strukturerede klyngemiljøer i Kubernetes til afvikling af modulære interne tjenester og datapipelines.
+- Fastlagde arkitekturprincipper for dataklassificering, netværksadgang og sikkerhedsgodkendelse af nye løsninger i skyen.
+- Tegnede løsningen for integration mellem lokale produktionssystemer og nye skybaserede rapporteringsløsninger.
+- Udarbejdede løsningsforslag og beslutningsoplæg til IT-ledelsen om økonomi, driftsmodel og kompetenceopbygning.
+
+Resultat: Virksomheden gennemførte sine første produktionsudrulninger i skyen uden afbrydelser i den daglige forsyningskæde.
+Anvendte teknologier: AWS, Azure, Kubernetes.
+
+Oktober 2011 til august 2013 (1 år og 11 måneder)
+Dansk producent af speciallægemidler (pharma)
+Rolle: IT-arkitekt (fastansat)
+
+Baggrund: Som nyudnævnt IT-arkitekt i en voksende medicinalvirksomhed fik Testkonsulent 249 ansvaret for at udarbejde en langsigtet plan for modernisering af selskabets infrastruktur og applikationslandskab.
+
+Hvad jeg udførte:
+- Kortlagde det eksisterende applikationslandskab og tegnede målbilledet for fremtidig skalerbarhed og driftsstabilitet.
+- Designede fra foråret 2012 virksomhedens første skymiljøer på AWS til dokumentations-, test- og udvalgte forretningssystemer.
+- Fastlagde retningslinjer for ændringshåndtering, miljøopdeling og leverandørstyring i samarbejde med kvalitetsafdelingen.
+- Var arkitekt for sammenhængende løsningsbeskrivelser forud for indkøb af nye systemer til kvalitetsstyring og lagerstyring.
+- Koordinerede arkitekturbeslutninger mellem interne systemejere og eksterne konsulenthuse.
+
+Resultat: Virksomheden fik et sammenhængende arkitekturfundament og tog skridtet ind i skybaseret drift på AWS i et kontrolleret og dokumenteret spor.
+Anvendte teknologier: AWS (fra 2012).
+
+BAGGRUND, METODECERTIFICERINGER OG PRAKTISKE OPLYSNINGER
+
+Uddannelse:
+- Cand.scient. i datalogi, dansk universitet (afsluttet 2011)
+
+Metodecertificeringer og kurser:
+- TOGAF certificeret enterprise-arkitekt
+- SAFe for Architects
+- ITIL Foundation
+- Løbende kurser i validering af IT-systemer i medicinalindustrien (GxP og GMP)
+
+Sprog:
+- Dansk: Modersmål, flydende i skrift og tale
+- Engelsk: Flydende på forhandlings- og dokumentationsniveau, dagligt arbejdssprog i internationale medicinalkoncerner
+
+Sikkerhedsgodkendelse:
+- Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
+
+Samlet rolle- og brancheerfaring:
+- 15 års sammenhængende erfaring som IT- og løsningsarkitekt i medicinal- og lægemiddelbranchen (pharma).

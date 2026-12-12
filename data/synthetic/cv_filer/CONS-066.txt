@@ -1,21 +1,85 @@
-Testkonsulent 066
-Mail: konsulent066@example.com | Telefon: +45 00 00 00 66 | Adresse: Testvej 66, 0000 Testby
+CV: Testkonsulent 066
 
-KORT OM MIG
-Data- og løsningsarkitekt med to års målrettet erfaring fra banksektoren i perioden 2024 til 2026. Testkonsulent 066 trives i krydsfeltet mellem forretningens rapporteringsbehov og holdbare tekniske designs, hvor gennemsigtighed, datakvalitet og klar ansvarsfordeling er i centrum.
+Kontaktoplysninger
+Navn: Testkonsulent 066
+Mail: konsulent066@example.com
+Telefon: +45 00 00 00 66
+Adresse: Testvej 66, 0000 Testby
+Sprog: Dansk og engelsk i skrift og tale
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-ARKITEKTUROPGAVER I BANKSEKTOREN (2024 TIL 2026)
-Hos et større pengeinstitut har rollen gennem to år omfattet arkitekturarbejde på tværs af data- og analyseområdet:
-* Designede datamodeller og semantiske lag til ledelsesrapportering i Power BI (to års erfaring).
-* Fastlagde databasestrukturer, adgangsmønstre og forespørgselsstandarder baseret på SQL (to års erfaring).
-* Tegnede lagdelte transformationsarkitekturer og navngivningskonventioner i dbt (to års erfaring).
-* Var arkitekt for modulære analyse- og beregningsflows bygget omkring Python (to års erfaring).
+Personlig og faglig profil
+Testkonsulent 066 arbejder som selvstændig it- og dataarkitekt med fokus på banksektoren, hvor krav til sporbarhed, regnskabsnøjagtighed og myndighedsrapportering stiller høje krav til sammenhængende arkitektur. Over de seneste to år har han hjulpet danske og nordiske pengeinstitutter med at tegne klare datastrømme fra kildesystemer til ledelses- og risikorapportering.
 
-Arbejdet har indebåret tætte workshops med risikostyring, økonomi og it-drift for at sikre, at arkitekturbeslutninger kunne omsættes direkte af udviklingsteams i faste Scrum-forløb.
+I det daglige samarbejde fungerer Testkonsulent 066 som bindeled mellem forretningsfolk i økonomi, kredit og risiko og de tekniske leveranceteams. Han er kendt for at stille præcise spørgsmål tidligt i forløbet, så uklare definitioner af nøgletal bliver afklaret på tegnebrættet i stedet for under test. Når tidsplaner er stramme op mod kvartalsluk eller tilsynsfrister, holder han hovedet koldt, skærer komplekse arkitekturvalg ned til overskuelige beslutningsoplæg og dokumenterer afhængigheder, så både styregruppe og udviklere ved, hvad næste skridt er.
 
-UDDANNELSE OG METODER
-Videregående it-uddannelse suppleret med kurser i TOGAF, agil leverance og datagovernance i finansielle virksomheder.
+Kernekompetencer
+Roller: Løsningsarkitekt og dataarkitekt i banksektoren (2 år, december 2024 til december 2026)
+Teknologier: Power BI (2 år), SQL (2 år), dbt (2 år), Python (2 år)
+Brancher: Bank og finansiel rapportering
+Arbejdsform: Målarkitektur, datamodellering, designprincipper, beslutningsoplæg og arkitekturgennemgang
 
-ØVRIGE OPLYSNINGER
-Sprog: Flydende på dansk og engelsk.
+Projekt- og ansættelseshistorik
+
+Større dansk detailbank
+Periode: Marts 2026 til december 2026
+Rolle: Data- og løsningsarkitekt
+Branche: Bank
+
+Baggrund: Bankens kredit- og risikoområde manglede et samlet overblik over udlånsporteføljen på tværs af privat- og erhvervskunder. Rapporteringen hvilede på flere adskilte udtræk med afvigende beregningsregler, hvilket skabte manuelt efterarbejde ved hvert månedsskifte.
+
+Opgaver og ansvar:
+- Designede målarkitekturen for det nye rapporteringsgrundlag fra rå kildedata til præsentationslag.
+- Fastlagde standarder for lagdeling, navngivning og modulopdeling af transformationer i dbt.
+- Tegnede de centrale relationelle og analytiske datamodeller i SQL i tæt dialog med kreditafdelingen.
+- Definerede arkitekturen for automatiserede datakvalitets- og afstemningskontroller bygget med Python.
+- Var arkitekt for opbygningen af en fælles semantisk model og rapportstruktur i Power BI, så samme nøgletal kunne genbruges på tværs af direktion og afdelingsledelse.
+- Afholdt ugentlige arkitekturgennemgange med leveranceteamet og sikrede overholdelse af bankens dokumentationskrav.
+
+Resultat: Banken fik en ensartet kreditrapportering med tydelig sporbarhed fra ledelsesoversigt tilbage til kildeposteringerne. Ved overdragelsen i december 2026 overtog bankens interne arkitekter en gennemarbejdet dokumentationspakke og faste skabeloner til nye rapportområder.
+Teknologier: Power BI, SQL, dbt, Python.
+
+Nordisk erhvervsbank
+Periode: Juli 2025 til februar 2026
+Rolle: Løsningsarkitekt på data- og rapporteringsplatform
+Branche: Bank
+
+Baggrund: Efter sammenlægning af to forretningsenheder havde erhvervsbanken behov for at ensrette ledelsesinformation for udlån, indlån og gebyrindtægter på tværs af danske og engelsktalende enheder.
+
+Opgaver og ansvar:
+- Var arkitekt for en fælles datamodel i SQL, der samlede kundeforhold og aftalestrukturer fra de to enheder.
+- Designede transformationskæden i dbt med tydelig adskillelse mellem forretningslogik og kildeudtræk.
+- Fastlagde designmønstre for indlæsning og forbehandling af eksterne markedsdata i Python.
+- Tegnede løsningen for rollebaseret adgang og rapportopdeling i Power BI til både danske og internationale ledelsesgrupper.
+- Udarbejdede løsningsbeskrivelser og afklaringsnotater på både dansk og engelsk til programledelsen.
+
+Resultat: Ledelsen fik et fælles månedligt rapporteringsgrundlag uden manuelle sammenkoblinger. Løsningen dannede grundlag for bankens videre udrulning til øvrige forretningsområder.
+Teknologier: Power BI, SQL, dbt, Python.
+
+Regional dansk sparekasse
+Periode: December 2024 til juni 2025
+Rolle: Dataarkitekt
+Branche: Bank
+
+Baggrund: Sparekassen ønskede at udskifte ældre, personafhængige udtræk til rådgivere med et moderne og gennemsigtigt grundlag for kundelønsomhed og porteføljeopfølgning.
+
+Opgaver og ansvar:
+- Kortlagde eksisterende datakilder og designede en ny, enkel målarkitektur til kundelønsomhed.
+- Fastlagde modelleringsprincipper i SQL og strukturerede genbrugelige beregningslag i dbt.
+- Tegnede samspillet mellem beregningsmoduler i Python og de underliggende rapporteringstabeller.
+- Designede det overordnede rapportlandskab i Power BI med fokus på enkel navigation for filialchefer og kundemedarbejdere.
+- Støttede forretningen i at formulere faste ejerskabsroller for nøgletal og ændringsønsker.
+
+Resultat: Sparekassen reducerede produktionstiden på månedlige ledelses- og filialoversigter markant og fik et dokumenteret fundament, som internt personale selv kunne videreudvikle efter projektets afslutning.
+Teknologier: Power BI, SQL, dbt, Python.
+
+Uddannelse, kurser og certificeringer
+- Cand.merc.(it.), dansk handelshøjskole (2024)
+- BSc i erhvervsøkonomi og informationsteknologi (2022)
+- TOGAF Foundation (2025)
+- Scrum Master certificering og kursus i agil leverance (2024)
+- Kurser i datamodellering, forretningsarkitektur og finansiel rapportering
+
+Øvrige oplysninger
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
 Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

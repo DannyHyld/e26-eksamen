@@ -1,21 +1,116 @@
-Testkonsulent 096
-E-mail: konsulent096@example.com
-Tlf.: +45 00 00 00 96
+TESTKONSULENT 096
+Senior dataingeniør med speciale i energisektoren
+
+Kontaktoplysninger
+Navn: Testkonsulent 096
+Mail: konsulent096@example.com
+Telefon: +45 00 00 00 96
 Adresse: Testvej 96, 0000 Testby
+Status: Aktiv freelancekonsulent
 
-KOMPETENCEOVERSIGT
-Dataingeniør med ti års praktisk erfaring i energibranchen (2016 til 2026).
-* Spark: ni års udvikling og optimering (2017 til 2026)
-* Python: syv års programmering og fejlretning (2019 til 2026)
-* Power BI: seks års udvikling af datamodeller og rapporter (2020 til 2026)
-* dbt: seks års kodning af datatransformationer og tests (2020 til 2026)
+PERSONLIG OG FAGLIG PROFIL
+Jeg har ti års samlet erfaring som dataingeniør i energisektoren og har gennem hele karrieren arbejdet tæt på forretningskritiske måle-, produktions- og afregningsdata. Min styrke ligger i at skrive gennemtestet, stabil kode, som kan driftes af kundens egne folk, længe efter jeg har afsluttet opgaven. Når jeg træder ind i et nyt forløb, starter jeg altid med at forstå de fysiske og kommercielle sammenhænge bag tallene, så tekniske valg understøtter de beslutninger, som analytikere, elhandlere og driftsfolk træffer hver dag.
 
-PROJEKTNOTER FRA ENERGISEKTOREN
-2021 til 2026: Dataplatformsudvikler hos energiselskab. Testkonsulent 096 skrev datapipelines til store mængder produktions- og forbrugsdata i Spark og Python, udviklede modulære transformationslag i dbt og byggede drifts- og ledelsesrapporter i Power BI. Opgaverne indebar løbende fejlretning, automatiseret test af datakvalitet og tæt samarbejde med analytikere i Scrum.
+I samarbejdet er jeg rolig, struktureret og direkte i min kommunikation. Jeg trives både i tværfaglige leveranceteams og i situationer, hvor jeg skal oversætte komplekse dataproblemer til klare valgmuligheder for forretningsejere og projektledere. Når tidsplaner er stramme, eller når en produktionskørsel svigter tæt på en afregningsfrist, holder Testkonsulent 096 hovedet koldt, isolerer rodårsagen systematisk og melder ærligt tilbage om omfang og tidsforbrug. Jeg prioriterer grundig dokumentation, automatiske datakvalitetstjek og pragmatisk oprydning i teknisk gæld, så nye datakilder kan tages ind uden at gøre eksisterende pipelines skrøbelige.
 
-2016 til 2021: Dataingeniør på energihandels- og prognoseplatform. Indledte med at udvikle og vedligeholde dataindtag i energibranchen, skalerede fra 2017 beregningsjobs i Spark, programmerede fra 2019 dataverifikationsscripts i Python og byggede fra 2020 de første rapporteringsløsninger i Power BI koblet på dbt. Testkonsulent 096 bidrog desuden med dokumentation og overdragelse til drift efter ITIL.
+TEKNISK OG FAGLIGT OVERBLIK
+- Rolle: Dataingeniør (10 år i energisektoren, fra efteråret 2016 til december 2026)
+- Spark: 9 års praktisk udviklingserfaring med distribueret databehandling, optimering af store kørsler og fejlretning
+- Python: 7 års praktisk udviklingserfaring med dataindlæsning, automatisering, test og vedligeholdelse
+- dbt: 6 års praktisk udviklingserfaring med lagdelt datamodellering, transformationslogik og datakvalitetstest
+- Power BI: 6 års praktisk udviklingserfaring med semantiske modeller, beregningslogik og ledelsesrapportering
+- Brancheerfaring: Udelukkende energisektoren, herunder elhandel, elnet, vindenergi, fjernvarme og forsyning
 
-UDDANNELSE, SPROG OG GODKENDELSE
-Civilingeniør i matematisk modellering. Kurser i agil leverance.
-Sprog: Dansk og engelsk flydende.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+PROJEKT- OG ANSÆTTELSESHISTORIK
+
+Senior dataingeniør, Nordisk elhandels- og balanceringsselskab (Energisektoren)
+Periode: Marts 2025 til december 2026
+Forretningsmæssig baggrund: Selskabet oplevede kraftig vækst i antallet af kortsigtede markedspositioner og havde brug for hurtigere og mere pålidelige datagrundlag til både risikostyring og daglig afregning på tværs af nordiske prisområder.
+Arbejdsopgaver:
+- Udviklede og vedligeholdt skalerbare datapipelines i Spark til bearbejdning af højopløselige tidsserier fra målepunkter og markedsfeeds.
+- Skrev og testede indlæsningsmoduler i Python til validering af eksterne prisfiler og automatisk håndtering af forsinkede leverancer.
+- Programmerede modulære datamodeller og testregler i dbt, så afregningsteams fik entydige definitioner af nettopositioner og ubalancer.
+- Udviklede og fejlrettede datamodeller og nøgletalsvisninger i Power BI i tæt dialog med virksomhedens handelsanalytikere.
+- Fejlrettede periodiske flaskehalse i eksisterende natkørsler og nedbragte gennemløbstiden, så morgenrapporterne lå klar før markedsåbning.
+- Gennemførte kodegennemgange sammen med fastansatte udviklere og udarbejdede driftsvejledninger til overdragelse.
+Resultater og overdragelse: Kørslerne blev stabiliseret med markant færre manuelle genkørsler, og forretningen fik et samlet datagrundlag på tværs af markeds- og måledata. Løsningen blev overdraget løbende gennem parprogrammering og skriftlig dokumentation.
+Anvendte teknologier: Python, Spark, dbt, Power BI.
+
+Dataingeniør, Regionalt elnetselskab (Energisektoren)
+Periode: August 2023 til februar 2025
+Forretningsmæssig baggrund: Netvirksomheden stod over for stigende belastning i distributionsnettet som følge af flere varmepumper og ladebokse og ønskede bedre overblik over spidsbelastninger og nettab ned på transformerstationsniveau.
+Arbejdsopgaver:
+- Programmerede datapipelines i Spark, som samlede fjernaflæste måledata fra hundredtusindvis af husstande med stamdata om kabler og stationer.
+- Udviklede hjælpescripts i Python til detektering af manglende eller åbenlyst fejlagtige måleraflæsninger før videre bearbejdning.
+- Skrev transformationslag og afstemningstest i dbt, så både drift og økonomi arbejdede ud fra ensartede opgørelser af leveret energi.
+- Udviklede og vedligeholdt rapporter og interaktive dashboards i Power BI til netplanlæggere og ledelse.
+- Fejlrettede historiske datainkonsistenser i ældre belastningsserier og dokumenterede beregningsregler for korrektioner.
+Resultater og overdragelse: Netplanlæggerne fik et opdateret beslutningsgrundlag, der forkortede analysetiden ved nye tilslutningsanmodninger. Ved afslutningen blev hele kodebasen overdraget til det interne datateam uden udestående fejl.
+Anvendte teknologier: Python, Spark, dbt, Power BI.
+
+Dataingeniør, Dansk vindenergiproducent (Energisektoren)
+Periode: Januar 2022 til juli 2023
+Forretningsmæssig baggrund: Virksomheden drev en voksende portefølje af land- og havvindmøller og ønskede at samle driftsdata fra forskellige mølletyper i én fælles analyseplatform til vurdering af rådighed og vedligeholdelsesbehov.
+Arbejdsopgaver:
+- Udviklede og optimerede behandlingsjobs i Spark til sammenstilling af ti-minutters driftsmålinger, alarmhændelser og vejrdata.
+- Skrev indlæsnings- og rensningskode i Python for at ensarte enheder, tidszoner og statuskoder på tværs af leverandørformater.
+- Programmerede datamodeller i dbt til beregning af produktionstab, nedetidskategorier og forventet ydelse per mølle.
+- Vedligeholdt og videreudviklede driftsrapporter i Power BI til tekniske asset managers.
+- Fejlrettede dataskævheder omkring sommertidsskift og manglende sensordata, som tidligere havde givet misvisende månedstal.
+Resultater og overdragelse: Driftsorganisationen fik ensartede nøgletal på tværs af hele mølleflåden, hvilket gjorde sammenligning af serviceleverandører enkel. Testkonsulent 096 trænede to nye kolleger i kodestandarder og vedligeholdelse inden afslutning.
+Anvendte teknologier: Python, Spark, dbt, Power BI.
+
+Dataingeniør, Landsdækkende fjernvarme- og forsyningskoncern (Energisektoren)
+Periode: September 2020 til december 2021
+Forretningsmæssig baggrund: Efter sammenlægning af flere lokale varmeværker havde koncernen brug for at samle forbrugsdata, produktionsomkostninger og kundesegmenter i en fælles rapporteringsløsning.
+Arbejdsopgaver:
+- Skrev nye datapipelines i Spark til samling af måledata fra de fusionerede forsyningsområder.
+- Udviklede datakvalitetstjek og filoverførselsrutiner i Python, som gav tidlig varsling ved ufuldstændige udtræk fra kildesystemerne.
+- Opbyggede og programmerede de første strukturerede transformationslag i dbt med tydelig opdeling mellem rådata, mellemregninger og rapporteringstabeller.
+- Udviklede og vedligeholdt ledelses- og afregningsrapporter i Power BI til økonomifunktionen og kundeservice.
+- Fejlrettede afvigelser mellem faktureret varme og registreret produktion i samarbejde med controllere.
+Resultater og overdragelse: Koncernen gik fra manuelle månedsopgørelser til automatiske daglige opdateringer med fuld sporbarhed. Løsningen blev afleveret med driftsmanual og testplan.
+Anvendte teknologier: Python, Spark, dbt, Power BI.
+
+Dataingeniør, Internationalt selskab inden for vedvarende energi og kraftvarme (Energisektoren)
+Periode: Maj 2019 til august 2020
+Forretningsmæssig baggrund: Selskabet skulle modernisere sit analysefundament for brændselsforbrug, elproduktion og varmeleverancer for at kunne rapportere mere præcist til både ledelse og myndigheder.
+Arbejdsopgaver:
+- Skrev og vedligeholdt indlæsningsprogrammer i Python til indsamling af daglige produktions- og vedligeholdelsesfiler fra værkerne.
+- Udviklede og optimerede batchkørsler i Spark, der samlede og aggregerede store mængder anlægsdata.
+- Programmerede automatiserede afstemningstjek i Python, der sammenlignede indlæste summer med kontrolfiler fra driften.
+- Fejlrettede hukommelsesproblemer og ustabile kørsler i eksisterende datapipelines, så driftsafbrydelser blev reduceret betydeligt.
+- Dokumenterede dataflows og bidrog til fælles retningslinjer for kodestil og test i udviklingsteamet.
+Resultater og overdragelse: Rapporteringsgrundlaget blev både hurtigere og mere pålideligt, og den manuelle fejlretning ved månedsafslutning blev skåret kraftigt ned.
+Anvendte teknologier: Python, Spark.
+
+Dataingeniør, Kommunalt ejet energiforsyningsselskab (Energisektoren)
+Periode: November 2017 til april 2019
+Forretningsmæssig baggrund: Selskabet udrullede nye fjernaflæste målere til samtlige kunder og havde behov for en robust databehandlingsløsning til de stærkt voksende datamængder.
+Arbejdsopgaver:
+- Programmerede og vedligeholdt datapipelines i Spark til daglig indlæsning og aggregering af timeværdier fra forbrugsmålere.
+- Fejlrettede datadubletter og forsinkede rettelser fra målerindsamlingen, så historiske forbrugstal forblev korrekte.
+- Skrev tekniske testcases og deltog i afprøvning af ydeevne under spidsbelastning ved årsskiftet.
+- Støttede kundeservice og afregning med ad hoc dataudtræk ved større fejlfindingssager.
+Resultater og overdragelse: Platformen håndterede overgangen til fuld fjernaflæsning uden datatab, og de centrale behandlingsjobs blev overdraget til den interne driftsgruppe.
+Anvendte teknologier: Spark.
+
+Junior dataingeniør, Regionalt gas- og energidistributionsselskab (Energisektoren)
+Periode: November 2016 til oktober 2017
+Forretningsmæssig baggrund: En nyetableret dataafdeling skulle samle spredte forbrugs- og netdata fra flere lokale systemer og etablere faste rutiner for datakvalitet.
+Arbejdsopgaver:
+- Vedligeholdt og fejlrettede eksisterende indlæsningsrutiner og datakontroller for måle- og kundedata.
+- Programmerede mindre hjælperutiner til datarensning og afstemning af daglige forbrugsopgørelser.
+- Deltog i test og dokumentation af overgangen fra ældre lokale udtræk til en fælles dataplatform.
+- Samarbejdede dagligt med erfarne kolleger om datakvalitet og håndtering af afvigelser fra netdriften.
+Resultater og overdragelse: Afdelingen fik en mere ensartet og dokumenteret hverdag omkring dataleverancer, og opgaverne gav et solidt domænefundament i energisektoren.
+Anvendte teknologier: Generel dataplatformsudvikling og kvalitetssikring.
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+- Cand.scient. i datalogi og databehandling, Dansk universitet, afsluttet 2016
+- Professional Scrum Developer (agil leverance og teambaseret udvikling), 2021
+- Kurser i datakvalitet, tidsserieanalyse og energimarkedsforståelse, 2018 til 2024
+
+SPROG OG SIKKERHEDSGODKENDELSE
+- Sprog: Dansk (modersmål, flydende i skrift og tale) og engelsk (forhandlingsniveau i skrift og tale, vant til dagligt samarbejde i internationale teams)
+- Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse

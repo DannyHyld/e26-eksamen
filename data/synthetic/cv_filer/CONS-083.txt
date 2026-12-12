@@ -1,17 +1,84 @@
 Testkonsulent 083
 Mail: konsulent083@example.com
-Tlf.: +45 00 00 00 83
+Telefon: +45 00 00 00 83
 Adresse: Testvej 83, 0000 Testby
 
-KORT PROFIL
-IT-arkitekt med fire års erfaring i den offentlige sektor siden 2022. Testkonsulent 083 hjælper styrelser og offentlige driftsorganisationer med at binde ældre kernesystemer sammen med moderne platforme, altid gennem klare arkitekturbeslutninger, dokumentation og tæt samarbejde med sagsbehandlere og leverandører.
+NØGLEFAKTA
 
-ERFARING OG OPGAVER I DEN OFFENTLIGE SEKTOR
-2024 til 2026: Løsningsarkitekt på modernisering af offentligt fagsystem. Testkonsulent 083 var arkitekt for snitfladerne mellem eksisterende mainframe-afvikling på z/OS (to års arkitekturerfaring i perioden) og en ny platform i Azure. Samtidig designede konsulenten afviklingsmønstre for CICS og JCL, og i det seneste år (2025 til 2026) tegnede løsningen for udfasning af udvalgte COBOL-moduler i samarbejde med eksterne leverandører.
+Rolle: It-arkitekt og løsningsarkitekt (4 års erfaring, 2023 til december 2026)
+Branche: Offentlig sektor (statslige styrelser, fælles driftsorganisationer og kommunale fællesskaber)
+Teknologier i designarbejdet: Azure (4 år), CICS (4 år), JCL (4 år), z/OS (2 år) og COBOL (1 år)
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-2022 til 2024: Arkitekt i offentlig it-styrelse. Fastlagde sammenhængende målarkitektur for batch- og transaktionsafvikling med CICS og JCL samt planlagde integrationer mod Azure. Samlet set har konsulenten fire års erfaring som arkitekt med CICS, JCL og Azure i den offentlige sektor (2022 til 2026). Arbejdet fulgte offentlige arkitekturstandarder, TOGAF og ITIL med løbende kvalitetssikring i arkitekturboards.
+FAGLIG PROFIL
 
-BAGGRUND, SPROG OG GODKENDELSE
-Uddannet cand.scient. i datalogi med efteruddannelse i TOGAF og offentlig digitalisering.
-Sprog: Dansk og engelsk flydende.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Jeg er en grundig og analytisk it-arkitekt med fire års specialiseret erfaring i den offentlige sektor, hvor min hovedopgave har været at tegne holdbare arkitekturer i spændingsfeltet mellem tunge centrale kernesystemer og moderne skydrift. Offentlige myndigheder sidder ofte med forretningskritiske registre og afregningssystemer, som skal fungere uden afbrydelser, samtidig med at borgere og sagsbehandlere forventer nye digitale løsninger. Her skaber jeg værdi ved at designe realistiske, trinvise løsninger, der respekterer både driftsstabilitet og lovgivningsmæssige krav.
+
+I samarbejdet er Testkonsulent 083 rolig, veldokumenteret og lyttende. Jeg trives lige godt i tekniske arbejdsgrupper med erfarne mainframe-specialister som i møder med kontorchefer og jurister, hvor arkitekturvalg skal kobles direkte til forretningsrisici, økonomi og tidsplaner. Når uforudsete afhængigheder dukker op i komplekse offentlige programmer, samler jeg hurtigt fakta, kortlægger konsekvenserne og fremlægger klare løsningsalternativer til beslutning.
+
+ERFARINGSHISTORIK
+
+Løsningsarkitekt, Statslig it-styrelse for centrale borgerregistre (Offentlig sektor)
+Januar 2025 til december 2026
+
+Styrelsen gennemførte en flerårig modernisering af de centrale registerløsninger med henblik på at udstille opdaterede borgerdata hurtigere til andre myndigheder, uden at gå på kompromis med stabiliteten i de bagvedliggende kernesystemer.
+
+Opgaver i forløbet:
+- Designede den overordnede hybridarkitektur, der kobler styrelsens centrale driftsplatform på z/OS sammen med nye integrations- og brugerkomponenter i Azure.
+- Fastlagde løsningsdesign for samspillet mellem transaktionsafviklingen i CICS og de nye tjenester i Azure, herunder krav til svartider, fejlsikring og sporing.
+- Specificerede arkitekturmønstre for afvikling og afhængighedsstyring af natlige massekørsler i JCL, så dataudvekslingen med skymiljøet fulgte faste kontrolpunkter.
+- Udarbejdede sikkerheds- og beredskabsbeskrivelser til godkendelse i styrelsens arkitekturråd samt i samarbejde med eksterne sikkerhedsrevisorer.
+- Rådgav to leveranceteams om afgrænsning af delkomponenter og sikrede løbende overensstemmelse med den godkendte målarkitektur.
+
+Resultat: Styrelsen fik en godkendt og driftsafprøvet målarkitektur, som gjorde det muligt at udstille centrale registerdata via Azure med fuld stabilitet på z/OS og uden nedetid i de daglige kørsler.
+Anvendte teknologier: Azure, z/OS, CICS, JCL.
+
+It-arkitekt, Statslig myndighed inden for skat og afgifter (Offentlig sektor)
+Fra januar 2024 til december 2024
+
+Myndigheden skulle reducere kompleksiteten i et ældre opkrævnings- og beregningsområde ved gradvist at udskille udvalgte forretningsregler og brugergrænseflader til skydrift, mens den centrale kerne fortsat skulle afvikles stabilt under årsopgørelser og lovændringer.
+
+Opgaver i forløbet:
+- Kortlagde sammenhænge i eksisterende forretningslogik skrevet i COBOL og fastlagde hvilke moduler der burde bevares uændret, og hvilke der kunne afkobles.
+- Tegnede løsningsdesignet for overgangen mellem de eksisterende kørsler i CICS og JCL samt de nye sagsbehandlingskomponenter i Azure.
+- Udarbejdede arkitekturspecifikationer og skriftlige beslutningsoplæg på dansk og engelsk til både myndighedens ledelse og internationale leverandørarkitekter.
+- Fastlagde test- og verificeringskrav for parallelkørsel mellem nye og eksisterende beregningsforløb før endelig omlægning.
+
+Resultat: Myndigheden fik en gennemarbejdet afkoblingsplan og satte de første nye sagsbehandlingsmoduler i drift i Azure uden fejl i beregningerne.
+Anvendte teknologier: Azure, CICS, JCL, COBOL.
+
+Integrationsarkitekt, Offentlig fælles it-driftsorganisation (Offentlig sektor)
+Juli 2023 til december 2023
+
+Driftsorganisationen betjener flere statslige institutioner og ønskede ensartede arkitekturprincipper for dataudveksling mellem ældre centrale systemer og nyere skymiljøer.
+
+Opgaver i forløbet:
+- Udarbejdede fælles designskabeloner for sikker udveksling af data mellem CICS, JCL og modtagende platforme i Azure.
+- Specificerede krav til logning, fejlhåndtering og genstartbarhed i de natlige batchforløb.
+- Faciliterede arkitekturgennemgange med driftsansvarlige fra tre tilknyttede myndigheder og indarbejdede deres driftskrav i den fælles standard.
+
+Resultat: Organisationen indførte et fælles designgrundlag, der halverede forberedelsestiden ved tilslutning af nye myndighedsløsninger.
+Anvendte teknologier: Azure, CICS, JCL.
+
+Løsningsarkitekt, Større dansk kommunalt it-fællesskab (Offentlig sektor)
+Januar 2023 til juni 2023
+
+Det kommunale fællesskab havde behov for et samlet teknisk overblik over en ældre udbetalings- og sagsløsning som forberedelse til en kommende udbudsrunde og delvis modernisering.
+
+Opgaver i forløbet:
+- Gennemførte en systematisk arkitekturkortlægning af de eksisterende transaktions- og kørselsforløb i CICS og JCL.
+- Designede et første målscenarie for udvalgte borger- og rapporteringstjenester i Azure, tilpasset kommunernes fælles sikkerheds- og driftskrav.
+- Udarbejdede kravspecifikation og teknisk bilagsmateriale til brug for ledelsens udbudsbeslutning.
+
+Resultat: Bestyrelsen modtog et klart beslutningsgrundlag med dokumenterede risici og realistiske faser for moderniseringen.
+Anvendte teknologier: Azure, CICS, JCL.
+
+UDDANNELSE, METODECERTIFICERINGER OG ØVRIGE OPLYSNINGER
+
+Uddannelse: Cand.scient. i datalogi, afsluttet i 2022.
+Certificeringer og kurser: TOGAF Foundation, Scrum og ITIL Foundation.
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse til arbejde i den offentlige sektor.
+
+Testkonsulent 083 kombinerer forståelse for centrale myndighedssystemer med sikker arkitekturstyring i moderne offentlige skymiljøer.

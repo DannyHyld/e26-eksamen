@@ -1,16 +1,144 @@
-Testkonsulent 168
-E-mail: konsulent168@example.com | Tlf.: +45 00 00 01 68 | Testvej 168, 0000 Testby
+CV: Testkonsulent 168
+Seniorudvikler og systemudvikler til banksektoren
 
-Rolle og samlet erfaring: Systemudvikler i banksektoren gennem seksten år, fra 2010 til 2026.
+Kontakt oplysninger:
+Navn: Testkonsulent 168
+E-mail: konsulent168@example.com
+Telefon: +45 00 00 01 68
+Adresse: Testvej 168, 0000 Testby
 
-Kort profil: Testkonsulent 168 er en driftsvant udvikler med lang praktisk erfaring i at kode, fejlrette og vedligeholde centrale banksystemer. Arbejdsdagen har i mange år været præget af tæt samarbejde med forretningsanalytikere, testere og driftsafdelinger i et reguleret finansielt miljø.
+Status: Inaktiv på nuværende tidspunkt (seneste opgave afsluttet i efteråret 2026)
+Sprog: Dansk (modersmål) og engelsk (professionelt arbejdssprog i skrift og tale)
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
 
-Teknisk erfaring:
-z/OS gennem fjorten år fra 2012 til 2026, med daglig udvikling, fejlfinding og tilpasning på platformen.
-JCL gennem tolv år fra 2014 til 2026, hvor konsulenten har skrevet, vedligeholdt og optimeret omfattende batchforløb til regnskab, bogføring og natlige kørsler.
-CICS gennem tolv år fra 2014 til 2026, med programmering og vedligeholdelse af online transaktioner til filialer og kundeservice.
+PERSONLIG OG FAGLIG PROFIL
 
-Opgavehistorik i banksektoren:
-Fra 2014 til 2026 programmerede og fejlrettede Testkonsulent 168 centrale afregnings- og kontoløsninger på z/OS med brug af både CICS til realtidstransaktioner og JCL til natlige batchkørsler. I perioden 2012 til 2014 indgik konsulenten i et udviklingsteam på z/OS med fokus på stabilisering og fejlretning, og fra 2010 til 2012 bestod arbejdet i vedligeholdelse, test og mindre tilretninger i bankens interne applikationer.
+Testkonsulent 168 er en erfaren og driftsbevidst udvikler med 16 års sammenhængende baggrund fra bank- og finanssektoren. Gennem hele karrieren har fokus ligget på praktisk systemudvikling, vedligeholdelse og stabilisering af forretningskritiske kernebankløsninger, hvor fejl i beregninger eller forsinkelser i natkørsler har direkte betydning for både kunder og lovpligtige indberetninger.
 
-Metoder, sprog og sikkerhed: Erfaring med Scrum, agil leverance og ITIL-ændringshåndtering. Taler og skriver både dansk og engelsk. Ikke sikkerhedsgodkendt.
+Kolleger og kunder beskriver Testkonsulent 168 som en solid og samvittighedsfuld håndværker, der går grundigt til værks, stiller de relevante opklarende spørgsmål tidligt og altid tester sine ændringer ordentligt, før noget sendes videre. I pressede situationer, for eksempel når en fejl i en natlig afregning skal indkredses hurtigt inden bankens åbningstid, bevarer konsulenten roen, læser logfiler og afviklingskæder systematisk igennem og finder årsagen frem for at lappe på symptomerne.
+
+Konsulenten trives både i små specialiserede teams og i større leveranceorganisationer med mange parallelle ændringsspor. Dialogen med forretningsspecialister og testere holdes konkret og forståelig, og samarbejdet fungerer lige så naturligt på engelsk som på dansk i nordiske og internationale bankmiljøer.
+
+TEKNISK PROFIL
+
+Samlet udviklererfaring: 16 år i banksektoren (oktober 2010 til september 2026).
+
+Kerneteknologier:
+- z/OS: 14 års praktisk udviklings- og vedligeholdelseserfaring (2012 til 2026)
+- JCL: 12 års praktisk erfaring med udvikling, vedligeholdelse og optimering af batchafvikling (2014 til 2026)
+- CICS: 12 års praktisk erfaring med udvikling og fejlretning af online transaktionsbehandling (2014 til 2026)
+
+ERFARINGSHISTORIK
+
+Større dansk detailbank (banksektoren)
+Periode: Fra efteråret 2024 til efteråret 2026 (2 år)
+Rolle: Seniorudvikler
+Forretningsmæssig baggrund: Banken havde et større moderniserings- og kapacitetsspor på betalings- og kortområdet som følge af voksende transaktionsvolumener og skærpede krav til hurtig afregning.
+Udførte opgaver:
+- Udviklede og tilpassede centrale transaktionsprogrammer i CICS til realtidsbehandling af kort- og kontooverførsler.
+- Skrev og vedligeholdt komplekse batchkæder i JCL til natlig afstemning, bogføring og myndighedsrapportering.
+- Programmerede ydelsesforbedringer i eksisterende komponenter på z/OS for at mindske svartider i spidsbelastningsperioder.
+- Fejlrettede komplekse driftsproblemer i tæt samarbejde med test- og driftsafdelingen og sikrede reproducerbare testcases.
+- Gennemførte kodegennemgange for yngre udviklere og udarbejdede tekniske ændringsnoter ved overdragelse til drift.
+Resultat: Afviklingstiden på centrale natkørsler blev forkortet mærkbart, og de nye betalingsfunktioner kørte stabilt i produktion ved kontraktens afslutning.
+Teknologier: z/OS, CICS, JCL.
+
+Nordisk finans- og bankkoncern (banksektoren)
+Periode: I to år fra oktober 2022 til september 2024
+Rolle: Systemudvikler
+Forretningsmæssig baggrund: Koncernen samlede udlåns- og kreditfunktioner fra flere enheder på én fælles kerneplatform for at reducere dobbeltvedligeholdelse og ensarte forretningsreglerne.
+Udførte opgaver:
+- Udviklede nye forretningsfunktioner til kreditvurdering, låneoprettelse og renteberegning på z/OS.
+- Programmerede og fejlrettede transaktionsforløb i CICS til brug for både rådgivere og bagvedliggende servicelag.
+- Omskrev og standardiserede ældre jobstrømme i JCL, så fejlhåndtering og genstart efter afbrydelser blev mere pålidelig.
+- Vedligeholdt eksisterende moduler og håndterede løbende ændringsønsker fra danske og nordiske produktansvarlige på både dansk og engelsk.
+- Deltog aktivt i integrationstest og hjalp forretningstestere med at afklare uoverensstemmelser i testresultater.
+Resultat: Sammenlægningen af udlånsområderne blev gennemført planmæssigt med færre manuelle genkørsler i den daglige drift.
+Teknologier: z/OS, CICS, JCL.
+
+Landsdækkende dansk realkredit- og bankkoncern (banksektoren)
+Periode: 2020 til 2022 (oktober 2020 til september 2022)
+Rolle: Seniorudvikler
+Forretningsmæssig baggrund: Ændringer i gebyrstrukturer, rentevilkår og kundevarsling krævede omfattende tilretninger i både onlinefunktioner og de store kvartals- og årsafslutningskørsler.
+Udførte opgaver:
+- Skrev nye beregnings- og opdateringsrutiner samt tilrettede eksisterende transaktionsmoduler i CICS.
+- Udviklede og testede nye batchforløb i JCL til udsendelse af kundebreve, rentejusteringer og terminsafregning.
+- Fejlrettede fejl fra system- og accepttest under stramme releasevinduer og sikrede korrekt håndtering af særtilfælde.
+- Optimerede ressourceforbrug på tunge jobkæder på z/OS, så kvartalskørsler kunne gennemføres inden for det planlagte driftsvindue.
+- Dokumenterede tekniske ændringer og gennemførte overdragelsessessioner med det faste vedligeholdelsesteam.
+Resultat: Alle planlagte lov- og produktændringer gik i produktion uden forsinkelser i termins- og årsafregningen.
+Teknologier: z/OS, CICS, JCL.
+
+Fælles dansk bankcentral (banksektoren)
+Periode: Oktober 2018 til september 2020
+Rolle: Systemudvikler
+Forretningsmæssig baggrund: Bankcentralen udviklede og drev fælles kernetjenester for en kreds af danske pengeinstitutter og gennemførte løbende tilpasninger som følge af nye branchestandarder og tilsynskrav.
+Udførte opgaver:
+- Programmerede udvidelser til fælles konto- og indberetningsløsninger i et flerkundemiljø på z/OS.
+- Vedligeholdt og fejlrettede transaktionsprogrammer i CICS, herunder analyse af spidsbelastningsfejl og låseproblemer.
+- Skrev nye JCL-procedurer til periodiske udtræk og filafstemning mellem bankcentralen og de tilsluttede banker.
+- Udførte omfattende regressionstest før hovedleverancer og bistod ved fejlanalyse efter produktionssætning.
+Resultat: Løsningerne blev leveret til samtlige tilsluttede pengeinstitutter med høj stabilitet og dokumenteret efterlevelse af kravene.
+Teknologier: z/OS, CICS, JCL.
+
+Mellemstor dansk erhvervsbank (banksektoren)
+Periode: 2016 til 2018 (oktober 2016 til september 2018)
+Rolle: Softwareudvikler
+Forretningsmæssig baggrund: Banken udvidede sit produktsortiment til erhvervskunder inden for likviditetsstyring og valutakonti, hvilket stillede krav til nye funktioner i kernebankens afviklingslag.
+Udførte opgaver:
+- Udviklede nye funktioner til oprettelse, opdatering og afregning af erhvervskonti i CICS.
+- Skrev og tilpassede natlige batchjob i JCL til kursregulering, rentetilskrivning og kontoudtog.
+- Fejlrettede produktionshændelser på z/OS og gennemførte løbende teknisk oprydning i ældre kodebase.
+- Samarbejdede tæt med erhvervsrådgivere og analytikere om at omsætte forretningsbeskrivelser til konkrete programspecifikationer.
+Resultat: De nye erhvervsprodukter blev taget i brug efter planen, og antallet af manuelle efterposteringer faldt markant.
+Teknologier: z/OS, CICS, JCL.
+
+Regional dansk sparekasse (banksektoren)
+Periode: I to år fra oktober 2014 til september 2016
+Rolle: Udvikler
+Forretningsmæssig baggrund: Sparekassen ønskede at styrke den interne udviklingskapacitet i forbindelse med opdateringer af indlåns-, budget- og overførselssystemer.
+Udførte opgaver:
+- Udviklede mindre og mellemstore ændringer i eksisterende onlinetransaktioner i CICS.
+- Skrev og vedligeholdt JCL-job til daglige sikkerhedskopieringer, indlæsninger og afstemninger på z/OS.
+- Fejlrettede fejl rapporteret fra filialer og kundeservice og fulgte ændringerne hele vejen gennem test til produktion.
+- Bidrog til opdatering af driftsvejledninger og fejlfindingsbeskrivelser for afdelingens systemer.
+Resultat: Sparekassen nedbragte sin sagskø på systemtilretninger og opnåede en mere ensartet vedligeholdelse af batchkørslerne.
+Teknologier: z/OS, CICS, JCL.
+
+Dansk pengeinstitut, fastansættelse (banksektoren)
+Periode: Oktober 2012 til september 2014
+Rolle: Systemudvikler
+Forretningsmæssig baggrund: Ansat i bankens interne udviklingsafdeling med fokus på driftstunge kernesystemer til privat- og erhvervskunder.
+Udførte opgaver:
+- Programmerede og vedligeholdt forretningslogik i bankens kernesystemer på z/OS.
+- Fejlrettede fejl i kontoberegninger og dataoverførsler i tæt samspil med erfarne seniorudviklere.
+- Udarbejdede enhedstest og bidrog til opsætning af testdata i bankens udviklingsmiljøer.
+- Deltog i fejlfinding ved driftsforstyrrelser og dokumenterede rettelser i afdelingens ændringslog.
+Resultat: Opbyggede solid forståelse for driftssikker bankudvikling på z/OS og overtog selvstændigt vedligeholdelsesansvar for flere delområder.
+Teknologier: z/OS.
+
+Mindre dansk lokalbank, fastansættelse (banksektoren)
+Periode: Oktober 2010 til september 2012
+Rolle: Juniorudvikler og systemudvikler
+Forretningsmæssig baggrund: Første fastansættelse efter endt uddannelse i en mindre it-afdeling, der understøttede bankens rådgivere og backoffice.
+Udførte opgaver:
+- Udviklede og vedligeholdt interne bankapplikationer til rådgivningsstøtte, enkle kontoberegninger og sagsbehandling.
+- Fejlrettede fejl i eksisterende beregnings- og rapporteringsmoduler og bistod ved kvartalsvise opdateringer.
+- Skrev tekniske testbeskrivelser og gennemførte fejlafprøvning sammen med brugere fra filialerne.
+- Vedligeholdt brugervejledninger og deltog i den daglige tekniske support ved systemopdateringer.
+Resultat: Lagde fundamentet for forståelsen af bankforretning, datakvalitet og struktureret fejlretning.
+
+UDDANNELSE, KURSER OG FORMELLE OPLYSNINGER
+
+Uddannelse:
+- Professionsbachelor i softwareudvikling, dansk erhvervsakademi (2010)
+- Datamatiker, dansk erhvervsakademi (2008)
+
+Kurser og metodecertificeringer:
+- Scrum Developer og agil leverance i store organisationer
+- ITIL Foundation (forståelse for ændrings- og hændelseshåndtering i drift)
+- Interne bankkurser i betalingsformidling, bogføringsprincipper og struktureret test
+
+Sprog og sikkerhed:
+- Sprog: Dansk som modersmål og engelsk på professionelt niveau i skrift og tale.
+- Sikkerhedsgodkendelse: Testkonsulent 168 er ikke sikkerhedsgodkendt og har ingen aktiv sikkerhedsgodkendelse.

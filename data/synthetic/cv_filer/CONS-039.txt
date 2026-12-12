@@ -1,15 +1,48 @@
 Testkonsulent 039
-konsulent039@example.com | +45 00 00 00 39 | Testvej 39, 0000 Testby
+Mail: konsulent039@example.com | Tlf: +45 00 00 00 39
+Testvej 39, 0000 Testby
 
-Testkonsulent 039 har tre års erfaring som softwareudvikler i pharmaindustrien, siden 2023. Arbejdet foregår tæt på produktion, kvalitetssikring og logistik, hvor sporbarhed, grundig test og overholdelse af myndighedskrav er en naturlig del af hverdagen.
+---
 
-UDVIKLINGSOPGAVER I PHARMAINDUSTRIEN
-I det seneste år, fra 2025 til 2026, har arbejdet været koncentreret om tre hovedområder i virksomhedens nye forretningsplatform:
-- ABAP (et år): Programmerede rapporter, tilpasninger og datavalideringer til produktions- og batchdokumentation samt fejlrettede eksisterende funktioner.
-- SAP S/4HANA (et år): Udviklede og vedligeholdt forretningsnære udvidelser i SAP S/4HANA i tæt dialog med procesejere og testansvarlige.
-- SAP Basis (et år): Skrev driftsnære opsætningsscripts, vedligeholdt transportgange og fejlrettede tekniske systemopgaver inden for SAP Basis.
+### Hvem jeg er i hverdagen
 
-I de første to år som udvikler i pharmabranchen, fra 2023 til 2025, arbejdede Testkonsulent 039 med generel systemvedligeholdelse, datakvalitet, testautomatisering og fejlretning i et agilt leveranceteam organiseret efter Scrum.
+Jeg hedder Testkonsulent 039 og har arbejdet som software- og systemudvikler i medicinal- og pharmabranchen i 3 år. Jeg kan bedst lide at sidde tæt på de mennesker, der faktisk bruger systemerne på fabrikken, i kvalitetssikringen og i planlægningen, så jeg hurtigt kan se, hvor noget driller, og få skrevet en ordentlig rettelse eller udvidelse i stedet for at bruge uger på lange papirøvelser.
 
-KURSER, SPROG OG SIKKERHED
-Har gennemført kurser i Scrum, ITIL og god dokumentationspraksis i regulerede virksomheder. Taler og skriver dansk. Ingen sikkerhedsgodkendelse.
+Når der er travlt før en inspektion eller en planlagt driftsudgivelse i produktionen, holder jeg hovedet koldt, tager opgaverne én ad gangen og dokumenterer mine ændringer ordenligt, som branchen kræver. Jeg spørger hellere en ekstra gang hos en procesansvarlig eller en kollega, hvis en kravtekst er uklar, end jeg gætter mig frem. I teams er jeg nem at arbejde sammen med, deler gerne det jeg finder ud af ved fejlfinding, og overholder de aftaler jeg laver.
+
+---
+
+### Erfaring og opgaver de seneste 3 år
+
+**Udvikler hos international medicinalvirksomhed med produktion i Danmark (januar 2026 til december 2026)**
+Her var jeg fast tilknyttet et udviklingsteam, der vedligeholdt og udbyggede forretningsprocesser til produktionsplanlægning, batchopfølgning og kvalitetsfrigivelse. Virksomheden var midt i at tilpasse sine kerneprocesser på SAP S/4HANA, så data fra produktionslinjer og kvalitetskontrol hang bedre sammen uden manuelle indtastninger.
+
+I det år arbejdede jeg dagligt med både SAP S/4HANA og ABAP. Jeg udviklede nye rapporter og udtræk i ABAP, som kvalitetssikringen brugte ved gennemgang af produktionspartier, og jeg programmerede tilpasninger til godkendelsesforløb og materialestyring på SAP S/4HANA. En stor del af ugen gik også med at fejlrette indmeldte sager fra brugerne, optimere langsomme kørsler i ABAP, skrive enhedstest og opdatere tekniske beskrivelser i overensstemmelse med medicinalbranchens skrappe dokumentations- og valideringskrav. Når ændringer skulle igennem test og godkendelse, kørte jeg sammen med nøglebrugere for at få bekræftet, at tallene og sporbarheden sad lige i skabet. Ved årets afslutning lå alle mine ændringer stabilt i drift, fejlbanken på batchrapporterne var bragt kraftigt ned, og overdragelsen til det faste team foregik gennem fælles kodegennemgang og opdaterede driftsnoter.
+
+**Teknisk udvikler hos dansk lægemiddel- og biotekvirksomhed (januar 2025 til december 2025)**
+Hos denne mellemstore pharmavirksomhed sad jeg tæt på den tekniske platform, hvor stabil drift, opgraderinger og sporbar ændringshåndtering var afgørende for at overholde kvalitetskravene i produktionen og laboratorierne.
+
+Mine opgaver i løbet af året lå centreret omkring SAP Basis:
+* Skrev og vedligeholdt tekniske opsætnings- og kontrolrutiner i SAP Basis til overvågning af baggrundsjobs, køer og systembelastning.
+* Programmerede og tilpassede rutiner til håndtering af transportforløb mellem udviklings-, test- og produktionsmiljøer i SAP Basis, så udgivelser forløb mere ensartet.
+* Fejlrettede problemer med brugerrettigheder, låste kørsler, udskrivning af produktionsetiketter og forbindelser til tilstødende systemer.
+* Gennemførte tekniske opdateringer og fejlrettelsespakker i tæt samarbejde med driftsansvarlige samt dokumenterede hver ændring til kvalitetsafdelingens revision.
+* Hjælpefunktion for forretningskonsulenterne ved fejlfinding, når natkørsler fejlede før morgenens produktionsstart.
+
+Indsatsen gav færre afbrudte natkørsler og en hurtigere, mere forudsigelig vej fra godkendt ændring til drift. Inden jeg sluttede i december 2025, gennemgik Testkonsulent 039 hele driftslisten og overleverede samtlige rutiner til virksomhedens interne systemansvarlige.
+
+**Junior udvikler hos nordisk pharmavirksomhed (december 2023 til december 2024)**
+Mit første år som færdiguddannet udvikler i pharmabranchen foregik i en intern udviklingsafdeling, der lavede og vedligeholdt virksomhedens egne støtteværktøjer til afvigelsesregistrering, udstyrskalibrering og produktionslogbøger. Virksomheden ønskede at få erstattet papirskemaer og spredte regneark med enkle, sporbare løsninger til operatører og teknikere.
+
+Jeg udviklede nye registreringsformularer og opfølgningslister, skrev valideringslogik til indtastede måleværdier og fejlrettede fejl rapporteret fra produktionsgulvet. Derudover vedligeholdt jeg eksisterende rapporteringsmoduler, deltog i kodegennemgang med mere erfarne udviklere og hjalp med at opstille testcases, som kvalitetsafdelingen kunne godkende før hver frigivelse. Da året var gået, havde to produktionsafsnit taget de nye digitale registreringer i brug med færre indtastningsfejl, og koden blev overdraget til den faste vedligeholdelsesgruppe.
+
+---
+
+### Uddannelse, kurser og praktiske ting
+
+* Professionsbachelor i softwareudvikling, dansk erhvervsakademi, 2023.
+* Internt branchekursus i dokumentations- og valideringskrav for it-systemer i lægemiddelindustrien, 2024.
+* Kursus i agil leverance og Scrum i praksis, 2025.
+* Sprog: Dansk i skrift og tale.
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+* Status: Aktiv freelancekonsulent, klar til nye udviklingsopgaver.

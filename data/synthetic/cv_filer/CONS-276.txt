@@ -1,26 +1,170 @@
-Testkonsulent 276
-Kontakt: konsulent276@example.com | +45 00 00 02 76 | Testvej 276, 0000 Testby
+TESTKONSULENT 276
+Senior løsnings- og enterprise-arkitekt med speciale i banksektoren
 
-Profiltekst
-Testkonsulent 276 er en erfaren teknisk arkitekt med femten års sammenhængende baggrund i banksektoren fra 2011 til 2026. Konsulenten har stor erfaring med at tegne løsninger, fastlægge datastrukturer og sikre sammenhæng mellem forretningsbehov og it-landskab i komplekse finansielle organisationer.
+Testvej 276, 0000 Testby | +45 00 00 02 76 | konsulent276@example.com
+Erfaring: 15 år som arkitekt i bank og finans | Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
 
-Kompetenceoverblik
-- .NET: 11 års arkitekturerfaring (2015 til 2026)
-- Python: 11 års arkitekturerfaring (2015 til 2026)
-- MySQL: 11 års erfaring med løsnings- og databasearkitektur (2015 til 2026)
-- Metoder: TOGAF, SAFe, Scrum og forretningsanalyse
+PROFIL OG ARBEJDSMETODE
 
-Erfaring
+Med 15 års erfaring som arkitekt i bank- og finanssektoren hjælper Testkonsulent 276 større pengeinstitutter, realkreditinstitutter og nordiske finanskoncerner med at omsætte komplekse forretningsbehov og regulatoriske krav til robuste, vedligeholdelsesvenlige løsningsarkitekturer. Omdrejningspunktet har gennem hele karrieren været designet af sammenhængende applikationslandskaber, klare domænegrænser, datamodeller med høj integritet og tekniske standarder, som udviklingsteams trygt kan bygge videre på i mange år.
 
-Løsningsarkitekt, større dansk bank (2015 til 2026)
-Gennem elleve år har Testkonsulent 276 været arkitekt for bankens interne rådgivnings-, beregnings- og datarapporteringsplatforme. Konsulenten designede forretningskritiske løsninger bygget på .NET og fastlagde samtidig arkitekturen for analytiske og automatiserede komponenter i Python. Dertil tegnede konsulenten datamodeller, replikeringsstrategier og driftsarkitektur baseret på MySQL på tværs af flere forretningsområder. Rollen omfattede beslutningsoplæg til arkitekturrådet samt tæt sparring med udviklingsteams.
+Arbejdsformen er analytisk, jordnær og samarbejdsorienteret. En god arkitektur skabes ikke på afstand i et elfenbenstårn, men i tæt dialog med produktansvarlige, risiko- og compliancefolk, dataejere og de udviklere, der skal leve med løsningen i hverdagen. Testkonsulent 276 er vant til at facilitere svære arkitekturbeslutninger, synliggøre konsekvenser for drift, sikkerhed og økonomi samt fastholde enkelhed, når kompleksiteten truer med at vokse ud af kontrol. Kommunikation foregår ubesværet på både dansk og engelsk, både i direktionsnære beslutningsfora og i tekniske designgennemgange.
 
-Systemarkitekt, finansiel virksomhed i banksektoren (2011 til 2015)
-I de første fire år som arkitekt i banksektoren udarbejdede konsulenten overordnede målbilleder, integrationsprincipper og systemdesigns til understøttelse af kredit- og rådgivningsprocesser.
+KERNEOMRÅDER INDEN FOR BANKARKITEKTUR
 
-Kurser og metoder
-Civilingeniør i datalogi. Certificeret i TOGAF og videreuddannet i agil virksomhedsarkitektur.
+* Rolle: Arkitekt (løsningsarkitekt, systemarkitekt, enterprise- og dataarkitekt), 15 år (2012 til 2026)
+* Branche: Bank og finans (detailbank, erhvervsbank, realkredit, investeringsbank og finanskoncerner)
+* Arbejdsform: Løsningsdesign, målbilleder, arkitekturprincipper, datamodellering, integrationsdesign og arkitekturstyring
+* Teknologier i løsningsdesign:
+  - .NET: 11 år (2016 til 2026)
+  - Python: 11 år (2016 til 2026)
+  - MySQL: 11 år (2016 til 2026)
 
-Sprog og sikkerhed
-Sprog: Dansk og engelsk på forretningsniveau.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+UDVALGTE ERFARINGER OG PROJEKTER (2012 TIL 2026)
+
+2025 til 2026: Ledende løsningsarkitekt, Større dansk detailbank (Bank)
+Periode: Januar 2025 til december 2026
+
+Banken gennemførte en strategisk fornyelse af sin digitale rådgivnings- og kreditplatform for privatkunder med henblik på hurtigere sagsbehandling, højere datakvalitet og mere gennemsigtige kreditbeslutninger.
+
+Hvad jeg designede og fastlagde:
+* Tegnede den overordnede løsningsarkitektur for kredit- og rådgivningsplatformen med klar adskillelse mellem forretningsservices bygget i .NET og analytiske beregningsmoduler bygget i Python.
+* Designede datamodel, transaktionsgrænser og arkiveringsprincipper for sags- og beslutningsdata i MySQL, så fuld sporbarhed over for intern og ekstern revision blev sikret.
+* Fastlagde integrationskontrakter, fejlhåndteringsmønstre og versioneringsprincipper på tværs af fem leveranceteams.
+* Udarbejdede arkitekturbeslutningsnotater og risikovurderinger til bankens arkitekturråd samt fulgte op gennem løbende designgennemgange.
+* Definerede ikke-funktionelle krav til svartider, datakonsistens og adgangskontrol i samarbejde med bankens sikkerheds- og risikofunktion.
+
+Dokumenterede resultater:
+Platformen leverede den nye rådgivningsproces i produktion til tiden, og antallet af arkitekturrelaterede fejl mellem delsystemer blev reduceret markant sammenlignet med den tidligere generation.
+
+Teknologier i løsningen: .NET, Python, MySQL.
+
+2023 til 2024: Systemarkitekt, Nordisk finanskoncern (Bank)
+Periode: Januar 2023 til december 2024
+
+Finanskoncernen samlede sine løsninger til overvågning af transaktionsmønstre og forebyggelse af økonomisk kriminalitet i en fælles nordisk arkitektur for at leve op til skærpede tilsynskrav og mindske dobbeltarbejde på tværs af landene.
+
+Hvad jeg designede og fastlagde:
+* Var arkitekt for samspillet mellem koncernens centrale sagshåndtering i .NET og de regel- og scoringstjenester, der blev realiseret i Python.
+* Designede en skalerbar datastruktur og opdelingsstrategi i MySQL til håndtering af store daglige transaktionsmængder med stramme krav til svartid og historik.
+* Fastlagde arkitekturprincipper for datakvalitet, revisionsspor og adskillelse af kundedata på tværs af nordiske enheder.
+* Udarbejdede et fælles målbillede og en trinvis overgangsplan, så de lokale landeenheder kunne flyttes over uden afbrydelse af den daglige overvågning.
+* Sparrede med tekniske hovedansvarlige på tværs af landegrænser for at sikre ensartet efterlevelse af designstandarderne.
+
+Dokumenterede resultater:
+Tre landeenheder blev samlet på det fælles løsningsdesign, hvilket gav hurtigere opdatering af overvågningsregler og et langt klarere dokumentationsgrundlag over for tilsynsmyndighederne.
+
+Teknologier i løsningen: .NET, Python, MySQL.
+
+2021 til 2022: Løsningsarkitekt, Dansk erhvervsbank (Bank)
+Periode: Januar 2021 til december 2022
+
+Erhvervsbanken moderniserede sin platform for likviditetsstyring og erhvervsfinansiering for at give virksomhedskunder et mere præcist og opdateret overblik over konti, kreditter og risici.
+
+Hvad jeg designede og fastlagde:
+* Designede service- og domænearkitekturen for kundevendte og interne forretningsservices baseret på .NET.
+* Tegnede løsningen for beregnings- og prognosekomponenter i Python samt deres udveksling af resultater med den øvrige platform.
+* Fastlagde databasestruktur, indekseringsprincipper og sikkerhedskopieringskrav i MySQL for løsningens operationelle data.
+* Ledte tekniske afklaringsforløb med erhvervsrådgivere og produktejere for at sikre, at løsningsdesignet afspejlede reelle arbejdsgange.
+* Etablerede arkitekturgennemgange før hver større udgivelse for at holde teknisk gæld nede.
+
+Dokumenterede resultater:
+Erhvervsbanken lancerede den nye likviditetsløsning med høj brugertilfredshed og en modulær opbygning, som siden gjorde tilføjelse af nye produkter væsentligt hurtigere.
+
+Teknologier i løsningen: .NET, Python, MySQL.
+
+2019 til 2020: Applikations- og dataarkitekt, Dansk realkreditinstitut (Bank)
+Periode: Januar 2019 til december 2020
+
+Realkreditinstituttet gennemførte et program for bedre datagrundlag i værdiansættelse af ejendomme og løbende porteføljestyring.
+
+Hvad jeg designede og fastlagde:
+* Var arkitekt for et sammenhængende datagrundlag i MySQL, der samlede stamdata, vurderingshistorik og porteføljeoplysninger med entydige ejerskabsregler.
+* Designede datatilførsels- og beregningsarkitekturen i Python til løbende kvalitetstjek og porteføljeanalyser.
+* Tegnede løsningen for sagsbehandlings- og opslagsservices i .NET til instituttets kredit- og vurderingsspecialister.
+* Fastlagde regler for dataafstamning, adgangsrettigheder og sporbarhed ved ændringer i vurderingsmodeller.
+* Dokumenterede den samlede arkitektur til brug for både interne udviklingsteams og ekstern revision.
+
+Dokumenterede resultater:
+Datakvaliteten i porteføljerapporteringen blev løftet mærkbart, og tiden fra nye markedsdata til opdaterede analyser blev skåret ned fra uger til samme dag.
+
+Teknologier i løsningen: .NET, Python, MySQL.
+
+2017 til 2018: Løsningsarkitekt, Nordisk investeringsbank (Bank)
+Periode: Januar 2017 til december 2018
+
+Investeringsbanken udbyggede sine interne værktøjer til porteføljeovervågning og regulatorisk indberetning med skærpede krav til præcision og rettidig levering.
+
+Hvad jeg designede og fastlagde:
+* Designede kernearkitekturen for indberetnings- og kontrolplatformen med forretningslag i .NET og specialiserede analysemoduler i Python.
+* Fastlagde en normaliseret og sporbar datamodel i MySQL, der understøttede både daglig kontrol og historiske genberegninger.
+* Tegnede integrationsgrænserne mod bankens handels- og bogføringssystemer med tydelig ansvarsfordeling for datavalidering.
+* Gennemførte løbende arkitekturvurderinger ved ændringer i indberetningskrav for at undgå lappeløsninger.
+
+Dokumenterede resultater:
+Banken opnåede en mere stabil og gennemsigtig indberetningsproces med færre manuelle korrektioner op til myndighedsfristerne.
+
+Teknologier i løsningen: .NET, Python, MySQL.
+
+2016: Systemarkitekt, Landsdækkende sparekasse (Bank)
+Periode: Januar 2016 til december 2016
+
+Sparekassen indledte en opdatering af sine kunde- og rådgivningssystemer og ønskede et klart teknisk fundament for de kommende års udvikling.
+
+Hvad jeg designede og fastlagde:
+* Designede den første sammenhængende løsningsarkitektur for nye rådgivningsmoduler bygget på .NET med supplerende databehandling i Python.
+* Fastlagde standarder for lagring og strukturering af kundesagsdata i MySQL.
+* Udarbejdede referencebeskrivelser for fejlhåndtering, logning og sikker adgang på tværs af applikationslagene.
+* Indgik i tæt sparring med sparekassens faste udviklere om omsætning af arkitekturprincipperne i praksis.
+
+Dokumenterede resultater:
+De første tre rådgivningsmoduler blev leveret på det nye arkitekturfundament og satte retningen for sparekassens videre systemmodernisering.
+
+Teknologier i løsningen: .NET, Python, MySQL.
+
+2014 til 2015: Enterprise- og forretningsarkitekt, Regional pengeinstitutsammenslutning (Bank)
+Periode: Januar 2014 til december 2015
+
+Sammenslutningen skulle skabe bedre overblik over sit samlede applikations- og kapabilitetslandskab forud for en flerårig investeringsplan på tværs af tilknyttede banker.
+
+Hvad jeg designede og fastlagde:
+* Udarbejdede det overordnede kapabilitetskort og målbillede for centrale bankprocesser inden for indlån, udlån og kundestyring.
+* Fastlagde koncernfælles arkitekturprincipper for systemafgrænsning, genbrug af forretningstjenester og reduktion af overlappende applikationer.
+* Tegnede en flerårig overgangsarkitektur, der koblede strategiske mål sammen med konkrete afviklingsplaner for forældede systemer.
+* Faciliterede beslutningsworkshops med direktion, forretningsområder og it-ledelse om prioritering af investeringsporteføljen.
+
+Dokumenterede resultater:
+Sammenslutningen fik et fælles beslutningsgrundlag, der udpegede tydelige konsolideringsmuligheder og skabte fælles retning for den efterfølgende modernisering.
+
+2012 til 2013: Arkitekt, Dansk forretningsbank (Bank)
+Periode: Januar 2012 til december 2013
+
+Forretningsbanken ønskede at styrke sammenhængen mellem sine kundevendte rådgivningsprocesser og bagvedliggende sagsbehandlingssystemer for at reducere dobbeltindtastninger og fejl.
+
+Hvad jeg designede og fastlagde:
+* Kortlagde det eksisterende systemlandskab og udpegede centrale integrationsflaskehalse på tværs af udlåns- og rådgivningsområdet.
+* Designede en mere entydig informationsmodel og tydelige grænsefladekontrakter mellem forretningsområdernes systemer.
+* Fastlagde standarder for arkitekturdokumentation og ændringsvurdering ved større forretningsprojekter.
+* Rådgav projektledere og forretningsejere om arkitekturmæssige konsekvenser af nye produktkrav.
+
+Dokumenterede resultater:
+Testkonsulent 276 medvirkede til at skabe en klar ansvarsfordeling mellem bankens kernesystemer og lagde grundlaget for en mere struktureret arkitekturpraksis i banken.
+
+UDDANNELSE, KURSER OG METODECERTIFICERINGER
+
+Uddannelse:
+* Cand.merc.(it.), dansk universitet (afsluttet 2011)
+
+Metodecertificeringer og kurser:
+* TOGAF 9 Certified (2015)
+* SAFe for Architects (2020)
+* ITIL 4 Foundation (2019)
+* Scrum Product Owner og agil arkitekturstyring (2018)
+* Kursus i datamodellering, informationssikkerhed og styring i finansielle virksomheder (2022)
+
+SPROG OG SIKKERHEDSFORHOLD
+
+* Dansk: Modersmål, flydende i skrift og tale.
+* Engelsk: Forhandlingsniveau, flydende i skrift og tale i både nordisk og internationalt samarbejde.
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

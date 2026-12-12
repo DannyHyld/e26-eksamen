@@ -1,22 +1,80 @@
-Testkonsulent 280
-E-mail: konsulent280@example.com | Telefon: +45 00 00 02 80 | Adresse: Testvej 280, 0000 Testby
+TESTKONSULENT 280
+Cloud Engineer med fokus på medicinal- og biotekbranchen
 
-Nøgledata
-Rolle: Cloudingeniør med fire års erfaring (2022 til 2026)
-Branche: Medicinalbranchen (pharma)
-Sprog: Dansk og engelsk i skrift og tale
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+Mail: konsulent280@example.com
+Telefon: +45 00 00 02 80
+Adresse: Testvej 280, 0000 Testby
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
+Status: Aktiv og tilgængelig
 
-Erfaring fra pharma
+PROFIL
+Jeg er Cloud Engineer med 4 års erhvervserfaring, udelukkende fra medicinal- og biotekbranchen. Jeg arbejder praktisk og kodeorienteret med containerplatforme og cloudinfrastruktur i regulerede miljøer, hvor sporbarhed, stabilitet og gennemtestede ændringer er en naturlig del af hverdagen.
 
-Cloudingeniør, international medicinalvirksomhed (2024 til 2026)
-I de seneste to år har Testkonsulent 280 udviklet, skrevet og vedligeholdt infrastruktur og driftsmiljøer til forsknings- og produktionsnære applikationer. Konsulenten har kodet og fejlrettet infrastrukturmoduler i Terraform (to års erfaring) samt programmeret og tilpasset skymiljøer på Azure (to års erfaring). Samtidig er arbejdet med pakning, orkestrering og løbende fejlretning i Docker og Kubernetes fortsat som en fast del af hverdagen i tæt samarbejde med udviklings- og kvalitetsteams.
+I projektteams er Testkonsulent 280 kendt for at arbejde systematisk, overholde aftaler og gøre komplekse driftsopgaver enkle at forstå for både udviklere og kvalitetssikringsfolk. Jeg samarbejder tæt med applikationsteams, så nye tjenester kan bygges, pakkes og sættes i drift uden friktion, og jeg lægger vægt på klar teknisk dokumentation, der holder til interne kontroller og revisioner.
 
-Cloudingeniør, dansk pharma-virksomhed (2022 til 2024)
-Testkonsulent 280 startede i 2022 i drifts- og platformsafdelingen med overvågning, dokumentation og fejlfinding. Fra 2023 begyndte konsulenten at kode opsætninger og vedligeholde afviklingsmiljøer i Docker og Kubernetes, hvilket i dag giver tre års sammenhængende praktisk erfaring med både Docker og Kubernetes (2023 til 2026).
+ERFARINGSOVERBLIK
+* Cloud Engineer / Cloud-ingeniør / Cloud-udvikler i pharmabranchen: 4 år (december 2022 til december 2026)
+* Docker: 3 års erfaring (januar 2024 til december 2026)
+* Kubernetes: 3 års erfaring (januar 2024 til december 2026)
+* Terraform: 2 års erfaring (januar 2025 til december 2026)
+* Azure: 2 års erfaring (januar 2025 til december 2026)
 
-Teknisk værktøjskasse
-Docker (3 år), Kubernetes (3 år), Terraform (2 år), Azure (2 år).
+ANSÆTTELSER OG KUNDEOPGAVER
 
-Uddannelse og kurser
-Diplomingeniør i softwareteknologi (2022). Kurser i Scrum, ITIL og kvalitetsprocesser i regulerede miljøer.
+Dansk medicinalvirksomhed (Pharma)
+Januar 2026 til december 2026 | Cloud Engineer
+Baggrund: Virksomheden udbyggede sin cloudplatform til drift af interne forsknings- og analyseapplikationer og havde brug for ensartede, reproducerbare miljøer til udvikling, kvalificering og produktion.
+Bidrag i hverdagen:
+* Udviklede og vedligeholdt modulær infrastrukturkode i Terraform til oprettelse af netværk, adgangsgrænser og miljøer i Azure.
+* Skrev og optimerede Docker-opsætninger, så applikationer blev pakket ensartet med små og gennemkontrollerede images.
+* Programmerede og vedligeholdt udrulningskonfigurationer i Kubernetes med automatisk skalering og faste ressourcegrænser.
+* Fejlrettede problemer med netværkstrafik, certifikater og manglende opstart af containere i både test- og produktionsklynger.
+* Dokumenterede ændringer og kørte gentagelige verifikationstjek i tæt samarbejde med kvalitetssikringen.
+Effekt: Klargøring af nye godkendte testmiljøer i Azure faldt fra to uger til én arbejdsdag, og fejl under udrulning blev markant reduceret.
+Teknologier: Azure, Terraform, Kubernetes, Docker.
+
+International biotekvirksomhed (Pharma)
+Januar 2025 til december 2025 | Cloud-ingeniør
+Baggrund: Biotekvirksomheden flyttede en række datatunge laboratorie- og rapporteringsværktøjer til cloud for at opnå hurtigere skalering ved nye kliniske studier.
+Bidrag i hverdagen:
+* Skrev infrastrukturkode i Terraform til opsætning af isolerede miljøer og lagringsressourcer i Azure.
+* Udviklede Docker-konfigurationer til seks eksisterende applikationer, som skulle overgå fra manuel serverdrift til containerdrift.
+* Vedligeholdt virksomhedens Kubernetes-klynger og gennemførte planlagte opgraderinger uden driftsstop for forskningsafdelingerne.
+* Fejlrettede ydeevneproblemer og ustabile containerkørsler under spidsbelastning i forbindelse med dataanalyser.
+* Samarbejdede i Scrum-sprints med udviklere og internationale kolleger på engelsk om løbende driftsforbedringer.
+Effekt: Alle seks applikationer kom i stabil drift i Azure og Kubernetes inden for årets tidsplan, og vedligeholdelsestiden pr. udrulning blev halveret.
+Teknologier: Azure, Terraform, Kubernetes, Docker.
+
+Farmaceutisk produktionsselskab (Pharma)
+Januar 2024 til december 2024 | Cloud-udvikler
+Baggrund: Produktionsselskabet indførte containerbaseret drift for interne værktøjer til produktionsovervågning og kvalitetsopfølgning for at få mere forudsigelige opdateringer.
+Bidrag i hverdagen:
+* Udviklede nye Docker-opsætninger, så udviklingsteams kunne køre applikationerne ens på udviklingsmiljø og testplatform.
+* Skrev konfigurationer til Kubernetes til styring af kørsel, genstart og sundhedstjek for otte interne tjenester.
+* Fejlrettede konfigurationsfejl, netværksafbrydelser og manglende ressourcer i klyngerne i tæt dialog med produktionens it-support.
+* Vedligeholdt interne driftsvejledninger og deltog i faste ændringsgennemgange under ITIL.
+Effekt: Selskabet fik en ensartet leveranceproces for sine otte tjenester og reducerede antallet af driftsfejl efter planlagte opdateringer.
+Teknologier: Kubernetes, Docker.
+
+Dansk lægemiddel- og forskningsvirksomhed (Pharma)
+December 2022 til december 2023 | Junior Cloud Engineer
+Baggrund: Virksomheden styrkede sit interne platformsteam for at automatisere daglige driftsopgaver og nedbringe manuel opsætning af servermiljøer til forsknings- og testformål.
+Bidrag i hverdagen:
+* Skrev og vedligeholdt automatiserede opsætningsrutiner til klargøring af nye interne testmiljøer.
+* Programmerede mindre driftsscripts til kontrol af tilgængelighed, kapacitet og regelmæssig sikkerhedskopiering.
+* Fejlrettede driftsproblemer i testmiljøer og assisterede erfarne kolleger ved planlagte systemopdateringer.
+* Vedligeholdt teknisk dokumentation og tjeklister til brug ved intern kvalitetssikring, hvor Testkonsulent 280 hurtigt overtog selvstændigt ansvar for rutineopgaver.
+Effekt: Teamet frigjorde tid fra gentaget manuelt opsætningsarbejde og fik mere ensartede testmiljøer på tværs af forskningsgrupperne.
+Teknologier: Automatiserede drifts- og servermiljøer i reguleret it-drift.
+
+UDDANNELSE OG KURSER
+* Professionsbachelor i it-teknologi og softwareudvikling, Dansk Erhvervsakademi, 2019 til 2022
+* Scrum Foundation, kursus og certificering 2023
+* ITIL 4 Foundation, certificeret 2024
+* Interne kurser i dokumentationskrav og ændringskontrol i medicinalbranchen, 2023 og 2025
+
+SPROG OG SIKKERHEDSGODKENDELSE
+* Dansk: Modersmål
+* Engelsk: Flydende i skrift og tale, dagligt arbejdssprog i internationale projekter
+* Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt

@@ -1,25 +1,112 @@
 Testkonsulent 081
-E-mail: konsulent081@example.com
+Mail: konsulent081@example.com
 Telefon: +45 00 00 00 81
 Adresse: Testvej 81, 0000 Testby
 
-PROFIL
-Løsningsarkitekt med seks års erfaring fra detailbranchen (2020 til 2026). Testkonsulent 081 arbejder tæt sammen med forretningschefer, indkøbsafdelinger og driftsteams om at tegne driftsstabile platforme til kæder og webbutikker. Arbejdet tager udgangspunkt i klare arkitekturprincipper, TOGAF og agil leverance i samarbejde med leveranceteams.
+PERSONLIG OG FAGLIG PROFIL
+
+Jeg er en erfaren it-arkitekt med seks års sammenhængende erfaring fra detailbranchen, hvor jeg har designet robuste og skalerbare løsninger til både fysiske butikskæder, centrallagre og netbutikker. Min styrke ligger i at omsætte kommercielle ønsker om hurtigere vareflow, stabil kassedrift og ensartede kundeoplevelser til en gennemtænkt teknisk målarkitektur, som både udviklingsteams og driftsorganisationer kan arbejde efter i hverdagen.
+
+I samarbejdet med forretningen lægger Testkonsulent 081 vægt på et klart og jordnært sprog uden unødig teknisk indpakning. Jeg holder fast i, at arkitektur først har værdi, når den kan forklares til en butiksdirektør og samtidig give de tekniske teams et præcist beslutningsgrundlag. Når tidsplanen spidser til op mod store handelsperioder som Black Friday eller julehandlen, bevarer jeg overblikket, skærer uvæsentlige afhængigheder væk og prioriterer løsninger, der beskytter driften.
+
+Jeg arbejder altid som arkitekt og sparringspartner omkring design, standarder og styring af den tekniske retning. Jeg tegner løsningerne, fastlægger principper for sikkerhed, drift og opdeling af miljøer, og følger designet helt ud i overdragelsen, så beslutninger ikke stopper på tegnebrættet.
 
 KERNEKOMPETENCER
-* Azure: fem års arkitekturerfaring (2021 til 2026), fastlagde landing zones og netværksdesign.
-* AWS: fire år som arkitekt (2022 til 2026), designede skalerbare miljøer til sæsonspidsbelastning.
-* Terraform: tre år fra 2023 til 2026, fastlagde modulstrukturer og standarder for infrastrukturdesign.
-* Kubernetes: to år (2024 til 2026), var arkitekt for containerplatformens målarkitektur og adskillelse af miljøer.
 
-UDVALGTE PROJEKTER
-2023 til 2026: Arkitekt for ny handelsplatform hos nordisk detailkæde. Testkonsulent 081 tegnede løsningen på tværs af Azure og AWS, fastlagde retningslinjer for Terraform og designede driftsmodellen omkring Kubernetes. Opgaven omfattede workshops med forretningen samt tekniske beslutningsoplæg til arkitekturrådet.
+Roller: It-arkitekt, løsningsarkitekt og cloud-arkitekt (6 år, fra januar 2021 til december 2026)
+Branchefokus: Detailhandel (dagligvarer, byggemarked, bolig, specialbutikker og netbutik)
+Teknologier i arkitekturarbejdet: Azure (5 år), AWS (4 år), Terraform (3 år) og Kubernetes (2 år)
+Metoder og rammeværk: TOGAF, ITIL, agil leverance og arkitekturstyring
 
-2020 til 2023: Løsningsarkitekt i moderniseringsprogram i detailhandlen. Fastlagde målarkitektur for skiftet til Azure, udarbejdede referencearkitekturer og gennemførte leverandørgennemgange efter ITIL og Scrum.
+PROJEKT- OG ANSÆTTELSESHISTORIK
 
-UDDANNELSE OG KURSER
-Cand.merc.(it.). Kurser i TOGAF, agil arkitekturstyring og risikovurdering i detailbranchen.
+Ledende løsningsarkitekt, Landsdækkende dansk dagligvarekoncern (Detailhandel)
+Januar 2025 til december 2026
 
-SPROG OG SIKKERHEDSGODKENDELSE
-Dansk: flydende i skrift og tale.
-Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+Koncernen ønskede at samle sine butiksnære varebestillingsløsninger, prisberegninger og digitale kundetjenester på én fælles skyplatform, der kunne håndtere spidsbelastninger på tværs af flere hundrede butikker.
+
+- Fastlagde den overordnede målarkitektur i Azure med klar opdeling mellem centrale forretningstjenester og butiksnære leverancer.
+- Designede en containerbaseret driftsarkitektur i Kubernetes, så koncernens udviklingsteams kunne udrulle nye versioner uden nedetid i butikkernes åbningstid.
+- Specificerede en standardiseret struktur for infrastruktur som kode i Terraform, så nye test-, præproduktions- og driftsmiljøer kunne oprettes ensartet efter faste skabeloner.
+- Udarbejdede principper for netværksadskillelse, logning og adgangsstyring i tæt dialog med koncernens sikkerhedsansvarlige.
+- Ledte de ugentlige arkitekturgodkendelser for tre udviklingsteams og sikrede, at ændringer fulgte de vedtagne designregler.
+- Udarbejdede samlet overdragelsesdokumentation til den interne driftsorganisation inden afslutning.
+
+Resultat: Koncernen opnåede mærkbart højere stabilitet i spidsbelastningsperioder og reducerede tiden fra arkitekturbeslutning til klargjort driftsmiljø fra uger til få dage.
+Teknologier: Azure, Kubernetes, Terraform.
+
+Cloud-arkitekt, Større dansk byggemarkedskæde (Detailhandel)
+Januar 2024 til december 2024
+
+Byggemarkedskæden stod over for at modernisere sin platform for lagerstyring, leverandørbestilling og afhentning i butik. Efter et tidligere opkøb kørte dele af forretningen på forskellige skyplatforme, hvilket gav dobbelt drift og uklare snitflader.
+
+- Tegnede en samlet flersky-arkitektur, der forbandt eksisterende løsninger i AWS med nye fælles forretningstjenester i Azure.
+- Fastlagde designregler for genbrugelige moduler i Terraform, så både AWS-miljøer og Azure-miljøer blev opbygget efter samme mønster og navngivningsstandard.
+- Udarbejdede beslutningsoplæg til it-ledelsen om placering af centrale tjenester, beredskabskrav og forventede driftsomkostninger.
+- Specificerede snitflader mellem kædens centrallager, butiksbestilling og kundevendte selvbetjeningsløsninger.
+- Gennemførte designgennemgange sammen med eksterne leverandører for at sikre, at leverede komponenter passede ind i kædens samlede landskab.
+
+Resultat: Kæden fik et dokumenteret grundlag for samlet skyforvaltning, lavere driftsrisiko ved lageropdateringer og fuld gennemsigtighed i de løbende skymiljøer.
+Teknologier: AWS, Terraform, Azure.
+
+Løsningsarkitekt, Dansk detailkoncern inden for bolig og indretning (Detailhandel)
+Januar 2023 til december 2023
+
+Koncernen ville binde sine fysiske bolighuse tættere sammen med netbutikken, så kunderne kunne se nøjagtig lagerbeholdning på tværs af butikker og reservere varer i realtid.
+
+- Var arkitekt for det nye integrations- og platformsdesign på tværs af AWS og Azure.
+- Designede datastrømme og hændelsesforløb mellem netbutik, lageroversigt og butikkernes ekspeditionssystemer.
+- Fastlagde krav til skalerbarhed og fejltolerance, så enkelte butikker kunne fortsætte salget uforstyrret ved midlertidige forbindelsesudfald.
+- Udarbejdede løsningsbeskrivelser og arkitekturtegninger, som udgjorde grundlaget for forretningens godkendelse og de tekniske teams' estimering.
+- Sparrede løbende med produktansvarlige om afvejningen mellem ønsket funktionalitet, tidsplan og arkitekturmæssig enkelhed.
+
+Resultat: Løsningen blev sat i drift før efterårskampagnen med præcis lagervisning på tværs af alle butikker og væsentligt færre aflyste ordrer.
+Teknologier: AWS, Azure.
+
+Infrastrukturarkitekt, Kæde af danske specialbutikker inden for sport og fritid (Detailhandel)
+Juli 2022 til december 2022
+
+Specialbutikskæden havde oplevet driftsforstyrrelser under større udsalg og ønskede en mere modstandsdygtig opsætning af sine ordre- og kundeløsninger inden vintersæsonen.
+
+- Kortlagde sårbarheder og flaskehalse i kædens eksisterende opsætning og foreslog en trinvist gennemførbar målarkitektur.
+- Designede ny opdeling af produktions- og testmiljøer i AWS og Azure med tydelige krav til overvågning og beredskab.
+- Fastlagde retningslinjer for sikkerhedskopiering, gendannelsestider og adskillelse af kundedata.
+- Gennemgik arkitekturforslag med kædens driftsleverandør og udarbejdede tjekliste til godkendelse før idriftsættelse.
+
+Resultat: Kæden gennemførte hele vintersalget uden uplanlagte driftsstop og med klar ansvarsfordeling mellem forretning og driftsleverandør.
+Teknologier: AWS, Azure.
+
+Løsningsarkitekt, Dansk apoteks- og helsehandelskæde (Detailhandel)
+Januar 2022 til juni 2022
+
+Kæden skulle lancere en ny fælles sortiments- og kampagneplatform til samtlige tilknyttede butikker og havde brug for et holdbart design, der levede op til skærpede krav om datakvalitet og sporbarhed.
+
+- Udarbejdede løsningsarkitekturen for den nye platform med komponenter fordelt mellem AWS og Azure.
+- Specificerede integrationer til prisopdatering, varedata og kampagnestyring på tværs af butiksnettet.
+- Fastlagde tekniske krav til logning, rettighedsstyring og adskillelse mellem butiksspecifikke og centrale data.
+- Sikrede gennem faste afstemninger med både forretning og leverandør, at alle centrale krav blev dækket inden overgang til drift.
+
+Resultat: Sortimentsplatformen blev taget i brug efter planen og gav butikkerne ensartede varedata og hurtigere kampagneopstart.
+Teknologier: AWS, Azure.
+
+It-arkitekt, Regional dansk detailhandelsvirksomhed med butiks- og lagerdrift (Detailhandel)
+Januar 2021 til december 2021
+
+Virksomheden ønskede at flytte udvalgte vare- og forsyningsløsninger væk fra lokale serverrum for at få bedre driftssikkerhed og lavere vedligeholdelsesbyrde.
+
+- Kortlagde eksisterende forretningssystemer, afhængigheder og datamængder på tværs af hovedkontor, lager og butikker.
+- Designede virksomhedens første samlede skyarkitektur i AWS med vægt på enkel drift og overskuelige omkostninger.
+- Udarbejdede en flerfaset migreringsplan i samarbejde med it-chefen, så forretningen kunne flytte systemer ét ad gangen uden forstyrrelser i butiksdriften.
+- Dokumenterede arkitekturprincipper og driftskrav til brug for det efterfølgende implementeringshold.
+
+Resultat: Første bølge af forsyningssystemer blev flyttet til AWS uden driftsafbrydelser, og ledelsen fik en klar plan for de følgende år.
+Teknologier: AWS.
+
+UDDANNELSE, CERTIFICERINGER OG RAMMEVILKÅR
+
+Uddannelse: Cand.it. med fokus på it-arkitektur og forretningsudvikling, afsluttet i 2020.
+Certificeringer og kurser: TOGAF 9 Certified, ITIL Foundation samt kurser i agil leverance og arkitekturkommunikation.
+Sprog: Dansk (modersmål). Alle opgaver, workshops og leverancer gennemføres på dansk.
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse.
+
+Testkonsulent 081 står til rådighed for nye arkitektopgaver i detailbranchen, hvor der er brug for tydelig retning, gennemarbejdede løsningsdesign og rolig styring af den tekniske helhed.

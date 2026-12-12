@@ -1,23 +1,142 @@
-Testkonsulent 086
-konsulent086@example.com | +45 00 00 00 86 | Testvej 86, 0000 Testby
+CV: Testkonsulent 086
 
-SAMMENFATNING
-Senior løsningsarkitekt med elleve års erfaring fra energisektoren (2015 til 2026), bygget oven på en tidligere baggrund på to år som softwareudvikler i samme branche (2013 til 2015). Testkonsulent 086 kombinerer dyb forretningsforståelse fra forsynings- og energivirksomheder med disciplineret arkitekturstyring efter TOGAF og agil leverance.
+Kontaktoplysninger
+Navn: Testkonsulent 086
+E-mail: konsulent086@example.com
+Telefon: +45 00 00 00 86
+Adresse: Testvej 86, 0000 Testby
+Status: Aktiv og tilgængelig for nye opgaver
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Indehaver af gyldig sikkerhedsgodkendelse
 
-KARRIERETIDSLINJE
+Faglig og personlig profil
+Jeg er it-arkitekt med 11 års erfaring som arkitekt og 2 års forudgående erfaring som softwareudvikler, udelukkende med opgaver i energisektoren. Gennem de seneste 13 år har jeg arbejdet med forretningskritiske platforme hos eltransmissionsselskaber, vindenergiproducenter, forsyningsselskaber og energihandelshuse. Min baggrund som udvikler betyder, at de arkitekturbeslutninger jeg fastlægger, hænger sammen med virkeligheden i driften og kan implementeres uden unødig kompleksitet.
 
-2015 til 2026: IT-arkitekt i energisektoren (elleve år)
-* Var arkitekt for container- og platformsarkitektur baseret på Kubernetes gennem alle elleve år fra 2015 til 2026.
-* Designede multi-region løsninger og sikker netværkssegmentering i AWS gennem ni år (2017 til 2026).
-* Tegnede målarkitektur og driftsmodeller i Azure gennem syv år (2019 til 2026).
-* Fastlagde standarder for containerpakning og miljøadskillelse med Docker i syv år (2019 til 2026).
-* Sparrede løbende med direktion, arkitekturråd og driftsorganisationer om skalerbarhed, omkostningsstyring og driftssikkerhed efter ITIL.
+I det daglige samarbejde lægger Testkonsulent 086 vægt på tydelig dialog mellem forretningsledelse, driftsteams og udviklingsgrupper. Når krav fra netdrift, regulering og økonomi trækker i hver sin retning, sørger jeg for at gøre konsekvenserne ved forskellige valg konkrete, så beslutninger træffes på et oplyst grundlag. Jeg trives med at tage ejerskab for komplekse overgange, hvor der ikke må opstå driftsstop, og jeg bevarer roen, når tidsplaner strammes til omkring større produktionssætninger eller hændelser i kritiske systemer.
 
-2013 til 2015: Systemudvikler i energisektoren (to år)
-* Udviklede, programmerede og vedligeholdt interne dataindsamlings- og beregningskomponenter i Python gennem to år.
-* Fejlrettede eksisterende scripts, skrev teknisk dokumentation og samarbejdede med forretningsanalytikere i Scrum-teams.
+Kernekompetencer og erfaringsoversigt
+Roller:
+- Arkitekt (løsningsarkitekt, skyarkitekt og platformarkitekt): 11 år (2015 til 2026)
+- Udvikler (softwareudvikler): 2 år (2013 til 2015)
 
-UDDANNELSE OG FORMELLE DATA
-Testkonsulent 086 er civilingeniør i softwareteknologi og certificeret i TOGAF samt SAFe.
-Sprog: Dansk og engelsk i skrift og tale.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Teknologier:
+- Kubernetes: 11 år (designede og fastlagde platformarkitektur)
+- AWS: 9 år (designede skymiljøer og driftssikre løsninger)
+- Docker: 7 år (designede containerstandarder og pakketeringsprincipper)
+- Azure: 7 år (designede hybrid- og multiskyløsninger)
+- Python: 2 år (udviklede og programmerede datatjenester)
+
+Branchefokus:
+- Energi: eltransmission, vedvarende energi, fjernvarme, elnet, energihandel og måledata.
+
+Projekt- og ansættelseshistorik
+
+Nationalt eltransmissionsselskab (energisektoren)
+Periode: Foråret 2025 til december 2026
+Rolle: Ledende løsnings- og skyarkitekt
+Forretningsmæssig baggrund: Selskabet skulle samle flere adskilte driftsplatforme for netovervågning og kapacitetsplanlægning på en fælles og robust skyplatform med skærpede krav til oppetid og adskillelse mellem miljøer.
+Opgaver:
+- Var arkitekt for målarkitekturen på tværs af selskabets produktions- og testmiljøer i både AWS og Azure.
+- Designede klyngeopsætning, netværksadskillelse og genoprettelsesprincipper i Kubernetes for kritiske driftsapplikationer.
+- Fastlagde fælles standarder for pakketering og livscyklusstyring af tjenester baseret på Docker, så flere interne leveranceteams kunne arbejde ensartet.
+- Tegnede løsningen for adgangsstyring, logopsamling og failover mellem to skyleverandører med udgangspunkt i selskabets sikkerhedspolitik.
+- Faciliterede arkitekturgennemgange med driftsafdelingen og eksterne leverandører for at fjerne tekniske flaskehalse før idriftsættelse.
+- Udarbejdede beslutningsoplæg til styregruppen om driftsomkostninger, risici og trinvis udfasning af ældre servermiljøer.
+Resultat og overdragelse: De første tre kerneapplikationer blev flyttet i drift uden nedetid for kontrolrummet. Alle arkitekturtegninger, driftsprincipper og mønstre blev overdraget til det interne arkitekturudvalg.
+Teknologier: Kubernetes, AWS, Azure, Docker.
+
+Nordisk vindenergiproducent (energisektoren)
+Periode: 2023 til begyndelsen af 2025
+Rolle: Platformarkitekt
+Forretningsmæssig baggrund: Virksomheden udbyggede sin flåde af hav- og landvindmøller og havde brug for en skalerbar platform til opsamling af driftsdata fra mølleparker samt prognoseberegninger til vedligehold og elmarkedet.
+Opgaver:
+- Designede den overordnede skystruktur i AWS til indtagelse og bearbejdning af store datamængder fra energiproduktionen.
+- Var arkitekt for integrationen mod koncernens eksisterende forretningsplatforme i Azure, så data kunne deles sikkert mellem drift og finans.
+- Fastlagde klyngearkitektur, autoskalering og ressourcestyring i Kubernetes for at håndtere spidsbelastninger i perioder med høj produktion.
+- Tegnede løsningen for ensartet bygning og verifikation af applikationspakker med Docker på tværs af fire udviklingsteams i Danmark og nabolandene.
+- Sparrede med produktchefer om teknisk gæld og prioriterede arkitekturtiltag i hvert kvartal på både dansk og engelsk.
+Resultat og overdragelse: Platformen håndterede en fordobling i datamængden fra nye vindmølleparker med lavere driftsomkostninger pr. mølle. Dokumentationen og referencearkitekturen blev forankret hos virksomhedens faste platformteam.
+Teknologier: Kubernetes, AWS, Azure, Docker.
+
+Regionalt forsyningsselskab inden for fjernvarme og elnet (energisektoren)
+Periode: 2021 til 2023
+Rolle: Skyarkitekt
+Forretningsmæssig baggrund: Forsyningsselskabet stod over for en omfattende modernisering af systemer til forbrugsdata, driftsalarmer og kundeportal efter en fusion mellem to regionale energiselskaber.
+Opgaver:
+- Tegnede løsningen for konsolidering af to særskilte servermiljøer ind i en fælles platform fordelt mellem Azure og AWS.
+- Designede driftsmodellen for Kubernetes, herunder opdeling af miljøer, opgraderingsvinduer og ansvar mellem internt it og driftsleverandør.
+- Fastlagde principper for containerisering med Docker, så ældre applikationer kunne flyttes trinvist uden at hele løsningen skulle omskrives samtidig.
+- Var arkitekt for datastrømme mellem målerindsamling og afregning, hvor stabilitet ved månedsafslutning var et krav fra ledelsen.
+- Gennemførte tekniske gennemgange af leverandørtilbud og stillede målbare arkitekturkrav i udbudsmaterialet.
+Resultat og overdragelse: Fusionens systemlandskab blev samlet tre måneder før den oprindelige frist, og antallet af manuelle driftsindgreb faldt markant. Testkonsulent 086 afholdt overdragelsesworkshops for driftsorganisationen ved projektets afslutning.
+Teknologier: Kubernetes, AWS, Azure, Docker.
+
+Dansk energihandelsselskab (energisektoren)
+Periode: Slutningen af 2019 til 2021
+Rolle: Infrastruktur- og platformarkitekt
+Forretningsmæssig baggrund: Energihandelsselskabet oplevede stigende handelsvolumener på korttidshandel med strøm og gas og havde behov for kortere svartider og hurtigere udrulning af nye beregningsmodeller.
+Opgaver:
+- Var arkitekt for en ny beregningsplatform i AWS med dedikerede miljøer til simulering og live-handel.
+- Designede integrationen til virksomhedens interne rapporterings- og risikosystemer i Azure.
+- Fastlagde en fælles driftsplatform baseret på Kubernetes, så nye handelstjenester kunne rulles ud flere gange ugentligt uden at forstyrre igangværende budgivning.
+- Tegnede løsningen for standardiserede kørselsmiljøer med Docker, der sikrede ens opførsel fra lokal test til produktion.
+- Udarbejdede beredskabs- og genskabelsesplaner sammen med it-sikkerhedsafdelingen og forretningsansvarlige.
+Resultat og overdragelse: Tiden fra ny forretningsidé til produktionssat handelsservice blev reduceret fra måneder til få uger. Arkitekturbeskrivelser og driftsmanualer blev overdraget til den interne arkitekturfunktion.
+Teknologier: Kubernetes, AWS, Azure, Docker.
+
+Større dansk energiselskab med el- og gasdistribution (energisektoren)
+Periode: 2017 til 2019
+Rolle: Løsningsarkitekt
+Forretningsmæssig baggrund: Distributionsselskabet påbegyndte sin første større flytning af forretningsapplikationer fra eget datacenter til ekstern skydrift med fokus på omkostningskontrol og driftssikkerhed.
+Opgaver:
+- Designede selskabets første referencearkitektur i AWS med tydelige regler for kontoopdeling, netværk og driftsansvar.
+- Var arkitekt for containerplatformen i Kubernetes, som dannede grundlag for de første ti forretningsapplikationer i skyen.
+- Fastlagde overvågnings- og alarmprincipper samt krav til dokumentation, inden en tjeneste måtte sættes i drift.
+- Tegnede løsningen for trinvise migreringsbølger sammen med programledelsen og tekniske teamledere.
+- Rådgav it-ledelsen om kompetenceopbygning og arbejdsdeling mellem interne medarbejdere og eksterne partnere.
+Resultat og overdragelse: Ti centrale systemer blev overført til stabil skydrift inden for budgettet. Referencearkitekturen fungerede derefter som skabelon for selskabets efterfølgende projekter.
+Teknologier: Kubernetes, AWS.
+
+Skandinavisk koncern inden for vedvarende energi (energisektoren)
+Periode: 2015 til 2017
+Rolle: Teknisk arkitekt
+Forretningsmæssig baggrund: Koncernen ønskede at samle driften af en række mindre applikationer til produktionsovervågning og anlægsstyring på en fælles orkestreringsplatform for at mindske driftsrisikoen.
+Opgaver:
+- Var arkitekt for indførelsen af Kubernetes som fælles platform på tværs af koncernens danske og skandinaviske udviklingsgrupper.
+- Designede struktur for miljøadskillelse, kapacitetsplanlægning og opgradering af underliggende klynger.
+- Fastlagde tekniske retningslinjer for robuste tjenester, genstart ved fejl og kontrolleret udrulning.
+- Tegnede løsningen for teknisk overvågning og fejlsporing, så driftsvagten hurtigt kunne indkredse hændelser.
+- Dokumenterede arkitekturvalg og holdt interne indføringssessioner for udviklere og driftsfolk.
+Resultat og overdragelse: Koncernen fik en ensartet driftsplatform for sine produktionsnære applikationer og reducerede antallet af driftsforstyrrelser ved opdateringer.
+Teknologier: Kubernetes.
+
+Dansk energiteknologivirksomhed inden for måledata og elforbrug (energisektoren)
+Periode: 2013 til 2015
+Rolle: Softwareudvikler
+Forretningsmæssig baggrund: Virksomheden leverede måledataløsninger til danske forsyningsselskaber og havde behov for stabile programmer til indlæsning, validering og klargøring af timeværdier fra elmålere.
+Opgaver:
+- Udviklede og programmerede dataindlæsningsmoduler i Python til håndtering af måleraflæsninger fra flere forskellige målertyper.
+- Skrev automatiserede kontrolrutiner i Python, som opfangede huller og urealistiske udsving i forbrugsserier før afregning.
+- Vedligeholdt eksisterende beregningsscripts og forbedrede kørselstiden på natlige kørsler.
+- Fejlrettede indmeldte sager fra kundesupport og indførte mere struktureret logning i koden.
+- Deltog i kodereviews og udarbejdede tekniske driftsvejledninger til supportteamet.
+Resultat og overdragelse: Datakvaliteten i leverancerne til forsyningsselskaberne blev forbedret mærkbart, og sagsbehandlingstiden på målerfejl faldt. Løsningerne blev overdraget til det faste udviklingsteam med fuld testdækning.
+Teknologier: Python.
+
+Uddannelse, certificeringer og formelle forhold
+
+Uddannelse
+- Cand.scient. i datalogi, Dansk universitet, afsluttet 2013.
+
+Certificeringer og kurser
+- TOGAF certificeret virksomheds- og løsningsarkitekt.
+- SAFe for Architects, kursus og certificering i skaleret agil leverance.
+- ITIL Foundation inden for driftsstyring og ændringshåndtering.
+- PRINCE2 Foundation i struktureret projektgennemførelse.
+
+Sprog
+- Dansk: modersmål, fuld professionel beherskelse i skrift og tale.
+- Engelsk: flydende i skrift og tale, vant til dagligt samarbejde i nordiske og internationale projekter.
+
+Sikkerhedsgodkendelse
+- Har gyldig sikkerhedsgodkendelse til arbejde med kritisk infrastruktur i energisektoren.

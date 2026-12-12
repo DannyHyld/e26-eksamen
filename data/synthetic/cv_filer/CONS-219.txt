@@ -1,22 +1,85 @@
-Testkonsulent 219
-Mail: konsulent219@example.com | Telefon: +45 00 00 02 19 | Testvej 219, 0000 Testby
+# Testkonsulent 219
 
-Arkitektur og ansvarsområder
-Gennem tretten år fra 2013 til 2026 har Testkonsulent 219 arbejdet som sikkerhedsarkitekt i pharmabranchen. I en stærkt reguleret industri har opgaven været at fastlægge gennemtænkte sikkerhedsarkitekturer, der både beskytter forskningsdata, produktionsmiljøer og forsyningskæder og samtidig kan modstå eksterne audits og myndighedskrav.
+Mail: konsulent219@example.com | Telefon: +45 00 00 02 19 | Adresse: Testvej 219, 0000 Testby
+Status: Aktiv selvstændig arkitekt | Sprog: Dansk og engelsk | Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse
 
-Kerneopgaver i arkitektrollen:
-* Designede styringssystemer og tekniske kontrolrammer i overensstemmelse med ISO 27001 i tretten år (2013 til 2026).
-* Fastlagde sikkerhedsprincipper, beredskabsarkitektur og krav til kritiske systemer rettet mod NIS2 gennem tretten år (2013 til 2026).
-* Var arkitekt for globale løsninger inden for IAM gennem tretten år (2013 til 2026), herunder adgangsmodeller for laboratorier, produktion og eksterne partnere.
-* Tegnede overvågnings- og detekteringsarkitekturer baseret på SIEM i ti år fra 2016 til 2026.
+---
 
-Udvalgte opdrag i pharmasektoren
+## Lidt om hvem jeg er og hvordan jeg arbejder
 
-Global sikkerhedsplatform for medicinalkoncern (2016 til 2026)
-Testkonsulent 219 var arkitekt for en samlet sikkerhedsmodel på tværs af europæiske produktionssteder. Ud over løbende videreudvikling af arkitekturen inden for ISO 27001, NIS2 og IAM blev der i 2016 designet en central overvågningsløsning baseret på SIEM med klare eskaleringsveje til drifts- og sikkerhedsteams.
+Efter 13 år som arkitekt udelukkende i medicinal- og lægemiddelbranchen er min tilgang ret enkel: sikkerhed og styring skal kunne fungere i en travl hverdag med forskning, kliniske data og døgndrift i produktionen. Hvis en løsning kun ser pæn ud på papir og ikke kan efterleves på fabriksgulvet eller i laboratoriet, bliver den omgået inden for tre måneder.
 
-Opbygning af informationssikkerhed i biotek- og pharmavirksomhed (2013 til 2016)
-Designede det grundlæggende sikkerhedsfundament for virksomhedens forsknings- og produktionssystemer med udgangspunkt i ISO 27001, NIS2-lignende beredskabskrav og central IAM.
+Jeg har gennem hele min karriere i pharma siddet i rollen som arkitekt, hvor jeg har tegnet løsningerne, fastlagt principperne og stået på mål for dem over for både ledelse, drift, kvalitetsafdelinger og eksterne revisorer. Testkonsulent 219 går sjældent af vejen for en direkte snak med systemejere og ledere, når en risiko skal gøres konkret. I pressede perioder op til myndighedsinspektioner eller efter sikkerhedshændelser holder jeg fast i prioriteringerne, skærer komplekse krav ned til håndterbare arbejdspakker og sørger for, at beslutninger dokumenteres ordentligt.
 
-Formelle oplysninger
-Certificeret i TOGAF og ITIL. Sprog: dansk og engelsk på forretningsniveau. Sikkerhedsgodkendt.
+Jeg arbejder lige så hjemmevant på engelsk som på dansk, da langt de fleste medicinalvirksomheder har internationale udviklings-, kvalitets- og driftsteams. Jeg har gyldig sikkerhedsgodkendelse.
+
+Nedenfor har jeg samlet de væsentligste opgaver og ansættelser fra de seneste 13 år. Jeg bruger ikke lange nøgleordsbokse øverst i CV'et, for værktøjer og rammeværk giver kun mening i den sammenhæng, de er tegnet ind i.
+
+---
+
+## Opgaver og forløb (2013 til december 2026)
+
+### International medicinalvirksomhed (Pharma), foråret 2025 til december 2026
+**Rolle:** Sikkerhedsarkitekt
+
+Virksomheden driver produktionsanlæg og forskningscentre i flere europæiske lande og skulle samle sin sikkerhedsarkitektur under ét fælles styringsgrundlag for både kontormiljøer og produktionsnære systemer. Jeg kom ind som overordnet arkitekt for programmet og rapporterede direkte til sikkerhedschefen og den globale it-ledelse.
+
+Jeg designede målarkitekturen for hele den europæiske sikkerhedsovervågning og fastlagde strukturen for indsamling af hændelser, eskalering og sporbarhed i koncernens SIEM-setup på tværs af produktion og administration. Samtidig var jeg arkitekt for en ny global adgangsmodel i IAM, som adskilte privilegerede driftsrettigheder fra daglige brugerkonti og indførte periodisk godkendelse af rettigheder i validerede lægemiddelsystemer. Hele arkitekturen blev tegnet direkte op mod kravene i NIS2 og virksomhedens ledelsessystem for informationssikkerhed efter ISO 27001, så de samme kontroller kunne bruges til både myndighedsdokumentation og intern audit. Jeg udarbejdede arkitekturbeslutninger, gennemførte gennemgange med driftsleverandører i flere lande og afleverede en samlet drejebog til implementeringsteamene. Ved udgangen af 2026 var målarkitekturen godkendt i arkitekturrådet, og de første fire produktionssteder var overført til den nye model uden bemærkninger ved ekstern audit.
+
+### Europæisk biotek- og lægemiddelproducent (Pharma), 2023 til foråret 2025
+**Rolle:** Lead-arkitekt
+
+Efter kraftig vækst og opkøb af to mindre produktionsselskaber stod virksomheden med tre forskellige adgangsløsninger, uens logning og manglende sammenhæng i risikostyringen. Jeg blev hentet ind for at samle trådene i en realistisk og skalerbar sikkerhedsarkitektur.
+
+Her tegnede jeg den fælles målløsning for IAM, så nyansatte, eksterne forskere og leverandører fik tildelt rettigheder efter faste roller med automatisk nedlukning ved fratrædelse. Jeg fastlagde samtidig krav og korrelationsmønstre for virksomhedens SIEM-løsning, så driftsorganisationen kunne opdage uautoriserede adgangsforsøg mod kliniske forsøgsdata i realtid. Som arkitekt for hele tilpasningen til NIS2 udarbejdede jeg mangelanalyser, risikovurderinger og en toårig arkitekturplan koblet tæt til koncernens ISO 27001-certificering. Jeg gennemførte månedlige workshops med kvalitets- og produktionsledelsen, hvor tekniske krav blev oversat til konkrete driftsrutiner. Resultatet blev en samlet arkitektur, der bestod recertificering efter ISO 27001 uden væsentlige afvigelser og gav ledelsen et klart overblik over efterlevelsen af NIS2.
+
+### Dansk medicinalkoncern med global produktion (Pharma), 2021 til 2023
+**Rolle:** Enterprise- og sikkerhedsarkitekt
+
+Koncernen gennemførte et større moderniseringsprogram for sine globale forsyningskæder og laboratoriemiljøer. Min opgave var at sikre, at sikkerhedsarkitekturen blev bygget ind fra starten i stedet for at blive klistret på til sidst.
+
+Testkonsulent 219 var arkitekt for referencearkitekturen for identitets- og adgangsstyring i IAM på tværs af både interne medarbejdere og kontraktproducenter. Jeg designede derudover overvågningsarkitekturen omkring koncernens SIEM-platform med særligt fokus på sporbarhed i systemer omfattet af skærpede dokumentationskrav i medicinalbranchen. Jeg fastlagde kontrolrammen efter ISO 27001 og sikrede, at den tekniske arkitektur indfriede de skærpede krav til hændelseshåndtering, leverandørsikkerhed og risikostyring i NIS2. I det daglige sad jeg i koncernens arkitekturudvalg, gennemgik løsningsforslag fra projektteams og rådgav programejere om afvejninger mellem sikkerhed, hastighed og driftsomkostninger. Programmet leverede samtlige centrale arkitekturartefakter til tiden, og antallet af forsinkede sikkerhedsgodkendelser i nye projekter faldt mærkbart.
+
+### Nordisk lægemiddeldistributør og pharmavirksomhed (Pharma), 2019 til 2021
+**Rolle:** Løsningsarkitekt
+
+Virksomheden håndterede temperaturfølsom distribution af lægemidler i hele Norden og havde brug for at styrke sin modstandskraft mod driftsforstyrrelser og uautoriseret adgang.
+
+Jeg tegnede løsningen for centraliseret logindsamling og alarmhåndtering i SIEM, herunder hvilke kritiske systemer der skulle logges, opbevaringsperioder og ansvarsfordeling ved alarmer. Jeg designede ligeledes en ny struktur i IAM til styring af eksterne chauffører, lagermedarbejdere og systemadministratorer med klare godkendelsesflow. Derudover var jeg arkitekt for udbygningen af virksomhedens sikkerhedsstyring baseret på ISO 27001 og udarbejdede arkitekturkrav til beredskab og leverandørkontrol rettet mod NIS2. Jeg afholdt gennemgange med driftsleverandørerne og sikrede, at overdragelsen til den daglige sikkerhedsdrift var fuldt dokumenteret. Virksomheden opnåede fuld dækning af sine distributionskritiske systemer i overvågningen og reducerede tiden til opdagelse af kritiske hændelser betragteligt.
+
+### Specialiseret dansk biotekvirksomhed (Pharma), 2017 til 2019
+**Rolle:** Sikkerhedsarkitekt
+
+En hurtigt voksende biotekvirksomhed gik fra tidlig forskningsfase til kliniske studier og stod over for helt nye krav fra samarbejdspartnere og myndigheder til beskyttelse af forskningsresultater.
+
+Det var her, jeg første gang i stor skala designede en samlet overvågningsarkitektur baseret på SIEM fra bunden, herunder klassificering af datakilder, alarmkriterier og samspil med ekstern overvågning. Samtidig fastlagde jeg arkitekturen for IAM, så forskere, kliniske partnere og it-drift havde klart adskilte adgangsniveauer. Jeg var ansvarlig arkitekt for opbygningen af selskabets kontroller under ISO 27001 og lagde de tekniske rammer for risikostyring og kritisk infrastruktur under NIS2-principperne. Arbejdet foregik i tæt dialog med forskningsledelsen og den eksterne revisor. Biotekvirksomheden gennemførte efterfølgende en vellykket sikkerhedsvurdering fra en stor international lægemiddelpartner, som var afgørende for deres videre licensaftale.
+
+### International forskningsbaseret medicinalvirksomhed (Pharma), 2015 til 2017
+**Rolle:** Arkitekt
+
+I denne ansættelse arbejdede jeg som del af en central arkitekturafdeling med fokus på adgangsstyring og sikkerhedsgovernance i kliniske og administrative miljøer.
+
+Jeg designede arkitekturen for harmonisering af brugerkonti og roller i IAM på tværs af fire europæiske afdelinger og fastlagde standarder for regelmæssig gennemgang af rettigheder. Jeg var desuden arkitekt for udmøntningen af sikkerhedskontroller under ISO 27001 i nye it-projekter og deltog i udformningen af koncernens langsigtede arkitekturprincipper for kritisk sundheds- og lægemiddeldrift efter NIS2-retningen. Jeg udarbejdede referencebeskrivelser, deltog i arkitekturreviews og hjalp projektledere med at få sikkerhedskrav indarbejdet tidligt i kravspecifikationerne. Arbejdet gav en mere ensartet styring af adgange på tværs af landegrænser og færre revisionsbemærkninger.
+
+### Mellemstor dansk lægemiddelvirksomhed (Pharma), slutningen af 2013 til foråret 2015
+**Rolle:** Juniorarkitekt og løsningsarkitekt
+
+Mit første større arkitektforløb i medicinalbranchen handlede om at skabe orden i rettigheder, risikovurderinger og sikkerhedsdokumentation i et voksende it-miljø omkring laboratorier og produktion.
+
+Jeg tegnede sammen med chefarkitekten en opdateret rolle- og rettighedsmodel i IAM og fastlagde principper for adskillelse mellem udvikling, test og drift. Jeg var med til at designe kontrolkataloget og risikometoden efter ISO 27001 og arbejdede med de tidlige arkitekturkrav til beskyttelse af væsentlige tjenester og hændelsesrapportering rettet mod NIS2. Jeg stod for dokumentation af systemlandskabet og præsenterede løsningsforslag for it-ledelsen. Forløbet lagde grundlaget for virksomhedens første samlede sikkerhedscertificering.
+
+---
+
+## Uddannelse og metodebaggrund
+
+* Cand.scient. i datalogi og informationssikkerhed, Dansk universitet, 2013
+* TOGAF certificeret enterprisearkitekt, 2018
+* Kurser i agil arkitekturstyring og SAFe for arkitekter, 2022
+* Løbende efteruddannelse i kvalitets- og myndighedskrav i lægemiddelbranchen
+
+---
+
+## Formelle detaljer
+
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse.

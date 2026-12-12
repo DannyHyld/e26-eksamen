@@ -1,23 +1,125 @@
-Testkonsulent 146
-Mail: konsulent146@example.com
+CV: Testkonsulent 146
+
+KONTAKTOPLYSNINGER
+Navn: Testkonsulent 146
+E-mail: konsulent146@example.com
 Telefon: +45 00 00 01 46
 Adresse: Testvej 146, 0000 Testby
+Status: Aktiv og tilgængelig for nye opgaver
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse)
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-Overblik:
-Rolle: Dataingeniør (femten år i den offentlige sektor, 2011 til 2026)
-Sprog: Dansk og engelsk
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse
+PERSONLIG OG FAGLIG PROFIL
+Testkonsulent 146 er en erfaren dataingeniør og dataudvikler med 15 års sammenhængende praksis inden for den offentlige sektor i Danmark. Siden 2011 har arbejdet ligget tæt på koden i statslige styrelser, regioner, kommunale fællesskaber og offentlige registermyndigheder, hvor stabil drift, sporbarhed og høj datakvalitet er en forudsætning for sagsbehandling, ledelsesinformation og lovpligtig indberetning.
 
-Karriereforløb (kronologisk):
+I samarbejdet med både tekniske teams og forretningsenheder er stilen rolig, grundig og direkte. Komplekse sammenhænge i datamodeller, regnefejl i ældre udtræk og uklare definitioner bliver brudt ned i konkrete valg, som fuldmægtige, kontorchefer og øvrige udviklere kan tage stilling til uden unødig jargon. Når tidsplaner strammer til omkring årsafslutninger, lovændringer eller nye indberetningskrav, ligger styrken i at bevare overblikket over rækkefølgen i leverancerne, isolere fejl systematisk og sikre dokumenterede rettelser i stedet for hurtige lappeløsninger.
 
-2011 til 2015: Dataingeniør i offentlig styrelse
-Testkonsulent 146 begyndte karrieren i den offentlige sektor med at opbygge datagrundlag til lovpligtige indberetninger og ledelsesstatistik. Fra 2012 programmerede konsulenten datakørsler i Python og skrev transformationsmodeller i dbt, der rensede og samlede data fra flere fagsystemer. Opgaverne indbefattede også vedligeholdelse og fejlretning af daglige udtræk.
+Fagligt hviler profilen på solid daglig kodeerfaring: 14 år med Python, 14 år med dbt og 11 år med SQL. Tyngdepunktet er opbygning, vedligeholdelse og fejlretning af datapipelines, transformationslag og kvalitetstests, så data kan spores fra kildeudtræk til færdige datamarts.
 
-2015 til 2020: Erfaren dataudvikler i kommunalt samarbejde
-Fra 2015 kom SQL ind som fast del af hverdagen ved siden af Python og dbt. Her udviklede konsulenten nye datamodeller i SQL, skrev genbrugelige moduler i dbt og programmerede valideringsskripts i Python, som fangede uoverensstemmelser i borgerdata og økonomital, før tallene blev sendt videre til analysegrupper.
+TEKNISK OG FAGLIGT OVERBLIK
+Rolle: Dataingeniør og dataudvikler (15 år i den offentlige sektor, 2011 til december 2026)
+Teknologier: Python (14 år, 2012 til 2026), dbt (14 år, 2012 til 2026), SQL (11 år, 2015 til 2026)
+Domæner: Offentlig forvaltning, sundhedsdata, kommunale registre, tilsynsdata, uddannelsesstatistik og myndighedsindberetning
+Arbejdsform: Hands-on kodning, test, fejlretning, refaktorering og løbende vedligeholdelse
 
-2020 til 2026: Senior dataingeniør i statslig dataplatform
-Testkonsulent 146 har de seneste seks år videreudviklet og vedligeholdt fællesoffentlige datastrømme. Samlet giver forløbet fjorten års praktisk kodning i Python, fjorten år i dbt og elleve år i SQL. Arbejdet omfatter fejlretning ved natlige kørsler, dokumentation af datakvalitet og tæt sparring med forretningsanalytikere i Scrum teams.
+PROJEKT- OG ANSÆTTELSESHISTORIK
 
-Kurser og metoder:
-Scrum, agil leverance, offentlig datastyring og løbende interne workshops om kvalitetssikring.
+Siden foråret 2024 til december 2026
+Statslig forvaltningsstyrelse (offentlig sektor)
+Rolle: Senior dataingeniør
+Baggrund: Styrelsen skulle samle sagsbehandlingsdata og tilskudsregnskaber fra seks ældre fagsystemer i en ny fælles dataplatform, der understøtter månedlig økonomiopfølgning, ministerbetjening og revisionsspor.
+Arbejdsopgaver:
+- Udviklede indlæsningsscripts i Python til validering, normalisering og pakning af daglige kildedata fra styrelsens fagsystemer.
+- Skrev modulære transformationsmodeller i dbt for at adskille rådata, rensede mellemled og forretningsklare tabeller med entydige nøgler.
+- Programmerede komplekse forespørgsler og datakvalitetstjek i SQL, som automatisk opfanger dubletter, manglende stamdata og uoverensstemmelser mellem posteringer.
+- Fejlrettede periodiske kørselsnedbrud i natlige afviklinger og optimerede tunge sammenkoblinger, så opdateringsvinduet blev halveret.
+- Vedligeholdt testsuiter og dokumentation i dbt, så nye dataudviklere i teamet hurtigt kunne overtage konkrete domæner.
+- Sparrede løbende med styrelsens analytikere om feltdefinitioner og historikføring, så regelændringer kunne spores tilbage i tid.
+Resultat og overdragelse: Platformen gik i stabil daglig drift for over 140 interne brugere, og antallet af manuelle datakorrektioner ved kvartalsafslutninger faldt markant. Alle moduler og driftsvejledninger er løbende overdraget til styrelsens interne datateam.
+Anvendte teknologier: Python, SQL, dbt
+
+2022 til foråret 2024
+Regionalt sundhedsdatamiljø (offentlig sektor)
+Rolle: Dataingeniør
+Baggrund: Regionen havde behov for at ensarte opgørelser over patientforløb, ventetider og kapacitetsudnyttelse på tværs af flere hospitaler for at reducere forsinkelsen i den løbende driftsopfølgning.
+Arbejdsopgaver:
+- Udviklede automatiserede udtræks- og datarensningsrutiner i Python, som håndterede svingende filformater og tidsstempler fra kliniske delsystemer.
+- Skrev og vedligeholdt et lagdelt transformationsnetværk i dbt med klare navngivningsstandarder og indbyggede datatests for hver leverance.
+- Programmerede analytiske views og aggregeringstabeller i SQL til opfølgning på ventelistegarantier og aktivitetstal.
+- Fejlrettede historiske uoverensstemmelser i sammenkoblingen af henvisninger og kontakter i samarbejde med sundhedsfaglige kontaktpersoner.
+- Refaktorerede ældre, uoverskuelige forespørgsler i SQL til genanvendelige byggesten, hvilket gjorde fejlfinding ved afvigelser langt hurtigere.
+Resultat og overdragelse: Dataleverancerne til ledelsesopfølgning blev fremrykket fra ugentlig til daglig opdatering med dokumenteret fuldstændighed. Løsningen blev afleveret med fuld testdækning og fælles gennemgang med driftsteamet.
+Anvendte teknologier: Python, SQL, dbt
+
+2020 til 2022
+Kommunalt it-fællesskab (offentlig sektor)
+Rolle: Dataudvikler og dataingeniør
+Baggrund: Et tværkommunalt it-fællesskab leverede fælles datagrundlag til budgetstyring og udsatte-området for 18 kommuner, men kæmpede med langsomme kørsler og hyppige manuelle rettelser efter systemopdateringer.
+Arbejdsopgaver:
+- Skrev nye indlæsnings- og kontrolprogrammer i Python til at verificere kommunale filleverancer før optagelse i datavarehuset.
+- Udviklede ensartede transformationspakker i dbt, der samlede borger- og ydelsesdata på tværs af kommunernes forskellige konteringsvaner.
+- Vedligeholdt og optimerede eksisterende SQL-forespørgsler og tabelstrukturer for at fjerne flaskehalse i nattens batchvindue.
+- Fejlrettede indberetningsfejl tæt på månedsskifter og dokumenterede årsager samt forebyggende tests, så samme fejl ikke gentog sig.
+- Gennemførte tekniske gennemgange af kollegers kode i Python og SQL som fast del af teamets kvalitetsproces.
+Resultat og overdragelse: Kørselstiden for nattens samlede databygning faldt med over 45 procent, og driften overgik til faste medarbejdere efter afsluttet indkøring.
+Anvendte teknologier: Python, SQL, dbt
+
+2017 til 2020
+Statslig tilsynsmyndighed (offentlig sektor)
+Rolle: Dataingeniør
+Baggrund: Tilsynsmyndigheden skulle etablere et samlet datagrundlag til risikobaseret udvælgelse af tilsynsobjekter på baggrund af indberetninger, historiske afgørelser og offentlige grunddata.
+Arbejdsopgaver:
+- Programmerede datapipelines i Python til indsamling, strukturering og anonymiseret testgenerering på baggrund af myndighedens indberetningsdata.
+- Udviklede en samlet transformationsstruktur i dbt, der gjorde det muligt for tilsynets analytikere at genskabe præcise opgørelser pr. skæringsdato.
+- Skrev SQL-baserede kontrolregler til at identificere mangelfulde indberetninger og sikre konsistens mellem delregistre.
+- Vedligeholdt og fejlrettede løbende eksisterende dataleverancer i takt med, at nye bekendtgørelser ændrede datakravene.
+- Deltagelse i faste sprintplanlægninger og nedbrydning af nye forretningskrav til konkrete kodningsopgaver.
+Resultat og overdragelse: Tilsynsenheden fik et sporbart grundlag til udvælgelse af kontrolsager, og Testkonsulent 146 afleverede et gennemtestet kodegrundlag med klar opdeling mellem fælles stamdata og specifikke tilsynsmodeller.
+Anvendte teknologier: Python, SQL, dbt
+
+2015 til 2017
+Offentlig uddannelsesinstitution og forskningsenhed (offentlig sektor)
+Rolle: Dataingeniør
+Baggrund: Institutionen skulle samle studieadministrative data, optagelsestal og gennemførelsesstatistik til brug for intern ressourcestyring og årlig indberetning til ministeriet.
+Arbejdsopgaver:
+- Udviklede scripts i Python til sammenstilling og datavask af udtræk fra studieadministration, eksamensregistrering og økonomisystemer.
+- Indførte struktureret SQL-baseret datamodellering i tæt samspil med dbt, så nøgletal for frafald og studietid blev beregnet ens på alle fakulteter.
+- Skrev automatiserede testforespørgsler i SQL til afstemning mod officielle indberetningstal før fristaflevering.
+- Fejlrettede fejlbehæftede historiske udtræk og ryddede op i forældede datakørsler, der tidligere krævede manuel igangsætning.
+- Vedligeholdt månedlige dataleverancer og assisterede analytikere med udtræk ved særlige forespørgsler.
+Resultat og overdragelse: Institutionen opnåede ensartede nøgletal på tværs af fakulteterne og reducerede fejlraten i den årlige indberetning betragteligt.
+Anvendte teknologier: Python, SQL, dbt
+
+2012 til 2015
+Tværoffentlig registermyndighed (offentlig sektor)
+Rolle: Dataingeniør
+Baggrund: Registermyndigheden havde ansvaret for udstilling og sammenstilling af grunddata til andre offentlige myndigheder og havde behov for mere ensartet databehandling og bedre sporbarhed i sine transformationer.
+Arbejdsopgaver:
+- Programmerede databehandlingsscripts i Python til kontrol, formatering og opdeling af store registerudtræk.
+- Udviklede og vedligeholdt transformationsmodeller i dbt for at strukturere registerændringer og tidsserier på en gennemsigtig måde.
+- Fejlrettede uoverensstemmelser i historiske registeropdateringer, når forsinkede ændringsmeddelelser ramte tidligere perioder.
+- Skrev teknisk dokumentation og datalinjeoversigter, så modtagende myndigheder kunne forstå logikken bag leverede data.
+- Bidrog til løbende driftsovervågning og hurtig fejlretning ved afvigelser i natlige kørsler.
+Resultat og overdragelse: Registerleverancerne fik markant færre efterfølgende korrektioner, og overdragelsen til myndighedens driftsorganisation foregik uden nedetid.
+Anvendte teknologier: Python, dbt
+
+2011 til 2012
+Kommunal borgerservice- og økonomiafdeling (offentlig sektor)
+Rolle: Junior dataingeniør
+Baggrund: Fastansættelse i en kommunal forvaltning med ansvar for indsamling, kontrol og klargøring af driftsdata til kommunens interne styringsrapporter.
+Arbejdsopgaver:
+- Udviklede og vedligeholdt faste dataklargøringsrutiner til ugentlig og månedlig opfølgning på sagsbehandlingstider og budgetforbrug.
+- Fejlrettede manglende poster, dubletter og forkerte koder i udtræk fra kommunens fagsystemer i samarbejde med sagsbehandlere.
+- Dokumenterede datakilder, kørselsrækkefølger og manuelle kontrolpunkter for at mindske personafhængighed i afdelingen.
+- Bidrog til oprydning i ældre arkivtabeller og fastlagde ensartede rutiner for leverancekontrol.
+Resultat og overdragelse: Afdelingen fik en stabil og dokumenteret proces for månedlige dataleverancer, som efterfølgende dannede grundlag for videre automatisering.
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+2006 til 2011: Cand.scient. i datalogi, Dansk universitet
+2023: Kursus i agil leverance og tværfagligt teamsamarbejde
+2019: ITIL Foundation, fokus på driftsstabilitet og hændelseshåndtering
+2016: Scrum-kursus med fokus på iterativ leverance i offentlige udviklingsteams
+2014: Kursus i datakvalitet, datamodellering og revisionsspor i offentlig forvaltning
+
+ØVRIGE OPLYSNINGER
+Testkonsulent 146 arbejder flydende på både dansk og engelsk i tekniske såvel som forretningsmæssige sammenhænge. Konsulenten er ikke sikkerhedsgodkendt, men har mange års erfaring med fortrolige og personfølsomme data inden for offentlig forvaltning under gældende retningslinjer for adgang og databehandling.

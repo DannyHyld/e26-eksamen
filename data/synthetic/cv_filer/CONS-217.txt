@@ -1,19 +1,89 @@
-Testkonsulent 217
-Mail: konsulent217@example.com | Telefon: +45 00 00 02 17 | Adresse: Testvej 217, 0000 Testby
+# CV: Testkonsulent 217
 
-Projektleder til offentlige IT-leverancer
-Testkonsulent 217 har seks års erfaring som IT-projektleder i den offentlige sektor. Opgaverne har omfattet styring af både nyudvikling og videreudvikling af fagsystemer, hvor klare milepæle, stram økonomistyring og god kontakt til både styregrupper og udviklingsteams er afgørende for leverancen.
+**Projektleder med speciale i offentlige IT-leverancer**
+E-mail: konsulent217@example.com
+Telefon: +45 00 00 02 17
+Adresse: Testvej 217, 0000 Testby
+Status: Aktiv konsulent
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-Ledelsesopgaver fordelt på teknologiområder
+---
 
-Styring af Java-baserede fagsystemer (fire års erfaring)
-Ledte leveranceteams og eksterne samarbejdspartnere på større offentlige sagsbehandlingssystemer bygget på Java. Havde budgetansvar, udarbejdede risikovurderinger og koordinerede accepttest sammen med sagsbehandlere og jurister.
+## Profil og arbejdsform
 
-Koordinering af Python-leverancer (tre års erfaring)
-Var ansvarlig for planlægning, fremdrift og kvalitetssikring på offentlige delprojekter med Python til databehandling og automatisering af arbejdsgange. Sikrede tydelige kravspecifikationer og faste statusmøder med forretningsejere.
+Jeg har seks års erfaring som IT-projektleder i den offentlige sektor, hvor jeg har ledet udviklings- og moderniseringsprojekter i statslige styrelser, departementer, regionale enheder og kommunale it-fællesskaber. Gennem disse seks år har jeg styret tekniske leveranceteams, der udviklede løsninger i Java i fire år, Python i tre år og Flask i to år.
 
-Ledelse af webprojekter med Flask (to års erfaring)
-Styrede udviklingsforløb og leverandøraftaler for mindre borger- og medarbejdervendte selvbetjeningsløsninger i Flask. Arbejdet foregik i korte sprint efter Scrum og agil leverance, hvor Testkonsulent 217 stod for prioritering, tidsplan og overdragelse til drift efter ITIL.
+Min rolle i et projekt er at skabe ro, overblik og fremdrift omkring selve leverancen. Testkonsulent 217 er kendt for at stille skarpe, praktiske spørgsmål tidligt i forløbet, så uklare lovkrav, afhængigheder til andre myndigheder og manglende testmiljøer kommer op på bordet, før de vælter tidsplanen. Jeg har selv budgetansvar, følger tæt op på risici og milepæle og holder både styregruppe og udviklingsteam informeret i et klart sprog.
 
-Formelle rammer
-Certificeret i PRINCE2 og Scrum. Uddannet cand.scient.pol. med efteruddannelse i IT-projektledelse. Behersker dansk og engelsk flydende. Ingen sikkerhedsgodkendelse.
+Når et offentligt projekt rammes af stramme ikrafttrædelsesdatoer fra ny lovgivning, prioriterer jeg stramt sammen med produktejer og fagkontorer. Vi skærer alt unødigt fra, låser det nødvendige omfang for første idriftsættelse og aftaler en realistisk plan for næste fase. Jeg skriver ikke selv produktionskode, men min tekniske forståelse for teams, der arbejder i Python, Flask og Java, gør det muligt at udfordre estimater, fange teknisk gæld i tide og koordinere effektivt mellem arkitekter, udviklere, testere og forretning.
+
+---
+
+## Centrale styringsområder
+
+Gennem seks år i det offentlige har jeg arbejdet fast med projektplanlægning, gevinstrealisering, styregrupperapportering, leverandørstyring, udbuds- og kontraktforståelse, bemandingsplanlægning og budgetopfølgning. Jeg trives både i klassiske faseopdelte styringsmodeller som Statens IT-projektmodel og PRINCE2 og i agile leveranceforløb med Scrum og SAFe.
+
+---
+
+## Erfaring og kundeprojekter
+
+### Statslig styrelse (Offentlig sektor), januar 2025 til december 2026
+**Rolle:** IT-projektleder
+
+Styrelsen skulle erstatte et ældre tilskuds- og ansøgningssystem med en ny sagsbehandlingsplatform, der kunne håndtere kortere behandlingstider og skærpede krav til revision og aktindsigt. Jeg blev hyret ind fra projektets opstart til at lede hele leveranceforløbet på tværs af to udviklingsteams, jurister, sagsbehandlere og en intern driftsafdeling.
+
+I hverdagen ledte jeg de ugentlige leverance- og tavlemøder, styrede tidsplan og risikolog og havde det løbende budgetansvar over for projektets styregruppe. Udviklingsteamet byggede løsningen i Python og Flask, og jeg koordinerede nedbrydningen af nye lovkrav til konkrete leverancer, så sagsbehandlerne løbende kunne teste realistiske forløb. Derudover var jeg ansvarlig for forberedelsen af brugeruddannelse, driftsmodtagelse og beredskabsplan ved idriftsættelse. Da nye bekendtgørelser ændrede beregningsgrundlaget midt i forløbet, styrede jeg ændringshåndteringen, så kernen fortsat gik i luften til den politisk fastsatte frist. Løsningen blev sat i stabil drift i efteråret 2026 og overdraget til styrelsens faste forvaltningsorganisation uden overskridelse af budgettet.
+*Teknologier i projektet:* Python, Flask
+
+### Regional offentlig forvaltningsenhed (Offentlig sektor), 2024
+**Rolle:** Projektleder
+
+Forvaltningen gennemførte et etårigt sammenlægnings- og moderniseringsprojekt, hvor ældre fagsystemer skulle kobles med nye indberetnings- og analyseværktøjer til ledelsesinformation og kapacitetsstyring. Testkonsulent 217 var ansvarlig for at lede overgangen fra projektets foranalyse til færdig produktionssætning.
+
+Jeg styrede et tværfagligt hold bestående af interne forretningskonsulenter og eksterne udviklere, som vedligeholdt eksisterende kernekomponenter i Java og samtidig byggede nye behandlings- og udvekslingsmoduler i Python. Min daglige opgave bestod i at koordinere afhængigheder mellem de to tekniske spor, afklare snitflader til tilstødende registre og afholde månedlige styregruppemøder med fokus på fremdrift, økonomi og risici. Jeg ledede desuden planlægningen af fuldskala accepttest med deltagelse af repræsentanter fra flere driftssteder. Ved udgangen af 2024 var begge spor idriftsat og afleveret med fuld driftsdokumentation og aftalt opfølgning på fejlrettelser.
+*Teknologier i projektet:* Python, Java
+
+### Kommunalt it-fællesskab (Offentlig sektor), efteråret 2022 til udgangen af 2023
+**Rolle:** Projektleder
+
+Et fælleskommunalt it-fællesskab skulle videreudvikle en central borger- og virksomhedsrettet selvbetjeningsløsning, som benyttes af en lang række medlemskommuner. Opgaven krævede tæt koordinering mellem mange interessenter med forskellige lokale arbejdsgange.
+
+Jeg ledte projektet på tværs af leverandørteamet og repræsentanter fra 18 medlemskommuner. Jeg var ansvarlig for milepælsplan, kontraktmæssig opfølgning på delleverancer og styring af projektets økonomi. Udviklingen hos leverandøren foregik i Java, og jeg koordinerede afklaringsworkshops, ændringsanmodninger og prioriteringsmøder, så kritiske rettelser kom foran mindre ønsker. Jeg styrede også pilotudrulningen i fire udvalgte kommuner, opsamlede fejl og erfaringer og ledede selve landsdækkende ibrugtagning. Projektet blev afsluttet til tiden med høj brugertilfredshed i de deltagende kommuner og dokumenteret fald i telefoniske henvendelser.
+*Teknologier i projektet:* Java
+
+### Statsligt departement (Offentlig sektor), efteråret 2021 til efteråret 2022
+**Rolle:** Teknisk projektleder
+
+Departementet gennemførte en opgradering og oprydning i et centralt journalsystem og tilhørende understøttende moduler til høringer og ministerbetjening. Kravene til oppetid, sporing og sikker håndtering af dokumenter var høje.
+
+Jeg styrede planlægningen og gennemførelsen af leveranceplanen sammen med eksterne udviklere og intern it-drift. Systemets komponenter var udviklet i Java, og jeg var ansvarlig for at koordinere testforløb, afklaring af fejlprioriteringer og godkendelsesprocesser med departementets juridiske enhed. Derudover ledte jeg ugentlige risikogenemgange og sikrede, at overgangsweekenderne blev prøvekørt med klare stop- og tilbagefaldskriterier. Opgraderingen forløb uden planlagt nedetid i arbejdstiden og med komplet dokumentation til den årlige revision.
+*Teknologier i projektet:* Java
+
+### Større dansk kommune (Offentlig sektor), december 2020 til efteråret 2021
+**Rolle:** Projektleder
+
+Kommunen samlede flere lokale registreringsløsninger inden for teknik- og miljøområdet i én fælles sagsbehandlingsløsning. Jeg trådte ind som projektleder for at få styr på en forsinket tidsplan og skabe klar rollefordeling mellem forvaltning og leverandør.
+
+Jeg genopbyggede projektplanen fra bunden, fastlagde ugentlige opfølgningsmøder og koordinerede samarbejdet mellem kommunens sagsbehandlere og udviklingsteamet, der leverede modulerne i Java. Jeg havde ansvar for budgetopfølgning, håndtering af restancelister og planlægning af undervisning for omkring 90 medarbejdere. Efter ni måneders målrettet styring gik løsningen i produktion med godkendt accepttest og et klart forvaltningsgrundlag.
+*Teknologier i projektet:* Java
+
+---
+
+## Uddannelse og certificeringer
+
+Jeg er uddannet cand.merc. i projekt- og forandringsledelse fra et dansk universitet (afsluttet 2019). Inden min overgang til fuldtids IT-projektledelse arbejdede jeg et år som projektkoordinator med fokus på udbudsprocesser og digitaliseringsstrategi i den offentlige sektor.
+
+Relevante metodecertificeringer og kurser:
+* PRINCE2 Practitioner (2021)
+* Certificeret Scrum Master (2022)
+* SAFe Agilist (2024)
+* Kursus i Statens IT-projektmodel og offentlig kontraktstyring (2023)
+
+---
+
+## Sprog og sikkerhedsgodkendelse
+
+Jeg taler og skriver dansk på modersmålsniveau og behersker engelsk ubesværet i både skrift og tale, herunder i dialog med internationale leverandører og engelsktalende udviklingsteams.
+
+Jeg er ikke sikkerhedsgodkendt.

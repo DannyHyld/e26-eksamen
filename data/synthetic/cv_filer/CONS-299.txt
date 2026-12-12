@@ -1,23 +1,121 @@
 Testkonsulent 299
-Mail: konsulent299@example.com
-Telefon: +45 00 00 02 99
-Adresse: Testvej 299, 0000 Testby
+E-mail: konsulent299@example.com | Telefon: +45 00 00 02 99 | Adresse: Testvej 299, 0000 Testby
 
-Projektkatalog og teknisk profil
-Testkonsulent 299 er en erfaren udvikler med 12 år i banksektoren og et års supplerende erfaring fra medicinalbranchen (pharma). Arbejdet foregår i tæt samarbejde med driftsfolk og forretningsenheder med fokus på stabil kode og gennemtestede ændringer.
+OM MIG OG MÅDEN JEG ARBEJDER PÅ
+Jeg er en erfaren software- og systemudvikler med 13 års praktisk erfaring fra både banksektoren og medicinalindustrien. De første 12 år af min karriere har ligget i bankverdenen, hvor jeg har kodet, vedligeholdt og fejlrettet komplekse økonomi-, rapporterings- og driftssystemer tæt på forretningen. I det seneste år har jeg taget springet ind i medicinalbranchen og arbejdet fokuseret med sikkerhedsnær udvikling i et stærkt reguleret miljø.
 
-Udvalgte projekter
+Jeg har bevidst fravalgt lange punktlister med løsrevne stikord øverst i dette CV. Efter min erfaring giver det et langt mere retvisende billede at læse direkte i de enkelte projekter, hvad jeg konkret har bygget, hvilke fejl jeg har rettet, og hvordan samarbejdet med kunden har set ud i hverdagen.
 
-Kernebank og ERP-udvikling i nordisk bank (2017 til 2026)
-Gennem ni år udviklede, tilpassede og vedligeholdt Testkonsulent 299 løsninger på SAP S/4HANA og kodede brugergrænseflader i Fiori til bankens økonomi- og finansafdelinger. I hele perioden programmerede konsulenten samtidig forretningslogik i ABAP og udførte teknisk vedligeholdelse og fejlretning inden for SAP Basis.
+Som kollega og konsulent er Testkonsulent 299 kendt for at møde velforberedt op, sætte sig hurtigt ind i eksisterende kodebaser og sige tingene ligeud, hvis en teknisk løsning bliver unødigt indviklet. Jeg taler ubesværet med både økonomimedarbejdere, sikkerhedsanalytikere, driftsfolk og forretningsledere på både dansk og engelsk. Min styrke ligger i håndværket: at skrive ren og holdbar kode, rydde op i teknisk gæld uden at forstyrre driften og få leverancer sikkert i mål sammen med teamet.
 
-Drift og videreudvikling i dansk pengeinstitut (2014 til 2017)
-Arbejdede i de første tre år i banksektoren som udvikler på interne økonomisystemer. Fra 2015 til 2017 skrev og vedligeholdt konsulenten programmer i ABAP samt rettede fejl og opsatte tekniske justeringer i SAP Basis, hvilket samlet giver 11 års erfaring med både ABAP og SAP Basis.
+OPGAVER OG ANSÆTTELSER GENNEM ÅRENE
 
-Sikkerhedsudvikling i medicinalvirksomhed (2013 til 2014)
-Før skiftet til banksektoren arbejdede Testkonsulent 299 et år som udvikler i pharma. Her kodede, testede og vedligeholdt konsulenten datakoblinger og tilpassede regler i SIEM til overvågning af interne produktionssystemer.
+Januar 2026 til December 2026 (1 år)
+International medicinalvirksomhed | Branche: Pharma (medicinalindustrien) | Rolle: Softwareudvikler
+Virksomheden var i gang med at styrke den tekniske sikkerhedsovervågning på tværs af sine produktions- og udviklingsmiljøer for at leve op til skærpede krav til sporbarhed og logkontrol i medicinalbranchen.
+Det lavede jeg i hverdagen:
+- Udviklede og programmerede skræddersyede korrelationsregler og datanormalisering direkte i virksomhedens SIEM-løsning.
+- Skrev tilpassede datakoblinger, så hændelser fra produktionsnære systemer blev opsamlet ensartet og pålideligt i SIEM.
+- Fejlrettede falske alarmer og finjusterede eksisterende overvågningsregler i SIEM i tæt samarbejde med sikkerhedsanalytikerne.
+- Vedligeholdt testopsætninger og gennemførte systematisk verifikation af nye regelpakker før frigivelse til produktion.
+- Dokumenterede alle kodeændringer efter lægemiddelindustriens skrappe krav til ændringskontrol og sporbarhed.
+Resultater: Reducerede antallet af forstyrrende falske alarmer mærkbart og gav overvågningsteamet et langt mere præcist beslutningsgrundlag ved sikkerhedshændelser.
+Anvendt i opgaven: SIEM.
 
-Kurser og formalia
-Datamatiker samt kurser i Scrum og ITIL.
-Sprog: Dansk og engelsk.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Januar 2024 til December 2025 (2 år)
+Større dansk detailbank | Branche: Bank | Rolle: Senior udvikler
+Detailbanken gennemførte en omfattende modernisering af sine interne finans- og rådgiverværktøjer for at samle bogføring, sagsbehandling og godkendelsesflows på én sammenhængende platform.
+Det lavede jeg i hverdagen:
+- Udviklede nye sagsbehandlings- og godkendelsesapplikationer i Fiori til bankens interne rådgivere og økonomimedarbejdere.
+- Programmerede forretningslogik, udvidelser og rapportudtræk i ABAP oven på bankens SAP S/4HANA-løsning.
+- Skrev og vedligeholdt tekniske drifts- og overvågningsrutiner i SAP Basis til stabil afvikling af natlige jobkørsler.
+- Fejlrettede komplekse ydeevneproblemer i ABAP-programmer og forbedrede svartiderne i centrale Fiori-visninger.
+- Sparrede løbende med bankens funktionskonsulenter om brugerbehov og omsatte ændringsønsker til testbar kode i SAP S/4HANA.
+Resultater: Forkortede bankens månedlige regnskabsafslutning og gav mere end fire hundrede medarbejdere en hurtigere og mere overskuelig arbejdsflade.
+Anvendt i opgaven: Fiori, SAP Basis, SAP S/4HANA, ABAP.
+
+Januar 2022 til December 2023 (2 år)
+Nordisk finans- og bankkoncern | Branche: Bank | Rolle: Senior systemudvikler
+Koncernen samlede sine regnskabs- og rapporteringssystemer fra flere nordiske enheder i en fælles kerneplatform for at sikre ensartede nøgletal og lavere driftsomkostninger.
+Det lavede jeg i hverdagen:
+- Programmerede nye rapporterings- og afstemningsprogrammer i ABAP direkte i koncernens SAP S/4HANA-miljø.
+- Udviklede rollespecifikke oversigtsbilleder i Fiori, så controllere i flere lande kunne gennemgå og godkende posteringer uden manuelle omveje.
+- Vedligeholdt transportveje, jobplanlægning og tekniske rettelser i SAP Basis på tværs af udviklings-, test- og produktionssystemer.
+- Fejlrettede fejl i eksisterende ABAP-udvidelser i forbindelse med planlagte opdateringer af SAP S/4HANA.
+- Bistod ved fejlfinding under kritiske kvartalsafslutninger for at sikre uafbrudt afvikling af økonomiske kørsler.
+Resultater: Samlede rapporteringen på tværs af nordiske enheder i én fælles løsning og nedbragte antallet af driftsforstyrrelser under regnskabsafslutninger.
+Anvendt i opgaven: Fiori, SAP Basis, SAP S/4HANA, ABAP.
+
+Januar 2020 til December 2021 (2 år)
+Dansk realkredit- og bankinstitut | Branche: Bank | Rolle: Systemudvikler
+Instituttet gennemførte en stor konvertering til en ny økonomikerne og havde brug for en selvkørende udvikler til både oprydning i ældre kode, tilpasning og nyudvikling.
+Det lavede jeg i hverdagen:
+- Omskrev og tilpassede eksisterende kundespecifik kode i ABAP, så den afviklede stabilt og hurtigt på SAP S/4HANA.
+- Udviklede brugervenlige godkendelses- og overbliksvisninger i Fiori til instituttets afdelingsledere.
+- Kodede og vedligeholdt tekniske kontrolrutiner, kørselsstyring og systemtilpasninger i SAP Basis op til idriftsættelsen.
+- Fejlrettede fejl fundet under integrationstest og brugertest i tæt samarbejde med forretningens testkoordinatorer.
+- Ryddede systematisk op i forældede ABAP-programmer, så den fremtidige vedligeholdelse blev enklere for det interne team.
+Resultater: Konverteringen gik i produktion uden forretningskritiske afbrydelser og efterlod banken med væsentligt mindre teknisk gæld.
+Anvendt i opgaven: Fiori, SAP Basis, SAP S/4HANA, ABAP.
+
+Januar 2018 til December 2019 (2 år)
+Regional sparekasse og erhvervsbank | Branche: Bank | Rolle: Softwareudvikler
+Sparekassen indførte nye digitale arbejdsgange for fakturahåndtering, omkostningsfordeling og intern økonomistyring på tværs af filialer og hovedkontor.
+Det lavede jeg i hverdagen:
+- Udviklede nye arbejdsgange og opfølgningsbilleder i Fiori til sparekassens økonomi- og indkøbsafdeling.
+- Programmerede tilpasninger, udtræk og datavalidering i ABAP til sparekassens nye SAP S/4HANA-opsætning.
+- Vedligeholdt og kodede automatiserede driftsrutiner samt teknisk systemovervågning i SAP Basis.
+- Fejlrettede fejl i snitflader mellem økonomisystemet og sparekassens øvrige interne programmer.
+- Støttede nøglebrugere tæt under opstarten ved hurtigt at rette fejl og justere detaljer i Fiori-visningerne.
+Resultater: Fjernede manuelle godkendelsesgange på papir og forkortede behandlingstiden på leverandørfakturaer markant.
+Anvendt i opgaven: Fiori, SAP Basis, SAP S/4HANA, ABAP.
+
+Januar 2017 til December 2017 (1 år)
+Nordisk investeringsbank | Branche: Bank | Rolle: Udvikler
+Investeringsbanken gennemførte et indførelses- og pilotprojekt på en moderne regnskabsplatform med fokus på nye brugerflader til finansanalytikere og porteføljecontrollere.
+Det lavede jeg i hverdagen:
+- Programmerede dataklargøring og beregningsfunktioner i ABAP på SAP S/4HANA.
+- Udviklede de første produktionsklare analytikervisninger i Fiori ud fra bankens krav til hurtigt overblik.
+- Fejlrettede afvigelser i beregningslogik og optimerede dataudtræk i ABAP for hurtigere indlæsning.
+- Skrev kortfattet teknisk dokumentation og overleverede programkoden til bankens interne udviklingsafdeling.
+Resultater: Pilotprojektet leverede de aftalte rapporteringsbilleder til tiden og dannede grundlag for bankens efterfølgende fulde udrulning.
+Anvendt i opgaven: Fiori, SAP S/4HANA, ABAP.
+
+Januar 2015 til December 2016 (2 år)
+Dansk detail- og erhvervsbank | Branche: Bank | Rolle: Systemudvikler
+Banken drev et omfattende internt økonomisystem med løbende behov for ny funktionalitet, stabilisering af natkørsler og hurtig fejlretning.
+Det lavede jeg i hverdagen:
+- Udviklede og vedligeholdt rapporter, udtræk og forretningsregler i ABAP efter ønsker fra regnskabsafdelingen.
+- Skrev og tilpassede tekniske driftsjob, kørselskontrol og vedligeholdelsesrutiner i SAP Basis.
+- Fejlrettede natlige kørselsfejl og optimerede langsomme programmer i ABAP.
+- Samarbejdede tæt med bankens økonomer om lovpligtige tilpasninger ved årsskifter og regnskabsafslutninger.
+Resultater: Øgede driftsstabiliteten på bankens natlige økonomikørsler og nedbragte antallet af manuelle genkørsler væsentligt.
+Anvendt i opgaven: SAP Basis, ABAP.
+
+Januar 2014 til December 2014 (1 år)
+Dansk netbank og bankinstitut | Branche: Bank | Rolle: Juniorudvikler
+Bankinstituttet udbyggede sin interne tekniske afdeling med fokus på automatisering af driftsopgaver, fejlfinding og tidlig overvågning af systemmiljøer.
+Det lavede jeg i hverdagen:
+- Skrev og vedligeholdt tekniske kontrolrutiner og kørselsautomatisering i SAP Basis.
+- Fejlrettede systemfejl, køstop og transportfejl i SAP Basis i tæt samarbejde med afdelingens seniorudviklere.
+- Programmerede enkle overvågningsværktøjer til tidlig varsling af kapacitetsudfordringer i SAP Basis.
+- Dokumenterede tekniske driftsprocedurer og bistod ved planlagte weekendopdateringer.
+Resultater: Gav driftsteamet hurtigere overblik over tekniske fejl og reducerede behovet for manuelle kontroller ved opdateringer.
+Anvendt i opgaven: SAP Basis.
+
+BAGGRUND, UDDANNELSE OG DET PRAKTISKE
+Uddannelse:
+- Diplomingeniør i softwareteknologi, Dansk ingeniørhøjskole (2010 til 2013)
+
+Certificeringer og kurser:
+- Certificeret Scrum Developer (2016)
+- ITIL Foundation (2018)
+- TOGAF Foundation (2021)
+- Kursus i sikker kodepraksis og ændringskontrol i regulerede virksomheder (2025)
+
+Sprog:
+- Dansk: Modersmål, flydende i skrift og tale.
+- Engelsk: Flydende professionelt arbejdssprog i skrift og tale fra nordiske bankkoncerner og international medicinalvirksomhed.
+
+Sikkerhedsgodkendelse:
+- Testkonsulent 299 har en gyldig sikkerhedsgodkendelse.

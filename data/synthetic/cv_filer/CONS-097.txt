@@ -1,15 +1,98 @@
+CURRICULUM VITAE: TESTKONSULENT 097
+Ledende it-arkitekt og cloud-løsningsarkitekt til den offentlige sektor
+
 Testkonsulent 097
-konsulent097@example.com | +45 00 00 00 97 | Testvej 97, 0000 Testby
+E-mail: konsulent097@example.com
+Telefon: +45 00 00 00 97
+Adresse: Testvej 97, 0000 Testby
+Status: Aktiv selvstændig konsulent
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt
 
-KORT OM PROFILEN
-Testkonsulent 097 er senior løsningsarkitekt med seksten års erfaring fra den offentlige sektor, spændende fra 2010 til 2026. Fokus ligger på at tegne langtidsholdbare og gennemskuelige arkitekturer, som lever op til offentlige krav om dokumentation, udbud, tilgængelighed og stabil drift.
+PERSONLIG OG FAGLIG PROFIL
+Med 16 års sammenhængende erfaring som it-arkitekt i den offentlige sektor hjælper jeg styrelser, kommuner, regioner og tværoffentlige programmer med at omsætte komplekse krav til holdbare, gennemtænkte tekniske løsninger. Jeg har fra 2010 arbejdet indgående med arkitektur på AWS, siden 2012 fastlagt automatiserede infrastrukturmønstre med Terraform og siden 2013 tegnet containerbaserede platforme med Docker.
 
-ARKITEKTURARBEJDE I DEN OFFENTLIGE SEKTOR
-Gennem alle seksten år siden 2010 har Testkonsulent 097 været arkitekt for cloudbaserede løsninger på AWS hos ministerier, styrelser og fællesoffentlige programmer. Konsulenten har fastlagt konto- og sikkerhedsstrukturer, tegnet integrationsmønstre og udarbejdet beslutningsgrundlag til arkitekturråd og styregrupper.
+Min arbejdsform er kendetegnet ved faglig tyngde, tydelige beslutningsoplæg og respekt for både drift og lovgivningsmæssige rammer. Offentlige it-projekter lykkes sjældent på teknik alene; de kræver, at arkitekturen hænger sammen med udbudskrav, forretningsgange, sikkerhedspolitikker og det driftsmandat, organisationen reelt kan bære bagefter. Derfor bruger jeg tid på at lytte til både sagsbehandlere, driftsansvarlige, leverandører og ledelse, før jeg fastlægger et målbillede.
 
-Fra 2012 til 2026, svarende til fjorten år, har konsulenten designet standardiserede skabeloner og styringsprincipper for infrastruktur i Terraform, så flere leverandørteams kan levere ensartet og reproducerbart. Siden 2013 har arbejdet i tretten år desuden omfattet Docker, hvor konsulenten har fastlagt containerstandarder, afviklingsarkitektur og retningslinjer for driftsoverdragelse efter ITIL og TOGAF. Samarbejdet sker dagligt med projektledere, sikkerhedsansvarlige og forretningsrepræsentanter i både klassiske og agile SAFe-leverancer.
+I pressede projektfaser, eksempelvis op til udbudsaflevering, myndighedsgodkendelse eller kritisk overgang til drift, skaber jeg ro ved at skære igennem støjen og fokusere på de få arkitekturbeslutninger, der faktisk afgør fremdriften. Kolleger og opdragsgivere fremhæver ofte, at Testkonsulent 097 er god til at forklare tekniske risici og afvejninger i et klart sprog, så styregrupper kan træffe informerede valg uden at drukne i fagjargon. Jeg arbejder altid efter princippet om sporbarhed: vigtige valg bliver dokumenteret med begrundelse, alternativer og konsekvenser, så næste generation af arkitekter forstår, hvorfor løsningen ser ud, som den gør.
 
-UDDANNELSE OG FORMELLE OPLYSNINGER
-Cand.scient. i datalogi, certificeret i TOGAF og SAFe.
-Sprog: Dansk og engelsk på forhandlingsniveau.
+ARKITEKTURTILGANG OG NØGLEERFARING
+Gennem alle 16 år har jeg haft arkitektrollen i centrum. Jeg har ikke fungeret som klassisk koder i det daglige, men derimod designet overordnede og detaljerede arkitekturer, udarbejdet referencearkitekturer, opstillet designprincipper, ledet tekniske review-fora og sikret sammenhæng mellem forretning, applikation og infrastruktur. Mine faste teknologiske byggesten gennem karrieren har været AWS (16 år), Terraform (14 år) og Docker (13 år), altid anvendt med fokus på standardisering, driftsstabilitet, omkostningsstyring og offentlig forvaltningsskik.
+
+UDVALGTE OPGAVER OG ANSÆTTELSER
+
+Statslig styrelse inden for erhverv og registrering (Offentlig sektor)
+Rolle: Ledende løsnings- og cloudarkitekt
+Periode: I to år fra januar 2025 til december 2026
+
+Styrelsen skulle konsolidere en række ældre selvbetjenings- og sagsbehandlingssystemer på en ny fælles driftsplatform med høje krav til oppetid, sporing og enkel videreudvikling hos flere eksterne leverandører. Jeg blev hentet ind som ledende arkitekt med ansvar for målarkitektur og tekniske rammer for hele programmet.
+
+I hverdagen tegnede jeg målarkitekturen på AWS, herunder kontoopdeling, netværkssegmentering, sikkerhedszoner og skaleringsprincipper for både borgervendte portaler og bagvedliggende sagsbehandling. Jeg fastlagde en fælles modulstruktur i Terraform, som leverandørerne skulle følge, så miljøer kunne oprettes ensartet fra udvikling til produktion uden manuelle afvigelser. Samtidig designede jeg standarder for pakning, opbygning og drift af applikationer i Docker, herunder krav til logning, helbredstjek og skift mellem versioner uden nedetid. Jeg var arkitekt for overgangsstrategien mellem eksisterende og nye løsninger og gennemførte ugentlige arkitekturgennemgange med leverandørernes tekniske eksperter.
+
+Programmet kom i produktion med de første tre hovedsystemer inden for tidsplanen, og styrelsen står nu med et dokumenteret referencegrundlag, som interne arkitekter kan videreføre direkte.
+
+Tværoffentligt digitaliseringsprogram under ministerområde (Offentlig sektor)
+Rolle: Infrastruktur- og løsningsarkitekt
+Periode: Fra februar 2023 til december 2024
+
+Flere statslige myndigheder gik sammen om en fælles datadelings- og udvekslingsplatform, hvor både høj tilgængelighed og klar ansvarsfordeling mellem deltagende institutioner var afgørende. Opgaven krævede en arkitektur, der kunne godkendes af flere uafhængige sikkerheds- og driftsenheder.
+
+Jeg designede den samlede cloudarkitektur på AWS med skarp adskillelse mellem myndighedernes datarum, fælles integrationslag og centrale kontrolfunktioner. Jeg fastlagde skabeloner og retningslinjer for infrastruktur som kode i Terraform, så miljøændringer altid gennemgik sporbar godkendelse og automatisk validering. Derudover tegnede jeg løsningen for isolerede afviklingsmiljøer i Docker til de enkelte integrationskomponenter og udarbejdede arkitekturbeslutningsnotater til programmets arkitekturråd. Jeg koordinerede løbende med både interne sikkerhedsrådgivere og eksterne udviklingshuse for at sikre, at alle krav blev indarbejdet i designet frem for lappet sammen efterfølgende.
+
+Ved afslutningen blev målarkitektur, driftsdesign og governance-model formelt godkendt af programstyregruppen og overdraget til den permanente driftsorganisation.
+
+Kommunalt it-fællesskab for borgervendte løsninger (Offentlig sektor)
+Rolle: Enterprise- og løsningsarkitekt
+Periode: Fra september 2020 til januar 2023
+
+Et fællesskab på tværs af en række danske kommuner ønskede at udskifte en forældet driftssetup med en mere fleksibel platform til borgerhenvendelser, digital posthåndtering og interne sagsflows. Det var afgørende at kunne skalere ved spidsbelastninger som eksempelvis skatte- og indskrivningsperioder uden at binde unødige driftsomkostninger resten af året.
+
+Jeg var arkitekt for den nye platformsmodel på AWS og fastlagde principper for elasticitet, backup, gendannelse og omkostningsovervågning. Jeg designede en genbrugelig opsætning af infrastrukturmoduler i Terraform, så nye kommunale moduler kunne sættes i drift på få dage i stedet for uger. Til applikationsleverandørerne udarbejdede jeg et containerdesign baseret på Docker med klare krav til sikkerhedshærdning, ressourcegrænser og opgradering. Jeg ledede desuden tekniske afklaringsworkshops i forbindelse med udbud og vurderede indkomne løsningsforslag ud fra arkitekturkvalitet og totaløkonomi.
+
+Løsningen gav fællesskabet en mere forudsigelig driftsøkonomi og forkortede tiden fra leverandørleverance til produktionssætning markant. Dokumentationen blev samlet i fællesskabets arkitekturrepository og overdraget til to fastansatte arkitekter.
+
+Regional sundheds- og driftsorganisation (Offentlig sektor)
+Rolle: Løsningsarkitekt
+Periode: Fra foråret 2018 til august 2020
+
+Organisationen stod over for at modernisere en portefølje af administrative og logistiske støttesystemer, der understøttede daglig planlægning og ressourcefordeling. De eksisterende systemer var dyre at vedligeholde og svære at opdatere uden planlagte driftsstop.
+
+Jeg tegnede en ny modulopbygget løsningsarkitektur på AWS med tydelig adskillelse mellem forretningskomponenter og fælles driftsydelser. Jeg fastlagde arkitekturen for infrastrukturstyring i Terraform, så test-, præproduktions- og produktionsmiljøer blev opbygget ud fra samme grundbeskrivelse. Samtidig designede jeg containerstrukturen i Docker for de nye støttesystemer og fastlagde principper for løbende opdateringer uden afbrydelse for brugerne. Jeg deltog fast i forretningsmæssige prioriteringsmøder for at sikre, at tekniske afhængigheder blev synliggjort i god tid.
+
+Resultatet var en stabil overgang for fem centrale støttesystemer, færre driftsforstyrrelser og en klar afviklingsplan for udfasede komponenter.
+
+Statslig tilsyns- og kontrolmyndighed (Offentlig sektor)
+Rolle: Teknisk arkitekt
+Periode: I næsten tre år fra maj 2015 til februar 2018
+
+Myndigheden skulle etablere en ny digital platform til indberetninger og risikobaseret tilsyn. Kravene omfattede fuld revisionssporbarhed, forudsigelig ydeevne ved store indberetningsfrister og mulighed for at udskifte enkeltmoduler over tid.
+
+Som teknisk arkitekt designede jeg løsningens overordnede infrastruktur på AWS med fokus på høj tilgængelighed på tværs af flere zoner og dokumenterede procedurer for katastrofegendannelse. Jeg fastlagde en fælles infrastrukturmodel i Terraform, som erstattede tidligere manuelle opsætningsvejledninger og reducerede konfigurationsfejl mellem miljøer. Jeg var også arkitekt for overgangen til containerbaseret afvikling i Docker, hvor jeg tegnede grænsefladerne mellem applikationslag og driftslag samt opstillede krav til leverandørernes afleveringspakker.
+
+Platformen klarede de første tre store indberetningsrunder uden uplanlagt nedetid, og Testkonsulent 097 afsluttede forløbet med et gennemarbejdet overdragelseskatalog til den interne it-enhed.
+
+Større dansk kommune, central it-afdeling (Offentlig sektor)
+Rolle: Infrastrukturarkitekt
+Periode: Fra oktober 2013 til april 2015
+
+Kommunen ønskede at samle en række decentrale it-løsninger under fælles driftsprincipper og samtidig åbne for hurtigere leverancer fra nye udviklingsteams.
+
+Jeg designede kommunens første strukturerede cloud-fundament på AWS med fokus på sikker adgang, logindsamling og standardiserede netværkszoner. Jeg udarbejdede de overordnede principper for automatiseret miljøetablering med Terraform, så nye projekter fik et ensartet udgangspunkt. I samme periode var jeg arkitekt for de første standardiserede containeropsætninger i Docker til kommunens nyere interne værktøjer og fastlagde krav til vedligeholdelse og versionshåndtering.
+
+Arbejdet lagde det arkitektoniske fundament for kommunens efterfølgende digitaliseringsprojekter og blev overdraget til den nyoprettede arkitekturfunktion.
+
+Offentlig uddannelses- og forskningsinstitution (Offentlig sektor)
+Rolle: It-arkitekt
+Periode: Fra november 2010 til september 2013
+
+Institutionen havde behov for at modernisere sin drifts- og studieadministrationsinfrastruktur og overgå fra lokale serverrum til mere fleksible og skalerbare ressourcer.
+
+Jeg var arkitekt for institutionens tidlige cloudstrategi og designede de første produktions- og testmiljøer på AWS med fokus på sikker adskillelse mellem administrative systemer og eksterne studieportaler. Fra efteråret 2012 fastlagde jeg en mere ensartet og repeterbar måde at beskrive og opbygge infrastrukturen på ved hjælp af Terraform, så miljøopbygningen blev dokumenteret og langt mindre personafhængig. Jeg tegnede derudover integrations- og driftsoverblik på tværs af institutionens leverandører og bistod ledelsen med flerårige tekniske køreplaner.
+
+Forløbet gav institutionen markant højere stabilitet i spidsbelastningsperioder omkring studiestart og eksamen samt en samlet arkitekturdokumentation, som dannede grundlag for de næste års investeringer.
+
+FORMEL BAGGRUND, METODECERTIFICERINGER OG ØVRIGE FORHOLD
+Uddannelse: Cand.polyt. i informationsteknologi, Dansk teknisk universitet, 2009.
+Certificeringer og kurser: TOGAF-certificeret enterprisearkitekt (2015), ITIL Foundation (2012), SAFe for Architects (2021) samt løbende efteruddannelse inden for offentlig digital forvaltning og it-udbud.
+Sprog: Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale, rutineret i internationale leverandørforhandlinger og teknisk dokumentation).
 Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.

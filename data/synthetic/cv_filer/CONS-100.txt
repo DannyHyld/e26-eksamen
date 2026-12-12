@@ -1,22 +1,106 @@
-Testkonsulent 100
-E-mail: konsulent100@example.com
+TESTKONSULENT 100
+Senior it-arkitekt med speciale i offentlige kerneplatforme
+
+Kontaktoplysninger
+Navn: Testkonsulent 100
+Mail: konsulent100@example.com
 Telefon: +45 00 00 01 00
 Adresse: Testvej 100, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-SAMMENDRAG
-Senior løsningsarkitekt med elleve års erfaring i den offentlige sektor (2015 til 2026) samt to års tidligere erfaring som systemudvikler i energisektoren (2013 til 2015). Testkonsulent 100 kombinerer bred forretningsforståelse med skarp struktur i arkitekturarbejdet og erfaring fra både klassisk og agil projektgennemførelse.
+FAGLIG PROFIL OG SAMARBEJDSFORM
+Jeg er en erfaren it-arkitekt med elleve års specialiseret erfaring i den offentlige sektor og yderligere to års tidlig udviklererfaring fra energisektoren. I over et årti har jeg designet, tegnet og kvalitetssikret forretningskritiske løsninger for statslige styrelser, regioner og kommunale fællesskaber med fokus på SAP S/4HANA, Fiori, ABAP og SAP Basis. Mine første to år i energisektoren som udvikler med fokus på ISO 27001 gav mig en stærk grundforståelse for informationssikkerhed, sporbarhed og driftsnær kode, som stadig præger måden, jeg tænker arkitektur på i dag.
 
-ARKITEKTURERFARING I DEN OFFENTLIGE SEKTOR (2015 TIL 2026)
-Gennem elleve år som arkitekt for offentlige styrelser og økonomisystemer har Testkonsulent 100 designet langsigtede løsningsarkitekturer og fastlagt tekniske standarder:
-* SAP Basis (elleve år, 2015 til 2026): Tegnede systemlandskaber, driftsarkitektur og opgraderingsstrategier efter ITIL.
-* ABAP (elleve år, 2015 til 2026): Fastlagde arkitekturprincipper og udvidelsesmodeller for tilpasninger og integrationer.
-* SAP S/4HANA (ti år, 2016 til 2026): Var arkitekt for overgangen til ny kerneplatform, datamodeller og forretningsprocesser.
-* Fiori (ti år, 2016 til 2026): Designede brugerfladearkitektur og rollemodeller til offentlige sagsbehandlere.
+Jeg trives i snitfladen mellem forretningens lovbundne processer og den tekniske realisering. Offentlige organisationer har sjældent gavn af overkomplicerede skrivebordstegninger; de har brug for arkitekturer, der kan forklares tydeligt for beslutningstagere, implementeres af leverandører uden fortolkningstvivl og driftes sikkert gennem mange år. Når jeg indgår i et program, skaber jeg hurtigt overblik over afhængigheder, teknisk gæld og sikkerhedsmæssige konsekvenser. I kritiske faser omkring udbud, arkitekturgodkendelse eller overgang til ny platform er Testkonsulent 100 rolig, systematisk og klar i sine anbefalinger, også når der skal træffes svære prioriteringer mellem standardfunktionalitet og kundespecifikke tilpasninger.
 
-UDVIKLINGSERFARING I ENERGISEKTOREN (2013 TIL 2015)
-I to år arbejdede konsulenten som udvikler i et energiselskab, hvor opgaven bestod i at udvikle, skrive, vedligeholde og fejlrette interne kontrol-, risikostyrings- og rapporteringsværktøjer til efterlevelse af ISO 27001 (to års praktisk kodning).
+ERFARINGSOVERBLIK
+- Arkitekt i den offentlige sektor (11 år, fra november 2015 til december 2026): Design og målarkitektur for SAP Basis (11 år), ABAP (11 år), Fiori (10 år) og SAP S/4HANA (10 år).
+- Udvikler i energisektoren (2 år, fra november 2013 til oktober 2015): Udvikling, vedligeholdelse og fejlretning af interne sikkerheds- og dokumentationsmoduler rettet mod ISO 27001 (2 år).
 
-UDDANNELSE, SPROG OG SIKKERHED
-Cand.merc.(it.), certificeret i TOGAF og SAFe.
-Sprog: Dansk og engelsk flydende.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+OPGAVER SOM ARKITEKT I DEN OFFENTLIGE SEKTOR
+
+Statslig økonomistyrelse (Offentlig sektor)
+Ledende løsningsarkitekt | Marts 2024 til december 2026
+Styrelsen gennemførte en omfattende konsolidering af flere statslige økonomi-, bevillings- og indkøbsprocesser med skærpede krav til revisionsspor, brugervenlighed og driftsstabilitet. Jeg indtrådte som ledende løsningsarkitekt med ansvar for den samlede tekniske sammenhæng på tværs af leverandører og interne enheder.
+- Designede den overordnede målarkitektur på SAP S/4HANA med fokus på standardnære forretningsprocesser og minimal fremtidig vedligeholdelsesbyrde.
+- Fastlagde principper og rollebaseret brugerfladearkitektur i Fiori, så sagsbehandlere og godkendere på tværs af institutioner fik ensartede og tilgængelige arbejdsgange.
+- Var arkitekt for afgrænsningen af kundespecifikke udvidelser i ABAP og udarbejdede bindende designregler for udvidelsesmodeller og opgraderingsvenlighed.
+- Tegnede systemlandskabet og driftsarkitekturen inden for SAP Basis, herunder miljøstrategi, transportveje, kapacitetsplanlægning og sikkerhedskrav.
+- Ledte tekniske designgennemgange i arkitekturrådet og sikrede løbende kvalitetssikring af leverandørernes løsningsbeskrivelser.
+Resultat og overdragelse: Første og anden udrulningsbølge gik i drift som planlagt med fuld opfyldelse af revisions- og driftskrav. Målarkitektur og beslutningslog blev overdraget til styrelsens faste arkitekturteam.
+Teknologier: SAP S/4HANA, Fiori, ABAP, SAP Basis.
+
+Tværkommunalt administrationsfællesskab (Offentlig sektor)
+Teknisk arkitekt | Januar 2022 til februar 2024
+En række kommuner samarbejdede om en fælles platform til regnskab, indkøb og intern afregning og havde behov for at opgradere og strømline det tekniske fundament for at kunne optage flere medlemskommuner.
+- Var arkitekt for opgraderings- og skaleringsdesignet på SAP S/4HANA, så nye kommunale enheder kunne tilkobles efter en fast skabelon.
+- Designede et modulært brugerfladekoncept i Fiori med fokus på selvbetjening og færre manuelle fejl i fakturagodkendelse.
+- Fastlagde retningslinjer for oprydning og re-arkitektur af ældre tilpasninger i ABAP for at nedbringe fejlraten ved systemopdateringer.
+- Tegnede den tekniske drifts- og adgangsmodel i SAP Basis, herunder skarp dataseparation mellem de deltagende kommuner.
+- Udarbejdede tekniske beslutningsoplæg til fællesskabets bestyrelse og deltog i afklaring med den eksterne driftsleverandør.
+Resultat og overdragelse: Platformen optog tre nye medlemskommuner uden større arkitekturændringer, og den samlede driftskompleksitet blev reduceret mærkbart. Alle arkitekturartefakter blev overdraget i fællesskabets dokumentationssystem.
+Teknologier: SAP S/4HANA, Fiori, ABAP, SAP Basis.
+
+Regional forvaltning og hospitalsdrift (Offentlig sektor)
+Løsningsarkitekt | Oktober 2019 til december 2021
+Regionen skulle modernisere sine centrale systemer til forsyningskæde, lagerstyring og intern økonomistyring for at skabe højere forsyningssikkerhed og bedre overblik over vareflow til sygehuse og driftsenheder.
+- Designede løsningsarkitekturen for den nye forsynings- og økonomiløsning på SAP S/4HANA med særligt fokus på høj tilgængelighed i døgndrift.
+- Tegnede løsningen for mobile og webbaserede godkendelses- og bestillingsflader i Fiori til kliniske og administrative medarbejdere.
+- Fastlagde arkitekturen for integrations- og udvidelseslag i ABAP mod eksterne lager- og indkøbspartnere.
+- Var arkitekt for systemlandskab, nødberedskab og opgraderingsvinduer i SAP Basis i samarbejde med regionens it-drift.
+- Gennemførte workshops med både forretning og teknik for at afklare snitflader og undgå modstridende krav i udbuds- og designfasen.
+Resultat og overdragelse: Regionen fik en mere gennemsigtig og robust forsyningsplatform, og Testkonsulent 100 afleverede en komplet arkitektur- og driftsdokumentation til den interne forvaltningsenhed.
+Teknologier: SAP S/4HANA, Fiori, ABAP, SAP Basis.
+
+Statslig infrastruktur- og anlægsmyndighed (Offentlig sektor)
+System- og løsningsarkitekt | Maj 2017 til september 2019
+Myndigheden håndterede flerårige anlægsprojekter med store anlægsbudgetter og ønskede en mere sammenhængende teknisk platform til projektøkonomi, anlægsaktiver og vedligeholdelsesstyring.
+- Designede sammenhængen mellem projektstyring, aktivregnskab og rapportering på SAP S/4HANA.
+- Fastlagde designprincipper og brugerrejser for de nye rapporterings- og registreringsflader i Fiori.
+- Tegnede den tekniske ramme for tilpasninger og datamigreringsprogrammer i ABAP med tydelige krav til testbarhed og ydeevne.
+- Var arkitekt for miljøopbygning, rettighedsstruktur og ydelsesovervågning i SAP Basis gennem hele implementeringsforløbet.
+- Kvalitetssikrede leverandørens detaildesign og sikrede, at afvigelser fra standard blev begrundet og godkendt formelt.
+Resultat og overdragelse: Myndigheden overgik til den nye platform uden afbrydelse af løbende anlægsregnskaber, og løsningen blev overdraget til den interne drifts- og vedligeholdelsesorganisation.
+Teknologier: SAP S/4HANA, Fiori, ABAP, SAP Basis.
+
+Offentlig uddannelses- og administrationsenhed (Offentlig sektor)
+Arkitekt | November 2015 til april 2017
+Enheden stod over for en større modernisering af sine administrative kerneplatforme og ønskede at opbygge en langsigtet teknisk køreplan for overgang til næste generation af systemer.
+- Var arkitekt for sanering og standardisering af det eksisterende systemlandskab i SAP Basis samt fastlæggelse af klare drifts- og sikkerhedsstandarder.
+- Designede kodestandarder og modulopdeling for kundespecifikke løsninger i ABAP, så afhængigheder blev synlige og håndterbare.
+- Udarbejdede fra efteråret 2016 foranalyse og målbillede for en kommende overgang til SAP S/4HANA.
+- Tegnede de første referenceprincipper for en fremtidig udrulning af brugerflader i Fiori med udgangspunkt i sagsbehandlernes daglige arbejdsgange.
+Resultat og overdragelse: Enheden fik et realistisk og gennemarbejdet beslutningsgrundlag for moderniseringen, som efterfølgende dannede basis for indkøb og gennemførelse.
+Teknologier: SAP Basis, ABAP, SAP S/4HANA, Fiori.
+
+TIDLIGERE ANSÆTTELSER SOM UDVIKLER I ENERGISEKTOREN
+
+Regionalt kraftvarme- og energiselskab (Energisektoren)
+Systemudvikler | Juli 2014 til oktober 2015
+Selskabet gennemførte et fokuseret løft af informationssikkerheden på tværs af sine administrative og driftsnære systemer med henblik på certificering efter ISO 27001 og havde brug for interne hjælpeværktøjer til kontrol, logning og dokumentation.
+- Udviklede interne kontrol- og opfølgningsmoduler, der understøttede selskabets faste sikkerhedstjek og ledelsesrapportering under ISO 27001.
+- Skrev og vedligeholdt automatiserede rutiner til registrering af systemændringer, adgangsgennemgange og afvigelseshåndtering i tråd med ISO 27001.
+- Fejlrettede fejl i dataindsamlingen til selskabets interne sikkerhedsoversigter og forbedrede sporbarheden over for ekstern revision.
+- Dokumenterede tekniske kontroller og deltog i afprøvning af beredskabs- og gendannelsesprocedurer sammen med driftsafdelingen.
+Resultat og overdragelse: Selskabet gennemførte sin certificering uden væsentlige anmærkninger, og de udviklede kontrolværktøjer blev overdraget til den interne sikkerheds- og it-enhed.
+Teknologier: ISO 27001.
+
+Dansk el- og forsyningsselskab (Energisektoren)
+Udvikler | November 2013 til juni 2014
+Efter skærpede bestyrelseskrav til dokumenteret informationssikkerhed etablerede forsyningsselskabet et internt projekt til indførelse af strukturerede kontroller efter ISO 27001.
+- Programmerede mindre interne applikationsmoduler til brugerregistrering, ændringslogning og periodisk kontrol af rettigheder i henhold til ISO 27001.
+- Vedligeholdt og fejlrettede eksisterende interne værktøjer til dokumentstyring og risikoregistrering under selskabets ISO 27001-arbejde.
+- Skrev tekniske testcases og bistod med fejlfinding forud for interne sikkerhedsaudits.
+- Samarbejdede tæt med informationssikkerhedsansvarlige om at omsætte formelle krav til enkle, brugbare arbejdsgange for medarbejderne.
+Resultat og overdragelse: Værktøjerne reducerede den manuelle registreringsbyrde ved interne audits og blev overdraget med bruger- og driftsvejledning.
+Teknologier: ISO 27001.
+
+UDDANNELSE, CERTIFICERINGER, SPROG OG SIKKERHEDSGODKENDELSE
+- Cand.merc.(dat.), Dansk handelshøjskole, 2013
+- TOGAF-certificeret arkitekt, 2017
+- SAFe for Architects, 2021
+- ITIL Foundation, 2016
+- Sprog: Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale, rutineret i international leverandør- og arkitekturdialog)
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

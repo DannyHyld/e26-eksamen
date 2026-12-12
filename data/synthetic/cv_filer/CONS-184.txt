@@ -1,10 +1,114 @@
+# CURRICULUM VITAE
+
 Testkonsulent 184
-Testvej 184, 0000 Testby | +45 00 00 01 84 | konsulent184@example.com
+Senior udvikler med dyb erfaring i banksektoren og baggrund fra detailhandlen
+E-mail: konsulent184@example.com
+Telefon: +45 00 00 01 84
+Adresse: Testvej 184, 0000 Testby
+Status: Inaktiv (pt. mellem opgaver efter afsluttet forløb i efteråret 2026)
+Sprog: Dansk (modersmål) og engelsk (flydende i tale og skrift)
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse (ikke sikkerhedsgodkendt)
 
-Gennem atten år i branchen har Testkonsulent 184 opbygget en tung teknisk profil som softwareudvikler, primært i banksektoren og tidligere i detailhandlen. Konsulenten er vant til komplekse forretningsmiljøer og har ofte haft en synlig stemme over for forretningen, herunder ved at deltage i styregruppemøder, hvor tidsplaner, risici og tekniske afhængigheder blev gennemgået med ledelsen. Selve hverdagen har dog altid været forankret i koden.
+---
 
-Fra 2011 til 2026 har Testkonsulent 184 arbejdet femten år som udvikler i banksektoren hos to større danske pengeinstitutter. I de første par år blev fundamentet lagt på kernebankens afviklingsmiljø, og fra 2013 til 2026, altså tretten år, har konsulenten programmeret, vedligeholdt og fejlrettet kritiske kørsler under z/OS. Siden 2015 og frem til 2026 har arbejdet desuden omfattet elleve års intensiv kodning i COBOL samt elleve års udvikling og optimering op mod DB2, især på betalingsafvikling, udlån og lovpligtig indberetning. Fra 2022 til 2026, gennem fire år, har opgaven også indbefattet udvikling af nye integrationstjenester i Azure, hvor gamle bankfunktioner blev koblet op mod moderne kundekanaler. Under disse større moderniseringer deltog konsulenten jævnligt i styregruppemøder for at forklare tekniske flaskehalse, mens den daglige opgave forblev at skrive, teste og rette kode i COBOL, DB2, z/OS og Azure efter Scrum og ITIL-retningslinjer.
+## Om Testkonsulent 184
 
-Inden bankkarrieren arbejdede konsulenten tre år som udvikler i detailbranchen fra 2008 til 2011. Her udviklede vedkommende lager- og kassefunktioner for en dansk butikskæde og brugte to år fra 2009 til 2011 på at skrive og vedligeholde databaseløsninger i MySQL.
+Med atten års praktisk udviklingserfaring fordelt på femten år i banksektoren (2011 til 2026) og tre år i detailhandlen (2008 til 2011) har Testkonsulent 184 opbygget en sjælden kombination af klassisk kernebankudvikling og moderne skymigrering. Hovedarbejdet har gennem hele karrieren været håndværksmæssig kodning, vedligeholdelse, ydeevneoptimering og fejlretning af tunge transaktionssystemer. I banksektoren omfatter den tekniske erfaring tretten år med z/OS, elleve år med COBOL, elleve år med DB2 samt fire års nyere udviklingsarbejde i Azure. Fra årene i detailhandlen medbringer konsulenten desuden to års praktisk udvikling med MySQL.
 
-Uddannet datamatiker med løbende efteruddannelse i agil leverance og kvalitetssikring. Arbejder på dansk og engelsk. Ingen sikkerhedsgodkendelse.
+Samarbejdsformen er pragmatisk, rolig og direkte. Testkonsulent 184 er vant til at indgå i store leveranceprogrammer, hvor forretningens krav møder stramme myndighedsfrister og høje krav til datanøjagtighed. Fordi konsulenten kender koden og dataflowet i detaljer, bliver vedkommende ofte trukket ind som teknisk repræsentant i afklaringsmøder og har i flere projekter deltaget i styregruppemøder for at give retvisende status på kodemæssige afhængigheder, testfremdrift og migreringsrisici. Fokus i hverdagen ligger dog altid på selve udviklingsarbejdet: at skrive ren og testbar kode, rette komplekse produktionsfejl og få gamle og nye platforme til at spille sikkert sammen.
+
+I pressede situationer, for eksempel ved fejl i nattens betalingskørsler eller skarpe cutover-weekender i bankverdenen, arbejder konsulenten systematisk fra log og data ind mod rodårsagen og kommunikerer klart på både dansk og engelsk med udviklere, testere og driftsfolk.
+
+---
+
+## Projekter og ansættelser
+
+### Nordisk finanskoncern (banksektoren), foråret 2024 til efteråret 2026
+Rolle: Seniorudvikler
+
+Finanskoncernen gennemførte et flerårigt moderniseringsprogram, hvor kundevendte kontotjenester, afregningsmoduler og udvalgte rapporteringsstrømme gradvist blev udfaset fra ældre centrale miljøer og nyudviklet i Azure. Formålet var at forkorte lanceringstiden for nye bankprodukter og sænke driftsomkostningerne på udvalgte forretningsområder.
+
+Testkonsulent 184 brugte hovedparten af arbejdstiden på at kode nye integrationstjenester, beregningskomponenter og datavalideringsmoduler i Azure samt skrive automatiserede testsuiter, der verificerede fuld beløbsmæssig overensstemmelse mellem eksisterende kernebankdata og de nye tjenester. I dagligdagen programmerede konsulenten løsninger til fejlhåndtering, genkørsel af fejlede overførsler og logning til revisionsformål, ligesom vedkommende fejlrettede afvigelser indmeldt fra de parallelle testkørsler. Som teknisk sparringspartner for programmets ledelse deltog konsulenten jævnligt i styregruppemøder for at gennemgå tekniske risici og realistiske tidsestimater for kodeleverancerne, mens al ledelse og budgetstyring lå hos programmets projektledelse.
+
+Ved opgavens afslutning i efteråret 2026 var fire centrale forretningsmoduler sat stabilt i produktion i Azure med fuld afstemning mod bankens regnskab, og al kode og testdokumentation var overdraget til det interne udviklingsteam.
+Teknologier i projektet: Azure.
+
+### Større dansk detailbank (banksektoren), 2022 til foråret 2024
+Rolle: Seniorudvikler
+
+Detailbanken igangsatte første bølge af sin overgang fra klassisk kernebank til en hybrid driftsmodel, hvor nye kundetjenester blev bygget i Azure, mens udvalgte kontoberegninger fortsat kørte på z/OS og DB2 i overgangsfasen.
+
+I dette forløb bestod konsulentens daglige kerneopgave i praktisk kodning på begge sider af overgangen. Konsulenten udviklede datapipelines og forretningstjenester i Azure, vedligeholdt og tilpassede tilhørende kørsels- og udtræksrutiner på z/OS, og skrev indtil slutningen af 2023 nye databaseforespørgsler og datamigreringsprogrammer mod DB2 for at sikre konsistente kundedata under parallel drift. Konsulenten fejlrettede ydeevneflaskehalse ved spidsbelastninger omkring månedsskift og skrev detaljerede tekniske kørselsvejledninger til testmiljøerne. Under de kritiske overgangsfaser deltog konsulenten desuden i styregruppemøder for at fremlægge resultater fra tekniske generalprøver og afklare afhængigheder mellem hovedsystemet og de nye tjenester.
+
+Projektet leverede en stabil hybrid løsning uden nedetid for privatkunderne og lagde et gennemtestet teknisk mønster for bankens efterfølgende udfasningstrin.
+Teknologier i projektet: Azure, z/OS, DB2.
+
+### Dansk realkredit- og bankinstitut (banksektoren), 2019 til 2022
+Rolle: Seniorudvikler
+
+Instituttet skulle tilpasse sin låne- og renteberegningskerne til nye regulatoriske rapporteringskrav samt håndtere kraftigt øgede konverteringsbølger på realkreditmarkedet, som lagde stort pres på de natlige batchkørsler.
+
+Konsulenten kodede nye beregningsprogrammer og regulatoriske udtræk i COBOL, optimerede tunge databasetilgange og tabeller i DB2 og vedligeholdt de tilhørende natkørsler og fejlhåndteringsrutiner på z/OS. Hverdagen var præget af tæt teknisk problemløsning: sporing af låsekonflikter i DB2, fejlretning af sjældne afrundingsafvigelser ved førtidsindfrielser og gennemførelse af omfattende ydelsestests inden produktionssætning. Fordi ændringerne berørte lovpligtige indberetninger med faste frister, deltog konsulenten periodisk i styregruppemøder sammen med den ansvarlige leveranceleder for at redegøre for kodekvalitet og restfejl før godkendelse til drift.
+
+Resultatet blev hurtigere natkørsler under konverteringsspidser og fejlfri indberetning til myndighederne fra første termin.
+Teknologier i projektet: COBOL, DB2, z/OS.
+
+### Nordisk erhvervsbank (banksektoren), 2016 til 2019
+Rolle: Udvikler
+
+Erhvervsbanken moderniserede sin betalings- og afstemningsmotor for større virksomhedskunder på tværs af flere nordiske lande for at kunne håndtere hurtigere betalingscyklusser og skærpede krav til transaktionskontrol.
+
+Testkonsulent 184 programmerede nye validerings- og bogføringsmoduler i COBOL, skrev og vedligeholdt komplekse databaseudtræk og indekseringer i DB2 samt sikrede stabil afvikling af produktionsjobs på z/OS. Derudover vedligeholdt konsulenten eksisterende integrationsprogrammer til udenlandske clearingcentraler og fejlrettede produktionshændelser som del af udviklingsteamets fejlvagt. Samarbejdet foregik i blandede dansk- og engelsktalende teams, hvor konsulenten også stod for kodegennemgang og oplæring af nye udviklere i bankens eksisterende kodebase.
+
+Banken opnåede højere gennemløbshastighed på erhvervsbetalinger og et markant fald i manuelle afstemningssager i driftsafdelingen.
+Teknologier i projektet: COBOL, DB2, z/OS.
+
+### Landsdækkende pengeinstitut og bankcentral (banksektoren), 2013 til 2016
+Rolle: Udvikler
+
+Bankcentralen leverede fælles kernebanksystemer til en lang række pengeinstitutter og gennemførte et større vedligeholdelses- og udvidelsesprogram på konto-, kort- og overførselsområdet.
+
+Konsulentens arbejde bestod i daglig nyudvikling og vedligeholdelse af forretningsprogrammer i COBOL, opbygning og tilpasning af tabeller samt ydeevneoptimering i DB2 og teknisk fejlfinding på z/OS ved afbrudte natkørsler. Ved større lovændringer omsatte konsulenten funktionelle specifikationer til produktionsklar kode, skrev testcases og gennemførte sammenligningstests mod historiske produktionsdata for at sikre uændrede resultater på ikke-berørte kundegrupper. Konsulenten bidrog desuden til løbende oprydning i forældede delprogrammer, hvilket gjorde kodebasen lettere at vedligeholde.
+
+De nye moduler blev udrullet til samtlige tilknyttede pengeinstitutter uden større driftshændelser og med tydelig sporbarhed i testdokumentationen.
+Teknologier i projektet: COBOL, DB2, z/OS.
+
+### Regional sparekasse og detailbank (banksektoren), 2011 til 2013
+Rolle: Udvikler (fastansat)
+
+Sparekassen havde behov for ekstra udviklingskapacitet til vedligeholdelse og tilpasning af interne konto-, kunde- og rapporteringsprogrammer samt gradvis overgang til struktureret datalagring i DB2 fra 2012.
+
+Konsulenten skrev og vedligeholdt batch- og transaktionsprogrammer i COBOL på z/OS, rettede produktionsfejl indmeldt fra filialer og driftsafdeling og udviklede fra 2012 nye udtræks- og lagringsrutiner mod DB2. Opgaven gav en grundig indføring i banksektorens regnskabslogik, revisionsspor og strenge krav til ændringshåndtering.
+
+Arbejdet styrkede stabiliteten i de månedlige rente- og gebyrkørsler og sikrede en smidig overgang til de nye datastrukturer.
+Teknologier i projektet: COBOL, z/OS, DB2 (fra 2012).
+
+### Landsdækkende dagligvare- og detailkoncern (detailsektoren), 2009 til 2011
+Rolle: Udvikler (fastansat)
+
+Detailkoncernen udbyggede sit centrale vare- og kampagnesystem til flere hundrede butikker og havde brug for en udvikler til at kode nye funktioner til prisstyring, lageroptælling og salgsopfølgning.
+
+Konsulenten udviklede og vedligeholdt forretningsmoduler og dataudvekslingsprogrammer mellem butikker og hovedkontor samt opbyggede, optimerede og vedligeholdt databaser i MySQL til daglig opsamling af salgs- og lagerbevægelser. En stor del af hverdagen gik med at fejlrette prisafvigelser ved kampagneskift, finjustere langsomme databaseforespørgsler i MySQL og skrive automatiserede kontrolkørsler før ugentlige prisopdateringer.
+
+Løsningen reducerede fejl i butikkernes prisfiler og gav indkøbsafdelingen opdaterede salgstal hver morgen.
+Teknologier i projektet: MySQL.
+
+### Skandinavisk detailkæde inden for bolig og handel (detailsektoren), 2008 til 2009
+Rolle: Udvikler (fastansat)
+
+Som nyuddannet udvikler indgik konsulenten i det interne it-team, der vedligeholdt kædens ordre-, lager- og leverandørprogrammer på tværs af danske og skandinaviske butikker.
+
+Konsulenten programmerede mindre udvidelser til ordrebehandling og varemodtagelse, rettede indmeldte fejl i brugerflader og udskrifter, gennemførte test af nye versioner og dokumenterede arbejdsgange til butikssupporten.
+
+Erfaringen gav et solidt håndværksmæssigt fundament i systematisk kodning, fejlfinding og tæt samarbejde med hverdagens brugere.
+
+---
+
+## Opsummering af erfaring, uddannelse og certificeringer
+
+* **Samlet udviklingserfaring:** 15 år i banksektoren (2011 til 2026) og 3 år i detailhandlen (2008 til 2011)
+* **Teknologier:** z/OS (13 år), COBOL (11 år), DB2 (11 år), Azure (4 år), MySQL (2 år)
+* **Uddannelse:** Datamatiker, dansk erhvervsakademi, afsluttet 2008
+* **Kurser og metodecertificeringer:** Scrum for udviklere (2021), ITIL Foundation (2017), kursus i agil leverance og kvalitetssikring i finansielle it-projekter (2023)
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)
+* **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse

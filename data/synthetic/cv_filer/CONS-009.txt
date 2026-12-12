@@ -1,18 +1,115 @@
-Testkonsulent 009
-Adresse: Testvej 9, 0000 Testby | Tlf.: +45 00 00 00 09 | Mail: konsulent009@example.com
+# Testkonsulent 009
+Testvej 9, 0000 Testby | +45 00 00 00 09 | konsulent009@example.com
 
-Ledelsesprofil
-Erfaren it-projektleder med seksten års erfaring fra medicinalbranchen. Testkonsulent 009 er vant til at styre komplekse leverancer i et reguleret miljø med skarpe krav til dokumentation, kvalitet og tidsplaner.
+*Projektleder i medicinal- og lægemiddelindustrien siden efteråret 2010 (16 års erfaring). Aktuelt inaktiv efter afsluttet program i efteråret 2026. Ingen aktiv sikkerhedsgodkendelse. Arbejdssprog: Dansk.*
 
-Større programmer i medicinalindustrien (2010 til 2026)
-Gennem seksten år i pharmasektoren har konsulenten haft ansvaret for projektstyring, leverandørkoordinering, risikohåndtering og budgetansvar på tværs af produktion, kvalitet og økonomi.
-* Modernisering af kernesystemer: I fire år (2022 til 2026) ledte Testkonsulent 009 udrulningen af SAP S/4HANA og koordinerede forretningsrepræsentanter, testledere og eksterne leverandører frem mod idriftsættelse.
-* Brugerflader og selvbetjening: Gennem fire år styrede konsulenten flere delprojekter med fokus på udrulning af Fiori, hvor fokus lå på træning, interessenthåndtering og godkendelsesforløb.
-* Teknisk opgradering og tilpasninger: I fem år var konsulenten ansvarlig for planer, ressourcer og økonomi i projekter omkring SAP Basis, og gennem fem år ledte vedkommende leverancer med tilretninger i ABAP med fuldt budgetansvar og styregrupperapportering.
+---
 
-Styringsmetoder og uddannelse
-Cand.merc. i projektledelse. Certificeret i PRINCE2 Practitioner, SAFe og ITIL.
+## Lidt om hvem jeg er, og hvordan jeg arbejder
 
-Sprog og status
-Arbejdssprog: Dansk.
-Sikkerhedsgodkendelse: Ingen sikkerhedsgodkendelse.
+Gennem 16 år i medicinalbranchen har jeg lært, at de sværeste dele af et IT-projekt sjældent handler om selve tidsplanen på papiret. De handler om mennesker, afhængigheder mellem produktion, kvalitetssikring og IT, og om at turde skære igennem, når et scope begynder at skride.
+
+Jeg hedder Testkonsulent 009, og jeg har gennem hele min karriere fungeret som projektleder og programleder i regulerede medicinal- og biotekvirksomheder. Min tilgang er direkte, ordentlig og forankret i hverdagen på gulvet. Jeg sidder lige så gerne i en styregruppe med produktionsdirektøren og forhandler budget og risici, som jeg tager en snak med nøglebrugerne i pakkeriet eller kvalitetssikringen om, hvorfor en ny arbejdsgang skaber flaskehalse.
+
+I pressede faser, eksempelvis tæt på en produktionsovergang eller en myndighedsinspektion, skaber jeg ro ved at skære opgaverne helt ind til benet: hvad skal i mål denne uge, hvem ejer beslutningen, og hvilke risici kræver eskalering nu. Jeg lover ikke mere, end holdet kan holde, og jeg følger op til sagen er lukket.
+
+---
+
+## Projekter og ansættelser (nyeste først)
+
+### International medicinalvirksomhed (efteråret 2024 til efteråret 2026)
+**Rolle:** Senior projektleder i medicinalbranchen (pharma)
+
+Virksomheden havde netop indført en ny global kerneplatform på flere produktionssteder, men stod med betydelige udfordringer i både brugergrænseflader, specialtilpasninger og den løbende tekniske stabilitet. Jeg blev hentet ind for at lede et toårigt stabiliserings- og videreudviklingsprogram med fuldt budget- og fremdriftsansvar.
+
+I dagligdagen ledte jeg tre parallelle arbejdsspor på tværs af danske produktionsenheder og centrale IT-grupper. Jeg styrede prioriteringen af nye og forbedrede brugerflader i Fiori i tæt samarbejde med produktionsplanlæggere og lagermedarbejdere, koordinerede rydning og styring af virksomhedens tilpasninger i ABAP og var ansvarlig for, at opgraderinger og løbende vedligeholdelsesvinduer i SAP Basis blev gennemført uden uplanlagte afbrydelser i produktionen. Samtidig styrede jeg den overordnede roadmap og leverandøraftaler omkring virksomhedens løsning på SAP S/4HANA, holdt ugentlige statusmøder med forretningsejere og ledede styregruppemøder hver måned.
+
+Vi fik nedbragt fejlbeholdningen markant, skabt forudsigelige vedligeholdelsesvinduer for fabrikkerne og afsluttet programmet inden for det godkendte budget i efteråret 2026. Overdragelsen skete til en fast intern drifts- og vedligeholdelsesorganisation med klare ansvarsmatricer.
+
+---
+
+### Dansk lægemiddelproducent (efteråret 2022 til efteråret 2024)
+**Rolle:** Program- og projektleder, medicinalproduktion
+
+En mellemstor dansk lægemiddelproducent stod foran et gennemgribende skifte af sin centrale forretningsplatform på tværs af produktion, indkøb, lager og økonomi, hvor strenge dokumentations- og valideringskrav var styrende for hele forløbet.
+
+Her havde jeg ansvaret for den samlede projektplan, bemanding, økonomi og styring af eksterne implementeringspartnere. Mine vigtigste opgaver i forløbet:
+- Ledte selve overgangen til SAP S/4HANA fra analyse og design over test og brugertræning til fuld idriftsættelse på virksomhedens produktionsanlæg.
+- Stod for koordinering og godkendelse af nye rollebaserede arbejdsflader i Fiori, så produktions- og lagerfolk fik færre klik og bedre overblik.
+- Styrede kravstyring, prioritering og accepttest af de nødvendige kundetilpasninger i ABAP, hvor vi skar næsten en tredjedel af de oprindelige ønsker væk for at holde løsningen vedligeholdelsesvenlig.
+- Koordinerede den tekniske klargøring, miljøstyring og overgangsplan med specialisterne i SAP Basis, herunder generalprøver op til selve skiftet.
+- Havde det overordnede budgetansvar og rapporterede løbende risici, økonomi og milepæle til direktion og styregruppe.
+
+Overgangen forløb uden leveringsstop til apoteker og hospitaler, og valideringsdokumentationen bestod den efterfølgende interne gennemgang uden væsentlige anmærkninger.
+
+---
+
+### Nordisk biotek- og medicinalkoncern (efteråret 2021 til efteråret 2022)
+**Rolle:** Teknisk projektleder
+
+Før koncernen kunne gå i gang med sit næste store platformsskifte, var der behov for et målrettet etårigt forprojekt til at få styr på gammel teknisk gæld og skabe orden i det tekniske driftsgrundlag. Jeg ledte projektet i tæt parløb med koncernens driftsansvarlige og leverandører.
+
+Konkret koordinerede jeg en gennemgribende kortlægning og udfasning af forældede specialudviklinger i ABAP, så kun dokumenterede og forretningskritiske udvidelser blev ført videre. Samtidig ledte jeg planlægningen af en omfattende oprydning og konsolidering af test- og produktionsmiljøer under SAP Basis, styrede leverandørernes bemanding og tidsfrister, og sikrede løbende afstemning med koncernens kvalitetssikring omkring ændringshåndtering.
+
+Projektet leverede et opdateret driftsgrundlag og en halveret mængde specialkode, hvilket gav koncernens efterfølgende transformationsprogram en langt roligere opstart.
+
+---
+
+### Kontraktproducent inden for lægemidler (foråret 2019 til efteråret 2021)
+**Rolle:** Projektleder, produktion og kvalitet
+
+Kontraktproducenten havde udvidet med en ny fabrik og havde brug for ensartede arbejdsgange til batchfrigivelse, produktionsopfølgning og kvalitetsdokumentation på tværs af to lokationer.
+
+Testkonsulent 009 ledte projektet fra indledende behovsafdækning til fuld drift på begge fabrikker. Jeg styrede samarbejdet mellem fabrikschefer, kvalitetssikring, planlæggere og eksterne konsulenter, holdt styr på projektets økonomi og tidsplan, og sørgede for at brugeraccepttest og oplæring af skifteholdspersonale blev gennemført uden at bremse den løbende produktion. Undervejs opstod forsinkelser hos en underleverandør, som jeg håndterede ved at omplanlægge udrulningen i to faser, så den mest kritiske produktionslinje stadig gik i drift til aftalt tid. Ved afslutningen blev løsningen og de nye procedurer overdraget til den lokale driftsledelse.
+
+---
+
+### Mellemstor dansk medicinalvirksomhed (i tre år fra foråret 2016 til foråret 2019)
+**Rolle:** IT-projektleder
+
+Virksomheden oplevede stigende efterspørgsel på eksportmarkederne og havde behov for bedre overblik i forsyningskæden samt mere pålidelige planlægningsprocesser mellem indkøb, produktion og distribution.
+
+Som projektleder var jeg ansvarlig for hele leveranceforløbet, som omfattede flere sammenhængende delprojekter uden skarp opdeling i faste del-årstal, da de kørte i bølger styret af produktionskalenderen:
+- Ledte afklaring af forretningskrav med forsyningskæde, produktionsplanlægning og økonomi.
+- Styrede udbud, kontraktforhandling og løbende opfølgning på eksterne leverandører.
+- Koordinerede testforløb, datakvalitetsoprydning og træning af omkring 120 slutbrugere.
+- Stod for styregrupperapportering, risikohåndtering og budgetopfølgning gennem alle tre år.
+- Sørgede for formel aflevering til både forretningsejere og intern IT-support.
+
+Resultatet blev højere leveringssikkerhed, bedre sporbarhed fra råvare til færdig pakning og en mærkbar reduktion i hasteordrer i produktionen.
+
+---
+
+### Forskningsbaseret biotekvirksomhed (efteråret 2013 til foråret 2016)
+**Rolle:** Projektleder
+
+Her havde jeg ansvaret for et tværgående projekt, der skulle samle og forenkle dokument- og godkendelsesprocesser mellem forskningsafdeling, klinisk koordinering og kvalitetssikring. I en organisation præget af stærke faglige specialister lagde jeg stor vægt på tidlig inddragelse og tydelige beslutningspunkter. Jeg ledte projektgruppen på tværs af fire afdelinger, koordinerede løbende afprøvning af nye godkendelsesflows, styrede eksterne rådgivere, udarbejdede uddannelsesmateriale på dansk og fulgte op på ibrugtagningen de første måneder efter opstart. Gennemløbstiden på dokumentgodkendelser blev forkortet betydeligt, og samarbejdet mellem udvikling og kvalitetssikring blev langt mere gennemsigtigt.
+
+---
+
+### Dansk produktionsvirksomhed i medicinalbranchen (efteråret 2010 til efteråret 2013)
+**Rolle:** Junior projektleder og projektkoordinator (fastansat)
+
+Min indgang til medicinalbranchen var tre års fastansættelse i en dansk produktionsvirksomhed med ansvar for mindre og mellemstore forretningsnære IT- og procesprojekter i pakkeri, lager og kvalitet. Jeg koordinerede projektplaner, indkaldte og ledte statusmøder, styrede test- og rettelseslister, fulgte op på leverandørleverancer og sørgede for tæt dialog med skifteholdsledere og medarbejdere i produktionen. Det var her, jeg fik den praktiske forståelse for myndighedskrav, ændringsstyring og samarbejde i produktionsmiljøer, som jeg har bygget videre på lige siden.
+
+---
+
+## Uddannelse, metodecertificeringer og øvrige oplysninger
+
+**Uddannelse:**
+Cand.merc. i projektledelse og organisationsudvikling fra dansk universitet (afsluttet 2010).
+
+**Kurser og metodecertificeringer:**
+- PRINCE2 Practitioner (projektstyring), 2015 (genopfrisket 2022)
+- SAFe Agilist (skaleret agil leverance i større programmer), 2021
+- ITIL Foundation (service- og ændringsstyring), 2014
+- Løbende kurser i valideringsprocesser, leverandørstyring og forandringsledelse i medicinalindustrien
+
+**Sprog:**
+Dansk (modersmål, flydende i skrift og tale).
+
+**Sikkerhedsgodkendelse:**
+Ingen aktiv sikkerhedsgodkendelse.
+
+**Aktuel status:**
+Inaktiv på konsulentmarkedet i en kortere periode efter afsluttet program i efteråret 2026.

@@ -1,10 +1,79 @@
-Testkonsulent 255
-Mail: konsulent255@example.com
+CURRICULUM VITAE
+
+Navn: Testkonsulent 255
+E-mail: konsulent255@example.com
 Telefon: +45 00 00 02 55
 Adresse: Testvej 255, 0000 Testby
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Testkonsulent 255 har fire års erfaring som systemudvikler i den offentlige sektor fra 2022 til 2026. I det daglige samarbejde med forretningen har konsulenten flere gange deltaget i styregruppemøder for at besvare tekniske spørgsmål og udarbejdet korte statusnotater til projektledelsen, mens selve hovedopgaven gennem hele ansættelsen har været praktisk programmering, fejlretning og løbende vedligeholdelse af offentlige fagsystemer.
+OM TESTKONSULENT 255
 
-Fra 2023 til 2026, svarende til tre år, har Testkonsulent 255 udviklet, vedligeholdt og fejlrettet programmoduler på z/OS, hvor driftsstabilitet og præcis overholdelse af offentlige tidsfrister er helt afgørende. Gennem to år fra 2024 til 2026 skrev og tilpassede konsulenten desuden batchkørsler og jobstyring i JCL, så daglige og månedlige opdateringer af borgerdata afvikles uden fejl. I det seneste et år fra 2025 til 2026 har konsulenten programmeret og fejlrettet dataudtræk samt programopslag mod DB2 i tæt dialog med holdets øvrige udviklere og testere.
+Jeg er udvikler med 4 års fokuseret erfaring fra offentlige it-organisationer, hvor jeg arbejder med forretningskritiske systemer på stormaskineplatformen. Mit arbejde er koncentreret om praktisk kodning, vedligeholdelse, fejlretning og stabil drift af løsninger i z/OS, JCL og DB2, hvor nøjagtighed, høj tilgængelighed og sporbarhed er afgørende for borgere og myndigheder.
 
-Arbejdet foregår i et agilt team organiseret efter Scrum med faste ændringsgange efter ITIL. Testkonsulent 255 har gennemført kurser i agil leverance og struktureret fejlfinding, taler og skriver dansk og engelsk flydende og er sikkerhedsgodkendt.
+I samarbejdet med kolleger, driftsfolk og forretningsspecialister er jeg rolig, struktureret og grundig. Jeg sætter mig omhyggeligt ind i eksisterende programlogik og datastrukturer, før jeg ændrer noget, og jeg dokumenterer mine løsninger klart, så de er lette at overtage og drifte videre. Når fejl opstår i natlige kørsler eller centrale registre, arbejder jeg systematisk frem mod rodårsagen og sørger for holdbare rettelser frem for hurtige lappeløsninger. Testkonsulent 255 trives både med selvstændig fordybelse i komplekse kørselsforløb og i tæt makkerskab med mere erfarne udviklere og sagsbehandlere.
+
+TEKNISK PROFIL OG ERFARING
+
+Samlet erfaring: 4 år som udvikler i den offentlige sektor (januar 2023 til december 2026).
+- z/OS: 3 års erfaring med udvikling, vedligeholdelse og fejlretning (januar 2024 til december 2026)
+- JCL: 2 års erfaring med skrivning, tilpasning og fejlretning af jobstrømme (januar 2025 til december 2026)
+- DB2: 1 års erfaring med databaseudvikling, datastrukturer og forespørgsler (januar 2023 til december 2023)
+
+PROJEKTERFARING
+
+Statslig skatte- og borgerservicestyrelse (offentlig sektor)
+Rolle: Systemudvikler | Periode: Januar 2026 til december 2026
+Baggrund: Styrelsen driver centrale beregnings- og afregningssystemer for millioner af borgere og virksomheder, hvor årlige lovændringer kræver præcise opdateringer af både programmer og natlige batchkørsler.
+Konkrete arbejdsopgaver:
+- Udviklede og tilpassede centrale programmoduler i z/OS som følge af nye lovmæssige beregningsregler for årsopgørelse og opkrævning.
+- Skrev og vedligeholdt jobstrømme i JCL til styring af natlige kørsler, afhængigheder og genstart ved fejl.
+- Fejlrettede afvigelser i produktionskørsler og analyserede kørselslogger for at lokalisere flaskehalse og forkerte dataafgrænsninger.
+- Programmerede og afviklede testforløb i testmiljøer for at eftervise korrekte beregninger før idriftsættelse.
+- Samarbejdede dagligt med forretningens fagspecialister og driftsafdelingen om planlægning af produktionssætninger.
+Resultater: Alle lovbundne ændringer gik i produktion til den fastsatte skæringsdato uden fejl i borgerudsendelserne, og den samlede kørselstid på udvalgte natjob blev forkortet.
+Teknologier: z/OS, JCL.
+
+Offentlig pensions- og udbetalingsmyndighed (offentlig sektor)
+Rolle: Programudvikler | Periode: Januar 2025 til december 2025
+Baggrund: Myndigheden skulle konsolidere en række ældre udbetalingsrutiner og øge sporbarheden i de månedlige massekørsler, så fejl kunne opdages og rettes hurtigere før udbetaling.
+Konkrete arbejdsopgaver:
+- Programmerede nye kontroltrin og opdaterede eksisterende programmer i z/OS til validering af udbetalingsgrundlag.
+- Skrev nye og tilpassede eksisterende batchforløb i JCL for at samle tidligere spredte kørsler i en mere overskuelig rækkefølge.
+- Vedligeholdt kørselsdokumentation og genstartsprocedurer til brug for driftspersonalet ved månedsskifter.
+- Fejlrettede fejl i filhåndtering og afgrænsninger, som tidligere havde krævet manuel indgriben under kørsel.
+Resultater: Antallet af manuelle driftsafbrydelser ved månedlige udbetalingskørsler blev mærkbart reduceret, og myndigheden fik et tydeligere overblik over gennemløbstider og fejlmeldinger.
+Teknologier: z/OS, JCL.
+
+Kommunalt it-driftscenter (offentlig sektor)
+Rolle: Udvikler | Periode: Januar 2024 til december 2024
+Baggrund: Driftscentret leverede centrale drifts- og beregningssystemer til en lang række kommuner og havde behov for løbende vedligeholdelse og oprydning i ældre applikationsmoduler.
+Konkrete arbejdsopgaver:
+- Udviklede mindre funktionsudvidelser og rettelser direkte i z/OS efter ønsker fra kommunale brugergrupper.
+- Vedligeholdt eksisterende systemkomponenter og ryddede op i forældet logik for at mindske risikoen for driftsfejl.
+- Fejlrettede indmeldte hændelser fra supporten og fulgte op på rettelser i samarbejde med testansvarlige.
+- Dokumenterede tekniske ændringer og deltog i teamets faste planlægnings- og statusmøder.
+Resultater: Løsningens stabilitet blev forbedret, og gennemløbstiden på almindelige fejlrettelser og ændringsønsker blev forkortet gennem året.
+Teknologier: z/OS.
+
+Statslig registermyndighed (offentlig sektor)
+Rolle: Udvikler | Periode: Januar 2023 til december 2023
+Baggrund: Myndigheden gennemførte en større oprydning og udvidelse af sine centrale grunddataregistre for at sikre højere datakvalitet og hurtigere dataudtræk til andre offentlige myndigheder.
+Konkrete arbejdsopgaver:
+- Udviklede og tilpassede tabeller, visninger og udtræksrutiner i DB2 til understøttelse af nye registreringsfelter.
+- Skrev og optimerede forespørgsler i DB2 for at forbedre svartider ved store datamængder.
+- Programmerede datakontrol- og oprydningsrutiner i DB2, som fandt dubletter og manglende nøglerelationer.
+- Vedligeholdt og fejlrettede eksisterende databaserutiner i tæt samarbejde med registerets datamodellører og testteam.
+Resultater: Datakvaliteten i de berørte registre blev målbart løftet, og flere tunge udtrækskørsler kørte markant hurtigere efter optimeringen.
+Teknologier: DB2.
+
+UDDANNELSE OG CERTIFICERINGER
+
+- Professionsbachelor i softwareudvikling, Dansk Erhvervsakademi (2020 til 2022)
+- Datamatiker, Dansk Erhvervsakademi (2018 til 2020)
+- ITIL 4 Foundation (2024)
+- Professional Scrum Master I (2023)
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+Testkonsulent 255 skriver og taler dansk som modersmål og anvender engelsk ubesværet i teknisk dokumentation og faglig dialog. Jeg har en gyldig sikkerhedsgodkendelse.

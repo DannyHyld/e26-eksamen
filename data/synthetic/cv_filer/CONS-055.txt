@@ -1,15 +1,99 @@
-Testkonsulent 055
+CV: Testkonsulent 055
+Senior it-projektleder i banksektoren
 Mail: konsulent055@example.com
 Telefon: +45 00 00 00 55
 Adresse: Testvej 55, 0000 Testby
+Status: Aktiv freelancekonsulent (opdateret 11. december 2026)
 
-Ledelseserfaring i banksektoren
-Testkonsulent 055 har ni års erfaring som projektleder i banksektoren i perioden 2017 til 2026. Rollen har hele vejen igennem været ren projekt- og leveranceledelse med ansvar for budget, bemanding, tidsplaner, risikostyring og afrapportering til styregrupper, uden hands-on kodning eller teknisk arkitekturdesign.
+NØGLEDATA
+Erfaring: 9 år som projektleder i banksektoren (december 2017 til december 2026)
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Teknisk domæneforståelse fra ledede leverancer: DB2 (3 år), CICS (3 år), COBOL (2 år)
 
-Udvalgte programmer og leverancer
-* Kernebank-opgradering omkring CICS og DB2 (2023 til 2026, tre år): Ledte et stort forretningskritisk program, hvor flere leverandører opdaterede bankens systemer bygget på CICS og DB2. Testkonsulent 055 styrede tidsplan, økonomi og godkendelsesprocesser for CICS-leverancerne og koordinerede testvinduer og driftsafhængigheder for DB2-teamet.
-* Leverancestyring på COBOL-portefølje (2021 til 2023, to år): Havde budget- og fremdriftsansvar for et toårigt vedligeholdelses- og oprydningsprojekt på bankens COBOL-systemer. Vedkommende planlagde ressourcerne i COBOL-leverancerne, håndterede eskaleringer over for forretningen og sikrede, at COBOL-milepælene blev overholdt til aftalt tid og pris.
-* Øvrige bankprojekter (2017 til 2021): Styrede regulatoriske tilpasninger og leverandørskift i bankens kerneforretning, hvor fokus lå på interessenthåndtering, kontraktstyring og samarbejde med forretningsområderne.
+LEDELSESPROFIL OG SAMARBEJDSFORM
+Testkonsulent 055 er en rolig, handlingskraftig og forretningsorienteret it-projektleder med ni års sammenhængende erfaring fra danske og nordiske banker. Fra december 2017 til december 2026 har Testkonsulent 055 ledt komplekse forandrings-, opgraderings- og leveranceprojekter, hvor stramme regulatoriske tidsfrister, høj driftssikkerhed og mange interessenter på tværs af forretning, risikostyring og it er en del af hverdagen.
 
-Certificeringer, sprog og sikkerhed
-PRINCE2 Practitioner, SAFe og ITIL Foundation. Kommunikerer flydende på dansk og engelsk. Testkonsulent 055 er sikkerhedsgodkendt.
+Som projektleder skaber Testkonsulent 055 tydelig retning gennem enkle planer, gennemsigtig risikostyring og tæt opfølgning på aftaler. Vedkommende leder og koordinerer projektets arbejde, holder styr på økonomi, tidsplan, leverandører og afhængigheder, mens arkitekter og udviklere har ansvaret for de tekniske valg og selve koden. Styrken ligger i at binde bankens forretningsområder og de tekniske specialister sammen, så forventninger bliver afstemt i tide, og overraskelser undgås. Under stort pres omkring idriftsættelser, konverteringsweekender eller myndighedsfrister bevarer vedkommende overblikket, træffer rettidige beslutninger og sørger for, at både styregruppe og projektteams hele tiden ved, hvad næste skridt er.
+
+UDVALGTE PROJEKTER I BANKSEKTOREN
+
+Større dansk detailbank (bank)
+Periode: Januar 2025 til december 2026 (2 år)
+Rolle: Senior it-projektleder
+Baggrund: Banken gennemførte et toårigt stabiliserings- og opgraderingsprogram for sine centrale konti-, betalings- og transaktionssystemer baseret på COBOL, DB2 og CICS for at sikre højere robusthed og færre driftsforstyrrelser i spidsbelastningsperioder.
+Ansvar og ledelse:
+* Ledte et tværgående projektteam bestående af interne forretningsrepræsentanter, driftsansvarlige, arkitekter og eksterne udviklingsleverandører.
+* Havde det fulde budgetansvar og styrede tidsplan, milepæle og løbende ressourceallokering gennem hele det toårige forløb.
+* Koordinerede afhængigheder mellem ændringer i COBOL, databaseomlægninger i DB2 og transaktionskomponenter i CICS samt planlagde fælles test- og godkendelsesforløb.
+* Gennemførte ugentlig opfølgning med leveranceledere, håndterede risici og eskalerede beslutningspunkter til styregruppen med klare anbefalinger.
+* Styrede hele idriftsættelsesplanen, beredskabsbemandingen og overgangen til normal drift efter hver delrelease.
+Leverance og resultat: Samtlige planlagte opgraderinger på tværs af COBOL, DB2 og CICS blev sat i drift til tiden og inden for det godkendte budget uden kundevendte driftsafbrydelser.
+Teknologier i projektets leveranceomfang: COBOL, DB2, CICS.
+
+Nordisk finans- og bankkoncern (bank)
+Periode: Januar 2024 til december 2024 (1 år)
+Rolle: It-projektleder
+Baggrund: Koncernen igangsatte et målrettet projekt for at forbedre svartider, rydde op i historiske datamængder og styrke stabiliteten i koncernens centrale banktransaktioner på DB2 og CICS på tværs af nordiske forretningsenheder.
+Ansvar og ledelse:
+* Var ansvarlig for projektets samlede styring, økonomi, tidsplan og leverandørkoordinering på dansk og engelsk.
+* Koordinerede samarbejdet mellem nordiske forretningskontorer, database- og transaktionsspecialister omkring leverancerne i DB2 og CICS samt de interne testteams.
+* Fastlagde mødestruktur, beslutningsgange og statusrapportering til direktionssponsor og styregruppe.
+* Styrede risikolog, ændringsanmodninger og koordinering af testvinduer med bankens øvrige kørende programmer.
+* Sikrede formel forretningsgodkendelse og gennemført overdragelse til driftsorganisationen.
+Leverance og resultat: Projektet blev afsluttet til aftalt tid med dokumenterede forbedringer i svartider og driftssikkerhed omkring DB2 og CICS samt fuld forankring i driften.
+Teknologier i projektets leveranceomfang: DB2, CICS.
+
+Mellemstor dansk erhvervsbank (bank)
+Periode: Juli 2022 til december 2023 (1 år og 6 måneder)
+Rolle: Projektleder
+Baggrund: Banken ønskede at forenkle og forkorte sagsbehandlingstiden i sin kreditbevillingsproces for erhvervskunder gennem strømlinede arbejdsgange og tættere kobling mellem rådgivere og kreditafdeling.
+Ansvar og ledelse:
+* Ledte projektet fra foranalyse og udbud til indførelse i samtlige erhvervscentre.
+* Havde budgetansvar og styrede kontrakter, milepæle og leverancegodkendelser over for eksterne samarbejdspartnere.
+* Koordinerede kravindsamling, brugertest og uddannelse med erhvervsrådgivere, kreditchefer og compliance.
+* Rapporterede månedligt til styregruppen om fremdrift, økonomi, risici og gevinstrealisering.
+Leverance og resultat: Den nye kreditproces blev taget i brug på tværs af erhvervsområderne, og gennemløbstiden på standardbevillinger blev nedbragt markant.
+
+Regional dansk sparekasse og bank (bank)
+Periode: Januar 2021 til juni 2022 (1 år og 6 måneder)
+Rolle: Leveranceprojektleder
+Baggrund: Skærpede krav til kundekendskab, løbende dokumentation og myndighedsindberetning krævede en samlet omlægning af bankens interne arbejdsgange og kontrolprocesser.
+Ansvar og ledelse:
+* Var ansvarlig for planlægning, fremdrift og koordinering på tværs af jura, drift, kundeservice og it-leverancer.
+* Styrede projektets økonomi, afhængigheder og risikoarbejde frem mod de ufravigelige myndighedsfrister.
+* Ledte forberedelsen af accepttest, undervisningsmateriale og forretningsmæssig parathed før udrulning.
+* Koordinerede fejlprioritering og opfølgning i den første driftsperiode efter idriftsættelse.
+Leverance og resultat: Alle regulatoriske krav blev opfyldt inden fristen, og organisationen overtog klare rutiner for den løbende vedligeholdelse.
+
+Nordisk investerings- og erhvervsbank (bank)
+Periode: Juli 2019 til december 2020 (1 år og 6 måneder)
+Rolle: It-projektleder
+Baggrund: Efter et strategisk opkøb skulle banken samle produktporteføljer, kunderegistreringer og rapporteringsgange fra den tilkøbte enhed ind i koncernens eksisterende rammer.
+Ansvar og ledelse:
+* Ledte sammenlægningsprojektets arbejdsstrømme på tværs af to lande med daglig koordinering på både dansk og engelsk.
+* Styrede generalprøver, konverteringsweekender, kommunikationsplaner og beredskab i tæt samarbejde med drifts- og kundechefer.
+* Havde ansvar for projektbudget, risikostyring og faste styregruppemøder med topledelsen.
+* Håndterede leverandørafsnit og sikrede klar ansvarsfordeling mellem interne og eksterne ressourcer.
+Leverance og resultat: Sammenlægningen blev gennemført efter planen i den aftalte konverteringsweekend med fuld overblik over kundernes engagementer fra første bankdag.
+
+Dansk lokal- og detailbank (bank)
+Periode: December 2017 til juni 2019 (1 år og 6 måneder)
+Rolle: Projektleder
+Baggrund: Banken gennemførte et moderniseringsinitiativ for at give privatkunder enklere selvbetjeningsforløb og give rådgiverne bedre støtte i forberedelsen til kundemøder.
+Ansvar og ledelse:
+* Ledte projektgruppen og styrede tidsplan, budget, interessenter og løbende leveranceopfølgning.
+* Koordinerede inddragelsen af filialledere, rådgivere og eksterne leverandører gennem hele forløbet.
+* Planlagde pilotafprøvning i udvalgte filialer, opsamlede erfaringer og styrede den efterfølgende bredere udrulning.
+* Sikrede overlevering af projektets dokumentation og opfølgningsmål til forretningen.
+Leverance og resultat: De nye arbejdsgange blev taget i brug i alle filialer inden for rammen for både tid og økonomi, og kundetilfredsheden med rådgivningsforløbene steg.
+
+METODECERTIFICERINGER OG UDDANNELSE
+* Cand.merc. i projektledelse og organisationsstyring, dansk handelshøjskole (2017)
+* PRINCE2 Practitioner
+* SAFe Agilist (Scaled Agile Framework)
+* Scrum Master certificering
+* ITIL Foundation i it-serviceledelse
+
+SPROG OG SIKKERHEDSGODKENDELSE
+Testkonsulent 055 taler og skriver flydende dansk og engelsk og er vant til internationale styregrupper og leverandørsamarbejder på begge sprog. Vedkommende har en gyldig sikkerhedsgodkendelse, som er aktiv i december 2026.

@@ -1,16 +1,143 @@
+CURRICULUM VITAE
+
 Testkonsulent 178
 Mail: konsulent178@example.com
 Telefon: +45 00 00 01 78
 Adresse: Testvej 178, 0000 Testby
+Status: Aktiv freelancekonsulent
+Sprog: Dansk og engelsk
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse
 
-Karriereforløb
-Testkonsulent 178 kombinerer seks års erfaring som data- og løsningsarkitekt i energisektoren med en tidligere baggrund på tre år som systemudvikler i detailhandlen. Kombinationen giver en jordnær tilgang til arkitekturdesign, hvor løsninger er realistiske at bygge og drive.
+NØGLEOVERBLIK
 
-Nuværende rolle: Dataarkitekt i energisektoren (2020 til 2026)
-Siden 2020 har konsulenten været arkitekt for store dataplatforme til målerdata, elproduktion og forbrugsanalyser hos energiselskaber. Gennem alle seks år har vedkommende designet datapipelines og behandlingsmønstre omkring Spark. Fra 2023 til 2026, altså tre år, har Testkonsulent 178 desuden fastlagt arkitekturstandarder for analyse- og beregningskomponenter i Python. I de seneste to år fra 2024 til 2026 har arkitekturarbejdet også omfattet design af datamodeller og forespørgselslag i SQL samt udformning af rapporteringsarkitektur i Power BI til handels- og driftsenheder.
+- 6 års erfaring som arkitekt i energisektoren (2020 til 2026): Spark (6 år), Python (3 år), Power BI (2 år) og SQL (2 år).
+- 3 års tidligere erfaring som udvikler i detailhandlen (2017 til 2020): heraf 1 år med SAP Basis.
+- Arbejdssprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
 
-Tidligere rolle: Systemudvikler i detailhandlen (2017 til 2020)
-Før skiftet til arkitektrollen arbejdede konsulenten tre år som udvikler i detailbranchen. Her programmerede, fejlrettede og vedligeholdt vedkommende interne butiks- og driftsløsninger i tæt samarbejde med forretningen. I det sidste år, fra 2019 til 2020, bestod udviklingsopgaverne i et års praktisk arbejde med vedligeholdelse, tilpasninger og fejlretning omkring SAP Basis.
+PERSONLIG OG FAGLIG PROFIL
 
-Kurser og formalia
-Kurser i TOGAF, Scrum og agil leverance. Begår sig ubesværet på dansk og engelsk. Ingen sikkerhedsgodkendelse.
+Jeg kombinerer seks års erfaring som arkitekt i energisektoren med en tidligere baggrund på tre år som udvikler i detailhandlen. Den kombination gør, at jeg både kan tegne robuste, langsigtede data- og løsningsarkitekturer og samtidig vurdere de praktiske konsekvenser for de udviklere og driftsfolk, der skal bygge og vedligeholde løsningen bagefter.
+
+I samarbejdet med kunder er Testkonsulent 178 analytisk, direkte og løsningsorienteret. Energisektoren er præget af store mængder tidsseriedata, løbende lovgivningskrav, markedsmæssige ændringer og høj følsomhed over for driftsfejl i forsyning og afregning. Her trives jeg med at omsætte forretningsmæssige mål fra handel, netdrift og analyse til tydelige arkitekturprincipper og konkrete datamodeller. Jeg kommunikerer klart med både forretningsejere, projektledere og tekniske teams på dansk og engelsk, og jeg gør en dyd ud af at dokumentere de fravalg og kompromiser, som enhver arkitektur rummer.
+
+Når projekter rammes af stramme deadlines eller skiftende datakilder, holder jeg fast i en enkel regel: få styr på datakontrakter, ejerskab og testbarhed, før kompleksiteten vokser. Det skaber ro i udviklingsteams og gør overdragelsen til kundens egen organisation væsentligt lettere.
+
+DEL 1: ARKITEKTPROJEKTER I ENERGISEKTOREN (2020 TIL 2026)
+
+Regionalt energiselskab med elnet og fjernvarme
+Periode: December 2024 til december 2026
+Rolle: Data- og løsningsarkitekt
+Branche: Energi
+
+Forretningsmæssig baggrund: Energiselskabet skulle samle data fra både elnet, fjernvarme og kundemålere i en fælles analyse- og rapporteringsplatform for bedre at kunne forudsige spidsbelastninger, understøtte tarifplanlægning og levere nøjagtige opgørelser til myndigheder og ledelse.
+
+Hvad jeg udførte:
+- Designede den samlede arkitektur for indsamling, transformation og udstilling af måler- og netdata på tværs af selskabets forsyningsområder.
+- Var arkitekt for skalerbar databehandling af højopløselige tidsserier i Spark, herunder opdeling i tydelige datalag fra rådata til kuraterede datasæt.
+- Fastlagde arkitekturmønstre og kodeprincipper for beregnings- og kvalitetsmoduler i Python.
+- Tegnede løsningen for den analytiske datamodel og forespørgselslaget baseret på SQL.
+- Designede rapporteringsarkitekturen, semantiske modeller og styringsprincipper for selvbetjening i Power BI.
+- Gennemførte løbende arkitekturafklaringer med forretningsområder, driftsteam og eksterne konsulenter samt udarbejdede beslutningsnotater til styregruppen.
+
+Resultater og overdragelse: Platformen kom i fuld drift for både netplanlægning og ledelsesrapportering og erstattede flere fragmenterede udtræk. Ved afslutningen blev arkitekturbeskrivelser, datakontrakter og overvågningsprincipper overdraget til selskabets interne arkitekt- og datateam.
+Teknologier i projektet: Spark, Python, Power BI, SQL.
+
+Nordisk energihandels- og produktionsselskab
+Periode: Efteråret 2023 til november 2024
+Rolle: Løsningsarkitekt
+Branche: Energi
+
+Forretningsmæssig baggrund: Selskabet håndterede produktion og handel med vedvarende energi på tværs af flere nordiske markeder og havde brug for en hurtigere og mere ensartet arkitektur til kortsigtede produktionsprognoser og efterfølgende markedsafregning. Projektet foregik i et internationalt miljø med engelsk og dansk som arbejdssprog.
+
+Hvad jeg udførte:
+- Designede målarkitekturen for den nye beregningsplatform, som samlede vejrdata, produktionsmålinger og markedspriser.
+- Var arkitekt for distribueret databehandling og parallelle beregningskørsler i Spark, så prognoser kunne opdateres inden for stramme handelsvinduer.
+- Fastlagde struktur, grænseflader og genanvendelige komponenter til prognose- og valideringslogik i Python.
+- Tegnede løsningen for sporbarhed og genkørsel af historiske beregninger til brug ved revision og afregningskontrol.
+- Sparrede tæt med forretningsanalytikere og produktejer om prioritering af tekniske krav og håndtering af datakvalitetsafvigelser.
+
+Resultater og overdragelse: Beregningstiden for dagens prognosekørsler blev reduceret mærkbart, og handelsteamet fik langt større gennemsigtighed i datagrundlaget. Arkitekturen blev overdraget til det interne platformsteam med komplet teknisk dokumentation.
+Teknologier i projektet: Spark, Python.
+
+Landsdækkende forsynings- og energikoncern
+Periode: 2021 til efteråret 2023
+Rolle: Teknisk arkitekt
+Branche: Energi
+
+Forretningsmæssig baggrund: Efter indførelsen af fjernaflæste målere steg datamængderne kraftigt, og koncernens eksisterende batchløsninger kunne ikke længere følge med. Der var behov for en ny arkitektur til behandling af store datamængder til netanalyse og forbrugsafregning.
+
+Hvad jeg udførte:
+- Designede en ny skalerbar databehandlingsarkitektur baseret på Spark til håndtering af millioner af daglige måleraflæsninger.
+- Var arkitekt for partitioneringsstrategi, fejltolerance og genkørselsmønstre ved forsinkede eller ufuldstændige målerfiler.
+- Tegnede løsningen for grænseflader mellem den nye databehandlingsplatform og koncernens afregnings- og driftsfunktioner.
+- Fastlagde tekniske retningslinjer for ydeevnetest, kapacitetsplanlægning og driftsovervågning.
+- Deltog i koncernens arkitekturforum og kvalitetssikrede løsningsforslag fra tilstødende projekter.
+
+Resultater og overdragelse: Koncernen fik en stabil databehandlingskerne, som klarede spidsbelastninger ved månedsskifte uden forsinkelser. Testkonsulent 178 overleverede arkitekturen via strukturerede gennemgange med drifts- og udviklingsorganisationen.
+Teknologier i projektet: Spark.
+
+Dansk vind- og vedvarende energiselskab
+Periode: 2020 til 2021
+Rolle: Arkitekt
+Branche: Energi
+
+Forretningsmæssig baggrund: Selskabet ønskede at udnytte driftsdata fra produktionsanlæg langt bedre for at planlægge vedligeholdelse proaktivt og reducere uplanlagte driftsstop.
+
+Hvad jeg udførte:
+- Designede det overordnede arkitekturkoncept for opsamling og klargøring af sensordata fra energianlæg i Spark.
+- Fastlagde datastrukturer og standarder for kvalitetssikring af rå måledata før videre analyse.
+- Tegnede løsningen for sammenkobling af tekniske driftsdata med selskabets vedligeholdelsesplaner.
+- Udarbejdede beslutningsgrundlag for ledelsen om etapevis udbygning af løsningen.
+
+Resultater og overdragelse: Pilotplatformen blev sat i drift for de første anlæg og dannede det tekniske grundlag for selskabets videre arbejde med datadrevet vedligeholdelse.
+Teknologier i projektet: Spark.
+
+DEL 2: TIDLIGERE ERFARING SOM UDVIKLER I DETAILHANDLEN (2017 TIL 2020)
+
+Større dansk detailkoncern
+Periode: 2019 til 2020
+Rolle: Udvikler
+Branche: Detail
+
+Forretningsmæssig baggrund: Detailkoncernen gennemførte en konsolidering af sine centrale forretnings- og driftsmiljøer for at øge stabiliteten op til årets travleste salgsperioder.
+
+Hvad jeg udførte:
+- Udviklede, skrev og tilpassede tekniske driftsrutiner og automatiseringer omkring SAP Basis.
+- Vedligeholdt og fejlrettede konfigurationer, kørselsplaner og transportforløb på tværs af udviklings-, test- og produktionsmiljøer i SAP Basis.
+- Programmerede støttefunktioner til overvågning af kørslers svartider og ressourceforbrug ved spidsbelastning.
+- Deltog i opgraderingsweekender, fejlfinding og systematisk test før idriftsættelse.
+
+Resultater og overdragelse: Driftsstabiliteten under årets højsæsoner blev forbedret markant med færre afbrudte natkørsler, og alle vedligeholdelsesrutiner blev overdraget til koncernens faste driftsgruppe.
+Teknologier i projektet: SAP Basis.
+
+Landsdækkende butikskæde i detailbranchen
+Periode: 2017 til 2019
+Rolle: Systemudvikler (fastansat)
+Branche: Detail
+
+Forretningsmæssig baggrund: Butikskæden udbyggede sine interne applikationer til håndtering af varemodtagelse, prisopdateringer og løbende beholdningskontrol mellem centrallager og butikker.
+
+Hvad jeg udførte:
+- Udviklede og programmerede nye forretningsmoduler til varemodtagelse og afvigelseshåndtering i butikkerne.
+- Skrev og vedligeholdt funktioner til automatisk opdatering af kampagnepriser og vareinformation.
+- Fejlrettede driftsproblemer indmeldt fra butikspersonale og lageroperatører i tæt dialog med supporten.
+- Deltog i kodereviews, enhedstest og løbende forbedring af ydeevne og vedligeholdelsesvenlighed.
+
+Resultater og overdragelse: Butikkerne fik hurtigere og mere pålidelige vareopdateringer, og de udviklede moduler indgik som en fast del af kædens daglige drift ved min overgang til ny opgave.
+
+UDDANNELSE, CERTIFICERINGER OG ØVRIGT
+
+Uddannelse
+- Civilingeniør i softwareteknologi, Dansk teknisk universitet (2017)
+
+Kurser og metodecertificeringer
+- TOGAF Foundation (arkitekturmetode)
+- Scrum og agil leverance i praksis
+- ITIL Foundation (service- og driftsledelse)
+
+Sprog
+- Dansk: Modersmål, flydende i skrift og tale
+- Engelsk: Flydende i skrift og tale
+
+Sikkerhedsgodkendelse
+- Ingen aktiv sikkerhedsgodkendelse

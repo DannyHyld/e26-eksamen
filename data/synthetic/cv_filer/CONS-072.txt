@@ -1,12 +1,120 @@
-Testkonsulent 072
-Testvej 72, 0000 Testby | +45 00 00 00 72 | konsulent072@example.com
+CV FOR TESTKONSULENT 072
 
-Gennem femten år fra 2011 til 2026 har Testkonsulent 072 arbejdet som it-arkitekt i energisektoren med ansvar for at fastlægge langtidsholdbare løsninger til forsyning, økonomi og driftsplanlægning. Fra starten i 2011 har konsulenten været arkitekt for både SAP S/4HANA og SAP Basis, hvilket i dag udgør femten års erfaring med hvert område. Opgaverne har omfattet udarbejdelse af målarkitekturer, teknisk styring af større opgraderinger og løbende afstemning mellem forretningens krav og driftsorganisationens rammer.
+Kontaktoplysninger
+Navn: Testkonsulent 072
+E-mail: konsulent072@example.com
+Telefon: +45 00 00 00 72
+Adresse: Testvej 72, 0000 Testby
+Status: Aktiv selvstændig konsulent
+Sikkerhedsgodkendelse: Har gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål)
 
-Siden 2012 har Testkonsulent 072 desuden haft fjorten års arkitekterfaring med ABAP, hvor fokus har været på at tegne udvidelsesmodeller, fastlægge grænseflader og sikre ensartede designprincipper for interne og eksterne udviklingsteams. Fra 2015 til 2026, svarende til elleve år, har konsulenten ligeledes designet brugergrænsefladearkitekturer baseret på Fiori, så medarbejdere på kraftværker, i kundeservice og i administrationen arbejder i sammenhængende forløb. I hele perioden har konsulenten deltaget i arkitekturråd, udarbejdet beslutningsgrundlag til ledelser og understøttet agile leverancer efter SAFe og TOGAF.
 
-FAKTALISTE
-* Rolle og branche: Arkitekt, 15 år i energisektoren.
-* Kurser og certificeringer: TOGAF, SAFe og ITIL.
-* Sprog: Dansk.
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+PROFIL OG ARBEJDSFORM
+
+Testkonsulent 072 er en erfaren it-arkitekt med 15 års sammenhængende virke i energisektoren. Gennem hele karrieren har omdrejningspunktet været at skabe robuste, gennemskuelige og langtidsholdbare løsnings- og systemarkitekturer omkring SAP S/4HANA, SAP Basis, ABAP og Fiori. Hvor mange projekter i forsynings- og energibranchen kæmper med voksende kompleksitet og historiske specialløsninger, arbejder Testkonsulent 072 målrettet på at holde arkitekturen enkel, dokumenteret og til at drive mange år frem.
+
+Rollen i projekterne er konsekvent arkitektens. Konsulenten tegner målbilleder, fastlægger principper, udarbejder beslutningsoplæg til arkitekturråd og sparrer tæt med udviklingsteams, driftsspecialister og forretningsejere. Der skrives ikke daglig produktionskode, men den mangeårige indsigt i både ABAP, Fiori, SAP Basis og SAP S/4HANA gør det muligt at stille skarpe tekniske krav, gennemgå løsningsforslag i dybden og opdage arkitektoniske faldgruber, før de bliver dyre at rette.
+
+I pressede forløb, eksempelvis op til regulatoriske ændringer i el- og varmeafregningen eller ved større opgraderinger af systemlandskaber, bidrager Testkonsulent 072 med ro, tydelige prioriteringer og et sprog, som både ledelse og teknikere kan arbejde ud fra. Samarbejdet bygger på ærlige afvejninger mellem standardfunktionalitet, kundetilpasninger, driftsomkostninger og sikkerhed. Erfaringen spænder over 15 år med SAP S/4HANA og SAP Basis, 14 år med arkitektur for ABAP samt 11 år med brugergrænsefladearkitektur i Fiori, alt sammen inden for energisektoren.
+
+
+ERFARINGSHISTORIK I ENERGISEKTOREN
+
+Foråret 2024 til december 2026
+Landsdækkende forsynings- og netselskab (energi)
+Rolle: Ledende løsningsarkitekt
+
+Selskabet stod over for en omfattende modernisering af sin afregnings-, anlægs- og kundeserviceplatform som følge af nye krav til dataudveksling, fleksibelt forbrug og skærpet driftssikkerhed i kritisk infrastruktur. Testkonsulent 072 blev hentet ind som ansvarlig for den samlede tekniske målarkitektur på tværs af flere leverancestrømme.
+
+I hverdagen designede konsulenten den overordnede applikations- og integrationsarkitektur omkring SAP S/4HANA, så forretningens kerneprocesser kunne holdes så tæt på standard som muligt. Konsulenten fastlagde klare arkitekturprincipper for, hvornår og hvordan kundetilpasninger måtte opbygges i ABAP, og gennemgik løbende løsningsbeskrivelser fra udviklingsteamet. Samtidig tegnede konsulenten en samlet brugeroplevelses- og rollemæssig arkitektur i Fiori til både kundeservice og sagsbehandlere i marken. På det tekniske fundament designede Testkonsulent 072 systemlandskab, miljøadskillelse, opgraderingsvinduer og sikkerhedsrammer i SAP Basis i tæt dialog med selskabets driftsansvarlige. Derudover deltog konsulenten i arkitekturråd og præsenterede beslutningsgrundlag for programledelsen.
+
+Indsatsen resulterede i en vedtaget målarkitektur, der halverede mængden af planlagte specialløsninger og gav programmet en fælles teknisk retning. Alle arkitekturdokumenter, principkataloger og overgangsplaner blev overdraget til selskabets interne arkitektgruppe.
+Anvendte teknologier: SAP S/4HANA, SAP Basis, ABAP, Fiori.
+
+
+Fra 2022 til foråret 2024
+Regionalt energiselskab (energi)
+Rolle: Senior ERP- og løsningsarkitekt
+
+Efter en fusion mellem to regionale forsyningsvirksomheder skulle selskabet samle økonomi, vedligehold og kundeafregning på én fælles platform. Opgaven var kendetegnet ved stramme tidsfrister, forskelligartede arbejdsgange og høje krav til ubrudt fakturering.
+
+Testkonsulent 072 var arkitekt for sammenlægningen af de to selskabers løsninger i SAP S/4HANA og fastlagde den overordnede datamigrerings- og konsolideringsarkitektur. Konsulenten tegnede løsningen for fælles brugerflader og godkendelsesflows i Fiori, så medarbejdere på tværs af de tidligere selskaber mødte ensartede arbejdsbilleder fra første dag. For eksisterende og nye udvidelser fastlagde konsulenten struktur, modulopdeling og kvalitetssikringskrav for ABAP, så teknisk gæld fra de gamle miljøer ikke fulgte med over. Endelig designede konsulenten det nye systemlandskab, autorisationsstrukturen og driftsmodellen i SAP Basis, herunder retningslinjer for transportstyring og genopretning.
+
+Sammenlægningen blev gennemført efter planen uden afbrydelser i kundernes afregning, og selskabet overtog et ensartet og veldokumenteret arkitekturgrundlag.
+Anvendte teknologier: SAP S/4HANA, SAP Basis, ABAP, Fiori.
+
+
+I to år fra 2020 til 2022
+Nordisk vind- og kraftvarmeproducent (energi)
+Rolle: Teknisk arkitekt
+
+Virksomheden udbyggede sin portefølje af produktionsanlæg og havde behov for en mere sammenhængende løsning til teknisk vedligehold, reservedelsstyring og anlægsregnskab. Eksisterende processer var fragmenterede, og teknikere i marken savnede tidssvarende adgang til arbejdsordrer.
+
+Konsulenten var arkitekt for en ny vedligeholdelses- og forsyningskædearkitektur i SAP S/4HANA, der forbandt anlægsregistrering, indkøb og økonomi i et samlet forløb. Der blev tegnet en ny mobil og rollebaseret brugerfladearkitektur i Fiori til driftsteknikere og planlæggere. Samtidig fastlagde konsulenten klare rammer for udvidelser og udvekslingspunkter i ABAP og gennemførte faste designgennemgange sammen med leverandørens udviklere. På drifts- og platformssiden designede konsulenten kapacitetsplanlægning, systemovervågningsprincipper og sikkerhedshærdning i SAP Basis.
+
+Løsningen skabte langt bedre overblik over planlagt og akut vedligehold på anlæggene og reducerede fejlregistreringer markant. Arkitekturdokumentationen blev overleveret til virksomhedens drifts- og applikationsansvarlige.
+Anvendte teknologier: SAP S/4HANA, SAP Basis, ABAP, Fiori.
+
+
+Fra 2018 til 2020
+Større dansk fjernvarmeselskab (energi)
+Rolle: Enterprise- og løsningsarkitekt
+
+Fjernvarmeselskabet gennemførte en strategisk fornyelse af sine kerneprocesser inden for målerhåndtering, forbrugrafregning og anlægsinvesteringer. Målet var at styrke datakvaliteten og gøre det hurtigere at indføre nye tarifmodeller.
+
+Testkonsulent 072 tegnede målarkitekturen for det nye kernefundament i SAP S/4HANA og kortlagde samspillet mellem kundestyring, målerdata og økonomistyring. Konsulenten designede nye selvbetjenings- og sagsbehandlingsbilleder i Fiori i tæt samarbejde med forretningens nøglebrugere. For de forretningsspecifikke beregningsregler fastlagde konsulenten en afgrænset udvidelsesarkitektur i ABAP, som sikrede, at opgraderinger kunne gennemføres med minimal eftertilpasning. I SAP Basis designede konsulenten en højtilgængelighedsopsætning, adgangskontrol og driftsrutiner tilpasset kritisk varmeforsyning.
+
+Selskabet opnåede en mere skalerbar platform og kunne rulle nye afregningsmodeller ud væsentligt hurtigere end tidligere.
+Anvendte teknologier: SAP S/4HANA, SAP Basis, ABAP, Fiori.
+
+
+I tre år fra 2015 til 2018
+Dansk energihandels- og forsyningskoncern (energi)
+Rolle: Systemarkitekt
+
+Koncernen voksede gennem både organisk udvikling og opkøb og havde behov for en mere ensartet og sikker it-arkitektur på tværs af handel, afregning og koncernøkonomi.
+
+Konsulenten designede koncernens fælles løsningsarkitektur på SAP S/4HANA med tydelig adskillelse mellem kerneprocesser og lokale særkrav. Det var i denne periode, at konsulenten introducerede og tegnede de første sammenhængende brugerfladekoncepter i Fiori til økonomi- og indkøbsafdelingerne. Samtidig fastlagde konsulenten kodnings- og dokumentationsstandarder for ABAP og godkendte alle større tekniske designs før implementering. På basisområdet designede konsulenten miljøopbygning, brugerstyring og patchstrategi i SAP Basis på tværs af udviklings-, test- og produktionssystemer.
+
+Projektet lagde en stabil arkitektonisk linje, som koncernen efterfølgende byggede flere opkøbte selskaber ind på uden at miste kontrol over driftsomkostningerne.
+Anvendte teknologier: SAP S/4HANA, SAP Basis, ABAP, Fiori.
+
+
+Fra 2013 til 2015
+Regionalt elnetselskab (energi)
+Rolle: Løsningsarkitekt
+
+Elnetselskabet moderniserede sin styring af netanlæg, projektøkonomi og vedligeholdelsesplaner for at imødekomme stigende investeringer i elnettet.
+
+Her var Testkonsulent 072 arkitekt for den samlede løsning i SAP S/4HANA og udarbejdede løsningsbeskrivelser for både forretningsprocesser og tekniske grænseflader. Konsulenten fastlagde strukturerede designmønstre for tilpasninger og rapportering i ABAP, så udviklingsteamet arbejdede efter ensartede principper. I SAP Basis tegnede konsulenten systemlandskab, systemkopieringsstrategi og roller til sikker adgangsstyring i tæt samspil med driftsleverandøren.
+
+Løsningen blev sat i drift til aftalt tid og gav selskabet bedre styring af anlægsprojekter og budgetter.
+Anvendte teknologier: SAP S/4HANA, SAP Basis, ABAP.
+
+
+Slutningen af 2011 til 2013
+Kommunalt ejet forsyningsselskab (energi)
+Rolle: Systemarkitekt
+
+Fastansættelse i forsyningsselskabets it-afdeling med ansvar for teknisk arkitektur og langsigtet platformssikring i forbindelse med opbygningen af et nyt ERP-fundament.
+
+Konsulenten designede den grundlæggende system- og driftsarkitektur i SAP S/4HANA og SAP Basis, herunder miljøstruktur, opdateringsplaner og ansvarsfordeling mellem forretning og drift. Fra efteråret 2012 udvidede konsulenten ansvarsområdet og fastlagde tillige selskabets første arkitekturretningslinjer for tilpasninger og udvidelser i ABAP, så eksterne udviklere fulgte en fast teknisk standard.
+
+Arbejdet etablerede et stabilt driftsgrundlag og gav selskabet et klart ejerskab over egen systemarkitektur.
+Anvendte teknologier: SAP S/4HANA, SAP Basis, ABAP (fra efteråret 2012).
+
+
+UDDANNELSE, METODECERTIFICERINGER OG KURSER
+
+* Civilingeniør i informationsteknologi, Dansk Teknisk Universitet (2011)
+* Certificeret i TOGAF til virksomheds- og løsningsarkitektur (2016)
+* Certificeret i ITIL med fokus på driftsledelse og ændringsstyring (2014)
+* Certificering i agil leverance og SAFe-arkitekturprincipper (2021)
+* Efteruddannelse i arkitekturstyring og informationssikkerhed for kritisk forsyningsinfrastruktur (2023)
+
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+* Sprog: Dansk på modersmålsniveau i skrift og tale.
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.

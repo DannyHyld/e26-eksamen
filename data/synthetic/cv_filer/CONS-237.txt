@@ -1,15 +1,75 @@
-Testkonsulent 237
-Testvej 237, 0000 Testby | +45 00 00 02 37 | konsulent237@example.com
+TESTKONSULENT 237
+Sikkerheds- og løsningsarkitekt i detailbranchen
 
-BAGGRUND
-Testkonsulent 237 er sikkerhedsarkitekt med ni års erfaring i detailhandlen siden 2017 (2017 til 2026). Fokus er at gøre informationssikkerhed praktisk anvendelig i forretninger med mange butikker, høje transaktionsmængder og stramme driftskrav.
+Kontaktoplysninger
+Navn: Testkonsulent 237
+E-mail: konsulent237@example.com
+Telefon: +45 00 00 02 37
+Adresse: Testvej 237, 0000 Testby
+Sprog: Dansk og engelsk (flydende i skrift og tale)
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-HOVEDOPGAVER I DETAILHANDLEN
-Gennem samtlige ni år fra 2017 til 2026 har Testkonsulent 237 designet og vedligeholdt sikkerhedsarkitektur for større detailkæder. Konsulenten har været arkitekt for ledelsessystemer og tekniske kontroller baseret på ISO 27001 i ni år, så både hovedkontor og butiksdrift kan dokumenteres og revideres effektivt. I samme niårige periode har vedkommende tegnet netværks- og adgangsarkitektur efter principperne i Zero Trust samt fastlagt tekniske og organisatoriske sikkerhedskrav rettet mod NIS2 på tværs af kritiske forsynings- og salgssystemer.
+PROFIL
 
-METODER OG SAMARBEJDE
-Arbejdet foregår i tæt samspil med ledelse, forretningsenheder, leverandører og driftsteams. Konsulenten har gennemført kurser i TOGAF, ITIL 4 og agil sikkerhedsstyring og har en kandidatgrad i IT-sikkerhed og ledelse.
+Gennem de seneste 9 år har jeg arbejdet som arkitekt med informationssikkerhed og teknisk sikkerhedsarkitektur i detailbranchen. Detailvirksomheder har en særlig virkelighed: hundredvis af fysiske butikker, højt tempo i salgsleddet, tætte koblinger til eksterne leverandører og et konstant krav om, at betaling, lager og e-handel aldrig må gå i stå. Mit arbejde handler om at designe sikkerhedsarkitekturer, der beskytter forretningen og lever op til skærpede krav, uden at hverdagen i butikker og på lagre sander til i besværlige kontroller.
 
-BASISDATA
-* Sprog: Dansk og engelsk i både skrift og tale.
-* Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+I samarbejdet er Testkonsulent 237 kendt for at skære igennem tunge standardtekster og gøre sikkerhedsarkitektur håndgribelig for både direktion, indkøb og tekniske teams. Jeg stiller tydelige spørgsmål til antagelser om risici, adgange og leverandørafhængigheder, og jeg dokumenterer beslutninger, så de kan forsvares over for revisorer og bestyrelser. Når en detailorganisation står midt i en travl højsæson eller en stram myndighedsfrist, prioriterer jeg de arkitekturvalg, der lukker de største sårbarheder først og skaber ro i fremdriften.
+
+FAGLIGT FOKUS
+
+Jeg har 9 års sammenhængende erfaring fra 2017 til december 2026 som arkitekt inden for detailhandel med direkte fokus på ISO 27001, Zero Trust og NIS2. Mine opgaver spænder fra overordnet målarkitektur og segmenteringsprincipper til design af ledelsessystemer for informationssikkerhed, leverandørkrav og beredskabsmodeller.
+
+ERFARING OG KUNDEPROJEKTER
+
+Sikkerheds- og løsningsarkitekt | Landsdækkende dansk dagligvarekoncern (detail)
+Siden foråret 2025 til december 2026
+
+Koncernen driver både fysiske supermarkeder, regionale distributionscentre og en voksende online dagligvareforretning og havde behov for at samle sit sikkerhedsarbejde under en ny koncernarkitektur, der opfylder kravene i NIS2 og sikrer vedligeholdelse af certificering efter ISO 27001.
+
+Jeg var arkitekt for målarkitekturen på tværs af butiksnetværk, lagre og centrale salgsplatforme. Jeg fastlagde segmenteringsprincipper baseret på Zero Trust, så adgangen mellem kasseapparater, håndscannere, hovedkontor og eksterne logistikpartnere blev styret ud fra eksplicit verifikation og mindst mulige rettigheder. Derudover designede jeg koblingen mellem de tekniske kontroller og koncernens ledelsessystem efter ISO 27001 samt definerede arkitekturkrav til hændelsesrapportering, forsyningskædesikkerhed og nødprocedurer under NIS2. Jeg ledte arkitekturgennemgange med både interne driftsteams og eksterne samarbejdspartnere og udarbejdede beslutningsoplæg til direktionen om investeringsrækkefølge og risikoreduktion. Resultatet blev en godkendt koncernstandard for sikkerhedsarkitektur samt en opdateret plan for efterlevelse, som den interne sikkerhedsafdeling overtog driften af.
+Anvendte rammer og teknologier: ISO 27001, Zero Trust, NIS2.
+
+Enterprise-sikkerhedsarkitekt | Nordisk detailkæde inden for bolig og livsstil (detail)
+2023 til foråret 2025
+
+Detailkæden var i gang med en større modernisering af sine digitale salgskanaler og internationale varehuse. Ledelsen ønskede et ensartet sikkerhedsniveau på tværs af landegrænser samt fuld parathed i forhold til kommende krav fra NIS2.
+
+I projektet tegnede jeg løsningen for koncernens identitets- og adgangsarkitektur med udgangspunkt i Zero Trust, hvor tidligere tillidsbaserede netværkszoner blev erstattet af stram opdeling mellem medarbejderadgang, butikssystemer og eksterne konsulenter. Jeg fastlagde arkitekturkrav til tredjepartsleverandører af betalings- og lagerløsninger og forankrede kontrollerne i en samlet styringsmodel baseret på ISO 27001. Samtidig designede jeg struktur for logningskrav, beredskabsøvelser og ledelsesrapportering, der understøttede efterlevelsen af NIS2. Undervejs samarbejdede jeg tæt med projektledere og indkøbsansvarlige om at indarbejde sikkerhedskrav i nye leverandørkontrakter. Ved projektets afslutning stod organisationen med et gennemtestet arkitekturkatalog og dokumenteret parathed ved ekstern forhåndsvurdering.
+Anvendte rammer og teknologier: Zero Trust, ISO 27001, NIS2.
+
+It-arkitekt med fokus på informationssikkerhed | Større dansk e-handels- og detailvirksomhed (detail)
+I to år fra 2021 til 2023
+
+Efter kraftig vækst i onlineomsætningen havde virksomheden udvidet sit systemlandskab hurtigt, hvilket havde efterladt uensartede sikkerhedsløsninger og manglende overblik over kritiske data og driftsafhængigheder.
+
+Jeg designede en samlet sikkerhedsarkitektur, der bragte e-handelsplatformen, kundeservice og lagerintegrationer ind under samme kontrolramme. Jeg var arkitekt for etableringen af ledelsessystemet efter ISO 27001, herunder risikometode, aktivklassificering og sporbarhed fra forretningsrisici til tekniske krav. Jeg tegnede overgangsarkitekturen mod Zero Trust for både interne brugere og system-til-system-forbindelser og fastlagde de arkitektoniske forudsætninger for at efterleve NIS2 inden for risikostyring, hændelseshåndtering og forretningskontinuitet. Jeg gennemførte workshops med forretningsejere for at fastsætte realistiske krav til gendannelsestider i højsæsoner. Virksomheden opnåede efterfølgende en vellykket ekstern vurdering og fik en klar arkitekturstyring ved alle nye projekter.
+Anvendte rammer og teknologier: ISO 27001, Zero Trust, NIS2.
+
+Sikkerhedsarkitekt | Skandinavisk detailkoncern med over 200 fysiske butikker (detail)
+2019 til 2021
+
+Koncernen skulle udskifte netværks- og kasseinfrastruktur i mere end 200 butikker og ønskede at bruge moderniseringen til at løfte det grundlæggende sikkerhedsniveau i hele butiksleddet.
+
+Testkonsulent 237 designede referencearkitekturen for den sikre butiksforbindelse efter principperne i Zero Trust, så kompromittering af én lokal enhed ikke kunne brede sig til centrale kassesystemer eller hovedkontorets administrative miljøer. Jeg fastlagde krav til adskillelse af gæstenet, butiksdrift og leverandørvedligeholdelse, og jeg beskrev kontrolrammerne i overensstemmelse med ISO 27001. Desuden udarbejdede jeg en tidlig gap-analyse og målarkitektur rettet mod de kommende krav i NIS2, så udrulningen i butikkerne var fremtidssikret mod skærpede krav til kritisk detailforsyning og leverandørstyring. Alle designbeslutninger blev overdraget til koncernens faste arkitekter sammen med en skabelon til løbende risikovurdering af nye butiksåbninger.
+Anvendte rammer og teknologier: Zero Trust, ISO 27001, NIS2.
+
+It-arkitekt | Dansk grossist- og detailkæde (detail)
+2017 til 2019
+
+Virksomheden stod over for stigende krav fra erhvervskunder og samarbejdspartnere om dokumenteret informationssikkerhed samt bedre beskyttelse af sine centrale logistik- og butikssystemer.
+
+Jeg var arkitekt for virksomhedens første samlede sikkerhedsrammeværk bygget op omkring ISO 27001. Jeg kortlagde forretningskritiske systemer og datastrømme mellem indkøb, centrallager og butikker, og jeg designede første fase af en ny adgangs- og segmenteringsmodel baseret på Zero Trust. Samtidig fastlagde jeg grundlæggende krav til leverandørsikkerhed, hændelsesberedskab og dokumentation af samfundskritiske forsyningsprocesser i tråd med kravsporet for NIS2. Jeg præsenterede arkitekturplanen for ledelsen og sikrede sammenhæng mellem budget, tidsplan og risikobillede. Ved afslutningen havde virksomheden etableret en fast arkitekturpraksis og gennemført første interne gennemgang uden væsentlige afvigelser.
+Anvendte rammer og teknologier: ISO 27001, Zero Trust, NIS2.
+
+UDDANNELSE OG CERTIFICERINGER
+
+Cand.it i it-ledelse og forretningsudvikling, Dansk universitet (afsluttet 2016)
+TOGAF Certified
+PRINCE2 Practitioner
+ITIL 4 Foundation
+Kursus og certificering i opbygning af ledelsessystemer efter ISO 27001
+
+SPROG OG SIKKERHEDSGODKENDELSE
+
+Dansk på modersmålsniveau samt engelsk på forhandlings- og præsentationsniveau i både skrift og tale.
+Gyldig sikkerhedsgodkendelse.

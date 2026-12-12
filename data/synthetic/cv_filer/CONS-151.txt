@@ -1,23 +1,166 @@
-Testkonsulent 151
-Mail: konsulent151@example.com
-Telefon: +45 00 00 01 51
-Adresse: Testvej 151, 0000 Testby
+# CURRICULUM VITAE
 
-KORT PROFIL
-Dataingeniør med elleve års erfaring fra den offentlige sektor (2015 til 2026) og to års tidligere erfaring i detailhandlen (2013 til 2015). Testkonsulent 151 arbejder hænderne nede i data, fra indlæsning og transformation til færdige rapporteringsløsninger.
+**Navn:** Testkonsulent 151  
+**Mail:** konsulent151@example.com  
+**Telefon:** +45 00 00 01 51  
+**Adresse:** Testvej 151, 0000 Testby  
+**Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale)  
+**Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse  
 
-TEKNISK PROFIL I PRAKSIS
-* Power BI: elleve års erfaring i det offentlige med udvikling og vedligeholdelse af ledelsesrapporter og datamodeller.
-* Spark: ti års praktisk erfaring (siden 2016) med at programmere og optimere store datakørsler i offentlige registre.
-* SQL: syv år (2019 til 2026) med at skrive forespørgsler, datavask og fejlretning i offentlige datavarehuse.
-* .NET: et års udviklingserfaring (2014 til 2015) fra detailbranchen.
+---
 
-OPGAVEHISTORIK
-Offentlig sektor, dataingeniør (2015 til 2026)
-Siden 2015 har Testkonsulent 151 bygget og vedligeholdt rapporteringsløsninger i Power BI til styrelser og kommuner. Fra 2016 udviklede konsulenten databehandlingsjobs i Spark til samkøring af store offentlige datasæt, og fra 2019 programmerede og fejlrettede konsulenten centrale tabeller og udtræk i SQL. Arbejdet skete i agile leveranceteams med faste sprinter og tæt sparring med fagpersoner.
+## Personlig og faglig profil
 
-Detailhandel, dataingeniør (2013 til 2015)
-Begyndte karrieren i en detailvirksomhed med ansvar for salgsdata og opfølgning på varelager. I det andet år (2014 til 2015) skrev og vedligeholdt konsulenten mindre datahentningsprogrammer i .NET til butikssystemer.
+Testkonsulent 151 er en erfaren dansk dataingeniør med i alt 13 års praktisk udviklingserfaring, heraf 11 år i den offentlige sektor og 2 år i detailhandlen. Hovedvægten ligger på direkte teknisk udvikling af dataplatforme, databehandling i stor skala, relationsbaserede datamodeller og ledelsesrapportering med Power BI, Spark og SQL, suppleret med tidligere erfaring fra detailsektoren med dataudvikling i .NET.
 
-METODE OG FORMALIA
-Kurser i Scrum og agil leverance. Sprog: dansk og engelsk. Ingen sikkerhedsgodkendelse.
+I hverdagen arbejder Testkonsulent 151 systematisk, roligt og tæt på både forretningsanalytikere, fagchefer og driftsfolk. Når datagrundlaget er uklart, eller når krav ændrer sig midt i et forløb, går han metodisk tilbage til kildedata og afklarer definitioner, før ny kode skrives. Han er vant til at sidde med hænderne direkte i koden, fejlrette komplekse datastrømme og levere dokumenterede løsninger, som kundens egne medarbejdere faktisk kan vedligeholde bagefter.
+
+I pressede leveranceperioder, for eksempel op til lovbestemte indberetningsfrister eller økonomiske årsafslutninger i styrelser og kommuner, bevarer han overblikket, prioriterer fejlrettelser efter driftskritikalitet og kommunikerer tydeligt om konsekvenser for tidsplan og datakvalitet. Samarbejdet med ikke-tekniske interessenter bygger på et klart og jordnært sprog, hvor tekniske begrænsninger oversættes til konkrete valgmuligheder for forretningen.
+
+---
+
+## Kernekompetencer og teknologioverblik
+
+- **Roller:** Dataingeniør i den offentlige sektor (11 år, 2015 til 2026) samt dataingeniør i detailhandlen (2 år, 2013 til 2015).
+- **Teknologier:** Power BI (11 år, offentlig sektor), Spark (10 år, offentlig sektor), SQL (7 år, offentlig sektor) og .NET (1 år, detailhandel).
+- **Arbejdsform:** Praktisk udvikling, programmering, datamodellering, fejlretning, optimering og teknisk vedligeholdelse.
+- **Brancher:** Statslige styrelser, regioner, kommuner, offentlige uddannelsesinstitutioner samt landsdækkende detailhandel.
+
+---
+
+## Kronologisk projekterfaring
+
+### Senior dataingeniør, statslig styrelse på beskæftigelses- og uddannelsesområdet
+**Periode:** Siden foråret 2025 til december 2026  
+**Branche:** Offentlig sektor  
+**Baggrund:** Styrelsen skulle samle data fra flere fagsystemer og tilskudsordninger i en fælles analyseplatform, så sagsbehandlingstider, tilskudsudbetalinger og nøgletal kunne følges løbende uden manuelle regneark.
+
+**Udførte opgaver:**
+- Programmerede og optimerede daglige datapipelines i Spark til indlæsning, rensning og historisering af store mængder borger- og institutionsdata.
+- Skrev komplekse forespørgsler, tabeller og transformationslogik i SQL for at sikre entydige nøgler, sammenhængende perioderegnskaber og fuld sporbarhed.
+- Udviklede og vedligeholdt semantiske datamodeller og interaktive styringsrapporter i Power BI til direktion, kontorchefer og økonomimedarbejdere.
+- Fejlrettede eksisterende indlæsningskørsler og reducerede fejlraten i natlige kørsler ved at indbygge automatiske kontroltjek på datakvalitet og manglende referencer.
+- Gennemførte tekniske gennemgange sammen med styrelsens egne dataingeniører og skrev driftsdokumentation til overdragelse.
+
+**Resultat:** Indberetningsgrundlaget blev samlet i én fælles løsning, og opdateringstiden for månedlige nøgletal faldt fra flere arbejdsdage til automatiske morgenopdateringer.  
+**Teknologier:** Spark, SQL, Power BI.
+
+---
+
+### Dataingeniør, regional sundheds- og driftsorganisation
+**Periode:** Fra foråret 2023 til foråret 2025  
+**Branche:** Offentlig sektor  
+**Baggrund:** Organisationen havde behov for bedre overblik over kapacitetsudnyttelse, indkøb og driftsomkostninger på tværs af flere geografiske enheder, hvor data tidligere lå spredt i lokale udtræk.
+
+**Udførte opgaver:**
+- Udviklede batchkørsler og datatransformationer i Spark til behandling af transaktions- og logdata fra regionale drifts- og økonomisystemer.
+- Skrev og vedligeholdt lagrede procedurer, visninger og datakvalitetsregler i SQL til konsolidering af data på tværs af enheder.
+- Byggede rapporter og opfølgningsvisninger i Power BI rettet mod driftsledere og controllere med mulighed for nedbrydning pr. afdeling og periode.
+- Fejlrettede uoverensstemmelser mellem økonomital og aktivitetstal i tæt dialog med regnskabsafdelingen.
+- Optimerede eksisterende SQL-forespørgsler og Spark-jobs, så indlæsningsvinduet holdt sig inden for aftalte driftsgrænser ved voksende datamængder.
+
+**Resultat:** Regionale driftsledere fik et ensartet, dagligt opdateret datagrundlag, og antallet af manuelle afstemninger ved månedsafslutning blev væsentligt reduceret.  
+**Teknologier:** Spark, SQL, Power BI.
+
+---
+
+### Dataingeniør, kommunalt it-fællesskab
+**Periode:** I to år fra foråret 2021 til foråret 2023  
+**Branche:** Offentlig sektor  
+**Baggrund:** Et tværkommunalt it-fællesskab skulle modernisere sin fælles rapporteringsplatform for medlemskommunerne på social-, borgerservice- og økonomiområdet.
+
+**Udførte opgaver:**
+- Skrev og vedligeholdt skalerbare dataflows i Spark til samling af data fra kommunale fagsystemer med forskellige leveringsformater.
+- Udviklede datamarts, dimensionstabeller og faktatabeller i SQL med fokus på korrekt håndtering af historiske ændringer i organisering og kontoplaner.
+- Implementerede rollebaserede rapporter og standardiserede ledelsesoversigter i Power BI, så hver medlemskommune kun så egne data.
+- Fejlrettede fejlbehæftede dataudtræk og rettede performanceflaskehalse i tunge aggregeringer.
+- Bidrog til løbende test og opgraderinger sammen med fællesskabets driftsteam og hjalp med oplæring af nye udviklere.
+
+**Resultat:** Medlemskommunerne fik adgang til en fælles rapportpakke med ensartede begreber, og driften af indlæsningerne blev mere stabil og forudsigelig.  
+**Teknologier:** Spark, SQL, Power BI.
+
+---
+
+### Dataingeniør, statslig forvaltningsmyndighed inden for miljø og infrastruktur
+**Periode:** Fra efteråret 2019 til foråret 2021  
+**Branche:** Offentlig sektor  
+**Baggrund:** Myndigheden indsamlede store mængder måledata, tilsynsrapporter og geografiske registreringer og manglede en samlet dataplatform til både interne analyser og offentlige årsopgørelser.
+
+**Udførte opgaver:**
+- Programmerede indlæsnings- og aggregationsjobs i Spark til behandling af løbende måleserier og historiske arkivdata.
+- Skrev SQL til datamodellering, validering af stamdata og opbygning af analyseklare tabeller til myndighedens analytikere.
+- Udviklede interaktive analyserapporter og kontrolvisninger i Power BI til opfølgning på tilsyn, sagsbehandling og datakomplethed.
+- Vedligeholdt eksisterende kodebase, håndterede løbende ændringsønsker fra fagkontorerne og rettede fejl ved ændringer i indberetningsformater.
+- Udarbejdede faste testdatasæt for at kontrollere nøgletal før hver udgivelse.
+
+**Resultat:** Myndigheden kunne levere kvartals- og årsopgørelser hurtigere og med færre efterfølgende korrektioner, fordi fejl i kildedata blev fanget automatisk under indlæsning.  
+**Teknologier:** Spark, SQL, Power BI.
+
+---
+
+### Dataingeniør, større dansk kommune
+**Periode:** Fra slutningen af 2017 til efteråret 2019  
+**Branche:** Offentlig sektor  
+**Baggrund:** Kommunen ønskede at styrke den datadrevne opfølgning på børne-, skole- og ældreområdet gennem bedre behandling af store fagsystemudtræk og mere brugervenlige rapporter.
+
+**Udførte opgaver:**
+- Udviklede og vedligeholdt databehandlingsjobs i Spark til sammenstilling af anonyme nøgletal og tidsserier fra kommunale forvaltninger.
+- Byggede datamodeller og rapporter i Power BI til forvaltningschefer og lokale institutionsledere med fokus på klar visning af tendenser og afvigelser.
+- Skrev automatiserede kontroltrin i Spark til at opdage manglende leverancer og dubletter, før data blev gjort synlige i rapporterne.
+- Fejlrettede beregningsfejl i eksisterende rapportløsninger og justerede beregningslogik ved ændringer i kommunens styringsmodel.
+- Afholdt korte gennemgange med superbrugere, så de selv kunne anvende filtre og udtræk sikkert i hverdagen.
+
+**Resultat:** Flere forvaltninger overgik fra statiske månedsrapporter til opdaterede Power BI-visninger, og tilliden til tallene steg mærkbart.  
+**Teknologier:** Spark, Power BI.
+
+---
+
+### Dataingeniør, offentlig uddannelses- og forskningsinstitution
+**Periode:** Fra slutningen af 2015 til slutningen af 2017  
+**Branche:** Offentlig sektor  
+**Baggrund:** Institutionen skulle etablere bedre opfølgning på studieaktivitet, gennemførelsesprocenter, budgetforbrug og ressourcestyring på tværs af fakulteter og afdelinger.
+
+**Udførte opgaver:**
+- Udviklede fra starten af opgaven de første samlede ledelses- og studieoversigter i Power BI baseret på institutionens administrative udtræk.
+- Implementerede fra efteråret 2016 databehandlingskørsler i Spark for at håndtere voksende datamængder og sammenkøre aktivitetsdata med økonomi.
+- Vedligeholdt og fejlrettede løbende dataklargøring og rapportberegninger i takt med nye opgørelseskrav fra ministeriet.
+- Samarbejdede tæt med studieadministration og økonomikonsulenter om fælles definitioner af nøgletal.
+- Dokumenterede datakilder, opdateringsfrekvenser og beregningsregler til institutionens interne it-afdeling.
+
+**Resultat:** Ledelsen fik et samlet overblik over studie- og økonomidata på tværs af afdelinger, og det tekniske grundlag blev overdraget til stabil intern drift.  
+**Teknologier:** Power BI (2015 til 2017), Spark (fra efteråret 2016 til slutningen af 2017).
+
+---
+
+### Dataingeniør, landsdækkende dansk detailkæde
+**Periode:** Fra efteråret 2013 til efteråret 2015  
+**Branche:** Detailhandel  
+**Baggrund:** Detailkæden havde et stort antal fysiske butikker og et centrallager, hvor salgsdata, varebevægelser og kampagnetal skulle samles og kvalitetssikres dagligt til brug for indkøb og disponering.
+
+**Udførte opgaver:**
+- Udviklede i det første år (efteråret 2013 til efteråret 2014) faste rutiner til dataklargøring, filvalidering og afstemning af daglige kasse- og lagerudtræk mellem butikker og hovedkontor.
+- Programmerede og vedligeholdt i det andet år (efteråret 2014 til efteråret 2015) dedikerede dataudtræks- og integrationskomponenter i .NET til automatisk indsamling, formattering og fejllogning af butiks- og lagerdata.
+- Fejlrettede uoverensstemmelser i varenumre, prisændringer og returregistreringer, som tidligere skabte manuelle rettelser hos indkøbsafdelingen.
+- Samarbejdede med butikssupport og kategoriansvarlige om at forbedre datakvaliteten allerede ved kilden.
+- Dokumenterede indlæsningsforløb og fejlkoder, så driftspersonalet hurtigt kunne genkøre fejlede butiksudtræk.
+
+**Resultat:** Daglige salgs- og lagertal blev leveret langt mere stabilt til indkøbs- og disponeringsteamet, og manuel håndtering af fejlbehæftede butiksfiler blev kraftigt reduceret.  
+**Teknologier:** .NET (1 år, fra efteråret 2014 til efteråret 2015).
+
+---
+
+## Uddannelse, kurser og certificeringer
+
+- **Kandidatgrad i it og forretningsdata (Cand.merc.(dat.))**, dansk universitet, afsluttet 2013.
+- **Scrum-certificering** for udviklingsteams i agile leveranceforløb.
+- **ITIL Foundation** med fokus på hændelseshåndtering, ændringsstyring og stabil overdragelse til drift.
+- **Kurser i agil leverance og datakvalitetsstyring** i offentlige organisationer.
+
+---
+
+## Sprog og formelle forhold
+
+- **Dansk:** Modersmål, vant til skriftlig dokumentation og præsentationer for offentlige styregrupper og fagkontorer.
+- **Engelsk:** Flydende i skrift og tale, herunder samarbejde med internationale udviklingsteams og gennemgang af teknisk dokumentation.
+- **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse.
+- **Status:** Aktiv freelancekonsulent.

@@ -1,25 +1,91 @@
-Testkonsulent 201
-Mail: konsulent201@example.com | Telefon: +45 00 00 02 01 | Adresse: Testvej 201, 0000 Testby
+# CV: Testkonsulent 201
 
-Profil
-Dataingeniør med tre års praktisk erfaring i den offentlige sektor fra 2023 til 2026. Testkonsulent 201 arbejder tæt sammen med faglige enheder og analytikere om at opbygge stabile datastrømme til sagsbehandling og ledelsesrapportering. Hverdagen foregår i agile leveranceteams efter Scrum med fokus på testbar kode og god dokumentation.
+**Kontaktoplysninger**
+Navn: Testkonsulent 201
+Mail: konsulent201@example.com
+Telefon: +45 00 00 02 01
+Adresse: Testvej 201, 0000 Testby
+Status: Aktiv freelancekonsulent
 
-Faglige kompetencer
-* Spark: tre års erfaring (2023 til 2026) med kodning af datapipelines og batchkørsler
-* SQL: et års erfaring (2025 til 2026) med udtræk, transformationer og kvalitetstjek
-* Python: et års erfaring (2025 til 2026) med scripts til datarensning og automatisering
+## Personlig og faglig profil
 
-Udvalgte projekter
+Testkonsulent 201 er en struktureret og grundig dataingeniør med tre års praktisk erfaring i den offentlige sektor fra januar 2024 til december 2026. Fokus i arbejdet ligger på at bygge driftsstabile dataflows, som kan forstås og vedligeholdes af de næste udviklere på holdet. Når kravene fra sagsbehandlere, analytikere og it-drift peger i forskellige retninger, tager han sig tid til at få definitioner og datakvalitet afklaret tidligt i forløbet, så fejl ikke først opdages ved aflevering.
 
-Offentlig dataplatform til borgerrettede registre (2025 til 2026)
-Som dataingeniør udviklede og vedligeholdt Testkonsulent 201 datastrømme i Spark, skrev komplekse forespørgsler i SQL og programmerede datavalidering i Python. Opgaven omfattede daglig fejlretning af kørsler, optimering af indlæsningstider samt løbende sparring med forretningens produktejere.
+I det daglige samarbejde trives Testkonsulent 201 bedst tæt på både fagfolk og andre udviklere. Han foretrækker korte, konkrete afklaringer frem for lange oplæg, og han dokumenterer løbende antagelser, datatransformationer og kendte begrænsninger direkte i projektets materiale. I pressede perioder op til indberetningsfrister eller lovændringer holder han hovedet koldt ved at opdele opgaverne i små, testbare leverancer og give tydelig besked, hvis datagrundlaget fra kildesystemerne ikke stemmer.
 
-Sammenlægning af kommunale datakilder (2023 til 2025)
-Udviklede og fejlrettede jobkørsler i Spark for en større offentlig myndighed. Arbejdede i et tværfagligt team med faste sprintgennemgange, hvor koden blev vedligeholdt og dokumenteret i takt med ændrede lovkrav.
+Arbejdsformen er udpræget hands-on. Gennem hele sin tid som konsulent har han selv skrevet, testet, vedligeholdt og fejlrettet koden bag dataplatforme og udtræk i offentlige myndigheder.
 
-Kurser og metoder
-* Certificeret i Scrum og agil leverance
-* Kursus i offentlig datakvalitet og dokumentationspraksis
+## Nøglekompetencer
 
-Sprog og sikkerhed
-Dansk på modersmålsniveau og engelsk på forhandlingsniveau i skrift og tale. Ingen sikkerhedsgodkendelse.
+* **Rolle og branche:** Dataingeniør og dataudvikler med 3 års samlet erfaring i den offentlige sektor (2024 til 2026).
+* **Teknologier:** Spark (3 år), SQL (1 år), Python (1 år).
+* **Arbejdsform:** Praktisk udvikling, programmering, datavalidering, fejlretning og vedligeholdelse af eksisterende datakørsler.
+* **Metoder:** Agil leverance, Scrum, faste testrutiner og løbende overlevering til driftsorganisationer.
+
+## Projekt- og ansættelseshistorik
+
+### Dataingeniør, Statslig styrelse (offentlig sektor)
+**Periode:** Januar 2026 til december 2026 (1 år)
+**Baggrund:** Styrelsen skulle samle sagsdata fra flere ældre fagsystemer i ét samlet datagrundlag til brug for ledelsesopfølgning og lovpligtige indberetninger. Datamængderne var vokset, og de eksisterende natkørsler fejlede jævnligt ved månedsafslutning.
+
+**Opgaver:**
+* Udviklede og programmerede nye databehandlingsjobs i Spark til indlæsning og rensning af store mængder sagshændelser.
+* Skrev og optimerede komplekse SQL-forespørgsler og datamodeller til opbygning af faste rapporteringstabeller.
+* Vedligeholdt eksisterende udtræk og fejlrettede fejlslagne datakørsler, når datastrukturen i kildesystemerne ændrede sig.
+* Implementerede automatiske datakvalitetstjek, så manglende felter og dubletter blev fanget før videre distribution.
+* Deltog i daglige afklaringer med forretningsanalytikere for at sikre, at beregningsreglerne matchede gældende bekendtgørelser.
+* Dokumenterede kørselsrækkefølger og overleverede de færdige jobs til styrelsens interne udviklere.
+
+**Resultat:** Natkørslernes fejlrate faldt markant, og afviklingstiden på de tungeste månedsudtræk blev reduceret, så tallene lå klar ved arbejdsdagens begyndelse.
+**Teknologier:** Spark, SQL.
+
+### Dataingeniør, Kommunalt it-fællesskab (offentlig sektor)
+**Periode:** Januar 2025 til december 2025 (1 år)
+**Baggrund:** Et it-fællesskab på tværs af flere danske kommuner havde brug for at ensrette indsamlingen af borger- og forbrugsdata til fælles styringsrapporter. Der var behov for en udvikler, som kunne skrive holdbare scripts og samle behandlingen på den fælles dataplatform.
+
+**Opgaver:**
+* Programmerede udtræks- og valideringsscripts i Python til håndtering af uensartede filformater fra de enkelte kommuner.
+* Udviklede transformationspipelines i Spark, der samlede og normaliserede data på tværs af kommunernes forskellige konteringsregler.
+* Fejlrettede eksisterende dataflows, hvor tidligere lappeløsninger havde givet afvigelser mellem budget og realiserede tal.
+* Skrev testcases for centrale forretningsregler og kørte løbende kontrolkørsler før hver udgivelse.
+* Vedligeholdt kørselsplaner og bistod driften ved afklaring af fejlmeddelelser efter systemopdateringer.
+
+**Resultat:** Fællesskabet fik et ensartet datagrundlag på tværs af de deltagende kommuner og sparede flere ugentlige timer på manuel datarensning.
+**Teknologier:** Spark, Python.
+
+### Dataingeniør, Offentlig uddannelsesinstitution (offentlig sektor)
+**Periode:** Juli 2024 til december 2024 (6 måneder)
+**Baggrund:** Institutionen stod over for en omlægning af sine administrative indberetninger omkring studieaktivitet og optag, hvor tunge halvårlige datakørsler skulle gøres hurtigere og mere gennemsigtige.
+
+**Opgaver:**
+* Udviklede nye behandlingsjobs i Spark til samkøring af studieadministrative data fra flere interne registre.
+* Omskrev langsomme beregningsled i eksisterende Spark-programmer, så hukommelsesforbruget blev stabiliseret.
+* Fejlrettede historiske datafejl i opbygningen af tidsserier til årlige nøgletal.
+* Vedligeholdt teknisk dokumentation og gennemførte systematisk fejltest sammen med nøglebrugere fra studieadministrationen.
+
+**Resultat:** Indberetningerne kunne gennemføres inden for tidsplanen uden manuelle efterreguleringer, og den interne it-afdeling overtog en ryddelig kodebase.
+**Teknologier:** Spark.
+
+### Dataingeniør, Regional administrationsenhed (offentlig sektor)
+**Periode:** Januar 2024 til juni 2024 (6 måneder)
+**Baggrund:** En regional forvaltning ønskede at samle driftsdata fra flere underliggende enheder for at få et hurtigere overblik over sagsbehandlingstider og kapacitet.
+
+**Opgaver:**
+* Skrev og vedligeholdt indlæsningsrutiner i Spark for daglige dataleverancer fra forvaltningens sagsregistre.
+* Udviklede genanvendelige moduler til datarensning og standardisering af datoer, koder og afdelingsnumre.
+* Fejlrettede afvigelser mellem rådata og de klargjorte analysetabeller i tæt dialog med forvaltningens dataansvarlige.
+* Gennemførte kodereviews sammen med teamets øvrige udviklere og hjalp med at få faste testrutiner indført.
+
+**Resultat:** Løsningen gik i stabil daglig drift ved projektets afslutning og dannede grundlag for forvaltningens videre arbejde med datastyring.
+**Teknologier:** Spark.
+
+## Uddannelse, kurser og certificeringer
+
+* **Cand.scient. i datalogi**, Dansk universitet (afsluttet 2023).
+* **Certificeret Scrum Developer (CSD)**, gennemført i 2024.
+* **Kursus i agil leverance og datakvalitet i den offentlige sektor**, 2025.
+
+## Sprog og sikkerhedsgodkendelse
+
+* **Sprog:** Dansk (modersmål) og engelsk (flydende i skrift og tale).
+* **Sikkerhedsgodkendelse:** Ingen aktiv sikkerhedsgodkendelse.

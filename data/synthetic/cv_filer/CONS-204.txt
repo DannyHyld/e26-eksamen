@@ -1,18 +1,155 @@
-Testkonsulent 204
-Adresse: Testvej 204, 0000 Testby
-Telefon: +45 00 00 02 04
-Mail: konsulent204@example.com
+CV: Testkonsulent 204
+Seniorudvikler og Systemudvikler med speciale i detailhandel
+Mail: konsulent204@example.com | Telefon: +45 00 00 02 04 | Adresse: Testvej 204, 0000 Testby
 
-Gennem tolv år fra 2014 til 2026 har Testkonsulent 204 arbejdet som seniorudvikler i detailhandlen. Rollen har altid været teknisk og kodebåret, men som erfaren profil på store leverancer deltog vedkommende også jævnligt i styregruppemøder, udarbejdede statusoplæg til forretningsledelsen og afstemte prioriteringer med indkøbs- og lagerafdelinger i et SAFe-setup.
+PROFIL OG SAMARBEJDSFORM
 
-Modernisering af vareflow for nordisk detailkæde (2020 til 2026)
-På en langvarig opgave programmerede og udviklede Testkonsulent 204 udvidelser direkte i SAP S/4HANA til lagerstyring, prisberegning og varegenopfyldning. I samme forløb skrev vedkommende komplekse rapporterings- og integrationsprogrammer i ABAP, ligesom brugerflader til butikspersonalet blev udviklet, fejlrettet og vedligeholdt i Fiori. Vedkommende deltog i månedlige styregruppemøder for at fremlægge teknisk fremdrift og risici, mens den daglige arbejdstid gik med kodning, kodereviews og fejlretning i produktionsmiljøet.
+Testkonsulent 204 er en erfaren og hands-on systemudvikler med 12 års sammenhængende erfaring i detailbranchen. Gennem hele karrieren har fokus været på at udvikle, vedligeholde og fejlrette forretningskritiske løsninger i SAP S/4HANA, Fiori og ABAP, hvor stabilitet i butikker, på lagre og i forsyningskæden er afgørende hver eneste dag.
 
-Udrulning af butiksløsninger i landsdækkende dagligvarekoncern (2016 til 2020)
-Udviklede nye ordremoduler i SAP S/4HANA, programmerede forretningslogik i ABAP og vedligeholdt applikationer i Fiori til brug i over hundrede butikker. Samarbejdede tæt med testkoordinatorer og forretningsejere om frigivelser planlagt med Scrum.
+Kernen i arbejdstiden er ren kodning, teknisk problemløsning, ydeevneoptimering og struktureret vedligeholdelse. Samtidig er Testkonsulent 204 vant til at arbejde tæt sammen med forretningsejere, butikschefer og projektledere, og har i de senere år også deltaget i styregruppemøder på større opdrag for at give en klar og usminket teknisk status på fremdrift, afhængigheder og risici. Den rolle fungerer dog altid som et supplement til hovedarbejdet som aktiv udvikler ved tastaturet.
 
-Kerneopgradering hos specialvarekæde (2014 til 2016)
-Fra 2014 var vedkommende med til at skrive og vedligeholde tilretninger i SAP S/4HANA, og fra 2015 blev der desuden kodet nye skærmbilleder og arbejdsgange i Fiori. Samlet giver det tolv års kodning i SAP S/4HANA, elleve år med Fiori og ti år med ABAP fra 2016 til 2026.
+Kolleger og kunder beskriver konsulenten som rolig under pres, pragmatisk og grundig i sin kodekvalitet. Komplekse forretningsønsker bliver hurtigt brudt ned til overskuelige tekniske ændringer, der kan testes grundigt og sættes sikkert i drift uden at bremse den daglige handel.
 
-Formelle forhold
-Kurser i Scrum, ITIL og kravhåndtering. Sprog: dansk og engelsk i skrift og tale. Ingen sikkerhedsgodkendelse.
+KOMPETENCEOVERBLIK
+
+- Rolle og erfaring: Udvikler, systemudvikler og seniorudvikler (12 år, december 2014 til december 2026).
+- Teknologier:
+  - SAP S/4HANA: 12 år (december 2014 til december 2026)
+  - Fiori: 11 år (januar 2016 til december 2026)
+  - ABAP: 10 år (januar 2017 til december 2026)
+- Brancheerfaring: 12 år i detailhandel (dagligvarer, byggemarkeder, bolig, specialvarer, beklædning, personlig pleje og elektronik).
+- Arbejdsform: Primært kodning, programmering, fejlretning, performanceoptimering og teknisk vedligeholdelse; deltager derudover i styregruppemøder som teknisk sparringspartner, når opdraget kræver det.
+- Metoder: Agil udvikling (Scrum og SAFe), kodegennemgange og struktureret releasehåndtering.
+- Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+- Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).
+
+KARRIERE- OG PROJEKTFORLØB
+
+Landsdækkende dagligvarekoncern (Detail)
+Periode: Januar 2025 til december 2026 (2 år)
+Rolle: Seniorudvikler
+
+Forretningsmæssig udfordring: Koncernen skulle modernisere sine processer for kampagnestyring, automatisk varegenbestilling og spildreduktion på tværs af flere hundrede butikker. De eksisterende løsninger var langsomme og krævede for meget manuelt efterarbejde i butikkerne.
+
+Konkrete udviklingsopgaver:
+- Skrev og optimerede ny forretningslogik i ABAP til beregning af genbestillingsforslag ud fra salgsrytme og kampagneplaner.
+- Udviklede intuitive butiksvendte applikationer i Fiori, så butiksmedarbejdere hurtigt kunne gennemgå leverancer, registrere svind og justere bestillinger.
+- Implementerede og vedligeholdt funktionelle udvidelser i SAP S/4HANA til sammenkobling af kampagnepriser, lagerbeholdning og indkøbsordrer.
+- Fejlrettede kritiske ydeevneflaskehalse i natlige afregnings- og lagerkørsler, så butikkerne altid havde opdaterede tal ved åbningstid.
+- Gennemførte kodegennemgange for yngre udviklere i teamet og sikrede ensartede kodestandarder.
+- Deltog i udvalgte styregruppemøder som teknisk repræsentant for at fremlægge status på udviklingsspor og afklare tekniske risici før større udrulninger, mens hovedparten af arbejdstiden fortsat var dedikeret til kodning.
+
+Opnåede effekter: Kørselstiden for den natlige vareberegning blev reduceret med over 45 procent, og butikkerne oplevede færre udsolgte kampagnevarer samt mindre manuelt tastearbejde.
+Anvendte teknologier: SAP S/4HANA, Fiori, ABAP.
+
+Nordisk byggemarkedskæde (Detail)
+Periode: Marts 2023 til december 2024 (1 år og 10 måneder)
+Rolle: Systemudvikler
+
+Forretningsmæssig udfordring: Kæden samlede både erhvervssalg og privatsalg på en fælles platform og havde brug for skræddersyede løsninger til skaffevarer, direkte leveringer fra leverandører og fleksibel fakturering i varehusene.
+
+Konkrete udviklingsopgaver:
+- Programmerede nye ordre- og leveringsflow i ABAP til håndtering af delleverancer og direkte forsendelser til byggepladser.
+- Udviklede brugergrænseflader i Fiori til varemodtagelse, plukkelister og kundeklareringer i varehusene.
+- Vedligeholdt og fejlrettede kerneprocesser i SAP S/4HANA inden for prissætning, rabataftaler og kreditgrænser for erhvervskunder.
+- Skrev tekniske enhedstests og bistod ved integrationstest før hver kvartalsvis release.
+- Deltog løbende i styregruppemøder under udrulningen til de første varehuse for at give teknisk vurdering af fejllog og klarhed til idriftsættelse, sideløbende med det daglige udviklingsarbejde.
+
+Opnåede effekter: Varehusene fik en ensartet og hurtig ekspedition af erhvervsordrer, og antallet af fejlfaktureringer faldt markant i de første seks måneder efter idriftsættelse.
+Anvendte teknologier: SAP S/4HANA, Fiori, ABAP.
+
+International bolig- og interiørkæde (Detail)
+Periode: Januar 2021 til februar 2023 (2 år og 2 måneder)
+Rolle: Senior applikationsudvikler
+
+Forretningsmæssig udfordring: Vækst i netbutikken skabte pres på fordelingen af varer mellem centrallager, lokale varehuse og direkte forsendelse til slutkunder. Der var behov for bedre sammenhæng mellem lagerstatus og ordrebehandling.
+
+Konkrete udviklingsopgaver:
+- Udviklede ny allokeringslogik i ABAP, der fordelte indkommende ordrer mellem centrallager og fysiske butikker ud fra beholdning og leveringstid.
+- Byggede salgs- og returapplikationer i Fiori til kundeservice og butikspersonale.
+- Tilpassede og vedligeholdt ordre-, retur- og reklamationsprocesser i SAP S/4HANA på tværs af fem markeder.
+- Fejlrettede komplekse fejl i samspillet mellem lagerbevægelser og økonomisk bogføring ved ombytninger.
+- Optimerede tunge rapporter og eksisterende ABAP programmer, som tidligere gav timeouts i spidsbelastningsperioder omkring sæsonudsalg.
+
+Opnåede effekter: Leveringspræcisionen ved travle udsalgsperioder steg mærkbart, og kundeservice fik hurtigere adgang til samlet ordre- og returhistorik i én brugerflade.
+Anvendte teknologier: SAP S/4HANA, Fiori, ABAP.
+
+Større specialvarekæde i Danmark (Detail)
+Periode: Februar 2019 til december 2020 (1 år og 11 måneder)
+Rolle: Softwareudvikler
+
+Forretningsmæssig udfordring: Kæden ønskede mere fleksibel pris- og rabatstyring samt bedre værktøjer til statusoptælling og varedisponering i sine fysiske butikker.
+
+Konkrete udviklingsopgaver:
+- Programmerede udvidelser i ABAP til håndtering af pakketilbud, mængderabatter og medlemspriser.
+- Udviklede enkle og hurtige skærmbilleder i Fiori til lageroptælling, vareopslag og prisændringer i butik.
+- Vedligeholdt og fejlrettede prisberegning og vareflow i SAP S/4HANA i tæt dialog med indkøbsafdelingen.
+- Skrev oprydnings- og migreringsprogrammer i ABAP til sikring af rene varestamdata før sæsonskift.
+- Udførte løbende fejlretning i drift og supporterede forretningen ved større kampagnestarter.
+
+Opnåede effekter: Tiden brugt på lageroptælling i butikkerne blev næsten halveret, og nye priskampagner kunne klargøres og aktiveres væsentligt hurtigere end tidligere.
+Anvendte teknologier: SAP S/4HANA, Fiori, ABAP.
+
+Skandinavisk beklædningskæde (Detail)
+Periode: Januar 2017 til januar 2019 (2 år og 1 måned)
+Rolle: Systemudvikler
+
+Forretningsmæssig udfordring: Håndtering af kollektioner med mange størrelses- og farvevarianter skabte tunge arbejdsgange i sortimentsplanlægningen og ved sæsonudsalg.
+
+Konkrete udviklingsopgaver:
+- Skrev nye programmer og batchkørsler i ABAP til masseudrulning af sæsonkollektioner og automatisk nedsættelse af restpartier.
+- Udviklede brugergrænseflader i Fiori til indkøbere og sortimentsplanlæggere for hurtigere redigering af varevarianter.
+- Vedligeholdt stamdataflow, vareoprettelse og lageroverførsler i SAP S/4HANA.
+- Fejlrettede fejl i fordelingskørsler mellem centrallager og butikker i Danmark, Sverige og Norge.
+- Dokumenterede tekniske rettelser og gennemførte test sammen med nøglebrugere fra indkøb.
+
+Opnåede effekter: Oprettelsestiden for nye sæsonkollektioner faldt fra flere uger til få dage, og fejlraterne i varefordelingen mellem landene blev kraftigt nedbragt.
+Anvendte teknologier: SAP S/4HANA, Fiori, ABAP.
+
+Landsdækkende kæde inden for personlig pleje og husholdning (Detail)
+Periode: Januar 2016 til december 2016 (1 år)
+Rolle: Applikationsudvikler
+
+Forretningsmæssig udfordring: Kæden ønskede at modernisere de daglige butiksværktøjer til kasseafstemning, varebestilling og varemodtagelse for at gøre oplæringen af nye medarbejdere lettere.
+
+Konkrete udviklingsopgaver:
+- Udviklede nye brugervenlige applikationer i Fiori til daglig kasseafstemning og varebestilling.
+- Tilpassede standardfunktioner og opsætninger i SAP S/4HANA til kædens butiksstruktur.
+- Fejlrettede indrapporterede fejl under pilottest i udvalgte pilotbutikker og sikrede stabilitet før landsdækkende udrulning.
+- Samarbejdede tæt med butikspersonale om tilpasning af felter, fejlbeskeder og brugerflow.
+- Vedligeholdt teknisk dokumentation og bistod i hypercare-perioden efter idriftsættelse.
+
+Opnåede effekter: Oplæringstiden for nye butiksmedarbejdere i daglige lager- og kasserutiner blev forkortet, og brugerne tog hurtigt de nye skærmbilleder til sig.
+Anvendte teknologier: SAP S/4HANA, Fiori.
+
+Regional elektronik- og hvidevarekæde (Detail)
+Periode: December 2014 til december 2015 (1 år og 1 måned)
+Rolle: Udvikler
+
+Forretningsmæssig udfordring: Kæden havde netop iværksat et skifte til en ny kerneplatform og havde behov for udviklingskraft til tilpasning af vareflow, fakturering og returhåndtering.
+
+Konkrete udviklingsopgaver:
+- Udviklede og tilpassede funktionelle udvidelser i SAP S/4HANA for at understøtte kædens leverings- og reklamationsgange.
+- Vedligeholdt og fejlrettede skærmbilleder og arbejdsgange til håndtering af serie- og garantinumre ved salg og retur.
+- Deltog i fejlretning under systemtest, brugertest og overgang til fuld drift.
+- Udarbejdede løbende rettelsesbeskrivelser og gennemførte opfølgende kontrol efter udrulning.
+
+Opnåede effekter: Platformen kom stabilt i drift i alle kædens varehuse, og sagsbehandlingen ved garanti- og retursager blev markant mere ensartet.
+Anvendte teknologier: SAP S/4HANA.
+
+UDDANNELSE, KURSER OG CERTIFICERINGER
+
+Uddannelse:
+- Diplomingeniør i softwareteknologi, dansk ingeniørhøjskole (afsluttet 2014).
+
+Metodecertificeringer og kurser:
+- Certified Scrum Developer.
+- SAFe Practitioner.
+- Løbende kurser i brugervenligt grænsefladedesign, kodesikkerhed og ydeevneoptimering.
+
+Sprog:
+- Dansk: Modersmål.
+- Engelsk: Flydende i skrift og tale.
+
+Sikkerhedsgodkendelse:
+- Ikke sikkerhedsgodkendt (ingen aktiv sikkerhedsgodkendelse).

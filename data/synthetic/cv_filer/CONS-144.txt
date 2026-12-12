@@ -1,18 +1,142 @@
-Testkonsulent 144
-Mail: konsulent144@example.com
-Telefon: +45 00 00 01 44
-Adresse: Testvej 144, 0000 Testby
+# Dossier og CV: Testkonsulent 144
+## Senior It-projektleder og Programleder i Banksektoren
 
-Testkonsulent 144 har tolv års erfaring som projektleder i banksektoren, hvor perioden fra 2014 til 2026 har været præget af større transformationsprojekter med fuldt tidsplans-, risiko- og budgetansvar. Konsulenten arbejder udelukkende med ledelse, styring og koordinering og har aldrig siddet med kodning eller teknisk opsætning.
+- Navn: Testkonsulent 144
+- E-mail: konsulent144@example.com
+- Telefon: +45 00 00 01 44
+- Adresse: Testvej 144, 0000 Testby
+- Sprog: Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale)
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
 
-Modernisering af containerplatform i stor dansk bank (2021 til 2026)
-Som projektleder styrede Testkonsulent 144 et femårigt program omkring indførelsen af Docker på tværs af bankens udviklingsafdelinger. Fra 2024 til 2026 omfattede ansvaret ligeledes et toårigt spor for Kubernetes, hvor konsulenten koordinerede bemanding, leverandøraftaler, afhængigheder og godkendelser i styregruppen. Selve arbejdet med Docker og Kubernetes blev udført af tekniske specialister, mens projektlederen holdt sammen på tidsplan, budget og beslutningsgrundlag for ledelsen.
+---
 
-Skyprogram og infrastrukturstyring i bank (2022 til 2026)
-I fire år ledte konsulenten bankens program for overgang til AWS samt den tilhørende udrulning af Terraform på tværs af fire forretningsområder. Opgaven gjaldt udarbejdelse af styringsmodeller, risikoregistre og statusrapportering for AWS sporet og løbende koordinering af milepæle mellem driftsenheder og teams omkring Terraform. Ved gentagne leverancegates sikrede projektlederen, at både AWS migrationen og overdragelsen af Terraform procedurer overholdt aftalte rammer og bankens interne krav.
+## Ledelsesprofil og arbejdsform
 
-Tidligere projektledelse i bank (2014 til 2021)
-Ledte syv år med sammenlægning af interne systemer, procesforbedringer og leverandørskift i tæt samarbejde med forretningen.
+Testkonsulent 144 er en erfaren senior it-projektleder og programleder med 12 års sammenhængende erfaring fra bank- og finanssektoren. Karrieren dækker styring af forretningskritiske bankprogrammer, regulatoriske ændringsprojekter, kernebankomlægninger og omfattende infrastruktur- og platformsmoderniseringer, hvor teknologier som Docker, Kubernetes, Terraform og AWS har udgjort det tekniske fundament i leverancerne.
 
-Metoder, sprog og godkendelse
-Certificeret i PRINCE2 og SAFe. Sprog: dansk og engelsk. Sikkerhedsgodkendt.
+Det skal understreges helt tydeligt, at rollen gennem alle 12 år har været ren projekt- og programledelse. Testkonsulent 144 styrer, planlægger, koordinerer og har budgetansvar for komplekse leverancer, og har aldrig selv kodet, skrevet infrastrukturkode eller konfigureret tekniske miljøer i Docker, Kubernetes, Terraform eller AWS. Den tekniske eksekvering varetages altid af dedikerede arkitekter, udviklere og driftsingeniører, mens konsulentens styrke ligger i at lede disse teams, fjerne forhindringer, håndtere leverandører og skabe tydelig sammenhæng mellem tekniske milepæle og bankens forretningsmål.
+
+Samarbejdsformen er pragmatisk, synlig og struktureret. Konsulenten er vant til at lede både danske og internationale teams på dansk og engelsk, navigere i komplekse interessentlandskaber i større pengeinstitutter og levere præcise beslutningsoplæg til direktion og styregrupper. Med en gyldig sikkerhedsgodkendelse og solid indsigt i finansiel compliance er konsulenten fortrolig med de høje krav til risikostyring, revision og driftsstabilitet i bankverdenen.
+
+## Oversigt over projektledelseserfaring i banksektoren
+
+- Projektleder i banksektoren (12 år, januar 2015 til december 2026): Planlægning, program- og projektstyring, budgetansvar, risikostyring, kontrakt- og leverandørstyring samt forretningsforankring. Ingen egen kodning eller teknisk konfiguration.
+- Ledelse af Docker-leverancer (5 år, 2022 til 2026): Projektledelse af containeriserings- og platformsprogrammer med Docker på tværs af flere bankorganisationer. Konsulenten ledte udelukkende projekterne og arbejdede ikke selv med opsætning eller kodning i Docker.
+- Ledelse af Terraform-leverancer (4 år, 2023 til 2026): Styring af leveranceplaner, afhængigheder og godkendelsesprocesser i projekter, hvor tekniske teams byggede og automatiserede infrastruktur med Terraform. Konsulenten styrede kun rammer og fremdrift og skrev aldrig selv kode i Terraform.
+- Ledelse af AWS-leverancer (4 år, 2023 til 2026): Program- og projektledelse for skymigreringer, leverandørstyring, økonomi og risikostyring i AWS-initiativer. Konsulenten ledte udelukkende transformationen og udførte ikke selv teknisk konfiguration i AWS.
+- Ledelse af Kubernetes-leverancer (2 år, 2025 til 2026): Projektledelse for etablering og ibrugtagning af ny containerplatform med Kubernetes, herunder bemanding, tidsplan, overdragelse til drift og interessentstyring uden selv at kode eller konfigurere i Kubernetes.
+
+---
+
+## Gennemførte projekter og programmer
+
+### Program- og projektleder, Nordisk storbank (bank)
+Periode: Januar 2025 til december 2026 (2 år)
+Teknologiske rammer i projektet: AWS, Kubernetes, Terraform, Docker (udelukkende ledelse og styring, ingen egen kodning)
+
+Forretningsmæssig baggrund: Storbanken igangsatte et toårigt strategisk program for at flytte centrale kundevendte banktjenester over på en ny sky- og containerplatform med henblik på hurtigere produktlanceringer, bedre driftsrobusthed og lavere afhængighed af forældede driftsmiljøer.
+
+Opgaver og projektledelse:
+- Ledte hele gennemførelsesprogrammet med fem leveranceteams og 40 interne og eksterne specialister fordelt på arkitektur, udvikling, sikkerhed og drift.
+- Havde budgetansvar på et tocifret millionbeløb og styrede løbende økonomi, ressourceprognoser og leverandørkontrakter for programmet omkring AWS, Kubernetes, Terraform og Docker.
+- Styrede tidsplan og leverancemilepæle for teamenes etablering af den nye driftsplatform i AWS og Kubernetes samt teamenes standardisering af infrastrukturleverancer med Terraform og applikationspakning i Docker, uden at konsulenten selv kodede eller foretog teknisk opsætning.
+- Koordinerede risikovurderinger, sikkerhedsgodkendelser og dialog med intern revision, så skiftet til AWS, Kubernetes, Terraform og Docker levede op til bankens finansielle myndighedskrav.
+- Var ansvarlig for styregrupperapportering på engelsk og dansk samt afklaring af tværgående afhængigheder mod bankens øvrige forretningsområder.
+- Planlagde og koordinerede overdragelse fra projektteams til fast driftsorganisation, herunder beredskabsplaner, driftsaftaler og træning af driftsledere.
+
+Leverede resultater: Programmet afleverede den nye platform i AWS og Kubernetes til aftalt tid og inden for det vedtagne budget. De første otte banktjenester blev flyttet over i Docker og understøttet af teamenes arbejde i Terraform uden driftsafbrydelser for bankens kunder.
+
+### Senior it-projektleder, Dansk detailbank (bank)
+Periode: Januar 2023 til december 2024 (2 år)
+Teknologiske rammer i projektet: AWS, Terraform, Docker (udelukkende ledelse og styring, ingen egen kodning)
+
+Forretningsmæssig baggrund: Detailbanken ønskede at modernisere sin tekniske driftsmodel for digitale selvbetjeningsløsninger og reducere gennemløbstiden fra godkendt forretningskrav til produktionssætning.
+
+Opgaver og projektledelse:
+- Ledte projektet fra godkendt forretningsgrundlag til fuld idriftsættelse på tværs af tre udviklingsteams, et infrastrukturteam og eksterne konsulenthuse.
+- Styrede fremdrift, afhængigheder og kvalitetsporte for specialisternes etablering af skymiljøer i AWS, deres automatisering af miljøopbygning med Terraform og deres pakning af applikationer i Docker, mens konsulenten udelukkende varetog ledelsesansvaret og aldrig selv kodede.
+- Havde budgetansvar og forhandlede leveranceaftaler, bemandingsplaner og ændringsanmodninger med eksterne leverandører tilknyttet AWS-, Terraform- og Docker-sporene.
+- Koordinerede testplaner, forretningsgodkendelser og ændringsvinduer med bankens driftsledelse for at sikre stabilitet ved hver deludrulning.
+- Var ansvarlig for månedlig rapportering til bankens it-direktion og forretningsudvalg om gevinstrealisering, risici og tidsplan.
+- Sikrede organisatorisk forankring ved at koordinere nye arbejdsgange mellem forretningsejere, projektteams og it-drift.
+
+Leverede resultater: Detailbanken gennemførte sin første større skymigrering til AWS til tiden, nedbragte tiden for klargøring af test- og driftsmiljøer via teamenes arbejde med Terraform og Docker og opnåede fuld godkendelse fra intern revision.
+
+### It-projektleder, Dansk realkredit- og bankkoncern (bank)
+Periode: Januar 2022 til december 2022 (1 år)
+Teknologiske rammer i projektet: Docker (udelukkende ledelse og styring, ingen egen kodning)
+
+Forretningsmæssig baggrund: Koncernen oplevede gentagne forsinkelser ved udgivelser af interne rådgivnings- og beregningsværktøjer som følge af uensartede test- og driftsmiljøer og besluttede at gennemføre et samlet containeriseringsprojekt med Docker.
+
+Opgaver og projektledelse:
+- Ledte omlægningsprojektet på tværs af fire applikationsteams og bankens centrale driftsafdeling med fokus på koordineret indførelse af Docker.
+- Styrede projektplan, ressourceallokering og prioritering af hvilke bankapplikationer udviklerne skulle flytte til Docker i hver bølge, idet Testkonsulent 144 udelukkende styrede projektet og ikke selv deltog i kodning eller teknisk opsætning.
+- Havde budgetansvar for projektet og fulgte tæt op på tidsforbrug, leverandørleverancer og afvigelser.
+- Koordinerede udrulningsvinduer, tilbageføringsplaner og forretningsgodkendelser i tæt samarbejde med systemejere og driftsansvarlige.
+- Var ansvarlig for risikostyring og løbende statusmøder med både ledelsesgruppe og teamledere.
+
+Leverede resultater: Alle 14 prioriterede rådgivnings- og beregningsapplikationer blev flyttet til Docker af udviklingsteamene inden for den etårige tidsramme, og antallet af miljørelaterede udgivelsesfejl faldt markant.
+
+### Senior projektleder, Dansk erhvervsbank (bank)
+Periode: Januar 2020 til december 2021 (2 år)
+
+Forretningsmæssig baggrund: Erhvervsbanken gennemførte en omfattende omlægning af sine interne kredit- og rådgivningsprocesser for at skabe ensartet sagsbehandling og bedre overblik over erhvervsporteføljen.
+
+Opgaver og projektledelse:
+- Ledte et tværgående transformationsprojekt med 20 deltagere fra erhvervsrådgivning, kreditafdeling, jura og it-leverance.
+- Havde budgetansvar og styrede samarbejdet med to eksterne leverandører gennem hele krav-, test- og implementeringsfasen.
+- Koordinerede forretningsmæssige accepttests, datakonverteringsprøver og godkendelse af nye forretningsgange.
+- Var ansvarlig for forandringsledelse, kommunikationsplan og træning af bankens erhvervsrådgivere i hele landet.
+- Rapporterede månedligt til styregruppen om milepæle, risici og plan for gevinstrealisering.
+
+Leverede resultater: Erhvervsbanken idriftsatte de nye kredit- og rådgivningsforløb uden forstyrrelser i den daglige drift og forkortede behandlingstiden på nye erhvervsengagementer.
+
+### Projektleder, Regional bankkoncern (bank)
+Periode: Januar 2018 til december 2019 (2 år)
+
+Forretningsmæssig baggrund: Bankkoncernen skulle indføre nye procedurer og systemunderstøttelse til regulatorisk rapportering og kundedokumentation for at overholde skærpede krav fra finansielle tilsynsmyndigheder.
+
+Opgaver og projektledelse:
+- Ledte projektet på tværs af compliance, økonomi, filialdrift og it-afdeling fra foranalyse til endelig overdragelse.
+- Styrede tidsplan og lovbestemte skæringsdatoer med stram opfølgning på kritiske afhængigheder og eksterne leverandører.
+- Koordinerede kravspecifikation, kvalitetssikring af indberetninger og dokumentation til ekstern og intern revision.
+- Var ansvarlig for interessenthåndtering, risikolog og beslutningsoplæg til bankens direktion.
+- Planlagde og styrede undervisning af mere end 180 medarbejdere i nye arbejdsgange og kontrolprocedurer.
+
+Leverede resultater: Bankkoncernen overholdt samtlige myndighedsfrister uden sanktioner eller revisionsanmærkninger og etablerede en fast proces for fremtidige regulatoriske opdateringer.
+
+### It-projektleder, International bankkoncern i Danmark (bank)
+Periode: Januar 2016 til december 2017 (2 år)
+
+Forretningsmæssig baggrund: Koncernens danske forretning skulle stabilisere driften af centrale rådgivnings- og kundeserviceprocesser samt harmonisere samarbejdet mellem lokale forretningsenheder og internationale leveranceteams.
+
+Opgaver og projektledelse:
+- Ledte et toårigt stabiliserings- og forbedringsprojekt med daglig koordinering mellem danske forretningsejere og internationale it-teams på engelsk.
+- Styrede prioritering af fejlrettelser, mindre videreudviklingsopgaver og faste udgivelsesplaner.
+- Var ansvarlig for leverandøropfølgning, opfølgning på aftalte servicemål og kvartalsvise ledelsesgennemgange.
+- Koordinerede overgangen til en ny fælles ændrings- og hændelsesproces i samarbejde med driftsledelsen.
+
+Leverede resultater: Driftsstabiliteten på de centrale rådgivningsprocesser blev løftet mærkbart, og samarbejdet mellem forretning og internationale leveranceteams blev mere forudsigeligt.
+
+### Projektleder, Landsdækkende pengeinstitut (bank)
+Periode: Januar 2015 til december 2015 (1 år)
+
+Forretningsmæssig baggrund: Pengeinstituttet skulle gennemføre en større opgradering af sine interne sagsbehandlings- og kundeserviceløsninger med høje krav til planlagt test og tryg ibrugtagning i filialnettet.
+
+Opgaver og projektledelse:
+- Ledte teststyring, ændringshåndtering og ibrugtagningsplanlægning på tværs af fem forretningsområder.
+- Koordinerede brugertest med deltagelse fra både hovedkontor og udvalgte filialer og fulgte op på lukning af fundne fejl.
+- Var ansvarlig for tidsplan, beredskabsplan ved overgang til drift og ugentlig statusrapportering til programledelsen.
+- Styrede udarbejdelsen af brugervejledninger og introduktionsmøder for lokale afdelingsledere.
+
+Leverede resultater: Opgraderingen blev gennemført planmæssigt i løbet af en enkelt weekend uden uplanlagt nedetid, og henvendelser til brugerstøtten faldt hurtigt efter ibrugtagningen.
+
+---
+
+## Formelle kvalifikationer, metodecertificeringer og kurser
+
+- Uddannelse: Cand.merc.dat., Dansk handelshøjskole (2014)
+- Certificeringer: PRINCE2 Practitioner, SAFe Program Consultant (SPC), Scrum Master og ITIL Foundation
+- Kurser: It-kontraktstyring i den finansielle sektor, programledelse i komplekse organisationer samt risikostyring og myndighedskrav i pengeinstitutter
+- Sprog: Dansk (modersmål) og engelsk (forhandlingsniveau i skrift og tale)
+- Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse

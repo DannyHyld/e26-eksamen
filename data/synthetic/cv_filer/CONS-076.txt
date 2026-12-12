@@ -1,20 +1,124 @@
-Testkonsulent 076
-Adresse: Testvej 76, 0000 Testby | Telefon: +45 00 00 00 76 | Mail: konsulent076@example.com
+CV: Testkonsulent 076
+Senior IT-projektleder i banksektoren
 
-LEDELSESPROFIL
-Erfaren it-projektleder med seksten års sammenhængende virke i banksektoren (2010 til 2026). Testkonsulent 076 er kendt for rolig styring af komplekse programmer, stram budgetopfølgning og evnen til at skabe fremdrift på tværs af forretning, compliance og it-drift.
+Kontaktoplysninger
+Navn: Testkonsulent 076
+E-mail: konsulent076@example.com
+Telefon: +45 00 00 00 76
+Adresse: Testvej 76, 0000 Testby
+Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale)
 
-UDVALGTE PROGRAMMER I BANKSEKTOREN
+Personlig og faglig profil
+Testkonsulent 076 har 16 års samlet erfaring som IT-projektleder inden for bank- og finanssektoren. Arbejdet har gennem hele karrieren ligget i krydsfeltet mellem forretningskritiske bankplatforme, driftsorganisationer og eksterne leverandører, hvor kravene til oppetid, sporbarhed og rettidig leverance er høje.
 
-Styrkelse af sikkerhedsovervågning i bank (3 år, 2023 til 2026)
-I en treårig rolle som projektleder for bankens sikkerhedsportefølje ledte og koordinerede Testkonsulent 076 flere sammenhængende projekter med fuldt budgetansvar. I to af disse år (2024 til 2026) styrede konsulenten udrulning, leverandørstyring og organisatorisk forankring af bankens løsning omkring SIEM.
+I det daglige samarbejde skaber Testkonsulent 076 ro og overblik ved at gøre beslutninger, afhængigheder og risici synlige i god tid. Projektdeltagere, driftsfolk og styregrupper får klar besked uden omsvøb, og uenigheder mellem forretning og teknik håndteres direkte med fokus på konsekvenser for tidsplan, budget og driftssikkerhed. I pressede perioder som op til konverteringsweekender, myndighedsfrister eller alvorlige driftsforstyrrelser fastholder konsulenten en fast rytme i opfølgningen, fordeler ansvar tydeligt og sørger for, at alle parter arbejder efter samme plan.
 
-Modernisering af kernebanksystemer (16 år i banksektoren, 2010 til 2026)
-Gennem seksten års projektledelse i bankverdenen har konsulenten været ansvarlig for planlægning, risikostyring og styregrupperapportering på driftskritiske platforme. Dette omfatter fem års projektledelseserfaring med leverancer omkring CICS, tre års ledelse af ændringsprojekter relateret til z/OS samt tre års koordinering og tidsplansstyring af batchforløb med JCL.
+Erfaringen spænder fra flerårige forretningsomlægninger og sammenlægninger af bankmiljøer til ledelse af tekniske projekter omkring transaktionsafvikling, batchkørsler og sikkerhedsovervågning. De seneste år har ansvaret i stigende grad omfattet driftssikkerhed og hændelsesovervågning, herunder to års projektledelse på indførelse og udrulning af SIEM.
 
-CERTIFICERINGER
-PRINCE2 Practitioner, ITIL samt intern lederuddannelse i risikostyring og agil programstyring.
+Kernekompetencer og domæneoverblik
+Rolle: Projektleder, IT-projektleder og programleder (16 års erfaring i banksektoren, heraf 3 år med særligt fokus på sikkerheds- og overvågningsprojekter).
+Teknologier i projektledelsesregi:
+* CICS: 5 års erfaring fra bankprojekter
+* z/OS: 3 års erfaring fra bankprojekter
+* JCL: 3 års erfaring fra bankprojekter
+* SIEM: 2 års erfaring fra bankprojekter
+Metoder og styring: Projektstyring, budgetansvar, risikostyring, leverandørstyring, styregrupperapportering, test- og konverteringsledelse, driftsoverdragelse, PRINCE2, ITIL, SAFe og Scrum.
+Branche: Bank, sparekasser, realkredit og finansielle datacentraler.
 
-SPROG OG GODKENDELSER
-Sprog: Dansk og engelsk på forhandlingsniveau.
-Sikkerhedsgodkendelse: Sikkerhedsgodkendt.
+Projekt- og ansættelseshistorik
+
+2024 til december 2026: Større dansk detailbank (Bank)
+Rolle: Projektleder for sikkerhedsovervågning og hændelseshåndtering
+Baggrund: Banken skulle samle sin sikkerhedslogning fra kernebank, betalingsformidling og filialsystemer i en fælles overvågningsløsning for at opfylde skærpede krav fra både intern revision og finansielt tilsyn.
+Opgaver:
+* Ledte det samlede toårige projekt fra foranalyse og udbudsevaluering til fuld idriftsættelse af bankens nye SIEM-løsning.
+* Havde budgetansvar og styrede tidsplan, bemanding og milepæle på tværs af sikkerhedsteam, driftsafdeling og to eksterne leverandører.
+* Koordinerede tilslutningen af logkilder fra bankens centrale betalings- og kontosystemer i tæt samarbejde med systemejere og driftsledere.
+* Var ansvarlig for etablering af faste eskaleringsveje og døgnberedskab mellem sikkerhedsanalytikere og bankens driftsvagt.
+* Udarbejdede månedlige beslutningsoplæg og risikorapportering til bankens direktion og it-styregruppe på både dansk og engelsk.
+* Ledte afslutning, brugertræning og formel overdragelse til den faste driftsorganisation med dokumenterede procedurer.
+Resultat: Banken fik én samlet SIEM-platform i produktion til tiden og inden for det vedtagne budget, med markant kortere reaktionstid ved sikkerhedshændelser og fuld sporbarhed ved ekstern revision.
+Teknologier: SIEM.
+
+2023 til 2024: Nordisk finanskoncern (Bank)
+Rolle: Senior IT-projektleder
+Baggrund: Efter gentagne svartidsudfordringer ved månedsskifte og større rentekørsler iværksatte koncernen et etårigt stabiliseringsprogram på den centrale transaktionsplatform.
+Opgaver:
+* Ledte et tværfagligt projektteam med kapacitetsspecialister, driftskoordinatorer og forretningsrepræsentanter i Danmark og Norden.
+* Styrede planlægningen af tekniske vedligeholdelsesvinduer og løbende opgraderinger på bankens z/OS-miljø og tilhørende CICS-regioner.
+* Koordinerede belastningstest og generalprøver forud for års- og kvartalsafslutninger, så afhængigheder til udgående betalinger blev afdækket.
+* Havde ansvaret for ændringsstyring, leverandørmøder og afklaring af tvister omkring servicemål.
+* Sikrede ugentlig statusrapportering til forretningsområderne for privat- og erhvervskunder.
+Resultat: Antallet af driftsforstyrrelser ved spidsbelastning blev nedbragt betydeligt, og banken opnåede en mere forudsigelig planlægning af større driftsændringer.
+Teknologier: CICS, z/OS.
+
+2021 til 2023: Regional dansk sparekasse (Bank)
+Rolle: Projektleder for platform- og batchmodernisering
+Baggrund: Sparekassen stod over for voksende datamængder fra kortbetalinger og erhvervskonti, hvilket pressede natkørselsvinduet og gav risiko for forsinket bogføring om morgenen.
+Opgaver:
+* Var ansvarlig for et toårigt projekt, der omstrukturerede afviklingsrækkefølgen i natkørslerne og reducerede sårbarheden i nøglesystemerne.
+* Ledte den samlede koordinering mellem interne driftsfolk, ekstern datacentral og sparekassens økonomiafdeling omkring ændringer i JCL-jobs, CICS-transaktioner og afvikling på z/OS.
+* Styrede projektets risikolog, økonomi og ressourceallokering samt godkendte alle overgange mellem testfaser.
+* Fastlagde en detaljeret konverterings- og tilbagerulningsplan for hver af de seks større produktionssætninger.
+* Koordinerede forretningsmæssig godkendelsestest med afdelingerne for betaling, udlån og regnskab.
+Resultat: Natkørslerne blev gennemført med væsentlig større tidsmargin før åbningstid, og samtlige seks produktionssætninger forløb uden kundevendte nedbrud.
+Teknologier: CICS, JCL, z/OS.
+
+2019 til 2021: Fælles nordisk bankdatacentral (Bank)
+Rolle: IT-projektleder
+Baggrund: Flere tilknyttede pengeinstitutter skulle have skarpere adskillelse mellem deres produktions- og testmiljøer, samtidig med at kapaciteten skulle udvides for at understøtte nye kundegrupper.
+Opgaver:
+* Ledte et toårigt infrastruktur- og adskillelsesprojekt med deltagelse fra fire medlemsbanker og datacentralens egne specialister.
+* Styrede arbejdsstrømmene for opdeling af CICS-miljøer gennem hele perioden samt det etårige delspor for oprydning og dokumentation af batchafhængigheder i JCL.
+* Havde budgetansvar på tværs af leverancepakker og stod for kontraktmæssig opfølgning over for underleverandører.
+* Koordinerede fælles fejlhåndteringsmøder under accepttest og sørgede for klare beslutningsgrundlag ved prioritering af fejlrettelser.
+* Ledte gennemgangen af beredskabsplaner og overdragelse til de enkelte bankers driftsansvarlige.
+Resultat: De fire medlemsbanker fik adskilte drifts- og testmiljøer med dokumenterede afhængigheder, hvilket gjorde fremtidige udgivelser enklere at planlægge.
+Teknologier: CICS, JCL.
+
+2016 til 2019: Dansk bank- og realkreditkoncern (Bank)
+Rolle: Projektleder
+Baggrund: Koncernen ønskede en samlet og hurtigere sagsgang for boligfinansiering fra kreditvurdering til endelig udbetaling, så rådgivere i filialerne brugte mindre tid på manuel efterbehandling.
+Opgaver:
+* Ledte tre års forretnings- og it-omlægning i tæt samarbejde med kreditafdeling, jurister, filialledelse og leveranceorganisationen.
+* Styrede kravindsamling, gevinstrealiseringsplan og trinvis udrulning til over 400 rådgivere.
+* Koordinerede planlægning af pilotafprøvning i udvalgte filialer og samlede tilbagemeldinger til prioritering i leveranceteams.
+* Havde ansvar for styregruppemøder, interessenthåndtering og opfølgning på aftalte leverancefrister.
+* Ledte implementering af nye arbejdsgange, undervisningsmateriale og støtteberedskab i ugerne efter idriftsættelse.
+Resultat: Gennemløbstiden på almindelige boligsager faldt mærkbart, og antallet af manuelle rettelsessager i baglandet blev halveret inden for det første år.
+Teknologier: Ingen særskilte udviklingsplatforme indgik i rollen (forretnings- og projektledelse).
+
+2013 til 2016: Mellemstort dansk pengeinstitut (Bank)
+Rolle: IT-projektleder for sammenlægning efter bankfusion
+Baggrund: To regionale pengeinstitutter fusionerede og skulle samle kunder, produkter, filialdrift og interne støtteprocesser på én fælles platform.
+Opgaver:
+* Var ansvarlig for projektledelsen af konverteringsforløbet for privat- og erhvervskunder samt koordinering med den eksterne driftsleverandør.
+* Styrede tidsplan og bemanding for testuger, datavalidering og generalprøver forud for den endelige konverteringsweekend.
+* Koordinerede kommunikationen mellem it-afdeling, rådgivere, kundeservice og ledelse, så kundehenvendelser efter sammenlægningen blev håndteret hurtigt.
+* Fulgte tæt op på restpunkter og lukkede afvigelser i samarbejde med regnskabsafdelingen.
+Resultat: Overflytningen af kundemassen blev gennemført over én planlagt weekend uden tab af transaktionsdata, og banken overgik til normal drift mandag morgen.
+Teknologier: Ingen særskilte teknologier i projektledelsesrollen.
+
+2010 til 2013: Nordisk erhvervsbank (Bank)
+Rolle: Projektleder for ændrings- og release-styring
+Baggrund: Banken manglede ensartede arbejdsgange for idriftsættelse af systemændringer, hvilket skabte uforudsete fejl i kundevendte banktjenester.
+Opgaver:
+* Ledte indførelsen af en fælles release-kalender og faste godkendelsesporte for alle it-leverancer til bankens erhvervsplatform.
+* Koordinerede samarbejdet mellem interne projektledere, testansvarlige og driftsafdeling om standardiserede tjeklister før produktionssætning.
+* Styrede uddannelsesforløb for produkt- og systemejere i ændringshåndtering og hændelsesrapportering.
+* Rapporterede månedligt om leverancekvalitet og antal nødrettelser til it-direktøren.
+Resultat: Andelen af ikke-planlagte nødrettelser faldt markant over tre år, og Testkonsulent 076 lagde grundstenen til bankens faste release-model.
+Teknologier: Ingen særskilte teknologier i rollen.
+
+Uddannelse og certificeringer
+* Cand.merc. i Økonomistyring og Informatik, dansk handelshøjskole (2010)
+* PRINCE2 Practitioner
+* ITIL Foundation
+* SAFe Agilist
+* Certified Scrum Master
+
+Sprog og sikkerhedsgodkendelse
+* Dansk: Modersmål
+* Engelsk: Flydende i skrift og tale (daglig brug i nordiske styregrupper og leverandørsamarbejde)
+* Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse, senest opretholdt i forbindelse med arbejde i den finansielle sektor.

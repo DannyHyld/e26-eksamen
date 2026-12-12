@@ -1,5 +1,6 @@
 {
-  "model_version": "logreg-v1",
+  "model_version": "logreg-v2",
+  "profilkilde": "cv_filer",
   "seed": 42,
   "feature_names": [
     "rolle_match",
@@ -12,83 +13,83 @@
     "antal_matchede_teknologier"
   ],
   "koefficienter": {
-    "rolle_match": 0.627308,
-    "arbejdsform_match": 0.49941,
-    "teknologi_overlap": 0.896169,
-    "synonym_familie_overlap": 0.105689,
-    "haandvaerk_aar_kerneteknologi": 0.777355,
-    "rolle_erfaring_aar": 0.372754,
-    "branche_match_samme_raekke": 0.440247,
-    "antal_matchede_teknologier": 0.566749
+    "rolle_match": 0.211996,
+    "arbejdsform_match": 0.646483,
+    "teknologi_overlap": 1.173183,
+    "synonym_familie_overlap": -0.05035,
+    "haandvaerk_aar_kerneteknologi": 0.571375,
+    "rolle_erfaring_aar": 0.784473,
+    "branche_match_samme_raekke": 0.398632,
+    "antal_matchede_teknologier": 0.420842
   },
-  "intercept": -7.937385,
+  "intercept": -7.6585,
   "datasplit": {
     "antal_aktive_konsulenter": 254,
     "train_opgaver": 24,
     "test_opgaver": 6,
-    "train_eksempler": 2925,
+    "train_eksempler": 2935,
     "train_positive": 282,
-    "test_eksempler": 695,
+    "test_eksempler": 705,
     "test_positive": 66
   },
   "sharepoint_kql": {
-    "precision_at_5": 0.4,
-    "recall_at_5": 0.1867
+    "precision_at_5": 0.4333,
+    "recall_at_5": 0.1927
   },
   "noegleords_scorer": {
-    "precision_at_5": 0.8667,
-    "recall_at_5": 0.4253
+    "precision_at_5": 0.8,
+    "recall_at_5": 0.3963
   },
   "ml": {
     "precision_at_5": 1.0,
     "recall_at_5": 0.4869,
-    "roc_auc": 0.9983,
-    "brier_score": 0.011
+    "roc_auc": 0.9976,
+    "brier_score": 0.0117
   },
-  "roc_auc": 0.9983,
-  "brier_score": 0.011,
-  "roc_auc_kandidatfelt": 0.9823,
-  "brier_score_kandidatfelt": 0.0596,
+  "roc_auc": 0.9976,
+  "brier_score": 0.0117,
+  "roc_auc_kandidatfelt": 0.9767,
+  "brier_score_kandidatfelt": 0.0626,
   "kandidatfelt": {
-    "eksempler": 128,
+    "eksempler": 132,
     "positive": 66,
-    "roc_auc": 0.9823,
-    "brier_score": 0.0596,
+    "roc_auc": 0.9767,
+    "brier_score": 0.0626,
     "kalibrering_bins": [
       {
         "interval": "0.0-0.2",
-        "antal": 46,
-        "forudsagt_snit": 0.0648,
-        "faktisk_rate": 0.0217
+        "antal": 50,
+        "forudsagt_snit": 0.0604,
+        "faktisk_rate": 0.02
       },
       {
         "interval": "0.2-0.4",
-        "antal": 6,
-        "forudsagt_snit": 0.2798,
-        "faktisk_rate": 0.0
+        "antal": 5,
+        "forudsagt_snit": 0.2774,
+        "faktisk_rate": 0.2
       },
       {
         "interval": "0.4-0.6",
-        "antal": 10,
-        "forudsagt_snit": 0.5318,
-        "faktisk_rate": 0.3
+        "antal": 15,
+        "forudsagt_snit": 0.5142,
+        "faktisk_rate": 0.3333
       },
       {
         "interval": "0.6-0.8",
-        "antal": 11,
-        "forudsagt_snit": 0.6681,
-        "faktisk_rate": 0.7273
+        "antal": 10,
+        "forudsagt_snit": 0.6992,
+        "faktisk_rate": 0.9
       },
       {
         "interval": "0.8-1.0",
-        "antal": 55,
-        "forudsagt_snit": 0.9418,
-        "faktisk_rate": 0.9818
+        "antal": 52,
+        "forudsagt_snit": 0.9385,
+        "faktisk_rate": 0.9615
       }
     ]
   },
-  "delta_precision_at_5_vs_sharepoint": 0.6,
-  "delta_precision_at_5_vs_noegleord": 0.1333,
+  "delta_precision_at_5_vs_sharepoint": 0.5667,
+  "delta_precision_at_5_vs_noegleord": 0.2,
   "per_opgave": [
     {
       "opgave_kode": "OPG-25",
@@ -96,8 +97,8 @@
       "antal_kvalificerede": 48,
       "antal_relevante": 7,
       "sharepoint_kql": {
-        "precision_at_5": 0.4,
-        "recall_at_5": 0.2857
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.1429
       },
       "noegleords_scorer": {
         "precision_at_5": 1.0,
@@ -111,11 +112,11 @@
     {
       "opgave_kode": "OPG-26",
       "titel": "Mainframe-udvikler til offentlig stabilisering med clearance (Opgave B)",
-      "antal_kvalificerede": 141,
+      "antal_kvalificerede": 146,
       "antal_relevante": 13,
       "sharepoint_kql": {
-        "precision_at_5": 0.4,
-        "recall_at_5": 0.1538
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.2308
       },
       "noegleords_scorer": {
         "precision_at_5": 0.8,
@@ -132,8 +133,8 @@
       "antal_kvalificerede": 254,
       "antal_relevante": 10,
       "sharepoint_kql": {
-        "precision_at_5": 0.4,
-        "recall_at_5": 0.2
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.1
       },
       "noegleords_scorer": {
         "precision_at_5": 1.0,
@@ -150,8 +151,8 @@
       "antal_kvalificerede": 48,
       "antal_relevante": 11,
       "sharepoint_kql": {
-        "precision_at_5": 0.4,
-        "recall_at_5": 0.1818
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.2727
       },
       "noegleords_scorer": {
         "precision_at_5": 0.6,
@@ -168,12 +169,12 @@
       "antal_kvalificerede": 63,
       "antal_relevante": 9,
       "sharepoint_kql": {
-        "precision_at_5": 0.2,
-        "recall_at_5": 0.1111
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.2222
       },
       "noegleords_scorer": {
-        "precision_at_5": 0.8,
-        "recall_at_5": 0.4444
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.3333
       },
       "ml": {
         "precision_at_5": 1.0,
@@ -183,15 +184,15 @@
     {
       "opgave_kode": "OPG-30",
       "titel": "Sikkerhedsspecialist til NIS2 og IAM i offentlig sektor",
-      "antal_kvalificerede": 141,
+      "antal_kvalificerede": 146,
       "antal_relevante": 16,
       "sharepoint_kql": {
         "precision_at_5": 0.6,
         "recall_at_5": 0.1875
       },
       "noegleords_scorer": {
-        "precision_at_5": 1.0,
-        "recall_at_5": 0.3125
+        "precision_at_5": 0.8,
+        "recall_at_5": 0.25
       },
       "ml": {
         "precision_at_5": 1.0,
@@ -207,40 +208,40 @@
       "ml": [
         {
           "konsulent_kode": "CONS-029",
-          "score": 99.8,
-          "sandsynlighed": 0.998,
+          "score": 99.65,
+          "sandsynlighed": 0.9965,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "bank"
         },
         {
           "konsulent_kode": "CONS-218",
-          "score": 99.48,
-          "sandsynlighed": 0.9948,
+          "score": 99.14,
+          "sandsynlighed": 0.9914,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "bank"
         },
         {
           "konsulent_kode": "CONS-180",
-          "score": 99.32,
-          "sandsynlighed": 0.9932,
+          "score": 98.77,
+          "sandsynlighed": 0.9877,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "bank"
         },
         {
           "konsulent_kode": "CONS-136",
-          "score": 98.39,
-          "sandsynlighed": 0.9839,
+          "score": 97.75,
+          "sandsynlighed": 0.9775,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "bank"
         },
         {
           "konsulent_kode": "CONS-089",
-          "score": 97.26,
-          "sandsynlighed": 0.9726,
+          "score": 95.86,
+          "sandsynlighed": 0.9586,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "bank"
@@ -248,41 +249,41 @@
       ],
       "sharepoint_kql": [
         {
-          "konsulent_kode": "CONS-064",
-          "antal_soegematch": 3,
-          "score": 100.0,
-          "relevant": true,
-          "primaer_rolle": "udvikler",
-          "primaer_branche": "bank"
-        },
-        {
-          "konsulent_kode": "CONS-136",
-          "antal_soegematch": 3,
-          "score": 100.0,
-          "relevant": true,
-          "primaer_rolle": "udvikler",
-          "primaer_branche": "bank"
-        },
-        {
-          "konsulent_kode": "CONS-150",
-          "antal_soegematch": 3,
-          "score": 100.0,
+          "konsulent_kode": "CONS-007",
+          "antal_soegematch": 2,
+          "score": 66.67,
           "relevant": false,
           "primaer_rolle": "arkitekt",
           "primaer_branche": "bank"
         },
         {
-          "konsulent_kode": "CONS-166",
-          "antal_soegematch": 3,
-          "score": 100.0,
+          "konsulent_kode": "CONS-026",
+          "antal_soegematch": 2,
+          "score": 66.67,
           "relevant": false,
           "primaer_rolle": "arkitekt",
           "primaer_branche": "bank"
         },
         {
-          "konsulent_kode": "CONS-208",
-          "antal_soegematch": 3,
-          "score": 100.0,
+          "konsulent_kode": "CONS-029",
+          "antal_soegematch": 2,
+          "score": 66.67,
+          "relevant": true,
+          "primaer_rolle": "udvikler",
+          "primaer_branche": "bank"
+        },
+        {
+          "konsulent_kode": "CONS-041",
+          "antal_soegematch": 2,
+          "score": 66.67,
+          "relevant": false,
+          "primaer_rolle": "cloud_engineer",
+          "primaer_branche": "bank"
+        },
+        {
+          "konsulent_kode": "CONS-043",
+          "antal_soegematch": 2,
+          "score": 66.67,
           "relevant": false,
           "primaer_rolle": "arkitekt",
           "primaer_branche": "bank"
@@ -332,41 +333,41 @@
       "branche": "offentlig",
       "ml": [
         {
-          "konsulent_kode": "CONS-119",
-          "score": 99.82,
-          "sandsynlighed": 0.9982,
+          "konsulent_kode": "CONS-031",
+          "score": 99.61,
+          "sandsynlighed": 0.9961,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "offentlig"
         },
         {
-          "konsulent_kode": "CONS-031",
-          "score": 99.74,
-          "sandsynlighed": 0.9974,
+          "konsulent_kode": "CONS-119",
+          "score": 99.32,
+          "sandsynlighed": 0.9932,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "offentlig"
         },
         {
           "konsulent_kode": "CONS-129",
-          "score": 99.42,
-          "sandsynlighed": 0.9942,
+          "score": 99.14,
+          "sandsynlighed": 0.9914,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "offentlig"
         },
         {
           "konsulent_kode": "CONS-225",
-          "score": 99.33,
-          "sandsynlighed": 0.9933,
+          "score": 98.81,
+          "sandsynlighed": 0.9881,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "offentlig"
         },
         {
           "konsulent_kode": "CONS-275",
-          "score": 98.13,
-          "sandsynlighed": 0.9813,
+          "score": 96.68,
+          "sandsynlighed": 0.9668,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "offentlig"
@@ -374,44 +375,44 @@
       ],
       "sharepoint_kql": [
         {
+          "konsulent_kode": "CONS-083",
+          "antal_soegematch": 3,
+          "score": 100.0,
+          "relevant": false,
+          "primaer_rolle": "arkitekt",
+          "primaer_branche": "offentlig"
+        },
+        {
+          "konsulent_kode": "CONS-275",
+          "antal_soegematch": 3,
+          "score": 100.0,
+          "relevant": true,
+          "primaer_rolle": "udvikler",
+          "primaer_branche": "offentlig"
+        },
+        {
           "konsulent_kode": "CONS-011",
-          "antal_soegematch": 3,
-          "score": 100.0,
+          "antal_soegematch": 2,
+          "score": 66.67,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "offentlig"
         },
         {
-          "konsulent_kode": "CONS-119",
-          "antal_soegematch": 3,
-          "score": 100.0,
+          "konsulent_kode": "CONS-031",
+          "antal_soegematch": 2,
+          "score": 66.67,
           "relevant": true,
           "primaer_rolle": "udvikler",
           "primaer_branche": "offentlig"
         },
         {
-          "konsulent_kode": "CONS-140",
-          "antal_soegematch": 3,
-          "score": 100.0,
+          "konsulent_kode": "CONS-042",
+          "antal_soegematch": 2,
+          "score": 66.67,
           "relevant": false,
           "primaer_rolle": "arkitekt",
-          "primaer_branche": "bank"
-        },
-        {
-          "konsulent_kode": "CONS-150",
-          "antal_soegematch": 3,
-          "score": 100.0,
-          "relevant": false,
-          "primaer_rolle": "arkitekt",
-          "primaer_branche": "bank"
-        },
-        {
-          "konsulent_kode": "CONS-166",
-          "antal_soegematch": 3,
-          "score": 100.0,
-          "relevant": false,
-          "primaer_rolle": "arkitekt",
-          "primaer_branche": "bank"
+          "primaer_branche": "offentlig"
         }
       ],
       "noegleords_scorer": [
@@ -459,40 +460,40 @@
       "ml": [
         {
           "konsulent_kode": "CONS-038",
-          "score": 99.05,
-          "sandsynlighed": 0.9905,
+          "score": 98.95,
+          "sandsynlighed": 0.9895,
           "relevant": true,
           "primaer_rolle": "projektleder",
           "primaer_branche": "bank"
         },
         {
           "konsulent_kode": "CONS-028",
-          "score": 98.91,
-          "sandsynlighed": 0.9891,
+          "score": 98.62,
+          "sandsynlighed": 0.9862,
           "relevant": true,
           "primaer_rolle": "projektleder",
           "primaer_branche": "bank"
         },
         {
           "konsulent_kode": "CONS-247",
-          "score": 98.82,
-          "sandsynlighed": 0.9882,
+          "score": 98.37,
+          "sandsynlighed": 0.9837,
           "relevant": true,
           "primaer_rolle": "projektleder",
           "primaer_branche": "bank"
         },
         {
           "konsulent_kode": "CONS-090",
-          "score": 98.4,
-          "sandsynlighed": 0.984,
+          "score": 97.69,
+          "sandsynlighed": 0.9769,
           "relevant": true,
           "primaer_rolle": "projektleder",
           "primaer_branche": "bank"
         },
         {
           "konsulent_kode": "CONS-055",
-          "score": 98.06,
-          "sandsynlighed": 0.9806,
+          "score": 97.53,
+          "sandsynlighed": 0.9753,
           "relevant": true,
           "primaer_rolle": "projektleder",
           "primaer_branche": "bank"
@@ -500,7 +501,7 @@
       ],
       "sharepoint_kql": [
         {
-          "konsulent_kode": "CONS-055",
+          "konsulent_kode": "CONS-038",
           "antal_soegematch": 3,
           "score": 100.0,
           "relevant": true,
@@ -508,11 +509,11 @@
           "primaer_branche": "bank"
         },
         {
-          "konsulent_kode": "CONS-233",
-          "antal_soegematch": 3,
-          "score": 100.0,
-          "relevant": true,
-          "primaer_rolle": "projektleder",
+          "konsulent_kode": "CONS-007",
+          "antal_soegematch": 2,
+          "score": 66.67,
+          "relevant": false,
+          "primaer_rolle": "arkitekt",
           "primaer_branche": "bank"
         },
         {
@@ -532,11 +533,11 @@
           "primaer_branche": "bank"
         },
         {
-          "konsulent_kode": "CONS-058",
+          "konsulent_kode": "CONS-021",
           "antal_soegematch": 2,
           "score": 66.67,
           "relevant": false,
-          "primaer_rolle": "projektleder",
+          "primaer_rolle": "security_specialist",
           "primaer_branche": "bank"
         }
       ],

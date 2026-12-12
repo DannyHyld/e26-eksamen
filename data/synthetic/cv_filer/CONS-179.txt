@@ -1,15 +1,70 @@
 Testkonsulent 179
 Testvej 179, 0000 Testby
-konsulent179@example.com
-+45 00 00 01 79
++45 00 00 01 79 | konsulent179@example.com
+Status: Aktiv konsulent
 
-Faglig profil
-IT-sikkerhedsspecialist med syv års erfaring i pharmabranchen fra 2019 til 2026. Testkonsulent 179 designer tekniske sikkerhedsløsninger og kontrolrammer, der balancerer strenge krav til produktionssikkerhed og myndighedskrav med en smidig hverdag for forskere og medarbejdere.
+LIDT OM MIG OG HVORDAN JEG ARBEJDER
 
-Erfaring fra pharmabranchen
-Fra 2019 til 2021 arbejdede konsulenten som sikkerhedsspecialist med risikovurderinger, sikkerhedskrav til nye systemer og fastlæggelse af interne retningslinjer på tværs af produktions- og kontormiljøer. Fra 2021 og fem år frem til 2026 har ansvaret ligget på to centrale områder: dels at designe og videreudvikle arkitekturen for overvågning og hændelsesdetektion i SIEM, dels at tegne løsninger og adgangsmodeller inden for IAM til både interne medarbejdere og eksterne samarbejdspartnere.
+Jeg har arbejdet som it-sikkerhedsspecialist i medicinalindustrien i syv år, først fastansat og de seneste fem år som selvstændig rådgiver og teknisk designer for danske og nordiske pharmavirksomheder. Min indgang til sikkerhed er praktisk og arkitekturdrevet. I medicinalbranchen er sikkerhed aldrig en isoleret it-disciplin: den skal fungere sammen med produktionsanlæg, forskningsmiljøer, stramme kvalitetskrav og hyppige myndighedsinspektioner. Hvis en sikkerhedsmodel bliver for tung eller uigennemskuelig, finder folk veje uden om den. Derfor bruger jeg meget tid på at forstå arbejdsgangene i laboratorier, fabrikker og forretningsenheder, før jeg tegner løsningen.
 
-Fra 2022 til 2026, svarende til fire års målrettet arbejde, har Testkonsulent 179 desuden fastlagt tekniske krav, beredskabsstrukturer og ledelsesrapportering for at bringe virksomhedens kritiske systemer i overensstemmelse med NIS2. Arbejdet er gennemført i tæt dialog med kvalitetssikring, driftsledelse og eksterne revisorer under faste ITIL- og SAFe-processer.
+Kolleger og kunder beskriver typisk Testkonsulent 179 som grundig, rolig under pres og god til at oversætte tekniske risici til et sprog, som både ledelse, kvalitetsafdelinger og driftsteams kan forholde sig til. Jeg er vant til at indgå i pressede revisions- og beredskabsforløb, hvor der både skal leveres dokumentation med kort varsel og træffes langtidsholdbare designbeslutninger. Jeg arbejder lige naturligt på dansk og engelsk, fordi næsten alle mine opgaver i pharmasektoren involverer internationale koncernfunktioner eller udenlandske produktionssteder.
 
-Kurser, sprog og sikkerhedsgodkendelse
-Løbende kurser i ITIL, risikostyring og sikkerhedsarkitektur. Arbejder rutineret på både dansk og engelsk i skrift og tale. Har gyldig sikkerhedsgodkendelse.
+PRAKTISKE OPLYSNINGER
+
+Sikkerhedsgodkendelse: Jeg har gyldig sikkerhedsgodkendelse.
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale i både tekniske og ledelsesmæssige sammenhænge).
+
+OPGAVER OG ANSÆTTELSER I MEDICINALBRANCHEN
+
+International medicinalvirksomhed (pharma)
+Siden foråret 2025 til december 2026 | IT-sikkerhedsspecialist
+
+Virksomheden havde behov for at samle sin sikkerhedsarkitektur på tværs af forskning, produktion og koncernadministration, så overvågning, rettighedsstyring og direktivkrav hang sammen i én samlet styringsmodel. Tidligere var ansvaret spredt ud på flere lokale enheder, hvilket gjorde det svært at dokumentere et ensartet beskyttelsesniveau over for koncernledelse og myndigheder.
+
+I opgaven designede jeg det samlede sikkerhedsmålbillede på tværs af tre centrale områder. Jeg var arkitekt for opbygningen af en fælles overvågnings- og korrelationsmodel i SIEM, så sikkerhedshændelser fra både administrative systemer og produktionsnære miljøer blev prioriteret efter forretningskritikalitet. Sideløbende tegnede jeg løsningen for en ny rolle- og rettighedsstruktur i IAM med tydelig adskillelse mellem daglig brugeradgang, forhøjede rettigheder og eksterne samarbejdspartnere. Derudover fastlagde jeg den tekniske og styringsmæssige arkitektur for efterlevelse af NIS2, herunder indberetningsveje, risikostyring i leverandørkæden og kobling mellem ledelsens risikobillede og konkrete tekniske kontroller. Jeg faciliterede arbejdsgrupper på engelsk og dansk med koncernens sikkerhedschef, kvalitetssikring og lokale driftsansvarlige.
+
+Resultatet blev en vedtaget koncernarkitektur, hvor de første to produktionssteder og hele den centrale administration blev lagt ind under de nye kontroller inden udgangen af 2026. Alt designmateriale, kontrolmatricer og driftsprincipper blev overdraget til virksomhedens interne sikkerhedsafdeling.
+
+Nordisk lægemiddelproducent (pharma)
+I knap to år fra 2023 til foråret 2025 | Sikkerhedsspecialist
+
+Lægemiddelproducenten stod over for skærpede krav fra både europæiske kunder og myndigheder og ønskede samtidig at nedbringe risikoen for fejlbehæftede brugerrettigheder og manglende synlighed ved sikkerhedshændelser.
+
+Her var jeg arkitekt for omlægningen af virksomhedens identitets- og adgangsmodel baseret på IAM, hvor jeg designede livscyklusprocesser for ansatte, konsulenter og systemkonti samt klare godkendelses- og gennemgangsregler. Jeg designede også udvidelsen af virksomhedens overvågningsopsætning i SIEM, herunder hvilke logkilder der skulle indsamles, hvordan alarmer skulle kategoriseres, og hvordan eskalering skulle spille sammen med beredskabsplanen. Samtidig fastlagde jeg den praktiske udmøntning af NIS2 i organisationens tekniske standarder og udarbejdede ledelsesoplæg, så direktionen kunne følge fremdriften kvartal for kvartal.
+
+Ved projektets afslutning bestod virksomheden en ekstern sikkerhedsgennemgang uden kritiske anmærkninger, og både drift og løbende opfølgning blev overdraget til det interne sikkerhedsteam.
+
+Dansk pharmakoncern med global produktion (pharma)
+Fra slutningen af 2022 til efteråret 2023 | Specialist i informationssikkerhed
+
+Koncernen ønskede i god tid at få overblik over, hvad de nye europæiske krav til cybersikkerhed i kritiske sektorer betød for selskabets tekniske miljøer og driftsprocesser, og hvordan eksisterende værktøjer kunne udnyttes bedre i stedet for at indkøbe nye løsninger uden sammenhæng.
+
+Jeg designede og gennemførte en struktureret gapanalyse op mod NIS2 på tværs af koncernens centrale it-funktioner og to danske produktionsenheder. Ud fra analysen tegnede jeg løsningen for et samlet handlingsprogram, der koblede kravene i NIS2 direkte til forbedringer i virksomhedens eksisterende SIEM og IAM. Jeg fastlagde nye designprincipper for adgangskontrol på kritiske produktionsstøttesystemer i IAM samt krav til hændelsesdetektering og sporbarhed i SIEM. Undervejs holdt jeg løbende afstemningsmøder med både kvalitetsorganisationen og de systemansvarlige for at sikre, at sikkerhedskravene passede ind i koncernens valideringspraksis.
+
+Koncernen fik et godkendt toårigt implementeringskatalog med tydelig prioritering og budgetoverslag, som Testkonsulent 179 overleverede til koncernens programledelse.
+
+Specialiseret biotek- og medicinalvirksomhed (pharma)
+Et år fra efteråret 2021 til efteråret 2022 | Sikkerhedsspecialist
+
+Virksomheden var vokset hurtigt fra udviklingsfase til kommerciel lægemiddelproduktion og havde brug for at løfte modenheden i sin tekniske sikkerhed fra ad hoc-løsninger til en dokumenteret og revisionsklar opsætning.
+
+Jeg var arkitekt for designet af virksomhedens første samlede overvågningsarkitektur i SIEM, hvor jeg fastlagde logpolitikker, opbevaringskrav og konkrete detekteringsscenarier rettet mod uautoriseret adgang og ændringer i kritiske systemer. Parallelt designede jeg den overordnede model for rettigheds- og identitetsstyring i IAM, herunder rolleopdeling mellem forskning, kvalitet og produktion. Jeg tegnede løsningen i tæt samarbejde med den eksterne driftsleverandør, så både ansvarsfordeling og håndtering af hændelser blev skrevet ind i driftsaftalen.
+
+Løsningen blev indført efter planen og gav virksomheden markant hurtigere reaktionstid ved afvigelser samt fuld dokumentation for brugeradgange ved den efterfølgende kundeaudit.
+
+Mellemstor dansk medicinalvirksomhed (pharma)
+Fastansat fra slutningen af 2019 til efteråret 2021 | IT-sikkerhedsspecialist
+
+I mine første to år i medicinalbranchen var jeg fastansat sikkerhedsspecialist med fokus på at opbygge struktureret sikkerhedsarbejde i en voksende produktions- og udviklingsorganisation.
+
+Jeg designede virksomhedens grundlæggende sikkerhedsrammeværk, risikovurderingsmodel og procedurer for vurdering af nye systemer og leverandører før indkøb. Jeg fastlagde krav til adskillelse mellem kontor- og produktionsmiljøer, tegnede løsningen for beredskabs- og genetableringsøvelser og udarbejdede undervisningsmateriale om sikker adfærd til både laboratorie- og administrationsmedarbejdere. Desuden fungerede jeg som fast sparringspartner for kvalitetsafdelingen ved interne revisioner.
+
+Ansættelsen lagde et solidt fundament for virksomhedens sikkerhedskultur og gav mig dyb indsigt i de særlige regulatoriske hensyn i pharmaindustrien.
+
+UDDANNELSE OG KURSER
+
+- Cand.merc.(it.), Dansk universitet (2019)
+- Certificering i informationssikkerhedsledelse og risikostyring
+- ITIL Foundation (drifts- og hændelsesstyring)
+- PRINCE2 Foundation (projektstyring)
+- Løbende efteruddannelse i sikkerhedsarkitektur og regulatoriske krav i lægemiddelsektoren

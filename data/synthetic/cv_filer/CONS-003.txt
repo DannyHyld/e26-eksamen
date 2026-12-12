@@ -1,16 +1,83 @@
-Testkonsulent 003
-Testvej 3, 0000 Testby | +45 00 00 00 03 | konsulent003@example.com
+# Curriculum Vitae
 
-Kort profil
-Løsningsarkitekt med fem års erfaring fra den offentlige sektor. Testkonsulent 003 arbejder i krydsfeltet mellem forretningens behov og tekniske leverancehold og anvender TOGAF og SAFe i dagligdagen.
+**Navn:** Testkonsulent 003
+**E-mail:** konsulent003@example.com
+**Telefon:** +45 00 00 00 03
+**Adresse:** Testvej 3, 0000 Testby
+**Rolleprofil:** Løsnings- og applikationsarkitekt i den offentlige sektor (5 års erfaring)
+**Teknologisk spændvidde:** Flask (5 år), Java (2 år), .NET (2 år)
+**Sikkerhedsgodkendelse:** Gyldig sikkerhedsgodkendelse
 
-Udvalgte arkitekturopgaver i den offentlige sektor
-* Fælles serviceplatform til offentlig sagsbehandling: I fem år var Testkonsulent 003 arkitekt for og designede centrale webtjenester baseret på Flask. Konsulenten tegnede løsningen for grænseflader mellem fagsystemer og fastlagde principper for driftbarhed og testbarhed i samarbejde med udviklingsteamet.
-* Modernisering af eksisterende registerløsning: Gennem to år designede konsulenten integrationsmønstre og komponentstruktur for applikationer bygget på Java. Opgaven indebar løbende afklaring med produktledere og arkitekturgennemgange i tværgående fora.
-* Borgerportal og interne fagsystemer: I to år fastlagde konsulenten den overordnede applikationsarkitektur omkring .NET, hvor fokus lå på klar ansvarsdeling mellem moduler, dokumenterede snitflader og smidig overdragelse til drift.
+## Profil og arbejdsform
 
-Kurser og arbejdsform
-Certificeret i TOGAF og fortrolig med SAFe og Scrum i større offentlige programmer. Har deltaget i kurser i kravspecificering og teknisk dokumentation.
+Testkonsulent 003 er en analytisk og pragmatisk it-arkitekt med 5 års sammenhængende erfaring fra offentlige digitaliseringsprojekter i stat, regioner og kommuner. Gennem samtlige fem år har hovedopgaven været at designe robuste, vedligeholdelsesvenlige løsningsarkitekturer, hvor lovgivningsmæssige krav, sagsbehandlernes hverdag og lang levetid i drift går op i en højere enhed.
 
-Sprog og sikkerhed
-Behersker dansk og engelsk flydende i tale og skrift. Sikkerhedsgodkendt.
+Konsulenten arbejder udelukkende i arkitektsporet med fokus på målbilleder, komponentopdeling, snitflader, integrationsmønstre og teknisk beslutningsgrundlag. Det indebærer tæt dialog med forretningsrepræsentanter, produktansvarlige og udviklingsteams, hvor komplekse faglige problemstillinger oversættes til klare, utvetydige designbeslutninger. Testkonsulent 003 er kendt for at stille de nødvendige afklarende spørgsmål tidligt i forløbet, så skjulte afhængigheder og dyre fejlvalg opdages før selve implementeringen går i gang.
+
+Under stramme politiske tidsplaner og ved overgangen mellem udbud, udvikling og drift bevarer konsulenten overblikket gennem klar dokumentation, faste arkitekturprincipper og konstruktive gennemgange med leverandører og interne udviklere. Målet er altid en enkel og gennemskuelig løsning, der kan driftes og videreudvikles sikkert i mange år.
+
+## Erfaring og kundeprojekter
+
+### Løsningsarkitekt, statslig tilsynsmyndighed (offentlig sektor)
+*Periode: Et år fra januar 2026 til december 2026*
+
+**Baggrund:** Tilsynsmyndigheden skulle samle to ældre sagsbehandlings- og indberetningsløsninger i én sammenhængende platform for at mindske dobbeltregistrering og skabe hurtigere sagsgange for både virksomheder og sagsbehandlere.
+
+**Arkitekturarbejde:**
+Testkonsulent 003 var ledende løsningsarkitekt for målbilledet og fastlagde den overordnede opdeling mellem borger- og virksomhedsvendte tjenester og de underliggende fagsystemer. Konsulenten designede de letvægtsbaserede indberetnings- og formidlingstjenester i Flask samt de tungere centrale forretnings- og regeltjenester i Java. I det daglige tegnede konsulenten grænsefladekontrakter, fastlagde fejlhåndterings- og logningsprincipper på tværs af komponenterne, gennemførte arkitekturreviews med udviklingsteamet og udarbejdede beslutningsoplæg til myndighedens arkitekturråd. Desuden blev der fastlagt tydelige krav til afkobling mellem nye moduler og ældre registre.
+
+**Resultater og overdragelse:** Den samlede løsningsarkitektur blev godkendt uden væsentlige forbehold, og de første to centrale indberetningsforløb gik i produktion efter planen. Fuldstændig arkitekturdokumentation og beslutningslog blev overdraget til myndighedens interne arkitekter.
+**Teknologier:** Flask, Java.
+
+### Applikationsarkitekt, fællesoffentlig borgerportal og sagsbehandlingsplatform (offentlig sektor)
+*Periode: Et år fra januar 2025 til december 2025*
+
+**Baggrund:** En fællesoffentlig drifts- og udviklingsenhed skulle udbygge en central portal, som formidler sagsdata mellem borgere og flere tilsluttede myndigheder. Stigende datamængder og nye lovkrav gjorde det nødvendigt at gentænke applikationsstrukturen.
+
+**Arkitekturarbejde:**
+Som applikationsarkitekt designede konsulenten en modulær tjenestearkitektur, hvor borgervendte opslags- og formidlingskomponenter blev tegnet i Flask, mens de centrale sagsbehandlings- og beregningskomponenter blev designet i Java. Konsulenten fastlagde standarder for dataudveksling, versionering af snitflader og sporbarhed på tværs af myndighedsgrænser. Derudover deltog konsulenten i afklaring af ikke-funktionelle krav til svartider og skalerbarhed, gennemgik tekniske løsningsforslag fra eksterne leverandører og sikrede sammenhæng med eksisterende fællesoffentlige arkitekturregler.
+
+**Resultater og overdragelse:** Den nye struktur gjorde det muligt at tilslutte flere myndigheder uden at ændre i portalens kerne, og leverandørernes udviklingsteams fik et ensartet designgrundlag at bygge efter.
+**Teknologier:** Flask, Java.
+
+### Løsningsarkitekt, regional offentlig forvaltning (offentlig sektor)
+*Periode: Et år fra januar 2024 til december 2024*
+
+**Baggrund:** En regional forvaltning ønskede at erstatte manuelle regnearksbaserede arbejdsgange med en samlet digital løsning til bevilling, opfølgning og ledelsesrapportering på tværs af regionens afdelinger.
+
+**Arkitekturarbejde:**
+Konsulenten var enearkitekt på opgaven og tegnede hele løsningsarkitekturen med Flask som omdrejningspunkt for de nye forretnings- og integrationstjenester. Arbejdet bestod i at kortlægge forretningsprocesserne sammen med sagsbehandlerne, opdele domænet i overskuelige moduler og fastlægge grænseflader mod regionens eksisterende stamdata- og økonomisystemer. Testkonsulent 003 udarbejdede komplette arkitekturbeskrivelser, datastrømsdiagrammer og krav til sikker adgangsstyring samt afholdt løbende designafklaringer med udviklingsteamet for at sikre, at implementeringen holdt sig inden for de aftalte rammer.
+
+**Resultater og overdragelse:** Regionen fik en enkel og veldokumenteret løsning, som markant nedbragte sagsbehandlingstiden og fjernede manuelle indtastningsfejl. Arkitekturen blev overdraget til regionens interne it-afdeling med tilhørende videreudviklingsplan.
+**Teknologier:** Flask.
+
+### It-arkitekt, kommunalt digitaliseringssamarbejde (offentlig sektor)
+*Periode: Et år fra januar 2023 til december 2023*
+
+**Baggrund:** Flere kommuner gik sammen om at skabe en fælles integrations- og sagsplatform, der skulle binde nye digitale selvbetjeningsløsninger sammen med kommunernes eksisterende fagsystemer.
+
+**Arkitekturarbejde:**
+Konsulenten var arkitekt for integrations- og applikationslaget, hvor de nye selvbetjeningstjenester blev designet i Flask, mens koblingen til kommunernes eksisterende fagsystemer og tilhørende forretningskomponenter blev tegnet i .NET. I hverdagen fastlagde konsulenten integrationsmønstre, udarbejdede kravspecifikationer for snitflader, vurderede tekniske alternativer sammen med kommunernes it-arkitekter og sikrede, at løsningerne kunne driftes ensartet på tværs af kommunerne. Konsulenten bistod desuden ved teknisk vurdering af tilbud og løsningsforslag i forbindelse med udvidelser.
+
+**Resultater og overdragelse:** Samarbejdet opnåede en fælles integrationsmodel, som reducerede behovet for skræddersyede specialløsninger i den enkelte kommune og gav en smidig overgang til drift.
+**Teknologier:** Flask, .NET.
+
+### Løsningsarkitekt, statslig uddannelses- og administrationsstyrelse (offentlig sektor)
+*Periode: Fra december 2021 til december 2022 (1 år)*
+
+**Baggrund:** Styrelsen skulle modernisere en ældre administrationsløsning til tilskudsforvaltning og skabe bedre digital understøttelse af ansøgnings- og afrapporteringsforløb for uddannelsesinstitutioner.
+
+**Arkitekturarbejde:**
+Som løsningsarkitekt tegnede konsulenten målbilledet for udfasningen af den gamle løsning og designede overgangen i etaper, så den daglige drift kunne fortsætte uforstyrret. De nye ansøgnings- og formidlingstjenester blev designet i Flask, mens de centrale administrations- og forretningsmoduler blev designet i .NET i overensstemmelse med styrelsens eksisterende platform. Arbejdet indebar udarbejdelse af løsningsbeskrivelser, fastlæggelse af datamodeller og ansvarsfordeling mellem systemer samt løbende sparring med udviklere og produktansvarlige.
+
+**Resultater og overdragelse:** Første og anden etape blev afleveret til tiden med tydelig arkitekturdokumentation, som styrelsens eget team efterfølgende brugte ved den videre udfasning.
+**Teknologier:** Flask, .NET.
+
+## Uddannelse, metodecertificeringer og sprog
+
+* **Cand.scient. i datalogi**, dansk universitet (afsluttet 2021).
+* **TOGAF Certified**, certificering i arkitekturmetode og målbilleder.
+* **SAFe for Architects**, kursus i arkitekturarbejde i større agile leveranceorganisationer.
+* **PRINCE2 Foundation**, kendskab til struktureret projektstyring og beslutningsporte i den offentlige sektor.
+* **Sprog:** Dansk (modersmål, flydende i skrift og tale) og engelsk (flydende i skrift og tale, vant til engelsksprogede standarder og leverandørdialog).
+* **Sikkerhedsgodkendelse:** Har gyldig sikkerhedsgodkendelse.

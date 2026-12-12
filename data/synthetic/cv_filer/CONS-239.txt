@@ -1,20 +1,46 @@
 Testkonsulent 239
-Testvej 239, 0000 Testby
-E-mail: konsulent239@example.com
-Telefon: +45 00 00 02 39
+konsulent239@example.com | +45 00 00 02 39 | Testvej 239, 0000 Testby
+Status: Aktiv freelanceudvikler | Ikke sikkerhedsgodkendt | Sprog: Dansk og engelsk
 
-INTRODUKTION
-Testkonsulent 239 er applikationsudvikler med tre års erfaring i detailbranchen fra 2023 til 2026. Fokus ligger på hurtig, gennemtestet udvikling af kundevendte løsninger og interne butiksværktøjer i tæt samarbejde med produktejere og forretning.
+LIDT OM MIG OG HVORDAN JEG ARBEJDER
 
-KARRIEREFORLØB I DETAILBRANCHEN
-Udvikler, detailvirksomhed (2023 til 2026)
-Har i tre år udviklet, programmeret og vedligeholdt nye funktioner i både Flask og .NET til virksomhedens digitale salgs- og lagerløsninger. Gennem de seneste to år fra 2024 til 2026 har Testkonsulent 239 desuden skrevet databaselogik, vedligeholdt skemaer og fejlrettet ydeevne i MySQL. I det seneste år (2025 til 2026) har konsulenten også kodet og fejlrettet integrationskomponenter i Java. Teamet arbejder efter Scrum med faste kodegennemgange og tæt dialog med butiksdriften.
+Jeg er en praktisk anlagt udvikler med 3 års fuldtidserfaring fra detailbranchen. Jeg trives bedst, når jeg kan sidde tæt på koden og samtidig tale direkte med folkene i forretningen, der skal bruge systemerne bagefter, uanset om det er indkøbere, lageransvarlige eller e-handelschefer. Mine kolleger plejer at beskrive Testkonsulent 239 som ligefrem, grundig og hurtig til at sætte sig ind i eksisterende kodebaser, også når dokumentationen halter.
 
-TEKNISK OVERBLIK
-* Flask: 3 år (2023 til 2026)
-* .NET: 3 år (2023 til 2026)
-* MySQL: 2 år (2024 til 2026)
-* Java: 1 år (2025 til 2026)
+Jeg går ikke af vejen for at rydde op i gamle fejl, skrive manglende tests eller tage ansvar for en stram deadline op til udsalg og kampagneperioder, hvor systemerne bare skal holde. Når jeg møder krav, der virker uklare eller unødigt tunge, spørger jeg ind med det samme, så vi undgår at bruge tid på funktioner, som ingen i butikken eller på lageret får gavn af. Jeg kommunikerer sikkert på både dansk og engelsk i både hverdagsdialog og teknisk dokumentation.
 
-UDDANNELSE, SPROG OG GODKENDELSE
-Bachelor i softwareudvikling samt kursus i agil test og Scrum. Behersker dansk og engelsk i både skrift og tale. Sikkerhedsgodkendelse: Ikke sikkerhedsgodkendt.
+HVAD JEG HAR LAVET (ERFARING OG PROJEKTER)
+
+Backend- og systemudvikler hos landsdækkende specialvarekæde (detail)
+Fra december 2025 til december 2026
+
+Kæden skulle erstatte et nedslidt ordre- og lagerstyringssystem, der skabte uoverensstemmelser mellem lagerstatus i de fysiske butikker og beholdningen i netbutikken. Jeg kom ind som freelanceudvikler i et mindre produktteam med fem udviklere og en produktejer.
+
+I hverdagen programmerede jeg nye kernetjenester til ordrebehandling og vareallokering i Java, hvilket gav mig et helt år med daglig produktionskode i Java fra december 2025 og frem. Ved siden af udviklede og vedligeholdt jeg mindre støttetjenester til prisberegning og vareimport i Flask, ligesom jeg fejlrettede og udvidede eksisterende forretningsmoduler i .NET, der håndterede afregning mod butikskasserne. Data til ordrer, lagerbevægelser og prishistorik lå i MySQL, hvor jeg skrev og optimerede tabeller, indekser og forespørgsler for at fjerne langsomme opslag under spidsbelastning. Jeg stod desuden for løbende fejlretning efter produktionssætninger og dokumenterede snitfladerne, så kædens faste udviklere kunne overtage vedligeholdelsen uden besvær. Løsningen gik i fuld drift før efterårskampagnen og nedbragte antallet af fejlordrer markant.
+
+Udvikler hos større dansk e-handelsvirksomhed inden for bolig og detail (detail)
+Foråret 2025 til november 2025
+
+Her blev jeg hentet ind for at hjælpe e-handelsteamet med at få styr på en ny returneringsportal samt en opdateret rabatmotor, der skulle kunne håndtere komplekse pakketilbud uden at sænke svartiderne i kurven.
+
+Jeg udviklede store dele af selve returneringsforløbet og integrationen til lagerets modtagelse i Flask, mens jeg samtidig kodede nye regler og prisberegninger i virksomhedens eksisterende .NET-platform. Til lagring af returneringssager, rabatkoder og ordrehistorik arbejdede jeg dagligt i MySQL, hvor jeg rettede datamangler og byggede nye udtræk til kundeservice. En del af opgaven bestod i at fejlrette drilske grænsetilfælde ved delvise tilbagebetalinger og skrive automatiserede tests, så fremtidige kampagner kunne udrulles med større tryghed. Ved overdragelsen gennemgik jeg hele løsningen med det interne team, og kundeservice rapporterede kortere sagsbehandlingstid allerede den første måned.
+
+Udvikler hos dansk dagligvare- og detailkæde (detail)
+Efteråret 2024 til foråret 2025
+
+Kæden ønskede et bedre internt værktøj til indkøbere og butikschefer, så kampagnevarer, prisskiltning og sortimentsændringer kunne planlægges ét sted i stedet for i spredte filer.
+
+Jeg programmerede brugerrettede baggrundstjenester og datavalideringer i .NET og udbyggede et internt planlægningsværktøj i Flask. I denne opgave begyndte jeg også for alvor at arbejde i MySQL, hvor jeg oprettede nye databasetabeller til sortimentsstyring, skrev migreringsskripts og rettede fejl i eksisterende dataindlæsninger. Derudover deltog jeg i ugentlige gennemgange med udvalgte butikschefer, tog deres tilbagemeldinger direkte med tilbage i koden og gennemførte løbende fejlrettelser efter hver frigivelse. Løsningen blev taget i brug i samtlige butikker og sparer indkøbsafdelingen for flere timers manuelt tastearbejde hver uge.
+
+Softwareudvikler hos regional detailkæde med butikker og webshop (detail)
+December 2023 til efteråret 2024
+
+Min første fuldtidsansættelse efter uddannelsen, hvor jeg hurtigt fik ansvar for både nyudvikling og daglig driftstøtte på kædens interne værktøjer.
+
+Jeg udviklede og vedligeholdt mindre tjenester til vareoprettelse, stregkodeopslag og daglige salgsoversigter i Flask, og jeg programmerede udvidelser samt fejlrettelser i kædens centrale ordresystem skrevet i .NET. I dagligdagen tog Testkonsulent 239 sig af fejlmeldinger fra butikkerne, sporede årsagerne ned i koden og fik rettelser testet og sat i drift hurtigt. Det gav en solid forståelse for hele livscyklussen i detailhandel fra varemodtagelse til kundebetaling, og da jeg skiftede til freelancearbejde, blev alle mine opgaver og vejledninger overdraget ryddeligt til en kollega i teamet.
+
+UDDANNELSE, KURSER OG PRAKTISK INFO
+
+Uddannelse: Datamatiker, Dansk erhvervsakademi (afsluttet i slutningen af 2023).
+Kurser og metoder: Praktisk kursus i agil softwareudvikling og Scrum, løbende intern træning i testdrevet udvikling og kodegennemgang.
+Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).
+Sikkerhedsgodkendelse: Ingen aktiv sikkerhedsgodkendelse.
