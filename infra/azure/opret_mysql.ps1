@@ -14,9 +14,10 @@ param(
     [string]$MinIp,
     # Kan 8.4 ikke vælges i regionen, så brug 8.0.21.
     [string]$Version = "8.4",
-    # Azure for Students har kun MySQL i få regioner. I december 2026 var det Sweden Central og
-    # Poland Central i EU, ikke Germany West Central, hvor app'en kører.
-    [string]$Location = "swedencentral"
+    # Studieabonnementets politik tillader kun Belgium Central, Denmark East, Germany West Central,
+    # Norway East og Switzerland North. Af dem har kun Denmark East og Belgium Central MySQL
+    # (december 2026). Denmark East holder data i Danmark, hvor resource group'en også ligger.
+    [string]$Location = "denmarkeast"
 )
 
 $ResourceGroup = "rg-e26-eksamen"
