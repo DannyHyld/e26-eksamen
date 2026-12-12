@@ -1,4 +1,4 @@
-<#
+﻿<#
 Opretter MySQL-databasen til e26-eksamen i Azure Database for MySQL (Flexible Server).
 Kør fra repo-mappen i Windows PowerShell, efter at du har logget ind med az login:
     $env:MYSQL_ADMIN_ADGANGSKODE = "<lang tilfældig adgangskode>"
@@ -13,12 +13,14 @@ param(
     [Parameter(Mandatory = $true)]
     [string]$MinIp,
     # Kan 8.4 ikke vælges i regionen, så brug 8.0.21.
-    [string]$Version = "8.4"
+    [string]$Version = "8.4",
+    # Studieabonnementets politik tillader kun Belgium Central, Denmark East, Germany West Central,
+    # Norway East og Switzerland North. Af dem har kun Denmark East og Belgium Central MySQL
+    # (december 2026). Denmark East holder data i Danmark, hvor resource group'en også ligger.
+    [string]$Location = "denmarkeast"
 )
 
 $ResourceGroup = "rg-e26-eksamen"
-# Samme region som Container Apps, så databasen og API'et ligger tæt og i EU.
-$Location = "germanywestcentral"
 $Server = "mysql-e26-eksamen"
 $Admin = "e26admin"
 $Database = "eksamen"
@@ -28,15 +30,19 @@ if (-not $env:MYSQL_ADMIN_ADGANGSKODE) {
 }
 
 # az er en .cmd-fil i Windows PowerShell, så en fejl i az stopper ikke scriptet af sig selv.
+# Fejlbeskeden viser kun de første ord af kommandoen, så en adgangskode aldrig havner i loggen.
 function Invoke-Az {
     & az @args
     if ($LASTEXITCODE -ne 0) {
-        throw "az fejlede: az $($args -join ' ')"
+        throw "az fejlede: az $(($args | Select-Object -First 3) -join ' ')"
     }
 }
 
 Write-Host "Abonnement, der bruges:"
 Invoke-Az account show --query name --output tsv
+
+Write-Host "Registrerer MySQL-tjenesten i abonnementet (kun første gang)"
+Invoke-Az provider register --namespace Microsoft.DBforMySQL --wait
 
 Write-Host "1/3 MySQL-server $Server i $Location"
 az mysql flexible-server show --name $Server --resource-group $ResourceGroup --output none 2>$null

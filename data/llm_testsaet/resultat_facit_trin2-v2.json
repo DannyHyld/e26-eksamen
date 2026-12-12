@@ -1,0 +1,380 @@
+{
+  "model_version": "gpt-5.4-mini/trin2-v2",
+  "dato": "2026-12-12",
+  "opgaver": {
+    "OPG-25": {
+      "valgte": [
+        "CONS-029",
+        "CONS-218",
+        "CONS-180",
+        "CONS-136",
+        "CONS-207"
+      ],
+      "aarsager": {
+        "CONS-029": [
+          "Aktiv udvikler i bank, har selv kodet Azure, COBOL, CICS og DB2 i konkrete bankleverancer og har 7 år med COBOL/CICS.",
+          "Spørg: Hvordan fejlsøger du en ændring i COBOL/CICS, når den virker i test men giver afvigelser i DB2 i produktion?"
+        ],
+        "CONS-218": [
+          "Seniorudvikler i bank med 11 års erfaring og konkret hands-on arbejde i CICS, DB2 og Azure på bankprojekter.",
+          "Spørg: Hvordan sikrer du, at en Azure-integration ikke påvirker svartiderne i CICS og de tunge DB2-udtræk?"
+        ],
+        "CONS-180": [
+          "Aktiv udvikler i bank og har selv programmeret COBOL, CICS, DB2 og Azure i et års bankprojekt frem til 2026.",
+          "Spørg: Hvad er din metode til at teste en COBOL-ændring, så både batch og online flow i CICS forbliver stabile?"
+        ],
+        "CONS-136": [
+          "Har 5 år som bankudvikler og har selv kodet COBOL, CICS, JCL og Azure i detailbank og finanskoncern.",
+          "Spørg: Hvordan håndterer du en batchkørsel i JCL, der skal ændres uden at forrykke afhængigheden til CICS?"
+        ],
+        "CONS-207": [
+          "Ni år i banksektoren som udvikler med praktisk arbejde i CICS, Azure, JCL og z/OS i bankprojekter.",
+          "Spørg: Hvordan vurderer du risikoen ved at udvide en CICS-løsning, når Azure-komponenten er ny og afhængig af batchdata?"
+        ]
+      },
+      "for_lange_felter": [],
+      "sekunder": 3.2,
+      "tokens": {
+        "prompt_tokens": 34460,
+        "completion_tokens": 411,
+        "total_tokens": 34871,
+        "prompt_tokens_details": {
+          "cached_tokens": 34304,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "ja": [
+        "CONS-029",
+        "CONS-218",
+        "CONS-180"
+      ],
+      "nej": [
+        "CONS-136"
+      ],
+      "ikke_bedoemt": [
+        "CONS-207"
+      ],
+      "ml_top_5_ja": 3,
+      "ml_top_5_nej": 2
+    },
+    "OPG-26": {
+      "valgte": [
+        "CONS-031",
+        "CONS-119",
+        "CONS-129",
+        "CONS-225",
+        "CONS-275"
+      ],
+      "aarsager": {
+        "CONS-031": [
+          "Offentlig udvikler med 6 år på z/OS og konkret COBOL, DB2 og JCL i myndighedsleverancer frem til 2026.",
+          "Spørg: Hvordan håndterede du en produktionsfejl i et COBOL/JCL-batchjob, og hvordan sikrede du korrekt DB2-data efter rettelsen?"
+        ],
+        "CONS-119": [
+          "Har arbejdet som udvikler i offentlig sektor siden 2018 med direkte COBOL, DB2, JCL og z/OS i flere offentlige myndigheder.",
+          "Spørg: Beskriv et tilfælde hvor du selv optimerede en JCL-kørsel på z/OS uden at ændre forretningslogikken."
+        ],
+        "CONS-129": [
+          "11 års offentlig udvikler med gentagen hands-on COBOL, DB2, JCL og z/OS i statslige og kommunale løsninger.",
+          "Spørg: Hvordan sikrer du, at en DB2-optimering ikke ændrer resultatet i et COBOL-beregningsforløb?"
+        ],
+        "CONS-225": [
+          "10 års offentlig udvikler med dokumenteret arbejde i JCL, z/OS og DB2 samt konkrete batch- og driftsrettelser.",
+          "Spørg: Fortæl om en konkret z/OS-fejl hvor du selv fandt årsagen i loggene og rettede JCL eller DB2-adgang."
+        ],
+        "CONS-275": [
+          "13 års offentlig mainframe-udvikler med daglig coding i CICS, JCL og z/OS samt mange års DB2-arbejde.",
+          "Spørg: Hvordan har du brugt DB2 til at fjerne flaskehalse i en natlig mainframe-kørsel?"
+        ]
+      },
+      "for_lange_felter": [],
+      "sekunder": 2.4,
+      "tokens": {
+        "prompt_tokens": 35344,
+        "completion_tokens": 401,
+        "total_tokens": 35745,
+        "prompt_tokens_details": {
+          "cached_tokens": 35200,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "ja": [
+        "CONS-031",
+        "CONS-119",
+        "CONS-129",
+        "CONS-225",
+        "CONS-275"
+      ],
+      "nej": [],
+      "ikke_bedoemt": [],
+      "ml_top_5_ja": 5,
+      "ml_top_5_nej": 0
+    },
+    "OPG-27": {
+      "valgte": [
+        "CONS-038",
+        "CONS-247",
+        "CONS-028",
+        "CONS-055",
+        "CONS-076"
+      ],
+      "aarsager": {
+        "CONS-038": [
+          "Senior projektleder i bank med 16 års bankerfaring og nylig ledelse af CICS, COBOL og DB2 i detailbank frem til dec. 2026.",
+          "Spørg: Hvordan har du selv styret afhængighederne mellem CICS, COBOL og DB2 ved weekendidriftsættelser i bank?"
+        ],
+        "CONS-247": [
+          "Senior IT-projektleder i bank med 10 års erfaring og dokumenteret ledelse af COBOL, CICS og DB2 i detailbank i 2025-2026.",
+          "Spørg: Hvordan håndterede du test- og releaseplanen, da både COBOL- og CICS-ændringer skulle i produktion samtidig?"
+        ],
+        "CONS-028": [
+          "Senior projektleder i bank med 12 års erfaring og aktiv ledelse på z/OS, COBOL og CICS i bankprojekter i 2025-2026.",
+          "Spørg: Hvordan prioriterede du risici og bemanding, når z/OS- og CICS-leverancer skulle koordineres mod styregruppen?"
+        ],
+        "CONS-055": [
+          "Projektleder i bank med 9 års erfaring og konkret ledelse af COBOL, DB2 og CICS i et toårigt bankprogram til dec. 2026.",
+          "Spørg: Hvad var din største udfordring i at koordinere DB2-, CICS- og COBOL-ændringer uden at påvirke driften?"
+        ],
+        "CONS-076": [
+          "IT-projektleder med 16 års bankerfaring og styring af CICS og z/OS i bankprojekter frem til dec. 2026.",
+          "Spørg: Hvordan afgjorde du, hvilke CICS-afhængigheder der skulle løses først i en presset releaseplan?"
+        ]
+      },
+      "for_lange_felter": [],
+      "sekunder": 2.3,
+      "tokens": {
+        "prompt_tokens": 34727,
+        "completion_tokens": 418,
+        "total_tokens": 35145,
+        "prompt_tokens_details": {
+          "cached_tokens": 34560,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "ja": [
+        "CONS-038",
+        "CONS-247",
+        "CONS-028",
+        "CONS-055"
+      ],
+      "nej": [],
+      "ikke_bedoemt": [
+        "CONS-076"
+      ],
+      "ml_top_5_ja": 5,
+      "ml_top_5_nej": 0
+    },
+    "OPG-28": {
+      "valgte": [
+        "CONS-065",
+        "CONS-086",
+        "CONS-176",
+        "CONS-249",
+        "CONS-165"
+      ],
+      "aarsager": {
+        "CONS-065": [
+          "Arkitekt i energi i 16 år med Azure, Terraform og Kubernetes brugt aktivt frem til 2026.",
+          "Spørg: Hvordan har du konkret brugt Terraform til arkitekturstyring og standardisering på tværs af miljøer?"
+        ],
+        "CONS-086": [
+          "11 års arkitekt i energi med Azure, Kubernetes og Docker brugt i konkrete leverancer til 2026.",
+          "Spørg: Hvordan valgte du mellem Azure og AWS i den seneste platformarkitektur, og hvorfor?"
+        ],
+        "CONS-176": [
+          "Har 14 års arkitekt-erfaring med Azure, Terraform, Kubernetes og Docker, men i offentlig sektor.",
+          "Spørg: Hvordan ville du omsætte dine offentlige arkitektmønstre til en energikontekst med kritisk drift?"
+        ],
+        "CONS-249": [
+          "15 års arkitekt i regulerede miljøer med Azure, Kubernetes og Terraform, men brancheerfaringen er pharma.",
+          "Spørg: Hvilke erfaringer fra pharma med regulatorisk styring kan du direkte overføre til energiarkitektur?"
+        ],
+        "CONS-165": [
+          "14 års arkitekt i pharma med Azure, Docker og flersky-arkitektur i aktive leverancer til 2026.",
+          "Spørg: Hvordan håndterede du design af Kubernetes-lignende platforme, når CV'et primært viser Docker?"
+        ]
+      },
+      "for_lange_felter": [],
+      "sekunder": 2.0,
+      "tokens": {
+        "prompt_tokens": 34643,
+        "completion_tokens": 332,
+        "total_tokens": 34975,
+        "prompt_tokens_details": {
+          "cached_tokens": 34432,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "ja": [
+        "CONS-065",
+        "CONS-086",
+        "CONS-176"
+      ],
+      "nej": [
+        "CONS-249"
+      ],
+      "ikke_bedoemt": [
+        "CONS-165"
+      ],
+      "ml_top_5_ja": 3,
+      "ml_top_5_nej": 2
+    },
+    "OPG-29": {
+      "valgte": [
+        "CONS-014",
+        "CONS-271",
+        "CONS-084",
+        "CONS-146",
+        "CONS-130"
+      ],
+      "aarsager": {
+        "CONS-014": [
+          "4 års pharma-erfaring som dataingeniør med daglig kodning i Python, dbt, SQL og styregruppemøder i et medicinalprojekt.",
+          "Spørg: Hvordan har du konkret brugt Python i leverancerne, når det kun er 1 års erfaring?"
+        ],
+        "CONS-271": [
+          "Har både pharma-erfaring og aktiv dataingeniørrolle, med Python, dbt, SQL og Power BI i de seneste projekter.",
+          "Spørg: Hvordan har du selv brugt SQL i leverancerne, når erfaringen kun er 1 år?"
+        ],
+        "CONS-084": [
+          "Hands-on dataingeniør med aktiv kodning i Python, SQL, dbt og Power BI, men kun offentlig sektor og ingen pharma-erfaring.",
+          "Spørg: Har du arbejdet med pharma-data eller regulerede laboratorie-/produktionsdata før?"
+        ],
+        "CONS-146": [
+          "15 års aktiv dataingeniørerfaring i offentlig sektor med Python, dbt og SQL samt konkret hands-on udvikling og drift.",
+          "Spørg: Hvordan har du brugt Power BI i konkrete leverancer, og hvor dybt er dit dbt-arbejde?"
+        ],
+        "CONS-130": [
+          "Aktiv dataingeniør i offentlig sektor med daglig kodning i Python, Spark, dbt og SQL i flere nyere leverancer.",
+          "Spørg: Hvilke konkrete Power BI-leverancer har du selv bygget, og hvor meget af arbejdet var hands-on?"
+        ]
+      },
+      "for_lange_felter": [],
+      "sekunder": 2.3,
+      "tokens": {
+        "prompt_tokens": 35045,
+        "completion_tokens": 364,
+        "total_tokens": 35409,
+        "prompt_tokens_details": {
+          "cached_tokens": 34944,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "ja": [
+        "CONS-014"
+      ],
+      "nej": [
+        "CONS-271",
+        "CONS-084",
+        "CONS-146"
+      ],
+      "ikke_bedoemt": [
+        "CONS-130"
+      ],
+      "ml_top_5_ja": 2,
+      "ml_top_5_nej": 3
+    },
+    "OPG-30": {
+      "valgte": [
+        "CONS-182",
+        "CONS-092",
+        "CONS-048",
+        "CONS-253",
+        "CONS-003"
+      ],
+      "aarsager": {
+        "CONS-182": [
+          "15 års offentlig sikkerhedserfaring med SIEM, ISO 27001 og NIS2 samt aktiv rolle som sikkerhedsarkitekt fra 2024-2026.",
+          "Spørg: Hvordan prioriterer du SIEM-regler og logkilder, når NIS2-krav og driftens kapacitet ikke kan opfyldes fuldt samtidig?"
+        ],
+        "CONS-092": [
+          "Har to års offentlig arkitekturerfaring med ISO 27001, Zero Trust, NIS2 og SIEM samt konkret styrelse- og kommunearbejde.",
+          "Spørg: Hvordan har du koblet SIEM-alarmer til NIS2-rapportering uden at skabe for mange falske positiver?"
+        ],
+        "CONS-048": [
+          "8 års offentlig sikkerhedsarkitektur med dokumenteret NIS2, SIEM og Zero Trust i statslig styrelse og region.",
+          "Spørg: Hvordan omsætter du ISO 27001-kontroller til konkrete SIEM-use cases i en offentlig styrelse?"
+        ],
+        "CONS-253": [
+          "7 års offentlig arkitekturerfaring og direkte arbejde med ISO 27001, NIS2 og Zero Trust i statslige og kommunale miljøer.",
+          "Spørg: Hvordan sikrer du, at leverandørkrav og adgangsmodeller i offentlig sektor faktisk kan driftes efter implementering?"
+        ],
+        "CONS-003": [
+          "5 års offentlig arkitekturerfaring, men CV'et viser primært applikationsarkitektur og ingen dokumenteret SIEM eller IAM.",
+          "Spørg: Hvordan vil du omsætte sikkerhedskrav til en arkitektur med både adgangsstyring, logning og hændelsesdetektering?"
+        ]
+      },
+      "for_lange_felter": [],
+      "sekunder": 2.6,
+      "tokens": {
+        "prompt_tokens": 34786,
+        "completion_tokens": 405,
+        "total_tokens": 35191,
+        "prompt_tokens_details": {
+          "cached_tokens": 34688,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "ja": [
+        "CONS-182"
+      ],
+      "nej": [],
+      "ikke_bedoemt": [
+        "CONS-092",
+        "CONS-048",
+        "CONS-253",
+        "CONS-003"
+      ],
+      "ml_top_5_ja": 4,
+      "ml_top_5_nej": 1
+    }
+  },
+  "opgaver_uden_fejl": 6,
+  "valgte_i_alt": 30,
+  "ja": 17,
+  "nej": 5,
+  "ikke_bedoemt": 8,
+  "precision_nedre": 0.567,
+  "precision_oevre": 0.833,
+  "ml_top_5_ja": 22,
+  "ml_top_5_nej": 8,
+  "gennemsnit_input_tokens": 34834.2,
+  "gennemsnit_output_tokens": 388.5,
+  "gennemsnit_sekunder": 2.5
+}

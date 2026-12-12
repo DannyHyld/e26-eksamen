@@ -101,7 +101,9 @@ class MatchResultat:
 
 @dataclass(frozen=True)
 class VurderetKandidat:
-    """Trin 2's valg: en kandidat fra ML-modellens forudvalg og en kort begrundelse."""
+    """Trin 2's valg: en kandidat fra ML-modellens forudvalg, en kort begrundelse og et
+    spørgsmål til kandidatens svageste punkt, som searcheren kan stille ved første opkald."""
 
     konsulent_id: UUID
     begrundelse: str
+    spoergsmaal: str = ""

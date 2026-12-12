@@ -20,6 +20,10 @@ FORUDVALG = 30
 # Kolonnen model_version i shortlist_kandidater er 80 tegn, så et fuldt modelnavn er plads.
 _MAKS_VERSION = 80
 _MAKS_BEGRUNDELSE = 200
+_MAKS_SPOERGSMAAL = 150
+# Spørgsmålet gemmes som en årsag, så det følger shortlisten uden en ny kolonne. Præfikset
+# skiller det fra begrundelserne, når searcheren læser dem.
+SPOERGSMAAL_PRAEFIKS = "Spørg: "
 
 
 class MatchRankerService:
@@ -54,8 +58,8 @@ class MatchRankerService:
     ) -> list[MatchResultat]:
         """Trin 2 må kun vælge blandt ML-modellens forudvalg, hver kandidat én gang og højst
         `antal`. Et ID, der ikke er i forudvalget, ignoreres, så et svar, der er manipuleret
-        gennem teksten i et CV, aldrig kan tilføje en kandidat. ML-scoren bevares, og
-        begrundelsen står først blandt årsagerne."""
+        gennem teksten i et CV, aldrig kan tilføje en kandidat. ML-scoren bevares.
+        Begrundelsen står først blandt årsagerne og spørgsmålet som nummer to."""
         efter_id = {r.profil.konsulent_id: r for r in forudvalg}
         valgte: list[MatchResultat] = []
         for vurderet in vurderede:
@@ -64,7 +68,12 @@ class MatchRankerService:
                 continue
             ml = resultat.match_score
             begrundelse = vurderet.begrundelse.strip()[:_MAKS_BEGRUNDELSE]
-            aarsager = ((begrundelse,) if begrundelse else ()) + ml.aarsager
+            spoergsmaal = vurderet.spoergsmaal.strip()[:_MAKS_SPOERGSMAAL]
+            aarsager = (
+                ((begrundelse,) if begrundelse else ())
+                + ((SPOERGSMAAL_PRAEFIKS + spoergsmaal,) if spoergsmaal else ())
+                + ml.aarsager
+            )
             version = f"{ml.model_version}+{vurderingens_version}"[:_MAKS_VERSION]
             valgte.append(
                 MatchResultat(

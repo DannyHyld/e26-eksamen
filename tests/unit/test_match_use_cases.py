@@ -8,9 +8,10 @@ from application.fejl import IkkeFundetFejl, IngenEgnedeKandidaterFejl
 from application.match import shortlister as use_cases
 from domain.events import MatchRangeringUdfoert, ShortlistOprettet
 from domain.fejl import InaktivKandidatFejl
-from domain.match.match_ranker_service import MatchRankerService
+from domain.match.match_ranker_service import SPOERGSMAAL_PRAEFIKS, MatchRankerService
 from domain.match.value_objects import (
     KandidatBeslutning,
+    MatchResultat,
     MatchScore,
     ShortlistStatus,
     VurderetKandidat,
@@ -355,3 +356,39 @@ def test_et_langt_modelnavn_bliver_ikke_skaaret_af():
     shortlist = koer_med(profiler, vurdering)
 
     assert shortlist.kandidater[0].match_score.model_version == "fast-v1+claude-sonnet-5-5-20261201"
+
+
+def aarsager_efter_trin_2(begrundelse: str, spoergsmaal: str = "") -> tuple[str, ...]:
+    profil = lav_profil()
+    forudvalg = [MatchResultat(profil, MatchScore(70, "fast-v1", ("ML-årsag",)))]
+    vurderet = VurderetKandidat(profil.konsulent_id, begrundelse, spoergsmaal)
+
+    valgte = MatchRankerService.anvend_vurdering(forudvalg, [vurderet], 5, "falsk-llm")
+
+    return valgte[0].match_score.aarsager
+
+
+def test_spoergsmaalet_bliver_anden_aarsag_med_praefiks_og_hoejst_150_tegn():
+    assert aarsager_efter_trin_2("Har kodet COBOL.", "x" * 300) == (
+        "Har kodet COBOL.",
+        SPOERGSMAAL_PRAEFIKS + "x" * 150,
+        "ML-årsag",
+    )
+
+
+def test_begrundelsen_er_hoejst_200_tegn():
+    assert aarsager_efter_trin_2("y" * 300) == ("y" * 200, "ML-årsag")
+
+
+@pytest.mark.parametrize(
+    ("begrundelse", "spoergsmaal", "forventet"),
+    [
+        ("God.", "", ("God.", "ML-årsag")),
+        ("God.", "   ", ("God.", "ML-årsag")),
+        ("", "Hvor meget CICS?", (SPOERGSMAAL_PRAEFIKS + "Hvor meget CICS?", "ML-årsag")),
+        ("  ", "", ("ML-årsag",)),
+    ],
+    ids=["intet spørgsmål", "spørgsmål med kun mellemrum", "tom begrundelse", "begge tomme"],
+)
+def test_tomme_felter_fra_trin_2_giver_ingen_tom_aarsag(begrundelse, spoergsmaal, forventet):
+    assert aarsager_efter_trin_2(begrundelse, spoergsmaal) == forventet
