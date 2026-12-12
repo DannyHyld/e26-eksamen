@@ -13,12 +13,13 @@ param(
     [Parameter(Mandatory = $true)]
     [string]$MinIp,
     # Kan 8.4 ikke vælges i regionen, så brug 8.0.21.
-    [string]$Version = "8.4"
+    [string]$Version = "8.4",
+    # Azure for Students har kun MySQL i få regioner. I december 2026 var det Sweden Central og
+    # Poland Central i EU, ikke Germany West Central, hvor app'en kører.
+    [string]$Location = "swedencentral"
 )
 
 $ResourceGroup = "rg-e26-eksamen"
-# Samme region som Container Apps, så databasen og API'et ligger tæt og i EU.
-$Location = "germanywestcentral"
 $Server = "mysql-e26-eksamen"
 $Admin = "e26admin"
 $Database = "eksamen"
