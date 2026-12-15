@@ -53,3 +53,15 @@ def test_for_lav_ventetid_afvises(monkeypatch):
 
     with pytest.raises(ValueError, match="V3_SAMLET_SEKUNDER"):
         v3_fra_miljoe()
+
+
+def test_kaldets_ventetid_foelger_den_samlede_frist(monkeypatch):
+    monkeypatch.setenv("V3_UDBYDER", "openrouter")
+    monkeypatch.setenv("OPENROUTER_API_KEY", "test-noegle")
+    monkeypatch.setenv("V3_SAMLET_SEKUNDER", "360")
+    monkeypatch.delenv("V3_TIMEOUT_SEKUNDER", raising=False)
+
+    assert v3_fra_miljoe().klient._timeout == 360.0
+
+    monkeypatch.setenv("V3_TIMEOUT_SEKUNDER", "200")
+    assert v3_fra_miljoe().klient._timeout == 200.0

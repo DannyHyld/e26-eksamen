@@ -58,18 +58,21 @@ def v3_fra_miljoe() -> V3Opsaetning | None:
         raise ValueError("V3_UDBYDER=openrouter kræver OPENROUTER_API_KEY")
     if not model.endswith(":free"):
         raise ValueError("V3 må kun bruge en gratis model. V3_MODEL skal ende på ':free'")
+    samlet_frist = _tal("V3_SAMLET_SEKUNDER", 25.0)
     klient = OpenAIKlient(
         noegle,
         model,
         OPENROUTER_URL,
-        timeout=_tal("V3_TIMEOUT_SEKUNDER", 20.0),
+        # Ét kald til den gratis model kan tage over to minutter (liveprøve 15/12: 131 sekunder).
+        # Uden egen grænse må et kald derfor vare lige så længe som hele V3-trinnet.
+        timeout=_tal("V3_TIMEOUT_SEKUNDER", samlet_frist),
         json_format=False,
         # Ingen udbyder som reserve. Svarer den gratis model ikke, bruges ML-listen.
         ekstra_krop={"provider": {"allow_fallbacks": False}},
     )
     return V3Opsaetning(
         klient=klient,
-        samlet_frist=_tal("V3_SAMLET_SEKUNDER", 25.0),
+        samlet_frist=samlet_frist,
         parallelle=int(_tal("V3_PARALLELLE", 4)),
         mellemrum=_tal("V3_MELLEMRUM_SEKUNDER", 3.0, mindst=0.0),
     )
