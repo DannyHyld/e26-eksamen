@@ -17,7 +17,8 @@ class MySQLOpgaveRepository:
     def hent(self, opgave_id: UUID) -> Opgave | None:
         with transaktion(self._connection) as cursor:
             cursor.execute(
-                "SELECT id, titel, oensket_rolle, branche, skal_krav_json, boer_krav_json, oprettet"
+                "SELECT id, titel, oensket_rolle, branche, skal_krav_json, boer_krav_json,"
+                " beskrivelse, oprettet"
                 " FROM opgaver WHERE id = %s",
                 (str(opgave_id),),
             )
@@ -37,6 +38,7 @@ class MySQLOpgaveRepository:
                 ),
                 boer_krav=frozenset(json.loads(raekke["boer_krav_json"])),
             ),
+            beskrivelse=raekke["beskrivelse"] or "",
         )
 
     def gem(self, opgave: Opgave) -> None:
@@ -50,7 +52,7 @@ class MySQLOpgaveRepository:
         with transaktion(self._connection) as cursor:
             cursor.execute(
                 "INSERT INTO opgaver (id, titel, oensket_rolle, branche, skal_krav_json,"
-                " boer_krav_json, oprettet) VALUES (%s, %s, %s, %s, %s, %s, %s)"
+                " boer_krav_json, beskrivelse, oprettet) VALUES (%s, %s, %s, %s, %s, %s, %s, %s)"
                 " ON DUPLICATE KEY UPDATE id = id",
                 (
                     str(opgave.id),
@@ -59,6 +61,7 @@ class MySQLOpgaveRepository:
                     krav.branche,
                     json.dumps(skal_krav),
                     json.dumps(sorted(krav.boer_krav)),
+                    opgave.beskrivelse or None,
                     til_db_tid(opgave.oprettet),
                 ),
             )

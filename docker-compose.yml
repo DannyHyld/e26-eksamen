@@ -34,6 +34,15 @@ services:
       # "docker compose up db" virker stadig uden nøgler i .env.
       API_NOEGLE_SEARCHER: ${API_NOEGLE_SEARCHER:-}
       API_NOEGLE_BI_LAESER: ${API_NOEGLE_BI_LAESER:-}
+      # V3 er slået fra, medmindre .env slår den til. Tomme værdier giver standarden.
+      V3_UDBYDER: ${V3_UDBYDER:-ingen}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      V3_MODEL: ${V3_MODEL:-}
+      V3_SAMLET_SEKUNDER: ${V3_SAMLET_SEKUNDER:-}
+      V3_TIMEOUT_SEKUNDER: ${V3_TIMEOUT_SEKUNDER:-}
+      V3_PARALLELLE: ${V3_PARALLELLE:-}
+      V3_MELLEMRUM_SEKUNDER: ${V3_MELLEMRUM_SEKUNDER:-}
+      GUNICORN_CMD_ARGS: ${GUNICORN_CMD_ARGS:-}
     ports:
       - "127.0.0.1:8000:8000"
     depends_on:

@@ -1,0 +1,568 @@
+{
+ "OPG-30_CONS-170": {
+  "konsulent_kode": "CONS-170",
+  "kandidat": "K2",
+  "dato": "2026-12-11",
+  "opgave": {
+   "rolle": "security_specialist",
+   "branche": "offentlig",
+   "titel": "Sikkerhedsspecialist til NIS2 og IAM i offentlig sektor",
+   "tekst": "Offentlig myndighed søger sikkerhedsgodkendt specialist til teknisk implementering af NIS2, IAM-roller og sikkerhedsovervågning i SIEM.",
+   "skal": [
+    {
+     "id": "S1",
+     "type": "sikkerhedsgodkendelse",
+     "vaerdi": "sikkerhedsgodkendelse"
+    },
+    {
+     "id": "S2",
+     "type": "sprog",
+     "vaerdi": "da"
+    }
+   ],
+   "boer": [
+    {
+     "id": "B1",
+     "type": "teknologi",
+     "vaerdi": "NIS2"
+    },
+    {
+     "id": "B2",
+     "type": "teknologi",
+     "vaerdi": "IAM"
+    },
+    {
+     "id": "B3",
+     "type": "teknologi",
+     "vaerdi": "ISO 27001"
+    },
+    {
+     "id": "B4",
+     "type": "teknologi",
+     "vaerdi": "SIEM"
+    }
+   ]
+  },
+  "svar": {
+   "kandidat": "K2",
+   "krav": [
+    {
+     "id": "S1",
+     "status": "dokumenteret",
+     "citat": "Sikkerhedsgodkendelse: Gyldig sikkerhedsgodkendelse.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "S2",
+     "status": "dokumenteret",
+     "citat": "Sprog: Dansk (modersmål) og engelsk (flydende i skrift og tale).",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B1",
+     "status": "dokumenteret",
+     "citat": "Fastlagde den arkitekturmæssige kravsramme til efterlevelse af NIS2, herunder krav til leverandørstyring, beredskab og risikostyring.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B2",
+     "status": "dokumenteret",
+     "citat": "Designede et opdateret målbillede for bankens adgangs- og rettighedsforvaltning inden for IAM, herunder rollemodeller, adskillelse af rettigheder og godkendelsesflows.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B3",
+     "status": "dokumenteret",
+     "citat": "Fastlagde arkitekturprincipper og kontrolkrav, der koblede tekniske løsninger direkte til bankens informationssikkerhedsledelsessystem efter ISO 27001.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B4",
+     "status": "dokumenteret",
+     "citat": "Var arkitekt for udvidelsen af bankens SIEM arkitektur, herunder udvælgelse af kritiske logkilder, korrelationsprincipper og snitflader til hændelseshåndtering.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    }
+   ],
+   "rolle": {
+    "trin": 1,
+    "citat": "Designede et opdateret målbillede for bankens adgangs- og rettighedsforvaltning inden for IAM, herunder rollemodeller, adskillelse af rettigheder og godkendelsesflows."
+   },
+   "branche": {
+    "trin": 1,
+    "citat": "Større dansk detail- og erhvervsbank (banksektoren)"
+   },
+   "bidrag": {
+    "trin": 1,
+    "citat": "Designede et opdateret målbillede for bankens adgangs- og rettighedsforvaltning inden for IAM, herunder rollemodeller, adskillelse af rettigheder og godkendelsesflows."
+   },
+   "begrundelse": "Kandidaten har dokumenteret sikkerhedsgodkendelse og dansk som modersmål. Alle fire teknologikrav (NIS2, IAM, ISO 27001, SIEM) er dokumenteret med senest anvendelse i 2026. Erfaringen ligger på arkitektur- og designniveau i banksektoren, mens opgaven efterspørger teknisk implementering i offentlig sektor. Egen bidrag er tydeligt dokumenteret som arkitekturleverancer, men mangler hands-on implementeringserfaring.",
+   "sporgsmaal": "Hvilke konkrete tekniske implementeringer har du selv udført inden for IAM-roller, SIEM-regler eller NIS2-kontroller i contraste til arkitekturdesign?",
+   "kundeafklaring": [
+    "Kravprofilen har kun sikkerhedsgodkendelse og sprog som skal-krav. Teknologier er bør-krav. Skal opgaven kræve hands-on implementeringserfaring, eller er arkitekturniveau acceptabelt?"
+   ],
+   "risici": [
+    "Ingen offentlig sektorerfaring – kun bank/finans.",
+    "Sikkerhedsgodkendelsesniveau ikke specificeret (kan være lavere end krævet).",
+    "Rolleavvik: kandidat er sikkerhedsarkitekt/it-arkitekt, opgave søger specialist til teknisk implementering."
+   ]
+  },
+  "forventet": {
+   "match_score": 80.0,
+   "delpoint": {
+    "boer": 60.0,
+    "rolle": 10.0,
+    "branche": 5.0,
+    "bidrag": 5.0
+   },
+   "afklar_skal": []
+  }
+ },
+ "OPG-30_CONS-205": {
+  "konsulent_kode": "CONS-205",
+  "kandidat": "K1",
+  "dato": "2026-12-11",
+  "opgave": {
+   "rolle": "security_specialist",
+   "branche": "offentlig",
+   "titel": "Sikkerhedsspecialist til NIS2 og IAM i offentlig sektor",
+   "tekst": "Offentlig myndighed søger sikkerhedsgodkendt specialist til teknisk implementering af NIS2, IAM-roller og sikkerhedsovervågning i SIEM.",
+   "skal": [
+    {
+     "id": "S1",
+     "type": "sikkerhedsgodkendelse",
+     "vaerdi": "sikkerhedsgodkendelse"
+    },
+    {
+     "id": "S2",
+     "type": "sprog",
+     "vaerdi": "da"
+    }
+   ],
+   "boer": [
+    {
+     "id": "B1",
+     "type": "teknologi",
+     "vaerdi": "NIS2"
+    },
+    {
+     "id": "B2",
+     "type": "teknologi",
+     "vaerdi": "IAM"
+    },
+    {
+     "id": "B3",
+     "type": "teknologi",
+     "vaerdi": "ISO 27001"
+    },
+    {
+     "id": "B4",
+     "type": "teknologi",
+     "vaerdi": "SIEM"
+    }
+   ]
+  },
+  "svar": {
+   "kandidat": "K1",
+   "krav": [
+    {
+     "id": "S1",
+     "status": "dokumenteret",
+     "citat": "Har gyldig sikkerhedsgodkendelse fra dansk myndighed.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "S2",
+     "status": "dokumenteret",
+     "citat": "Dansk: Modersmål, sikkert og præcist i både skrift og tale.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B1",
+     "status": "dokumenteret",
+     "citat": "Designede bankens overordnede målarkitektur for efterlevelse af NIS2, herunder sammenhæng mellem risikostyring, hændelsesrapportering og leverandørkrav.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B2",
+     "status": "dokumenteret",
+     "citat": "Tegnede en strammere rolle- og rettighedsmodel for IAM med klare principper for funktionsadskillelse mellem udvikling, godkendelse og drift.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B3",
+     "status": "ikke_oplyst",
+     "citat": "",
+     "sidst": null,
+     "sporgsmaal": "Har du arbejdet konkret med ISO 27001-certificering eller implementering af standardens kontrolkrav?"
+    },
+    {
+     "id": "B4",
+     "status": "dokumenteret",
+     "citat": "Var arkitekt for en ny lagdelt overvågningsarkitektur omkring SIEM med tydelige krav til logkilder, hændelseskorrelation og reaktionstider for betalingssystemer.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    }
+   ],
+   "rolle": {
+    "trin": 2,
+    "citat": "Designede bankens overordnede målarkitektur for efterlevelse af NIS2, herunder sammenhæng mellem risikostyring, hændelsesrapportering og leverandørkrav."
+   },
+   "branche": {
+    "trin": 1,
+    "citat": "Brancheerfaring: 11 år i banksektoren, herunder detailbanker, erhvervsbanker, realkredit- og bankkoncerner, investeringsbanker samt fælles bankcentraler."
+   },
+   "bidrag": {
+    "trin": 2,
+    "citat": "Designede bankens overordnede målarkitektur for efterlevelse af NIS2, herunder sammenhæng mellem risikostyring, hændelsesrapportering og leverandørkrav."
+   },
+   "begrundelse": "Kandidaten har dyb, personlig arkitekturerfaring med NIS2, IAM og SIEM fra 2015–2026 i højt reguleret finanssektor. Sikkerhedsgodkendelse og dansk er på plads. ISO 27001 er ikke nævnt. Branche er finans, ikke offentlig, men overførbar regulatorisk erfaring.",
+   "sporgsmaal": "Hvordan har du oversat NIS2-krav til konkrete SIEM-korrelationsregler og IAM-rettighedsmodeller i praksis?",
+   "kundeafklaring": [],
+   "risici": [
+    "ISO 27001-oplevelse er ikke beskrevet i CV’en – kan være en hvid plads eller bare ikke fremhævet."
+   ]
+  },
+  "forventet": {
+   "match_score": 80.0,
+   "delpoint": {
+    "boer": 45.0,
+    "rolle": 20.0,
+    "branche": 5.0,
+    "bidrag": 10.0
+   },
+   "afklar_skal": []
+  }
+ },
+ "OPG-30_CONS-298": {
+  "konsulent_kode": "CONS-298",
+  "kandidat": "K13",
+  "dato": "2026-12-11",
+  "opgave": {
+   "rolle": "security_specialist",
+   "branche": "offentlig",
+   "titel": "Sikkerhedsspecialist til NIS2 og IAM i offentlig sektor",
+   "tekst": "Offentlig myndighed søger sikkerhedsgodkendt specialist til teknisk implementering af NIS2, IAM-roller og sikkerhedsovervågning i SIEM.",
+   "skal": [
+    {
+     "id": "S1",
+     "type": "sikkerhedsgodkendelse",
+     "vaerdi": "sikkerhedsgodkendelse"
+    },
+    {
+     "id": "S2",
+     "type": "sprog",
+     "vaerdi": "da"
+    }
+   ],
+   "boer": [
+    {
+     "id": "B1",
+     "type": "teknologi",
+     "vaerdi": "NIS2"
+    },
+    {
+     "id": "B2",
+     "type": "teknologi",
+     "vaerdi": "IAM"
+    },
+    {
+     "id": "B3",
+     "type": "teknologi",
+     "vaerdi": "ISO 27001"
+    },
+    {
+     "id": "B4",
+     "type": "teknologi",
+     "vaerdi": "SIEM"
+    }
+   ]
+  },
+  "svar": {
+   "kandidat": "K13",
+   "krav": [
+    {
+     "id": "S1",
+     "status": "dokumenteret",
+     "citat": "Gyldig sikkerhedsgodkendelse",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "S2",
+     "status": "dokumenteret",
+     "citat": "Dansk (modersmål, flydende i skrift og tale)",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B1",
+     "status": "dokumenteret",
+     "citat": "Fastlæggelse af kravdesign, tekniske kontrolrammer, leverandørkrav og risikostyringsmodeller til løbende opfyldelse af NIS2 i samfundskritiske myndigheder.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B2",
+     "status": "dokumenteret",
+     "citat": "Arkitektur og målbilleder for identitetslivscyklus, rollebaseret adgangsstyring, privilegeret adgang og adgangskontrol til offentlige fagsystemer.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B3",
+     "status": "ikke_oplyst",
+     "citat": "",
+     "sidst": null,
+     "sporgsmaal": "Har du arbejdet konkret med ISO 27001-certificering eller overholdelse af standarden i praksis?"
+    },
+    {
+     "id": "B4",
+     "status": "dokumenteret",
+     "citat": "Design af logindsamlingsarkitektur, korrelationslogik, hændelseskategorisering og beredskabsprocesser på tværs af offentlige systemlandskaber.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    }
+   ],
+   "rolle": {
+    "trin": 2,
+    "citat": "Var arkitekt for et sammenhængende sikkerhedsmålbillede, der koblede adgangsstyring i IAM med central hændelsesovervågning i SIEM."
+   },
+   "branche": {
+    "trin": 2,
+    "citat": "Den offentlige sektor (8 års sammenhængende erfaring)"
+   },
+   "bidrag": {
+    "trin": 2,
+    "citat": "Designede sikkerhedskontroller og zoneadskillelse for styrelsens SAP Basis-miljø, herunder klare grænser mellem udviklings-, test- og produktionssystemer."
+   },
+   "begrundelse": "Kandidaten dokumenterer dyb teknisk erfaring på alle krav med undtagelse af ISO 27001. Rolleen som arkitekt og designer for IAM, SIEM og NIS2 i offentlige organisationer matcher opgaven præcist. Egen bidrag er konkrete leverancer (arkitekturdesign, kravspecifikationer, målbilleder).",
+   "sporgsmaal": "Hvordan har du oversat ISO 27001-kontroller til tekniske krav i de NIS2-projekter du har styret?",
+   "kundeafklaring": [
+    "ISO 27001 fremgår ikke eksplicit i CV'en – kravet er en del af boer-listen men mangler belæg."
+   ],
+   "risici": [
+    "ISO 27001-erfaring er ikke dokumenteret; kan kræve opbygning eller afklaring ved interview."
+   ]
+  },
+  "forventet": {
+   "match_score": 85.0,
+   "delpoint": {
+    "boer": 45.0,
+    "rolle": 20.0,
+    "branche": 10.0,
+    "bidrag": 10.0
+   },
+   "afklar_skal": []
+  }
+ },
+ "OPG-29_CONS-256": {
+  "konsulent_kode": "CONS-256",
+  "kandidat": "K4",
+  "dato": "2026-12-11",
+  "opgave": {
+   "rolle": "data_engineer",
+   "branche": "pharma",
+   "titel": "Data engineer til Python, SQL og Power BI i pharma",
+   "tekst": "Pharmavirksomhed søger data engineer til opbygning af kliniske datapipelines i Python, SQL og dbt med afrapportering i Power BI.",
+   "skal": [
+    {
+     "id": "S1",
+     "type": "teknologi",
+     "vaerdi": "Python"
+    }
+   ],
+   "boer": [
+    {
+     "id": "B1",
+     "type": "teknologi",
+     "vaerdi": "SQL"
+    },
+    {
+     "id": "B2",
+     "type": "teknologi",
+     "vaerdi": "Power BI"
+    },
+    {
+     "id": "B3",
+     "type": "teknologi",
+     "vaerdi": "dbt"
+    }
+   ]
+  },
+  "svar": {
+   "kandidat": "K4",
+   "krav": [
+    {
+     "id": "S1",
+     "status": "beslaegtet",
+     "citat": "Python: 4 års erfaring som projektleder for leverancer bygget i Python (januar 2023 til december 2026)",
+     "sidst": 2026,
+     "sporgsmaal": "Har du selv skrevet Python-kode til datapipelines (ETL/ELT, dbt-modeller, Airflow/DAGs), eller har du kun ledet teams der byggede dem?"
+    },
+    {
+     "id": "B1",
+     "status": "beslaegtet",
+     "citat": "MySQL: 3 års erfaring som projektleder for leverancer med MySQL (januar 2022 til december 2024)",
+     "sidst": 2024,
+     "sporgsmaal": "Har du selv skrevet SQL til datatransformation, datamodellering eller data quality checks, eller har du kun styrket leverancer der brugte MySQL?"
+    },
+    {
+     "id": "B2",
+     "status": "ikke_oplyst",
+     "citat": "",
+     "sidst": null,
+     "sporgsmaal": "Har du arbejdet håndterende med Power BI: data-modellering (DAX/vertipaq), dataset-publicering, gateway-opsætning eller paginated reports?"
+    },
+    {
+     "id": "B3",
+     "status": "ikke_oplyst",
+     "citat": "",
+     "sidst": null,
+     "sporgsmaal": "Har du erfaring med dbt (modeller, tests, snapshots, macros, CI/CD), eller kender du kun navnet?"
+    }
+   ],
+   "rolle": {
+    "trin": 0,
+    "citat": ""
+   },
+   "branche": {
+    "trin": 0,
+    "citat": ""
+   },
+   "bidrag": {
+    "trin": 0,
+    "citat": ""
+   },
+   "begrundelse": "Kandidaten er senior IT-projektleder med 14 års detailhandelserfaring. Python og MySQL fremgår kun som ledelsesansvar for leverancer, ikke som egen udvikling (CV: 'Jeg skriver ikke selv kode og optræder ikke som udvikler'). Power BI og dbt nævnes ikke. Rollekrav (data engineer), branchekrav (pharma) og bidragskrav (egen håndterende udvikling) er alle uopfyldt.",
+   "sporgsmaal": "Hvilken del af en klinisk datapipeline (indhentning, transformation, validering, afrapportering) har du personligt kodet i Python/SQL/dbt/Power BI de sidste 12 måneder?",
+   "kundeafklaring": [],
+   "risici": [
+    "Kandidaten opgiver eksplicit at ikke skrive kode; risiko for total mismatch på data engineer-rolle",
+    "Ingen pharma/klinisk data-erfaring dokumenteret",
+    "Power BI og dbt helt fraværende i CV"
+   ]
+  },
+  "forventet": {
+   "match_score": 0.0,
+   "delpoint": {
+    "skal": 0.0,
+    "boer": 0.0,
+    "rolle": 0.0,
+    "branche": 0.0,
+    "bidrag": 0.0
+   },
+   "afklar_skal": [
+    "S1"
+   ]
+  }
+ },
+ "OPG-29_CONS-201": {
+  "konsulent_kode": "CONS-201",
+  "kandidat": "K1",
+  "dato": "2026-12-11",
+  "opgave": {
+   "rolle": "data_engineer",
+   "branche": "pharma",
+   "titel": "Data engineer til Python, SQL og Power BI i pharma",
+   "tekst": "Pharmavirksomhed søger data engineer til opbygning af kliniske datapipelines i Python, SQL og dbt med afrapportering i Power BI.",
+   "skal": [
+    {
+     "id": "S1",
+     "type": "teknologi",
+     "vaerdi": "Python"
+    }
+   ],
+   "boer": [
+    {
+     "id": "B1",
+     "type": "teknologi",
+     "vaerdi": "SQL"
+    },
+    {
+     "id": "B2",
+     "type": "teknologi",
+     "vaerdi": "Power BI"
+    },
+    {
+     "id": "B3",
+     "type": "teknologi",
+     "vaerdi": "dbt"
+    }
+   ]
+  },
+  "svar": {
+   "kandidat": "K1",
+   "krav": [
+    {
+     "id": "S1",
+     "status": "dokumenteret",
+     "citat": "Programmerede udtræks- og valideringsscripts i Python til håndtering af uensartede filformater fra de enkelte kommuner.",
+     "sidst": 2025,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B1",
+     "status": "dokumenteret",
+     "citat": "Skrev og optimerede komplekse SQL-forespørgsler og datamodeller til opbygning af faste rapporteringstabeller.",
+     "sidst": 2026,
+     "sporgsmaal": ""
+    },
+    {
+     "id": "B2",
+     "status": "ikke_oplyst",
+     "citat": "",
+     "sidst": null,
+     "sporgsmaal": "Har du arbejdet med Power BI til dashboarding eller rapportering, og hvis ja, i hvilket omfang?"
+    },
+    {
+     "id": "B3",
+     "status": "ikke_oplyst",
+     "citat": "",
+     "sidst": null,
+     "sporgsmaal": "Har du erfaring med dbt til transformationer, eller arbejder du primært med Spark/SQL for datatransformation?"
+    }
+   ],
+   "rolle": {
+    "trin": 2,
+    "citat": "Gennem hele sin tid som konsulent har han selv skrevet, testet, vedligeholdt og fejlrettet koden bag dataplatforme og udtræk i offentlige myndigheder."
+   },
+   "branche": {
+    "trin": 1,
+    "citat": "Dataingeniør og dataudvikler med 3 års samlet erfaring i den offentlige sektor (2024 til 2026)."
+   },
+   "bidrag": {
+    "trin": 2,
+    "citat": "Udviklede og programmerede nye databehandlingsjobs i Spark til indlæsning og rensning af store mængder sagshændelser."
+   },
+   "begrundelse": "Kandidaten dokumenterer hands-on Python (2025) og SQL (2026) i datapipeline-udvikling med egen kodeleverance. Power BI og dbt er ikke nævnt. Brancheerfaring fra offentlig sektor giver overførbar erfaring i regulerede miljøer med indberetningskrav, men ingen pharma-domænekendskab.",
+   "sporgsmaal": "Hvordan har du håndteret datakvalitet og validering i pipelines uden værktøjer som dbt – og vil du kunne overføre den tilgang til en dbt-baseret stack?",
+   "kundeafklaring": [],
+   "risici": [
+    "Ingen Power BI-erfaring dokumenteret (B2).",
+    "Ingen dbt-erfaring dokumenteret (B3).",
+    "Ingen pharma/life science-brancheerfaring."
+   ]
+  },
+  "forventet": {
+   "match_score": 88.3,
+   "delpoint": {
+    "skal": 50.0,
+    "boer": 3.33,
+    "rolle": 20.0,
+    "branche": 5.0,
+    "bidrag": 10.0
+   },
+   "afklar_skal": []
+  }
+ }
+}

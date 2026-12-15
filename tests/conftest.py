@@ -52,6 +52,8 @@ def _ingen_rigtig_llm(monkeypatch):
     """
     monkeypatch.setenv("LLM_UDBYDER", "ingen")
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
+    monkeypatch.setenv("V3_UDBYDER", "ingen")
+    monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
 
     def _intet_netvaerk(*args, **kwargs):
         raise RuntimeError("En test må ikke kalde netværket")

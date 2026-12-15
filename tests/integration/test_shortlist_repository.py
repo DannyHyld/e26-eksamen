@@ -138,3 +138,17 @@ def test_aaben_shortlist_kan_findes_for_opgaven_men_ikke_en_godkendt(forbindelse
     repo.gem(shortlist)
 
     assert repo.hent_aaben_for_opgave(shortlist.opgave_id) is None
+
+
+def test_v3_score_gemmes_ved_siden_af_ml_scoren(forbindelse):
+    repo = MySQLShortlistRepository(forbindelse)
+    a, b = lav_profil(), lav_profil()
+    shortlist = ny_shortlist(forbindelse)
+    shortlist.tilfoej_kandidat(a, MatchScore(91.5, "ml+falsk/trin2-v3", ("God",), 80.0), KRAV)
+    shortlist.tilfoej_kandidat(b, MatchScore(72.25, "ml"), KRAV)
+
+    repo.gem(shortlist)
+
+    hentet = repo.hent(shortlist.id)
+    assert [k.match_score.score for k in hentet.kandidater] == [91.5, 72.25]
+    assert [k.match_score.trin2_score for k in hentet.kandidater] == [80.0, None]

@@ -19,6 +19,7 @@ from pathlib import Path
 from typing import Protocol
 from uuid import UUID
 
+from domain.match.opgave import Opgave
 from domain.match.value_objects import MatchResultat, OpgaveKravprofil, VurderetKandidat
 from domain.ports import VurderingFejl
 from infrastructure.acl.rensning import rens_personoplysninger
@@ -85,8 +86,10 @@ class LLMKandidatVurdering:
         return f"{self._klient.model_version}/{self._prompt.version}"
 
     def vurder(
-        self, kravprofil: OpgaveKravprofil, kandidater: Sequence[MatchResultat], antal: int
+        self, opgave: Opgave, kandidater: Sequence[MatchResultat], antal: int
     ) -> list[VurderetKandidat]:
+        # V2 bruger kun kravprofilen, så resultaterne fra testsættet stadig gælder.
+        kravprofil = opgave.kravprofil
         etiketter = {f"K{nr}": r for nr, r in enumerate(kandidater, start=1)}
         tekster = self._cv_tekster.hent(r.profil.konsulent_id for r in kandidater)
         besked = byg_besked(kravprofil, etiketter, tekster, antal, self._i_dag())
@@ -151,14 +154,14 @@ def fortolk_svar(svar: str, etiketter: dict[str, UUID]) -> list[VurderetKandidat
         resultat.append(
             VurderetKandidat(
                 konsulent_id,
-                _ren_tekst(post.get("begrundelse")),
-                _ren_tekst(post.get("spoergsmaal")),
+                ren_tekst(post.get("begrundelse")),
+                ren_tekst(post.get("spoergsmaal")),
             )
         )
     return resultat
 
 
-def _ren_tekst(vaerdi: object) -> str:
+def ren_tekst(vaerdi: object) -> str:
     """Ekstra sikkerhed: teksten vises for searcheren og gemmes, så den må aldrig bære en mail
     eller et telefonnummer videre. Linjeskift og tabulatorer samles til ét mellemrum."""
     tekst = vaerdi if isinstance(vaerdi, str) else ""

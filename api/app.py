@@ -14,12 +14,14 @@ from api.match import match_bp
 from api.rate_limit import registrer_rate_limit
 from domain.ports import MatchScorerPort
 from infrastructure.llm.kandidat_vurdering import LLMKlient
-from infrastructure.llm.klient import klient_fra_miljoe
+from infrastructure.llm.klient import V3Opsaetning, klient_fra_miljoe, v3_fra_miljoe
 from infrastructure.ml.ml_scorer import MLMatchScorer
 
 
 def create_app(
-    match_scorer: MatchScorerPort | None = None, llm_klient: LLMKlient | None = None
+    match_scorer: MatchScorerPort | None = None,
+    llm_klient: LLMKlient | None = None,
+    v3: V3Opsaetning | None = None,
 ) -> Flask:
     # En fabriksfunktion lader testene lave en frisk app uden at starte en server.
     app = Flask(__name__)
@@ -30,6 +32,7 @@ def create_app(
     app.extensions["match_scorer"] = MLMatchScorer() if match_scorer is None else match_scorer
     # Trin 2 er valgfrit. Uden en klient bygges shortlisten på ML-rækkefølgen.
     app.extensions["llm_klient"] = klient_fra_miljoe() if llm_klient is None else llm_klient
+    app.extensions["v3"] = v3_fra_miljoe() if v3 is None else v3
     # Uret kommer udefra, så "siden 2019" i et CV giver det samme antal år i testene hvert år.
     app.config["UR"] = lambda: datetime.now(UTC)
     registrer_fejlhaandtering(app)

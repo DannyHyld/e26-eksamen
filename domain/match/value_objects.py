@@ -79,10 +79,15 @@ class MatchScore:
     score: float
     model_version: str
     aarsager: tuple[str, ...] = ()
+    # Trin 2's egen score, når trin 2 giver en (V3). Den holdes adskilt fra ML-scoren, så
+    # searcheren kan se begge og ved, hvilken metode der satte rækkefølgen.
+    trin2_score: float | None = None
 
     def __post_init__(self) -> None:
         if not 0 <= self.score <= 100:
             raise ValueError("MatchScore skal ligge mellem 0 og 100")
+        if self.trin2_score is not None and not 0 <= self.trin2_score <= 100:
+            raise ValueError("Trin 2's score skal ligge mellem 0 og 100")
         if not self.model_version.strip():
             raise ValueError("MatchScore skal have en modelversion")
 
@@ -107,3 +112,6 @@ class VurderetKandidat:
     konsulent_id: UUID
     begrundelse: str
     spoergsmaal: str = ""
+    # V3 giver en score fra 0 til 100 og kan markere pointlighed omkring femtepladsen.
+    score: float | None = None
+    bemaerkning: str = ""
