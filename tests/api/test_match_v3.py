@@ -138,6 +138,25 @@ def test_ukendt_metode_giver_400(monkeypatch, forbindelse):
     assert svar.status_code == 400
 
 
+@pytest.mark.parametrize(
+    "krop",
+    [[], 5, {"metode": 5}, {"metode": ""}, {"metode": ["ml"]}, {"metode": "ML"}],
+    ids=["liste", "tal", "metode som tal", "tom metode", "metode som liste", "store bogstaver"],
+)
+def test_forkert_krop_til_match_giver_400_uden_ny_liste(monkeypatch, forbindelse, krop):
+    model = FalskV3()
+    api = app(monkeypatch, v3_klient=model)
+    indlaes(api, NY, "COBOL")
+    opgave_id = opgave(api)
+
+    svar = api.post(f"/opgaver/{opgave_id}/match", json=krop, headers=SEARCHER)
+
+    assert svar.status_code == 400
+    assert model.beskeder == []
+    # Afvisningen må ikke have lavet en liste, så det næste gyldige kald laver en ny (201).
+    assert match(api, opgave_id).status_code == 201
+
+
 def test_framelding_efter_v3_stopper_godkendelsen(monkeypatch, forbindelse):
     api = app(monkeypatch, v3_klient=FalskV3())
     konsulent = indlaes(api, ERFAREN, "COBOL")

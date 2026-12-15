@@ -94,6 +94,9 @@ def haendelsestyper(forbindelse) -> list[str]:
         {"oensket_rolle": "  "},
         {"branche": "x" * 61},
         {"boer_krav": "DB2"},
+        {"beskrivelse": 5},
+        {"beskrivelse": ["COBOL"]},
+        {"beskrivelse": "x" * 10_001},
     ],
     ids=[
         "ukendt kravtype",
@@ -102,10 +105,18 @@ def haendelsestyper(forbindelse) -> list[str]:
         "tom rolle",
         "lang branche",
         "boer ikke liste",
+        "beskrivelse som tal",
+        "beskrivelse som liste",
+        "lang beskrivelse",
     ],
 )
 def test_ugyldig_opgave_giver_400(api, forbindelse, aendring):
     assert api.post("/opgaver", json=opgave_data(**aendring), headers=SEARCHER).status_code == 400
+
+
+def test_beskrivelse_paa_10000_tegn_accepteres(api, forbindelse):
+    data = opgave_data(beskrivelse="x" * 10_000)
+    assert api.post("/opgaver", json=data, headers=SEARCHER).status_code == 201
 
 
 def test_opgave_uden_json_giver_400(api, forbindelse):

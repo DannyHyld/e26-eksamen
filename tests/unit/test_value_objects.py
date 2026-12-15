@@ -50,6 +50,18 @@ def test_matchscore_uden_modelversion_afvises():
         MatchScore(score=50, model_version=" ")
 
 
+@pytest.mark.parametrize("trin2_score", [None, 0, 85.0, 100])
+def test_trin2_score_mellem_0_og_100_eller_ingen_accepteres(trin2_score):
+    score = MatchScore(score=50, model_version="v1", trin2_score=trin2_score)
+    assert score.trin2_score == trin2_score
+
+
+@pytest.mark.parametrize("trin2_score", [-0.1, 100.1, 120])
+def test_trin2_score_uden_for_0_til_100_afvises(trin2_score):
+    with pytest.raises(ValueError):
+        MatchScore(score=50, model_version="v1", trin2_score=trin2_score)
+
+
 # Value objects generelt
 
 
