@@ -14,8 +14,8 @@ egne funktioner. Testen kræver, at
 Sidens brugerflade, der viser resultaterne, er ikke dækket.
 
 Ingen netværk, ingen database og ingen sprogmodel. Testen kræver Node. Lokalt springes den over,
-hvis Node mangler. I CI fejler den i stedet, så en manglende Node ikke giver falsk grønt. CI bruger
-den Node, der følger med GitHubs ubuntu-latest.
+hvis Node mangler. I CI fejler den i stedet, så en manglende Node ikke giver falsk grønt. CI
+installerer Node 24 med actions/setup-node.
 """
 
 import copy
