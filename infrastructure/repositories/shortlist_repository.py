@@ -21,7 +21,7 @@ _HENT_SHORTLIST = (
     " FROM shortlister WHERE id = %s"
 )
 _HENT_KANDIDATER = (
-    "SELECT konsulent_id, match_score, model_version, match_aarsager_json, beslutning,"
+    "SELECT konsulent_id, match_score, trin2_score, model_version, match_aarsager_json, beslutning,"
     " afvisnings_aarsag, markeret_inaktiv FROM shortlist_kandidater"
     " WHERE shortlist_id = %s ORDER BY id"
 )
@@ -66,13 +66,15 @@ class MySQLShortlistRepository:
             )
             cursor.executemany(
                 "INSERT INTO shortlist_kandidater (shortlist_id, konsulent_id, match_score,"
-                " model_version, match_aarsager_json, beslutning, afvisnings_aarsag,"
-                " markeret_inaktiv) VALUES (%s, %s, %s, %s, %s, %s, %s, %s)",
+                " trin2_score, model_version, match_aarsager_json, beslutning,"
+                " afvisnings_aarsag, markeret_inaktiv)"
+                " VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)",
                 [
                     (
                         str(shortlist.id),
                         str(k.konsulent_id),
                         k.match_score.score,
+                        k.match_score.trin2_score,
                         k.match_score.model_version,
                         json.dumps(list(k.match_score.aarsager)),
                         k.beslutning.value,
@@ -134,6 +136,7 @@ def _hent(cursor: DictCursor, shortlist_id: UUID) -> Shortlist | None:
                 score=float(k["match_score"]),
                 model_version=k["model_version"],
                 aarsager=tuple(json.loads(k["match_aarsager_json"])),
+                trin2_score=None if k["trin2_score"] is None else float(k["trin2_score"]),
             ),
             beslutning=KandidatBeslutning(k["beslutning"]),
             afvisnings_aarsag=k["afvisnings_aarsag"],

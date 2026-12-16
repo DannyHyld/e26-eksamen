@@ -1,5 +1,6 @@
 """Integrationstests af MySQLOpgaveRepository mod en rigtig MySQL. Syntetiske data."""
 
+from dataclasses import replace
 from uuid import uuid4
 
 import pytest
@@ -34,3 +35,12 @@ def test_samme_opgave_kan_gemmes_to_gange_uden_fejl(forbindelse):
 
 def test_ukendt_opgave_giver_none(forbindelse):
     assert MySQLOpgaveRepository(forbindelse).hent(uuid4()) is None
+
+
+def test_kundens_beskrivelse_gemmes_og_hentes(forbindelse):
+    repo = MySQLOpgaveRepository(forbindelse)
+    opgave = replace(lav_opgave(), beskrivelse="Kunden ønsker, at konsulenten selv koder COBOL.")
+
+    repo.gem(opgave)
+
+    assert repo.hent(opgave.id).beskrivelse == "Kunden ønsker, at konsulenten selv koder COBOL."

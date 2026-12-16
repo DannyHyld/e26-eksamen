@@ -96,5 +96,5 @@ class KandidatVurderingPort(Protocol):
     model_version: str
 
     def vurder(
-        self, kravprofil: OpgaveKravprofil, kandidater: Sequence[MatchResultat], antal: int
+        self, opgave: Opgave, kandidater: Sequence[MatchResultat], antal: int
     ) -> list[VurderetKandidat]: ...

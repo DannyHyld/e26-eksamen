@@ -102,7 +102,7 @@ def koer_trin_2(
     )
     kode_for = {v: k for k, v in ids.items()}
     try:
-        vurderede = vurdering.vurder(kravprofil, forudvalg, antal)
+        vurderede = vurdering.vurder(_som_opgave(kravprofil), forudvalg, antal)
     except VurderingFejl as fejl:
         # I drift ville shortlisten nu bygges på ML-rækkefølgen.
         return {"fejl": f"{fejl} ({fejl.__cause__!r})", "sekunder": optager.sekunder}
@@ -269,3 +269,13 @@ if __name__ == "__main__":
     ):
         raise SystemExit("Brug: python -m ml.llm_testsaet tilfaelde|facit [promptversion]")
     print(f"Gemt i {main(*argumenter)}")
+
+
+def _som_opgave(kravprofil):
+    """Trin 2 tager en hel opgave. V2 læser kun kravprofilen, så titlen er uden betydning."""
+    from datetime import UTC, datetime
+    from uuid import uuid4
+
+    from domain.match.opgave import Opgave
+
+    return Opgave(id=uuid4(), titel="Testsæt", oprettet=datetime.now(UTC), kravprofil=kravprofil)

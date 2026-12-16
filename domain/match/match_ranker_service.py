@@ -58,8 +58,9 @@ class MatchRankerService:
     ) -> list[MatchResultat]:
         """Trin 2 må kun vælge blandt ML-modellens forudvalg, hver kandidat én gang og højst
         `antal`. Et ID, der ikke er i forudvalget, ignoreres, så et svar, der er manipuleret
-        gennem teksten i et CV, aldrig kan tilføje en kandidat. ML-scoren bevares.
-        Begrundelsen står først blandt årsagerne og spørgsmålet som nummer to."""
+        gennem teksten i et CV, aldrig kan tilføje en kandidat. ML-scoren bevares, og en score
+        fra trin 2 (V3) gemmes ved siden af. Begrundelsen står først blandt årsagerne,
+        spørgsmålet som nummer to og en eventuel bemærkning om pointlighed som nummer tre."""
         efter_id = {r.profil.konsulent_id: r for r in forudvalg}
         valgte: list[MatchResultat] = []
         for vurderet in vurderede:
@@ -69,16 +70,18 @@ class MatchRankerService:
             ml = resultat.match_score
             begrundelse = vurderet.begrundelse.strip()[:_MAKS_BEGRUNDELSE]
             spoergsmaal = vurderet.spoergsmaal.strip()[:_MAKS_SPOERGSMAAL]
+            bemaerkning = vurderet.bemaerkning.strip()[:_MAKS_BEGRUNDELSE]
             aarsager = (
                 ((begrundelse,) if begrundelse else ())
                 + ((SPOERGSMAAL_PRAEFIKS + spoergsmaal,) if spoergsmaal else ())
+                + ((bemaerkning,) if bemaerkning else ())
                 + ml.aarsager
             )
             version = f"{ml.model_version}+{vurderingens_version}"[:_MAKS_VERSION]
             valgte.append(
                 MatchResultat(
                     profil=resultat.profil,
-                    match_score=MatchScore(ml.score, version, aarsager),
+                    match_score=MatchScore(ml.score, version, aarsager, vurderet.score),
                 )
             )
             if len(valgte) == antal:

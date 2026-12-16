@@ -19,6 +19,9 @@ class Opgave:
     titel: str
     oprettet: datetime
     kravprofil: OpgaveKravprofil
+    # Kundens egen beskrivelse. Valgfri, så ældre opgaver og kald uden den stadig virker.
+    # V3 sender den med, fordi kravprofilen alene kan mangle, hvad konsulenten selv skal udføre.
+    beskrivelse: str = ""
 
     def __post_init__(self) -> None:
         if not self.titel.strip():

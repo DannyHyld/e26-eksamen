@@ -82,7 +82,9 @@ def match(opgave, profiler, scores, shortlister=None):
     shortlister = shortlister or Shortlister()
     ranker = MatchRankerService(FastScorer(scores))
     return (
-        use_cases.koer_match(Opgaver(opgave), profiler, shortlister, ranker, opgave.id, TIDSPUNKT),
+        use_cases.koer_match(Opgaver(opgave), profiler, shortlister, ranker, opgave.id, TIDSPUNKT)[
+            :2
+        ],
         shortlister,
     )
 
@@ -223,7 +225,7 @@ def match_med_trin_2(antal_profiler: int, vurdering):
     profiler = [lav_profil(sikkerhedsgodkendt=True) for _ in range(antal_profiler)]
     scores = {p.konsulent_id: 90 - nr for nr, p in enumerate(profiler)}
     opgave = lav_opgave()
-    shortlist, _ = use_cases.koer_match(
+    shortlist, _, _ = use_cases.koer_match(
         Opgaver(opgave),
         Profiler(profiler),
         Shortlister(),
@@ -248,7 +250,7 @@ def test_trin_2_s_valg_og_begrundelse_kommer_paa_shortlisten():
     vurdering = FastVurdering(valg=[profiler[7].konsulent_id, profiler[2].konsulent_id])
     opgave = lav_opgave()
 
-    shortlist, _ = use_cases.koer_match(
+    shortlist, _, _ = use_cases.koer_match(
         Opgaver(opgave),
         Profiler(profiler),
         Shortlister(),
@@ -274,7 +276,7 @@ def test_trin_2_kan_ikke_vaelge_en_kandidat_uden_for_forudvalget():
     vurdering = FastVurdering(valg=[uuid4(), profiler[35].konsulent_id, profiler[1].konsulent_id])
     opgave = lav_opgave()
 
-    shortlist, _ = use_cases.koer_match(
+    shortlist, _, _ = use_cases.koer_match(
         Opgaver(opgave),
         Profiler(profiler),
         Shortlister(),
@@ -300,7 +302,7 @@ def test_uden_brugbart_svar_fra_trin_2_bruges_ml_raekkefoelgen(vurdering):
 def koer_med(profiler, vurdering, scores=None):
     opgave = lav_opgave()
     scores = scores or {p.konsulent_id: 90 - nr for nr, p in enumerate(profiler)}
-    shortlist, _ = use_cases.koer_match(
+    shortlist, _, _ = use_cases.koer_match(
         Opgaver(opgave),
         Profiler(profiler),
         Shortlister(),

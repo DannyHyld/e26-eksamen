@@ -2,9 +2,12 @@
 
 import json
 from dataclasses import replace
+from datetime import UTC, datetime
+from uuid import uuid4
 
 import pytest
 
+from domain.match.opgave import Opgave
 from domain.match.value_objects import MatchResultat, MatchScore, SkalKrav, SkalKravType
 from domain.ports import VurderingFejl
 from infrastructure.llm.kandidat_vurdering import (
@@ -47,7 +50,7 @@ def vurder(svar: str, tekster: dict | None = None, liste=None, kravprofil=None):
     liste = liste or kandidater()
     klient = FalskKlient(svar)
     vurdering = LLMKandidatVurdering(klient, Tekster(tekster or {}), i_dag=lambda: I_DAG)
-    return liste, klient, vurdering.vurder(kravprofil or lav_kravprofil(), liste, 5)
+    return liste, klient, vurdering.vurder(som_opgave(kravprofil or lav_kravprofil()), liste, 5)
 
 
 def svar_med(*valg) -> str:
@@ -91,7 +94,7 @@ def test_klient_der_fejler_giver_vurderingsfejl():
     vurdering = LLMKandidatVurdering(FalskKlient(fejl=TimeoutError()), Tekster({}))
 
     with pytest.raises(VurderingFejl):
-        vurdering.vurder(lav_kravprofil(), kandidater(), 5)
+        vurdering.vurder(som_opgave(lav_kravprofil()), kandidater(), 5)
 
 
 def test_beskeden_har_kravene_og_cv_teksten_og_systemprompten_kalder_cv_er_data():
@@ -202,3 +205,7 @@ def test_et_spoergsmaal_der_ikke_er_tekst_bliver_tomt(ekstra):
 @pytest.mark.parametrize("fil", sorted(PROMPT_STI.parent.glob("*.txt")), ids=lambda f: f.name)
 def test_alle_promptversioner_kan_indlaeses_og_har_filens_navn_som_version(fil):
     assert indlaes_prompt(fil).version == fil.stem
+
+
+def som_opgave(kravprofil):
+    return Opgave(id=uuid4(), titel="Testopgave", oprettet=datetime.now(UTC), kravprofil=kravprofil)
