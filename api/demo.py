@@ -6,6 +6,10 @@ svar fra V3-forsøget. Derfor må den være offentlig, mens alle API-ruter kræv
 
 Kun filerne i FILER udleveres. Et navn, der ikke står på listen, giver 404, så en adresse
 aldrig kan pege uden for mappen.
+
+Ruten skrives ikke i audit_log, fordi den ikke er beskyttet, men rate limiting gælder som for
+API'et. Filerne er bygget af prototypens byggescripts i vaultet og kopieret hertil uændret. De
+er genererede og ikke skrevet i hånden.
 """
 
 from pathlib import Path
