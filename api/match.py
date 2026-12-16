@@ -105,7 +105,7 @@ def afvis(shortlist_id: UUID):
     return jsonify(_som_json(shortlist))
 
 
-def _oensket_metode() -> str | None:
+def _oensket_metode() -> object:
     data = request.get_json(silent=True)
     if data is None:
         return None

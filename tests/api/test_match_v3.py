@@ -130,6 +130,19 @@ def test_ml_v2_bruger_v2(monkeypatch, forbindelse):
     assert data["kandidater"][0]["trin2_score"] is None
 
 
+def test_uden_metode_bruges_v2_naar_den_er_slaaet_til(monkeypatch, forbindelse):
+    api = app(monkeypatch, llm=FalskLLM())
+    indlaes(api, NY, "COBOL")
+
+    data = match(api, opgave(api)).get_json()
+
+    assert (data["metode_oensket"], data["metode_leveret"], data["metode_aarsag"]) == (
+        "ml+v2",
+        "ml+v2",
+        "",
+    )
+
+
 def test_ukendt_metode_giver_400(monkeypatch, forbindelse):
     api = app(monkeypatch)
 

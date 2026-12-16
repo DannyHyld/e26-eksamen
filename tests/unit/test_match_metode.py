@@ -12,9 +12,22 @@ from application.match import shortlister as use_cases
 from domain.match.match_ranker_service import MatchRankerService
 from domain.match.shortlist import Shortlist
 from domain.match.value_objects import MatchScore, VurderetKandidat
+from domain.ports import VurderingFejl
 from tests.unit.test_match_use_cases import FastScorer, Opgaver, Profiler, Shortlister
 from tests.unit.test_v3_use_case import FejlendeV3
 from tests.unit.testdata import TIDSPUNKT, lav_kravprofil, lav_opgave, lav_profil
+
+
+class V2SomVirker:
+    model_version = "falsk/trin2-v2"
+
+    def vurder(self, opgave, kandidater, antal):
+        return [VurderetKandidat(kandidater[0].profil.konsulent_id, "God")]
+
+
+class FejlendeV2(V2SomVirker):
+    def vurder(self, opgave, kandidater, antal):
+        raise VurderingFejl("Ugyldigt svar fra modellen")
 
 
 class V3SomVirker:
@@ -141,4 +154,42 @@ def test_aaben_liste_med_samme_metode_giver_ingen_aarsag():
 
     assert not igen.ny
     assert igen.shortlist is foerste.shortlist
+    assert igen.metode_aarsag == ""
+
+
+def test_v2_der_lykkes_giver_ingen_aarsag():
+    udfald = koer(Shortlister(), "ml+v2", V2SomVirker())
+
+    assert (udfald.metode_leveret, udfald.metode_aarsag) == ("ml+v2", "")
+
+
+def test_v2_der_fejler_giver_ml_med_fejlen_som_aarsag():
+    udfald = koer(Shortlister(), "ml+v2", FejlendeV2())
+
+    assert udfald.metode_leveret == "ml"
+    assert udfald.metode_aarsag == "Trin 2 fejlede: Ugyldigt svar fra modellen"
+
+
+def test_ikke_slaaet_til_vinder_over_aaben_liste_som_aarsag():
+    shortlister, opgave = Shortlister(), cobol_opgave()
+    koer(shortlister, "ml", opgave=opgave)
+
+    igen = koer(
+        shortlister, "ml+v3", ikke_slaaet_til="V3 er ikke slået til på serveren", opgave=opgave
+    )
+
+    assert not igen.ny
+    assert igen.metode_aarsag == "V3 er ikke slået til på serveren"
+
+
+def test_aaben_v3_liste_giver_ingen_aarsag_selv_om_v3_nu_er_slaaet_fra():
+    # Listen blev lavet med V3, så den ønskede metode leverede faktisk listen.
+    shortlister, opgave = Shortlister(), cobol_opgave()
+    koer(shortlister, "ml+v3", V3SomVirker(), opgave=opgave)
+
+    igen = koer(
+        shortlister, "ml+v3", ikke_slaaet_til="V3 er ikke slået til på serveren", opgave=opgave
+    )
+
+    assert igen.metode_leveret == "ml+v3"
     assert igen.metode_aarsag == ""

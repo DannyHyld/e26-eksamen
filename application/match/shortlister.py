@@ -105,15 +105,17 @@ class MatchUdfald:
     metode_aarsag: str
 
 
-def vaelg_metode(oensket: str | None, slaaet_til: set[str]) -> tuple[str, str]:
+def vaelg_metode(oensket: object, slaaet_til: set[str]) -> tuple[str, str]:
     """Returnerer metoden og en årsag, hvis den ikke er slået til på serveren.
+
+    oensket er værdien fra JSON-kroppen, som den er, så den kan være alt fra None til en liste.
 
     Uden ønske bruges V2, når den er slået til, ellers ML alene, så kald uden metode virker
     som før V3. En metode, der ikke er slået til, falder tilbage på ML i stedet for at fejle.
     """
     if oensket is None:
         oensket = METODE_V2 if METODE_V2 in slaaet_til else METODE_ML
-    if oensket not in METODER:
+    if not isinstance(oensket, str) or oensket not in METODER:
         raise ValueError(f"metode skal være en af: {', '.join(METODER)}")
     if oensket != METODE_ML and oensket not in slaaet_til:
         return oensket, f"{oensket.removeprefix('ml+').upper()} er ikke slået til på serveren"
