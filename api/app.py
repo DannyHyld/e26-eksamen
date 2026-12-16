@@ -7,6 +7,7 @@ from api.analyse import analyse_bp
 from api.audit import registrer_audit
 from api.cors import registrer_cors
 from api.db import registrer_db
+from api.demo import demo_bp
 from api.fejl import registrer_fejlhaandtering
 from api.health import health_bp
 from api.konsulenter import konsulenter_bp
@@ -41,4 +42,5 @@ def create_app(
     app.register_blueprint(konsulenter_bp)
     app.register_blueprint(match_bp)
     app.register_blueprint(analyse_bp)
+    app.register_blueprint(demo_bp)
     return app
