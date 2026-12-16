@@ -45,10 +45,16 @@ def simuler(forbindelse: Connection, opgaver: list[dict] | None = None) -> dict[
     resultat = {"opgaver": 0, "godkendte": 0, "afvisninger": 0, "uden_kandidater": 0}
     for nr, data in enumerate(opgaver):
         oprettet = START + timedelta(days=nr // 2, hours=nr % 2 * 3)
-        opgave = use_cases.opret_opgave(opgave_repo, data["titel"], _til_kravprofil(data), oprettet)
+        opgave = use_cases.opret_opgave(
+            opgave_repo,
+            data["titel"],
+            _til_kravprofil(data),
+            oprettet,
+            beskrivelse=data.get("opgave_tekst", ""),
+        )
         resultat["opgaver"] += 1
         try:
-            shortlist, _ = use_cases.koer_match(
+            shortlist, _, _ = use_cases.koer_match(
                 opgave_repo, profiler, shortlister, ranker, opgave.id, oprettet
             )
         except IngenEgnedeKandidaterFejl:

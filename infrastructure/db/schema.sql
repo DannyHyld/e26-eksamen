@@ -53,6 +53,7 @@ CREATE TABLE IF NOT EXISTS opgaver (
     branche VARCHAR(60) NOT NULL,
     skal_krav_json JSON NOT NULL,
     boer_krav_json JSON NOT NULL,
+    beskrivelse TEXT NULL,
     oprettet DATETIME NOT NULL
 ) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4;
 
@@ -74,6 +75,7 @@ CREATE TABLE IF NOT EXISTS shortlist_kandidater (
     shortlist_id CHAR(36) NOT NULL,
     konsulent_id CHAR(36) NOT NULL,
     match_score DECIMAL(5, 2) NOT NULL,
+    trin2_score DECIMAL(5, 2) NULL,
     model_version VARCHAR(80) NOT NULL,
     match_aarsager_json JSON NOT NULL,
     beslutning VARCHAR(20) NOT NULL,

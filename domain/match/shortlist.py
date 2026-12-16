@@ -32,6 +32,12 @@ from domain.match.value_objects import (
 
 MAKS_KANDIDATER = 5
 
+# De tre måder, en shortlist kan laves på: ML alene eller ML plus trin 2 med V2 eller V3.
+METODE_ML = "ml"
+METODE_V2 = "ml+v2"
+METODE_V3 = "ml+v3"
+METODER = (METODE_ML, METODE_V2, METODE_V3)
+
 
 @dataclass(kw_only=True)
 class ShortlistKandidat:
@@ -74,6 +80,20 @@ class Shortlist:
             ShortlistOprettet(shortlist_id=shortlist.id, opgave_id=opgave_id, tidspunkt=tidspunkt)
         )
         return shortlist
+
+    @property
+    def leveret_metode(self) -> str:
+        """Den metode, der lavede listen, udledt af kandidaternes scorer.
+
+        Metoden gemmes ikke, så den udledes her, ét sted i domænet. Kun V3 giver en egen score,
+        og kun trin 2 sætter et plus i modelversionen (fx "logreg-v2+model/trin2-v2").
+        """
+        scores = [k.match_score for k in self.kandidater]
+        if any(s.trin2_score is not None for s in scores):
+            return METODE_V3
+        if any("+" in s.model_version for s in scores):
+            return METODE_V2
+        return METODE_ML
 
     def tilfoej_kandidat(
         self, profil: AnonymiseretProfil, match_score: MatchScore, kravprofil: OpgaveKravprofil

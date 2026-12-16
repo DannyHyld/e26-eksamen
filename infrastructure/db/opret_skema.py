@@ -27,6 +27,12 @@ def _saetninger(sql: str) -> list[str]:
 # Profiler indlæst før renset_tekst fandtes, får ingen tekst. LLM-trinnet bruger så et resumé.
 _NYE_KOLONNER = (
     ("cv_kilder", "renset_tekst", "ALTER TABLE cv_kilder ADD COLUMN renset_tekst MEDIUMTEXT NULL"),
+    ("opgaver", "beskrivelse", "ALTER TABLE opgaver ADD COLUMN beskrivelse TEXT NULL"),
+    (
+        "shortlist_kandidater",
+        "trin2_score",
+        "ALTER TABLE shortlist_kandidater ADD COLUMN trin2_score DECIMAL(5, 2) NULL",
+    ),
 )
 _BREDERE_KOLONNER = (
     (
