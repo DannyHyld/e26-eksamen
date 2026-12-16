@@ -469,10 +469,21 @@ pytest tests/api/test_match_v3.py tests/integration/test_opgave_repository.py te
 - Kaldet er synkront. Med 30 CV'er og omkring to minutter pr. kald tager et match med fire kald ad gangen omkring et kvarter. Azure Container Apps afbryder en HTTP-anmodning efter 240 sekunder, så V3 kan ikke køre et helt match i Azure. Det kræver en baggrundskø, som ikke er bygget. V3 er derfor slået fra i Azure og vises lokalt.
 - Forsøget kaldte modellen gennem OMP med Dannys login. Serveren kalder OpenRouter direkte med en nøgle, så den kan ikke bruge et OMP-login.
 - Forsøgets formatkontrol rettede 21 svar med Codex bagefter. Backend retter kun kodeblokke og citater, der afviger i mellemrum, linjeskift eller fed skrift. Resten giver ML-listen.
-- Prototypen til searcheren (Claude Artifact) ligger ikke i repoet. API-kontrakten ovenfor er det, den skal kalde, og forbindelsen er ikke testet.
+- Prototypen til searcheren kalder ikke API'et. Den fulde version er et Claude Artifact uden for repoet, og en webudgave ligger på `/demo` (se næste afsnit). API-kontrakten ovenfor er det, prototypen skal kalde, og forbindelsen er ikke testet.
 - **Metoden gemmes ikke, den udledes.** `Shortlist.leveret_metode` læser den af kandidaternes scorer: en `trin2_score` betyder V3, og et plus i `model_version` betyder V2 (fx `logreg-v2+model/trin2-v2`). Plusset er en konvention, som adapterne til trin 2 sætter, og ingen test knytter adapterne og domænet sammen. Får en ML-model en dag et plus i sin version, vil listen fejlagtigt stå som V2. Løsningen er en kolonne `metode` på shortlisten, der gemmes, når listen laves. Den kræver en migration og er ikke lavet.
 
 ---
+
+## Webudgaven af prototypen på /demo
+
+`/demo` viser en webudgave af prototypen til searcheren, så den kan ses uden Claude-login. Lokalt: `http://127.0.0.1:8000/demo`.
+
+- **Indhold:** kunder, opgaver, ML-forudvalg, vurdering af CV mod opgave og godkendelse af en shortlist. Alle data er syntetiske: konsulenterne er CV'erne i `data/synthetic/`, og kunderne Bank Alfa, Styrelse Beta, Energi Gamma og Pharma Delta er opdigtede. Kundevidenen starter med fire syntetiske kundedokumenter.
+- **V3-point:** siden viser de gemte svar fra V3-forsøget med Nemotron for 51 par af opgave og konsulent og regner point med samme regler som `infrastructure/llm/v3_point.py`. Par uden et gemt svar står som "Ikke vurderet i forsøget". Sparring og forslag er faste demosvar. Et mærke øverst på siden siger det.
+- **Filer:** `api/demo_filer/index.html` og `mock_demo.js`. De er genereret af prototypens byggescripts og kopieret ind uændret. Data gemmes kun i browserfanen (`sessionStorage`).
+- **Uden login, bevidst:** ruten er offentlig ligesom `/health`. Siden kalder ikke API'et og bruger hverken nøgle eller database. Kun de to filer kan hentes, og alle andre navne giver 404. CSP med `connect-src 'none'` og `form-action 'none'` forhindrer, at siden sender noget ud af browseren. Rate limiting gælder som for API'et. Ruten skrives ikke i `audit_log`, fordi den ikke er beskyttet.
+- **Kendt begrænsning:** CSP tillader inline script og style, fordi prototypen er én HTML-fil. Risikoen er lav, fordi siden ikke kan sende noget ud.
+- **Test:** `pytest tests/api/test_demo.py`. Testene dækker redirect, headers, ukendte navne og sti-traversal, metoder, rate limiting og at de rigtige filer ikke henter noget udefra.
 
 ## Hårde invarianter (I1 til I7) og API-status
 
@@ -487,7 +498,7 @@ pytest tests/api/test_match_v3.py tests/integration/test_opgave_repository.py te
 | **I7** | En frameldt profil kan ikke genaktiveres og slettes sammen med sin række i `cv_kilder` efter opbevaringsfristen (30 dage) | `422 Unprocessable Entity` |
 
 **Implementeringsstatus:**
-- Implementeret nu: `GET /health`, `GET /ready`, API-nøgle RBAC, CORS, rate limiting (429) og `audit_log`, `GET /analyse/oversigt` til BI-rollen, Docker (non-root `appuser`), `docker-compose.yml` med MySQL 8.4, CI (`lint`, `test`, `security`, `build` og push til GHCR), hele `domain/` (I1 til I7), CV-indtag fra fri tekst med rensning og udtræk, match i to trin (ML-modellen `logreg-v2` vælger top 30, og en LLM skærer ned til fem med reserve i ML-rækkefølgen), shortlist med godkendelse og afvisning, outbox-læser og slettejob, samt scripts til Azure Container Apps og MySQL.
+- Implementeret nu: `GET /health`, `GET /ready`, API-nøgle RBAC, CORS, rate limiting (429) og `audit_log`, `GET /analyse/oversigt` til BI-rollen, Docker (non-root `appuser`), `docker-compose.yml` med MySQL 8.4, CI (`lint`, `test`, `security`, `build` og push til GHCR), hele `domain/` (I1 til I7), webudgaven af prototypen på `/demo`, CV-indtag fra fri tekst med rensning og udtræk, match i to trin (ML-modellen `logreg-v2` vælger top 30, og en LLM skærer ned til fem med reserve i ML-rækkefølgen), shortlist med godkendelse og afvisning, outbox-læser og slettejob, samt scripts til Azure Container Apps og MySQL.
 - Implementeret og kun testet lokalt: V3 som tredje valg i trin 2 (se afsnittet om trin 2 ovenfor). V3 er slået fra i Azure.
 - Under opbygning: automatisk deploy fra GitHub til Azure og Power BI-dashboard (`bi/`).
 
