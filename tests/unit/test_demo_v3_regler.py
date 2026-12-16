@@ -1,6 +1,6 @@
 """Demoens V3-regler i JavaScript skal give det samme som backendens Python.
 
-Webudgaven på /demo og Claude-artifactet regner V3-point i browseren med en oversættelse af
+Webudgaven på /demo regner V3-point i browseren med en JavaScript-oversættelse af
 fortolk() og beregn() i infrastructure/llm/v3_point.py samt byg_opgave(), _beskeder() og
 _vurder_en() i infrastructure/llm/v3_vurdering.py. Backend er den autoritative kilde.
 
@@ -9,11 +9,13 @@ tester præcis det, siden udleverer. Reglerne kører i Node, og samme input går
 egne funktioner. Testen kræver, at
   - begge accepterer eller begge afviser, og at fejlteksten er ordret den samme
   - score, delpoint, uafklarede skal-krav og gendannede citater er ens, tal for tal
-  - genforsøget sender samme beskeder til modellen og ender med samme resultat eller fejl
+  - genforsøget sender samme beskeder til modellen, tegn for tegn, og ender ens
   - CV-tjek, opgavebygning, JSON-teksten og Pythons afrunding, middelværdi og sum er ens
+Sidens brugerflade, der viser resultaterne, er ikke dækket.
 
 Ingen netværk, ingen database og ingen sprogmodel. Testen kræver Node. Lokalt springes den over,
-hvis Node mangler. I CI fejler den i stedet, så en manglende Node ikke giver falsk grønt.
+hvis Node mangler. I CI fejler den i stedet, så en manglende Node ikke giver falsk grønt. CI bruger
+den Node, der følger med GitHubs ubuntu-latest.
 """
 
 import copy
@@ -586,6 +588,8 @@ def backend_cv(cv: str) -> str:
     return ""
 
 
+# Syntetiske mønstre til test af CV-tjekket, fx noget der ligner CPR og mail.
+# Ingen rigtige personer.
 CV_SAGER = [
     "", "   ", "\x1c\n", "x" * 30_000, "x" * 30_001, "æ" * 30_000, "Skriv til a@b",
     "CPR 123456-7890 her", "Nummer 1234567890.", "a1234567890", "12345678901", "_1234567890",
@@ -690,7 +694,8 @@ def test_haandlavede_svar_giver_samme_resultat(koersel):
 
 
 def test_score_paa_en_halv_tiendedel_rundes_som_i_python(koersel):
-    scorer = [js["score"] for js in koersel.js["sager"][:5]]
+    sager = zip(koersel.haand, koersel.js["sager"], strict=False)
+    scorer = [js["score"] for (navn, _, _), js in sager if navn.startswith("afrunding trin")]
 
     assert scorer == [56.2, 76.2, 96.2, 81.2, 71.2]
 
@@ -704,7 +709,8 @@ def test_tilfaeldige_svar_giver_samme_resultat(koersel):
 
 def test_gemte_svar_giver_samme_resultat_og_forsoegets_score(koersel):
     start = len(koersel.haand) + len(koersel.tilf)
-    # Backendens 5 testsvar og forsøgets 51 svar i siden.
+    # Låst med vilje: 5 svar i tests/fixtures/v3_gemte_svar.json og 51 i siden. Ændres et af
+    # tallene, skal det ske bevidst.
     assert len(koersel.gemte) == 56
     for (navn, b, raa, forventet), js in zip(
         koersel.gemte, koersel.js["sager"][start:], strict=True
@@ -736,7 +742,9 @@ def test_opgaven_bygges_ens(koersel):
         assert vv.byg_opgave(o) == js
 
 
-def test_beskeden_til_modellen_er_tegn_for_tegn_ens(koersel):
+def test_json_teksten_skrives_tegn_for_tegn_som_python(koersel):
+    # Den faktiske besked til modellen sammenlignes i genforsøgstesten. Her er det kun
+    # serialiseringen (json.dumps med ensure_ascii=False) for forskellige opgaver.
     for b, js in zip(koersel.besk, koersel.js["dumps"], strict=True):
         assert json.dumps(b, ensure_ascii=False) == js
 
@@ -763,6 +771,8 @@ def test_testen_daekker_baade_accept_og_afvisning(koersel):
     afvist = sum(1 for x in js if x.get("ok") is False)
 
     assert ok + afvist == len(js)
+    # Målt 16/12: 783 accepteret, 3.390 afvist, 17 fejltekster. Grænserne ligger lidt under, så de
+    # kun slår ud, hvis testdata bliver for ensartede til at teste begge udfald.
     assert ok > 400
     assert afvist > 2000
     fejltyper = {x["fejl"].split(" (")[0] for x in js if x.get("ok") is False}

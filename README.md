@@ -43,7 +43,7 @@ py -3.14 -m venv .venv
 pip install -r requirements-dev.txt
 ```
 
-5. Aktivér det lokale virtuelle miljø og kør lint, tests og sikkerhedsscanning. Integrationstestene kræver, at MySQL fra trin 2 kører. Lokalt bruger de en separat database, `<MYSQL_DATABASE>_test`, som oprettes med root-brugeren første gang, så testene aldrig tømmer dine data. Testen af demoens V3-regler kræver Node.js. Mangler Node, springes den over lokalt. I CI fejler den i stedet:
+5. Aktivér det lokale virtuelle miljø og kør lint, tests og sikkerhedsscanning. Integrationstestene kræver, at MySQL fra trin 2 kører. Lokalt bruger de en separat database, `<MYSQL_DATABASE>_test`, som oprettes med root-brugeren første gang, så testene aldrig tømmer dine data. Testen af demoens V3-regler kræver Node.js. Mangler Node, springes den over lokalt. I CI fejler den i stedet. Kun den test: `pytest tests/unit/test_demo_v3_regler.py`.
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
