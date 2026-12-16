@@ -5,13 +5,20 @@ Opgave, ikke her. Et aggregat gemmes i én transaktion (rapportens afsnit 4.3).
 """
 
 import logging
+from dataclasses import dataclass
 from datetime import datetime
 from uuid import UUID, uuid4
 
 from application.fejl import IkkeFundetFejl, IngenEgnedeKandidaterFejl
 from domain.match.match_ranker_service import FORUDVALG, MatchRankerService
 from domain.match.opgave import Opgave
-from domain.match.shortlist import MAKS_KANDIDATER, Shortlist
+from domain.match.shortlist import (
+    MAKS_KANDIDATER,
+    METODE_ML,
+    METODE_V2,
+    METODER,
+    Shortlist,
+)
 from domain.match.value_objects import MatchResultat, OpgaveKravprofil
 from domain.ports import (
     AktiveProfilerPort,
@@ -82,6 +89,64 @@ def koer_match(
     shortlist.registrer_rangering(len(resultater), model_version, tidspunkt)
     shortlister.gem(shortlist)
     return shortlist, True, aarsag
+
+
+@dataclass(frozen=True)
+class MatchUdfald:
+    """Svaret på et match: listen, om den er ny, og hvilken metode der blev ønsket og brugt.
+
+    metode_aarsag er tom, når den ønskede metode også leverede listen.
+    """
+
+    shortlist: Shortlist
+    ny: bool
+    metode_oensket: str
+    metode_leveret: str
+    metode_aarsag: str
+
+
+def vaelg_metode(oensket: str | None, slaaet_til: set[str]) -> tuple[str, str]:
+    """Returnerer metoden og en årsag, hvis den ikke er slået til på serveren.
+
+    Uden ønske bruges V2, når den er slået til, ellers ML alene, så kald uden metode virker
+    som før V3. En metode, der ikke er slået til, falder tilbage på ML i stedet for at fejle.
+    """
+    if oensket is None:
+        oensket = METODE_V2 if METODE_V2 in slaaet_til else METODE_ML
+    if oensket not in METODER:
+        raise ValueError(f"metode skal være en af: {', '.join(METODER)}")
+    if oensket != METODE_ML and oensket not in slaaet_til:
+        return oensket, f"{oensket.removeprefix('ml+').upper()} er ikke slået til på serveren"
+    return oensket, ""
+
+
+def koer_match_med_metode(
+    opgaver: OpgaveRepository,
+    profiler: AktiveProfilerPort,
+    shortlister: ShortlistRepository,
+    ranker: MatchRankerService,
+    opgave_id: UUID,
+    tidspunkt: datetime,
+    metode_oensket: str,
+    vurdering: KandidatVurderingPort | None = None,
+    ikke_slaaet_til: str = "",
+) -> MatchUdfald:
+    """Kører matchet og sammenholder den ønskede metode med den, der leverede listen.
+
+    ikke_slaaet_til er årsagen fra vaelg_metode. Den har forrang, fordi trin 2 så aldrig blev
+    forsøgt.
+    """
+    shortlist, ny, aarsag = koer_match(
+        opgaver, profiler, shortlister, ranker, opgave_id, tidspunkt, vurdering=vurdering
+    )
+    leveret = shortlist.leveret_metode
+    if leveret == metode_oensket:
+        aarsag = ""
+    elif ikke_slaaet_til:
+        aarsag = ikke_slaaet_til
+    elif not ny and not aarsag:
+        aarsag = "Opgaven har allerede en åben shortlist, som returneres uændret"
+    return MatchUdfald(shortlist, ny, metode_oensket, leveret, aarsag)
 
 
 def hent_shortlist(shortlister: ShortlistRepository, shortlist_id: UUID) -> Shortlist:

@@ -9,7 +9,7 @@ from api.db import db
 from api.sikkerhed import kraev_rolle
 from application.match import shortlister as use_cases
 from domain.match.match_ranker_service import MatchRankerService
-from domain.match.shortlist import Shortlist
+from domain.match.shortlist import METODE_V2, METODE_V3, Shortlist
 from domain.match.value_objects import OpgaveKravprofil, SkalKrav, SkalKravType
 from domain.ports import KandidatVurderingPort
 from infrastructure.llm.kandidat_vurdering import LLMKandidatVurdering
@@ -21,7 +21,6 @@ from infrastructure.repositories.shortlist_repository import MySQLShortlistRepos
 
 match_bp = Blueprint("match", __name__)
 
-METODER = ("ml", "ml+v2", "ml+v3")
 # Svarer til kolonnen opgaver.beskrivelse (TEXT), med god margen.
 MAKS_BESKRIVELSE = 10_000
 
@@ -48,22 +47,22 @@ def koer_match(opgave_id: UUID):
     V2, når den er slået til, ellers ML alene. Svaret viser både den ønskede og den metode, der
     faktisk leverede listen, og årsagen, når de er forskellige."""
     g.ressource = ("Opgave", opgave_id)
-    oensket, vurdering, mangler = _metodevalg()
-    shortlist, ny, aarsag = use_cases.koer_match(
+    metode, ikke_slaaet_til = use_cases.vaelg_metode(_oensket_metode(), _slaaet_til())
+    udfald = use_cases.koer_match_med_metode(
         MySQLOpgaveRepository(db()),
         MySQLAktiveProfiler(db()),
         MySQLShortlistRepository(db()),
         MatchRankerService(current_app.extensions["match_scorer"]),
         opgave_id,
         _nu(),
-        vurdering=vurdering,
+        metode_oensket=metode,
+        vurdering=None if ikke_slaaet_til else _vurdering(metode),
+        ikke_slaaet_til=ikke_slaaet_til,
     )
-    svar = _som_json(shortlist)
-    if not ny and not aarsag and svar["metode_leveret"] != oensket:
-        aarsag = "Opgaven har allerede en åben shortlist, som returneres uændret"
-    svar["metode_oensket"] = oensket
-    svar["metode_aarsag"] = (mangler or aarsag) if svar["metode_leveret"] != oensket else ""
-    return jsonify(svar), 201 if ny else 200
+    svar = _som_json(udfald.shortlist)
+    svar["metode_oensket"] = udfald.metode_oensket
+    svar["metode_aarsag"] = udfald.metode_aarsag
+    return jsonify(svar), 201 if udfald.ny else 200
 
 
 @match_bp.get("/shortlister/<uuid:shortlist_id>")
@@ -106,47 +105,38 @@ def afvis(shortlist_id: UUID):
     return jsonify(_som_json(shortlist))
 
 
-def _metodevalg() -> tuple[str, KandidatVurderingPort | None, str]:
-    """Returnerer den ønskede metode, adapteren til trin 2 og en årsag, hvis metoden ikke er
-    slået til. Så falder kaldet tilbage på ML i stedet for at fejle."""
+def _oensket_metode() -> str | None:
     data = request.get_json(silent=True)
     if data is None:
-        data = {}
+        return None
     if not isinstance(data, dict):
         raise ValueError("Forventede et JSON-objekt")
-    v2 = current_app.extensions["llm_klient"]
-    v3 = current_app.extensions["v3"]
-    metode = data.get("metode")
-    if metode is None:
-        metode = "ml+v2" if v2 is not None else "ml"
-    if metode not in METODER:
-        raise ValueError(f"metode skal være en af: {', '.join(METODER)}")
-    if metode == "ml+v2":
-        if v2 is None:
-            return metode, None, "V2 er ikke slået til på serveren"
-        return metode, LLMKandidatVurdering(v2, MySQLCVTekster(db())), ""
-    if metode == "ml+v3":
-        if v3 is None:
-            return metode, None, "V3 er ikke slået til på serveren"
-        vurdering = V3KandidatVurdering(
+    return data.get("metode")
+
+
+def _slaaet_til() -> set[str]:
+    slaaet_til = set()
+    if current_app.extensions["llm_klient"] is not None:
+        slaaet_til.add(METODE_V2)
+    if current_app.extensions["v3"] is not None:
+        slaaet_til.add(METODE_V3)
+    return slaaet_til
+
+
+def _vurdering(metode: str) -> KandidatVurderingPort | None:
+    """Kobler den valgte metode til sin adapter. Valget af metode ligger i use casen."""
+    if metode == METODE_V2:
+        return LLMKandidatVurdering(current_app.extensions["llm_klient"], MySQLCVTekster(db()))
+    if metode == METODE_V3:
+        v3 = current_app.extensions["v3"]
+        return V3KandidatVurdering(
             v3.klient,
             MySQLCVTekster(db()),
             samlet_frist=v3.samlet_frist,
             parallelle=v3.parallelle,
             mellemrum=v3.mellemrum,
         )
-        return metode, vurdering, ""
-    return metode, None, ""
-
-
-def _leveret_metode(shortlist: Shortlist) -> str:
-    # Kun V3 giver en egen score, og kun trin 2 sætter et plus i modelversionen.
-    scores = [k.match_score for k in shortlist.kandidater]
-    if any(s.trin2_score is not None for s in scores):
-        return "ml+v3"
-    if any("+" in s.model_version for s in scores):
-        return "ml+v2"
-    return "ml"
+    return None
 
 
 def _nu() -> datetime:
@@ -210,7 +200,7 @@ def _som_json(shortlist: Shortlist) -> dict:
         "shortlist_id": str(shortlist.id),
         "opgave_id": str(shortlist.opgave_id),
         "status": shortlist.status.value,
-        "metode_leveret": _leveret_metode(shortlist),
+        "metode_leveret": shortlist.leveret_metode,
         "godkendt_af": shortlist.godkendt_af,
         "godkendt_tidspunkt": (
             shortlist.godkendt_tidspunkt.isoformat() if shortlist.godkendt_tidspunkt else None
