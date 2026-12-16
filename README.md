@@ -470,6 +470,7 @@ pytest tests/api/test_match_v3.py tests/integration/test_opgave_repository.py te
 - Forsøget kaldte modellen gennem OMP med Dannys login. Serveren kalder OpenRouter direkte med en nøgle, så den kan ikke bruge et OMP-login.
 - Forsøgets formatkontrol rettede 21 svar med Codex bagefter. Backend retter kun kodeblokke og citater, der afviger i mellemrum, linjeskift eller fed skrift. Resten giver ML-listen.
 - Prototypen til searcheren (Claude Artifact) ligger ikke i repoet. API-kontrakten ovenfor er det, den skal kalde, og forbindelsen er ikke testet.
+- **Metoden gemmes ikke, den udledes.** `Shortlist.leveret_metode` læser den af kandidaternes scorer: en `trin2_score` betyder V3, og et plus i `model_version` betyder V2 (fx `logreg-v2+model/trin2-v2`). Plusset er en konvention, som adapterne til trin 2 sætter, og ingen test knytter adapterne og domænet sammen. Får en ML-model en dag et plus i sin version, vil listen fejlagtigt stå som V2. Løsningen er en kolonne `metode` på shortlisten, der gemmes, når listen laves. Den kræver en migration og er ikke lavet.
 
 ---
 
