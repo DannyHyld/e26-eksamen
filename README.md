@@ -95,7 +95,7 @@ flowchart TB
     LED["Ledelse"]
     SRC["CV-filer<br/>mappe i MVP, SharePoint i drift"]
     LOV["Interface (Lovable)"]
-    LLM["LLM-udbyder<br/>trin 2"]
+    LLM["LLM-udbydere til trin 2<br/>OpenAI-kompatibel (V2) og OpenRouter (V3)"]
     EXT["Ekstern IT-jobdata (DST)"]
 
     subgraph DOCKER["Docker-container: Matchplatform (Python 3.14-slim, Flask + Gunicorn, appuser)"]
@@ -116,7 +116,7 @@ flowchart TB
     SRC -->|"Import via ACL"| API
     KC --> LOV
     LOV -->|"HTTPS / REST JSON"| API
-    INF -->|"Renset CV-tekst for top 30"| LLM
+    INF -->|"Renset CV-tekst for top 30<br/>V3 kun lokalt, slået fra i Azure"| LLM
     INF -->|"PyMySQL"| DB
     DB -->|"Analytiske udtræk / views"| PBI
     EXT -->|"CSV / ETL"| PBI
@@ -202,6 +202,7 @@ classDiagram
         +afvis_kandidat(konsulent_id, aarsag, tidspunkt) void
         +marker_inaktiv(konsulent_id, tidspunkt) void
         +godkend(searcher_id, aktive_ids, tidspunkt) void
+        +leveret_metode() str
     }
 
     class ShortlistKandidat {
@@ -237,12 +238,15 @@ classDiagram
         <<Value Object>>
         +UUID konsulent_id
         +str begrundelse
+        +str spoergsmaal
+        +float score
+        +str bemaerkning
     }
 
     class KandidatVurderingPort {
         <<interface>>
         +str model_version
-        +vurder(kravprofil, kandidater, antal) list~VurderetKandidat~
+        +vurder(opgave, kandidater, antal) list~VurderetKandidat~
     }
 
     KonsulentProfil "1" *-- "1..*" KompetenceErfaring
@@ -367,6 +371,29 @@ erDiagram
 
 Searcheren vælger metoden pr. match. Uden valg virker kaldet som før: ML + V2, når V2 er slået til, ellers ML alene. Alle tre metoder starter med samme ML-forudvalg af højst 30 aktive profiler, der opfylder skal-kravene.
 
+**Hvor metoden afgøres.** Routen i `api/match.py` læser kun kroppen, kobler den valgte metode til sin adapter og formaterer svaret. Reglerne ligger i de indre lag:
+
+- `vaelg_metode` i `application/match/shortlister.py` vælger standardmetoden, afviser en ukendt metode og giver årsagen, hvis metoden ikke er slået til på serveren.
+- `koer_match_med_metode` i samme fil kører matchet og returnerer `MatchUdfald` med ønsket metode, leveret metode og årsag, også når en åben liste returneres uændret.
+- `Shortlist.leveret_metode` i domænet udleder metoden af kandidaternes scorer: en `trin2_score` betyder V3, et plus i modelversionen betyder V2, ellers ML. Metoden gemmes ikke i databasen, så den udledes ét sted.
+
+```mermaid
+sequenceDiagram
+    participant R as api/match.py
+    participant U as application (use case)
+    participant S as Shortlist (domæne)
+    participant A as Adapter til V2 eller V3
+    R->>U: vaelg_metode(ønsket, slået til)
+    U-->>R: metode og evt. årsag
+    R->>U: koer_match_med_metode(metode, adapter)
+    U->>A: vurder(opgave, forudvalg, 5)
+    A-->>U: VurderetKandidat eller VurderingFejl
+    U->>S: opret og tilfoej_kandidat
+    U->>S: leveret_metode
+    U-->>R: MatchUdfald (liste, ny, ønsket, leveret, årsag)
+    R-->>R: kun JSON
+```
+
 | Metode | Hvad sker der | Hvor står scoren |
 |---|---|---|
 | `ml` | ML-rækkefølgen, de fem bedste | `score` |
@@ -427,7 +454,7 @@ Svaret viser, hvad searcheren bad om, hvad der blev leveret, og hvorfor de er fo
 **Tests af V3.** Alt kører uden netværk:
 
 ```powershell
-pytest tests/unit/test_v3_point.py tests/unit/test_v3_vurdering.py tests/unit/test_v3_use_case.py tests/unit/test_v3_klient.py
+pytest tests/unit/test_v3_point.py tests/unit/test_v3_vurdering.py tests/unit/test_v3_use_case.py tests/unit/test_v3_klient.py tests/unit/test_match_metode.py
 pytest tests/api/test_match_v3.py tests/integration/test_opgave_repository.py tests/integration/test_shortlist_repository.py
 ```
 
@@ -460,7 +487,7 @@ pytest tests/api/test_match_v3.py tests/integration/test_opgave_repository.py te
 
 **Implementeringsstatus:**
 - Implementeret nu: `GET /health`, `GET /ready`, API-nøgle RBAC, CORS, rate limiting (429) og `audit_log`, `GET /analyse/oversigt` til BI-rollen, Docker (non-root `appuser`), `docker-compose.yml` med MySQL 8.4, CI (`lint`, `test`, `security`, `build` og push til GHCR), hele `domain/` (I1 til I7), CV-indtag fra fri tekst med rensning og udtræk, match i to trin (ML-modellen `logreg-v2` vælger top 30, og en LLM skærer ned til fem med reserve i ML-rækkefølgen), shortlist med godkendelse og afvisning, outbox-læser og slettejob, samt scripts til Azure Container Apps og MySQL.
-- Implementeret på grenen `feat/v3-pointmodel` og kun testet lokalt: V3 som tredje valg i trin 2 (se afsnittet om V3 nedenfor).
+- Implementeret og kun testet lokalt: V3 som tredje valg i trin 2 (se afsnittet om trin 2 ovenfor). V3 er slået fra i Azure.
 - Under opbygning: automatisk deploy fra GitHub til Azure og Power BI-dashboard (`bi/`).
 
 ---
