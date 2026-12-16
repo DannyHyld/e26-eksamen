@@ -43,7 +43,7 @@ py -3.14 -m venv .venv
 pip install -r requirements-dev.txt
 ```
 
-5. Aktivér det lokale virtuelle miljø og kør lint, tests og sikkerhedsscanning. Integrationstestene kræver, at MySQL fra trin 2 kører. Lokalt bruger de en separat database, `<MYSQL_DATABASE>_test`, som oprettes med root-brugeren første gang, så testene aldrig tømmer dine data:
+5. Aktivér det lokale virtuelle miljø og kør lint, tests og sikkerhedsscanning. Integrationstestene kræver, at MySQL fra trin 2 kører. Lokalt bruger de en separat database, `<MYSQL_DATABASE>_test`, som oprettes med root-brugeren første gang, så testene aldrig tømmer dine data. Testen af demoens V3-regler kræver Node.js. Mangler Node, springes den over lokalt. I CI fejler den i stedet:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
@@ -479,11 +479,11 @@ pytest tests/api/test_match_v3.py tests/integration/test_opgave_repository.py te
 `/demo` viser en webudgave af prototypen til searcheren, så den kan ses uden Claude-login. Lokalt: `http://127.0.0.1:8000/demo`.
 
 - **Indhold:** kunder, opgaver, ML-forudvalg, vurdering af CV mod opgave og godkendelse af en shortlist. Alle data er syntetiske: konsulenterne er CV'erne i `data/synthetic/`, og kunderne Bank Alfa, Styrelse Beta, Energi Gamma og Pharma Delta er opdigtede. Kundevidenen starter med fire syntetiske kundedokumenter.
-- **V3-point:** siden viser de gemte svar fra V3-forsøget med Nemotron for 51 par af opgave og konsulent og regner point med en JavaScript-udgave af reglerne i `infrastructure/llm/v3_point.py`. De to udgaver er sammenlignet 4.173 gange uden afvigelser i prototypens egne tests uden for repoet. Ingen test i repoet sammenligner dem. Par uden et gemt svar står som "Ikke vurderet i forsøget". Sparring og forslag er faste demosvar. Et mærke øverst på siden siger det.
+- **V3-point:** siden viser de gemte svar fra V3-forsøget med Nemotron for 51 par af opgave og konsulent og regner point med en JavaScript-udgave af reglerne i `infrastructure/llm/v3_point.py`. `tests/unit/test_demo_v3_regler.py` sammenligner de to udgaver. Den skærer reglerne, forsøgets gemte svar og demodata ud af `index.html`, kører reglerne i Node og sender de samme 4.173 svar gennem backendens egne funktioner. Begge skal acceptere eller afvise, med samme fejltekst og samme point, og de 51 gemte svar skal give forsøgets score. Par uden et gemt svar står som "Ikke vurderet i forsøget". Sparring og forslag er faste demosvar. Et mærke øverst på siden siger det.
 - **Filer:** `api/demo_filer/index.html` og `mock_demo.js`. De er genereret af prototypens byggescripts, som ligger uden for repoet, og er kopieret ind uændret. Data gemmes kun i browserfanen (`sessionStorage`).
 - **Uden login, bevidst:** ruten er offentlig ligesom `/health`. Siden kalder ikke API'et og bruger hverken nøgle eller database. Kun de to filer kan hentes, og alle andre navne giver 404. CSP med `connect-src 'none'` og `form-action 'none'` forhindrer, at siden sender noget ud af browseren. Rate limiting gælder som for API'et, med samme begrænsning som beskrevet i `api/rate_limit.py`. Ruten skrives ikke i `audit_log`, fordi `api/audit.py` kun logger beskyttede ruter.
 - **Kendt begrænsning:** CSP tillader inline script og style, fordi prototypen er én HTML-fil. Risikoen er lav, fordi siden ikke kan sende noget ud.
-- **Test:** `pytest tests/api/test_demo.py` (uden database). Testene dækker redirect, sikkerhedsheaders, ukendte navne og sti-traversal, metoder, gentagne kald, rate limiting på `/demo/`, og at de rigtige filer findes og ikke indeholder kendte mønstre for adresser udefra. Ikke testet i repoet: at ruten holdes ude af `audit_log`, at browseren faktisk blokerer efter CSP, og selve sidens indhold og regneregler. Siden er afprøvet manuelt i en browser.
+- **Test:** `pytest tests/api/test_demo.py` (uden database). Testene dækker redirect, sikkerhedsheaders, ukendte navne og sti-traversal, metoder, gentagne kald, rate limiting på `/demo/`, og at de rigtige filer findes og ikke indeholder kendte mønstre for adresser udefra. Regnereglerne testes af `pytest tests/unit/test_demo_v3_regler.py`, som kræver Node. Ikke testet i repoet: at ruten holdes ude af `audit_log`, at browseren faktisk blokerer efter CSP, og selve sidens brugerflade. Siden er afprøvet manuelt i en browser.
 
 ## Hårde invarianter (I1 til I7) og API-status
 
